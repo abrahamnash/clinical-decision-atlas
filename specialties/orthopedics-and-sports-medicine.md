@@ -2,6 +2,8 @@
 
 [← General surgery and trauma](general-surgery-and-trauma.md) · [All specialties](../README.md#explore-the-37-specialties) · [Heart, chest and vascular surgery →](heart-chest-and-vascular-surgery.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/orthopedics-and-sports-medicine.md)
+
 **66 decisions across 42 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 2 · 🟡 AI suggests, clinician confirms: 29 · 🔺 Clinician decides: 35

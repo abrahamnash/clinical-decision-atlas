@@ -2,6 +2,8 @@
 
 [← Radiology](radiology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Genetics and rare disease →](genetics-and-rare-disease.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pathology-and-laboratory.md)
+
 **70 decisions across 35 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 38 · 🔺 Clinician decides: 31

@@ -204,6 +204,10 @@ Pick any specialty to open its page. Each clinical problem unfolds into its deci
 
 These ratings are a first estimate by AI agents, and the part most worth arguing about.
 
+## Who is already working on this?
+
+The companion [landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals running studies, the open code and the open datasets for each specialty. It shows a mismatch: about 70% of these decisions are about *choosing* a test or treatment, but most shared code is about *seeing* something, such as a tumor on a scan.
+
 ## See it move
 
 GitHub can't run the 3D map inside this page, but it is one file and needs no installation:

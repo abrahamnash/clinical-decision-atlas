@@ -2,6 +2,8 @@
 
 [← Hematology and transfusion](hematology-and-transfusion.md) · [All specialties](../README.md#explore-the-37-specialties) · [Allergy and immunology →](allergy-and-immunology.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rheumatology.md)
+
 **74 decisions across 31 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 50 · 🔺 Clinician decides: 24

@@ -2,6 +2,8 @@
 
 [← Rheumatology](rheumatology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Infectious disease →](infectious-disease.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/allergy-and-immunology.md)
+
 **70 decisions across 23 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 57 · 🔺 Clinician decides: 13

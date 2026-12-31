@@ -2,6 +2,8 @@
 
 [← Psychiatry and addiction](psychiatry-and-addiction.md) · [All specialties](../README.md#explore-the-37-specialties) · [Ear, nose and throat →](ear-nose-and-throat.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ophthalmology.md)
+
 **73 decisions across 35 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 38 · 🔺 Clinician decides: 35

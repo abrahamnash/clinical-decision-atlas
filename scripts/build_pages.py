@@ -28,6 +28,7 @@ for n, s in enumerate(listed):
     for r in R: P[r["problem"]].append(r)
     prev, nxt = listed[n-1], listed[(n+1) % len(listed)]
     L = [f"# {s}", "", f"[← {prev}]({slug(prev)}.md) · [All specialties](../README.md#explore-the-37-specialties) · [{nxt} →]({slug(nxt)}.md)", "",
+         f"[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/{slug(s)}.md)", "",
          f"**{len(R)} decisions across {len(P)} clinical problems.** Open a problem to see its decisions, in order of care.", "",
          " · ".join(f"{MARK[k]} {WHO[k]}: {sum(r['oversight'] == k for r in R)}" for k in "ABC"), "",
          "> Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.", ""]

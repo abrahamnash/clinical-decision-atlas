@@ -2,6 +2,8 @@
 
 [← Emergency medicine](emergency-medicine.md) · [All specialties](../README.md#explore-the-37-specialties) · [Geriatrics and palliative care →](geriatrics-and-palliative-care.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pediatrics-and-newborn-care.md)
+
 **68 decisions across 54 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 26 · 🔺 Clinician decides: 42

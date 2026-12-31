@@ -2,6 +2,8 @@
 
 [← Anesthesia and pain](anesthesia-and-pain.md) · [All specialties](../README.md#explore-the-37-specialties) · [Neurology and stroke →](neurology-and-stroke.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/critical-care.md)
+
 **68 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 32 · 🔺 Clinician decides: 35

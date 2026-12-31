@@ -2,6 +2,8 @@
 
 [← Toxicology and poisoning](toxicology-and-poisoning.md) · [All specialties](../README.md#explore-the-37-specialties) · [Pulmonology and sleep →](pulmonology-and-sleep.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/cardiology.md)
+
 **142 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 59 · 🔺 Clinician decides: 83

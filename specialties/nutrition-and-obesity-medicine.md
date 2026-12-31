@@ -2,6 +2,8 @@
 
 [← Medication safety and care transitions](medication-safety-and-care-transitions.md) · [All specialties](../README.md#explore-the-37-specialties) · [Primary care and prevention →](primary-care-and-prevention.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nutrition-and-obesity-medicine.md)
+
 **72 decisions across 22 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 2 · 🟡 AI suggests, clinician confirms: 39 · 🔺 Clinician decides: 31

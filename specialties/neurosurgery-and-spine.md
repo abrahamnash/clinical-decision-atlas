@@ -2,6 +2,8 @@
 
 [← Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md) · [All specialties](../README.md#explore-the-37-specialties) · [Plastic surgery and burns →](plastic-surgery-and-burns.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurosurgery-and-spine.md)
+
 **71 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 11 · 🔺 Clinician decides: 60

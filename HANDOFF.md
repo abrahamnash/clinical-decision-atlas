@@ -41,7 +41,7 @@ Agents write rows to `data/deep/`. When two specialties held the same decision, 
 - Name guidelines and link to them. Never copy their text. No NICE content.
 - Only a clinician sets `reviewed`. No patient data.
 
-## Sister projects, both parked
+## Sister projects
 
-- `ai-cdss-toolkit`: the general method, with working code on made-up patients.
+- `ai-cdss-toolkit`: the general method, with working code on made-up patients. Its `landscape/` folder is active: it lists the hospitals, code and datasets for each specialty. Its plan is to tag them with the decision IDs used here.
 - `gaucher-cdss`: a plan for measuring Gaucher bone disease on MRI. Its next step is a free research tool.

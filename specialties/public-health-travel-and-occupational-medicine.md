@@ -2,6 +2,8 @@
 
 [← Geriatrics and palliative care](geriatrics-and-palliative-care.md) · [All specialties](../README.md#explore-the-37-specialties) · [Toxicology and poisoning →](toxicology-and-poisoning.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/public-health-travel-and-occupational-medicine.md)
+
 **69 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 41 · 🔺 Clinician decides: 28

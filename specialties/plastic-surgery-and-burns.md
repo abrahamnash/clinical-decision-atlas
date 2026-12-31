@@ -2,6 +2,8 @@
 
 [← Neurosurgery and spine](neurosurgery-and-spine.md) · [All specialties](../README.md#explore-the-37-specialties) · [Urology →](urology.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/plastic-surgery-and-burns.md)
+
 **66 decisions across 28 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 30 · 🔺 Clinician decides: 36

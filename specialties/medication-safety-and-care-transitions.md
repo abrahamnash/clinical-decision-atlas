@@ -2,6 +2,8 @@
 
 [← Genetics and rare disease](genetics-and-rare-disease.md) · [All specialties](../README.md#explore-the-37-specialties) · [Nutrition and obesity medicine →](nutrition-and-obesity-medicine.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/medication-safety-and-care-transitions.md)
+
 **66 decisions across 25 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 46 · 🔺 Clinician decides: 20

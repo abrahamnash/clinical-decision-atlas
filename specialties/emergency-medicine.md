@@ -2,6 +2,8 @@
 
 [← Primary care and prevention](primary-care-and-prevention.md) · [All specialties](../README.md#explore-the-37-specialties) · [Pediatrics and newborn care →](pediatrics-and-newborn-care.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/emergency-medicine.md)
+
 **137 decisions across 107 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 75 · 🔺 Clinician decides: 61

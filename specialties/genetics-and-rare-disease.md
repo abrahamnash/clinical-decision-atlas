@@ -2,6 +2,8 @@
 
 [← Pathology and laboratory](pathology-and-laboratory.md) · [All specialties](../README.md#explore-the-37-specialties) · [Medication safety and care transitions →](medication-safety-and-care-transitions.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/genetics-and-rare-disease.md)
+
 **154 decisions across 63 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 49 · 🔺 Clinician decides: 104

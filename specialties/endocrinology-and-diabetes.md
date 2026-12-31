@@ -2,6 +2,8 @@
 
 [← Nephrology](nephrology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Hematology and transfusion →](hematology-and-transfusion.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/endocrinology-and-diabetes.md)
+
 **63 decisions across 41 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 41 · 🔺 Clinician decides: 21

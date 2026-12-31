@@ -2,6 +2,8 @@
 
 [← Plastic surgery and burns](plastic-surgery-and-burns.md) · [All specialties](../README.md#explore-the-37-specialties) · [Obstetrics and gynecology →](obstetrics-and-gynecology.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/urology.md)
+
 **73 decisions across 39 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 35 · 🔺 Clinician decides: 38

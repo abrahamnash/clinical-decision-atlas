@@ -2,6 +2,8 @@
 
 [← Nutrition and obesity medicine](nutrition-and-obesity-medicine.md) · [All specialties](../README.md#explore-the-37-specialties) · [Emergency medicine →](emergency-medicine.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/primary-care-and-prevention.md)
+
 **67 decisions across 47 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 48 · 🔺 Clinician decides: 19

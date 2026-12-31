@@ -2,6 +2,8 @@
 
 [← Ear, nose and throat](ear-nose-and-throat.md) · [All specialties](../README.md#explore-the-37-specialties) · [Rehabilitation medicine →](rehabilitation-medicine.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dental-and-oral-health.md)
+
 **75 decisions across 27 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 2 · 🟡 AI suggests, clinician confirms: 50 · 🔺 Clinician decides: 23

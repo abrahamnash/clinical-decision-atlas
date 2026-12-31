@@ -2,6 +2,8 @@
 
 [← Allergy and immunology](allergy-and-immunology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Oncology →](oncology.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/infectious-disease.md)
+
 **61 decisions across 47 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 34 · 🔺 Clinician decides: 27

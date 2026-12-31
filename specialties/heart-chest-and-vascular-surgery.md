@@ -2,6 +2,8 @@
 
 [← Orthopedics and sports medicine](orthopedics-and-sports-medicine.md) · [All specialties](../README.md#explore-the-37-specialties) · [Neurosurgery and spine →](neurosurgery-and-spine.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/heart-chest-and-vascular-surgery.md)
+
 **67 decisions across 27 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 13 · 🔺 Clinician decides: 53

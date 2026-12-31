@@ -2,6 +2,8 @@
 
 [← Obstetrics and gynecology](obstetrics-and-gynecology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Critical care →](critical-care.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/anesthesia-and-pain.md)
+
 **66 decisions across 31 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 27 · 🔺 Clinician decides: 39

@@ -2,6 +2,8 @@
 
 [← Dermatology](dermatology.md) · [All specialties](../README.md#explore-the-37-specialties) · [Orthopedics and sports medicine →](orthopedics-and-sports-medicine.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/general-surgery-and-trauma.md)
+
 **68 decisions across 27 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 15 · 🔺 Clinician decides: 53

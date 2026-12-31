@@ -2,6 +2,8 @@
 
 [← Oncology](oncology.md) · [All specialties](../README.md#explore-the-37-specialties) · [General surgery and trauma →](general-surgery-and-trauma.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dermatology.md)
+
 **68 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 43 · 🔺 Clinician decides: 25

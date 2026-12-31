@@ -2,6 +2,8 @@
 
 [← Critical care](critical-care.md) · [All specialties](../README.md#explore-the-37-specialties) · [Psychiatry and addiction →](psychiatry-and-addiction.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurology-and-stroke.md)
+
 **68 decisions across 33 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 29 · 🔺 Clinician decides: 39

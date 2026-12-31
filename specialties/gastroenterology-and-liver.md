@@ -2,6 +2,8 @@
 
 [← Pulmonology and sleep](pulmonology-and-sleep.md) · [All specialties](../README.md#explore-the-37-specialties) · [Nephrology →](nephrology.md)
 
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/gastroenterology-and-liver.md)
+
 **69 decisions across 41 clinical problems.** Open a problem to see its decisions, in order of care.
 
 🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 40 · 🔺 Clinician decides: 29
