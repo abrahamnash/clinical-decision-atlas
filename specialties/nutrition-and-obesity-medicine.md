@@ -4,14 +4,14 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nutrition-and-obesity-medicine.md)
 
-**72 decisions across 22 clinical problems.** Open a problem to see its decisions, in order of care.
+**250 decisions across 30 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 2 · 🟡 AI suggests, clinician confirms: 39 · 🔺 Clinician decides: 31
+🟦 AI acts, clinician audits: 3 · 🟡 AI suggests, clinician confirms: 149 · 🔺 Clinician decides: 98
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Adult malnutrition</b> (4)</summary>
+<summary><b>Adult malnutrition</b> (11)</summary>
 
 **🟦 Call the dietitian today after a positive malnutrition screen at admission?**
 
@@ -22,6 +22,26 @@
 - *Guidance to check:* ASPEN: nutrition screening and assessment in adults
 - <sub>`nutrit-001`, reviewed by an AI specialist</sub>
 
+**🟦 Send an outpatient with cancer to a dietitian after a positive malnutrition screen?**
+
+- *When:* Triage
+- *Options:* Dietitian visit before treatment starts / Supplements and advice now with rescreen each cycle / Combined dietitian, speech and symptom clinic visit
+- *It depends on:* screening score, weight loss, tumor site, treatment planned, swallowing or bowel symptoms, treatment goals
+- *AI today:* Validated tools
+- *Guidance to check:* ASPEN: malnutrition screening in oncology outpatients
+- *Documents:* [Malnutrition risk screening in adult oncology outpatients: An ASPEN systematic review and…](https://doi.org/10.1002/jpen.2688) (2024)
+- <sub>`nutrit-073`, reviewed by an AI specialist</sub>
+
+**🟡 Diagnose malnutrition when weight is normal or high but muscle looks low?**
+
+- *When:* Diagnose
+- *Options:* Diagnose now and start treatment / Measure muscle first / No diagnosis, rescreen on a set date
+- *It depends on:* weight lost and over how long, food intake, muscle mass by exam scan or calf size, inflammation or chronic disease, fluid swelling, grip strength
+- *AI today:* Validated tools
+- *Guidance to check:* Global Leadership Initiative on Malnutrition: diagnosis of malnutrition; ASPEN: malnutrition criteria in adults
+- *Documents:* [GLIM consensus approach to diagnosis of malnutrition: A 5-year update](https://doi.org/10.1002/jpen.2756) (2025)
+- <sub>`nutrit-074`, reviewed by an AI specialist</sub>
+
 **🔺 Delay major elective surgery to treat malnutrition first?**
 
 - *When:* Judge risk and stage
@@ -29,7 +49,37 @@
 - *It depends on:* weight loss, muscle loss, food intake, cancer timing, operation risk, inflammation
 - *AI today:* Early research
 - *Guidance to check:* ACS: Strong for Surgery nutrition; ASPEN: appropriate use of parenteral nutrition
+- *Documents:* [2027 American Society of Anesthesiologists Practice Advisory for Preoperative Assessment and…](https://doi.org/10.1097/aln.0000000000006371) (2027)
 - <sub>`nutrit-002`, reviewed by an AI specialist</sub>
+
+**🟡 Choose a standard or a specialty formula for an adult starting tube feeding?**
+
+- *When:* Choose treatment
+- *Options:* Standard formula / Energy-dense formula for a fluid limit / Peptide-based formula for poor absorption / Kidney or diabetes formula
+- *It depends on:* kidney function and potassium, glucose control, fluid limit, diarrhea or poor absorption, pancreatitis or short bowel, wounds
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults; ACG: nutrition therapy in hospitalized adults
+- <sub>`nutrit-075`, reviewed by an AI specialist</sub>
+
+**🟡 Offer a drug for appetite and weight loss in advanced cancer?**
+
+- *When:* Choose treatment
+- *Options:* Dietitian counseling alone / Low-dose olanzapine / Short course of progesterone analog or steroid
+- *It depends on:* appetite, weight loss, cancer type, expected survival, sedation risk, clot risk
+- *AI today:* Early research
+- *Guidance to check:* ASCO: cancer cachexia
+- *Documents:* [Cancer Cachexia: ASCO Guideline Rapid Recommendation Update](https://doi.org/10.1200/jco.23.01280) (2023)
+- <sub>`nutrit-060`, reviewed by an AI specialist</sub>
+
+**🟡 Pause planned weight loss when a patient with obesity becomes malnourished or loses muscle?**
+
+- *When:* Choose treatment
+- *Options:* Pause weight loss and rebuild with protein and exercise / Continue slowly with protein and strength training / Continue as planned with close checks
+- *It depends on:* speed of weight loss, muscle strength, obesity drug or surgery, food intake, acute illness, planned operation that needs a lower weight
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-076`, reviewed by an AI specialist</sub>
 
 **🟡 Start tube feeding when a ward patient keeps eating less than half of meals?**
 
@@ -40,28 +90,77 @@
 - *Guidance to check:* ACG: nutrition therapy in hospitalized adults
 - <sub>`nutrit-003`, reviewed by an AI specialist</sub>
 
-**🟡 Offer a drug for appetite and weight loss in advanced cancer?**
+**🟡 Which next step when a dialysis patient keeps losing weight despite diet advice?**
 
 - *When:* Choose treatment
-- *Options:* Dietitian counseling alone / Low-dose olanzapine / Short course of progesterone analog or steroid
-- *It depends on:* appetite, weight loss, cancer type, expected survival, sedation risk, clot risk
+- *Options:* Oral supplements during dialysis / Tube feeding / Intravenous nutrition during dialysis / Treat dialysis dose or illness first
+- *It depends on:* recent weight and muscle loss, albumin trend with inflammation, food intake, dialysis dose, depression or stomach symptoms, access type
 - *AI today:* Early research
-- *Guidance to check:* ASCO: cancer cachexia
-- <sub>`nutrit-060`, draft</sub>
+- *Guidance to check:* KDOQI: nutrition in chronic kidney disease
+- *Documents:* [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020)
+- <sub>`nutrit-077`, reviewed by an AI specialist</sub>
+
+**🟡 Let a malnourished inpatient eat tonight when a fasting test is postponed again?**
+
+- *When:* Monitor
+- *Options:* Eat now and fast later / Clear fluids only while waiting / Stay fasting for a firm slot / Go ahead without the test
+- *It depends on:* hours already without food, new time of the test, sedation planned, diabetes drugs, malnutrition severity, urgency of the test
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: enteral nutrition safe practices; ASA: preoperative fasting
+- <sub>`nutrit-078`, reviewed by an AI specialist</sub>
+
+**🟡 Continue oral supplements after a malnourished patient leaves the hospital?**
+
+- *When:* Hand over and follow up
+- *Options:* Continue with a dietitian review date / Change to fortified food and snacks / Stop at discharge with a weight check
+- *It depends on:* malnutrition severity, food intake at discharge, frailty, taste and tolerance, cost and coverage, home support
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: transitions of care in nutrition
+- <sub>`nutrit-079`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Adult obesity</b> (2)</summary>
+<summary><b>Adult obesity</b> (8)</summary>
 
-**🟦 Refer an adult with obesity to an intensive behavior program, or counsel in clinic?**
+**🟡 Refer an adult with obesity to an intensive behavior program, or counsel in clinic?**
 
 - *When:* Prevent and screen
-- *Options:* Intensive multi-session program / Dietitian-led nutrition therapy / Clinic counseling with set follow-up
+- *Options:* Intensive multi-session program / Dietitian-led nutrition therapy / Clinic counseling with set follow-up / Program plus an obesity medicine from the start
 - *It depends on:* body mass index, weight-related illness, readiness, past attempts, program access, work schedule
 - *AI today:* Early research
-- *Guidance to check:* USPSTF: behavioral weight loss interventions in adults
+- *Guidance to check:* USPSTF: behavioral weight loss interventions in adults; ADA: standards of care in overweight and obesity
 - <sub>`nutrit-004`, reviewed by an AI specialist</sub>
+
+**🟡 Refer an adult with obesity since early childhood for gene testing?**
+
+- *When:* Choose tests
+- *Options:* Gene panel now / Genetics or obesity specialist referral first / Treat as common obesity without testing
+- *It depends on:* age at onset, constant hunger, family history, vision or kidney problems, extra fingers or toes, learning difficulty
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in…](https://doi.org/10.1136/bmjdrc-2026-006247) (2026)
+- <sub>`nutrit-080`, reviewed by an AI specialist</sub>
+
+**🟡 Diagnose obesity from waist size when the body mass index is only in the overweight range?**
+
+- *When:* Diagnose
+- *Options:* Diagnose obesity and plan treatment / Measure body fat by scan or bioimpedance first / Record overweight and recheck in a year
+- *It depends on:* body mass index, waist-to-height ratio, Asian background, muscular build, age, weight-related illness
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in…](https://doi.org/10.1136/bmjdrc-2026-006247) (2026)
+- <sub>`nutrit-081`, reviewed by an AI specialist</sub>
+
+**🟡 Aim for weight loss or for strength alone in an adult over 65 with obesity and weak muscles?**
+
+- *When:* Judge risk and stage
+- *Options:* Strength training and protein with stable weight / Slow weight loss plus strength training / Weight loss medicine plus strength training and protein
+- *It depends on:* walking speed, grip strength, falls, weight-related illness, protein intake, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-082`, reviewed by an AI specialist</sub>
 
 **🟡 Change a long-term drug that is causing weight gain?**
 
@@ -69,31 +168,82 @@
 - *Options:* Switch to a drug with less weight gain / Keep it and add weight treatment / Taper with the prescriber
 - *It depends on:* drug and start date, amount gained, stability of the treated illness, available alternatives, withdrawal risk
 - *AI today:* Early research
-- *Guidance to check:* Endocrine Society: drug treatment of obesity
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-005`, reviewed by an AI specialist</sub>
+
+**🟡 Start an obesity medicine after birth, or wait until breastfeeding ends?**
+
+- *When:* Choose treatment
+- *Options:* Diet and activity program until breastfeeding ends / Start medicine now if not breastfeeding, with contraception / Agree an earlier end to breastfeeding because of serious illness
+- *It depends on:* breastfeeding plans, months since birth, contraception, body mass index, diabetes, low mood
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-083`, reviewed by an AI specialist</sub>
+
+**🟡 Which eating plan suits an adult with obesity who wants to start with diet alone?**
+
+- *When:* Choose treatment
+- *Options:* Moderate calorie cut with a dietitian / Medically supervised very low calorie meal replacements / Time-restricted eating / Low carbohydrate or Mediterranean pattern
+- *It depends on:* diabetes drugs, gout or gallstones, eating disorder history, kidney disease, past diets, cooking skill and food budget
+- *AI today:* Early research
+- *Guidance to check:* AACE: obesity care; Academy of Nutrition and Dietetics: adult weight management
+- <sub>`nutrit-084`, reviewed by an AI specialist</sub>
+
+**🔺 Raise weight again when a patient has asked not to discuss it?**
+
+- *When:* Hand over and follow up
+- *Options:* Treat today's problem and ask again at a later visit / Ask permission once more because of a new weight-related illness / Offer care aimed at health with no weight goal
+- *It depends on:* reason for today's visit, patient's stated wish, illness made worse by weight, past weight stigma, eating disorder history
+- *AI today:* Human judgment
+- *Guidance to check:* ADA: weight stigma and bias standards of care
+- *Documents:* [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in…](https://doi.org/10.1136/bmjdrc-2026-006247) (2026); [Weight stigma and bias: standards of care in overweight and obesity-2025](https://doi.org/10.1136/bmjdrc-2025-004962) (2025)
+- <sub>`nutrit-085`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Avoidant restrictive eating</b> (3)</summary>
+<summary><b>Avoidant restrictive eating</b> (6)</summary>
 
 **🔺 Admit a child with avoidant restrictive eating for tube feeding, or treat as an outpatient?**
 
 - *When:* Triage
-- *Options:* Outpatient feeding therapy with supplements / Admit for meal support and monitoring / Admit for nose tube feeding
+- *Options:* Outpatient family or feeding therapy with supplements / Day program with supervised meals / Admit for meal support and monitoring / Admit for nose tube feeding
 - *It depends on:* percent of median weight, heart rate, electrolytes, fluid refusal, speed of weight loss, family ability
 - *AI today:* Early research
 - *Guidance to check:* SAHM: restrictive eating disorders; APA: eating disorders
-- <sub>`nutrit-061`, draft</sub>
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-061`, reviewed by an AI specialist</sub>
 
 **🟡 Which tests are needed for a child who eats very few foods and is losing weight?**
 
 - *When:* Choose tests
-- *Options:* Growth review plus blood count, electrolytes and vitamin levels / Add celiac and gut tests / Add swallow study
+- *Options:* Growth review, pulse, ECG, blood count, electrolytes and vitamin levels / Add celiac and gut tests / Add swallow study
 - *It depends on:* growth curve, foods accepted, fear of choking or vomiting, autism or sensory traits, body image concern, gut symptoms
 - *AI today:* Early research
-- *Guidance to check:* AAP: eating disorders in children and adolescents; APA: eating disorders
-- <sub>`nutrit-062`, draft</sub>
+- *Guidance to check:* SAHM: restrictive eating disorders; AAP: eating disorders in children and adolescents
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-062`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a child's food refusal as avoidant eating, anorexia or a food allergy?**
+
+- *When:* Diagnose
+- *Options:* Start avoidant eating care / Start anorexia care with family-based treatment / Test for allergy or gullet disease first
+- *It depends on:* fear of weight gain, fear of choking or vomiting, texture and smell limits, hives or vomiting after foods, age at onset, weight and growth
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders; AAP: eating disorders in children and adolescents
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-086`, reviewed by an AI specialist</sub>
+
+**🟡 Add a drug when therapy alone is not helping avoidant restrictive eating?**
+
+- *When:* Choose treatment
+- *Options:* Continue therapy without a drug / Treat anxiety with an antidepressant / Try mirtazapine or cyproheptadine for appetite / Lower or change the stimulant
+- *It depends on:* anxiety or depression, appetite level, stimulant use, weight trend, ECG and other drugs, child's age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-087`, reviewed by an AI specialist</sub>
 
 **🔺 Treat for scurvy or vitamin A loss before results in a child on a very narrow diet?**
 
@@ -102,12 +252,22 @@
 - *It depends on:* foods accepted, gum bleeding, leg pain or refusal to walk, night vision or eye signs, autism, vitamin levels pending
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`nutrit-063`, draft</sub>
+- <sub>`nutrit-063`, reviewed by an AI specialist</sub>
+
+**🟡 Which therapy for a child or teenager with avoidant restrictive eating?**
+
+- *When:* Choose treatment
+- *Options:* Family-based treatment adapted for this disorder / Cognitive behavior therapy with food exposure / Feeding therapy with occupational or speech therapist
+- *It depends on:* main driver such as fear or low appetite or texture, age, autism, weight deficit, tube or supplement dependence, parent availability
+- *AI today:* Early research
+- *Guidance to check:* SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-088`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Child undernutrition</b> (1)</summary>
+<summary><b>Child undernutrition</b> (6)</summary>
 
 **🔺 Admit an infant with poor weight gain, or manage with a feeding plan at home?**
 
@@ -115,13 +275,130 @@
 - *Options:* Home feeding plan with weekly weights / Admit for observed feeding and tests / Admit plus child protection referral
 - *It depends on:* weight-for-length, speed of weight loss, dehydration, feeding observation, safety concerns at home, failed outpatient plan
 - *AI today:* Early research
-- *Guidance to check:* AAP: failure to thrive and child neglect; ASPEN: pediatric malnutrition indicators
-- <sub>`nutrit-064`, draft</sub>
+- *Guidance to check:* AAP/NASPGHAN: faltering weight diagnosis and management; AAP: medical neglect
+- *Documents:* [Clinical Practice Guideline for Diagnosis and Management of Faltering Weight](https://doi.org/10.1542/peds.2025-075764) (2026); [Recognizing and Responding to Medical Neglect: Clinical Report](https://doi.org/10.1542/peds.2026-079368) (2026)
+- <sub>`nutrit-064`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a severely wasted child at home with ready-to-use food, or in hospital?**
+
+- *When:* Triage
+- *Options:* Home treatment with therapeutic food and weekly checks / Hospital care with cautious feeding / Day clinic with supervised feeds
+- *It depends on:* age under six months, appetite test, swelling of the feet, fever or dehydration, low glucose, family able to return weekly
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-089`, reviewed by an AI specialist</sub>
+
+**🟡 Judge weight on a cerebral palsy chart or a standard chart in a child with cerebral palsy?**
+
+- *When:* Judge risk and stage
+- *Options:* Follow a standard chart plus skinfolds / Follow a cerebral palsy chart by movement level / Start a feeding review despite a normal chart line
+- *It depends on:* movement level, tube fed or not, skinfold or arm size, length measured by segments, pressure wounds, infections in the past year
+- *AI today:* Validated tools
+- *Guidance to check:* AAP: medical home care for cerebral palsy
+- *Documents:* [Providing a Primary Care Medical Home for Children and Youth With Cerebral Palsy](https://doi.org/10.1542/peds.2022-060055) (2022)
+- <sub>`nutrit-090`, reviewed by an AI specialist</sub>
+
+**🟡 Start tube feeding when a poorly growing child cannot take enough by mouth?**
+
+- *When:* Choose treatment
+- *Options:* Longer trial of supplements with feeding therapy / Nose tube for a set period / Stomach tube when need is long term
+- *It depends on:* months of supplements tried, z-score trend, swallow safety, mealtime stress, cause of poor intake, expected time needed
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: pediatric malnutrition indicators
+- <sub>`nutrit-091`, reviewed by an AI specialist</sub>
+
+**🟡 Which drink for a young child who cannot have cow's milk?**
+
+- *When:* Choose treatment
+- *Options:* Keep breast milk or suitable formula / Fortified soy drink after age one / Other plant drink with protein from food
+- *It depends on:* age under or over one year, growth, protein and calcium from food, cow's milk allergy or soy allergy, vegan household, past nut reaction
+- *AI today:* Early research
+- *Guidance to check:* NASPGHAN: plant-based milks
+- *Documents:* [North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Position…](https://doi.org/10.1097/mpg.0000000000002799) (2020)
+- <sub>`nutrit-092`, reviewed by an AI specialist</sub>
+
+**🟡 Start weaning a child from tube feeding?**
+
+- *When:* Hand over and follow up
+- *Options:* Cut feeds slowly at home with weight checks / Intensive weaning program / Keep the tube and build oral skills
+- *It depends on:* growth reserve, safe swallow, reason for tube gone, hunger cues, fluid needs, planned surgery or illness season
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-093`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood obesity</b> (2)</summary>
+<summary><b>Childhood obesity</b> (9)</summary>
+
+**🟡 Refer a child under 6 with obesity to a family program, or guide the family in clinic?**
+
+- *When:* Triage
+- *Options:* Family behavior program / Clinic advice with short-interval visits / Endocrine or genetics referral for early severe obesity
+- *It depends on:* age, percent above the 95th percentile, parent weight, sweet drinks and screen time, sleep, food insecurity
+- *AI today:* Early research
+- *Guidance to check:* AAP: childhood obesity evaluation and treatment
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023)
+- <sub>`nutrit-094`, reviewed by an AI specialist</sub>
+
+**🟡 Retest or start a liver workup when a child with obesity has raised liver enzymes?**
+
+- *When:* Choose tests
+- *Options:* Repeat in weeks to months with lifestyle change / Test for other liver diseases now / Refer to a liver specialist / Order liver ultrasound or stiffness test
+- *It depends on:* liver enzyme level, months raised, age, spleen size, jaundice, medicines, family liver disease
+- *AI today:* Early research
+- *Guidance to check:* NASPGHAN: fatty liver disease in children
+- <sub>`nutrit-095`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood tests are due for a child with overweight or obesity?**
+
+- *When:* Choose tests
+- *Options:* Lipids, liver enzyme and glucose together / Lipids alone in a younger child / Add thyroid or cortisol tests when growth is slow / No tests now; recheck with growth
+- *It depends on:* age 10 or older, body mass index percentile, family history, dark skin folds, blood pressure, height growth
+- *AI today:* Early research
+- *Guidance to check:* AAP: childhood obesity evaluation and treatment; Endocrine Society: pediatric obesity
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023); [Pediatric Obesity-Assessment, Treatment, and Prevention: An Endocrine Society Clinical…](https://doi.org/10.1210/jc.2016-2573) (2017)
+- <sub>`nutrit-096`, reviewed by an AI specialist</sub>
+
+**🟡 Aim for weight loss or steady weight while a child with obesity grows?**
+
+- *When:* Judge risk and stage
+- *Options:* Hold weight steady as height increases / Gradual weight loss with supervision / Health habit goals with no weight target
+- *It depends on:* age, growth left, body mass index percentile, weight-related illness, eating behavior, family wishes
+- *AI today:* Early research
+- *Guidance to check:* AAP: childhood obesity evaluation and treatment
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023)
+- <sub>`nutrit-097`, reviewed by an AI specialist</sub>
+
+**🔺 Delay weight-loss surgery until a teenager finishes growing or puberty?**
+
+- *When:* Choose treatment
+- *Options:* Proceed now at a pediatric center / Medicine first with a set review date / Wait until growth is complete
+- *It depends on:* puberty stage, growth left, severity of obesity, diabetes, sleep apnea or fatty liver, medicine response, family support
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: pediatric bariatric surgery
+- *Documents:* [ASMBS pediatric metabolic and bariatric surgery guidelines, 2018](https://doi.org/10.1016/j.soard.2018.03.019) (2018)
+- <sub>`nutrit-098`, reviewed by an AI specialist</sub>
+
+**🔺 Offer obesity medicine off label to a child aged 6 to 11 with severe obesity?**
+
+- *When:* Choose treatment
+- *Options:* Intensive family program alone / GLP-1 drug off label in a specialist clinic / Gene testing first for a targeted drug / Clinical trial
+- *It depends on:* body mass index percentile, weight-related illness, program tried, gene result, growth, family wishes
+- *AI today:* Early research
+- *Guidance to check:* AAP: childhood obesity evaluation and treatment
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023); [Pharmacotherapy in childhood obesity: Key points from the 2023 AAP clinical practice guideline](https://doi.org/10.1016/j.sempedsurg.2026.151608) (2026)
+- <sub>`nutrit-099`, reviewed by an AI specialist</sub>
+
+**🔺 Offer weight-loss surgery to a teenager with an intellectual disability?**
+
+- *When:* Choose treatment
+- *Options:* Offer with caregiver support and ethics review / Obesity medicine and structured meals first / Treat the gene or hormone cause first and do not operate
+- *It depends on:* understanding and assent, caregiver reliability, cause of obesity, weight-related illness, vitamin and food routine, legal decision maker
+- *AI today:* Human judgment
+- *Guidance to check:* ASMBS: pediatric bariatric surgery
+- *Documents:* [ASMBS pediatric metabolic and bariatric surgery guidelines, 2018](https://doi.org/10.1016/j.soard.2018.03.019) (2018)
+- <sub>`nutrit-100`, reviewed by an AI specialist</sub>
 
 **🟡 Which obesity medicine should be offered to a teenager?**
 
@@ -130,6 +407,7 @@
 - *It depends on:* age, body mass index percentile, type 2 diabetes, pregnancy risk, thyroid cancer history, disordered eating
 - *AI today:* Early research
 - *Guidance to check:* AAP: childhood obesity evaluation and treatment
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023); [Pharmacotherapy in childhood obesity: Key points from the 2023 AAP clinical practice guideline](https://doi.org/10.1016/j.sempedsurg.2026.151608) (2026)
 - <sub>`nutrit-006`, reviewed by an AI specialist</sub>
 
 **🔺 Pause weight-loss treatment when a teenager begins to restrict food or purge?**
@@ -139,12 +417,23 @@
 - *It depends on:* speed of weight loss, purging, pulse, mood, body image worry, lost periods
 - *AI today:* Early research
 - *Guidance to check:* AAP: preventing obesity and eating disorders in adolescents; SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
 - <sub>`nutrit-007`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Choosing weight-loss surgery</b> (4)</summary>
+<summary><b>Choosing weight-loss surgery</b> (8)</summary>
+
+**🟡 Order an upper endoscopy before weight-loss surgery in a patient without symptoms?**
+
+- *When:* Choose tests
+- *Options:* Endoscopy for every patient / Endoscopy only with symptoms or risk factors / Swallow X-ray instead / No test before surgery
+- *It depends on:* planned operation, reflux or acid drug use, Barrett's risk, ulcer or stomach cancer risk, age, past stomach surgery
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: endoscopy before and after bariatric surgery
+- *Documents:* [ASMBS position statement on the rationale for performance of upper gastrointestinal endoscopy…](https://doi.org/10.1016/j.soard.2021.03.007) (2021)
+- <sub>`nutrit-101`, reviewed by an AI specialist</sub>
 
 **🔺 Delay weight-loss surgery to treat a risk that can be changed?**
 
@@ -153,7 +442,48 @@
 - *It depends on:* smoking, substance use, unstable mental illness, binge eating, diabetes control, sleep apnea treatment
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: psychosocial evaluation before surgery; AACE: perioperative care of bariatric surgery patients
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
 - <sub>`nutrit-008`, reviewed by an AI specialist</sub>
+
+**🔺 Do weight-loss surgery before, with or after repair of a large belly wall hernia?**
+
+- *When:* Choose treatment
+- *Options:* Weight-loss surgery first, repair later / Both in one operation / Repair the hernia first / Medicine to lose weight, then repair
+- *It depends on:* hernia size and symptoms, bowel at risk, body mass index, smoking, past mesh, bypass or sleeve planned
+- *AI today:* Early research
+- *Guidance to check:* ASMBS/Americas Hernia Society: bariatric surgery and hernia surgery
+- *Documents:* [American Society for Metabolic and Bariatric Surgery and American Hernia Society consensus…](https://doi.org/10.1016/j.soard.2018.07.005) (2018)
+- <sub>`nutrit-102`, reviewed by an AI specialist</sub>
+
+**🔺 Offer an endoscopic weight-loss procedure instead of surgery?**
+
+- *When:* Choose treatment
+- *Options:* Endoscopic sleeve / Temporary stomach balloon / Surgery / Obesity medicine, alone or with the procedure
+- *It depends on:* body mass index, surgical risk, prior stomach surgery, hiatal hernia size, drug response, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* ASGE: endoscopic bariatric and metabolic therapies; ASMBS: endoscopic weight-loss procedures
+- *Documents:* [American Society for Gastrointestinal Endoscopy-European Society of Gastrointestinal Endoscopy…](https://doi.org/10.1055/a-2292-2494) (2024); [American Society for Metabolic and Bariatric Surgery review of endobariatric procedures](https://doi.org/10.1016/j.soard.2025.10.001) (2026)
+- <sub>`nutrit-011`, reviewed by an AI specialist</sub>
+
+**🔺 Offer surgery to an adult over 65 with severe obesity?**
+
+- *When:* Choose treatment
+- *Options:* Refer for surgery after frailty assessment / Obesity medicine with strength training / Endoscopic procedure / Focus on function without weight treatment
+- *It depends on:* frailty and walking speed, heart and lung disease, diabetes, muscle mass, drug response, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery; ASMBS: surgery in Medicare and Medicaid patients
+- *Documents:* [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation…](https://doi.org/10.1016/j.soard.2022.08.013) (2022); [ASMBS statement on metabolic and bariatric surgery for beneficiaries of Centers for Medicare…](https://doi.org/10.1016/j.soard.2023.09.013) (2023)
+- <sub>`nutrit-103`, reviewed by an AI specialist</sub>
+
+**🔺 Plan one operation or two stages for a body mass index above 60?**
+
+- *When:* Choose treatment
+- *Options:* Sleeve first, then a second operation / Single full operation / Medicine or balloon first, then surgery
+- *It depends on:* body mass index, heart and lung disease, fat distribution, liver size, response to medicine, mobility
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery
+- *Documents:* [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation…](https://doi.org/10.1016/j.soard.2022.08.013) (2022)
+- <sub>`nutrit-104`, reviewed by an AI specialist</sub>
 
 **🔺 Refer for weight-loss surgery now, or treat with medicine first?**
 
@@ -162,39 +492,95 @@
 - *It depends on:* body mass index, type 2 diabetes, other weight-related illness, surgical risk, drug response, patient wishes
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery; ADA: standards of care in diabetes
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026); [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation…](https://doi.org/10.1016/j.soard.2022.08.013) (2022)
 - <sub>`nutrit-009`, reviewed by an AI specialist</sub>
 
 **🔺 Which weight-loss operation suits this patient?**
 
 - *When:* Choose treatment
-- *Options:* Sleeve gastrectomy / Gastric bypass / Duodenal switch type operation
+- *Options:* Sleeve gastrectomy / Gastric bypass / One-anastomosis gastric bypass / Duodenal switch type operation
 - *It depends on:* reflux or Barrett's esophagus, diabetes severity, body mass index, anti-inflammatory drug need, bowel disease, follow-up reliability
 - *AI today:* Validated tools
 - *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery; AACE: perioperative care of bariatric surgery patients
+- *Documents:* [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation…](https://doi.org/10.1016/j.soard.2022.08.013) (2022); [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020); [American Society for Metabolic and Bariatric Surgery position statement on one-anastomosis…](https://doi.org/10.1016/j.soard.2023.11.003) (2024)
 - <sub>`nutrit-010`, reviewed by an AI specialist</sub>
-
-**🟡 Offer an endoscopic weight-loss procedure instead of surgery?**
-
-- *When:* Choose treatment
-- *Options:* Endoscopic sleeve / Temporary stomach balloon / Surgery
-- *It depends on:* body mass index, surgical risk, prior stomach surgery, hiatal hernia size, drug response, patient wishes
-- *AI today:* Early research
-- *Guidance to check:* ASGE: endoscopic bariatric and metabolic therapies; AGA: stomach balloons for obesity
-- <sub>`nutrit-011`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Early problems after weight-loss surgery</b> (3)</summary>
+<summary><b>Diabetes and triglyceride diet</b> (2)</summary>
+
+**🟡 Offer a diet program aimed at remission of type 2 diabetes?**
+
+- *When:* Choose treatment
+- *Options:* Low-calorie meal replacement program / Whole-food plant-rich program with close support / Usual diabetes care with weight-loss drug or surgery
+- *It depends on:* years since diagnosis, insulin use, body mass index, eating disorder history, gallstones or kidney disease, dietitian support
+- *AI today:* Early research
+- *Guidance to check:* American College of Lifestyle Medicine: diet for type 2 diabetes remission; ADA: standards of care in diabetes
+- *Documents:* [Dietary Interventions to Treat Type 2 Diabetes in Adults with a Goal of Remission: An Expert…](https://doi.org/10.1177/15598276221087624) (2022)
+- <sub>`nutrit-105`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug change before a person with diabetes starts a very low carbohydrate diet?**
+
+- *When:* Dose and deliver
+- *Options:* Cut insulin or sulfonylurea doses / Stop the SGLT2 drug and cut insulin as needed / Choose a moderate carbohydrate plan instead
+- *It depends on:* insulin or sulfonylurea use, SGLT2 drug use, past ketoacidosis, diabetes type, kidney function, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in diabetes; FDA: SGLT2 inhibitor label
+- <sub>`nutrit-106`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Early problems after weight-loss surgery</b> (10)</summary>
+
+**🔺 Treat poor drinking after weight-loss surgery at an infusion visit or readmit?**
+
+- *When:* Triage
+- *Options:* Clinic fluids with thiamine and next-day call / Emergency department with CT / Direct readmission to the surgical team
+- *It depends on:* days since surgery, pulse, temperature, belly pain, urine output, vomiting
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: gastric bypass care pathway after surgery
+- *Documents:* [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines…](https://doi.org/10.1016/j.soard.2025.01.005) (2025)
+- <sub>`nutrit-109`, reviewed by an AI specialist</sub>
 
 **🔺 Reoperate without imaging for fast heart rate and pain days after weight-loss surgery?**
 
 - *When:* Diagnose
-- *Options:* Return to the operating room now / CT chest and abdomen first
+- *Options:* Return to the operating room now / CT chest and abdomen first / Diagnostic laparoscopy when imaging is normal but signs persist
 - *It depends on:* heart rate, fever, breathing rate, pain, blood pressure, days since surgery
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: leak after bariatric surgery
 - <sub>`nutrit-012`, reviewed by an AI specialist</sub>
+
+**🔺 Dilate a narrowed stomach join when vomiting starts weeks after gastric bypass?**
+
+- *When:* Choose treatment
+- *Options:* Endoscopy with dilation, after thiamine and fluids / Treat the ulcer first and rescope / Surgical revision after repeated dilations fail
+- *It depends on:* weeks since surgery, solids or liquids refused, ulcer seen, smoking, fluid balance, eye or balance signs
+- *AI today:* Early research
+- *Guidance to check:* AACE: perioperative care of bariatric surgery patients; ASGE: endoscopy in bariatric surgery patients
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
+- <sub>`nutrit-110`, reviewed by an AI specialist</sub>
+
+**🔺 Drain the bypassed stomach or reoperate for blockage days after gastric bypass?**
+
+- *When:* Choose treatment
+- *Options:* Reoperate now and vent the stomach / Needle or tube drainage by imaging, then operate / Nose tube and close watch for partial blockage
+- *It depends on:* swollen upper belly, hiccups, fast pulse, CT stomach size, site of blockage, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-111`, reviewed by an AI specialist</sub>
+
+**🔺 Reoperate, scope or transfuse and watch for bleeding on the first night after surgery?**
+
+- *When:* Choose treatment
+- *Options:* Return to the operating room / Endoscopy with the surgeon present / Transfuse, hold the anticoagulant and monitor in ICU
+- *It depends on:* pulse and blood pressure trend, hemoglobin fall, vomited or passed blood, drain output, anticoagulant, operation type
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: gastric bypass care pathway after surgery
+- *Documents:* [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines…](https://doi.org/10.1016/j.soard.2025.01.005) (2025)
+- <sub>`nutrit-112`, reviewed by an AI specialist</sub>
 
 **🔺 Which thiamine route and setting when vomiting follows weight-loss surgery?**
 
@@ -203,7 +589,27 @@
 - *It depends on:* days of vomiting, eye movements, walking balance, confusion, missed vitamins, recent glucose infusion
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017); [ASMBS literature review &amp; clinical guidelines on prevention, diagnosis, and treatment of…](https://doi.org/10.1016/j.soard.2025.03.009) (2025)
 - <sub>`nutrit-013`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a portal vein clot found weeks after sleeve surgery?**
+
+- *When:* Choose treatment
+- *Options:* Heparin in hospital, then an anticoagulant / Add catheter clot removal / Surgery for dying bowel plus heparin
+- *It depends on:* bowel wall damage on CT, lactate, clot extent, bleeding risk, clotting disorder, ability to swallow
+- *AI today:* Early research
+- *Guidance to check:* AASLD: vascular liver disorders; ASMBS: clot prevention after bariatric surgery
+- *Documents:* [The American Society for Metabolic and Bariatric Surgery (ASMBS) updated position statement on…](https://doi.org/10.1016/j.soard.2021.10.023) (2022)
+- <sub>`nutrit-113`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a staple line leak after sleeve surgery?**
+
+- *When:* Choose treatment
+- *Options:* Surgical washout and drain / Drain by imaging plus antibiotics / Endoscopic stent or internal drain / Combine drainage with feeding below the leak
+- *It depends on:* days since surgery, blood pressure and infection signs, contained collection or free leak, narrowing below the leak, nutrition
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: leak after bariatric surgery
+- <sub>`nutrit-114`, reviewed by an AI specialist</sub>
 
 **🟡 Continue clot prevention at home after weight-loss surgery?**
 
@@ -212,12 +618,33 @@
 - *It depends on:* prior clot, body mass index, operation length, immobility, bleeding, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* ASMBS: clot prevention after bariatric surgery
+- *Documents:* [The American Society for Metabolic and Bariatric Surgery (ASMBS) updated position statement on…](https://doi.org/10.1016/j.soard.2021.10.023) (2022)
 - <sub>`nutrit-014`, reviewed by an AI specialist</sub>
+
+**🟡 Which diabetes drugs to send home after weight-loss surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Metformin alone with home glucose checks / Lower-dose basal insulin / No diabetes drug with a glucose plan / Continue full basal plan in type 1 diabetes
+- *It depends on:* insulin dose before surgery, glucose in hospital, C-peptide or type 1 diabetes, kidney function, food intake, SGLT2 drug
+- *AI today:* Early research
+- *Guidance to check:* AACE: perioperative care of bariatric surgery patients; ASMBS: gastric bypass care pathway after surgery
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020); [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines…](https://doi.org/10.1016/j.soard.2025.01.005) (2025)
+- <sub>`nutrit-115`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Eating disorder medical care</b> (5)</summary>
+<summary><b>Eating disorder medical care</b> (16)</summary>
+
+**🟦 Screen a teenager or adult who has no warning signs for an eating disorder?**
+
+- *When:* Prevent and screen
+- *Options:* Use a short questionnaire / Ask only when weight, growth or mood raises concern / Track weight and growth without screening questions
+- *It depends on:* age and sex, weight or growth change, recent dieting, sport or job that prizes leanness, depression or anxiety, access to treatment
+- *AI today:* Validated tools
+- *Guidance to check:* USPSTF: eating disorder screening in adolescents and adults
+- *Documents:* [Screening for Eating Disorders in Adolescents and Adults: US Preventive Services Task Force…](https://doi.org/10.1001/jama.2022.1806) (2022)
+- <sub>`nutrit-116`, reviewed by an AI specialist</sub>
 
 **🔺 Admit an underweight patient with restrictive eating for heart monitoring?**
 
@@ -226,7 +653,17 @@
 - *It depends on:* heart rate, blood pressure change on standing, electrolytes, ECG, percent of median weight, food refusal
 - *AI today:* Early research
 - *Guidance to check:* SAHM: restrictive eating disorders; APA: eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
 - <sub>`nutrit-015`, reviewed by an AI specialist</sub>
+
+**🔺 Empty the stomach at once for sudden belly swelling and pain after a binge?**
+
+- *When:* Triage
+- *Options:* Stomach tube and urgent CT / Call surgery now for suspected tear or dead stomach wall / Stomach tube with close observation
+- *It depends on:* belly rigidity, blood pressure and lactate, time since the binge, able to vomit, CT or x-ray signs, recent refeeding
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-117`, reviewed by an AI specialist</sub>
 
 **🟡 Order heart and blood tests when an eating disorder is suspected at normal weight?**
 
@@ -235,16 +672,36 @@
 - *It depends on:* recent weight loss, fainting, vomiting or laxative use, pulse, lost periods, screening answers
 - *AI today:* Early research
 - *Guidance to check:* APA: eating disorders; AAP: eating disorders in children and adolescents
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
 - <sub>`nutrit-016`, reviewed by an AI specialist</sub>
 
-**🔺 Tube feed a patient with anorexia who refuses to eat?**
+**🟡 Treat a boy or man's weight loss as an eating disorder, or look for another disease first?**
+
+- *When:* Diagnose
+- *Options:* Start eating disorder care and medical checks / Add tests for bowel, thyroid, diabetes and cancer causes / Do both when the story is unclear
+- *It depends on:* muscle-building or leanness goals, exercise amount, supplement or steroid use, bowel symptoms or fever, vomiting after meals, glucose and thyroid results
+- *AI today:* Early research
+- *Guidance to check:* SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-118`, reviewed by an AI specialist</sub>
+
+**🔺 Give a fluid bolus for low blood pressure and slow pulse in severe anorexia?**
 
 - *When:* Choose treatment
-- *Options:* Supported meals and supplements / Nose tube with agreement or parent permission / Seek legal authority to treat
-- *It depends on:* medical danger, decision capacity, age, parent permission, legal status, past response
-- *AI today:* Human judgment
-- *Guidance to check:* APA: eating disorders; SAHM: restrictive eating disorders
-- <sub>`nutrit-017`, reviewed by an AI specialist</sub>
+- *Options:* Food and drink with heart monitoring / Small slow IV fluid with repeat checks / Treat as sepsis or bleeding with senior help
+- *It depends on:* usual blood pressure, lactate and skin perfusion, vomiting or bleeding, fever or infection signs, phosphate, swelling or heart failure
+- *AI today:* Early research
+- *Guidance to check:* Academy for Eating Disorders: medical care standards
+- <sub>`nutrit-119`, reviewed by an AI specialist</sub>
+
+**🔺 Give sugar by mouth or by vein for a low glucose in severe anorexia?**
+
+- *When:* Choose treatment
+- *Options:* Food or drink with repeat glucose checks / IV glucose with thiamine and electrolyte checks / Continuous tube feeding overnight after correction
+- *It depends on:* glucose level, alertness, percent of median weight, thiamine given, phosphate, able to eat safely
+- *AI today:* Early research
+- *Guidance to check:* Academy for Eating Disorders: medical care standards
+- <sub>`nutrit-120`, reviewed by an AI specialist</sub>
 
 **🔺 Replace low potassium by vein or by mouth in a patient who purges?**
 
@@ -253,30 +710,110 @@
 - *It depends on:* potassium level, ECG, magnesium, dehydration, kidney function, ongoing vomiting
 - *AI today:* Early research
 - *Guidance to check:* APA: eating disorders; Academy for Eating Disorders: medical care standards
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
 - <sub>`nutrit-018`, reviewed by an AI specialist</sub>
+
+**🔺 Stop a psychiatric drug when the ECG shows a long QT in a patient with an eating disorder?**
+
+- *When:* Choose treatment
+- *Options:* Correct electrolytes and repeat the ECG / Stop or switch the drug and correct electrolytes / Admit for heart monitoring while doing both
+- *It depends on:* corrected QT, potassium and magnesium, vomiting or laxative use, fainting, other drugs that prolong QT, danger if the drug stops
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders; Academy for Eating Disorders: medical care standards
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-121`, reviewed by an AI specialist</sub>
+
+**🔺 Tube feed a patient with anorexia who refuses to eat?**
+
+- *When:* Choose treatment
+- *Options:* Supported meals and supplements / Nose tube with agreement or parent permission / Seek legal authority to treat
+- *It depends on:* medical danger, decision capacity, age, parent permission, legal status, past response
+- *AI today:* Human judgment
+- *Guidance to check:* APA: eating disorders; SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-017`, reviewed by an AI specialist</sub>
+
+**🟡 Which feeding route when fast weight loss has squeezed the duodenum shut?**
+
+- *When:* Choose treatment
+- *Options:* Small liquid meals with side-lying after eating / Tube placed past the squeeze / IV nutrition / Surgery when feeding fails
+- *It depends on:* vomiting after meals, CT angle and stomach size, potassium, percent weight lost, tolerance of liquids, refeeding risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-122`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for swelling after a patient stops vomiting, laxatives or diuretics?**
+
+- *When:* Choose treatment
+- *Options:* Explain, limit salt and wait / Short course of spironolactone / Stop or slow IV saline and correct potassium
+- *It depends on:* blood pressure, bicarbonate and potassium, speed of weight gain, recent IV saline, kidney and heart function, fear of relapse from swelling
+- *AI today:* Early research
+- *Guidance to check:* Academy for Eating Disorders: medical care standards
+- <sub>`nutrit-123`, reviewed by an AI specialist</sub>
+
+**🟡 Keep raising calories when liver tests rise during refeeding for anorexia?**
+
+- *When:* Monitor
+- *Options:* Keep raising calories and repeat tests / Hold calories at this level and get an ultrasound / Test for drug, viral and other liver causes
+- *It depends on:* enzyme level at admission and trend, INR and glucose, weight trend, calorie rate, acetaminophen or alcohol use, liver ultrasound
+- *AI today:* Early research
+- *Guidance to check:* Academy for Eating Disorders: medical care standards
+- <sub>`nutrit-124`, reviewed by an AI specialist</sub>
+
+**🔺 Clear an athlete with an eating disorder to return to training?**
+
+- *When:* Hand over and follow up
+- *Options:* No training until medically stable / Limited training under a written plan / Full training with regular checks
+- *It depends on:* heart rate and ECG, weight trend, stress fracture or low bone density, periods or testosterone, meal plan followed, compulsive exercise
+- *AI today:* Validated tools
+- *Guidance to check:* IOC: relative energy deficiency in sport; SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency…](https://doi.org/10.1136/bjsports-2023-106994) (2023)
+- <sub>`nutrit-125`, reviewed by an AI specialist</sub>
+
+**🔺 Discharge at medical stability, or keep in hospital until target weight, in a teenager with anorexia?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge to family-based treatment once stable / Step down to a day or residential program / Stay for more weight gain
+- *It depends on:* vital signs overnight, electrolytes, percent of median weight, meals finished without a tube, family able to lead meals, wait for outpatient therapy
+- *AI today:* Early research
+- *Guidance to check:* SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-126`, reviewed by an AI specialist</sub>
 
 **🔺 Which level of care should follow medical stabilization for an eating disorder?**
 
 - *When:* Hand over and follow up
-- *Options:* Outpatient family-based treatment / Day program / Residential or psychiatric unit
+- *Options:* Outpatient family-based or individual therapy / Day or intensive outpatient program / Residential or psychiatric unit
 - *It depends on:* vital signs, weight progress, meal supervision need, suicide risk, family ability, past relapse
 - *AI today:* Early research
 - *Guidance to check:* APA: eating disorders; SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
 - <sub>`nutrit-019`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Eating disorder treatment</b> (2)</summary>
+<summary><b>Eating disorder treatment</b> (6)</summary>
 
-**🟡 Treat binge eating with therapy, medicine or both?**
+**🔺 Aim to regain weight in atypical anorexia when current weight is normal or high?**
 
-- *When:* Choose treatment
-- *Options:* Focused talking therapy / Lisdexamfetamine / Antidepressant / Therapy plus medicine
-- *It depends on:* binge frequency, purging, heart disease, stimulant misuse risk, depression, therapy access
+- *When:* Judge risk and stage
+- *Options:* Regain toward earlier weight / Hold weight and restore regular eating first / Reassess target every few months
+- *It depends on:* percent and speed of weight lost, pulse and blood pressure, lost periods, earlier growth curve, thoughts about food, obesity-related illness
 - *AI today:* Early research
-- *Guidance to check:* APA: eating disorders; FDA: lisdexamfetamine label
-- <sub>`nutrit-020`, reviewed by an AI specialist</sub>
+- *Guidance to check:* SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-127`, reviewed by an AI specialist</sub>
+
+**🟡 Set a teenager's target weight from past growth, or from the median for age?**
+
+- *When:* Judge risk and stage
+- *Options:* Set it from past growth curve / Start with the median and adjust / Use return of periods or puberty progress as the guide
+- *It depends on:* earlier growth curve, age at puberty, pubertal stage, weight when periods stopped, parents' heights, still growing
+- *AI today:* Early research
+- *Guidance to check:* SAHM: restrictive eating disorders
+- *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
+- <sub>`nutrit-128`, reviewed by an AI specialist</sub>
 
 **🔺 Shift goals toward comfort and function in severe long-lasting anorexia?**
 
@@ -285,12 +822,85 @@
 - *It depends on:* illness duration, treatments tried, decision capacity, depression, medical risk, family views
 - *AI today:* Human judgment
 - *Guidance to check:* APA: eating disorders
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
 - <sub>`nutrit-021`, reviewed by an AI specialist</sub>
+
+**🟡 Treat binge eating with therapy, medicine or both?**
+
+- *When:* Choose treatment
+- *Options:* Focused talking therapy / Lisdexamfetamine / Antidepressant / Therapy plus medicine
+- *It depends on:* binge frequency, purging, heart disease, stimulant misuse risk, depression, therapy access
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders; FDA: lisdexamfetamine label
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-020`, reviewed by an AI specialist</sub>
+
+**🔺 Which care plan for a pregnant patient with an active eating disorder?**
+
+- *When:* Choose treatment
+- *Options:* Joint obstetric and eating disorder clinic / Day program with obstetric checks / Hospital admission for unstable signs
+- *It depends on:* weight gain and week of pregnancy, vomiting or laxative use, potassium and ECG, baby's growth, mood and suicide risk, current drugs
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-129`, reviewed by an AI specialist</sub>
+
+**🔺 Step up care when early weight gain is slow in family-based treatment?**
+
+- *When:* Monitor
+- *Options:* Add intensive parent coaching / Move to a day program / Admit for medical or mental health danger / Change to individual therapy
+- *It depends on:* weight gain over first weeks, pulse and electrolytes, parent agreement at meals, hidden exercise or vomiting, suicidal thoughts, siblings and home strain
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders; AAP: eating disorders in children and adolescents
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-130`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Feeding tube placement</b> (3)</summary>
+<summary><b>Feeding in gut disease</b> (4)</summary>
+
+**🟡 Feed by gut or by vein when a bowel-to-skin fistula leaks heavily?**
+
+- *When:* Choose treatment
+- *Options:* Feed by gut and watch output / Intravenous nutrition with little by mouth / Feed into the bowel below the fistula / Gut plus intravenous feeding
+- *It depends on:* daily output, fistula site and bowel below it, sepsis control, fluid and electrolytes, malnutrition, skin care
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: enterocutaneous fistula nutrition
+- <sub>`nutrit-131`, reviewed by an AI specialist</sub>
+
+**🟡 Feed by mouth, small bowel tube or vein in long-lasting gut paralysis?**
+
+- *When:* Choose treatment
+- *Options:* Small low fiber meals and liquids / Trial of small bowel tube, with stomach venting / Home intravenous nutrition / Stop opioids and treat overgrowth first
+- *It depends on:* weight loss, vomiting, response to small meals and gut drugs, opioid use, bacterial overgrowth, line infection history
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: appropriate use of parenteral nutrition
+- <sub>`nutrit-132`, reviewed by an AI specialist</sub>
+
+**🔺 Use liquid nutrition before bowel surgery in a malnourished adult with Crohn's disease?**
+
+- *When:* Choose treatment
+- *Options:* Liquid nutrition for weeks, then operate / Intravenous nutrition when gut is blocked / Operate now and feed after
+- *It depends on:* weight loss, abscess or fistula, narrowing, steroid dose, urgency of surgery, tolerance of formula
+- *AI today:* Early research
+- *Guidance to check:* AGA: diet and nutrition in inflammatory bowel disease
+- *Documents:* [AGA Clinical Practice Update on Diet and Nutritional Therapies in Patients With Inflammatory…](https://doi.org/10.1053/j.gastro.2023.11.303) (2024)
+- <sub>`nutrit-133`, reviewed by an AI specialist</sub>
+
+**🟡 Which step next when a chyle leak continues on a very low fat diet?**
+
+- *When:* Choose treatment
+- *Options:* Continue the diet with medium-chain fat / Rest the gut with intravenous nutrition / Add octreotide / Close the leak by catheter or surgery
+- *It depends on:* daily drain volume, days of leak, weight and albumin loss, infection risk, leak site, cause such as surgery or lymphoma
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: appropriate use of parenteral nutrition
+- <sub>`nutrit-134`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Feeding tube placement</b> (8)</summary>
 
 **🟡 Reposition a new nose or mouth feeding tube based on its tip position on x-ray?**
 
@@ -299,6 +909,7 @@
 - *It depends on:* tip site, side port site, airway path, diaphragm crossing, image quality, patient symptoms
 - *AI today:* Authorized product, such as Critical Care Suite with Enteric Tube Positioning AI Algorithm
 - *Guidance to check:* ASPEN: enteral nutrition safe practices
+- *Documents:* [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017)
 - <sub>`nutrit-022`, reviewed by an AI specialist</sub>
 
 **🟡 Feed into the small bowel instead of the stomach?**
@@ -310,19 +921,98 @@
 - *Guidance to check:* ASPEN: nutrition support in critically ill adults; ACG: nutrition therapy in hospitalized adults
 - <sub>`nutrit-023`, reviewed by an AI specialist</sub>
 
+**🟡 Place a gastrostomy by endoscope, by imaging or by surgery after past stomach or bowel surgery?**
+
+- *When:* Choose treatment
+- *Options:* Endoscopic with a safe window confirmed / Imaging-guided / Laparoscopic or open / Direct small bowel tube
+- *It depends on:* type of past surgery, colon or liver over the stomach on CT, sedation and airway risk, throat or esophagus blockage, other operation planned, local skill
+- *AI today:* Early research
+- *Guidance to check:* ASGE: gastrostomy feeding tubes; AGA: endoscopic enteral access
+- *Documents:* [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes:…](https://doi.org/10.1016/j.gie.2024.08.044) (2025); [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-135`, reviewed by an AI specialist</sub>
+
+**🔺 Place a gastrostomy in a patient with ascites?**
+
+- *When:* Choose treatment
+- *Options:* Keep a nose tube and treat the ascites / Drain the fluid, then place with stomach fixed to the wall / Avoid a tube and agree comfort goals
+- *It depends on:* cause and amount of ascites, cirrhosis severity, infection of the fluid, expected survival, how well a nose tube is tolerated, blood clotting
+- *AI today:* Early research
+- *Guidance to check:* AGA: endoscopic enteral access; ASGE: enteral access
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-136`, reviewed by an AI specialist</sub>
+
+**🟡 Secure a nose feeding tube with a bridle when the patient keeps pulling it out?**
+
+- *When:* Choose treatment
+- *Options:* Tape again with a sitter or mitts / Nasal bridle / Gastrostomy / Pause tube feeding and review goals
+- *It depends on:* number of times pulled out, delirium, facial or nose injury, expected weeks of feeding, consent or surrogate view, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* AGA: endoscopic enteral access
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-137`, reviewed by an AI specialist</sub>
+
+**🟡 Stop a blood thinner or antiplatelet drug before a gastrostomy?**
+
+- *When:* Choose treatment
+- *Options:* Continue the antiplatelet drug / Hold the anticoagulant briefly / Delay the tube until the drug can be stopped safely / Keep a nose tube
+- *It depends on:* drug name, reason and clot risk, recent stent or stroke, kidney function, clotting tests, urgency of the tube
+- *AI today:* Early research
+- *Guidance to check:* ASGE: gastrostomy feeding tubes; ASGE: antithrombotic drugs in endoscopy
+- *Documents:* [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes:…](https://doi.org/10.1016/j.gie.2024.08.044) (2025)
+- <sub>`nutrit-138`, reviewed by an AI specialist</sub>
+
 **🟡 Which feeding tube suits an adult who needs weeks to months of support?**
 
 - *When:* Choose treatment
-- *Options:* Keep a nose tube / Endoscopic gastrostomy / Imaging-guided gastrostomy / Small bowel feeding tube
-- *It depends on:* expected duration, aspiration risk, prior stomach surgery, ascites, bleeding risk, patient goals
+- *Options:* Keep a nose tube / Endoscopic gastrostomy / Imaging-guided or surgical gastrostomy / Small bowel feeding tube
+- *It depends on:* expected duration, aspiration risk, prior stomach surgery, ascites, blood thinner use, sedation risk and patient goals
 - *AI today:* Early research
-- *Guidance to check:* AGA: endoscopic enteral access; ACG: nutrition therapy in hospitalized adults
+- *Guidance to check:* ASGE: gastrostomy feeding tubes; AGA: endoscopic enteral access
+- *Documents:* [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes:…](https://doi.org/10.1016/j.gie.2024.08.044) (2025); [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
 - <sub>`nutrit-024`, reviewed by an AI specialist</sub>
+
+**🟡 Start feeding within hours of a new endoscopic gastrostomy, or wait until next day?**
+
+- *When:* Dose and deliver
+- *Options:* Start feeds within hours / Give drugs only, feed later today / Wait until next day and re-examine
+- *It depends on:* belly exam and pain, ease of placement, bleeding, slow stomach emptying or vomiting, vasopressor use, urgent drugs due
+- *AI today:* Early research
+- *Guidance to check:* ASGE: gastrostomy feeding tubes; AGA: endoscopic enteral access
+- *Documents:* [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes:…](https://doi.org/10.1016/j.gie.2024.08.044) (2025); [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-139`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Feeding tube problems</b> (3)</summary>
+<summary><b>Feeding tube problems</b> (11)</summary>
+
+**🔺 Accept stomach fluid as proof of position after a child's gastrostomy is replaced, or image it?**
+
+- *When:* Diagnose
+- *Options:* Use after stomach fluid is confirmed / Contrast X-ray / Ultrasound by a trained clinician / Hold feeds and call the placing team
+- *It depends on:* age of the tract, hard or bloody replacement, fluid seen or not, pain or fever, tube came out by force, local ultrasound skill
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: balloon gastrostomy tube replacement in children
+- *Documents:* [Guidelines for replacement of a balloon gastrostomy tube in infants and pediatric patients:…](https://doi.org/10.1002/jpen.70080) (2026); [Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for…](https://doi.org/10.1002/ncp.70215) (2026)
+- <sub>`nutrit-140`, reviewed by an AI specialist</sub>
+
+**🟡 Look for a drug, an infection or the formula when diarrhea starts on tube feeding?**
+
+- *When:* Diagnose
+- *Options:* Remove sorbitol drugs and laxatives first / Test for C. difficile / Add fiber or change formula / Look for fat malabsorption or bowel disease
+- *It depends on:* recent antibiotics, liquid drugs with sorbitol, laxatives, fever and white cells, stool number and volume, formula and rate
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults; IDSA: Clostridioides difficile infection
+- <sub>`nutrit-141`, reviewed by an AI specialist</sub>
+
+**🔺 Scan, operate or only stop feeds when a tense belly follows small bowel feeding in shock?**
+
+- *When:* Diagnose
+- *Options:* Stop feeds and call surgery now / Stop feeds and get urgent CT / Stop feeds, decompress and recheck within hours
+- *It depends on:* vasopressor dose, lactate trend, belly exam, feed type and rate, gas in bowel wall on X-ray, goals of care
+- *AI today:* Early research
+- *Guidance to check:* SCCM: nutrition support in critically ill adults; ASPEN: nutrition support in critically ill adults
+- <sub>`nutrit-142`, reviewed by an AI specialist</sub>
 
 **🔺 Stop feeds and scan for pain, fever or leaking after a new gastrostomy?**
 
@@ -331,6 +1021,7 @@
 - *It depends on:* days since placement, belly exam, fever, tube movement, outer disc tightness, skin redness
 - *AI today:* Early research
 - *Guidance to check:* AGA: endoscopic enteral access; ASGE: enteral access
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
 - <sub>`nutrit-025`, reviewed by an AI specialist</sub>
 
 **🔺 Replace a gastrostomy that fell out at the bedside, or call for help?**
@@ -340,7 +1031,28 @@
 - *It depends on:* age of the tract, time since it fell out, tube type, past difficult change, pain, bleeding
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: balloon gastrostomy tube replacement in children; AGA: endoscopic enteral access
+- *Documents:* [Guidelines for replacement of a balloon gastrostomy tube in infants and pediatric patients:…](https://doi.org/10.1002/jpen.70080) (2026); [Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for…](https://doi.org/10.1002/ncp.70215) (2026)
 - <sub>`nutrit-026`, reviewed by an AI specialist</sub>
+
+**🟡 Switch from commercial formula to blended food through the feeding tube?**
+
+- *When:* Choose treatment
+- *Options:* Stay on commercial formula / Home-blended food / Ready-made whole food formula / Mix of formula and blended food
+- *It depends on:* tube size and tip site, tract maturity, immune status, formula intolerance, food safety at home, dietitian support
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: blenderized tube feedings
+- *Documents:* [Blenderized tube feedings: Practice recommendations from the American Society for Parenteral…](https://doi.org/10.1002/ncp.11055) (2023)
+- <sub>`nutrit-143`, reviewed by an AI specialist</sub>
+
+**🔺 Which removal method when the inner disc of a gastrostomy is buried in the stomach wall?**
+
+- *When:* Choose treatment
+- *Options:* Pull out by outside traction / Free it by endoscope / Surgical removal / Leave in place when frail and symptom free
+- *It depends on:* depth on scope or scan, abscess or peritonitis, whether feed still flows, tube type, bleeding risk, continued need for a tube
+- *AI today:* Early research
+- *Guidance to check:* ASGE: enteral access; AGA: endoscopic enteral access
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-144`, reviewed by an AI specialist</sub>
 
 **🔺 Change tube feeding when the patient vomits or has a swollen belly?**
 
@@ -351,10 +1063,40 @@
 - *Guidance to check:* ASPEN: nutrition support in critically ill adults
 - <sub>`nutrit-027`, reviewed by an AI specialist</sub>
 
+**🔺 Move feeding past the stomach after repeated aspiration pneumonia on a gastrostomy?**
+
+- *When:* Monitor
+- *Options:* Head up plus slower continuous feeds / Extend the tube into the small bowel / Direct small bowel tube / Treat saliva and review goals
+- *It depends on:* reflux of feed seen, saliva aspiration, head position, rate and bolus size, slow stomach emptying, life goals
+- *AI today:* Early research
+- *Guidance to check:* AGA: endoscopic enteral access; ASPEN: enteral nutrition safe practices
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-145`, reviewed by an AI specialist</sub>
+
+**🟡 Unblock a clogged feeding tube at the bedside, or replace it?**
+
+- *When:* Monitor
+- *Options:* Warm water flush / Enzyme or mechanical declogger / Replace the tube / Give urgent drugs by another route first
+- *It depends on:* tube type and tip site, time blocked, what was given last, tract age, urgent drugs due, difficulty of last placement
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: enteral nutrition safe practices
+- *Documents:* [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017)
+- <sub>`nutrit-146`, reviewed by an AI specialist</sub>
+
+**🟡 Which step first when feed leaks around a gastrostomy and the skin is red?**
+
+- *When:* Monitor
+- *Options:* Adjust disc and balloon with skin barrier / Add antibiotics for spreading infection / Treat stomach pressure or acid / Remove briefly or move the tube site
+- *It depends on:* age of the tract, disc tightness, balloon volume, pus or spreading redness, stomach pressure from constipation or slow emptying, tube size
+- *AI today:* Early research
+- *Guidance to check:* ASGE: enteral access; AGA: endoscopic enteral access
+- *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
+- <sub>`nutrit-147`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>ICU nutrition</b> (3)</summary>
+<summary><b>ICU nutrition</b> (9)</summary>
 
 **🟡 Add intravenous nutrition in the first ICU week when tube feeds fall short?**
 
@@ -363,16 +1105,54 @@
 - *It depends on:* days in ICU, percent of target met, prior malnutrition, bowel function, infection risk, expected time to gut feeding
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: nutrition support in critically ill adults; SCCM: nutrition support in critically ill adults
+- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
 - <sub>`nutrit-028`, reviewed by an AI specialist</sub>
 
-**🟡 Give full or reduced calories during the first week in the ICU?**
+**🔺 Start intravenous nutrition in a critically ill child in the first week when tube feeding fails?**
+
+- *When:* Choose treatment
+- *Options:* Wait through the first week with vitamins and glucose / Start early because of malnutrition or young age / Try small bowel feeding first
+- *It depends on:* age and newborn status, malnutrition at entry, days without feeding, bowel function, glucose level, line infection risk
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill children; SCCM: nutrition support in critically ill children
+- <sub>`nutrit-148`, reviewed by an AI specialist</sub>
+
+**🟡 Aim for higher or standard protein in ICU when the kidneys work normally?**
 
 - *When:* Dose and deliver
-- *Options:* Reduced calories first / Build to full target early / Measure energy use and match it
-- *It depends on:* illness phase, prior malnutrition, body mass index, vasopressor dose, sedation calories, measured energy use
+- *Options:* Standard protein / Higher protein from the start / Build up over the first week, then higher
+- *It depends on:* illness phase, muscle mass, burns or trauma or open wounds, liver failure, urea trend, planned rehabilitation
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults
+- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
+- <sub>`nutrit-149`, reviewed by an AI specialist</sub>
+
+**🔺 How to meet calorie needs when a baby is on tight fluids after heart surgery?**
+
+- *When:* Dose and deliver
+- *Options:* Concentrate the milk or formula / Continuous tube feeds / Add intravenous nutrition / Loosen the fluid limit with diuretics
+- *It depends on:* fluid allowance, blood pressure support and lactate, bowel blood flow risk, chest drain type, vocal cord injury, weight trend
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill children; SCCM: nutrition support in critically ill children
+- <sub>`nutrit-150`, reviewed by an AI specialist</sub>
+
+**🟡 Measure energy use with a breathing-gas test in ICU, or estimate it from weight?**
+
+- *When:* Dose and deliver
+- *Options:* Weight-based estimate / Gas test at the bedside / Estimate now, test if stay is long or weight misleading
+- *It depends on:* days in ICU, oxygen level and air leaks, body mass index extremes, amputation or fluid overload, dialysis or heart-lung support, long stay
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: nutrition support in critically ill adults; SCCM: nutrition support in critically ill adults
-- <sub>`nutrit-029`, reviewed by an AI specialist</sub>
+- <sub>`nutrit-151`, reviewed by an AI specialist</sub>
+
+**🟡 Raise calories and protein once a long-stay ICU patient starts to recover?**
+
+- *When:* Dose and deliver
+- *Options:* Raise targets and keep the tube beside meals / Meals and supplements only / Hold targets until measured energy use
+- *It depends on:* vasopressors stopped, inflammation falling, food intake after extubation, weakness, days since target was met, planned rehabilitation
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults
+- <sub>`nutrit-152`, reviewed by an AI specialist</sub>
 
 **🔺 Start tube feeding on the first day in a critically ill child?**
 
@@ -383,19 +1163,98 @@
 - *Guidance to check:* ASPEN: nutrition support in critically ill children; SCCM: nutrition support in critically ill children
 - <sub>`nutrit-030`, reviewed by an AI specialist</sub>
 
+**🟡 Use fewer calories with extra protein for a critically ill patient with obesity?**
+
+- *When:* Dose and deliver
+- *Options:* Fewer calories with high protein / Usual calories by adjusted weight / Match a bedside gas test
+- *It depends on:* body mass index, kidney and liver function, measured energy use, ICU day, wound or burn, muscle mass
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults; SCCM: nutrition support in critically ill adults
+- <sub>`nutrit-153`, reviewed by an AI specialist</sub>
+
+**🟡 Check stomach residual volumes routinely in a ventilated patient on tube feeds?**
+
+- *When:* Monitor
+- *Options:* No routine checks, watch for symptoms / Check only with high risk or symptoms / Scheduled checks with a high threshold
+- *It depends on:* vomiting, belly swelling, vasopressor dose, recent gut surgery, opioid and sedative use, unit protocol
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in critically ill adults; SCCM: nutrition support in critically ill adults
+- <sub>`nutrit-154`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Intestinal failure</b> (4)</summary>
+<summary><b>Infant feeding problems</b> (6)</summary>
 
-**🟡 Start teduglutide in a patient with short bowel who needs intravenous support?**
+**🟡 Use ready-to-feed formula instead of powder for a high-risk baby?**
+
+- *When:* Prevent and screen
+- *Options:* Ready-to-feed liquid formula / Powder made with hot water then cooled / Usual powder preparation for a low-risk baby
+- *It depends on:* age under two months, preterm birth, weak immunity, clean water access, cost, able to use hot water safely
+- *AI today:* Early research
+- *Guidance to check:* CDC: Cronobacter prevention in infants
+- <sub>`nutrit-155`, reviewed by an AI specialist</sub>
+
+**🔺 Which step for a baby who was fed a recalled powdered formula?**
+
+- *When:* Triage
+- *Options:* Change formula and teach the parents warning signs / Same-day exam / Admit and call the infant botulism treatment program
+- *It depends on:* brand and lot, days since last feed, constipation, weak cry or suck, droopy eyelids or floppiness, breathing effort
+- *AI today:* Early research
+- *Guidance to check:* FDA: infant formula botulism outbreaks; CDC: infant botulism
+- *Documents:* [Outbreak Investigation of Infant Botulism: Powdered Infant Formula (June 2026)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-powdered-infant-formula-june-2026) (2026); [Infant Botulism Outbreak Linked to Powdered Infant Formula, June 2026](https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-june-2026/index.html) (2026); [Outbreak Investigation of Infant Botulism: Infant Formula (November 2025)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025) (2025)
+- <sub>`nutrit-156`, reviewed by an AI specialist</sub>
+
+**🟡 Offer a drug to raise a low breast milk supply?**
 
 - *When:* Choose treatment
-- *Options:* Improve diet and antidiarrheal drugs first / Start teduglutide / Refer for bowel surgery
-- *It depends on:* cancer history, bowel polyps, bowel narrowing, time since surgery, weekly intravenous volume, heart failure
+- *Options:* Lactation help and more frequent emptying / Metoclopramide short course / Domperidone where legal after a heart check / Accept mixed feeding
+- *It depends on:* baby's weight gain, latch and pumping frequency, retained placenta or thyroid disease, mother's ECG and heart disease, depression history, drug interactions
 - *AI today:* Early research
-- *Guidance to check:* AGA: short bowel syndrome; FDA: teduglutide label
-- <sub>`nutrit-031`, reviewed by an AI specialist</sub>
+- *Guidance to check:* ABM: drugs to raise milk supply; FDA: domperidone warning
+- *Documents:* [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013)
+- <sub>`nutrit-157`, reviewed by an AI specialist</sub>
+
+**🟡 Thicken feeds for a baby who spits up often or coughs while feeding?**
+
+- *When:* Choose treatment
+- *Options:* Smaller paced feeds and upright holding / Rice or oat cereal or ready-thickened formula / Swallow study before any thickener
+- *It depends on:* preterm birth, weight gain, swallow study result, breast or formula fed, thickener type, constipation or bowel disease
+- *AI today:* Early research
+- *Guidance to check:* FDA: thickening products in infants; NASPGHAN: gastroesophageal reflux in infants and children
+- <sub>`nutrit-158`, reviewed by an AI specialist</sub>
+
+**🟡 Which formula for a formula-fed baby with proven cow's milk allergy?**
+
+- *When:* Choose treatment
+- *Options:* Broken-down milk protein formula / Amino acid formula / Soy formula after six months / Broken-down rice protein formula
+- *It depends on:* reaction type and severity, growth, age, soy reaction, failed formula already, cost and coverage
+- *AI today:* Early research
+- *Guidance to check:* CPS: cow's milk protein allergy
+- <sub>`nutrit-159`, reviewed by an AI specialist</sub>
+
+**🟡 Which substitute when a family cannot get the baby's usual formula?**
+
+- *When:* Choose treatment
+- *Options:* Another brand of the same type / Prescription special formula through supplier or clinic / Banked donor milk or more breastfeeding
+- *It depends on:* age, usual formula type, milk allergy or metabolic disease, preterm birth, growth, coverage or food program rules
+- *AI today:* Early research
+- *Guidance to check:* FDA: infant formula supply; AAP: infant formula shortage advice
+- <sub>`nutrit-160`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Intestinal failure</b> (13)</summary>
+
+**🔺 Treat confusion with acidosis in short bowel as D-lactic acidosis before the level returns?**
+
+- *When:* Diagnose
+- *Options:* Treat now with bicarbonate, no sugar by gut and gut antibiotics, plus thiamine / Send the level and look for sepsis or drugs first / Dialysis if severe
+- *It depends on:* colon still joined, high sugar meal, acid gap with normal lactate, slurred speech or unsteady walk, thiamine status, sepsis signs
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome
+- <sub>`nutrit-161`, reviewed by an AI specialist</sub>
 
 **🟡 Change the fat emulsion when a child on intravenous nutrition develops jaundice?**
 
@@ -404,16 +1263,26 @@
 - *It depends on:* direct bilirubin, age, weeks of treatment, feeds tolerated, fatty acid levels, line infections
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: parenteral nutrition-associated liver disease; FDA: fish oil emulsion label
+- *Documents:* [ASPEN lipid injectable emulsion safety recommendations part 2: Neonate and pediatric…](https://doi.org/10.1002/ncp.10778) (2021)
 - <sub>`nutrit-032`, reviewed by an AI specialist</sub>
 
-**🔺 Remove or save the line when a home intravenous nutrition patient has a bloodstream infection?**
+**🔺 How to keep vein access when the usual central veins are blocked in intestinal failure?**
 
 - *When:* Choose treatment
-- *Options:* Remove the line / Keep it with antibiotics plus antibiotic lock / Exchange the line
-- *It depends on:* blood pressure, organism, tunnel infection, clot, remaining vein sites, past infections
+- *Options:* Reopen the vein and place a line / Use an unusual route by a specialist / Anticoagulate and keep the working line / Refer for transplant
+- *It depends on:* scan of remaining veins, face or arm swelling, clot age, bowel autonomy hopes, liver disease, anticoagulant use
 - *AI today:* Early research
-- *Guidance to check:* IDSA: intravascular catheter infection; ASPEN: home parenteral nutrition
-- <sub>`nutrit-033`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AGA: intestinal failure
+- <sub>`nutrit-162`, reviewed by an AI specialist</sub>
+
+**🔺 Offer bowel lengthening to a child with short bowel and a widened segment?**
+
+- *When:* Choose treatment
+- *Options:* Continue feeding and drug treatment / Lengthening or tapering operation / Teduglutide first / Transplant assessment
+- *It depends on:* bowel width, progress in weaning, bacterial overgrowth, liver disease, remaining length, response to teduglutide
+- *AI today:* Early research
+- *Guidance to check:* NASPGHAN: pediatric intestinal failure; FDA: teduglutide label
+- <sub>`nutrit-163`, reviewed by an AI specialist</sub>
 
 **🔺 Refer for intestine transplant assessment?**
 
@@ -422,12 +1291,112 @@
 - *It depends on:* liver disease, lost vein sites, repeated line sepsis, dehydration admissions, remaining bowel, quality of life
 - *AI today:* Early research
 - *Guidance to check:* AGA: intestinal failure
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
 - <sub>`nutrit-034`, reviewed by an AI specialist</sub>
+
+**🔺 Rejoin the small bowel to the colon in a patient with an end stoma and short bowel?**
+
+- *When:* Choose treatment
+- *Options:* Rejoin once stable / Wait and improve nutrition first / Keep the stoma
+- *It depends on:* colon length and health, months since surgery, nutrition and sepsis, fistula or scar tissue, stool control, line problems
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-164`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or save the line when a home intravenous nutrition patient has a bloodstream infection?**
+
+- *When:* Choose treatment
+- *Options:* Remove the line / Keep it with antibiotics plus antibiotic lock / Exchange the line
+- *It depends on:* blood pressure, organism, tunnel infection, clot, remaining vein sites, past infections
+- *AI today:* Early research
+- *Guidance to check:* IDSA: intravascular catheter infection; ASPEN: home parenteral nutrition
+- *Documents:* [Clinical practice guidelines for the diagnosis and management of intravascular…](https://doi.org/10.1086/599376) (2009)
+- <sub>`nutrit-033`, reviewed by an AI specialist</sub>
+
+**🟡 Start teduglutide in a patient with short bowel who needs intravenous support?**
+
+- *When:* Choose treatment
+- *Options:* Improve diet and antidiarrheal drugs first / Start teduglutide / Refer for bowel surgery
+- *It depends on:* cancer history, bowel polyps, bowel narrowing, time since surgery, weekly intravenous volume, heart failure
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome; FDA: teduglutide label
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-031`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug to add when stool or stoma output stays high in short bowel?**
+
+- *When:* Choose treatment
+- *Options:* Raise or retime loperamide / Add codeine or diphenoxylate / Acid blocker in the first months / Octreotide for severe losses
+- *It depends on:* output volume, remaining bowel and colon, months since surgery, loperamide dose and ECG, gallstones, infection excluded
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome; FDA: loperamide label
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-165`, reviewed by an AI specialist</sub>
+
+**🟡 Which fluid plan for thirst and dehydration with a high-output small bowel stoma?**
+
+- *When:* Choose treatment
+- *Options:* Salt and sugar solution with less plain water / Add home IV fluid on set days / Admit for IV fluid and drug review
+- *It depends on:* stoma volume, urine volume and sodium, plain water intake, kidney function, remaining bowel, blood pressure on standing
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-166`, reviewed by an AI specialist</sub>
+
+**🟡 Which plan to prevent oxalate kidney stones in short bowel with the colon in place?**
+
+- *When:* Choose treatment
+- *Options:* Calcium with meals and low oxalate, low fat diet / Add citrate and more fluid / Add a bile acid binder / Refer to kidney specialist for falling eGFR
+- *It depends on:* urine oxalate and citrate, urine volume, fat in stool, calcium intake, past stones, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AUA: medical management of kidney stones
+- *Documents:* [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With…](https://doi.org/10.1097/ju.0000000000005227) (2026)
+- <sub>`nutrit-167`, reviewed by an AI specialist</sub>
+
+**🟡 Cut a night of home intravenous nutrition, or hold the schedule?**
+
+- *When:* Monitor
+- *Options:* Drop one night / Lower volume each night / Hold and recheck / Replace a night with fluid only
+- *It depends on:* urine volume and sodium, weight trend, oral intake, stool output, electrolytes, teduglutide use
+- *AI today:* Early research
+- *Guidance to check:* AGA: short bowel syndrome; ASPEN: home parenteral nutrition
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-168`, reviewed by an AI specialist</sub>
+
+**🟡 Stop teduglutide when polyps, gallbladder trouble or fluid overload appears?**
+
+- *When:* Monitor
+- *Options:* Continue after polyp removal with repeat scope / Pause and treat the problem / Stop for good
+- *It depends on:* polyp type and removal, new cancer, gallstone or pancreas symptoms, heart failure, cut in infusion volume, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* FDA: teduglutide label; AGA: short bowel syndrome
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-169`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Intravenous nutrition</b> (3)</summary>
+<summary><b>Intravenous nutrition</b> (12)</summary>
+
+**🟡 Which step first when liver tests rise in an adult on intravenous nutrition?**
+
+- *When:* Diagnose
+- *Options:* Look for sepsis, drugs and bile blockage / Cut calories or glucose / Give more by gut / Change or lower the fat emulsion
+- *It depends on:* pattern of liver tests, weeks of treatment, calorie and glucose load, sepsis, other liver-harming drugs, bile duct dilation
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: parenteral nutrition-associated liver disease; AGA: short bowel syndrome
+- *Documents:* [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022)
+- <sub>`nutrit-170`, reviewed by an AI specialist</sub>
+
+**🟡 Add a preventive lock solution after repeated line infections on home intravenous nutrition?**
+
+- *When:* Choose treatment
+- *Options:* Retrain line care and keep saline / Ethanol lock / Taurolidine-based lock obtained off label / Antibiotic lock
+- *It depends on:* infections per year, organisms, line material, alcohol or drug reaction risk, line care technique, product access
+- *AI today:* Early research
+- *Guidance to check:* IDSA: intravascular catheter infection; ASPEN: home parenteral nutrition
+- <sub>`nutrit-171`, reviewed by an AI specialist</sub>
 
 **🟡 Start intravenous nutrition now in a ward patient who cannot be fed by gut?**
 
@@ -438,6 +1407,35 @@
 - *Guidance to check:* ASPEN: appropriate use of parenteral nutrition; ACG: nutrition therapy in hospitalized adults
 - <sub>`nutrit-035`, reviewed by an AI specialist</sub>
 
+**🟡 Which fat emulsion for an adult starting intravenous nutrition?**
+
+- *When:* Choose treatment
+- *Options:* Soybean oil / Mixed oil with fish oil / Olive and soybean oil / Delay fat in the first ICU week
+- *It depends on:* expected length of treatment, ICU or surgery, liver tests, triglyceride level, egg soy or fish allergy, product supply
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: lipid injectable emulsions; ASPEN: nutrition support in critically ill adults
+- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022); [ASPEN Lipid Injectable Emulsion Safety Recommendations, Part 1: Background and Adult…](https://doi.org/10.1002/ncp.10496) (2020)
+- <sub>`nutrit-172`, reviewed by an AI specialist</sub>
+
+**🟡 Move intravenous nutrition from all day to overnight only?**
+
+- *When:* Dose and deliver
+- *Options:* Stay on all-day infusion / Shorten the hours in steps / Shorten and add tapering rates for glucose swings
+- *It depends on:* stable glucose and electrolytes, heart and kidney function, liver tests, daytime therapy, sleep and urine at night, home plan
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: home parenteral nutrition
+- <sub>`nutrit-173`, reviewed by an AI specialist</sub>
+
+**🔺 Who gets fat emulsion first when supply runs short?**
+
+- *When:* Dose and deliver
+- *Options:* Keep full supply for babies and long-term patients / Give reduced or less frequent fat to adults / Switch to another approved or imported product
+- *It depends on:* age, days without fat, essential fatty acid risk, glucose tolerance, gut intake, home or hospital patient
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: lipid injectable emulsion shortage; FDA: drug shortages
+- *Documents:* [2025 Parenteral Nutrition Product Shortage Recommendations: Lipid Injectable Emulsions](https://nutritioncare.org/wp-content/uploads/2024/12/PN-Lipid-Injectable-Emulsion-Product-Shortage-Considerations-2025.pdf) (2025)
+- <sub>`nutrit-174`, reviewed by an AI specialist</sub>
+
 **🟡 Cut or change the fat emulsion when triglycerides rise?**
 
 - *When:* Monitor
@@ -445,7 +1443,44 @@
 - *It depends on:* triglyceride level, sample timing, propofol use, pancreatitis, sepsis, days on fat emulsion
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: lipid injectable emulsions; FDA: lipid injectable emulsion label
+- *Documents:* [ASPEN Lipid Injectable Emulsion Safety Recommendations, Part 1: Background and Adult…](https://doi.org/10.1002/ncp.10496) (2020)
 - <sub>`nutrit-036`, reviewed by an AI specialist</sub>
+
+**🔺 Hang tonight's intravenous nutrition when a central line infection is suspected?**
+
+- *When:* Monitor
+- *Options:* Hold the bag and give a glucose drip by another vein / Continue by a separate line / Hold, take cultures and remove the line now
+- *It depends on:* blood pressure, shaking chills with infusion, positive cultures, other vein access, glucose level, dependence on the infusion
+- *AI today:* Early research
+- *Guidance to check:* IDSA: intravascular catheter infection; ASPEN: parenteral nutrition safety
+- <sub>`nutrit-175`, reviewed by an AI specialist</sub>
+
+**🔺 Start a glucose drip when intravenous nutrition stops without warning?**
+
+- *When:* Monitor
+- *Options:* Glucose drip at once with frequent checks / Check glucose and watch / Restart with a fresh bag through a safe line / Cut insulin and feed by gut
+- *It depends on:* insulin in the bag or given separately, current glucose, infant or liver failure, hours stopped, other feeding, vein access
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: parenteral nutrition safety
+- <sub>`nutrit-176`, reviewed by an AI specialist</sub>
+
+**🟡 Stop, halve or continue intravenous nutrition as gut feeding improves?**
+
+- *When:* Monitor
+- *Options:* Stop once gut feeding covers most needs / Halve and review daily / Continue in full until intake is reliable
+- *It depends on:* percent of needs met by gut, days sustained, stool or stoma losses, weight trend, line problems, glucose lowering drugs
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: appropriate use of parenteral nutrition
+- <sub>`nutrit-177`, reviewed by an AI specialist</sub>
+
+**🟡 Which change first when glucose runs high on intravenous nutrition?**
+
+- *When:* Monitor
+- *Options:* Cut the glucose in the bag / Add regular insulin to the bag / Separate insulin infusion or injections / Treat infection or lower steroids
+- *It depends on:* glucose range, diabetes and home insulin, steroid use, infection, glucose load in the bag, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: hyperglycemia in adults on nutrition support; ADA: diabetes care in the hospital
+- <sub>`nutrit-178`, reviewed by an AI specialist</sub>
 
 **🟡 Send a patient home on new intravenous nutrition?**
 
@@ -459,25 +1494,126 @@
 </details>
 
 <details>
-<summary><b>Late problems after weight-loss surgery</b> (5)</summary>
+<summary><b>Ketogenic diet for epilepsy</b> (2)</summary>
+
+**🔺 Which feeding plan when a child on a ketogenic diet is too ill to eat?**
+
+- *When:* Dose and deliver
+- *Options:* Ketogenic formula by tube / Glucose-free fluids for a short gap / Ketogenic IV nutrition in a specialist unit / Stop the diet for now
+- *It depends on:* glucose and ketones, acid level, reason for the diet, days without food, propofol use, tube or line access
+- *AI today:* Early research
+- *Guidance to check:* International Ketogenic Diet Study Group: diet therapy for epilepsy
+- *Documents:* [Optimal clinical management of children receiving dietary therapies for epilepsy: Updated…](https://doi.org/10.1002/epi4.12225) (2018); [Optimal clinical management of children receiving ketogenic parenteral nutrition: a clinical…](https://doi.org/10.1111/dmcn.14306) (2020)
+- <sub>`nutrit-107`, reviewed by an AI specialist</sub>
+
+**🟡 Continue a child's ketogenic diet for epilepsy after a few months, or stop it?**
+
+- *When:* Monitor
+- *Options:* Continue and review at intervals / Adjust the ratio or diet type / Wean slowly back to usual food
+- *It depends on:* seizure count change, months on the diet, growth, kidney stones, cholesterol, alertness and drugs reduced
+- *AI today:* Early research
+- *Guidance to check:* International Ketogenic Diet Study Group: diet therapy for epilepsy
+- *Documents:* [Optimal clinical management of children receiving dietary therapies for epilepsy: Updated…](https://doi.org/10.1002/epi4.12225) (2018)
+- <sub>`nutrit-108`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Kidney and liver disease diet</b> (5)</summary>
+
+**🟡 Add a late evening snack or a protein supplement for a thin patient with cirrhosis?**
+
+- *When:* Choose treatment
+- *Options:* Late evening snack and early breakfast / Snack plus oral supplement drinks / Overnight tube feeding when intake stays low
+- *It depends on:* muscle loss, hours without food overnight, diabetes, protein eaten per day, nausea or ascites, appetite
+- *AI today:* Early research
+- *Guidance to check:* AASLD: malnutrition in cirrhosis
+- *Documents:* [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by…](https://doi.org/10.1002/hep.32049) (2021)
+- <sub>`nutrit-179`, reviewed by an AI specialist</sub>
+
+**🟡 Lift a protein limit in late kidney disease when the patient is losing muscle?**
+
+- *When:* Choose treatment
+- *Options:* Lift the limit and raise calories / Keep the limit but add calories / Lower protein with keto acid tablets under a dietitian
+- *It depends on:* weight and grip strength trend, calorie intake, eGFR slope, diabetes, acid level, dialysis plans
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: nutrition in chronic kidney disease
+- *Documents:* [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020)
+- <sub>`nutrit-180`, reviewed by an AI specialist</sub>
+
+**🔺 Place a nose feeding tube in a patient with cirrhosis and esophageal varices?**
+
+- *When:* Choose treatment
+- *Options:* Place a thin tube and watch for bleeding / Delay after recent banding / Supplement drinks with a short review date
+- *It depends on:* recent bleeding or banding, days of poor intake, alertness, INR and platelets, ascites, able to drink supplements
+- *AI today:* Early research
+- *Guidance to check:* AASLD: malnutrition in cirrhosis
+- *Documents:* [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by…](https://doi.org/10.1002/hep.32049) (2021)
+- <sub>`nutrit-181`, reviewed by an AI specialist</sub>
+
+**🟡 Which protein plan for a patient with hepatic encephalopathy?**
+
+- *When:* Choose treatment
+- *Options:* Full protein in small frequent meals / Shift toward plant and dairy protein / Full protein by tube when not safe to eat
+- *It depends on:* muscle loss, current protein intake, trigger found and treated, meat tolerance, swallowing safety, lactulose response
+- *AI today:* Early research
+- *Guidance to check:* AASLD: malnutrition in cirrhosis
+- *Documents:* [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by…](https://doi.org/10.1002/hep.32049) (2021)
+- <sub>`nutrit-182`, reviewed by an AI specialist</sub>
+
+**🟡 Relax the salt limit for a patient with cirrhosis and ascites who is barely eating?**
+
+- *When:* Monitor
+- *Options:* Relax the limit and watch the fluid / Keep the limit with dietitian recipes / Keep the limit and add supplement drinks
+- *It depends on:* daily calories, weight and muscle loss, ascites control and taps per month, blood sodium, diuretic dose, transplant plans
+- *AI today:* Early research
+- *Guidance to check:* AASLD: malnutrition in cirrhosis
+- *Documents:* [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by…](https://doi.org/10.1002/hep.32049) (2021)
+- <sub>`nutrit-183`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Late problems after weight-loss surgery</b> (17)</summary>
+
+**🟡 Give ursodiol to prevent gallstones after weight-loss surgery?**
+
+- *When:* Prevent and screen
+- *Options:* Ursodiol for the first months / No drug and scan only for symptoms / Gallbladder removal when stones cause symptoms
+- *It depends on:* gallbladder in place, stones already present, operation type, speed of weight loss, pill burden, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AACE: perioperative care of bariatric surgery patients
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
+- <sub>`nutrit-184`, reviewed by an AI specialist</sub>
+
+**🟡 Use home glucose checks or the sugar drink test for gestational diabetes after gastric bypass?**
+
+- *When:* Choose tests
+- *Options:* Home glucose checks for a week / Glucose sensor for a set period / Sugar drink test if tolerated after a sleeve
+- *It depends on:* operation type, dumping symptoms, weeks pregnant, first-visit A1c, past gestational diabetes, low sugars
+- *AI today:* Early research
+- *Guidance to check:* ACOG: bariatric surgery and pregnancy
+- <sub>`nutrit-185`, reviewed by an AI specialist</sub>
 
 **🟡 Which nutrient levels explain anemia or numbness years after weight-loss surgery?**
 
 - *When:* Choose tests
-- *Options:* Iron and B12 tests / Add copper and zinc levels / Full vitamin panel plus nerve specialist referral
-- *It depends on:* operation type, supplement use, blood count, walking problems, zinc intake, diarrhea
+- *Options:* Iron, B12 and folate tests / Add copper, zinc and thiamine levels / Give thiamine first, then full panel and nerve specialist referral
+- *It depends on:* operation type, supplement use, vomiting or poor intake, blood count, walking or eye problems, zinc intake
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
 - <sub>`nutrit-038`, reviewed by an AI specialist</sub>
 
 **🔺 Operate or scan for cramping belly pain months to years after gastric bypass?**
 
 - *When:* Diagnose
-- *Options:* CT with contrast now / Diagnostic laparoscopy despite a normal CT / Observe with repeat exam
+- *Options:* CT with contrast now / Diagnostic laparoscopy despite a normal CT / Watch in hospital with surgical review after a normal CT
 - *It depends on:* pain pattern, vomiting, weight lost, pregnancy, lactate, CT signs of twisted bowel vessels
 - *AI today:* Early research
-- *Guidance to check:* ACR: suspected small bowel obstruction imaging appropriateness
-- <sub>`nutrit-065`, draft</sub>
+- *Guidance to check:* ASMBS: internal hernia after gastric bypass; ACR: suspected small bowel obstruction imaging appropriateness
+- *Documents:* [American Society for Metabolic and Bariatric Surgery literature review on prevention,…](https://doi.org/10.1016/j.soard.2023.03.019) (2023)
+- <sub>`nutrit-065`, reviewed by an AI specialist</sub>
 
 **🟡 Add a drug for low sugars after meals following gastric bypass?**
 
@@ -486,7 +1622,58 @@
 - *It depends on:* sugar during symptoms, timing after meals, response to diet, fainting, other causes checked, driving
 - *AI today:* Early research
 - *Guidance to check:* AACE: perioperative care of bariatric surgery patients
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
 - <sub>`nutrit-039`, reviewed by an AI specialist</sub>
+
+**🟡 Allow aspirin or an anti-inflammatory drug after gastric bypass?**
+
+- *When:* Choose treatment
+- *Options:* Avoid and use another pain treatment / Low-dose aspirin with an acid drug for clear heart benefit / Short course with an acid drug
+- *It depends on:* reason for the drug, heart stent or stroke, ulcer history, smoking, operation type, other pain options
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: marginal ulcer prevention
+- *Documents:* [American Society for Metabolic and Bariatric Surgery literature review on risk factors,…](https://doi.org/10.1016/j.soard.2024.10.013) (2025)
+- <sub>`nutrit-186`, reviewed by an AI specialist</sub>
+
+**🔺 Convert a sleeve to a bypass for reflux that acid drugs do not control?**
+
+- *When:* Choose treatment
+- *Options:* Convert to gastric bypass / Repair the hiatal hernia or dilate a narrowing / Stronger acid drug and repeat testing
+- *It depends on:* endoscopy and Barrett's, hiatal hernia, sleeve narrowing or twist, acid test, weight regained, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: reoperative bariatric surgery
+- *Documents:* [A literature review on reoperative metabolic and bariatric surgery for chronic complications:…](https://doi.org/10.1016/j.soard.2026.05.004) (2026)
+- <sub>`nutrit-187`, reviewed by an AI specialist</sub>
+
+**🔺 Empty the gastric band now for a patient who cannot swallow liquids?**
+
+- *When:* Choose treatment
+- *Options:* Empty the band at the bedside now / Empty it and get urgent X-ray or CT / Emergency surgery for slip with dying stomach
+- *It depends on:* hours of vomiting, belly or chest pain, fever, last band fill, X-ray band angle, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: reoperative bariatric surgery
+- *Documents:* [A literature review on reoperative metabolic and bariatric surgery for chronic complications:…](https://doi.org/10.1016/j.soard.2026.05.004) (2026)
+- <sub>`nutrit-188`, reviewed by an AI specialist</sub>
+
+**🔺 Lengthen the bowel limb for severe protein loss after a malabsorptive operation?**
+
+- *When:* Choose treatment
+- *Options:* High-protein diet and enzymes / Tube or intravenous feeding first, then revise / Surgical lengthening or reversal
+- *It depends on:* albumin and swelling, muscle loss, stool number, protein intake, enzyme trial, infection
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: reoperative bariatric surgery
+- *Documents:* [A literature review on reoperative metabolic and bariatric surgery for chronic complications:…](https://doi.org/10.1016/j.soard.2026.05.004) (2026)
+- <sub>`nutrit-189`, reviewed by an AI specialist</sub>
+
+**🔺 Revise the join when an ulcer after gastric bypass does not heal?**
+
+- *When:* Choose treatment
+- *Options:* Continue acid drug and remove causes / Endoscopic repair or foreign body removal / Surgical revision / Test for a gastrin-making tumor
+- *It depends on:* smoking test, anti-inflammatory use, opened-capsule acid drug taken, fistula to the old stomach, pouch size, nutrition
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: marginal ulcer treatment
+- *Documents:* [ASMBS literature review on the treatment of marginal ulcers after metabolic and bariatric…](https://doi.org/10.1016/j.soard.2024.10.003) (2025)
+- <sub>`nutrit-190`, reviewed by an AI specialist</sub>
 
 **🔺 Treat weight regain after surgery with medicine, or consider a revision?**
 
@@ -495,7 +1682,59 @@
 - *It depends on:* percent regained, original operation, reflux, imaging of anatomy, eating pattern, nutrient status
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: weight recurrence after bariatric surgery
+- *Documents:* [American Society for Metabolic and Bariatric Surgery statement on the treatment options for…](https://doi.org/10.1016/j.soard.2026.04.002) (2026)
 - <sub>`nutrit-040`, reviewed by an AI specialist</sub>
+
+**🟡 Change long-acting tablets to another form after gastric bypass?**
+
+- *When:* Dose and deliver
+- *Options:* Immediate-release or liquid form / Keep the tablet and check levels or effect / Patch, injection or other route
+- *It depends on:* drug and whether levels can be measured, operation type, symptom control, months since surgery, tablet coating
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: gastric bypass care pathway after surgery
+- *Documents:* [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines…](https://doi.org/10.1016/j.soard.2025.01.005) (2025)
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
+- <sub>`nutrit-191`, reviewed by an AI specialist</sub>
+
+**🟡 Give a bone drug by vein instead of by mouth after gastric bypass?**
+
+- *When:* Dose and deliver
+- *Options:* Correct vitamin D and calcium first / Intravenous bone drug / Injected bone drug / Oral drug when the operation keeps normal passage
+- *It depends on:* bone density or fracture, vitamin D and calcium levels, parathyroid level, ulcer history, kidney function, dental plans
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: bone changes after bariatric surgery
+- *Documents:* [Metabolic bone changes after bariatric surgery: 2020 update, American Society for Metabolic…](https://doi.org/10.1016/j.soard.2020.09.031) (2021)
+- <sub>`nutrit-192`, reviewed by an AI specialist</sub>
+
+**🟡 Replace low vitamins by mouth, injection or vein years after bypass or duodenal switch?**
+
+- *When:* Dose and deliver
+- *Options:* Higher-dose pills with repeat levels / Injection or infusion now / Water-mixing vitamin forms plus a pancreas enzyme trial
+- *It depends on:* which nutrient is low, severity, night vision or nerve signs, operation type, pills taken, diarrhea
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
+- <sub>`nutrit-193`, reviewed by an AI specialist</sub>
+
+**🟡 Schedule endoscopy years after sleeve surgery in a patient without symptoms?**
+
+- *When:* Monitor
+- *Options:* Endoscopy at a set year for everyone / Endoscopy only for symptoms or acid drug use / Earlier repeat endoscopy because of Barrett's risk
+- *It depends on:* years since surgery, reflux before surgery, past endoscopy findings, acid drug use, family esophagus cancer, age
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: endoscopy before and after bariatric surgery
+- *Documents:* [ASMBS position statement on the rationale for performance of upper gastrointestinal endoscopy…](https://doi.org/10.1016/j.soard.2021.03.007) (2021)
+- <sub>`nutrit-194`, reviewed by an AI specialist</sub>
+
+**🟡 Stop or extend the stomach acid drug some months after gastric bypass?**
+
+- *When:* Monitor
+- *Options:* Stop after the first months / Extend because of ulcer risk / Endoscopy before stopping
+- *It depends on:* months since surgery, smoking, anti-inflammatory or steroid use, past ulcer, reflux, bone density
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: marginal ulcer prevention
+- *Documents:* [American Society for Metabolic and Bariatric Surgery literature review on risk factors,…](https://doi.org/10.1016/j.soard.2024.10.013) (2025)
+- <sub>`nutrit-195`, reviewed by an AI specialist</sub>
 
 **🔺 Agree to try for pregnancy soon after weight-loss surgery, or wait?**
 
@@ -504,12 +1743,121 @@
 - *It depends on:* months since surgery, weight stability, nutrient levels, age and fertility, contraception method, operation type
 - *AI today:* Human judgment
 - *Guidance to check:* ACOG: bariatric surgery and pregnancy; ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
 - <sub>`nutrit-041`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Nutrition near the end of life</b> (2)</summary>
+<summary><b>Nutrition around surgery</b> (4)</summary>
+
+**🟡 Add an immune-boosting formula before or after major cancer surgery?**
+
+- *When:* Choose treatment
+- *Options:* Immune formula before and after / After surgery only / Standard high-protein supplement / Usual food when well nourished
+- *It depends on:* cancer site and operation, malnutrition, radiation before surgery, sepsis now, diabetes, cost and taste
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition in head and neck cancer; American Society for Enhanced Recovery: nutrition in surgery
+- *Documents:* [Guidelines for nutrition in adults with head and neck cancer: The American Society for…](https://doi.org/10.1002/jpen.70067) (2026)
+- <sub>`nutrit-196`, reviewed by an AI specialist</sub>
+
+**🟡 Place a small bowel feeding tube during major upper gut surgery?**
+
+- *When:* Choose treatment
+- *Options:* No tube, early oral intake / Surgical small bowel tube / Nose to small bowel tube
+- *It depends on:* operation planned, malnutrition, leak risk, chemotherapy planned after, past bowel surgery, expected days without food
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: perioperative nutrition; American Society for Enhanced Recovery: nutrition in surgery
+- <sub>`nutrit-197`, reviewed by an AI specialist</sub>
+
+**🟡 Give a sugar drink shortly before surgery to a patient with diabetes?**
+
+- *When:* Dose and deliver
+- *Options:* Sugar drink with glucose checks / Water or sugar-free clear fluid only / No drink because the stomach empties slowly
+- *It depends on:* type of diabetes, morning glucose and A1c, insulin or incretin drug, slow stomach emptying, length of surgery, time until surgery
+- *AI today:* Early research
+- *Guidance to check:* ASA: preoperative fasting; American Society for Enhanced Recovery: preoperative carbohydrate
+- *Documents:* [2023 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting:…](https://doi.org/10.1097/aln.0000000000004381) (2023)
+- <sub>`nutrit-198`, reviewed by an AI specialist</sub>
+
+**🟡 Let a patient eat on the first day after bowel surgery, or wait for bowel movement?**
+
+- *When:* Dose and deliver
+- *Options:* Normal food within a day / Clear fluid then food as tolerated / Nothing by mouth until swelling settles
+- *It depends on:* nausea or vomiting, belly swelling, type and level of join, opioid use, emergency surgery, vasopressors
+- *AI today:* Early research
+- *Guidance to check:* ASCRS: enhanced recovery; SAGES: enhanced recovery
+- *Documents:* [Clinical practice guidelines for enhanced recovery after colon and rectal surgery from the…](https://doi.org/10.1007/s00464-022-09758-x) (2023)
+- <sub>`nutrit-199`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Nutrition in pregnancy</b> (4)</summary>
+
+**🟡 Add iodine or choline to a prenatal vitamin?**
+
+- *When:* Prevent and screen
+- *Options:* Keep the current prenatal vitamin / Switch to one containing iodine / Add separate choline or iodine
+- *It depends on:* iodine and choline on the label, iodized salt and dairy intake, vegan diet, egg intake, thyroid disease, seaweed use
+- *AI today:* Early research
+- *Guidance to check:* NIH: dietary supplements in pregnancy; ATA: thyroid disease in pregnancy
+- *Documents:* [Dietary Supplements and Life Stages: Pregnancy - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/) (2026); [Multivitamin/mineral Supplements - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional/) (2026); [Iodine - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Iodine) (2026)
+- <sub>`nutrit-200`, reviewed by an AI specialist</sub>
+
+**🟡 Which nutrient plan for pregnancy after weight-loss surgery?**
+
+- *When:* Choose tests
+- *Options:* Full nutrient panel each trimester with added supplements / Prenatal vitamin with iron and B12 checks / Joint care with the surgical nutrition team
+- *It depends on:* operation type, months since surgery, supplements taken, blood count and ferritin, vomiting, baby's growth
+- *AI today:* Early research
+- *Guidance to check:* ACOG: bariatric surgery and pregnancy; ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
+- <sub>`nutrit-201`, reviewed by an AI specialist</sub>
+
+**🟡 Aim for less weight gain than the standard range in pregnancy with severe obesity?**
+
+- *When:* Choose treatment
+- *Options:* Standard range for obesity / Smaller gain with growth scans and a dietitian / Focus on diet quality without a weight goal
+- *It depends on:* obesity class, baby's growth, diabetes or high blood pressure, weight change so far, eating disorder history, past weight-loss surgery
+- *AI today:* Early research
+- *Guidance to check:* ACOG: weight gain during pregnancy
+- <sub>`nutrit-202`, reviewed by an AI specialist</sub>
+
+**🔺 Tube feeding or IV nutrition when severe pregnancy vomiting keeps causing weight loss?**
+
+- *When:* Choose treatment
+- *Options:* New drug plan and supplements first / Tube into the stomach or small bowel / IV nutrition when tube feeding fails
+- *It depends on:* weight lost, drugs already tried, phosphate and potassium, thiamine given, clot or line infection risk, patient tolerance of a tube
+- *AI today:* Early research
+- *Guidance to check:* ACOG: nausea and vomiting of pregnancy
+- *Documents:* [ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy](https://doi.org/10.1097/aog.0000000000002456) (2018)
+- <sub>`nutrit-203`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Nutrition near the end of life</b> (5)</summary>
+
+**🔺 Agree a time-limited trial of tube feeding after a severe stroke?**
+
+- *When:* Choose treatment
+- *Options:* Nose tube trial with a review date / Gastrostomy with a review date / Comfort feeding without a tube
+- *It depends on:* expected recovery, prior wishes, age and frailty, swallowing test, surrogate, who will review and when
+- *AI today:* Human judgment
+- *Guidance to check:* ASPEN: ethics of artificial nutrition and hydration; AHA/ASA: palliative and end-of-life care in stroke
+- *Documents:* [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021)
+- <sub>`nutrit-204`, reviewed by an AI specialist</sub>
+
+**🔺 Give fluid by drip when a dying patient's family asks for it?**
+
+- *When:* Choose treatment
+- *Options:* Mouth care and sips without a drip / Short trial of fluid with a stop date / Fluid under the skin at home
+- *It depends on:* expected days of life, thirst or dry mouth, drug toxicity or delirium, swelling or chest secretions, patient wishes, faith and culture
+- *AI today:* Human judgment
+- *Guidance to check:* AAHPM: artificial nutrition and hydration near the end of life; ASPEN: ethics of artificial nutrition and hydration
+- *Documents:* [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021)
+- <sub>`nutrit-205`, reviewed by an AI specialist</sub>
 
 **🔺 Offer home intravenous nutrition when cancer blocks the bowel?**
 
@@ -518,7 +1866,18 @@
 - *It depends on:* expected survival, performance status, treatment options left, symptom burden, home support, patient goals
 - *AI today:* Human judgment
 - *Guidance to check:* ASPEN: appropriate use of parenteral nutrition; ASCO: cancer cachexia
+- *Documents:* [Cancer Cachexia: ASCO Guideline Rapid Recommendation Update](https://doi.org/10.1200/jco.23.01280) (2023)
 - <sub>`nutrit-042`, reviewed by an AI specialist</sub>
+
+**🔺 Stop tube feeding in lasting unconsciousness when the family disagrees?**
+
+- *When:* Choose treatment
+- *Options:* Continue while ethics team meets / Stop as the patient's wishes direct / Time-limited continuation with expert reassessment / Seek a court ruling
+- *It depends on:* written wishes, legal surrogate, certainty and duration of the diagnosis, hidden awareness testing, state law, faith views
+- *AI today:* Human judgment
+- *Guidance to check:* ASPEN: ethics of artificial nutrition and hydration; AAN: disorders of consciousness
+- *Documents:* [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021)
+- <sub>`nutrit-206`, reviewed by an AI specialist</sub>
 
 **🔺 Stop tube or intravenous nutrition that no longer meets the patient's goals?**
 
@@ -527,12 +1886,31 @@
 - *It depends on:* patient wishes, expected survival, symptoms, benefit so far, surrogate views, faith needs
 - *AI today:* Human judgment
 - *Guidance to check:* ASPEN: ethics of artificial nutrition and hydration; AAHPM: artificial nutrition near the end of life
+- *Documents:* [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021)
 - <sub>`nutrit-043`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Obesity medicine safety</b> (2)</summary>
+<summary><b>Obesity medicine safety</b> (13)</summary>
+
+**🔺 Admit after a large GLP-1 overdose drawn up from a vial?**
+
+- *When:* Triage
+- *Options:* Admit for fluids and repeated glucose checks / Observe in emergency, then discharge if eating / Home with poison center follow-up calls
+- *It depends on:* dose taken and drug, hours since dose, vomiting, glucose, insulin or sulfonylurea use, child or self-harm
+- *AI today:* Early research
+- *Guidance to check:* FDA: unapproved GLP-1 products for weight loss
+- <sub>`nutrit-207`, reviewed by an AI specialist</sub>
+
+**🔺 Send in a patient on a GLP-1 drug who cannot keep fluids down?**
+
+- *When:* Triage
+- *Options:* Emergency department now for fluids and blood tests / Same-day clinic with kidney tests / Home fluids, hold drugs and call back tomorrow
+- *It depends on:* hours without fluids, urine output, dizziness, belly pain, kidney disease, diuretic, ACE inhibitor or SGLT2 drug
+- *AI today:* Early research
+- *Guidance to check:* FDA: semaglutide label; FDA: tirzepatide label
+- <sub>`nutrit-208`, reviewed by an AI specialist</sub>
 
 **🔺 Which urgent test comes first for severe abdominal pain on a GLP-1 drug?**
 
@@ -543,37 +1921,107 @@
 - *Guidance to check:* FDA: semaglutide label; ACG: acute pancreatitis
 - <sub>`nutrit-044`, reviewed by an AI specialist</sub>
 
-**🟡 Slow drug-driven weight loss in an older adult who is losing strength?**
+**🟡 Decline a GLP-1 drug for a person of normal weight who wants to be thinner?**
+
+- *When:* Choose treatment
+- *Options:* Decline and screen for an eating disorder / Continue it as maintenance after past obesity / Offer nutrition and body image support
+- *It depends on:* body mass index and waist, weight-related illness, eating disorder screen, past obesity now treated, body image worry
+- *AI today:* Human judgment
+- *Guidance to check:* APA: eating disorders; FDA: semaglutide label
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-209`, reviewed by an AI specialist</sub>
+
+**🟡 Give a GLP-1 drug when a relative had thyroid cancer of unknown type?**
+
+- *When:* Choose treatment
+- *Options:* Get the pathology or gene result first / Use a medicine without this warning / Start when papillary or follicular type is confirmed
+- *It depends on:* relative's cancer type, relative's gene result, adrenal tumors in the family, neck lump, other medicines available
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: semaglutide label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-210`, reviewed by an AI specialist</sub>
+
+**🔺 Start a GLP-1 drug in someone who has had an optic nerve stroke or sees with one eye?**
+
+- *When:* Choose treatment
+- *Options:* Choose a treatment outside this drug class / Get an eye specialist's opinion first / Start after a shared decision with stop-and-call advice
+- *It depends on:* past optic nerve stroke, vision in the other eye, optic disc shape, sleep apnea, heart disease benefit, other options
+- *AI today:* Early research
+- *Guidance to check:* FDA: GLP-1 drug labels, optic nerve warning
+- *Documents:* [6 GLP-1 safety actions the FDA took in 2026](https://www.beckershospitalreview.com/glp-1s/6-glp-1-safety-actions-the-fda-took-in-2026/) (2026)
+- <sub>`nutrit-211`, reviewed by an AI specialist</sub>
+
+**🟡 Start a GLP-1 drug in someone with slow stomach emptying or severe constipation?**
+
+- *When:* Choose treatment
+- *Options:* Avoid it and use another treatment / Treat the bowel problem first, then start low / Order a stomach emptying test before deciding
+- *It depends on:* stomach emptying test, vomiting, opioid or anticholinergic drugs, past bowel blockage, diabetes duration, weight-related illness
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: tirzepatide label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-212`, reviewed by an AI specialist</sub>
+
+**🟡 Start a GLP-1 weight-loss drug after past pancreatitis?**
+
+- *When:* Choose treatment
+- *Options:* Start once the cause is fixed, with warning advice / Choose another medicine or surgery / Get pancreas specialist advice first
+- *It depends on:* cause of the attack, gallbladder removed, triglyceride level, alcohol use, time since attack, attack while on a GLP-1 drug
+- *AI today:* Early research
+- *Guidance to check:* FDA: semaglutide label; FDA: tirzepatide label
+- <sub>`nutrit-213`, reviewed by an AI specialist</sub>
+
+**🔺 Start an obesity medicine in an adult who binges, purges or has had anorexia?**
+
+- *When:* Choose treatment
+- *Options:* Treat the eating disorder first / Start with shared eating disorder care / Lisdexamfetamine for binge eating with therapy / Avoid appetite drugs altogether
+- *It depends on:* current binge or purge pattern, lowest past weight, electrolytes, mood, body mass index, eating disorder team
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders; ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026); [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.23180001) (2023)
+- <sub>`nutrit-214`, reviewed by an AI specialist</sub>
+
+**🟡 Add vitamins, test nutrients or cut the dose when intake becomes very low on an obesity medicine?**
 
 - *When:* Monitor
-- *Options:* Continue with protein and strength training / Lower the dose / Pause the drug and reassess function
-- *It depends on:* grip strength, walking speed, protein intake, weekly weight loss, falls, body composition
+- *Options:* Multivitamin and dietitian review / Test nutrient levels, then replace / Lower the dose until eating recovers / Give thiamine now for vomiting or nerve signs
+- *It depends on:* daily calories and protein, vomiting, hair loss, numbness, percent weight lost, past weight-loss surgery
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in overweight and obesity
-- <sub>`nutrit-045`, reviewed by an AI specialist</sub>
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-215`, reviewed by an AI specialist</sub>
+
+**🟡 Continue a GLP-1 drug after a gallstone attack during fast weight loss?**
+
+- *When:* Monitor
+- *Options:* Pause until the gallbladder is removed / Remove the gallbladder and resume at a slower pace / Stop and choose another treatment
+- *It depends on:* gallbladder still in place, infection or duct stone, surgery date, speed of weight loss, benefit so far
+- *AI today:* Early research
+- *Guidance to check:* FDA: semaglutide label; FDA: tirzepatide label
+- <sub>`nutrit-216`, reviewed by an AI specialist</sub>
+
+**🔺 Stop the obesity medicine when low mood or suicidal thoughts appear?**
+
+- *When:* Monitor
+- *Options:* Same-day risk assessment and continue the GLP-1 drug / Same-day risk assessment and stop naltrexone-bupropion or topiramate / Emergency psychiatric care for immediate danger
+- *It depends on:* suicidal plan or intent, which drug, mood history, start date, recent life events, antidepressant use
+- *AI today:* Early research
+- *Guidance to check:* FDA: GLP-1 drug suicide warning removal; FDA: naltrexone-bupropion label
+- *Documents:* [FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1…](https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp) (2026)
+- <sub>`nutrit-217`, reviewed by an AI specialist</sub>
+
+**🟡 Switch, test first or keep supervising when a patient injects an online peptide such as retatrutide?**
+
+- *When:* Monitor
+- *Options:* Stop and start an approved medicine / Stop and check kidney, liver, glucose and ECG first / Keep under review with safety tests if the patient will not stop
+- *It depends on:* product and source, dose and mixing method, vomiting or fast pulse, injection site infection, shared needles, reason for use
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: unapproved GLP-1 products for weight loss
+- <sub>`nutrit-218`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Obesity medicines</b> (7)</summary>
-
-**🟡 Start an obesity medicine now, or use lifestyle treatment first?**
-
-- *When:* Choose treatment
-- *Options:* Medicine plus lifestyle treatment / Lifestyle treatment first
-- *It depends on:* body mass index, weight-related illness, past attempts, pregnancy plans, eating disorder history, coverage
-- *AI today:* Early research
-- *Guidance to check:* ADA: standards of care in overweight and obesity; AACE: obesity care
-- <sub>`nutrit-046`, reviewed by an AI specialist</sub>
-
-**🟡 Which obesity medicine should be tried first given the patient's other illnesses?**
-
-- *When:* Choose treatment
-- *Options:* Semaglutide / Tirzepatide / Semaglutide with cagrilintide / Older oral drug such as phentermine-topiramate
-- *It depends on:* heart disease, sleep apnea, fatty liver, type 2 diabetes, thyroid cancer history, weight loss needed
-- *AI today:* Early research
-- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: semaglutide and cagrilintide label
-- <sub>`nutrit-047`, reviewed by an AI specialist</sub>
+<summary><b>Obesity medicines</b> (15)</summary>
 
 **🟡 Choose a daily GLP-1 tablet instead of a weekly injection?**
 
@@ -582,7 +2030,48 @@
 - *It depends on:* needle fear, morning fasting routine, weight loss needed, interacting drugs, stomach symptoms, cost
 - *AI today:* Early research
 - *Guidance to check:* FDA: orforglipron label; FDA: semaglutide label
+- *Documents:* [clinician.nejm.org (search result gave no article title)](https://clinician.nejm.org/CLINdwNA60014) (2026)
 - <sub>`nutrit-048`, reviewed by an AI specialist</sub>
+
+**🟡 Restart a GLP-1 drug after weight-loss surgery, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Wait until weight loss levels off / Restart early for diabetes or poor response / Do not restart; review anatomy and eating first
+- *It depends on:* months since surgery, weight loss so far, food and fluid intake, diabetes, vitamin levels, vomiting
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: obesity medicines in bariatric surgery patients
+- *Documents:* [American Society for Metabolic and Bariatric Surgery statement on the treatment options for…](https://doi.org/10.1016/j.soard.2026.04.002) (2026); [Literature review on antiobesity medication use for metabolic and bariatric surgery patients…](https://doi.org/10.1016/j.soard.2022.07.002) (2022)
+- <sub>`nutrit-219`, reviewed by an AI specialist</sub>
+
+**🟡 Start an obesity medicine now, or use lifestyle treatment first?**
+
+- *When:* Choose treatment
+- *Options:* Medicine plus lifestyle treatment / Lifestyle treatment first / Surgery referral, with or without medicine
+- *It depends on:* body mass index, weight-related illness, past attempts, pregnancy plans, eating disorder history, coverage
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; AACE: obesity care
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026); [Joint TOS/OMA/OAC Expert Guidance Statement on the Pharmacological Management of United States…](https://doi.org/10.1002/oby.70164) (2026)
+- <sub>`nutrit-046`, reviewed by an AI specialist</sub>
+
+**🟡 Which obesity medicine should be tried first given the patient's other illnesses?**
+
+- *When:* Choose treatment
+- *Options:* Semaglutide / Tirzepatide / Semaglutide with cagrilintide / Oral drug such as orforglipron or phentermine-topiramate
+- *It depends on:* heart disease, sleep apnea, fatty liver, type 2 diabetes, thyroid cancer history, weight loss needed
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: semaglutide and cagrilintide label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026); [Joint TOS/OMA/OAC Expert Guidance Statement on the Pharmacological Management of United States…](https://doi.org/10.1002/oby.70164) (2026); [American Association of Clinical Endocrinology Consensus Statement: Algorithm for the…](https://doi.org/10.1016/j.eprac.2025.07.017) (2025); [FDA approves Glemway, a combination of two peptides, for treatment of obesity](https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity) (2026)
+- <sub>`nutrit-047`, reviewed by an AI specialist</sub>
+
+**🟡 Which older weight-loss pill is safe when a GLP-1 drug cannot be used?**
+
+- *When:* Choose treatment
+- *Options:* Phentermine-topiramate / Naltrexone-bupropion / Orlistat / No pill; intensive program or surgery referral
+- *It depends on:* opioid use, seizures, uncontrolled blood pressure or heart disease, glaucoma, chance of pregnancy, kidney stones
+- *AI today:* Early research
+- *Guidance to check:* TOS/OMA: medicines for overweight and obesity; ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026); [Joint TOS/OMA/OAC Expert Guidance Statement on the Pharmacological Management of United States…](https://doi.org/10.1002/oby.70164) (2026)
+- <sub>`nutrit-220`, reviewed by an AI specialist</sub>
 
 **🟡 Hold, lower or continue the dose when vomiting follows a GLP-1 dose increase?**
 
@@ -591,7 +2080,26 @@
 - *It depends on:* fluid intake, kidney function, abdominal pain, time since dose change, speed of weight loss, diabetes drugs
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: semaglutide label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-049`, reviewed by an AI specialist</sub>
+
+**🟡 Restart at the same dose or step back after missed weekly weight-loss injections?**
+
+- *When:* Dose and deliver
+- *Options:* Resume the same dose / Step back one or more doses / Start again from the lowest dose
+- *It depends on:* number of doses missed, previous dose, vomiting at earlier doses, reason for the gap, diabetes, supply
+- *AI today:* Early research
+- *Guidance to check:* FDA: semaglutide label; FDA: tirzepatide label
+- <sub>`nutrit-221`, reviewed by an AI specialist</sub>
+
+**🟡 Restart low or at a matched dose when switching between weekly weight-loss injections?**
+
+- *When:* Dose and deliver
+- *Options:* Start at the lowest dose / Start at a middle dose matched to the old one / Matched dose plus a cut in insulin or sulfonylurea
+- *It depends on:* current dose and time on it, days since last dose, past vomiting, reason for the switch, diabetes drugs, kidney function
+- *AI today:* Early research
+- *Guidance to check:* FDA: tirzepatide label; FDA: semaglutide label
+- <sub>`nutrit-222`, reviewed by an AI specialist</sub>
 
 **🟡 Change treatment when weight loss stalls on an obesity medicine?**
 
@@ -600,16 +2108,39 @@
 - *It depends on:* percent weight lost, time at full dose, missed doses, weight-gaining drugs, side effects, remaining illness
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in overweight and obesity; AACE: obesity care
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-050`, reviewed by an AI specialist</sub>
+
+**🟡 Continue phentermine beyond the short period on its label?**
+
+- *When:* Monitor
+- *Options:* Stop at the labeled limit / Continue off label with blood pressure checks / Switch to a medicine approved for long-term use
+- *It depends on:* weight lost so far, blood pressure and pulse, heart disease, stimulant misuse history, state prescribing law, other drugs available
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: phentermine label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-223`, reviewed by an AI specialist</sub>
 
 **🟡 Continue, reduce or stop an obesity medicine after goal weight is reached?**
 
 - *When:* Monitor
-- *Options:* Continue the same dose / Lower to a maintenance dose / Stop with a weight regain plan
+- *Options:* Continue the same dose / Lower to a maintenance dose / Lengthen the time between doses / Stop with a weight regain plan
 - *It depends on:* weight-related illness, past regain, side effects, muscle strength, cost, patient wishes
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-051`, reviewed by an AI specialist</sub>
+
+**🟡 Hold a GLP-1 drug before elective surgery or sedated endoscopy?**
+
+- *When:* Monitor
+- *Options:* Continue with a liquid diet the day before / Hold for one dosing interval with a glucose plan / Continue and check the stomach by ultrasound on the day
+- *It depends on:* dose increase phase, nausea vomiting or bloating, weekly or daily drug, diabetes control, slow stomach emptying or bowel disease, type of anesthesia
+- *AI today:* Early research
+- *Guidance to check:* ASA: GLP-1 drugs before anesthesia; ASMBS: GLP-1 drugs around surgery
+- *Documents:* [Most patients can continue diabetes, weight loss GLP-1 drugs before surgery, those at highest…](https://www.eurekalert.org/news-releases/1063110) (2024); [AGA Rapid Clinical Practice Update on the Management of Patients Taking GLP-1 Receptor…](https://doi.org/10.1016/j.cgh.2023.11.002) (2024); [American Society for Gastrointestinal Endoscopy position statement on periendoscopic…](https://doi.org/10.1016/j.gie.2024.10.057) (2025)
+- *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md)
+- <sub>`nutrit-224`, reviewed by an AI specialist</sub>
 
 **🟡 Move a patient from a compounded GLP-1 product to an approved one?**
 
@@ -618,12 +2149,33 @@
 - *It depends on:* pharmacy source, stated dose, reason for compounding, side effects, allergy, cost
 - *AI today:* Human judgment
 - *Guidance to check:* FDA: unapproved GLP-1 products for weight loss
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-052`, reviewed by an AI specialist</sub>
+
+**🟡 Stop an older weight-loss pill when early weight loss is small?**
+
+- *When:* Monitor
+- *Options:* Raise the dose and recheck in weeks / Stop, with a taper if topiramate is included / Switch to a stronger medicine
+- *It depends on:* percent weight lost at three to four months, dose reached, missed doses, side effects, seizure risk on stopping
+- *AI today:* Early research
+- *Guidance to check:* FDA: phentermine-topiramate label; FDA: naltrexone-bupropion label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-225`, reviewed by an AI specialist</sub>
+
+**🟡 Which step after a positive pregnancy test in a patient taking an obesity medicine?**
+
+- *When:* Monitor
+- *Options:* Stop the drug and give usual pregnancy care / Stop and arrange a detailed scan after topiramate exposure / Replace it with insulin when it was treating diabetes
+- *It depends on:* drug name, weeks pregnant, type 2 diabetes, last dose date, vomiting, folic acid use
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity; FDA: phentermine-topiramate label
+- *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
+- <sub>`nutrit-226`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Preterm nutrition</b> (5)</summary>
+<summary><b>Preterm nutrition</b> (9)</summary>
 
 **🟡 Start intravenous nutrition on the first day for a very preterm baby?**
 
@@ -632,16 +2184,8 @@
 - *It depends on:* birth weight, gestational age, growth restriction, line access, blood sugar, expected time to full feeds
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: parenteral nutrition in preterm infants
+- *Documents:* [Guidelines for parenteral nutrition in preterm infants: The American Society for Parenteral…](https://doi.org/10.1002/jpen.2550) (2023)
 - <sub>`nutrit-053`, reviewed by an AI specialist</sub>
-
-**🟡 Give donor milk or preterm formula when a very preterm baby's mother has little milk?**
-
-- *When:* Dose and deliver
-- *Options:* Donor human milk with fortifier / Preterm formula / Donor milk then planned change to formula
-- *It depends on:* birth weight, gestational age, bowel risk, growth, donor milk supply, parent consent
-- *AI today:* Early research
-- *Guidance to check:* AAP: donor human milk; ASPEN: nutrition for infants at risk of necrotizing enterocolitis
-- <sub>`nutrit-054`, reviewed by an AI specialist</sub>
 
 **🔺 Increase milk feeds in a very preterm baby today, or hold steady?**
 
@@ -652,14 +2196,62 @@
 - *Guidance to check:* ASPEN: nutrition for infants at risk of necrotizing enterocolitis
 - <sub>`nutrit-055`, reviewed by an AI specialist</sub>
 
-**🟡 Which fortifier should be added to human milk for a very preterm baby, and when?**
+**🟡 Return stoma output to the lower bowel in a baby after bowel surgery?**
 
 - *When:* Dose and deliver
-- *Options:* Cow's milk based fortifier at a set feed volume / Human milk based fortifier / Fortify from the first feeds
-- *It depends on:* birth weight, feed volume reached, growth rate, bowel risk, donor or mother's milk, cost
+- *Options:* Feed output into the lower stoma / Adjust milk and add sodium without it / Close the stoma early / Longer IV nutrition
+- *It depends on:* stoma output and sodium loss, weight gain, lower bowel open on contrast study, weeks since surgery, planned closure date, staff able to do it
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-227`, reviewed by an AI specialist</sub>
+
+**🟡 Start iron drops early, or wait, in a preterm baby fed human milk?**
+
+- *When:* Dose and deliver
+- *Options:* Start in the first weeks once feeds are established / Start at about one month / Delay and check ferritin after transfusions
+- *It depends on:* birth weight, age in weeks, transfusions given, ferritin, fortifier or formula iron content, erythropoietin use
+- *AI today:* Early research
+- *Guidance to check:* AAP: iron deficiency in infants and young children
+- *Documents:* [Prevention, Screening, Diagnosis, and Treatment of Iron Deficiency and Iron Deficiency Anemia…](https://doi.org/10.1542/peds.2026-077414) (2026)
+- <sub>`nutrit-228`, reviewed by an AI specialist</sub>
+
+**🔺 Start milk early in a growth-restricted preterm baby whose cord blood flow was absent or reversed?**
+
+- *When:* Dose and deliver
+- *Options:* Small human milk feeds in the first day or two / Wait a few days with IV nutrition / Start early but advance slowly
+- *It depends on:* gestational age, birth weight centile, belly exam, blood pressure drugs, mother's milk available, passed meconium
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition for infants at risk of necrotizing enterocolitis
+- <sub>`nutrit-229`, reviewed by an AI specialist</sub>
+
+**🟡 Which fat emulsion for a very preterm baby starting intravenous nutrition?**
+
+- *When:* Dose and deliver
+- *Options:* Mixed oil emulsion / Soybean oil emulsion / Fish oil emulsion for liver disease
+- *It depends on:* gestational age, eye disease risk, expected weeks of treatment, direct bilirubin, triglycerides, growth
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: parenteral nutrition in preterm infants
+- *Documents:* [ASPEN lipid injectable emulsion safety recommendations part 2: Neonate and pediatric…](https://doi.org/10.1002/ncp.10778) (2021); [Guidelines for parenteral nutrition in preterm infants: The American Society for Parenteral…](https://doi.org/10.1002/jpen.2550) (2023)
+- <sub>`nutrit-230`, reviewed by an AI specialist</sub>
+
+**🟡 Which fortifier should be added to human milk for a very preterm baby?**
+
+- *When:* Dose and deliver
+- *Options:* Cow's milk based fortifier / Human milk based fortifier / Individualized fortification with extra protein
+- *It depends on:* birth weight, growth rate, bowel risk, donor or mother's milk, feeding intolerance, cost
 - *AI today:* Early research
 - *Guidance to check:* AAP: human milk for very low birth weight infants
-- <sub>`nutrit-066`, draft</sub>
+- *Documents:* [Promoting Human Milk and Breastfeeding for the Very Low Birth Weight Infant: Clinical Report](https://doi.org/10.1542/peds.2025-073625) (2026)
+- <sub>`nutrit-066`, reviewed by an AI specialist</sub>
+
+**🟡 Stop intravenous nutrition and take out the central line as milk feeds rise in a preterm baby?**
+
+- *When:* Monitor
+- *Options:* Stop and remove the line at a set milk volume / Taper by arm vein for a day or two / Keep the line until full feeds
+- *It depends on:* milk volume tolerated, days of line use, weight gain, glucose, other drugs needing the line, belly signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-231`, reviewed by an AI specialist</sub>
 
 **🟡 Send a preterm baby home on fortified milk or enriched formula, or on plain breast milk?**
 
@@ -668,12 +2260,21 @@
 - *It depends on:* weight gain, head growth, bone blood tests, weight at discharge, breastfeeding plan, feeding volume
 - *AI today:* Early research
 - *Guidance to check:* AAP: hospital discharge of the high-risk neonate
-- <sub>`nutrit-067`, draft</sub>
+- <sub>`nutrit-067`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Rare causes of obesity</b> (2)</summary>
+<summary><b>Rare causes of obesity</b> (7)</summary>
+
+**🔺 Send a person with Prader-Willi syndrome to emergency for vomiting or a swollen belly?**
+
+- *When:* Triage
+- *Options:* Emergency CT and surgical review now / Emergency exam, X-ray and observation / Same-day clinic exam for one mild vomit without swelling
+- *It depends on:* recent food binge, vomiting, belly swelling, temperature, pain tolerance, usual behavior
+- *AI today:* Early research
+- *Guidance to check:* AAP: Prader-Willi syndrome health supervision
+- <sub>`nutrit-232`, reviewed by an AI specialist</sub>
 
 **🟡 Order genetic tests in a child with early severe obesity?**
 
@@ -682,7 +2283,18 @@
 - *It depends on:* age at onset, extreme hunger, developmental delay, low muscle tone as a baby, short stature, family history
 - *AI today:* Early research
 - *Guidance to check:* AAP: childhood obesity evaluation and treatment; Endocrine Society: pediatric obesity
+- *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023); [Pediatric Obesity-Assessment, Treatment, and Prevention: An Endocrine Society Clinical…](https://doi.org/10.1210/jc.2016-2573) (2017)
 - <sub>`nutrit-056`, reviewed by an AI specialist</sub>
+
+**🟡 Which workup for fast weight gain after treatment of a tumor near the pituitary?**
+
+- *When:* Choose tests
+- *Options:* Pituitary hormone tests and dose review / Brain MRI for regrowth plus hormone tests / Sleep study and hypothalamic obesity referral
+- *It depends on:* sodium and thirst, thyroid and cortisol replacement, steroid dose, tumor scan date, hunger, sleepiness
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: hypopituitarism
+- *Documents:* [Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice…](https://doi.org/10.1210/jc.2016-2118) (2016)
+- <sub>`nutrit-233`, reviewed by an AI specialist</sub>
 
 **🟡 Start setmelanotide or a standard obesity medicine for a child with genetic or hypothalamic obesity?**
 
@@ -691,35 +2303,160 @@
 - *It depends on:* gene result or hypothalamic injury, age, hunger severity, skin moles, depression, past drug response
 - *AI today:* Early research
 - *Guidance to check:* FDA: setmelanotide label
+- *Documents:* [Imcivree now FDA-approved for acquired hypothalamic obesity](https://epocrates.com/online/article/imcivree-now-fda-approved-for-acquired-hypothalamic-obesity) (2026)
 - <sub>`nutrit-057`, reviewed by an AI specialist</sub>
+
+**🟡 Stop or lower diazoxide choline when glucose rises or swelling appears in Prader-Willi syndrome?**
+
+- *When:* Monitor
+- *Options:* Lower the dose and recheck / Keep the dose and treat glucose or fluid / Stop the drug
+- *It depends on:* fasting glucose and A1c, leg or lung swelling, heart disease, growth hormone use, hunger benefit, weight
+- *AI today:* Early research
+- *Guidance to check:* FDA: diazoxide choline label
+- *Documents:* [Managing Hyperphagia in Prader-Willi Syndrome](https://www.pdr.net/edrug-updates/jun2025) (2025)
+- <sub>`nutrit-234`, reviewed by an AI specialist</sub>
+
+**🟡 Stop setmelanotide when weight or hunger has barely changed after a fair trial?**
+
+- *When:* Monitor
+- *Options:* Stop the drug / Confirm dosing and continue a short time / Add or switch to a GLP-1 drug
+- *It depends on:* percent weight change, hunger score, weeks at full dose, missed doses, exact gene result, skin or mood changes
+- *AI today:* Early research
+- *Guidance to check:* FDA: setmelanotide label
+- *Documents:* [Imcivree now FDA-approved for acquired hypothalamic obesity](https://epocrates.com/online/article/imcivree-now-fda-approved-for-acquired-hypothalamic-obesity) (2026)
+- <sub>`nutrit-235`, reviewed by an AI specialist</sub>
+
+**🔺 How strictly to control food access for a teenager or adult with Prader-Willi syndrome?**
+
+- *When:* Hand over and follow up
+- *Options:* Locked food and constant supervision / Planned meals with supervised outings / Legal guardianship or specialist group home
+- *It depends on:* food seeking, weight trend, choking or binge history, living setting, decision capacity, response to hunger drug
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: Prader-Willi syndrome health supervision
+- <sub>`nutrit-236`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Refeeding syndrome</b> (2)</summary>
+<summary><b>Refeeding syndrome</b> (7)</summary>
+
+**🔺 Admit a person at refeeding risk to restart food, or start at home?**
+
+- *When:* Triage
+- *Options:* Admit for monitored feeding / Home plan with thiamine and tests in days / Day program with frequent tests
+- *It depends on:* days of near-zero intake, electrolytes and ECG, pulse and blood pressure, alcohol or eating disorder, blood test access, support at home
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020)
+- <sub>`nutrit-237`, reviewed by an AI specialist</sub>
+
+**🟡 Read falling phosphate as refeeding syndrome, or look for another cause?**
+
+- *When:* Diagnose
+- *Options:* Treat as refeeding syndrome / Replace and correct another cause / Treat both together
+- *It depends on:* size and timing of the fall, percent of calories given, insulin or ketoacidosis treatment, dialysis, sepsis, antacid or iron infusion
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020); [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on…](https://doi.org/10.1111/1747-0080.70003) (2025)
+- <sub>`nutrit-238`, reviewed by an AI specialist</sub>
+
+**🔺 Give thiamine before feeding or glucose in a patient at refeeding risk?**
+
+- *When:* Dose and deliver
+- *Options:* Thiamine by vein before feeding / Thiamine together with urgent glucose / Thiamine by mouth when risk is low
+- *It depends on:* days of little food, alcohol use or vomiting, low glucose now, confusion or eye signs, vein access, past weight-loss surgery
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020); [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on…](https://doi.org/10.1111/1747-0080.70003) (2025)
+- <sub>`nutrit-239`, reviewed by an AI specialist</sub>
 
 **🟡 Start feeding at a low rate because of refeeding risk?**
 
-- *When:* Judge risk and stage
+- *When:* Dose and deliver
 - *Options:* Low start with daily increases / Near-target start with close blood tests / Correct electrolytes before feeding
 - *It depends on:* body mass index, weight loss, days of little food, low potassium phosphate or magnesium, alcohol use, illness severity
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020); [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on…](https://doi.org/10.1111/1747-0080.70003) (2025)
 - <sub>`nutrit-058`, reviewed by an AI specialist</sub>
+
+**🟡 Check phosphate, potassium and magnesium more than once a day after feeding starts?**
+
+- *When:* Monitor
+- *Options:* Every 12 hours at first with heart monitoring / Daily / Every few days once stable
+- *It depends on:* starting levels, risk category, calorie rate, days since feeding began, kidney function, replacement given
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020); [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on…](https://doi.org/10.1111/1747-0080.70003) (2025)
+- <sub>`nutrit-240`, reviewed by an AI specialist</sub>
 
 **🔺 Cut calories when phosphate drops after feeding starts?**
 
 - *When:* Monitor
-- *Options:* Replace phosphate and hold the rate / Replace phosphate and cut calories / Stop feeding with ICU review
-- *It depends on:* phosphate level, speed of fall, potassium and magnesium, heart rhythm, breathing effort, calorie rate
+- *Options:* Replace phosphate, give thiamine and hold the rate / Replace phosphate, give thiamine and cut calories / Stop feeding with ICU review
+- *It depends on:* phosphate level, speed of fall, potassium and magnesium, heart rhythm, breathing effort, calorie rate, thiamine given
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020)
 - <sub>`nutrit-059`, reviewed by an AI specialist</sub>
+
+**🔺 Give a diuretic or cut salt and fluid when swelling or breathlessness follows refeeding?**
+
+- *When:* Monitor
+- *Options:* Cut sodium and fluid, keep feeding / Add thiamine and heart ultrasound / Diuretic with electrolyte replacement / Move to monitored bed
+- *It depends on:* oxygen level, weight gain speed, heart function on ultrasound, thiamine given, sodium and fluid load, albumin
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020)
+- <sub>`nutrit-241`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Vitamin and mineral deficiency</b> (5)</summary>
+<summary><b>Supplement safety</b> (4)</summary>
+
+**🔺 Trust a normal troponin in a patient with chest pain who takes high-dose biotin?**
+
+- *When:* Diagnose
+- *Options:* Ask the lab for a method free of biotin effect / Go by ECG and symptoms and keep testing / Accept the result when the method is unaffected
+- *It depends on:* biotin dose and last intake, kidney function, lab method affected or not, ECG, pain timing, change on repeat test
+- *AI today:* Early research
+- *Guidance to check:* FDA: biotin interference with laboratory tests
+- <sub>`nutrit-242`, reviewed by an AI specialist</sub>
+
+**🟡 Advise a teenager or athlete to stop energy drinks or pre-workout products?**
+
+- *When:* Choose treatment
+- *Options:* Stop completely / Cut to a lower caffeine limit / Stop and get an ECG for palpitations or fainting
+- *It depends on:* age, caffeine per day, palpitations or fainting, heart disease in the family, stimulant medicine, sleep and anxiety
+- *AI today:* Early research
+- *Guidance to check:* AAP: sports drinks and energy drinks; International Society of Sports Nutrition: energy drinks
+- *Documents:* [International society of sports nutrition position stand: energy drinks and energy shots](https://doi.org/10.1080/15502783.2023.2171314) (2023)
+- <sub>`nutrit-243`, reviewed by an AI specialist</sub>
+
+**🟡 Continue a supplement during chemotherapy or treatment with an anticoagulant?**
+
+- *When:* Choose treatment
+- *Options:* Stop until treatment ends / Continue only a replaced deficiency / Continue with INR or drug level checks
+- *It depends on:* product and dose, cancer drug or anticoagulant, platelets and INR, kidney or liver function, proven deficiency, patient's reasons
+- *AI today:* Early research
+- *Guidance to check:* FDA: warfarin label
+- <sub>`nutrit-244`, reviewed by an AI specialist</sub>
+
+**🔺 Stop all supplements when liver tests rise with no clear cause?**
+
+- *When:* Monitor
+- *Options:* Stop all products and repeat tests / Stop and refer urgently for jaundice or clotting change / Stop only the likely product
+- *It depends on:* bilirubin and INR, start dates of each product, prescription drugs, viral hepatitis results, alcohol, muscle injury
+- *AI today:* Early research
+- *Guidance to check:* ACG: drug-induced liver injury
+- *Documents:* [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021)
+- <sub>`nutrit-245`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Vitamin and mineral deficiency</b> (13)</summary>
 
 **🟡 Test the vitamin D level, or give a supplement without testing?**
 
@@ -728,16 +2465,83 @@
 - *It depends on:* age, pregnancy, bone disease or fractures, malabsorption or weight-loss surgery, dark skin or little sun, kidney disease
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: vitamin D for prevention of disease; USPSTF: vitamin D deficiency screening in adults
-- <sub>`nutrit-068`, draft</sub>
+- *Documents:* [Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgae290) (2024)
+- <sub>`nutrit-068`, reviewed by an AI specialist</sub>
+
+**🟡 Test vitamin B12 in an adult without symptoms who takes metformin or an acid blocker for years?**
+
+- *When:* Choose tests
+- *Options:* Test now and repeat at intervals / Supplement without testing / Test only when anemia or numbness appears
+- *It depends on:* years of use and dose, age, anemia or numb feet, vegan diet, stomach or bowel surgery, B12 already in a multivitamin
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in diabetes
+- *Documents:* [Diagnosis, Treatment and Long-Term Management of Vitamin B12 Deficiency in Adults: A Delphi…](https://doi.org/10.3390/jcm13082176) (2024)
+- <sub>`nutrit-246`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a low zinc level found during acute illness, or repeat it after recovery?**
+
+- *When:* Diagnose
+- *Options:* Treat now for clear signs or high losses / Repeat when inflammation settles / Short trial with copper checks
+- *It depends on:* C-reactive protein, albumin, rash around mouth or hands, diarrhea or stoma losses, copper level, wound healing
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-247`, reviewed by an AI specialist</sub>
 
 **🔺 Give IV thiamine before test results in a confused malnourished or alcohol-dependent adult?**
 
 - *When:* Choose treatment
-- *Options:* High-dose IV thiamine now / Standard-dose thiamine by vein or muscle / Oral thiamine
+- *Options:* High-dose IV thiamine now / High-dose thiamine plus magnesium, before or with glucose / Preventive dose by vein or muscle only if another cause explains the confusion
 - *It depends on:* confusion, eye movement signs, unsteady walking, alcohol use, poor intake or vomiting, planned glucose infusion
 - *AI today:* Early research
 - *Guidance to check:* ASAM: alcohol withdrawal management
-- <sub>`nutrit-069`, draft</sub>
+- *Documents:* [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020)
+- <sub>`nutrit-069`, reviewed by an AI specialist</sub>
+
+**🔺 Give thiamine for new heart failure in a malnourished or heavily drinking patient before tests?**
+
+- *When:* Choose treatment
+- *Options:* IV thiamine now with heart failure care / Thiamine by mouth with outpatient care when stable / Test the level first without delaying other care
+- *It depends on:* lactate, leg swelling, poor intake or weight-loss surgery, loop diuretic use, blood pressure, eye or walking signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-248`, reviewed by an AI specialist</sub>
+
+**🟡 Replace copper by mouth or by vein for low copper with walking trouble or low blood counts?**
+
+- *When:* Choose treatment
+- *Options:* Stop zinc and give copper by mouth / Copper by vein first, then by mouth / Treat copper and B12 lack together
+- *It depends on:* speed of decline, zinc supplement or denture cream use, past stomach surgery, B12 level, blood counts, ceruloplasmin
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: nutrition for the surgical weight loss patient
+- *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
+- <sub>`nutrit-249`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a child with nutritional rickets by daily vitamin D or a single large dose?**
+
+- *When:* Choose treatment
+- *Options:* Daily vitamin D plus calcium / Single large dose plus calcium / Admit for IV calcium then vitamin D
+- *It depends on:* age, calcium level, seizures or spasms, x-ray changes, calcium intake, family ability to give daily doses
+- *AI today:* Early research
+- *Guidance to check:* Pediatric Endocrine Society: global consensus on nutritional rickets
+- <sub>`nutrit-071`, reviewed by an AI specialist</sub>
+
+**🔺 Treat for niacin lack before tests in a malnourished adult with a sun-pattern rash and confusion?**
+
+- *When:* Choose treatment
+- *Options:* Niacin-type vitamin plus thiamine now / Look for carcinoid or a drug cause as well / Several B vitamins by vein when eating is unsafe
+- *It depends on:* alcohol use, diarrhea, isoniazid use, carcinoid history, thiamine given, infection signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-250`, reviewed by an AI specialist</sub>
+
+**🔺 Treat unsteady walking after nitrous oxide use before vitamin B12 results return?**
+
+- *When:* Choose treatment
+- *Options:* B12 injections now and stop nitrous oxide / Injections plus same-day spine MRI / High-dose B12 tablets if injections are refused
+- *It depends on:* amount and last use, weakness or bladder trouble, position sense, spine MRI, homocysteine or methylmalonic acid, vegan diet
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nutrit-251`, reviewed by an AI specialist</sub>
 
 **🟡 Treat vitamin B12 deficiency with injections or high-dose tablets?**
 
@@ -746,16 +2550,18 @@
 - *It depends on:* nerve or memory symptoms, cause of deficiency, stomach or bowel surgery, B12 level, anemia severity, metformin or acid suppressor use
 - *AI today:* Early research
 - *Guidance to check:* BC Guidelines: vitamin B12 deficiency
-- <sub>`nutrit-070`, draft</sub>
+- *Documents:* [Diagnosis, Treatment and Long-Term Management of Vitamin B12 Deficiency in Adults: A Delphi…](https://doi.org/10.3390/jcm13082176) (2024)
+- <sub>`nutrit-070`, reviewed by an AI specialist</sub>
 
-**🔺 Treat a child with nutritional rickets by daily vitamin D or a single large dose?**
+**🟡 Give fat-soluble vitamins as usual tablets, water-mixable form or injection in poor fat absorption?**
 
-- *When:* Choose treatment
-- *Options:* Daily vitamin D plus calcium / Single large dose plus calcium / Admit for IV calcium then vitamin D
-- *It depends on:* age, calcium level, seizures or spasms, x-ray changes, calcium intake, family ability to give daily doses
+- *When:* Dose and deliver
+- *Options:* Higher-dose usual tablets / Water-mixable product / Injection for bleeding or severe lack
+- *It depends on:* bile flow blockage or pancreas failure, INR, night vision, walking or reflexes, current levels, bleeding risk with injection
 - *AI today:* Early research
-- *Guidance to check:* AAP: rickets and vitamin D deficiency in children
-- <sub>`nutrit-071`, draft</sub>
+- *Guidance to check:* AASLD: malnutrition in cirrhosis
+- *Documents:* [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by…](https://doi.org/10.1002/hep.32049) (2021)
+- <sub>`nutrit-252`, reviewed by an AI specialist</sub>
 
 **🟡 Add extra zinc, copper or selenium during long intravenous nutrition or high bowel losses?**
 
@@ -764,7 +2570,119 @@
 - *It depends on:* stool or stoma output, weeks on intravenous nutrition, liver tests, blood levels, inflammation markers, skin or blood count changes
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: trace elements in parenteral nutrition
-- <sub>`nutrit-072`, draft</sub>
+- <sub>`nutrit-072`, reviewed by an AI specialist</sub>
+
+**🟡 Stop a vitamin B6 product when a patient develops numb or burning feet?**
+
+- *When:* Monitor
+- *Options:* Stop B6 products and recheck in months / Stop and test for other nerve causes / Switch to a product without high-dose B6
+- *It depends on:* total daily dose from all products, months of use, diabetes or alcohol, B12 level, isoniazid use, symptom spread
+- *AI today:* Early research
+- *Guidance to check:* NIH: vitamin B6
+- <sub>`nutrit-253`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+171 of 250 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 91 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026) | ADA Obesity Association | 19 | AI opened the full text |
+| [The American Psychiatric Association Practice Guideline for the Treatment of Patients With Eating Disorders](https://doi.org/10.1176/appi.ajp.23180001) (2023) | APA | 14 | AI opened the full text |
+| [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022) | SAHM | 13 | AI opened the full text |
+| [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update) | AGA | 9 | AI saw it only in search results |
+| [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022) | AGA | 8 | AI saw it only in search results |
+| [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020) | ASPEN | 7 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines for the Surgical Weight Loss Patient 2016 Update: Micronutrients](https://doi.org/10.1016/j.soard.2016.12.018) (2017) | ASMBS | 6 | AI read the summary |
+| [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity](https://doi.org/10.1542/peds.2022-060640) (2023) | AAP | 6 | AI saw it only in search results |
+| [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical support of patients undergoing bariatric procedures - 2019 update: cosponsored by American Association of Clinical Endocrinologists/American College of Endocrinology, The Obesity Society, American Society for Metabolic &amp; Bariatric Surgery, Obesity Medicine Association, and American Society of Anesthesiologists](https://doi.org/10.1016/j.soard.2019.10.025) (2020) | AACE/TOS/ASMBS/OMA/ASA | 6 | AI read the summary |
+| [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.32049) (2021) | American Association for the Study of Liver Diseases | 5 | AI opened the full text |
+| [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO): Indications for Metabolic and Bariatric Surgery](https://doi.org/10.1016/j.soard.2022.08.013) (2022) | ASMBS/IFSO | 4 | AI read the summary |
+| [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes: summary and recommendations](https://doi.org/10.1016/j.gie.2024.08.044) (2025) | ASGE | 4 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines for Roux-en-Y gastric bypass](https://doi.org/10.1016/j.soard.2025.01.005) (2025) | ASMBS | 4 | AI read the summary |
+| [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021) | ASPEN | 4 | AI read the summary |
+| [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on refeeding syndrome](https://doi.org/10.1111/1747-0080.70003) (2025) | AuSPEN | 4 | AI read the summary |
+| [A literature review on reoperative metabolic and bariatric surgery for chronic complications: American Society for Metabolic and Bariatric Surgery Clinical Issues Committee and Surgery Revision Task Force](https://doi.org/10.1016/j.soard.2026.05.004) (2026) | ASMBS | 3 | AI read the summary |
+| [Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2267) (2022) | ASPEN | 3 | AI read the summary |
+| [Joint TOS/OMA/OAC Expert Guidance Statement on the Pharmacological Management of United States Adults With Overweight or Obesity Using the GRADE Approach](https://doi.org/10.1002/oby.70164) (2026) | TOS/OMA/OAC | 3 | AI opened the full text |
+| [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in Overweight and Obesity-2026](https://doi.org/10.1136/bmjdrc-2026-006247) (2026) | ADA Obesity Association | 3 | AI opened the full text |
+| [ASMBS pediatric metabolic and bariatric surgery guidelines, 2018](https://doi.org/10.1016/j.soard.2018.03.019) (2018) | ASMBS | 2 | AI read the summary |
+| [ASMBS position statement on the rationale for performance of upper gastrointestinal endoscopy before and after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2021.03.007) (2021) | ASMBS | 2 | AI read the summary |
+| [ASPEN Lipid Injectable Emulsion Safety Recommendations, Part 1: Background and Adult Considerations](https://doi.org/10.1002/ncp.10496) (2020) | ASPEN | 2 | AI read the summary |
+| [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017) | ASPEN | 2 | AI read the summary |
+| [ASPEN lipid injectable emulsion safety recommendations part 2: Neonate and pediatric considerations](https://doi.org/10.1002/ncp.10778) (2021) | ASPEN | 2 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery literature review on risk factors, screening recommendations, and prophylaxis for marginal ulcers after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2024.10.013) (2025) | ASMBS | 2 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery statement on the treatment options for patients with non-response and weight recurrence after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2026.04.002) (2026) | ASMBS | 2 | AI read the summary |
+| [Cancer Cachexia: ASCO Guideline Rapid Recommendation Update](https://doi.org/10.1200/jco.23.01280) (2023) | ASCO | 2 | AI read the summary |
+| [Diagnosis, Treatment and Long-Term Management of Vitamin B12 Deficiency in Adults: A Delphi Expert Consensus](https://doi.org/10.3390/jcm13082176) (2024) | International expert Delphi panel | 2 | AI read the summary |
+| [Guidelines for parenteral nutrition in preterm infants: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2550) (2023) | American Society for Parenteral and Enteral Nutrition | 2 | AI read the summary |
+| [Guidelines for replacement of a balloon gastrostomy tube in infants and pediatric patients: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.70080) (2026) | ASPEN | 2 | AI read the summary |
+| [Imcivree now FDA-approved for acquired hypothalamic obesity](https://epocrates.com/online/article/imcivree-now-fda-approved-for-acquired-hypothalamic-obesity) (2026) | epocrates (FDA news) | 2 | AI saw it only in search results |
+| [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020) | KDOQI and Academy of Nutrition and Dietetics | 2 | AI read the summary |
+| [Optimal clinical management of children receiving dietary therapies for epilepsy: Updated recommendations of the International Ketogenic Diet Study Group](https://doi.org/10.1002/epi4.12225) (2018) | International Ketogenic Diet Study Group | 2 | AI opened the full text |
+| [Pediatric Obesity-Assessment, Treatment, and Prevention: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2016-2573) (2017) | Endocrine Society | 2 | AI read the summary |
+| [Pharmacotherapy in childhood obesity: Key points from the 2023 AAP clinical practice guideline](https://doi.org/10.1016/j.sempedsurg.2026.151608) (2026) | Review of AAP guideline | 2 | AI read the summary |
+| [Replacement of dislodged pediatric balloon gastrostomy tubes: Translating American Society for Parenteral and Enteral Nutrition guidelines into practice](https://doi.org/10.1002/ncp.70215) (2026) | Nutrition in Clinical Practice authors | 2 | AI read the summary |
+| [The American Society for Metabolic and Bariatric Surgery (ASMBS) updated position statement on perioperative venous thromboembolism prophylaxis in bariatric surgery](https://doi.org/10.1016/j.soard.2021.10.023) (2022) | ASMBS | 2 | AI saw it only in search results |
+| [2023 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting: Carbohydrate-containing Clear Liquids with or without Protein, Chewing Gum, and Pediatric Fasting Duration-A Modular Update of the 2017 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting](https://doi.org/10.1097/aln.0000000000004381) (2023) | ASA | 1 | AI read the summary |
+| [2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs)](https://doi.org/10.1136/bjsports-2023-106994) (2023) | International Olympic Committee | 1 | AI read the summary |
+| [2025 Parenteral Nutrition Product Shortage Recommendations: Lipid Injectable Emulsions](https://nutritioncare.org/wp-content/uploads/2024/12/PN-Lipid-Injectable-Emulsion-Product-Shortage-Considerations-2025.pdf) (2025) | ASPEN | 1 | AI saw it only in search results |
+| [2027 American Society of Anesthesiologists Practice Advisory for Preoperative Assessment and Optimization](https://doi.org/10.1097/aln.0000000000006371) (2027) | ASA | 1 | AI read the summary |
+| [6 GLP-1 safety actions the FDA took in 2026](https://www.beckershospitalreview.com/glp-1s/6-glp-1-safety-actions-the-fda-took-in-2026/) (2026) | Becker's Hospital Review | 1 | AI saw it only in search results |
+| [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021) | ACG | 1 | AI read the summary |
+| [ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy](https://doi.org/10.1097/aog.0000000000002456) (2018) | ACOG | 1 | AI read the summary |
+| [AGA Clinical Practice Update on Diet and Nutritional Therapies in Patients With Inflammatory Bowel Disease: Expert Review](https://doi.org/10.1053/j.gastro.2023.11.303) (2024) | AGA | 1 | AI read the summary |
+| [AGA Rapid Clinical Practice Update on the Management of Patients Taking GLP-1 Receptor Agonists Prior to Endoscopy: Communication](https://doi.org/10.1016/j.cgh.2023.11.002) (2024) | AGA | 1 | AI read the summary |
+| [ASMBS literature review &amp; clinical guidelines on prevention, diagnosis, and treatment of Wernicke's encephalopathy and Wernicke-Korsakoff syndrome](https://doi.org/10.1016/j.soard.2025.03.009) (2025) | ASMBS | 1 | AI read the summary |
+| [ASMBS literature review on the treatment of marginal ulcers after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2024.10.003) (2025) | ASMBS | 1 | AI read the summary |
+| [ASMBS statement on metabolic and bariatric surgery for beneficiaries of Centers for Medicare and Medicaid Services with a review of the literature](https://doi.org/10.1016/j.soard.2023.09.013) (2023) | ASMBS | 1 | AI read the summary |
+| [American Association of Clinical Endocrinology Consensus Statement: Algorithm for the Evaluation and Treatment of Adults with Obesity/Adiposity-Based Chronic Disease - 2025 Update](https://doi.org/10.1016/j.eprac.2025.07.017) (2025) | AACE | 1 | AI read the summary |
+| [American Society for Gastrointestinal Endoscopy position statement on periendoscopic management of patients on glucagon-like peptide-1 receptor agonists and sodium-glucose cotransporter-2 inhibitors](https://doi.org/10.1016/j.gie.2024.10.057) (2025) | ASGE | 1 | AI saw it only in search results |
+| [American Society for Gastrointestinal Endoscopy-European Society of Gastrointestinal Endoscopy guideline on primary endoscopic bariatric and metabolic therapies for adults with obesity](https://doi.org/10.1055/a-2292-2494) (2024) | ASGE/ESGE | 1 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery and American Hernia Society consensus guideline on bariatric surgery and hernia surgery](https://doi.org/10.1016/j.soard.2018.07.005) (2018) | ASMBS/AHS | 1 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery literature review on prevention, diagnosis, and management of internal hernias after Roux-en-Y gastric bypass](https://doi.org/10.1016/j.soard.2023.03.019) (2023) | ASMBS | 1 | AI saw it only in search results |
+| [American Society for Metabolic and Bariatric Surgery position statement on one-anastomosis gastric bypass](https://doi.org/10.1016/j.soard.2023.11.003) (2024) | ASMBS | 1 | AI read the summary |
+| [American Society for Metabolic and Bariatric Surgery review of endobariatric procedures](https://doi.org/10.1016/j.soard.2025.10.001) (2026) | ASMBS | 1 | AI read the summary |
+| [Blenderized tube feedings: Practice recommendations from the American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/ncp.11055) (2023) | ASPEN | 1 | AI read the summary |
+| [Clinical Practice Guideline for Diagnosis and Management of Faltering Weight](https://doi.org/10.1542/peds.2025-075764) (2026) | AAP/NASPGHAN | 1 | AI read the summary |
+| [Clinical practice guidelines for enhanced recovery after colon and rectal surgery from the American Society of Colon and Rectal Surgeons and the Society of American Gastrointestinal and Endoscopic Surgeons](https://doi.org/10.1007/s00464-022-09758-x) (2023) | American Society of Colon and Rectal Surgeons; SAGES | 1 | AI read the summary |
+| [Clinical practice guidelines for the diagnosis and management of intravascular catheter-related infection: 2009 Update by the Infectious Diseases Society of America](https://doi.org/10.1086/599376) (2009) | IDSA | 1 | AI read the summary |
+| [Dietary Interventions to Treat Type 2 Diabetes in Adults with a Goal of Remission: An Expert Consensus Statement from the American College of Lifestyle Medicine](https://doi.org/10.1177/15598276221087624) (2022) | American College of Lifestyle Medicine | 1 | AI read the summary |
+| [Dietary Supplements and Life Stages: Pregnancy - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/) (2026) | NIH Office of Dietary Supplements | 1 | AI saw it only in search results |
+| [FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications](https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp) (2026) | FDA | 1 | AI saw it only in search results |
+| [FDA approves Glemway, a combination of two peptides, for treatment of obesity](https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity) (2026) | Healio | 1 | AI saw it only in search results |
+| [GLIM consensus approach to diagnosis of malnutrition: A 5-year update](https://doi.org/10.1002/jpen.2756) (2025) | GLIM (ASPEN and partner societies) | 1 | AI read the summary |
+| [Guidelines for nutrition in adults with head and neck cancer: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.70067) (2026) | ASPEN | 1 | AI read the summary |
+| [Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2016-2118) (2016) | Endocrine Society | 1 | AI saw it only in search results |
+| [Infant Botulism Outbreak Linked to Powdered Infant Formula, June 2026](https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-june-2026/index.html) (2026) | CDC | 1 | AI saw it only in search results |
+| [International society of sports nutrition position stand: energy drinks and energy shots](https://doi.org/10.1080/15502783.2023.2171314) (2023) | International Society of Sports Nutrition | 1 | AI read the summary |
+| [Iodine - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Iodine) (2026) | NIH Office of Dietary Supplements | 1 | AI saw it only in search results |
+| [Literature review on antiobesity medication use for metabolic and bariatric surgery patients from the American Society for Metabolic and Bariatric Surgery Clinical Issues Committee](https://doi.org/10.1016/j.soard.2022.07.002) (2022) | ASMBS | 1 | AI read the summary |
+| [Malnutrition risk screening in adult oncology outpatients: An ASPEN systematic review and clinical recommendations](https://doi.org/10.1002/jpen.2688) (2024) | ASPEN | 1 | AI read the summary |
+| [Managing Hyperphagia in Prader-Willi Syndrome](https://www.pdr.net/edrug-updates/jun2025) (2025) | PDR | 1 | AI saw it only in search results |
+| [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With Kidney Stones and Dietary Management of Patients With Calcium Stones](https://doi.org/10.1097/ju.0000000000005227) (2026) | AUA | 1 | AI read the summary |
+| [Metabolic bone changes after bariatric surgery: 2020 update, American Society for Metabolic and Bariatric Surgery Clinical Issues Committee position statement](https://doi.org/10.1016/j.soard.2020.09.031) (2021) | ASMBS | 1 | AI saw it only in search results |
+| [Most patients can continue diabetes, weight loss GLP-1 drugs before surgery, those at highest risk for GI problems should follow liquid diet before procedure](https://www.eurekalert.org/news-releases/1063110) (2024) | ASA, AGA, ASMBS, ISPCOP and SAGES | 1 | AI saw it only in search results |
+| [Multivitamin/mineral Supplements - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional/) (2026) | NIH Office of Dietary Supplements | 1 | AI saw it only in search results |
+| [North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Position Paper: Plant-based Milks](https://doi.org/10.1097/mpg.0000000000002799) (2020) | North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition | 1 | AI read the summary |
+| [Optimal clinical management of children receiving ketogenic parenteral nutrition: a clinical practice guide](https://doi.org/10.1111/dmcn.14306) (2020) | International expert group | 1 | AI read the summary |
+| [Outbreak Investigation of Infant Botulism: Infant Formula (November 2025)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025) (2025) | FDA | 1 | AI saw it only in search results |
+| [Outbreak Investigation of Infant Botulism: Powdered Infant Formula (June 2026)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-powdered-infant-formula-june-2026) (2026) | FDA | 1 | AI saw it only in search results |
+| [Prevention, Screening, Diagnosis, and Treatment of Iron Deficiency and Iron Deficiency Anemia in Infants, Children, and Adolescents: Clinical Report](https://doi.org/10.1542/peds.2026-077414) (2026) | AAP | 1 | AI read the summary |
+| [Promoting Human Milk and Breastfeeding for the Very Low Birth Weight Infant: Clinical Report](https://doi.org/10.1542/peds.2025-073625) (2026) | AAP | 1 | AI read the summary |
+| [Providing a Primary Care Medical Home for Children and Youth With Cerebral Palsy](https://doi.org/10.1542/peds.2022-060055) (2022) | AAP | 1 | AI read the summary |
+| [Recognizing and Responding to Medical Neglect: Clinical Report](https://doi.org/10.1542/peds.2026-079368) (2026) | AAP | 1 | AI read the summary |
+| [Screening for Eating Disorders in Adolescents and Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2022.1806) (2022) | US Preventive Services Task Force | 1 | AI read the summary |
+| [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 1 | AI saw it only in search results |
+| [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013) | AAP | 1 | AI read the summary |
+| [Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgae290) (2024) | Endocrine Society | 1 | AI read the summary |
+| [Weight stigma and bias: standards of care in overweight and obesity-2025](https://doi.org/10.1136/bmjdrc-2025-004962) (2025) | ADA Obesity Association | 1 | AI read the summary |
+| [clinician.nejm.org (search result gave no article title)](https://clinician.nejm.org/CLINdwNA60014) (2026) | NEJM Clinician | 1 | AI saw it only in search results |
 
 </details>
 
@@ -772,6 +2690,16 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Test an infant with severe eczema before peanut is first eaten? ([Allergy and immunology](allergy-and-immunology.md))
+- Which step first for fasting triglycerides over 500 without pancreatitis? ([Cardiology](cardiology.md))
+- Feed at full calories, or deliberately less, in the first ICU week? ([Critical care](critical-care.md))
+- Start tube feeding while the patient is still on vasopressors? ([Critical care](critical-care.md))
+- Feed by mouth, by tube or through a vein in acute pancreatitis? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Place a feeding tube in advanced dementia when eating declines? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))
+- Tell a person with kidney disease and high potassium to avoid fruit and vegetables, or look elsewhere first? ([Nephrology](nephrology.md))
 - Give probiotics to a very preterm baby to prevent bowel disease? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Offer weight-loss medicine or surgery to an adolescent with obesity? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- Supplement a breastfed newborn who has lost 8 to 10 percent of birth weight? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- Use donor milk or preterm formula when a very preterm baby's own mother's milk runs short? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- Add backup or switch from the pill when starting tirzepatide or an antiseizure drug? ([Primary care and prevention](primary-care-and-prevention.md))
+- Test for liver scarring or sleep apnea at a first visit for obesity? ([Primary care and prevention](primary-care-and-prevention.md))

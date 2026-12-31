@@ -4,14 +4,49 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/critical-care.md)
 
-**68 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
+**240 decisions across 41 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 32 · 🔺 Clinician decides: 35
+🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 91 · 🔺 Clinician decides: 148
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute kidney injury</b> (2)</summary>
+<summary><b>Abdominal compartment syndrome</b> (3)</summary>
+
+**🟡 Start regular bladder pressure checks in this ICU patient?**
+
+- *When:* Choose tests
+- *Options:* check now and every few hours / check once and recheck if worse / examine only
+- *It depends on:* large-volume fluid, recent abdominal surgery or injury, severe pancreatitis or burn, falling urine output, rising ventilator pressure, tense belly
+- *AI today:* Early research
+- *Guidance to check:* Abdominal Compartment Society: abdominal compartment syndrome
+- *Documents:* [Intra-abdominal Hypertension and the Abdominal Compartment Syndrome: Updated Consensus…](https://www.wsacs.org/wp-content/uploads/2021/04/2013-Guidelines-slide-set.pdf) (2013)
+- <sub>`critic-069`, reviewed by an AI specialist</sub>
+
+**🔺 Which step before surgery for rising belly pressure with early organ trouble?**
+
+- *When:* Choose treatment
+- *Options:* empty stomach and bowel with deeper sedation / drain fluid by catheter / short trial of paralysis / call the surgeon now
+- *It depends on:* bladder pressure trend, ascites or blood on ultrasound, bowel gas, sedation depth, fluid balance, recent surgery
+- *AI today:* Early research
+- *Guidance to check:* Abdominal Compartment Society: abdominal compartment syndrome
+- *Documents:* [Intra-abdominal Hypertension and the Abdominal Compartment Syndrome: Updated Consensus…](https://www.wsacs.org/wp-content/uploads/2021/04/2013-Guidelines-slide-set.pdf) (2013)
+- <sub>`critic-070`, reviewed by an AI specialist</sub>
+
+**🔺 Raise ventilator pressures or treat the belly first when a tense abdomen drops oxygen?**
+
+- *When:* Dose and deliver
+- *Options:* lower the belly pressure / raise end-expiratory pressure and accept a higher plateau / head-up position with paralysis / do both and call the surgeon
+- *It depends on:* bladder pressure, plateau and driving pressure, oxygenation, blood pressure, body position, lung injury
+- *AI today:* Early research
+- *Guidance to check:* Abdominal Compartment Society: abdominal compartment syndrome
+- *Documents:* [Intra-abdominal Hypertension and the Abdominal Compartment Syndrome: Updated Consensus…](https://www.wsacs.org/wp-content/uploads/2021/04/2013-Guidelines-slide-set.pdf) (2013)
+- <sub>`critic-071`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Acute kidney injury</b> (5)</summary>
 
 **🔺 Start dialysis now without an emergency trigger, or watch and wait?**
 
@@ -20,6 +55,7 @@
 - *It depends on:* potassium, pH, urea, fluid overload, urine output trend, bleeding risk
 - *AI today:* Early research
 - *Guidance to check:* NKF: KDOQI commentary on acute kidney injury
+- *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
 - <sub>`critic-001`, reviewed by an AI specialist</sub>
 
 **🔺 Continuous or intermittent dialysis for this unstable patient?**
@@ -29,12 +65,105 @@
 - *It depends on:* vasopressor dose, brain swelling, potassium urgency, clotting, staffing
 - *AI today:* Early research
 - *Guidance to check:* NKF: KDOQI commentary on acute kidney injury
+- *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
 - <sub>`critic-002`, reviewed by an AI specialist</sub>
+
+**🟡 How fast to remove fluid during continuous dialysis in a patient on a vasopressor?**
+
+- *When:* Dose and deliver
+- *Options:* slow steady removal / faster removal with more vasopressor / no net removal for now
+- *It depends on:* vasopressor dose, fluid overload, body weight, oxygen need, lactate, pressure during earlier removal
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-072`, reviewed by an AI specialist</sub>
+
+**🟡 Which vein for a temporary dialysis catheter in ICU?**
+
+- *When:* Dose and deliver
+- *Options:* right neck vein / groin vein / left neck vein
+- *It depends on:* clotting, body mass, neck lines or tracheostomy, future fistula need, ability to lie flat, mobility
+- *AI today:* Early research
+- *Guidance to check:* NKF: vascular access; NKF: KDOQI commentary on acute kidney injury
+- <sub>`critic-073`, reviewed by an AI specialist</sub>
+
+**🟡 What to change when the dialysis circuit keeps clotting?**
+
+- *When:* Monitor
+- *Options:* move or replace the catheter / change the anticoagulant / change flow or dilution settings / switch to intermittent dialysis
+- *It depends on:* filter life, catheter site and flow, access pressures, filtration fraction, platelets, current anticoagulant
+- *AI today:* Early research
+- *Guidance to check:* NKF: KDOQI commentary on acute kidney injury
+- <sub>`critic-074`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Acute respiratory distress syndrome</b> (6)</summary>
+<summary><b>Acute liver failure in ICU</b> (6)</summary>
+
+**🔺 Place a brain pressure monitor in acute liver failure with deep coma?**
+
+- *When:* Choose tests
+- *Options:* no monitor, use exam, CT and noninvasive tests / pressure monitor after clotting support / monitor only if transplant is planned
+- *It depends on:* coma depth, pupils, clotting, platelets, transplant plan, ability to follow by exam or ultrasound
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU…](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023)
+- <sub>`critic-075`, reviewed by an AI specialist</sub>
+
+**🔺 Continue full organ support in acute-on-chronic liver failure when transplant is not an option?**
+
+- *When:* Choose treatment
+- *Options:* full support while a trigger is treated / time-limited trial / no new organ support / comfort-focused care
+- *It depends on:* number of failing organs, trend over several days, reversible trigger, infection, firm transplant decision, patient's wishes
+- *AI today:* Early research
+- *Guidance to check:* AASLD: acute-on-chronic liver failure; AASLD: palliative care in decompensated cirrhosis
+- *Documents:* [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated…](https://doi.org/10.1002/hep.32378) (2022)
+- <sub>`critic-076`, reviewed by an AI specialist</sub>
+
+**🟡 Correct a high INR before a line or procedure in liver failure?**
+
+- *When:* Choose treatment
+- *Options:* go ahead without plasma / give products guided by clot-strength test / fibrinogen or platelets only / plasma
+- *It depends on:* procedure bleeding risk, active bleeding, platelets, fibrinogen, clot-strength test, volume overload
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU; AASLD: vascular liver disorders and procedural bleeding
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU:…](https://doi.org/10.1097/ccm.0000000000004192) (2020)
+- <sub>`critic-077`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate now for worsening confusion in acute liver failure?**
+
+- *When:* Choose treatment
+- *Options:* intubate now / hourly checks without intubation / intubate before transfer
+- *It depends on:* confusion grade and pace, airway reflexes, agitation, ammonia, brain swelling signs, transfer planned
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU; ACG: acute liver failure
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU…](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023)
+- <sub>`critic-078`, reviewed by an AI specialist</sub>
+
+**🔺 Start continuous dialysis or plasma exchange for high ammonia before kidneys fail?**
+
+- *When:* Choose treatment
+- *Options:* continuous dialysis now / plasma exchange / both / wait for a kidney trigger
+- *It depends on:* ammonia level and trend, confusion grade, kidney function, transplant listing, blood pressure, local service
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU…](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023)
+- <sub>`critic-079`, reviewed by an AI specialist</sub>
+
+**🔺 Start hypertonic saline to prevent brain swelling in acute liver failure?**
+
+- *When:* Choose treatment
+- *Options:* raise sodium with hypertonic saline / keep sodium normal and watch / single dose of mannitol or saline only if signs appear
+- *It depends on:* confusion grade, ammonia, sodium now, kidney failure, vasopressor need, pupils
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU…](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023)
+- <sub>`critic-080`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Acute respiratory distress syndrome</b> (16)</summary>
 
 **🟡 Is new shadowing in both lungs respiratory distress syndrome, heart failure, or another treatable disease?**
 
@@ -45,32 +174,63 @@
 - *Guidance to check:* ATS: ARDS global definition
 - <sub>`critic-003`, reviewed by an AI specialist</sub>
 
-**🟡 Turn the patient prone, or optimize the ventilator longer?**
+**🔺 Drain, or watch, air found around the lung of a ventilated patient?**
 
 - *When:* Choose treatment
-- *Options:* prone now / optimize and reassess / contraindicated so escalate
-- *It depends on:* oxygenation ratio, hours since intubation, unstable spine, open abdomen, pregnancy, staffing
+- *Options:* Chest tube now / Needle or finger decompression first if collapsing / Lower airway pressure and repeat imaging
+- *It depends on:* blood pressure, size on imaging, airway pressure, rise in oxygen need, air under the skin, planned transfer or prone turn
 - *AI today:* Early research
-- *Guidance to check:* ATS: mechanical ventilation in ARDS
-- <sub>`critic-004`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- <sub>`critic-081`, reviewed by an AI specialist</sub>
 
 **🔺 Refer for an external artificial lung (veno-venous ECMO) in refractory respiratory failure?**
 
 - *When:* Choose treatment
-- *Options:* refer now / prone and paralysis first / not a candidate
+- *Options:* Refer now / Prone, paralysis and higher end-expiratory pressure first / Continue ventilator care without referral
 - *It depends on:* oxygenation ratio, pH, days ventilated, age, reversibility, bleeding risk
 - *AI today:* Validated tools
-- *Guidance to check:* ATS: mechanical ventilation in ARDS; ELSO: adult respiratory failure
+- *Guidance to check:* ATS: management of ARDS; ELSO: adult respiratory failure
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024)
 - <sub>`critic-005`, reviewed by an AI specialist</sub>
+
+**🟡 Start a corticosteroid course in respiratory distress syndrome?**
+
+- *When:* Choose treatment
+- *Options:* Start a steroid course early / Withhold and treat the cause / Test for influenza and fungus before deciding
+- *It depends on:* cause of lung injury, days since onset, influenza or fungal infection, shock, glucose, immune suppression
+- *AI today:* Early research
+- *Guidance to check:* SCCM: corticosteroids in sepsis, ARDS and pneumonia; ATS: management of ARDS
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024); [2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory…](https://doi.org/10.1097/ccm.0000000000006172) (2024)
+- <sub>`critic-082`, reviewed by an AI specialist</sub>
 
 **🟡 Start a paralytic infusion in early severe respiratory distress syndrome?**
 
 - *When:* Choose treatment
-- *Options:* paralytic infusion / deeper sedation only / intermittent doses
+- *Options:* Paralytic infusion with deep sedation / Intermittent paralytic doses / Light sedation without paralysis / Deeper sedation only
 - *It depends on:* oxygenation ratio, ventilator dyssynchrony, sedation depth, plateau pressure, hours since onset
 - *AI today:* Early research
-- *Guidance to check:* ATS: management of ARDS; SCCM: neuromuscular blockade in critically ill adults
+- *Guidance to check:* ATS: management of ARDS; SCCM: neuromuscular blockade in ARDS
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024); [Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade…](https://doi.org/10.1097/ccm.0000000000007002) (2026)
 - <sub>`critic-006`, reviewed by an AI specialist</sub>
+
+**🔺 Try an inhaled lung vessel dilator in an adult whose oxygen stays dangerously low?**
+
+- *When:* Choose treatment
+- *Options:* Short trial and stop if no response / Prone and paralysis first / Refer for external lung support without a trial
+- *It depends on:* oxygenation ratio, right heart failure, prone and paralysis already tried, kidney function, time to an ECMO center, methemoglobin
+- *AI today:* Early research
+- *Guidance to check:* SCCM: COVID-19 in critically ill adults
+- <sub>`critic-083`, reviewed by an AI specialist</sub>
+
+**🔺 Turn the patient prone, or optimize the ventilator longer?**
+
+- *When:* Choose treatment
+- *Options:* Prone now / Optimize pressure and sedation then reassess / Refer for ECMO when prone is unsafe
+- *It depends on:* oxygenation ratio, hours since intubation, unstable spine, open abdomen, pregnancy, staffing
+- *AI today:* Early research
+- *Guidance to check:* ATS: management of ARDS
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024)
+- <sub>`critic-004`, reviewed by an AI specialist</sub>
 
 **🔺 Which next step for a ventilated child whose severe respiratory distress syndrome is getting worse?**
 
@@ -79,7 +239,18 @@
 - *It depends on:* oxygenation index, driving pressure, days ventilated, air leak, heart function, immune status
 - *AI today:* Early research
 - *Guidance to check:* PALICC: pediatric acute respiratory distress syndrome; ELSO: pediatric respiratory failure
+- *Documents:* [Executive Summary of the Second International Guidelines for the Diagnosis and Management of…](https://doi.org/10.1097/pcc.0000000000003147) (2023)
 - <sub>`critic-007`, reviewed by an AI specialist</sub>
+
+**🔺 Accept high carbon dioxide from small breaths, or change treatment as blood pH falls?**
+
+- *When:* Dose and deliver
+- *Options:* Accept within pH limits / Raise breathing rate and cut dead space / Give bicarbonate selectively / Refer for external lung support
+- *It depends on:* blood pH and trend, right heart strain, raised brain pressure, pregnancy, potassium, child or adult
+- *AI today:* Early research
+- *Guidance to check:* ATS: mechanical ventilation in ARDS; PALICC: pediatric acute respiratory distress syndrome
+- *Documents:* [Executive Summary of the Second International Guidelines for the Diagnosis and Management of…](https://doi.org/10.1097/pcc.0000000000003147) (2023)
+- <sub>`critic-084`, reviewed by an AI specialist</sub>
 
 **🟡 Lower the breath size further when plateau pressure stays high despite standard settings?**
 
@@ -88,17 +259,111 @@
 - *It depends on:* plateau pressure, driving pressure, predicted body weight, pH, carbon dioxide, brain injury
 - *AI today:* Early research
 - *Guidance to check:* ATS: mechanical ventilation in ARDS; NHLBI: ARDS Network ventilator protocol
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024)
 - <sub>`critic-008`, reviewed by an AI specialist</sub>
+
+**🟡 Which way to set end-expiratory pressure in moderate to severe lung injury?**
+
+- *When:* Dose and deliver
+- *Options:* Higher-pressure table without recruitment maneuvers / Titrate to driving pressure or lung compliance / Guide by esophageal pressure / Keep pressure lower
+- *It depends on:* oxygenation ratio, oxygen gain after a pressure change, driving pressure, blood pressure and right heart function, body weight, air leak
+- *AI today:* Early research
+- *Guidance to check:* ATS: management of ARDS
+- *Documents:* [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An…](https://doi.org/10.1164/rccm.202311-2011st) (2024)
+- <sub>`critic-085`, reviewed by an AI specialist</sub>
+
+**🔺 Continue external lung support when the lungs are not recovering after weeks?**
+
+- *When:* Monitor
+- *Options:* Continue with a set review date / Transfer for lung transplant evaluation / Move to comfort care
+- *It depends on:* days on support, lung compliance trend, scarring on CT, other organ failure, transplant eligibility, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ELSO: adult respiratory failure
+- *Documents:* [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery…](https://doi.org/10.1097/mat.0000000000002707) (2026)
+- <sub>`critic-086`, reviewed by an AI specialist</sub>
+
+**🔺 Lower, stop or change blood thinning when a patient on external lung support bleeds?**
+
+- *When:* Monitor
+- *Options:* Lower the target / Stop and run without anticoagulant / Change to a direct thrombin inhibitor / Keep dose and treat a local site
+- *It depends on:* bleeding site and rate, circuit clotting, clotting tests and platelets, blood flow through circuit, recent clot, platelet fall from heparin
+- *AI today:* Early research
+- *Guidance to check:* ELSO: anticoagulation in extracorporeal life support
+- <sub>`critic-087`, reviewed by an AI specialist</sub>
+
+**🟡 Remove fluid with a diuretic, or wait, once shock is settling?**
+
+- *When:* Monitor
+- *Options:* Diuretic to a negative balance / Stop extra fluids only / Wait while shock continues / Remove fluid by dialysis if urine output fails
+- *It depends on:* vasopressor need, cumulative fluid balance, oxygen need, creatinine and urine output, lactate, sodium
+- *AI today:* Early research
+- *Guidance to check:* NHLBI: ARDS Network fluid management
+- <sub>`critic-088`, reviewed by an AI specialist</sub>
+
+**🔺 Turn a prone patient back early when a complication develops?**
+
+- *When:* Monitor
+- *Options:* Turn back at once / Treat in the prone position / Finish a shortened session
+- *It depends on:* type of problem, breathing tube position, blood pressure and rhythm, oxygen gain since turning, hours prone, trained staff present
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-089`, reviewed by an AI specialist</sub>
+
+**🟡 What to change first when a patient and the ventilator are out of step?**
+
+- *When:* Monitor
+- *Options:* Adjust trigger, flow or breath time / Treat pain and deepen sedation / Change ventilator mode / Give a paralytic
+- *It depends on:* mismatch type on waveforms, breath stacking, delivered breath size, breathing drive and acidosis, pain or anxiety, sedation score
+- *AI today:* Early research
+- *Guidance to check:* AARC: patient-ventilator assessment
+- <sub>`critic-090`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Acute respiratory failure</b> (4)</summary>
+<summary><b>Acute respiratory failure</b> (12)</summary>
+
+**🟡 Order an arterial blood gas when the oximeter looks fine but the patient does not?**
+
+- *When:* Choose tests
+- *Options:* Arterial blood gas with co-oximetry / Move or change the probe and recheck / Continue and trend
+- *It depends on:* skin pigmentation, blood flow to the finger, carbon monoxide or methemoglobin risk, breathing effort, lactate, waveform quality
+- *AI today:* Early research
+- *Guidance to check:* FDA: pulse oximeter accuracy
+- <sub>`critic-091`, reviewed by an AI specialist</sub>
+
+**🔺 Ask an awake patient on high-flow oxygen to lie prone, or intubate?**
+
+- *When:* Choose treatment
+- *Options:* Awake prone sessions with a review time / High-flow oxygen without turning / Intubate now
+- *It depends on:* cause such as COVID-19, oxygen need, breathing effort, alertness, ability to turn unaided, hours without improvement
+- *AI today:* Early research
+- *Guidance to check:* SCCM: COVID-19 in critically ill adults
+- <sub>`critic-092`, reviewed by an AI specialist</sub>
+
+**🔺 Escalate an infant with bronchiolitis failing high-flow oxygen to mask pressure support or intubation?**
+
+- *When:* Choose treatment
+- *Options:* continuous airway pressure / intubate / continue high-flow with timed review
+- *It depends on:* breathing rate and effort, apnea episodes, oxygen need, carbon dioxide level, age and prematurity, feeding
+- *AI today:* Early research
+- *Guidance to check:* AAP: bronchiolitis; CPS: bronchiolitis
+- <sub>`critic-052`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate a child with severe croup, or give more nebulized epinephrine?**
+
+- *When:* Choose treatment
+- *Options:* Repeat nebulized epinephrine after steroid / High-flow oxygen or heliox as a bridge / Controlled intubation by an airway expert
+- *It depends on:* stridor at rest, tiredness, alertness, oxygen level, response to doses given, toxic look with thick secretions
+- *AI today:* Early research
+- *Guidance to check:* CPS: croup
+- *Documents:* [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017)
+- <sub>`critic-093`, reviewed by an AI specialist</sub>
 
 **🔺 Intubate now, or continue high-flow oxygen or mask ventilation a little longer?**
 
-- *When:* Triage
-- *Options:* intubate / high-flow oxygen / mask ventilation / awake prone positioning
+- *When:* Choose treatment
+- *Options:* intubate / continue high-flow oxygen with a timed review / change to mask ventilation
 - *It depends on:* breathing rate, oxygen saturation to inspired oxygen ratio, effort, alertness, secretions, trend
 - *AI today:* Validated tools
 - *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure; ACP: high-flow nasal oxygen
@@ -112,16 +377,54 @@
 - *It depends on:* blood pressure, shock type, catecholamine exhaustion, adrenal risk, brain injury
 - *AI today:* Early research
 - *Guidance to check:* SCCM: rapid sequence intubation in the critically ill adult
+- *Documents:* [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation…](https://doi.org/10.1097/ccm.0000000000006000) (2023); [Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults](https://doi.org/10.1056/nejmoa2511420) (2026)
 - <sub>`critic-010`, reviewed by an AI specialist</sub>
 
-**🔺 Escalate an infant with bronchiolitis failing high-flow oxygen to mask pressure support or intubation?**
+**🔺 Offer mask breathing support to a patient who does not want intubation?**
 
 - *When:* Choose treatment
-- *Options:* continuous airway pressure / intubate / continue high-flow with timed review
-- *It depends on:* breathing rate and effort, apnea episodes, oxygen need, carbon dioxide level, age and prematurity, feeding
+- *Options:* Time-limited trial aimed at recovery / Mask or high-flow oxygen for comfort only / Oxygen and medicine for breathlessness without a mask
+- *It depends on:* reversible cause, patient's goals, distress, alertness, mask tolerance, frailty
+- *AI today:* Human judgment
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-094`, reviewed by an AI specialist</sub>
+
+**🔺 Stop mask support and intubate a child with acute lung injury after a trial?**
+
+- *When:* Choose treatment
+- *Options:* Intubate / Continue with a timed review / Change mask, mode or light sedation
+- *It depends on:* hours on mask support, breathing and heart rate trend, oxygen saturation to inspired oxygen ratio, alertness, other organ failure, immune deficiency
 - *AI today:* Early research
-- *Guidance to check:* AAP: bronchiolitis; CPS: bronchiolitis
-- <sub>`critic-052`, draft</sub>
+- *Guidance to check:* PALICC: pediatric acute respiratory distress syndrome
+- *Documents:* [Executive Summary of the Second International Guidelines for the Diagnosis and Management of…](https://doi.org/10.1097/pcc.0000000000003147) (2023)
+- <sub>`critic-095`, reviewed by an AI specialist</sub>
+
+**🔺 Which first breathing support for low oxygen without high carbon dioxide?**
+
+- *When:* Choose treatment
+- *Options:* High-flow nasal oxygen / CPAP or mask pressure support / Helmet support where staff are trained / Standard oxygen with close review
+- *It depends on:* likely cause such as heart failure or pneumonia, breathing effort, oxygenation ratio, alertness and secretions, immune suppression, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure; ACP: high-flow nasal oxygen
+- <sub>`critic-096`, reviewed by an AI specialist</sub>
+
+**🟡 Which oxygen saturation target for this adult on oxygen or a ventilator?**
+
+- *When:* Dose and deliver
+- *Options:* Middle range avoiding extremes / Lower range for carbon dioxide retainers / Highest oxygen for carbon monoxide or gas-filled spaces
+- *It depends on:* carbon dioxide retention, acute brain injury or heart attack, carbon monoxide exposure, pregnancy, oximeter reliability, lung injury severity
+- *AI today:* Early research
+- *Guidance to check:* AARC: oxygen use in acute care
+- <sub>`critic-097`, reviewed by an AI specialist</sub>
+
+**🔺 How to help a restless patient who keeps pulling off the breathing mask?**
+
+- *When:* Monitor
+- *Options:* Change mask, settings or coaching / Light dexmedetomidine with close monitoring / Swap to high-flow oxygen / Intubate
+- *It depends on:* alertness, oxygen and carbon dioxide trend, vomiting risk, mask fit and leak, pain or withdrawal, treatment limits
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-098`, reviewed by an AI specialist</sub>
 
 **🟡 Is the breathing tube correctly placed on chest X-ray, or should it be moved?**
 
@@ -135,58 +438,175 @@
 </details>
 
 <details>
-<summary><b>Anticoagulant bleeding</b> (1)</summary>
+<summary><b>Anticoagulant bleeding</b> (4)</summary>
+
+**🔺 Give protamine for bleeding on heparin, or stop the drug and wait?**
+
+- *When:* Choose treatment
+- *Options:* full protamine / partial protamine for injected heparin / stop heparin and watch
+- *It depends on:* heparin type, hours since last dose, bleeding site and rate, kidney function, fish or protamine allergy, clot or circuit risk
+- *AI today:* Early research
+- *Guidance to check:* NCS: reversal of antithrombotics in intracranial hemorrhage; FDA: protamine sulfate label
+- <sub>`critic-099`, reviewed by an AI specialist</sub>
 
 **🔺 Reverse a factor Xa blocker in life-threatening bleeding now that andexanet is off the US market?**
 
 - *When:* Choose treatment
-- *Options:* prothrombin complex concentrate / supportive care and bleeding control only
-- *It depends on:* drug and last dose time, bleeding site, kidney function, clot risk, drug level if available
+- *Options:* four-factor prothrombin complex / activated prothrombin complex / charcoal if just taken plus prothrombin complex / supportive care and bleeding control only
+- *It depends on:* drug and last dose time, bleeding site, kidney function, clot risk, drug level if available, urgent surgery planned
 - *AI today:* Early research
-- *Guidance to check:* ACC: bleeding on oral anticoagulants; FDA: Andexxa safety communication
-- <sub>`critic-053`, draft</sub>
+- *Guidance to check:* CHEST: bleeding on oral anticoagulants; NCS/SCCM: antithrombotic-associated intracranial hemorrhage
+- *Documents:* [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral…](https://doi.org/10.1016/j.chest.2026.11.048) (2026); [Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline…](https://doi.org/10.1007/s12028-026-02601-4) (2026)
+- <sub>`critic-053`, reviewed by an AI specialist</sub>
+
+**🔺 Which reversal for life-threatening bleeding on dabigatran when kidneys are failing?**
+
+- *When:* Choose treatment
+- *Options:* idarucizumab / prothrombin complex if no antidote / antidote then dialysis for rebound / stop the drug and control bleeding
+- *It depends on:* last dose time, kidney function, clotting or drug level, bleeding site, antidote in stock, clot risk
+- *AI today:* Early research
+- *Guidance to check:* CHEST: bleeding on oral anticoagulants; FDA: Praxbind label
+- *Documents:* [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral…](https://doi.org/10.1016/j.chest.2026.11.048) (2026)
+- <sub>`critic-100`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for major bleeding after thrombolysis given for a lung clot?**
+
+- *When:* Choose treatment
+- *Options:* stop drugs and give fibrinogen source / antifibrinolytic drug / protamine plus fibrinogen source / transfuse and control the site only
+- *It depends on:* bleeding site, minutes since drug, fibrinogen, heparin running, blood pressure and right heart strain, clot removal options
+- *AI today:* Early research
+- *Guidance to check:* AHA: acute pulmonary embolism
+- <sub>`critic-101`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiac arrest aftercare</b> (2)</summary>
+<summary><b>Cardiac arrest aftercare</b> (8)</summary>
 
-**🔺 Is there enough agreeing evidence to call a poor brain outcome after cardiac arrest?**
+**🔺 Order head-to-pelvis CT early when the cause of cardiac arrest is unknown?**
+
+- *When:* Choose tests
+- *Options:* head-to-pelvis CT now / head CT only / coronary angiography first / echo and bedside tests first
+- *It depends on:* ECG, story before collapse, trauma during resuscitation, anticoagulant use, stability, catheter lab plan
+- *AI today:* Early research
+- *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
+- <sub>`critic-102`, reviewed by an AI specialist</sub>
+
+**🔺 Judge the brain outlook now, or wait and test more, in coma after cardiac arrest?**
 
 - *When:* Judge risk and stage
-- *Options:* poor outcome likely / uncertain so wait / repeat tests
-- *It depends on:* days since arrest, sedation, pupils, EEG, brain imaging, evoked potentials
+- *Options:* wait for sedation to clear and re-examine / complete several test types then meet the family / continue support and retest when results conflict
+- *It depends on:* hours since arrest, sedative and paralytic clearance, pupil and corneal reflexes, EEG pattern, blood marker of nerve injury, CT or MRI findings
 - *AI today:* Early research
-- *Guidance to check:* AHA: post-cardiac arrest care; NCS: neuroprognostication after cardiac arrest
-- <sub>`critic-012`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
+- <sub>`critic-103`, reviewed by an AI specialist</sub>
+
+**🟡 Give preventive antibiotics to an adult in coma after cardiac arrest?**
+
+- *When:* Choose treatment
+- *Options:* no antibiotics and watch / short preventive course / treat proven or likely pneumonia
+- *It depends on:* aspiration seen, shockable rhythm, cooling planned, chest X-ray, resistant organism risk, oxygen need
+- *AI today:* Early research
+- *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
+- <sub>`critic-104`, reviewed by an AI specialist</sub>
+
+**🔺 Cut the oxygen straight after the pulse returns, or wait for a reliable reading?**
+
+- *When:* Dose and deliver
+- *Options:* full oxygen until a reliable reading then lower / lower at once / adjust by blood gas
+- *It depends on:* pulse oximeter signal, skin perfusion, skin tone, blood gas, lung injury, transport ahead
+- *AI today:* Early research
+- *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
+- <sub>`critic-105`, reviewed by an AI specialist</sub>
+
+**🔺 Which blood pressure target in the first day after the pulse returns?**
+
+- *When:* Dose and deliver
+- *Options:* standard mean pressure target / higher target for the brain / lower target for a failing heart
+- *It depends on:* usual blood pressure, heart function, brain oxygen reading, vasopressor dose, urine output, arrhythmia
+- *AI today:* Early research
+- *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
+- <sub>`critic-106`, reviewed by an AI specialist</sub>
+
+**🔺 Which temperature plan for a child still in coma after cardiac arrest?**
+
+- *When:* Dose and deliver
+- *Options:* active fever prevention at normal temperature / cooling then normal temperature / monitor and treat fever only
+- *It depends on:* age, time since arrest, in or out of hospital, current temperature, bleeding, shock
+- *AI today:* Early research
+- *Guidance to check:* AHA: pediatric advanced life support
+- <sub>`critic-107`, reviewed by an AI specialist</sub>
 
 **🔺 Which temperature target for an adult still comatose after cardiac arrest?**
 
 - *When:* Dose and deliver
-- *Options:* lower target / near-normal target / fever prevention only
-- *It depends on:* arrest rhythm, time to pulse, bleeding, shock, current temperature
+- *Options:* cool to a low target / mild cooling / normal temperature with active fever prevention
+- *It depends on:* arrest rhythm, time to pulse, bleeding, shock, current temperature, hours since arrest
 - *AI today:* Early research
 - *Guidance to check:* AHA: post-cardiac arrest care
+- *Documents:* [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001375) (2025)
 - <sub>`critic-013`, reviewed by an AI specialist</sub>
 
+**🟡 How to stop shivering during temperature control after cardiac arrest?**
+
+- *When:* Monitor
+- *Options:* skin warming and acetaminophen / magnesium or low-dose sedative / deeper sedation / muscle relaxant with EEG
+- *It depends on:* severity of shivering, sedation depth, blood pressure, kidney function, EEG running, exam timing
+- *AI today:* Early research
+- *Guidance to check:* AHA: post-cardiac arrest care; NCS: targeted temperature management
+- <sub>`critic-108`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Cardiogenic shock</b> (1)</summary>
+<summary><b>Cardiogenic shock</b> (4)</summary>
 
-**🔺 Start mechanical circulatory support, or continue inotropes and vasopressors?**
+**🔺 Intubate a patient in shock from left heart failure, or try mask pressure support first?**
 
 - *When:* Choose treatment
-- *Options:* drugs only / microaxial pump / veno-arterial ECMO / transfer to a shock center
-- *It depends on:* shock stage, infarct or heart failure cause, lactate trend, right heart function, bleeding and limb risk, exit strategy
+- *Options:* mask pressure support / early intubation with vasopressor ready / high-flow oxygen while treating the cause
+- *It depends on:* alertness, effort, blood pressure, lung fluid, right heart function, planned catheter or surgery
 - *AI today:* Early research
-- *Guidance to check:* ACC: cardiogenic shock; AHA: acute coronary syndromes
-- <sub>`critic-014`, reviewed by an AI specialist</sub>
+- *Guidance to check:* ACC: cardiogenic shock
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`critic-109`, reviewed by an AI specialist</sub>
+
+**🔺 Try weaning veno-arterial ECMO today, or give the heart more time?**
+
+- *When:* Monitor
+- *Options:* weaning trial with echo today / continue and retry / discuss long-term pump or transplant
+- *It depends on:* pulse pressure, ejection fraction at low flow, inotrope dose, lung oxygenation, right heart function, circuit complications
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult cardiac failure support
+- <sub>`critic-110`, reviewed by an AI specialist</sub>
+
+**🔺 What to do when the lungs flood and the heart stops ejecting on veno-arterial ECMO?**
+
+- *When:* Monitor
+- *Options:* lower flow and add inotrope or vasodilator / balloon pump / microaxial pump / surgical or transseptal drain
+- *It depends on:* aortic valve opening, arterial pulse, left ventricle size, lung fluid, ECMO flow, clot in the heart
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult cardiac failure support
+- <sub>`critic-111`, reviewed by an AI specialist</sub>
+
+**🔺 Which fix when the head and right arm turn blue on groin veno-arterial ECMO?**
+
+- *When:* Monitor
+- *Options:* raise ventilator support / add a venous return cannula / move the arterial cannula / switch to veno-venous ECMO
+- *It depends on:* right-hand oxygen level, heart recovery, lung function, ventilator settings, cannula position, brain oxygen reading
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult cardiac failure support
+- <sub>`critic-112`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Central lines</b> (2)</summary>
+<summary><b>Central lines</b> (7)</summary>
 
 **🟡 Remove the central line today, or keep it for ongoing need?**
 
@@ -197,42 +617,173 @@
 - *Guidance to check:* CDC: prevention of intravascular catheter-related infections; SHEA: central line infection prevention
 - <sub>`critic-015`, reviewed by an AI specialist</sub>
 
-**🟡 Is new fever with a central line in place a line infection that needs line removal?**
+**🔺 Is new fever with a central line in place a line infection that needs line removal?**
 
 - *When:* Diagnose
 - *Options:* remove now / keep and treat / culture and wait
 - *It depends on:* paired blood cultures, exit site, organism, shock, other sources, line type
 - *AI today:* Early research
 - *Guidance to check:* IDSA: intravascular catheter-related infection
+- *Documents:* [Clinical practice guidelines for the diagnosis and management of intravascular…](https://doi.org/10.1086/599376) (2009)
 - <sub>`critic-016`, reviewed by an AI specialist</sub>
+
+**🟡 Use a new neck line after an ultrasound check, or wait for the chest X-ray?**
+
+- *When:* Diagnose
+- *Options:* use after ultrasound check / wait for X-ray / pressure waveform or blood gas first
+- *It depends on:* side and site, wire seen in vein, bubble test in right heart, lung sliding, drug urgency, operator skill
+- *AI today:* Early research
+- *Guidance to check:* ASA: central venous access; SCCM: critical care ultrasonography
+- <sub>`critic-113`, reviewed by an AI specialist</sub>
+
+**🟡 Place a long arm line, a midline or a small neck line when kidney disease is advanced?**
+
+- *When:* Choose treatment
+- *Options:* small tunneled neck line / midline / long arm line / standard hand or forearm vein
+- *It depends on:* eGFR, future fistula arm, days of treatment, drug type, vasopressor need, clot history
+- *AI today:* Early research
+- *Guidance to check:* NKF: vascular access; ASN: Choosing Wisely
+- *Documents:* [ACR Appropriateness Criteria® Central Venous Access Device and Site Selection](https://doi.org/10.1016/j.jacr.2023.02.021) (2023); [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020)
+- <sub>`critic-114`, reviewed by an AI specialist</sub>
+
+**🔺 Transfer for hyperbaric oxygen or give supportive care after air enters through a central line?**
+
+- *When:* Choose treatment
+- *Options:* oxygen, positioning and support only / support plus drawing air out through the line / transfer for hyperbaric oxygen once stable
+- *It depends on:* brain signs, pulse and blood pressure, minutes since event, air in right heart on echo, line still in place, chamber distance
+- *AI today:* Early research
+- *Guidance to check:* AHA: special circumstances of resuscitation; ASA: central venous access
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`critic-115`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a blocked central line lumen with a clot-dissolving drug, or replace the line?**
+
+- *When:* Choose treatment
+- *Options:* reposition and flush / clot-dissolving drug in the lumen / replace the line / remove if not needed
+- *It depends on:* flush or draw failure, drug precipitate, position on X-ray, arm swelling, active bleeding, need for other lumens
+- *AI today:* Early research
+- *Guidance to check:* FDA: alteplase catheter clearance label; Infusion Nurses Society: infusion therapy standards
+- <sub>`critic-116`, reviewed by an AI specialist</sub>
+
+**🔺 Which central vein and line type for a critically ill infant or child?**
+
+- *When:* Choose treatment
+- *Options:* neck vein / groin vein / arm long line / bone needle until stable
+- *It depends on:* age and weight, clotting, heart anatomy, expected days, vasopressor need, ultrasound skill
+- *AI today:* Early research
+- *Guidance to check:* CDC: prevention of intravascular catheter-related infections; ASA: central venous access
+- <sub>`critic-117`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Clot prevention</b> (1)</summary>
+<summary><b>Clot prevention</b> (3)</summary>
 
 **🟡 Give blood thinner injections to prevent clots, or use compression devices for now?**
 
 - *When:* Prevent and screen
-- *Options:* heparin-type drug / compression devices only / hold and review daily
+- *Options:* low-molecular-weight heparin / unfractionated heparin / compression devices only / hold all and review daily
 - *It depends on:* active bleeding, platelets, recent brain bleed or surgery, kidney function, planned procedure, prior heparin reaction
 - *AI today:* Early research
 - *Guidance to check:* ASH: venous thromboembolism prophylaxis in medical inpatients
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018022954) (2018)
 - <sub>`critic-017`, reviewed by an AI specialist</sub>
+
+**🟡 Give preventive heparin when liver failure has raised the INR?**
+
+- *When:* Prevent and screen
+- *Options:* preventive heparin / compression devices / hold and review daily
+- *It depends on:* platelets, active or recent bleeding, varices, fibrinogen, kidney function, immobility
+- *AI today:* Early research
+- *Guidance to check:* SCCM: liver failure in the ICU; AASLD: vascular liver disorders and procedural bleeding
+- *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU:…](https://doi.org/10.1097/ccm.0000000000004192) (2020)
+- <sub>`critic-118`, reviewed by an AI specialist</sub>
+
+**🔺 Which change when a new clot forms despite preventive heparin in ICU?**
+
+- *When:* Monitor
+- *Options:* treatment-dose heparin / non-heparin drug and antibody test / vena cava filter if bleeding / remove the line and treat
+- *It depends on:* missed doses, platelet trend, clot site and line, weight and kidney function, bleeding risk, cancer
+- *AI today:* Early research
+- *Guidance to check:* ASH: treatment of venous thromboembolism; ASH: heparin-induced thrombocytopenia
+- <sub>`critic-119`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Delirium</b> (2)</summary>
+<summary><b>Critically ill cancer patient</b> (4)</summary>
+
+**🔺 Offer an ICU trial to a patient with advanced cancer and new organ failure?**
+
+- *When:* Triage
+- *Options:* time-limited ICU trial / full ICU care / ward care with limits / comfort-focused care
+- *It depends on:* cancer treatment options left, function before illness, organs failing, reversible cause or drug side effect, patient's wishes, oncologist's view
+- *AI today:* Early research
+- *Guidance to check:* SCCM: ICU admission, discharge and triage; ASCO: palliative care
+- <sub>`critic-120`, reviewed by an AI specialist</sub>
+
+**🔺 Test for hemophagocytic syndrome when inflammation looks out of proportion in ICU?**
+
+- *When:* Choose tests
+- *Options:* send the full test set now / send ferritin first / treat sepsis and recheck in a day
+- *It depends on:* ferritin, falling cell counts, liver tests, triglycerides and fibrinogen, spleen size, infection already found
+- *AI today:* Validated tools
+- *Guidance to check:* Histiocyte Society: hemophagocytic lymphohistiocytosis in the critically ill
+- *Documents:* [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic…](https://doi.org/10.1097/ccm.0000000000005361) (2022)
+- <sub>`critic-121`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient with worsening cell therapy side effects to ICU before organs fail?**
+
+- *When:* Judge risk and stage
+- *Options:* ICU now / monitored oncology bed with timed review / ward with oncology team review
+- *It depends on:* side effect grade, blood pressure after fluid, oxygen need, alertness score, days since infusion, response to first drugs
+- *AI today:* Early research
+- *Guidance to check:* ASCO: CAR T-cell therapy side effects; ASTCT: cell therapy toxicity grading
+- *Documents:* [Management of Immune-Related Adverse Events in Patients Treated With Chimeric Antigen Receptor…](https://doi.org/10.1200/jco.21.01992) (2021); [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026)
+- <sub>`critic-122`, reviewed by an AI specialist</sub>
+
+**🔺 Give steroids before a lymphoma biopsy in a crashing patient with hemophagocytic syndrome?**
+
+- *When:* Choose treatment
+- *Options:* steroids now and biopsy same day / biopsy first if within hours / infection treatment only until results
+- *It depends on:* pace of organ failure, enlarged nodes or marrow target, how soon biopsy can happen, infection, clotting, earlier steroids
+- *AI today:* Early research
+- *Guidance to check:* Histiocyte Society: hemophagocytic lymphohistiocytosis in the critically ill
+- *Documents:* [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic…](https://doi.org/10.1097/ccm.0000000000005361) (2022)
+- <sub>`critic-123`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Delirium</b> (6)</summary>
+
+**🟡 How to screen for delirium when the ICU patient is deaf, sedated or speaks another language?**
+
+- *When:* Choose tests
+- *Options:* Lighten sedation and retest / Interpreter, writing or picture version / Observation-based checklist over the shift / Specialist exam
+- *It depends on:* sedation score, hearing or vision loss, language, dementia, aphasia, hearing aids available
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- <sub>`critic-124`, reviewed by an AI specialist</sub>
 
 **🔺 Order head CT or EEG for an ICU patient who stays confused or fails to wake?**
 
-- *When:* Diagnose
+- *When:* Choose tests
 - *Options:* head CT / EEG / both / wait for drug clearance
 - *It depends on:* focal signs, anticoagulation, sedative clearance, liver or kidney failure, subtle twitching
 - *AI today:* Early research
-- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS); American Clinical Neurophysiology Society: critical care EEG
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS); ACNS: critical care EEG
 - <sub>`critic-018`, reviewed by an AI specialist</sub>
+
+**🟡 Change sedatives, or add an antipsychotic, for delirium in a critically ill child?**
+
+- *When:* Choose treatment
+- *Options:* Family presence, sleep and mobility / Cut or replace benzodiazepine / Short antipsychotic trial with ECG checks
+- *It depends on:* benzodiazepine exposure, delirium score, withdrawal signs, pain, QT interval, danger to tubes and lines
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pediatric pain, agitation, delirium and withdrawal; PALICC: pediatric acute respiratory distress syndrome
+- *Documents:* [2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and…](https://doi.org/10.1097/pcc.0000000000002873) (2022); [Executive Summary of the Second International Guidelines for the Diagnosis and Management of…](https://doi.org/10.1097/pcc.0000000000003147) (2023)
+- <sub>`critic-125`, reviewed by an AI specialist</sub>
 
 **🟡 Give an antipsychotic for ICU delirium with distress, or rely on non-drug care?**
 
@@ -241,12 +792,41 @@
 - *It depends on:* danger to self or lines, QT interval, pain, sleep, withdrawal risk, Parkinson disease
 - *AI today:* Early research
 - *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of…](https://doi.org/10.1097/ccm.0000000000006574) (2025)
 - <sub>`critic-019`, reviewed by an AI specialist</sub>
+
+**🟡 Give melatonin for poor sleep in ICU, or change only light, noise and care timing?**
+
+- *When:* Choose treatment
+- *Options:* Non-drug sleep care alone / Add melatonin at night / Restart a home sleep drug
+- *It depends on:* liver function, night care interruptions, pain, sedatives given, home sleep drugs, delirium risk
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of…](https://doi.org/10.1097/ccm.0000000000006574) (2025)
+- <sub>`critic-126`, reviewed by an AI specialist</sub>
+
+**🔺 Use wrist restraints when an agitated patient keeps reaching for the breathing tube?**
+
+- *When:* Choose treatment
+- *Options:* Remove unneeded tubes and lines / Sitter, mitts or family presence / Short restraint with an order and regular review / Treat pain or adjust sedation
+- *It depends on:* need for the tube today, danger if pulled, cause of agitation, bedside sitter or family, past trauma, other methods tried
+- *AI today:* Human judgment
+- *Guidance to check:* CMS: patient restraint rights; SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- <sub>`critic-127`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Diabetic ketoacidosis</b> (1)</summary>
+<summary><b>Diabetic ketoacidosis</b> (4)</summary>
+
+**🔺 Intubate a drowsy, tiring patient with severe ketoacidosis?**
+
+- *When:* Choose treatment
+- *Options:* keep breathing unaided and treat the acid / short high-flow or mask support / intubate and match the high breathing rate
+- *It depends on:* blood pH, carbon dioxide against expected, alertness, vomiting, potassium, cause such as pneumonia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-128`, reviewed by an AI specialist</sub>
 
 **🔺 Treat suspected brain swelling in a child with diabetic ketoacidosis before any imaging?**
 
@@ -256,12 +836,61 @@
 - *AI today:* Early research
 - *Guidance to check:* CPS: diabetic ketoacidosis; ADA: children and adolescents
 - *Also faced in:* [Emergency medicine](emergency-medicine.md), [Endocrinology and diabetes](endocrinology-and-diabetes.md)
-- <sub>`critic-054`, draft</sub>
+- <sub>`critic-054`, reviewed by an AI specialist</sub>
+
+**🟡 Keep insulin at the same rate once glucose falls but ketones remain?**
+
+- *When:* Dose and deliver
+- *Options:* add dextrose and keep the rate / add dextrose and lower the rate / add more concentrated dextrose
+- *It depends on:* ketone level, anion gap, glucose, potassium, normal-glucose form or SGLT2 drug, dextrose already running
+- *AI today:* Early research
+- *Guidance to check:* ADA: hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`critic-129`, reviewed by an AI specialist</sub>
+
+**🔺 Which rate and salt content of fluid for a child with ketoacidosis once shock is treated?**
+
+- *When:* Dose and deliver
+- *Options:* slower even replacement / faster replacement / stop and treat brain swelling / raise fluid sodium
+- *It depends on:* blood pH, urea, estimated fluid loss, sodium trend, age, headache or drowsiness
+- *AI today:* Early research
+- *Guidance to check:* CPS: diabetic ketoacidosis; ADA: children and adolescents
+- <sub>`critic-130`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Glucose control</b> (1)</summary>
+<summary><b>Glucose control</b> (5)</summary>
+
+**🟡 Allow a higher glucose target in ICU when diabetes was poorly controlled before?**
+
+- *When:* Dose and deliver
+- *Options:* usual ICU target / higher target / usual target with closer monitoring
+- *It depends on:* A1c, current glucose range, brain injury, hypoglycemia so far, wound or infection, steroid use
+- *AI today:* Early research
+- *Guidance to check:* SCCM: glycemic control in critically ill adults and children; ADA: diabetes care in the hospital
+- *Documents:* [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024)
+- <sub>`critic-131`, reviewed by an AI specialist</sub>
+
+**🟡 Change from the insulin infusion to injected insulin today?**
+
+- *When:* Dose and deliver
+- *Options:* give basal insulin first then stop the infusion / keep the infusion / stop and use correction doses only
+- *It depends on:* infusion rate over the last day, feeding route and plan, vasopressor dose, glucose stability, kidney function, steroid dose
+- *AI today:* Early research
+- *Guidance to check:* ADA: diabetes care in the hospital; SCCM: glycemic control in critically ill adults and children
+- *Documents:* [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024)
+- <sub>`critic-132`, reviewed by an AI specialist</sub>
+
+**🟡 Give insulin to a critically ill child with high glucose, or remove the cause and watch?**
+
+- *When:* Dose and deliver
+- *Options:* cut dextrose load and recheck / insulin infusion with a moderate target / no change and recheck
+- *It depends on:* glucose level and duration, dextrose load, steroid or epinephrine use, age, diabetes or ketones, hypoglycemia risk
+- *AI today:* Early research
+- *Guidance to check:* SCCM: glycemic control in critically ill adults and children
+- *Documents:* [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024)
+- <sub>`critic-133`, reviewed by an AI specialist</sub>
 
 **🟡 Start an insulin infusion for high glucose in ICU, and how tight a target range?**
 
@@ -270,12 +899,75 @@
 - *It depends on:* glucose readings, diabetes history, feeding plan, steroid use, hypoglycemia risk, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* SCCM: glycemic control in critically ill adults and children; ADA: diabetes care in the hospital
-- <sub>`critic-055`, draft</sub>
+- *Documents:* [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024)
+- <sub>`critic-055`, reviewed by an AI specialist</sub>
+
+**🟡 Which insulin plan after a low glucose during an ICU insulin infusion?**
+
+- *When:* Monitor
+- *Options:* give dextrose, pause, restart lower / give dextrose and change to injections / give dextrose and stop insulin while testing for liver or adrenal failure
+- *It depends on:* sample source, feeding or dialysis just stopped, infusion rate, liver or kidney failure, adrenal risk, mental state
+- *AI today:* Early research
+- *Guidance to check:* SCCM: glycemic control in critically ill adults and children
+- *Documents:* [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024)
+- <sub>`critic-134`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hemorrhagic shock</b> (1)</summary>
+<summary><b>Heat stroke, cold and drowning</b> (3)</summary>
+
+**🔺 Escalate cooling when core temperature stays high despite ice water or evaporation?**
+
+- *When:* Choose treatment
+- *Options:* continue and stop shivering with sedation / add cold fluid by vein / cooling catheter / cool blood through dialysis or a bypass circuit
+- *It depends on:* core temperature trend, minutes elapsed, shivering, blood pressure, seizures, clotting, equipment on site
+- *AI today:* Early research
+- *Guidance to check:* SCCM: heat stroke
+- *Documents:* [Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke](https://journals.lww.com/ccmjournal/fulltext/2025/02000/society_of_critical_care_medicine_guidelines_for.22.aspx) (2025)
+- <sub>`critic-135`, reviewed by an AI specialist</sub>
+
+**🔺 Send an avalanche victim in cardiac arrest for heart-lung rewarming, or stop?**
+
+- *When:* Choose treatment
+- *Options:* transfer with ongoing compressions / standard resuscitation locally / stop resuscitation
+- *It depends on:* burial time, blocked airway, core temperature, potassium, fatal injury, travel time to a bypass center
+- *AI today:* Validated tools
+- *Guidance to check:* Wilderness Medical Society: avalanche accidents; AHA: special circumstances of resuscitation
+- <sub>`critic-136`, reviewed by an AI specialist</sub>
+
+**🔺 Use heart-lung support for lung failure after drowning?**
+
+- *When:* Choose treatment
+- *Options:* protective ventilation with higher end-expiratory pressure / turn prone / refer for lung support (ECMO) / limit treatment for severe brain injury
+- *It depends on:* oxygenation ratio, time under water, brain outlook, water temperature, lung-protective settings tried, infection
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult respiratory failure; Wilderness Medical Society: drowning
+- <sub>`critic-137`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hemorrhagic shock</b> (5)</summary>
+
+**🔺 Scan for hidden bleeding when hemoglobin falls in an ICU patient on heparin?**
+
+- *When:* Choose tests
+- *Options:* hold heparin and scan now / repeat hemoglobin within hours / endoscopy for suspected gut bleeding
+- *It depends on:* size and speed of fall, blood pressure, flank or thigh pain, recent groin puncture, fluid given, heparin level
+- *AI today:* Early research
+- *Guidance to check:* ACR: imaging of suspected retroperitoneal bleeding
+- <sub>`critic-138`, reviewed by an AI specialist</sub>
+
+**🔺 Activate massive transfusion for a bleeding child, or give weight-based blood step by step?**
+
+- *When:* Choose treatment
+- *Options:* activate massive transfusion / weight-based red cells and recheck / whole blood if available
+- *It depends on:* weight, blood volume already lost, heart rate and pressure for age, mechanism, clotting tests, whole blood available
+- *AI today:* Early research
+- *Guidance to check:* ACS: massive transfusion in trauma
+- *Documents:* [Pediatric Trauma Society/American Association for the Surgery of Trauma/American College of…](https://doi.org/10.1097/ta.0000000000005262) (2026)
+- <sub>`critic-139`, reviewed by an AI specialist</sub>
 
 **🔺 Activate massive transfusion now, or give red cells guided by tests?**
 
@@ -287,24 +979,88 @@
 - *Also faced in:* [Emergency medicine](emergency-medicine.md), [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`critic-020`, reviewed by an AI specialist</sub>
 
+**🔺 Start a vasopressor in bleeding shock while blood is still going in?**
+
+- *When:* Choose treatment
+- *Options:* blood and bleeding control alone / low-dose vasopressor as a bridge / vasopressin / treat a second cause of shock
+- *It depends on:* blood given so far, bleeding controlled or not, brain injury, sedation or sepsis as a second cause, heart function
+- *AI today:* Early research
+- *Guidance to check:* ACS: massive transfusion in trauma
+- <sub>`critic-140`, reviewed by an AI specialist</sub>
+
+**🟡 Give calcium by a fixed schedule or by measured level during massive transfusion?**
+
+- *When:* Dose and deliver
+- *Options:* calcium after a set number of units / calcium by repeated ionized level / early calcium before the first level
+- *It depends on:* units given, ionized calcium, liver function, blood warmth, QT interval, digoxin use
+- *AI today:* Early research
+- *Guidance to check:* ACS: massive transfusion in trauma
+- *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
+- <sub>`critic-141`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>ICU arrhythmia</b> (1)</summary>
+<summary><b>Hyperosmolar crisis</b> (1)</summary>
 
-**🟡 Control rate, restore rhythm or only treat the trigger for new atrial fibrillation in sepsis?**
+**🟡 Change the fluid when sodium climbs as glucose falls in hyperosmolar crisis?**
+
+- *When:* Monitor
+- *Options:* stay on isotonic fluid / change to a more dilute fluid / slow the infusion / add water by feeding tube
+- *It depends on:* corrected sodium trend, osmolality fall per hour, mental state, volume status, urine output, heart function
+- *AI today:* Early research
+- *Guidance to check:* ADA: hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`critic-142`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>ICU arrhythmia</b> (4)</summary>
+
+**🔺 Control rate, restore rhythm or only treat the trigger for new atrial fibrillation in sepsis?**
 
 - *When:* Choose treatment
 - *Options:* treat trigger and watch / rate control drug / amiodarone / electrical cardioversion
 - *It depends on:* blood pressure, heart rate, vasopressor dose, heart function, electrolytes, stroke and bleeding risk
 - *AI today:* Early research
 - *Guidance to check:* AHA: atrial fibrillation
-- <sub>`critic-056`, draft</sub>
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025); [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the…](https://doi.org/10.1161/cir.0000000000001133) (2023)
+- <sub>`critic-056`, reviewed by an AI specialist</sub>
+
+**🟡 Start full anticoagulation for atrial fibrillation that first appeared during sepsis?**
+
+- *When:* Choose treatment
+- *Options:* clot prevention dose only and recheck rhythm later / full anticoagulation now / decide at ICU discharge
+- *It depends on:* stroke risk score, bleeding risk, hours in rhythm, platelets, planned procedures, cardioversion planned
+- *AI today:* Early research
+- *Guidance to check:* AHA: atrial fibrillation
+- *Documents:* [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the…](https://doi.org/10.1161/cir.0000000000001133) (2023); [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`critic-143`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug to slow fast atrial fibrillation in a patient on a vasopressor?**
+
+- *When:* Choose treatment
+- *Options:* amiodarone / short-acting beta blocker / digoxin / magnesium and treat the trigger first
+- *It depends on:* blood pressure, ejection fraction, vasopressor type and dose, potassium and magnesium, thyroid disease, clot risk
+- *AI today:* Early research
+- *Guidance to check:* AHA: atrial fibrillation; AHA: adult advanced life support
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025); [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the…](https://doi.org/10.1161/cir.0000000000001133) (2023)
+- <sub>`critic-144`, reviewed by an AI specialist</sub>
+
+**🟡 Stop dexmedetomidine when the heart rate falls, or accept the slow rate?**
+
+- *When:* Monitor
+- *Options:* lower the dose and watch / stop and change sedative / accept if well perfused / atropine or pacing for poor perfusion
+- *It depends on:* blood pressure, lactate or urine output, heart block on ECG, other slowing drugs, loading dose given, sedation need
+- *AI today:* Early research
+- *Guidance to check:* FDA: dexmedetomidine label
+- <sub>`critic-145`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>ICU entry and exit</b> (5)</summary>
+<summary><b>ICU entry and exit</b> (9)</summary>
 
 **🔺 Move a deteriorating ward patient to ICU now, or treat on the ward with early review?**
 
@@ -313,6 +1069,7 @@
 - *It depends on:* early warning score trend, oxygen need, lactate, treatment limits, ward nurse staffing, response to first treatment
 - *AI today:* Authorized product, such as eCARTv5
 - *Guidance to check:* SCCM: ICU admission, discharge and triage; SCCM: recognizing deterioration outside the ICU
+- *Documents:* [Society of Critical Care Medicine Guidelines on Recognizing and Responding to Clinical…](https://doi.org/10.1097/ccm.0000000000006072) (2024)
 - <sub>`critic-021`, reviewed by an AI specialist</sub>
 
 **🔺 Offer ICU to a very frail older adult with a reversible acute illness?**
@@ -320,7 +1077,7 @@
 - *When:* Triage
 - *Options:* full ICU care / time-limited ICU trial / ward care with limits / comfort-focused care
 - *It depends on:* frailty before illness, reversibility, patient's stated wishes, organs failing, expected function afterward
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* SCCM: ICU admission, discharge and triage; ATS: palliative care for respiratory diseases and critical illness
 - <sub>`critic-022`, reviewed by an AI specialist</sub>
 
@@ -332,6 +1089,35 @@
 - *AI today:* Early research
 - *Guidance to check:* SCCM: interfacility transfer of critically ill patients
 - <sub>`critic-023`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when a rapid response call finds dementia, organ failure and no treatment limits on file?**
+
+- *When:* Triage
+- *Options:* stabilize while calling family / ICU with early goals review / ward treatment without intubation / comfort-focused care
+- *It depends on:* function before illness, reversible cause, family reachable, any earlier wishes, distress now, pace of decline
+- *AI today:* Early research
+- *Guidance to check:* SCCM: recognizing deterioration outside the ICU; SCCM: adult end-of-life care in the ICU
+- *Documents:* [Society of Critical Care Medicine Guidelines on Recognizing and Responding to Clinical…](https://doi.org/10.1097/ccm.0000000000006072) (2024)
+- <sub>`critic-146`, reviewed by an AI specialist</sub>
+
+**🟡 Keep daily blood tests and chest X-rays in a stable ICU patient, or order only when needed?**
+
+- *When:* Choose tests
+- *Options:* only for a specific question / fewer tests with small tubes / keep daily tests
+- *It depends on:* dialysis or infusion changes, bleeding, hemoglobin trend, new symptoms, ventilator changes, recent abnormal result
+- *AI today:* Early research
+- *Guidance to check:* Critical Care Societies Collaborative: routine ICU tests
+- <sub>`critic-147`, reviewed by an AI specialist</sub>
+
+**🟡 Get a ventilated patient sitting or standing today, or wait?**
+
+- *When:* Choose treatment
+- *Options:* active movement out of bed / exercises in bed / passive movement only / wait and review tomorrow
+- *It depends on:* oxygen need, vasopressor dose, alertness, unstable fracture, lines or ECMO, staff available
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of…](https://doi.org/10.1097/ccm.0000000000006574) (2025)
+- <sub>`critic-148`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge from ICU today, or keep another night given readmission risk?**
 
@@ -351,28 +1137,89 @@
 - *Guidance to check:* SCCM: post-intensive care syndrome
 - <sub>`critic-025`, reviewed by an AI specialist</sub>
 
+**🟡 Stop acid suppression, antipsychotics and sedatives before the patient leaves ICU?**
+
+- *When:* Hand over and follow up
+- *Options:* stop all without a lasting reason / taper sedatives with an end date / continue with a named review date
+- *It depends on:* reason each was started, still ventilated or bleeding risk, home medicines, delirium today, days on sedative, QT interval
+- *AI today:* Early research
+- *Guidance to check:* SCCM/ASHP: stress ulcer prophylaxis; SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in…](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024)
+- <sub>`critic-149`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>ICU infection</b> (3)</summary>
+<summary><b>ICU infection</b> (9)</summary>
 
-**🟡 Does new fever with a changed chest X-ray mean ventilator-associated pneumonia?**
+**🟡 Give preventive mouth, gut or inhaled antibiotics to ventilated patients?**
+
+- *When:* Prevent and screen
+- *Options:* no preventive antibiotics / mouth and gut paste with a short IV course / inhaled aminoglycoside / short IV course after brain injury
+- *It depends on:* expected ventilator days, unit resistance rates, brain injury, C. difficile rates, known resistant colonization, monitoring of resistance
+- *AI today:* Early research
+- *Guidance to check:* SHEA: ventilator-associated pneumonia prevention
+- <sub>`critic-150`, reviewed by an AI specialist</sub>
+
+**🟡 Take a simple tube sample or a bronchoscopy sample for suspected ventilator pneumonia?**
+
+- *When:* Choose tests
+- *Options:* tube suction sample / blind small-volume lavage / bronchoscopic lavage
+- *It depends on:* oxygen need, immune suppression, bleeding risk, antibiotics already started, earlier culture, bronchoscopist available
+- *AI today:* Early research
+- *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia
+- *Documents:* [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical…](https://doi.org/10.1093/cid/ciw353) (2016)
+- <sub>`critic-151`, reviewed by an AI specialist</sub>
+
+**🟡 Which scan next for ICU fever when cultures and chest X-ray show no source?**
+
+- *When:* Choose tests
+- *Options:* bedside ultrasound of belly and chest / CT of the recent surgery site / vein ultrasound / whole-body PET CT
+- *It depends on:* recent surgery, belly signs, liver tests, lines, sinus tubes, stability for transport
+- *AI today:* Early research
+- *Guidance to check:* SCCM: evaluating new fever in ICU adults
+- *Documents:* [Society of Critical Care Medicine and the Infectious Diseases Society of America Guidelines…](https://doi.org/10.1097/ccm.0000000000006022) (2023)
+- <sub>`critic-152`, reviewed by an AI specialist</sub>
+
+**🔺 Does new fever with a changed chest X-ray mean ventilator-associated pneumonia?**
 
 - *When:* Diagnose
 - *Options:* start antibiotics / sample and wait / treat other cause
-- *It depends on:* secretions, oxygenation change, X-ray, airway culture, fluid balance, days ventilated
+- *It depends on:* shock, oxygenation change, secretions, chest X-ray, airway culture, days ventilated
 - *AI today:* Early research
 - *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia; CDC: ventilator-associated events
+- *Documents:* [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical…](https://doi.org/10.1093/cid/ciw353) (2016)
 - <sub>`critic-026`, reviewed by an AI specialist</sub>
 
-**🟡 Cover resistant staph and Pseudomonas empirically in this new ICU infection?**
+**🔺 Cover resistant staph and Pseudomonas empirically in this new ICU infection?**
 
 - *When:* Choose treatment
-- *Options:* broad cover / narrow cover / hold until culture
+- *Options:* Cover both / Cover Pseudomonas only / Cover resistant staph only / Narrow cover / Hold until cultures, only if no shock
 - *It depends on:* prior cultures, recent antibiotics, local resistance, shock, nasal screen, allergy
-- *AI today:* Validated tools
-- *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia; CDC: antibiotic stewardship core elements
+- *AI today:* Early research
+- *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia; SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical…](https://doi.org/10.1093/cid/ciw353) (2016); [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
 - <sub>`critic-027`, reviewed by an AI specialist</sub>
+
+**🟡 Treat thick secretions and fever in a ventilated patient when the chest X-ray is clear?**
+
+- *When:* Choose treatment
+- *Options:* no antibiotics and re-image / short antibiotic course / inhaled antibiotic
+- *It depends on:* oxygen trend, sputum culture, shock, white cells, lung ultrasound, immune suppression
+- *AI today:* Early research
+- *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia
+- *Documents:* [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical…](https://doi.org/10.1093/cid/ciw353) (2016)
+- <sub>`critic-153`, reviewed by an AI specialist</sub>
+
+**🟡 Treat yeast grown from a breathing tube sample?**
+
+- *When:* Choose treatment
+- *Options:* no antifungal / look for spread first / start antifungal
+- *It depends on:* immune status, other body sites growing yeast, blood culture, recent gut surgery, shock, biomarker result
+- *AI today:* Early research
+- *Guidance to check:* IDSA: candidiasis
+- *Documents:* [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious…](https://doi.org/10.1093/cid/civ933) (2016)
+- <sub>`critic-154`, reviewed by an AI specialist</sub>
 
 **🟡 Stop or narrow antibiotics now that cultures and procalcitonin are back?**
 
@@ -381,12 +1228,61 @@
 - *It depends on:* culture result, procalcitonin trend, treatment days, source control, organ function
 - *AI today:* Validated tools
 - *Guidance to check:* IDSA: antimicrobial stewardship; SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026); [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical…](https://doi.org/10.1093/cid/ciw353) (2016)
 - <sub>`critic-028`, reviewed by an AI specialist</sub>
+
+**🔺 What next when ventilator pneumonia is no better after three days of antibiotics?**
+
+- *When:* Monitor
+- *Options:* repeat deep sample and change drugs / CT chest for abscess or empyema / look for another cause and hold drugs steady
+- *It depends on:* culture and resistance, dose for size and kidneys, new shadows, pleural fluid, other fever source, immune status
+- *AI today:* Early research
+- *Guidance to check:* IDSA: hospital-acquired and ventilator-associated pneumonia
+- <sub>`critic-155`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>ICU nutrition</b> (1)</summary>
+<summary><b>ICU nutrition</b> (6)</summary>
+
+**🟡 Continue tube feeding while a ventilated patient is turned prone?**
+
+- *When:* Dose and deliver
+- *Options:* continue at the same rate / lower rate with a stomach-emptying drug / feed past the stomach / pause only for the turn
+- *It depends on:* feeding tube position, vomiting, vasopressor dose, sedation and paralysis, prone session length, earlier aspiration
+- *AI today:* Early research
+- *Guidance to check:* SCCM/ASPEN: nutrition therapy in critical illness with COVID-19
+- <sub>`critic-156`, reviewed by an AI specialist</sub>
+
+**🟡 Feed at full calories, or deliberately less, in the first ICU week?**
+
+- *When:* Dose and deliver
+- *Options:* low-dose feeding then build up / full target early / target set by measured energy use
+- *It depends on:* nutrition state before illness, day of illness, vasopressor dose, phosphate level, body mass index, gut tolerance
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in adult critical illness
+- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
+- *Also faced in:* [Nutrition and obesity medicine](nutrition-and-obesity-medicine.md)
+- <sub>`critic-157`, reviewed by an AI specialist</sub>
+
+**🟡 Raise, keep or limit protein for a critically ill patient with kidney injury?**
+
+- *When:* Dose and deliver
+- *Options:* standard ICU protein / higher protein during continuous dialysis / lower protein until kidneys recover
+- *It depends on:* kidney injury stage, dialysis type, urea trend, muscle loss, nitrogen losses from wounds or drains, day of illness
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in adult critical illness; SCCM: nutrition support in adult critical illness
+- <sub>`critic-158`, reviewed by an AI specialist</sub>
+
+**🟡 Start parenteral nutrition when tube feeding falls short in the first ICU week?**
+
+- *When:* Dose and deliver
+- *Options:* keep trying tube feeding and wait / supplemental parenteral nutrition now / full parenteral nutrition for a non-working gut
+- *It depends on:* nutrition state before illness, days of low intake, gut function, vasopressor dose, line access and infection risk, glucose control
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in adult critical illness
+- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
+- <sub>`critic-159`, reviewed by an AI specialist</sub>
 
 **🟡 Start tube feeding while the patient is still on vasopressors?**
 
@@ -395,12 +1291,41 @@
 - *It depends on:* vasopressor dose and trend, lactate, gut ischemia signs, bowel continuity, nutrition risk
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: nutrition support in adult critical illness; SCCM: nutrition support in adult critical illness
+- *Also faced in:* [Nutrition and obesity medicine](nutrition-and-obesity-medicine.md)
 - <sub>`critic-029`, reviewed by an AI specialist</sub>
+
+**🟡 Stop tube feeding hours before a planned extubation, or feed until the tube comes out?**
+
+- *When:* Dose and deliver
+- *Options:* feed until extubation / hold feeds for a few hours / suction the stomach then extubate
+- *It depends on:* chance of reintubation, difficult airway, stomach volume, swallowing risk, insulin infusion running, time feeds already lost
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-160`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>In-hospital cardiac arrest</b> (1)</summary>
+<summary><b>In-hospital cardiac arrest</b> (4)</summary>
+
+**🔺 Add vasopressin and a steroid to epinephrine during an in-hospital arrest?**
+
+- *When:* Choose treatment
+- *Options:* epinephrine alone / add vasopressin and steroid / steroid only for adrenal failure
+- *It depends on:* rhythm, minutes to first epinephrine, steroid dependence, septic or adrenal cause, ICU or ward
+- *AI today:* Early research
+- *Guidance to check:* AHA: adult advanced life support
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`critic-161`, reviewed by an AI specialist</sub>
+
+**🔺 Start compressions face down or turn the patient first when a proned patient arrests?**
+
+- *When:* Choose treatment
+- *Options:* start face down, then turn when staff are ready / turn at once / shock face down if rhythm allows
+- *It depends on:* breathing tube present, staff at the bedside, minutes to turn, rhythm, chest or spine surgery, arterial trace
+- *AI today:* Early research
+- *Guidance to check:* AHA: adult basic life support
+- <sub>`critic-162`, reviewed by an AI specialist</sub>
 
 **🔺 Start heart-lung bypass (ECMO) during cardiac arrest not responding to standard resuscitation?**
 
@@ -409,12 +1334,23 @@
 - *It depends on:* witnessed arrest, rhythm, minutes of resuscitation, age, reversible cause, team on site
 - *AI today:* Early research
 - *Guidance to check:* AHA: adult advanced life support; ELSO: extracorporeal cardiopulmonary resuscitation
-- <sub>`critic-057`, draft</sub>
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025); [Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary…](https://doi.org/10.1161/cir.0000000000001378) (2025)
+- <sub>`critic-057`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate now, place a supraglottic airway or keep bag-mask breathing during a ward arrest?**
+
+- *When:* Dose and deliver
+- *Options:* bag-mask / supraglottic airway / intubate without stopping compressions
+- *It depends on:* quality of mask breaths, vomiting, operator skill, minutes into arrest, rhythm, likely cause
+- *AI today:* Early research
+- *Guidance to check:* AHA: adult advanced life support
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`critic-163`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Limits of treatment</b> (4)</summary>
+<summary><b>Limits of treatment</b> (11)</summary>
 
 **🔺 Set a no-resuscitation or no-intubation order for this admission?**
 
@@ -423,7 +1359,17 @@
 - *It depends on:* capacity, advance directive, surrogate, illness trajectory, patient's goals
 - *AI today:* Human judgment
 - *Guidance to check:* CMS: advance directives and patient rights; AMA: Code of Medical Ethics
+- *Documents:* [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation…](https://doi.org/10.1161/cir.0000000000001371) (2025)
 - <sub>`critic-030`, reviewed by an AI specialist</sub>
+
+**🔺 Continue life support when weaning has failed for weeks and the patient stays dependent?**
+
+- *When:* Choose treatment
+- *Options:* long-term acute care hospital / more weeks of ICU weaning / tracheostomy with set goals / stop and give comfort care
+- *It depends on:* age and function before illness, brain recovery, kidney failure, other organs, patient's values, long-term care options
+- *AI today:* Validated tools
+- *Guidance to check:* ATS: palliative care for respiratory diseases and critical illness
+- <sub>`critic-164`, reviewed by an AI specialist</sub>
 
 **🔺 Continue organ support, or shift to comfort care when recovery looks unlikely?**
 
@@ -432,7 +1378,27 @@
 - *It depends on:* patient's known values, prognosis, organs failing, response to treatment, family understanding
 - *AI today:* Human judgment
 - *Guidance to check:* ATS: potentially inappropriate treatments in ICUs; SCCM: family-centered care
+- *Documents:* [Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://sccm.org/clinical-resources/guidelines/guidelines/clinical-practice-guidelines-on-adult-end-of-life-care-in-the-icu) (2025)
 - <sub>`critic-031`, reviewed by an AI specialist</sub>
+
+**🔺 Extend a time-limited ICU trial at its review date, or stop?**
+
+- *When:* Choose treatment
+- *Options:* stop and give comfort care / extend to a new set date / continue without adding new support / full continued treatment
+- *It depends on:* agreed signs of success, organ failure trend, new complications, patient's values, surrogate understanding, expected function
+- *AI today:* Early research
+- *Guidance to check:* ATS: potentially inappropriate treatments in ICUs; ATS: palliative care for respiratory diseases and critical illness
+- <sub>`critic-165`, reviewed by an AI specialist</sub>
+
+**🔺 Provide, limit or refuse ICU treatment the team thinks will not help an adult?**
+
+- *When:* Choose treatment
+- *Options:* more meetings with palliative care / ethics review process / transfer to a willing hospital / treat while the process runs
+- *It depends on:* chance of benefit, patient's stated values, surrogate's reasons, second opinion, state law, time available
+- *AI today:* Human judgment
+- *Guidance to check:* SCCM: adult end-of-life care in the ICU; ATS: potentially inappropriate treatments in ICUs
+- *Documents:* [Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://sccm.org/clinical-resources/guidelines/guidelines/clinical-practice-guidelines-on-adult-end-of-life-care-in-the-icu) (2025)
+- <sub>`critic-166`, reviewed by an AI specialist</sub>
 
 **🔺 Seek ethics or court review when parents and the team disagree on life support for a child?**
 
@@ -441,35 +1407,158 @@
 - *It depends on:* prognosis, burden of treatment, parents' reasons, child's own views, second opinion, state law
 - *AI today:* Human judgment
 - *Guidance to check:* AAP: forgoing life-sustaining medical treatment; ATS: potentially inappropriate treatments in ICUs
-- <sub>`critic-058`, draft</sub>
+- <sub>`critic-058`, reviewed by an AI specialist</sub>
 
-**🟡 Refer to the organ donation organization before withdrawing life support?**
+**🔺 Give comfort drugs before the ventilator is withdrawn, or only when distress appears?**
+
+- *When:* Dose and deliver
+- *Options:* give before and adjust to distress / ready at bedside and give at first distress / raise existing infusions first
+- *It depends on:* alertness, breathing effort, current opioid and sedative doses, expected distress, paralytic still active, family wishes
+- *AI today:* Early research
+- *Guidance to check:* SCCM: adult end-of-life care in the ICU
+- *Documents:* [Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://sccm.org/clinical-resources/guidelines/guidelines/clinical-practice-guidelines-on-adult-end-of-life-care-in-the-icu) (2025)
+- <sub>`critic-167`, reviewed by an AI specialist</sub>
+
+**🔺 Which hormone or pressor for a brain-dead donor whose blood pressure is falling?**
+
+- *When:* Dose and deliver
+- *Options:* fluids and vasopressin / norepinephrine / steroid / thyroid hormone only if heart stays weak
+- *It depends on:* volume status, urine output and sodium, heart function on echo, current pressor dose, organs planned, consent
+- *AI today:* Early research
+- *Guidance to check:* SCCM: management of the potential organ donor; Canadian Blood Services: deceased donor management
+- *Documents:* [Management of the Potential Organ Donor in the ICU](https://www.sccm.org/clinical-resources/guidelines/guidelines/management-of-the-potential-organ-donor-in-the-icu) (2015)
+- <sub>`critic-168`, reviewed by an AI specialist</sub>
+
+**🔺 Stop the ventilator at the request of an awake, capable patient who depends on it?**
+
+- *When:* Monitor
+- *Options:* honor after capacity check with comfort drugs / treat depression or pain and revisit soon / offer a time-limited change of plan / ethics consult
+- *It depends on:* decision capacity, depression or pain, understanding of outlook, consistency of request, reversible burdens, state law
+- *AI today:* Human judgment
+- *Guidance to check:* ATS: palliative care for respiratory diseases and critical illness; AMA: Code of Medical Ethics
+- <sub>`critic-169`, reviewed by an AI specialist</sub>
+
+**🟡 Call the organ donation organization now, before a decision to stop life support is final?**
 
 - *When:* Hand over and follow up
-- *Options:* refer now / refer after family meeting / not eligible
-- *It depends on:* brain injury severity, planned withdrawal, brainstem reflexes, donor registration, coroner case
+- *Options:* call now and let them judge suitability / call as soon as trigger signs appear / call and delay withdrawal until they reply
+- *It depends on:* brain injury severity, planned withdrawal, brainstem reflexes, donor registration, local trigger criteria, coroner case
 - *AI today:* Early research
-- *Guidance to check:* CMS: hospital organ procurement requirements; Canadian Blood Services: organ donation
+- *Guidance to check:* CMS: hospital organ procurement requirements; NCS: organ donation at the end of life
+- *Documents:* [Education and Ethical Guidance for Organ Donation at the End-of-Life: An Ethical Guidance…](https://doi.org/10.1007/s12028-026-02619-8) (2026)
 - <sub>`critic-032`, reviewed by an AI specialist</sub>
+
+**🔺 Plan donation after circulatory death when death within the time limit is uncertain?**
+
+- *When:* Hand over and follow up
+- *Options:* plan donation with a comfort care fallback / bedside check of breathing drive first / comfort care without donation
+- *It depends on:* breathing drive off support, ventilator and vasopressor needs, brain injury, age, family wishes, authorization on file
+- *AI today:* Validated tools
+- *Guidance to check:* ATS: donation after circulatory determination of death; Canadian Blood Services: donation after circulatory death
+- *Documents:* [Ethical and Policy Considerations in Organ Donation after Circulatory Determination of Death](https://www.thoracic.org/statements/resources/hcpeeolc/Ethical-and-Policy-Considerations-in-DCDD.pdf) (2012)
+- <sub>`critic-170`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Neuromuscular respiratory failure</b> (1)</summary>
+<summary><b>Neuromuscular respiratory failure</b> (3)</summary>
+
+**🔺 Investigate new limb weakness in ICU, or start rehabilitation for critical illness weakness?**
+
+- *When:* Choose tests
+- *Options:* Urgent brain or spine MRI / Nerve and muscle studies / Rehabilitation and repeat strength testing
+- *It depends on:* one-sided or symmetrical, sensory level, reflexes, face or eye weakness, steroid or paralytic exposure, muscle enzyme level
+- *AI today:* Early research
+- *Guidance to check:* ATS: ICU-acquired weakness diagnosis
+- <sub>`critic-171`, reviewed by an AI specialist</sub>
+
+**🔺 Choose tracheostomy or mask ventilation for nerve or muscle disease that prevents weaning?**
+
+- *When:* Choose treatment
+- *Options:* Extubate to mask support with cough assist / Tracheostomy / Keep the tube while treatment works / Comfort-focused care
+- *It depends on:* expected recovery, swallowing and secretions, cough strength, hours of support needed, home caregivers, patient's wishes
+- *AI today:* Human judgment
+- *Guidance to check:* CHEST: respiratory management of neuromuscular weakness
+- *Documents:* [Respiratory Management of Patients With Neuromuscular Weakness: An American College of Chest…](https://doi.org/10.1016/j.chest.2023.03.011) (2023)
+- <sub>`critic-172`, reviewed by an AI specialist</sub>
 
 **🔺 Intubate electively in Guillain-Barré or myasthenic crisis as breathing capacity falls?**
 
-- *When:* Triage
+- *When:* Choose treatment
 - *Options:* elective intubation / mask ventilation trial in myasthenia / ICU watch with serial measures
 - *It depends on:* vital capacity trend, neck and bulbar weakness, cough, carbon dioxide, pace of weakness
 - *AI today:* Validated tools
-- *Guidance to check:* AAN: Guillain-Barré syndrome; Myasthenia Gravis Foundation of America: myasthenia gravis management
-- <sub>`critic-059`, draft</sub>
+- *Guidance to check:* AAN: Guillain-Barré syndrome; MGFA: myasthenia gravis management
+- *Documents:* [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of…](https://doi.org/10.1111/ene.16073) (2023)
+- <sub>`critic-059`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pediatric sepsis</b> (2)</summary>
+<summary><b>Obstetric critical illness</b> (6)</summary>
+
+**🔺 Order urgent brain imaging when a patient stays drowsy or weak after an eclamptic seizure?**
+
+- *When:* Choose tests
+- *Options:* CT now / MRI with vein images / treat pressure and check magnesium, then recheck soon
+- *It depends on:* focal signs, minutes since seizure, blood pressure, platelets, magnesium level, headache onset
+- *AI today:* Early research
+- *Guidance to check:* ACOG: gestational hypertension and preeclampsia
+- *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
+- <sub>`critic-173`, reviewed by an AI specialist</sub>
+
+**🔺 Which cause to treat first in shock around birth when visible bleeding doesn't explain it?**
+
+- *When:* Diagnose
+- *Options:* look for hidden bleeding / treat as sepsis / treat as clot, amniotic embolism or heart failure / treat a high spinal block
+- *It depends on:* minutes since birth or epidural, belly pain, fever, chest symptoms, clotting results, bedside heart and belly ultrasound
+- *AI today:* Early research
+- *Guidance to check:* ACOG: critical care in pregnancy; SMFM: maternal sepsis
+- <sub>`critic-174`, reviewed by an AI specialist</sub>
+
+**🔺 Deliver the baby to help a ventilated mother, or continue the pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* continue with daily team review / deliver for fetal or obstetric reasons only / deliver now for the mother's sake
+- *It depends on:* gestation, fetal tracing, cause of lung failure, ventilator trend, clotting, reversible illness
+- *AI today:* Early research
+- *Guidance to check:* ACOG: critical care in pregnancy
+- *Documents:* [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019)
+- <sub>`critic-175`, reviewed by an AI specialist</sub>
+
+**🔺 Turn a pregnant patient with severe lung injury face down?**
+
+- *When:* Choose treatment
+- *Options:* prone with belly supported / side-lying position / optimize the ventilator first / refer for lung support (ECMO)
+- *It depends on:* gestation and belly size, oxygenation ratio, fetal tracing, staff trained in padding, airway security, delivery plan
+- *AI today:* Early research
+- *Guidance to check:* SMFM: COVID-19 respiratory failure in pregnancy
+- <sub>`critic-176`, reviewed by an AI specialist</sub>
+
+**🔺 Which support next when the right heart fails after amniotic fluid embolism?**
+
+- *When:* Choose treatment
+- *Options:* norepinephrine with an inotrope / add an inhaled lung-vessel dilator / heart-lung support (ECMO) / more blood products first
+- *It depends on:* right heart on echo, blood pressure, oxygen level, clotting failure and bleeding, delivery done, ECMO team on site
+- *AI today:* Early research
+- *Guidance to check:* SMFM: amniotic fluid embolism; ELSO: pregnant and peripartum patients
+- *Documents:* [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025)
+- <sub>`critic-177`, reviewed by an AI specialist</sub>
+
+**🔺 Accept high carbon dioxide or lower oxygen in a ventilated pregnant patient?**
+
+- *When:* Dose and deliver
+- *Options:* aim for normal pregnancy gases / accept mild high carbon dioxide with fetal monitoring / refer for lung support (ECMO)
+- *It depends on:* gestation, oxygen saturation, carbon dioxide and pH, plateau pressure, fetal tracing, lung injury severity
+- *AI today:* Early research
+- *Guidance to check:* ACOG: critical care in pregnancy; ELSO: pregnant and peripartum patients
+- *Documents:* [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019); [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025)
+- <sub>`critic-178`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Pediatric sepsis</b> (8)</summary>
 
 **🔺 Does this child with infection have organ dysfunction that makes it sepsis needing ICU care?**
 
@@ -478,7 +1567,28 @@
 - *It depends on:* breathing support, blood pressure for age, lactate, platelets, alertness, immune status
 - *AI today:* Validated tools
 - *Guidance to check:* SCCM: pediatric sepsis criteria; SCCM: Surviving Sepsis Campaign pediatric guidelines
-- <sub>`critic-060`, draft</sub>
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026); [Surviving Sepsis Campaign Children's Guidelines](https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-pediatric-guidelines) (2026)
+- <sub>`critic-060`, reviewed by an AI specialist</sub>
+
+**🔺 Give fluid boluses to a child with sepsis when intensive care is hours away?**
+
+- *When:* Choose treatment
+- *Options:* bolus with recheck each time / maintenance fluid only / early vasopressor and transfer
+- *It depends on:* low blood pressure for age, skin refill, liver size, breathing effort, severe anemia or malnutrition, transfer time
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-179`, reviewed by an AI specialist</sub>
+
+**🔺 Give hydrocortisone to a child whose septic shock resists fluid and vasopressors?**
+
+- *When:* Choose treatment
+- *Options:* hydrocortisone / no steroid / stress dose only for known or likely adrenal failure
+- *It depends on:* vasopressor dose, steroid use before illness, brain or adrenal disease, purpura, etomidate given, glucose
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-180`, reviewed by an AI specialist</sub>
 
 **🔺 Start epinephrine, norepinephrine or more fluid in a child with septic shock?**
 
@@ -487,27 +1597,68 @@
 - *It depends on:* age, warm or cold extremities, liver size, lactate, fluid given, heart function
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines; AHA: Pediatric Advanced Life Support
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
 - <sub>`critic-033`, reviewed by an AI specialist</sub>
+
+**🔺 Start veno-arterial ECMO for a child in septic shock not responding to anything else?**
+
+- *When:* Choose treatment
+- *Options:* continue maximal treatment / start or transfer for ECMO / set limits with the family
+- *It depends on:* heart function, weight, bleeding or low platelets, lactate trend, days ventilated, distance to an ECMO center
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines; ELSO: pediatric cardiac failure support
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-181`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug to add when a child in septic shock is on a high catecholamine dose?**
+
+- *When:* Choose treatment
+- *Options:* vasopressin / inodilator such as milrinone / raise the current drug / second catecholamine
+- *It depends on:* heart function on echo, warm or cold skin, blood pressure, rhythm, kidney function, blood calcium
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-182`, reviewed by an AI specialist</sub>
+
+**🟡 Accept a lower oxygen saturation in a ventilated child once septic shock is controlled?**
+
+- *When:* Dose and deliver
+- *Options:* lower range / usual higher range / adjust by blood gas
+- *It depends on:* time since shock, brain injury, heart defect, lung hypertension, anemia, skin tone and sensor accuracy
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-183`, reviewed by an AI specialist</sub>
+
+**🔺 Start a vasopressor through a peripheral vein in a child, or wait for central access?**
+
+- *When:* Dose and deliver
+- *Options:* peripheral vein now / bone needle / central line first
+- *It depends on:* blood pressure for age, vein size and site, drug strength, monitoring of the site, operator skill, transfer time
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines
+- *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026)
+- <sub>`critic-184`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Poisoning</b> (1)</summary>
 
-**🔺 Start high-dose insulin or ECMO for shock from calcium channel or beta blocker overdose?**
+**🔺 Which treatment for wide-complex rhythm and shock from a sodium channel blocker overdose?**
 
 - *When:* Choose treatment
-- *Options:* high-dose insulin with vasopressors / add ECMO referral / vasopressors and calcium only
-- *It depends on:* drug and amount, heart rate, blood pressure, heart function, glucose, response to vasopressors
+- *Options:* sodium bicarbonate boluses / add lipid emulsion / vasopressors and refer for ECMO / lidocaine for persisting arrhythmia
+- *It depends on:* drug taken, width of the main ECG complex, blood pH, seizures, blood pressure, sodium level
 - *AI today:* Early research
-- *Guidance to check:* AHA: cardiac arrest and life-threatening toxicity due to poisoning
-- *Also faced in:* [Toxicology and poisoning](toxicology-and-poisoning.md)
-- <sub>`critic-061`, draft</sub>
+- *Guidance to check:* AHA: special circumstances of resuscitation
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`critic-185`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pulmonary embolism</b> (1)</summary>
+<summary><b>Pulmonary embolism</b> (3)</summary>
 
 **🔺 Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure?**
 
@@ -516,13 +1667,42 @@
 - *It depends on:* blood pressure, clinical severity category, right heart strain, recent surgery, stroke history, catheter service
 - *AI today:* Early research
 - *Guidance to check:* AHA: acute pulmonary embolism; CHEST: antithrombotic therapy for venous thromboembolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026)
 - *Also faced in:* [Emergency medicine](emergency-medicine.md), [Pulmonology and sleep](pulmonology-and-sleep.md)
 - <sub>`critic-034`, reviewed by an AI specialist</sub>
+
+**🔺 What next when shock persists after a clot-dissolving drug for a lung clot?**
+
+- *When:* Choose treatment
+- *Options:* catheter clot removal / surgical clot removal / veno-arterial ECMO as a bridge / repeat clot-dissolving drug
+- *It depends on:* hours since the drug, vasopressor dose, right heart function, bleeding, clot location, team on site
+- *AI today:* Early research
+- *Guidance to check:* AHA: acute pulmonary embolism; CHEST: antithrombotic therapy for venous thromboembolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026)
+- <sub>`critic-186`, reviewed by an AI specialist</sub>
+
+**🔺 Pause heparin during a clot-dissolving drug for a lung clot, and restart it when?**
+
+- *When:* Dose and deliver
+- *Options:* pause and restart when clotting time falls / continue throughout / switch to injected heparin later
+- *It depends on:* drug and dose, heparin type and last dose, clotting time, bleeding, body weight, catheter in place
+- *AI today:* Early research
+- *Guidance to check:* FDA: alteplase label; AHA: acute pulmonary embolism
+- <sub>`critic-187`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Sedation and pain</b> (3)</summary>
+<summary><b>Sedation and pain</b> (8)</summary>
+
+**🟡 Treat agitation after long sedation as drug withdrawal?**
+
+- *When:* Diagnose
+- *Options:* Restart and taper more slowly / Add dexmedetomidine or clonidine / Look for infection, pain or low oxygen first
+- *It depends on:* days on opioid or benzodiazepine, speed of dose cuts, sweating, dilated pupils or diarrhea, fever, home alcohol or drug use, delirium screen
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- <sub>`critic-188`, reviewed by an AI specialist</sub>
 
 **🟡 Use propofol or dexmedetomidine for continuous sedation?**
 
@@ -531,7 +1711,27 @@
 - *It depends on:* heart rate, blood pressure, triglycerides, depth needed, extubation timing, alcohol withdrawal
 - *AI today:* Early research
 - *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of…](https://doi.org/10.1097/ccm.0000000000006574) (2025)
 - <sub>`critic-035`, reviewed by an AI specialist</sub>
+
+**🟡 Which main sedative for a ventilated child after pain is treated?**
+
+- *When:* Choose treatment
+- *Options:* Dexmedetomidine / Midazolam / Ketamine / Short propofol use near extubation
+- *It depends on:* age, heart rate and blood pressure, expected days, delirium, heart disease or mitochondrial disease, depth needed
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pediatric pain, agitation, delirium and withdrawal
+- *Documents:* [2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and…](https://doi.org/10.1097/pcc.0000000000002873) (2022)
+- <sub>`critic-189`, reviewed by an AI specialist</sub>
+
+**🟡 Add ketamine or another non-opioid when opioid needs keep rising in ICU?**
+
+- *When:* Dose and deliver
+- *Options:* Add low-dose ketamine / Add acetaminophen or nerve-pain drug / Nerve block or epidural / Raise or change the opioid
+- *It depends on:* pain score or behavior scale, bowel function, liver and kidney function, prior opioid use, psychosis or heart disease, pain source
+- *AI today:* Early research
+- *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- <sub>`critic-190`, reviewed by an AI specialist</sub>
 
 **🟡 Set light or deep sedation for this ventilated patient today?**
 
@@ -540,7 +1740,17 @@
 - *It depends on:* ventilator synchrony, oxygenation, brain pressure, paralysis, agitation, seizure
 - *AI today:* Early research
 - *Guidance to check:* SCCM: pain, agitation, delirium, immobility and sleep (PADIS)
+- *Documents:* [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College…](https://doi.org/10.1016/j.chest.2016.10.036) (2017)
 - <sub>`critic-036`, reviewed by an AI specialist</sub>
+
+**🔺 Stop propofol when acid, muscle enzymes or blood fats rise?**
+
+- *When:* Monitor
+- *Options:* Stop and change sedative now / Lower dose and repeat tests if only fats are raised / Look for another cause while changing drug
+- *It depends on:* dose and hours of infusion, lactate and pH, creatine kinase, heart rhythm, triglycerides, vasopressor or steroid use
+- *AI today:* Early research
+- *Guidance to check:* FDA: propofol label
+- <sub>`critic-191`, reviewed by an AI specialist</sub>
 
 **🟡 Taper opioid and sedative infusions slowly or stop them in a child after prolonged sedation?**
 
@@ -549,12 +1759,33 @@
 - *It depends on:* days on infusion, cumulative dose, withdrawal score, age, extubation plan, feeding route
 - *AI today:* Validated tools
 - *Guidance to check:* SCCM: pediatric pain, agitation, delirium and withdrawal
-- <sub>`critic-062`, draft</sub>
+- *Documents:* [Executive Summary of the Second International Guidelines for the Diagnosis and Management of…](https://doi.org/10.1097/pcc.0000000000003147) (2023); [2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and…](https://doi.org/10.1097/pcc.0000000000002873) (2022)
+- <sub>`critic-062`, reviewed by an AI specialist</sub>
+
+**🟡 Use a processed EEG monitor, or bedside signs, for sedation depth during paralysis?**
+
+- *When:* Monitor
+- *Options:* Add a processed EEG monitor / Deep sedation confirmed before paralysis, then vital signs / Pause the paralytic to recheck depth
+- *It depends on:* paralytic type and length, sedative dose, blood pressure and tearing, seizure risk, monitor available, kidney or liver failure
+- *AI today:* Early research
+- *Guidance to check:* SCCM: neuromuscular blockade in ARDS
+- *Documents:* [Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade…](https://doi.org/10.1097/ccm.0000000000007002) (2026)
+- <sub>`critic-192`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Septic shock</b> (7)</summary>
+<summary><b>Septic shock</b> (18)</summary>
+
+**🔺 Act on an AI sepsis flag in an adult before the team suspects infection?**
+
+- *When:* Triage
+- *Options:* bedside review with cultures and lactate now / review and dismiss with a documented reason / start sepsis treatment
+- *It depends on:* flag time and factors shown, vital sign trend, lactate, possible infection source, recent surgery or trauma, other explanation for the changes
+- *AI today:* Authorized product, such as Bayesian Health Sepsis Flagging Device
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- <sub>`critic-193`, reviewed by an AI specialist</sub>
 
 **🔺 Is this organ dysfunction due to sepsis or a non-infectious mimic?**
 
@@ -563,6 +1794,7 @@
 - *It depends on:* temperature, white cells, procalcitonin, lactate, suspected source, recent surgery or pancreatitis
 - *AI today:* Authorized product, such as Sepsis ImmunoScore
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines; CDC: hospital sepsis program
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
 - <sub>`critic-037`, reviewed by an AI specialist</sub>
 
 **🔺 Does sepsis in pregnancy or after birth need ICU and early delivery?**
@@ -574,6 +1806,26 @@
 - *Guidance to check:* SMFM: sepsis during pregnancy and the puerperium; ACOG: critical care in pregnancy
 - <sub>`critic-038`, reviewed by an AI specialist</sub>
 
+**🟡 Add albumin when a septic patient has already had large volumes of crystalloid?**
+
+- *When:* Choose treatment
+- *Options:* crystalloid alone / add albumin / stop fluid and raise the vasopressor
+- *It depends on:* fluid given so far, cirrhosis, serum albumin, brain injury, oxygen need, vasopressor dose
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Hot off the presses: Bullet Points for the 2026 Updated Surviving Sepsis Campaign Guidelines](https://em.umaryland.edu/educational_pearls/5041) (2026)
+- <sub>`critic-194`, reviewed by an AI specialist</sub>
+
+**🔺 Add dobutamine, switch to epinephrine or give neither when sepsis weakens the heart?**
+
+- *When:* Choose treatment
+- *Options:* add dobutamine to norepinephrine / switch to epinephrine alone / no inotrope and repeat echo / refer for mechanical support
+- *It depends on:* ejection fraction now and before, lactate, skin refill, heart rate and rhythm, blood pressure, outflow obstruction
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-195`, reviewed by an AI specialist</sub>
+
 **🟡 Add vasopressin as a second agent as the norepinephrine dose climbs?**
 
 - *When:* Choose treatment
@@ -581,16 +1833,8 @@
 - *It depends on:* norepinephrine dose, heart rate, gut or finger ischemia, heart function, urine output
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
 - <sub>`critic-039`, reviewed by an AI specialist</sub>
-
-**🟡 Start hydrocortisone in septic shock with an ongoing vasopressor need?**
-
-- *When:* Choose treatment
-- *Options:* hydrocortisone alone / hydrocortisone plus fludrocortisone / no steroid
-- *It depends on:* vasopressor dose and duration, source control, prior steroid use, glucose, uncontrolled fungal infection
-- *AI today:* Early research
-- *Guidance to check:* SCCM: corticosteroids in sepsis, ARDS and pneumonia; SCCM: Surviving Sepsis Campaign adult guidelines
-- <sub>`critic-040`, reviewed by an AI specialist</sub>
 
 **🔺 Go for source control within hours, or keep stabilizing first?**
 
@@ -599,7 +1843,67 @@
 - *It depends on:* infection source, vasopressor dose, clotting, drainage options, surgical fitness, trend
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
 - <sub>`critic-041`, reviewed by an AI specialist</sub>
+
+**🟡 Start hydrocortisone in septic shock with an ongoing vasopressor need?**
+
+- *When:* Choose treatment
+- *Options:* hydrocortisone alone / hydrocortisone plus fludrocortisone / no steroid
+- *It depends on:* vasopressor dose and duration, source control, prior steroid use, glucose, uncontrolled fungal infection
+- *AI today:* Early research
+- *Guidance to check:* SCCM: corticosteroids in sepsis, ARDS and pneumonia; SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-040`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a vasopressor leak into the skin with an injected antidote, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* move the infusion and inject phentolamine / move the infusion and use terbutaline or nitrate paste / move the infusion and watch closely
+- *It depends on:* drug leaked, volume, minutes since leak, skin blanching, hand or foot circulation, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* FDA: norepinephrine bitartrate label
+- <sub>`critic-196`, reviewed by an AI specialist</sub>
+
+**🔺 Try blood filtering or plasma exchange for septic shock that is not responding?**
+
+- *When:* Choose treatment
+- *Options:* no filtering and optimize standard care / filtering only within a trial / plasma exchange as rescue
+- *It depends on:* source control done, endotoxin level if available, platelets, vasopressor dose, trial available, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-197`, reviewed by an AI specialist</sub>
+
+**🟡 Use a balanced salt solution or normal saline for the first fluid in septic shock?**
+
+- *When:* Choose treatment
+- *Options:* balanced crystalloid / normal saline / start saline then switch as chloride rises
+- *It depends on:* sodium and chloride, potassium, kidney function, brain injury, liver failure, blood pH
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-198`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug to add when norepinephrine plus vasopressin still fails in septic shock?**
+
+- *When:* Choose treatment
+- *Options:* epinephrine / angiotensin II / methylene blue or hydroxocobalamin / re-check source and reversible causes first
+- *It depends on:* heart function, heart rhythm, lactate, recent clots, kidney replacement, serotonin drugs or G6PD deficiency
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-199`, reviewed by an AI specialist</sub>
+
+**🟡 Accept a lower mean blood pressure target in an older adult with septic shock?**
+
+- *When:* Dose and deliver
+- *Options:* lower target range / standard target / short trial of a higher target
+- *It depends on:* age, long-standing hypertension, urine output, lactate, vasopressor dose, new arrhythmia or limb ischemia
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Hot off the presses: Bullet Points for the 2026 Updated Surviving Sepsis Campaign Guidelines](https://em.umaryland.edu/educational_pearls/5041) (2026)
+- <sub>`critic-200`, reviewed by an AI specialist</sub>
 
 **🟡 Give more fluid after the first resuscitation, or raise the vasopressor instead?**
 
@@ -608,21 +1912,115 @@
 - *It depends on:* leg-raise response, lactate trend, capillary refill, oxygen need, heart function, kidney failure
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
 - <sub>`critic-042`, reviewed by an AI specialist</sub>
 
-**🟡 Start norepinephrine through a peripheral vein, or wait for a central line?**
+**🟡 Give the beta-lactam as a long infusion or as short repeated doses in sepsis?**
 
 - *When:* Dose and deliver
-- *Options:* peripheral start / central line first / bone access
-- *It depends on:* blood pressure, vein size and site, expected duration, dose needed, line skill available
+- *Options:* loading dose then long infusion / short repeated doses / long infusion guided by drug levels
+- *It depends on:* organism and resistance, kidney function, dialysis, seizure risk, line access, drug stability
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
-- <sub>`critic-043`, reviewed by an AI specialist</sub>
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-201`, reviewed by an AI specialist</sub>
+
+**🔺 Keep giving fluid or vasopressor when lactate stays high but skin refill has recovered?**
+
+- *When:* Monitor
+- *Options:* hold treatment steady and recheck / search for gut ischemia or another cause / give more only if fluid-responsive
+- *It depends on:* capillary refill time, lactate trend, epinephrine or metformin use, liver failure, belly signs, fluid response test
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- <sub>`critic-202`, reviewed by an AI specialist</sub>
+
+**🟡 Stop hydrocortisone at once or taper it when septic shock has resolved?**
+
+- *When:* Monitor
+- *Options:* stop at once / short taper / continue as replacement and test the adrenal glands
+- *It depends on:* days on steroid, hours off vasopressors, steroid use before illness, glucose, etomidate use, ongoing lung disease
+- *AI today:* Early research
+- *Guidance to check:* SCCM: corticosteroids in sepsis, ARDS and pneumonia
+- <sub>`critic-203`, reviewed by an AI specialist</sub>
+
+**🟡 Taper norepinephrine or vasopressin first as septic shock settles?**
+
+- *When:* Monitor
+- *Options:* norepinephrine down first / vasopressin off first / lower both by turns
+- *It depends on:* current doses, blood pressure trend, heart rate, urine output, sodium, finger or gut ischemia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-204`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe alcohol withdrawal</b> (1)</summary>
+<summary><b>Severe acid-base and electrolyte crisis</b> (4)</summary>
+
+**🔺 Which cause to act on first when lactate climbs without low blood pressure?**
+
+- *When:* Diagnose
+- *Options:* stop the likely drug and give thiamine / urgent CT for dead bowel / treat hidden shock or sepsis / recheck after seizure or beta-agonist wears off
+- *It depends on:* metformin, linezolid or beta-agonist use, propofol dose, belly pain, liver function, poor nutrition, seizure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-205`, reviewed by an AI specialist</sub>
+
+**🔺 Dialyze for life-threatening high calcium, or rely on fluids and drugs?**
+
+- *When:* Choose treatment
+- *Options:* fluids with calcitonin and a bone drug / urgent low-calcium dialysis plus drugs / comfort-focused care
+- *It depends on:* calcium level, coma or arrhythmia, kidney function, urine output, heart failure, cause and outlook
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: hypercalcemia of malignancy
+- *Documents:* [Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice…](https://doi.org/10.1210/clinem/dgac621) (2023)
+- <sub>`critic-206`, reviewed by an AI specialist</sub>
+
+**🟡 Give sodium bicarbonate for severe metabolic acidosis with kidney injury?**
+
+- *When:* Choose treatment
+- *Options:* bicarbonate infusion / no bicarbonate and treat the cause / start dialysis
+- *It depends on:* blood pH, kidney injury stage, lactate, ability to breathe off carbon dioxide, sodium and fluid overload, ionized calcium
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
+- *Also faced in:* [Nephrology](nephrology.md)
+- <sub>`critic-207`, reviewed by an AI specialist</sub>
+
+**🟡 Replace low phosphate by vein, or by tube, when it may be weakening breathing?**
+
+- *When:* Dose and deliver
+- *Options:* by vein / by feeding tube / add phosphate to dialysis fluid / replace and slow the feeding increase
+- *It depends on:* phosphate level, failed breathing trials, feeding start date, kidney function, calcium, dialysis running
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: refeeding syndrome
+- *Documents:* [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020)
+- <sub>`critic-208`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Severe alcohol withdrawal</b> (3)</summary>
+
+**🔺 Is confusion lasting past the fifth day still alcohol withdrawal, or something else?**
+
+- *When:* Diagnose
+- *Options:* taper sedatives and treat as ICU delirium / head CT, EEG or spinal tap / high-dose thiamine / treat infection or liver confusion
+- *It depends on:* last drink, sedative dose total, fever, focal signs, liver function, eye movements, sodium
+- *AI today:* Early research
+- *Guidance to check:* ASAM: alcohol withdrawal management
+- <sub>`critic-209`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate for alcohol withdrawal, or keep sedating with the patient's own airway?**
+
+- *When:* Choose treatment
+- *Options:* add another sedative without intubation / intubate and deepen sedation / pause sedatives and support breathing
+- *It depends on:* sedative dose so far, breathing and carbon dioxide, secretions, agitation, pneumonia or injury, liver disease
+- *AI today:* Early research
+- *Guidance to check:* ASAM: alcohol withdrawal management; ATS: severe alcohol withdrawal research needs
+- *Documents:* [Research Needs for Inpatient Management of Severe Alcohol Withdrawal Syndrome: An Official…](https://doi.org/10.1164/rccm.202108-1845st) (2021)
+- <sub>`critic-210`, reviewed by an AI specialist</sub>
 
 **🟡 Use phenobarbital or escalating benzodiazepines for severe alcohol withdrawal in ICU?**
 
@@ -631,26 +2029,56 @@
 - *It depends on:* withdrawal score, benzodiazepine dose so far, airway, liver disease, prior withdrawal seizures or delirium
 - *AI today:* Early research
 - *Guidance to check:* ASAM: alcohol withdrawal management
-- <sub>`critic-063`, draft</sub>
+- *Documents:* [Research Needs for Inpatient Management of Severe Alcohol Withdrawal Syndrome: An Official…](https://doi.org/10.1164/rccm.202108-1845st) (2021); [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020)
+- <sub>`critic-063`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe asthma</b> (1)</summary>
+<summary><b>Severe asthma</b> (4)</summary>
+
+**🔺 Which rescue when a ventilated patient with asthma does not improve on standard drugs?**
+
+- *When:* Choose treatment
+- *Options:* Ketamine infusion / Inhaled anesthetic gas / Paralytic infusion / Refer for external lung support
+- *It depends on:* blood pH, trapped air, blood pressure, potassium and lactate, gas delivery equipment, distance to an ECMO center
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult respiratory failure
+- <sub>`critic-211`, reviewed by an AI specialist</sub>
 
 **🔺 Which step next for a child with severe asthma not improving on continuous inhaled treatment?**
 
 - *When:* Choose treatment
-- *Options:* IV magnesium / IV beta-agonist or aminophylline / mask ventilation / intubate
+- *Options:* IV magnesium / IV beta-agonist infusion / Mask pressure support / Intubate
 - *It depends on:* work of breathing, oxygen need, carbon dioxide, alertness, treatments given, prior ICU intubation
 - *AI today:* Early research
-- *Guidance to check:* NHLBI: asthma guidelines; CPS: acute asthma exacerbation
-- <sub>`critic-064`, draft</sub>
+- *Guidance to check:* AARC: pediatric critical asthma; CPS: acute asthma exacerbation
+- *Documents:* [AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma](https://doi.org/10.1089/respcare.12897) (2025)
+- <sub>`critic-064`, reviewed by an AI specialist</sub>
+
+**🔺 Accept high carbon dioxide in ventilated asthma, or push ventilation higher?**
+
+- *When:* Dose and deliver
+- *Options:* Slow rate with long breath out and accept / Deepen sedation or paralyze to slow breathing / Raise ventilation cautiously / Refer for external lung support
+- *It depends on:* plateau pressure, trapped air at end of breath, blood pH, blood pressure, brain injury, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* NHLBI: asthma guidelines; ELSO: adult respiratory failure
+- <sub>`critic-212`, reviewed by an AI specialist</sub>
+
+**🔺 What to do first when blood pressure falls in a ventilated asthma patient?**
+
+- *When:* Monitor
+- *Options:* Disconnect and let trapped air out / Decompress a collapsed lung / Give fluid and vasopressor / Lower breathing rate
+- *It depends on:* trapped air on waveform, breath sounds and lung sliding, plateau pressure, recent sedative dose, fluid status, rhythm
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiac arrest in special circumstances
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`critic-213`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe brain injury</b> (2)</summary>
+<summary><b>Severe brain injury</b> (8)</summary>
 
 **🔺 Place a brain pressure monitor in a comatose patient with severe head injury?**
 
@@ -659,7 +2087,8 @@
 - *It depends on:* coma score, CT findings, pupils, clotting, planned surgery, sedation needs
 - *AI today:* Early research
 - *Guidance to check:* BTF: severe traumatic brain injury; ACS: traumatic brain injury best practices
-- <sub>`critic-065`, draft</sub>
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`critic-065`, reviewed by an AI specialist</sub>
 
 **🔺 Add deeper therapy or operate when brain pressure stays uncontrolled in a child with head injury?**
 
@@ -668,12 +2097,165 @@
 - *It depends on:* brain pressure trend, pupils, CT, sodium and osmolality, blood pressure, hours since injury
 - *AI today:* Early research
 - *Guidance to check:* BTF: pediatric severe traumatic brain injury
-- <sub>`critic-066`, draft</sub>
+- *Documents:* [Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition:…](https://doi.org/10.1097/pcc.0000000000001735) (2019)
+- *Also faced in:* [Neurosurgery and spine](neurosurgery-and-spine.md)
+- <sub>`critic-066`, reviewed by an AI specialist</sub>
+
+**🔺 Raise the breathing rate briefly for signs of brain herniation?**
+
+- *When:* Choose treatment
+- *Options:* Brief hyperventilation as a bridge / Osmotic drug and surgery without it / Mild longer lowering with brain oxygen monitoring
+- *It depends on:* pupil change, brain pressure, carbon dioxide level, minutes to surgery or osmotic drug, brain oxygen, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* BTF: severe traumatic brain injury; NCS: cerebral edema
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019); [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020)
+- <sub>`critic-214`, reviewed by an AI specialist</sub>
+
+**🟡 Transfuse at a higher hemoglobin level after acute brain injury?**
+
+- *When:* Choose treatment
+- *Options:* Transfuse at the usual lower level / Transfuse at a higher level / Decide by brain oxygen or symptoms
+- *It depends on:* hemoglobin, brain oxygen reading, heart disease, active bleeding, lung injury or fluid overload, blood refusal
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- <sub>`critic-215`, reviewed by an AI specialist</sub>
+
+**🟡 Use a cooling device to keep temperature normal after severe brain injury?**
+
+- *When:* Choose treatment
+- *Options:* Fever drugs with treatment of the cause / Device with shivering control / Treat fever only when brain pressure rises
+- *It depends on:* temperature trend, brain pressure, infection workup, shivering, days since injury, liver function
+- *AI today:* Early research
+- *Guidance to check:* NCS: temperature control
+- <sub>`critic-216`, reviewed by an AI specialist</sub>
+
+**🔺 Which last-line step for brain pressure in an adult when skull surgery is not chosen?**
+
+- *When:* Choose treatment
+- *Options:* Barbiturate infusion / Mild cooling / Recheck CT for a surgical lesion / Limit treatment after family meeting
+- *It depends on:* response to a test dose, blood pressure and heart function, drainable clot, brain function on EEG, infection, days since injury
+- *AI today:* Early research
+- *Guidance to check:* BTF: severe traumatic brain injury
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019)
+- <sub>`critic-217`, reviewed by an AI specialist</sub>
+
+**🟡 Hold sodium at a raised target, or give salt only when brain pressure rises?**
+
+- *When:* Dose and deliver
+- *Options:* Symptom-based boluses / Sodium target with frequent checks / Keep sodium normal and avoid falls
+- *It depends on:* cause of injury, pressure trend, current sodium and chloride, kidney function, heart failure, swelling on CT
+- *AI today:* Early research
+- *Guidance to check:* NCS: cerebral edema
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019); [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020)
+- <sub>`critic-218`, reviewed by an AI specialist</sub>
+
+**🔺 Pause sedation for a neurological exam while brain pressure is monitored?**
+
+- *When:* Monitor
+- *Options:* Pause now with a stop rule / Wait for longer stable pressure / Repeat CT and pupil checks instead
+- *It depends on:* brain pressure level and hours stable, treatment tier used, CT findings, pupils, seizures, oxygen and ventilator needs
+- *AI today:* Early research
+- *Guidance to check:* BTF: severe traumatic brain injury
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019)
+- <sub>`critic-219`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe pneumonia</b> (1)</summary>
+<summary><b>Severe COPD flare in ICU</b> (4)</summary>
+
+**🔺 Extubate to mask ventilation in COPD after a failed breathing trial?**
+
+- *When:* Choose treatment
+- *Options:* Extubate directly to mask ventilation / Continue invasive weaning / Tracheostomy
+- *It depends on:* cause of flare settling, carbon dioxide during trial, cough and secretions, alertness, mask tolerance, prior failed extubation
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-221`, reviewed by an AI specialist</sub>
+
+**🔺 Offer intubation, or mask support as the limit, in very severe COPD?**
+
+- *When:* Choose treatment
+- *Options:* Full support including intubation / Intubation for a time-limited trial / Mask support as the limit / Comfort care
+- *It depends on:* patient's stated wishes, function before the flare, prior ventilation and recovery, reversible trigger, frailty, home oxygen or ventilator use
+- *AI today:* Human judgment
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-222`, reviewed by an AI specialist</sub>
+
+**🔺 Which ventilator change first when a COPD patient is trapping air?**
+
+- *When:* Dose and deliver
+- *Options:* Lower rate or breath size / Shorten breath in / Add outside pressure to ease triggering / Treat wheeze and secretions
+- *It depends on:* end-breath trapped pressure, plateau pressure, blood pH and usual carbon dioxide, missed breaths, blood pressure, wheeze
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-223`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate when mask ventilation has not lowered carbon dioxide in a COPD flare?**
+
+- *When:* Monitor
+- *Options:* Intubate / Adjust mask and pressures then recheck soon / High-flow oxygen if the mask is not tolerated / Comfort-focused care when that is the wish
+- *It depends on:* blood pH after one to two hours, breathing rate, alertness, heart rate, mask leak and secretions, treatment limits
+- *AI today:* Validated tools
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-220`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Severe pancreatitis in ICU</b> (2)</summary>
+
+**🔺 Start antibiotics when dying pancreas tissue and new organ failure appear but infection is unproven?**
+
+- *When:* Choose treatment
+- *Options:* culture, scan and start now / culture and scan, hold antibiotics / treat another infection source
+- *It depends on:* day of illness, gas on CT, blood cultures, procalcitonin, other infection sites, shock
+- *AI today:* Early research
+- *Guidance to check:* ACG: acute pancreatitis; AGA: pancreatic necrosis
+- *Documents:* [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024); [American Gastroenterological Association Clinical Practice Update: Management of Pancreatic…](https://doi.org/10.1053/j.gastro.2019.07.064) (2020)
+- <sub>`critic-224`, reviewed by an AI specialist</sub>
+
+**🟡 Keep giving fluid or start removing it after the first day of severe pancreatitis?**
+
+- *When:* Monitor
+- *Options:* small boluses only if responsive / stop fluid / diuretic / dialysis to remove fluid
+- *It depends on:* fluid balance, oxygen need, bladder pressure, leg-raise response, urine output, vasopressor dose
+- *AI today:* Early research
+- *Guidance to check:* ACG: acute pancreatitis; International Association of Pancreatology/American Pancreatic Association: acute pancreatitis
+- *Documents:* [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024)
+- <sub>`critic-225`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Severe pneumonia</b> (4)</summary>
+
+**🔺 Move a child with severe pneumonia to ICU or a children's hospital?**
+
+- *When:* Triage
+- *Options:* Pediatric ICU now / Ward with high-flow oxygen and early review / Transfer to a children's center
+- *It depends on:* breathing effort, oxygen need, alertness, blood pressure, large effusion, age and other illness
+- *AI today:* Early research
+- *Guidance to check:* IDSA: community-acquired pneumonia in infants and children; CPS: pediatric pneumonia
+- <sub>`critic-226`, reviewed by an AI specialist</sub>
+
+**🔺 Wash out the lung by bronchoscopy when ICU pneumonia has no germ found?**
+
+- *When:* Choose tests
+- *Options:* Bronchoscopy with lung wash / Deep sample through the breathing tube / CT chest first / Continue treatment and review
+- *It depends on:* immune suppression, oxygen need, already intubated, days without improvement, platelets, tests already negative
+- *AI today:* Early research
+- *Guidance to check:* ATS: community-acquired pneumonia
+- <sub>`critic-227`, reviewed by an AI specialist</sub>
+
+**🔺 Add a macrolide or a fluoroquinolone to the first antibiotic in severe pneumonia?**
+
+- *When:* Choose treatment
+- *Options:* Beta-lactam plus macrolide / Beta-lactam plus fluoroquinolone / Beta-lactam plus doxycycline when both are unsafe
+- *It depends on:* QT interval, Legionella exposure, drug allergy, myasthenia, recent antibiotics, aortic aneurysm
+- *AI today:* Early research
+- *Guidance to check:* ATS: community-acquired pneumonia
+- <sub>`critic-228`, reviewed by an AI specialist</sub>
 
 **🟡 Give corticosteroids for severe community-acquired pneumonia needing ICU?**
 
@@ -682,13 +2264,14 @@
 - *It depends on:* oxygen or ventilator need, shock, influenza or fungal cause, glucose, immune status, hours since arrival
 - *AI today:* Early research
 - *Guidance to check:* SCCM: corticosteroids in sepsis, ARDS and pneumonia; ATS: community-acquired pneumonia
+- *Documents:* [2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory…](https://doi.org/10.1097/ccm.0000000000006172) (2024); [Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic…](https://doi.org/10.1164/rccm.202507-1692st) (2026)
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`critic-067`, draft</sub>
+- <sub>`critic-067`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Status epilepticus</b> (2)</summary>
+<summary><b>Status epilepticus</b> (6)</summary>
 
 **🟡 Does the bedside EEG show ongoing silent seizures needing treatment escalation?**
 
@@ -696,7 +2279,8 @@
 - *Options:* escalate antiseizure drugs / continue monitoring / expert EEG review
 - *It depends on:* EEG seizure burden, consciousness, sedatives, cause, drug levels
 - *AI today:* Authorized product, such as Ceribell ClarityPro
-- *Guidance to check:* NCS: status epilepticus; American Clinical Neurophysiology Society: critical care EEG
+- *Guidance to check:* NCS: status epilepticus; ACNS: critical care EEG
+- *Documents:* [510(k) K223504: Ceribell Status Epilepticus Monitor](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223504.pdf) (2023)
 - <sub>`critic-044`, reviewed by an AI specialist</sub>
 
 **🔺 Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first?**
@@ -705,9 +2289,48 @@
 - *Options:* anesthetic infusion with intubation / another antiseizure drug / EEG then decide
 - *It depends on:* seizure duration, convulsive or silent, airway, blood pressure, cause, prior drugs given
 - *AI today:* Early research
-- *Guidance to check:* NCS: status epilepticus; American Epilepsy Society: convulsive status epilepticus
+- *Guidance to check:* NCS: status epilepticus; AES: convulsive status epilepticus
+- *Documents:* [Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults:…](https://doi.org/10.5698/1535-7597-16.1.48) (2016); [From Guideline to Lifeline: Turning Status Epilepticus Management Evidence Into Improved…](https://doi.org/10.1177/15357597251389974) (2026)
 - *Also faced in:* [Emergency medicine](emergency-medicine.md)
-- <sub>`critic-068`, draft</sub>
+- <sub>`critic-068`, reviewed by an AI specialist</sub>
+
+**🔺 Which addition when seizures return each time the anesthetic is lowered?**
+
+- *When:* Choose treatment
+- *Options:* Ketogenic diet by tube / Add ketamine / Immune treatment when no cause is found / Restart the infusion and change drugs
+- *It depends on:* cause known or not, propofol use, fatty acid disorder or pancreatitis, feeding tolerance, blood pressure, antibody results
+- *AI today:* Early research
+- *Guidance to check:* NCS: status epilepticus
+- *Documents:* [International consensus recommendations for management of New Onset Refractory Status…](https://doi.org/10.1111/epi.17397) (2022)
+- <sub>`critic-229`, reviewed by an AI specialist</sub>
+
+**🔺 Which infusion first for seizures that need a drug coma?**
+
+- *When:* Choose treatment
+- *Options:* Midazolam / Propofol / Ketamine / Pentobarbital
+- *It depends on:* blood pressure, heart function, child or adult, liver disease, mitochondrial disease, expected length
+- *AI today:* Early research
+- *Guidance to check:* NCS: status epilepticus
+- <sub>`critic-230`, reviewed by an AI specialist</sub>
+
+**🔺 Continue or limit treatment after weeks of seizures that resist anesthetics?**
+
+- *When:* Monitor
+- *Options:* Continue full treatment with a review date / Transfer to an epilepsy center / Set limits or move to comfort care
+- *It depends on:* underlying cause, MRI damage, age and prior function, complications, treatments still untried, patient's known values
+- *AI today:* Human judgment
+- *Guidance to check:* NCS: neuroprognostication in status epilepticus
+- *Documents:* [Guidelines for Neuroprognostication in Critically Ill Adults with Status Epilepticus](https://doi.org/10.1007/s12028-025-02425-8) (2026)
+- <sub>`critic-232`, reviewed by an AI specialist</sub>
+
+**🔺 Start lowering the anesthetic infusion after a seizure-free day, or hold it longer?**
+
+- *When:* Monitor
+- *Options:* Taper now under continuous EEG / Hold for longer then taper / Add or raise other seizure drugs before tapering
+- *It depends on:* hours seizure-free on EEG, cause treated, other seizure drugs at target level, complications of coma, seizures on earlier wean, drug and dose
+- *AI today:* Early research
+- *Guidance to check:* NCS: status epilepticus; ACNS: critical care EEG
+- <sub>`critic-231`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -717,16 +2340,17 @@
 **🟡 Give or continue acid suppression to prevent stress bleeding in this ICU patient?**
 
 - *When:* Prevent and screen
-- *Options:* start or continue / do not start / stop now
-- *It depends on:* ventilation, clotting, liver disease, shock, feeding, C. difficile risk
+- *Options:* low-dose acid suppression / tube feeding alone / stop now that risk has passed
+- *It depends on:* clotting problem, shock, chronic liver disease, tube feeding, ventilation, C. difficile or pneumonia risk
 - *AI today:* Early research
-- *Guidance to check:* SCCM: stress ulcer prophylaxis
+- *Guidance to check:* SCCM/ASHP: stress ulcer prophylaxis
+- *Documents:* [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in…](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024)
 - <sub>`critic-045`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Undifferentiated shock</b> (3)</summary>
+<summary><b>Undifferentiated shock</b> (8)</summary>
 
 **🟡 Do a bedside heart ultrasound before giving more fluid in shock of unclear cause?**
 
@@ -735,7 +2359,27 @@
 - *It depends on:* blood pressure, neck veins, lung sounds, heart history, response to first fluid, operator skill
 - *AI today:* Early research
 - *Guidance to check:* SCCM: critical care ultrasonography; ASE: focused cardiac ultrasound
+- *Documents:* [Society of Critical Care Medicine Guidelines on Adult Critical Care Ultrasonography: Focused…](https://doi.org/10.1097/ccm.0000000000006530) (2025)
 - <sub>`critic-046`, reviewed by an AI specialist</sub>
+
+**🔺 Scan the belly with contrast for rising lactate on vasopressors despite kidney injury?**
+
+- *When:* Choose tests
+- *Options:* CT angiography now / surgical exploration without a scan / treat other causes and re-examine soon
+- *It depends on:* belly signs, feeding intolerance, vasopressor dose, atrial fibrillation or aortic disease, kidney function, stability for transport
+- *AI today:* Early research
+- *Guidance to check:* ACR: imaging of mesenteric ischemia
+- <sub>`critic-233`, reviewed by an AI specialist</sub>
+
+**🟡 Act on a high pulse pressure variation by giving fluid, or test another way first?**
+
+- *When:* Diagnose
+- *Options:* give a fluid bolus / leg-raise test with flow measurement / echo first / give no fluid
+- *It depends on:* breath size, spontaneous breaths, heart rhythm, belly pressure, right heart function, lung stiffness
+- *AI today:* Validated tools
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines; SCCM: critical care ultrasonography
+- *Documents:* [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026)
+- <sub>`critic-234`, reviewed by an AI specialist</sub>
 
 **🟡 Does bedside echo show a low ejection fraction that changes how this shock is treated?**
 
@@ -744,7 +2388,38 @@
 - *It depends on:* ejection fraction, prior echo, lactate, skin temperature, ECG, vasopressor dose
 - *AI today:* Authorized product, such as Caption Interpretation Automated Ejection Fraction
 - *Guidance to check:* SCAI: shock classification; ASE: focused cardiac ultrasound
+- *Documents:* [Society of Critical Care Medicine Guidelines on Adult Critical Care Ultrasonography: Focused…](https://doi.org/10.1097/ccm.0000000000006530) (2025)
 - <sub>`critic-047`, reviewed by an AI specialist</sub>
+
+**🔺 Decompress the chest at once when shock follows a central line or ventilator change?**
+
+- *When:* Choose treatment
+- *Options:* decompress now / bedside ultrasound first / chest X-ray first / disconnect ventilator and let the chest empty
+- *It depends on:* time since procedure, side, breath sounds, airway pressure, lung sliding on ultrasound, fluid around the heart
+- *AI today:* Early research
+- *Guidance to check:* ACS: Advanced Trauma Life Support; SCCM: critical care ultrasonography
+- <sub>`critic-235`, reviewed by an AI specialist</sub>
+
+**🔺 What to add when anaphylactic shock persists on an epinephrine infusion?**
+
+- *When:* Choose treatment
+- *Options:* more fluid / glucagon for beta blocker use / norepinephrine or vasopressin / call the ECMO team
+- *It depends on:* beta blocker use, fluid given, heart function on echo, airway swelling, trigger still running, rhythm
+- *AI today:* Early research
+- *Guidance to check:* AHA: special circumstances of resuscitation
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024)
+- *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
+- <sub>`critic-236`, reviewed by an AI specialist</sub>
+
+**🟡 Place an arterial line, or manage a low-dose vasopressor with a cuff?**
+
+- *When:* Dose and deliver
+- *Options:* arterial line now / frequent cuff readings with set triggers for a line
+- *It depends on:* vasopressor dose and trend, blood gas needs, rhythm, arm size, bleeding risk, hand circulation
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- <sub>`critic-237`, reviewed by an AI specialist</sub>
 
 **🟡 Act on a predicted low blood pressure alert before pressure actually falls?**
 
@@ -758,7 +2433,35 @@
 </details>
 
 <details>
-<summary><b>Ventilator weaning</b> (3)</summary>
+<summary><b>Ventilator weaning</b> (10)</summary>
+
+**🟡 Order a scope or X-ray swallow test before eating after long intubation?**
+
+- *When:* Choose tests
+- *Options:* Bedside swallow screen then diet / Scope or X-ray swallow study / Tube feed and rescreen next day
+- *It depends on:* days intubated, voice change, cough on water, alertness, prior stroke or neck disease, tracheostomy
+- *AI today:* Early research
+- *Guidance to check:* ASHA: swallowing after extubation
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
+- <sub>`critic-239`, reviewed by an AI specialist</sub>
+
+**🟡 Which cause to look for first when breathing trials keep failing?**
+
+- *When:* Choose tests
+- *Options:* Heart echo during a trial, then diuretic or heart treatment / Ultrasound of the diaphragm and nerve tests / Bronchoscopy or airway treatment / Correct sedation and salts first
+- *It depends on:* blood pressure rise and fluid balance, wheeze or secretions, diaphragm movement, limb weakness, phosphate and bicarbonate, anxiety or delirium
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-240`, reviewed by an AI specialist</sub>
+
+**🔺 Do a tracheostomy early after severe brain injury, or try extubation?**
+
+- *When:* Choose treatment
+- *Options:* Trial of extubation despite low alertness / Early tracheostomy / Wait and reassess / Comfort-focused extubation
+- *It depends on:* cough and gag, secretions, level of response, brainstem injury, expected recovery, prior or family-stated wishes
+- *AI today:* Early research
+- *Guidance to check:* BTF: severe traumatic brain injury
+- <sub>`critic-241`, reviewed by an AI specialist</sub>
 
 **🔺 Do a tracheostomy, or wait longer for extubation?**
 
@@ -769,14 +2472,43 @@
 - *Guidance to check:* ATS: liberation from mechanical ventilation; AAO-HNS: tracheostomy care
 - <sub>`critic-049`, reviewed by an AI specialist</sub>
 
-**🟡 Start a spontaneous breathing trial this morning?**
+**🔺 Reintubate, or try mask support, when breathing worsens soon after extubation?**
 
-- *When:* Monitor
-- *Options:* trial today / reduce sedation first / wait and rescreen tomorrow
-- *It depends on:* oxygen need, end-expiratory pressure, vasopressor dose, alertness, cause resolving
-- *AI today:* Validated tools
-- *Guidance to check:* ATS: liberation from mechanical ventilation
-- <sub>`critic-050`, reviewed by an AI specialist</sub>
+- *When:* Choose treatment
+- *Options:* Reintubate without delay / Short mask support trial in COPD or heart failure / High-flow oxygen with a fixed review time
+- *It depends on:* hours since extubation, breathing effort, cause such as COPD or heart failure, alertness, secretions, stridor
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure
+- <sub>`critic-242`, reviewed by an AI specialist</sub>
+
+**🔺 Replace the tube after a patient pulls it out, or watch without it?**
+
+- *When:* Choose treatment
+- *Options:* Oxygen or high-flow with close watch / Mask pressure support / Reintubate now
+- *It depends on:* breathing effort, oxygen need before removal, alertness and cough, sedation level, stage of weaning, difficult airway
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-238`, reviewed by an AI specialist</sub>
+
+**🟡 Test for a cuff leak and give a steroid before removing the breathing tube?**
+
+- *When:* Choose treatment
+- *Options:* Remove tube without testing when risk is low / Leak test then steroid if it fails / Steroid without testing when risk is high
+- *It depends on:* days intubated, tube size, traumatic or repeat intubation, female sex, leak volume, child or adult
+- *AI today:* Early research
+- *Guidance to check:* ATS: liberation from mechanical ventilation; PALISI: pediatric ventilator liberation
+- *Documents:* [An Official American Thoracic Society/American College of Chest Physicians Clinical Practice…](https://doi.org/10.1164/rccm.201610-2075st) (2017); [Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator…](https://doi.org/10.1164/rccm.202204-0795so) (2023)
+- <sub>`critic-243`, reviewed by an AI specialist</sub>
+
+**🟡 Which kind and length of breathing trial before extubation?**
+
+- *When:* Dose and deliver
+- *Options:* Short trial with pressure support / T-piece or CPAP without extra support / Longer trial when risk is high
+- *It depends on:* past failed trials, heart failure or lung disease, muscle weakness, days ventilated, child or adult, risk of extubation failure
+- *AI today:* Early research
+- *Guidance to check:* ATS: liberation from mechanical ventilation; AARC: spontaneous breathing trials
+- *Documents:* [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College…](https://doi.org/10.1016/j.chest.2016.10.036) (2017); [AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult…](https://doi.org/10.4187/respcare.11735) (2024); [Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator…](https://doi.org/10.1164/rccm.202204-0795so) (2023)
+- <sub>`critic-244`, reviewed by an AI specialist</sub>
 
 **🔺 Extubate after a passed breathing trial when cough or alertness is weak?**
 
@@ -785,7 +2517,110 @@
 - *It depends on:* cough strength, secretions, mental state, days ventilated, cuff leak, heart failure
 - *AI today:* Early research
 - *Guidance to check:* ATS: liberation from mechanical ventilation
+- *Documents:* [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College…](https://doi.org/10.1016/j.chest.2016.10.036) (2017)
 - <sub>`critic-051`, reviewed by an AI specialist</sub>
+
+**🟡 Start a spontaneous breathing trial this morning?**
+
+- *When:* Monitor
+- *Options:* trial today / reduce sedation first / wait and rescreen tomorrow
+- *It depends on:* oxygen need, end-expiratory pressure, vasopressor dose, alertness, cause resolving
+- *AI today:* Early research
+- *Guidance to check:* ATS: liberation from mechanical ventilation
+- *Documents:* [AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult…](https://doi.org/10.4187/respcare.11735) (2024)
+- <sub>`critic-050`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+144 of 240 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 80 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Mar 2026 SCCM/ESICM sepsis guideline spotlight](https://www.guidelinecentral.com/insights/mar-2026-sccmesicm-sepsis-guideline-spotlight/) (2026) | Guideline Central (summary of SCCM/ESICM) | 9 | AI opened the full text |
+| [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026) | SCCM/ESICM | 8 | AI opened the full text |
+| [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://doi.org/10.1097/ccm.0000000000007075) (2026) | SCCM/ESICM | 7 | AI saw it only in search results |
+| [An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202311-2011st) (2024) | ATS | 6 | AI opened the full text |
+| [Part 11: Post-Cardiac Arrest Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001375) (2025) | AHA | 6 | AI read the summary |
+| [Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2)](https://doi.org/10.1097/pcc.0000000000003147) (2023) | PALICC-2 | 5 | AI opened the full text |
+| [Guidelines on Glycemic Control for Critically Ill Children and Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-on-glycemic-control-for-critically-ill) (2024) | SCCM | 5 | AI saw it only in search results |
+| [Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by the Infectious Diseases Society of America and the American Thoracic Society](https://doi.org/10.1093/cid/ciw353) (2016) | IDSA/ATS | 5 | AI read the summary |
+| [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001376) (2025) | AHA | 5 | AI read the summary |
+| [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU](https://doi.org/10.1097/ccm.0000000000006574) (2025) | SCCM | 4 | AI read the summary |
+| [A management algorithm for patients with intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC)](https://doi.org/10.1007/s00134-019-05805-9) (2019) | SIBICC | 4 | AI opened the full text |
+| [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU (Part II)](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023) | SCCM | 4 | AI saw it only in search results |
+| [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001380) (2025) | AHA | 4 | AI read the summary |
+| [2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients With Consideration of the ICU Environment and Early Mobility](https://doi.org/10.1097/pcc.0000000000002873) (2022) | SCCM | 3 | AI read the summary |
+| [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001133) (2023) | AHA | 3 | AI read the summary |
+| [Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://sccm.org/clinical-resources/guidelines/guidelines/clinical-practice-guidelines-on-adult-end-of-life-care-in-the-icu) (2025) | SCCM | 3 | AI read the summary |
+| [Intra-abdominal Hypertension and the Abdominal Compartment Syndrome: Updated Consensus Definitions and Clinical Practice Guidelines](https://www.wsacs.org/wp-content/uploads/2021/04/2013-Guidelines-slide-set.pdf) (2013) | WSACS | 3 | AI saw it only in search results |
+| [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease (AKD): Public Review Draft](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026) | KDIGO | 3 | AI opened the full text |
+| [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College of Chest Physicians/American Thoracic Society Clinical Practice Guideline: Inspiratory Pressure Augmentation During Spontaneous Breathing Trials, Protocols Minimizing Sedation, and Noninvasive Ventilation Immediately After Extubation](https://doi.org/10.1016/j.chest.2016.10.036) (2017) | CHEST/ATS | 3 | AI read the summary |
+| [2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia](https://doi.org/10.1097/ccm.0000000000006172) (2024) | SCCM | 2 | AI read the summary |
+| [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 2 | AI read the summary |
+| [AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation](https://doi.org/10.4187/respcare.11735) (2024) | AARC | 2 | AI read the summary |
+| [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024) | ACG | 2 | AI opened the full text |
+| [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic Lymphohistiocytosis in Critically Ill Children and Adults](https://doi.org/10.1097/ccm.0000000000005361) (2022) | Histiocyte Society, endorsed by SCCM | 2 | AI read the summary |
+| [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019) | ACOG | 2 | AI saw it only in search results |
+| [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025) | ELSO | 2 | AI saw it only in search results |
+| [Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator Liberation, A Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) Network Document](https://doi.org/10.1164/rccm.202204-0795so) (2023) | PALISI | 2 | AI opened the full text |
+| [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020) | NCS | 2 | AI opened the full text |
+| [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU: Cardiovascular, Endocrine, Hematologic, Pulmonary, and Renal Considerations](https://doi.org/10.1097/ccm.0000000000004192) (2020) | SCCM | 2 | AI saw it only in search results |
+| [Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2267) (2022) | ASPEN | 2 | AI read the summary |
+| [Hot off the presses: Bullet Points for the 2026 Updated Surviving Sepsis Campaign Guidelines](https://em.umaryland.edu/educational_pearls/5041) (2026) | University of Maryland Emergency Medicine | 2 | AI saw it only in search results |
+| [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024) | ADA with EASD, JBDS, AACE and DTS | 2 | AI read the summary |
+| [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2026.11.048) (2026) | CHEST | 2 | AI read the summary |
+| [Research Needs for Inpatient Management of Severe Alcohol Withdrawal Syndrome: An Official American Thoracic Society Research Statement](https://doi.org/10.1164/rccm.202108-1845st) (2021) | ATS | 2 | AI read the summary |
+| [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in Critically Ill Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024) | SCCM and ASHP | 2 | AI saw it only in search results |
+| [Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade in Adults With Acute Respiratory Distress Syndrome](https://doi.org/10.1097/ccm.0000000000007002) (2026) | SCCM | 2 | AI read the summary |
+| [Society of Critical Care Medicine Guidelines on Adult Critical Care Ultrasonography: Focused Update 2024](https://doi.org/10.1097/ccm.0000000000006530) (2025) | SCCM | 2 | AI read the summary |
+| [Society of Critical Care Medicine Guidelines on Recognizing and Responding to Clinical Deterioration Outside the ICU: 2023](https://doi.org/10.1097/ccm.0000000000006072) (2024) | SCCM | 2 | AI read the summary |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
+| [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.02.018) (2025) | ACC | 1 | AI saw it only in search results |
+| [510(k) K223504: Ceribell Status Epilepticus Monitor](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223504.pdf) (2023) | FDA | 1 | AI saw it only in search results |
+| [AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma](https://doi.org/10.1089/respcare.12897) (2025) | AARC/PALISI | 1 | AI read the summary |
+| [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis](https://doi.org/10.1002/hep.32378) (2022) | AASLD | 1 | AI opened the full text |
+| [ACR Appropriateness Criteria® Central Venous Access Device and Site Selection](https://doi.org/10.1016/j.jacr.2023.02.021) (2023) | ACR | 1 | AI read the summary |
+| [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020) | ASPEN | 1 | AI read the summary |
+| [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026) | ASTCT | 1 | AI read the summary |
+| [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017) | CPS | 1 | AI saw it only in search results |
+| [American Gastroenterological Association Clinical Practice Update: Management of Pancreatic Necrosis](https://doi.org/10.1053/j.gastro.2019.07.064) (2020) | AGA | 1 | AI read the summary |
+| [American Society of Hematology 2018 guidelines for management of venous thromboembolism: prophylaxis for hospitalized and nonhospitalized medical patients](https://doi.org/10.1182/bloodadvances.2018022954) (2018) | ASH | 1 | AI read the summary |
+| [An Official American Thoracic Society/American College of Chest Physicians Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults. Rehabilitation Protocols, Ventilator Liberation Protocols, and Cuff Leak Tests](https://doi.org/10.1164/rccm.201610-2075st) (2017) | ATS/CHEST | 1 | AI read the summary |
+| [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024) | AAAAI/ACAAI | 1 | AI read the summary |
+| [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024) | ACS | 1 | AI read the summary |
+| [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933) (2016) | IDSA | 1 | AI read the summary |
+| [Clinical practice guidelines for the diagnosis and management of intravascular catheter-related infection: 2009 Update by the Infectious Diseases Society of America](https://doi.org/10.1086/599376) (2009) | IDSA | 1 | AI read the summary |
+| [Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202507-1692st) (2026) | ATS | 1 | AI read the summary |
+| [Education and Ethical Guidance for Organ Donation at the End-of-Life: An Ethical Guidance Statement from the Neurocritical Care Society](https://doi.org/10.1007/s12028-026-02619-8) (2026) | NCS | 1 | AI read the summary |
+| [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery Cardiac Society Consensus on Key Issues and Practical Recommendations](https://doi.org/10.1097/mat.0000000000002707) (2026) | ERAS Cardiac Society | 1 | AI read the summary |
+| [Ethical and Policy Considerations in Organ Donation after Circulatory Determination of Death](https://www.thoracic.org/statements/resources/hcpeeolc/Ethical-and-Policy-Considerations-in-DCDD.pdf) (2012) | ATS, ISHLT, SCCM, AOPO and UNOS | 1 | AI saw it only in search results |
+| [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome](https://doi.org/10.1111/ene.16073) (2023) | EAN/Peripheral Nerve Society | 1 | AI read the summary |
+| [Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society](https://doi.org/10.5698/1535-7597-16.1.48) (2016) | AES | 1 | AI read the summary |
+| [From Guideline to Lifeline: Turning Status Epilepticus Management Evidence Into Improved Outcomes](https://doi.org/10.1177/15357597251389974) (2026) | Epilepsy Currents | 1 | AI opened the full text |
+| [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 1 | AI read the summary |
+| [Guidelines for Neuroprognostication in Critically Ill Adults with Status Epilepticus](https://doi.org/10.1007/s12028-025-02425-8) (2026) | NCS | 1 | AI read the summary |
+| [Guidelines for the Management of Pediatric Severe Traumatic Brain Injury, Third Edition: Update of the Brain Trauma Foundation Guidelines](https://doi.org/10.1097/pcc.0000000000001735) (2019) | BTF | 1 | AI saw it only in search results |
+| [International consensus recommendations for management of New Onset Refractory Status Epilepticus (NORSE) incl. Febrile Infection-Related Epilepsy Syndrome (FIRES): Statements and Supporting Evidence](https://doi.org/10.1111/epi.17397) (2022) | International consensus group | 1 | AI opened the full text |
+| [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020) | NKF | 1 | AI read the summary |
+| [Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults](https://doi.org/10.1056/nejmoa2511420) (2026) | NEJM trial | 1 | AI read the summary |
+| [Management of Immune-Related Adverse Events in Patients Treated With Chimeric Antigen Receptor T-Cell Therapy: ASCO Guideline](https://doi.org/10.1200/jco.21.01992) (2021) | ASCO | 1 | AI read the summary |
+| [Management of the Potential Organ Donor in the ICU](https://www.sccm.org/clinical-resources/guidelines/guidelines/management-of-the-potential-organ-donor-in-the-icu) (2015) | SCCM, ACCP and AOPO | 1 | AI saw it only in search results |
+| [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001371) (2025) | AHA | 1 | AI read the summary |
+| [Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001378) (2025) | AHA | 1 | AI read the summary |
+| [Pediatric Trauma Society/American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma clinical protocol for pediatric massive hemorrhage](https://doi.org/10.1097/ta.0000000000005262) (2026) | Pediatric Trauma Society, AAST and ACS | 1 | AI saw it only in search results |
+| [Respiratory Management of Patients With Neuromuscular Weakness: An American College of Chest Physicians Clinical Practice Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2023.03.011) (2023) | CHEST | 1 | AI read the summary |
+| [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient](https://doi.org/10.1097/ccm.0000000000006000) (2023) | SCCM | 1 | AI read the summary |
+| [Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke](https://journals.lww.com/ccmjournal/fulltext/2025/02000/society_of_critical_care_medicine_guidelines_for.22.aspx) (2025) | SCCM | 1 | AI saw it only in search results |
+| [Society of Critical Care Medicine and the Infectious Diseases Society of America Guidelines for Evaluating New Fever in Adult Patients in the ICU](https://doi.org/10.1097/ccm.0000000000006022) (2023) | SCCM/IDSA | 1 | AI opened the full text |
+| [Surviving Sepsis Campaign Children's Guidelines](https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-pediatric-guidelines) (2026) | SCCM | 1 | AI saw it only in search results |
+| [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 1 | AI saw it only in search results |
+| [Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline Update from the Neurocritical Care Society and the Society of Critical Care Medicine](https://doi.org/10.1007/s12028-026-02601-4) (2026) | Neurocritical Care Society and SCCM | 1 | AI opened the full text |
+| [Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgac621) (2023) | Endocrine Society | 1 | AI read the summary |
 
 </details>
 
@@ -793,10 +2628,25 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Use succinylcholine or rocuronium for rapid intubation? ([Anesthesia and pain](anesthesia-and-pain.md))
+- Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain? ([Cardiology](cardiology.md))
 - Take a resuscitated cardiac arrest patient without ST elevation straight to angiography? ([Cardiology](cardiology.md))
+- Which drug first for cardiogenic shock: vasopressor, inotrope or both? ([Cardiology](cardiology.md))
+- Which temporary pump, if any, should support cardiogenic shock not responding to drugs? ([Cardiology](cardiology.md))
+- Delay insulin until potassium is replaced in ketoacidosis? ([Emergency medicine](emergency-medicine.md))
+- Give the full initial fluid volume in septic shock with heart failure or dialysis? ([Emergency medicine](emergency-medicine.md))
+- Start a vasopressor through an arm vein, or wait for a central line? ([Emergency medicine](emergency-medicine.md))
 - Use rapid sequence intubation, an awake technique or a surgical airway when a hard airway is predicted? ([Emergency medicine](emergency-medicine.md))
+- Start insulin with the first fluids, or wait until fluid alone stops lowering glucose? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))
 - Transfer now to a transplant center for acute liver injury with confusion or raised INR? ([Gastroenterology and liver](gastroenterology-and-liver.md))
+- Which route to drain infected dead pancreatic tissue: endoscope, skin drain or surgery? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Give platelets before a central line or lumbar puncture when the count is low? ([Hematology and transfusion](hematology-and-transfusion.md))
 - Transfuse red cells in a stable hospital patient with a low hemoglobin? ([Hematology and transfusion](hematology-and-transfusion.md))
 - Start empiric antifungal treatment for suspected Candida infection in the ICU? ([Infectious disease](infectious-disease.md))
+- Which antiviral plan for influenza in hospital: oseltamivir alone, longer or combined? ([Infectious disease](infectious-disease.md))
 - Cut an antibiotic dose now in new kidney injury, or keep full dose for the first days? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
+- Which anticoagulant for the continuous dialysis circuit in ICU? ([Nephrology](nephrology.md))
 - Declare death by neurologic criteria now, or wait and add an ancillary test? ([Neurology and stroke](neurology-and-stroke.md))
+- Which treatment next when brain pressure rises despite sedation and head-up position? ([Neurosurgery and spine](neurosurgery-and-spine.md))
+- Deliver the baby at once during maternal cardiac arrest? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Which treatment first for low blood pressure after a calcium channel blocker overdose? ([Toxicology and poisoning](toxicology-and-poisoning.md))

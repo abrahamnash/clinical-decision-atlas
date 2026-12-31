@@ -1,0 +1,23 @@
+public-health-travel-and-occupational-medicine: review notes
+
+Counts: 248 rows read. Accepted as they stand 207. Fixed 41 (34 only attach a guideline id already on file; 7 change content). Dropped 0. Added 11. No "Local policy" rows were present. No "predict" rows.
+
+Content fixes: 39 dengue vaccine options; 62 narrowed (overlapped 185 and 193); 111 ai_task; 133 options wording; 134 source; 198 penicillin shortage options; 217 typhoid options.
+Added: malaria test for fever after travel; rabies treatment after dog or cat bite; rabies vaccine before travel; RSV vaccine in pregnancy versus infant antibody; commercial driver blood pressure certificate; child blood lead response; latent tuberculosis regimen; fitness to dive; meningococcal travel vaccine; doxycycline after sex; pesticide handler cholinesterase removal.
+
+Lookups (7 searches, no pages opened beyond search results):
+1. Oral typhoid vaccine (Vivotif) is still licensed and marketed in the US, maker Bavarian Nordic, no active shortage. https://www.fda.gov/vaccines-blood-biologics/vaccines/vivotif ; https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=699
+2. Ixchiq licence suspended 22 Aug 2025 and voluntarily revoked 29 Jan 2026; Vimkunya (age 12 and over) is the only US chikungunya vaccine. https://www.fda.gov/vaccines-blood-biologics/ixchiq ; https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-update-safety-ixchiq-chikungunya-vaccine-live
+3. Bicillin L-A shortage continues (recovery estimate moved to late 2027); Lentocilin is the imported product; Extencilline no longer distributed since Jan 2026. https://cdc.gov/nchhstp/whats-new/bicillin-updates.html ; https://www.sf.gov/news-health-update-penicillin-g-benzathine-bicillin-l-a-shortage-continues-through-4th-quarter-of-2027
+4. Infant RSV: clesrovimab recommended beside nirsevimab with no preference; maternal Abrysvo remains the alternative. https://www.everycrsreport.com/files/2026-12-11_IN12684_d36d9b7b3d570de4f1810db6126a6b93fa773bc3.html ; https://www.kff.org/policy-watch/recent-changes-in-federal-vaccine-recommendations-whats-the-impact-on-insurance-coverage/
+5. OSHA heat standard still only proposed; heat emphasis program renewed April 2026; state rules apply. Rows 80, 81, 83 needed no change. https://www.jdsupra.com/legalnews/what-s-the-status-of-osha-s-heat-stress-9226045/
+6. Adult RSV vaccine: all aged 75 and over, and 50 to 74 at raised risk, single dose. Row 179 is current. https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html
+7. Dengvaxia discontinued, last US doses expired around Sept 2026; Qdenga not US-licensed and does not need a pre-vaccination test. https://cdc.gov/dengue/hcp/vaccine/ ; https://www.chop.edu/vaccine-education-center/vaccine-details/dengue-vaccine
+
+A human specialist should check first:
+1. Rows 29, 31, 224, 2 and the new RSV row: federal vaccine schedule changes are under court stay; sources may shift again.
+2. Rows 51, 159, 160 (2026 Ebola and Andes virus guidance): interim documents on file were not opened in full by the writers.
+3. Row 198: penicillin supply and which imported product is obtainable change month to month.
+4. New fitness-to-dive and pesticide cholinesterase rows: source bodies (UHMS, Washington L&I) were named from memory, not looked up.
+5. Rows 73 and 75 (fit to fly) and 20 and 21 (bird flu) are close; I kept both pairs, a second reader may merge.
+6. Rows 43, 55, 137, 228 carry maturity 2 for surveillance detection; confirm a named validated method for each.

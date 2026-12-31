@@ -1,0 +1,25 @@
+z2-01|Right|Real post-source-control decision; short fixed course per SIS and STOP-IT; options and inputs sound.|
+z2-02|Right|PVA 2018 guideline supports SCI-specific thresholds and FPG, A1c or OGTT screening; options realistic.|
+z2-03|Right|Jaw claudication with new headache over 50 is a real dental red flag for giant cell arteritis; same-day routing is safe.|
+z2-04|Right|Admission versus outpatient workup turns on calcium level, symptoms, kidney function and tempo; options complete.|
+z2-05|Right|Matches ADA 2019 guidance, including delayed prescription and escalation for spreading swelling.|
+z2-06|Right|OlympiA-based choice versus CDK4/6 inhibitor and sequencing is real and current; inputs adequate.|
+z2-07|Right|Route choice after prior surgery is real; ASGE 2025 and AGA sources exist; options cover PEG, IR, surgical, jejunal.|
+z2-08|Right|ASMBS 2020 statement supports repleting vitamin D and calcium first, then parenteral agents after bypass.|
+z2-09|Right|NCCN supports sentinel node biopsy and imaging at baseline; fallback options for unfit patients realistic.|
+z2-10|Right|Organism-driven line removal versus salvage is a real NICU decision; options and inputs appropriate.|
+z2-11|Right|Closely follows IDSA/ASTMH 2018, including cyst burden, pressure, eye cysts and strongyloides and TB screening.|
+z2-12|Needs a fix|Decision and options are sound, but voluntarily stopping eating and drinking is not medical aid in dying.|Change problem label from "Medical aid in dying" to "Voluntarily stopping eating and drinking"; add AAHPM or published VSED clinical guidance beside ANA.
+z2-13|Needs a fix|Real decision, but FDA labels do not support deferring reduction, and level-guided dosing is missing.|Source: replace with KDIGO AKI drug-dosing guidance and stewardship literature (IDSA/ASHP vancomycin monitoring). Add option "Dose by measured drug levels"; add input "drug level available".
+z2-14|Right|Red-flag features for SJS/TEN and DRESS are correct; transfer versus same-day dermatology versus observe is realistic.|
+z2-15|Right|Anticholinergic risks in glaucoma, prostate disease and cognitive impairment truly drive the choice; sources fit.|
+z2-16|Right|ACOG and SOGC both allow delivery or expectant care from 34 weeks; inputs match PPROMT factors.|
+z2-17|Right|Stability, physeal status and failed rest drive the ladder; AAOS guideline was updated December 2023.|
+z2-18|Right|Checkpoint inhibitor first line with listed agents is current; contraindication inputs and alternatives realistic.|
+z2-19|Right|Titrate naloxone to breathing, not wakefulness; adulterant sedation and other causes correctly considered.|
+z2-20|Right|Alternative disposition for low-acuity callers is real; dispatch low-acuity codes have validation studies; clinician decides.|
+z2-21|Right|CDKN2A/B homozygous deletion defines grade 4 in WHO 2021; CAP recommends testing; options realistic.|
+z2-22|Right|Whitlow versus felon is a real hand decision; incision harms in herpes; options and inputs sound.|
+z2-23|Right|Matches AUA/ASTRO/SUO 2024 salvage guidance; biopsy and PSMA PET inputs and all local options listed.|
+z2-24|Right|Stump skin breakdown management options and vascular and infection inputs match VA/DoD rehabilitation guidance.|
+z2-25|Needs a fix|Real and current, but no option for severe hyperglycemia or ketoacidosis needing insulin and emergency care.|Add option "Hold drug, emergency care with fluids and insulin for ketoacidosis or severe hyperglycemia"; note insulin otherwise last-line; add endocrinology consult.

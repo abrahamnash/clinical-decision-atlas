@@ -4,14 +4,23 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/emergency-medicine.md)
 
-**137 decisions across 107 clinical problems.** Open a problem to see its decisions, in order of care.
+**377 decisions across 143 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 75 · 🔺 Clinician decides: 61
+🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 114 · 🔺 Clinician decides: 262
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Abdominal pain</b> (1)</summary>
+<summary><b>Abdominal pain</b> (6)</summary>
+
+**🔺 Do a bedside aortic ultrasound before treating an older adult's flank pain as a kidney stone?**
+
+- *When:* Choose tests
+- *Options:* Bedside aortic ultrasound first / CT angiography now / Stone CT without contrast
+- *It depends on:* age and smoking, fainting or low blood pressure, first ever stone pain, known aneurysm, family history, pulsing mass
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Emergency ultrasound; ACR: Acute onset flank pain
+- <sub>`emerge-138`, reviewed by an AI specialist</sub>
 
 **🟡 Order abdominal CT in an older adult with vague pain and normal blood tests?**
 
@@ -22,20 +31,59 @@
 - *Guidance to check:* ACR: Acute nonlocalized abdominal pain; ACEP: Geriatric emergency department care
 - <sub>`emerge-001`, reviewed by an AI specialist</sub>
 
+**🟡 Repeat CT for familiar recurring belly pain when a scan within the past year was normal?**
+
+- *When:* Choose tests
+- *Options:* No scan, treat and refer / Repeat CT with contrast / Pelvic or biliary ultrasound
+- *It depends on:* change from usual pain, fever or weight loss, age, blood test change, number of past scans, new surgery
+- *AI today:* Early research
+- *Guidance to check:* SAEM: Low-risk recurrent abdominal pain
+- *Documents:* [Guidelines for Reasonable and Appropriate Care in the Emergency Department 2 (GRACE-2):…](https://doi.org/10.1111/acem.14495) (2022)
+- <sub>`emerge-139`, reviewed by an AI specialist</sub>
+
+**🔺 Start with ultrasound or CT for lower belly pain in a nonpregnant woman of childbearing age?**
+
+- *When:* Choose tests
+- *Options:* Pelvic ultrasound with Doppler / CT with contrast / Pelvic MRI
+- *It depends on:* sudden onset, vomiting, side of pain, cervical tenderness or discharge, known cyst, fever
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute pelvic pain in the reproductive age group
+- *Documents:* [ACR Appropriateness Criteria® Acute Pelvic Pain in the Reproductive Age Group: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.014) (2024)
+- <sub>`emerge-140`, reviewed by an AI specialist</sub>
+
+**🟡 Which pain relief while the cause of severe belly pain is still unknown?**
+
+- *When:* Choose treatment
+- *Options:* Intravenous opioid in small steps / Acetaminophen or anti-inflammatory by vein / Low-dose ketamine
+- *It depends on:* blood pressure, kidney function, bleeding risk, age, breathing risk, regular opioid use
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Acute pain in the emergency department
+- <sub>`emerge-141`, reviewed by an AI specialist</sub>
+
+**🔺 Discharge again a patient who returns within days with the same unexplained belly pain?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with next-day recheck / Repeat tests and CT / Surgical review and observation
+- *It depends on:* exam change, age, fever, blood test trend, what was scanned before, weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-142`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
 <summary><b>Acetaminophen overdose</b> (1)</summary>
 
-**🟡 Start acetylcysteine before the drug level is back or when the time of ingestion is unknown?**
+**🔺 Start acetylcysteine before the drug level is back or when the time of ingestion is unknown?**
 
 - *When:* Choose treatment
 - *Options:* Start now / Wait for level and use treatment chart / Do not treat
 - *It depends on:* time of ingestion, amount taken, single or repeated dosing, drug level, liver enzymes, extended-release product
 - *AI today:* Validated tools
-- *Guidance to check:* ACEP: Acetaminophen overdose; ACMT: Acetaminophen poisoning management
+- *Guidance to check:* ACMT: Acetaminophen poisoning management; America's Poison Centers: Acetaminophen poisoning
+- *Documents:* [Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement](https://doi.org/10.1001/jamanetworkopen.2023.27739) (2023)
 - *Also faced in:* [Toxicology and poisoning](toxicology-and-poisoning.md)
-- <sub>`emerge-123`, draft</sub>
+- <sub>`emerge-123`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -49,7 +97,8 @@
 - *It depends on:* bladder residual, saddle numbness, leg weakness, fever, injection drug use, cancer
 - *AI today:* Early research
 - *Guidance to check:* ACR: Low back pain; ACP: Low back pain
-- <sub>`emerge-017`, challenged by a second AI</sub>
+- *Documents:* [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021)
+- <sub>`emerge-017`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -61,8 +110,9 @@
 - *When:* Diagnose
 - *Options:* Diuretic and nitrate / Bronchodilator and steroid / Antibiotics / Combined treatment
 - *It depends on:* lung ultrasound, natriuretic peptide, wheeze, fever, chest X-ray, past history
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACEP: Acute heart failure syndromes; ATS/IDSA: Community-acquired pneumonia
+- *Documents:* [Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency…](https://guidelinecentral.com/guideline/1971959) (2022)
 - <sub>`emerge-002`, reviewed by an AI specialist</sub>
 
 </details>
@@ -73,17 +123,38 @@
 **🔺 Is continuous vertigo from the inner ear or a brainstem stroke?**
 
 - *When:* Diagnose
-- *Options:* Treat as inner ear cause / MRI and stroke consult / CT angiography
-- *It depends on:* eye movement exam, gait, hearing loss, vascular risk, duration, neurologic signs
+- *Options:* Treat as inner ear cause without imaging / Confirm with MRI and call stroke team / Activate stroke code at once if within the treatment window
+- *It depends on:* eye movement exam by a trained clinician, new hearing loss, ability to sit or walk unaided, nystagmus, vascular risk, neurologic signs
 - *AI today:* Validated tools
 - *Guidance to check:* SAEM: Acute dizziness and vertigo; AHA/ASA: Early management of ischemic stroke
+- *Documents:* [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute…](https://doi.org/10.1111/acem.14728) (2023)
 - *Also faced in:* [Ear, nose and throat](ear-nose-and-throat.md)
-- <sub>`emerge-018`, challenged by a second AI</sub>
+- <sub>`emerge-018`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Acute heart failure</b> (1)</summary>
+<summary><b>Acute heart failure</b> (3)</summary>
+
+**🔺 Give a vasopressor, inotrope or small fluid trial for heart failure with cold limbs and low pressure?**
+
+- *When:* Choose treatment
+- *Options:* Vasopressor / Inotrope / Small fluid trial if lungs are clear / Urgent transfer to a shock center
+- *It depends on:* lung congestion on ultrasound, heart function, right heart failure, lactate, heart attack on ECG, rhythm
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Heart failure; ACC: Cardiogenic shock
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`emerge-143`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment first for sudden lung flooding with very high blood pressure?**
+
+- *When:* Choose treatment
+- *Options:* Mask pressure support with high-dose nitrate / Diuretic first / Intubate
+- *It depends on:* systolic pressure, oxygen level, alertness, heart attack on ECG, narrow aortic valve, recent erectile dysfunction drug
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Acute heart failure syndromes
+- *Documents:* [Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency…](https://guidelinecentral.com/guideline/1971959) (2022)
+- <sub>`emerge-144`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge from observation or admit after symptoms improve with diuretics?**
 
@@ -92,64 +163,271 @@
 - *It depends on:* oxygen need, blood pressure, kidney function, troponin, urine response, home support
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Acute heart failure syndromes; ACC/AHA: Heart failure
-- <sub>`emerge-019`, challenged by a second AI</sub>
+- *Documents:* [Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency…](https://guidelinecentral.com/guideline/1971959) (2022)
+- <sub>`emerge-019`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Acute red eye</b> (1)</summary>
 
-**🟡 Treat as conjunctivitis or send a painful red eye for same-day eye care?**
+**🔺 Treat as conjunctivitis or send a painful red eye for same-day eye care?**
 
 - *When:* Triage
 - *Options:* Treat as conjunctivitis / Treat raised eye pressure now / Same-day ophthalmology
 - *It depends on:* vision, light sensitivity, eye pressure, contact lens use, pupil reaction, corneal staining
 - *AI today:* Early research
 - *Guidance to check:* AAO: Conjunctivitis; AAO: Primary angle-closure disease
-- <sub>`emerge-020`, challenged by a second AI</sub>
+- *Documents:* [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024)
+- <sub>`emerge-020`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Acute weakness</b> (6)</summary>
+
+**🔺 Call the health department about possible botulism before any test is back?**
+
+- *When:* Triage
+- *Options:* Call now and admit with breathing checks / Urgent neurology exam first, then call if it fits / Brain stem imaging and call in parallel
+- *It depends on:* drooping eyelids and double vision, downward spread of weakness, wound or injected drug use, home-canned food, recent cosmetic toxin, other cases
+- *AI today:* Early research
+- *Guidance to check:* CDC: Botulism
+- *Documents:* [Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021](https://doi.org/10.15585/mmwr.rr7002a1) (2021)
+- <sub>`emerge-145`, reviewed by an AI specialist</sub>
+
+**🔺 Which breathing checks, and how often, for spreading weakness when oxygen still looks normal?**
+
+- *When:* Choose tests
+- *Options:* Repeat vital capacity every few hours in ICU or step-down / Vital capacity once then ward checks / Breath count and blood gas when spirometry fails
+- *It depends on:* swallowing or voice change, neck strength, speed of spread, carbon dioxide level, ability to seal lips, distance from ICU
+- *AI today:* Early research
+- *Guidance to check:* Peripheral Nerve Society: Guillain-Barre syndrome
+- *Documents:* [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of…](https://doi.org/10.1111/ene.16073) (2023)
+- <sub>`emerge-146`, reviewed by an AI specialist</sub>
+
+**🔺 Is new spreading weakness coming from the cord, the nerves, the nerve-muscle junction or the muscles?**
+
+- *When:* Diagnose
+- *Options:* Emergency spine MRI / Breathing checks and nerve workup / Breathing checks and junction or toxin workup / Correct potassium on a monitor and recheck
+- *It depends on:* reflexes, level of numbness, bladder function, eye or swallowing weakness, direction of spread, potassium level
+- *AI today:* Early research
+- *Guidance to check:* ACR: Myelopathy; CDC: Botulism
+- <sub>`emerge-147`, reviewed by an AI specialist</sub>
+
+**🔺 Replace potassium fully when sudden weakness and low potassium may come from an overactive thyroid?**
+
+- *When:* Choose treatment
+- *Options:* Small cautious replacement on a monitor / Add a nonselective beta-blocker / Full replacement as true potassium loss
+- *It depends on:* potassium level, ECG, fast heart rate or tremor, past attacks, kidney function, urine potassium
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-148`, reviewed by an AI specialist</sub>
+
+**🔺 Which antibiotic is safe for an infection in a patient with myasthenia gravis?**
+
+- *When:* Choose treatment
+- *Options:* Beta-lactam or other drug with little known risk / Riskier drug with close breathing checks / Call neurology before choosing
+- *It depends on:* infection site, breathing and swallowing strength, allergy, kidney function, culture history, recent change in myasthenia drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: fluoroquinolone labels, myasthenia gravis warning; MGFA: Cautionary drugs in myasthenia gravis
+- <sub>`emerge-149`, reviewed by an AI specialist</sub>
+
+**🟡 Send home an older adult with vague general weakness when the first tests are normal?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with early review / Observation with therapy and medicine review / Admit for further tests
+- *It depends on:* walking test, change from usual function, vital signs, new medicines, ECG and troponin, who is at home
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Geriatric emergency department care
+- <sub>`emerge-150`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Adrenal crisis</b> (1)</summary>
 
-**🟡 Give stress-dose steroid before cortisol results when low blood pressure persists?**
+**🔺 Give stress-dose steroid before cortisol results when low blood pressure persists?**
 
 - *When:* Choose treatment
-- *Options:* Hydrocortisone now / Draw cortisol then treat / Pursue other shock causes
+- *Options:* Hydrocortisone now, cortisol drawn only if no delay / Hydrocortisone together with treatment for other shock causes / Treat other causes first when no steroid or adrenal history
 - *It depends on:* long-term steroid use, known adrenal or pituitary disease, sodium and potassium, glucose, vomiting, sepsis likelihood
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: Primary adrenal insufficiency; Endocrine Society: Glucocorticoid-induced adrenal insufficiency
+- *Documents:* [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis…](https://doi.org/10.1210/clinem/dgae250) (2024)
 - *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md)
-- <sub>`emerge-021`, challenged by a second AI</sub>
+- <sub>`emerge-021`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Alcohol withdrawal</b> (1)</summary>
+<summary><b>Alcohol withdrawal</b> (4)</summary>
 
-**🟡 Treat alcohol withdrawal at home, in observation or in hospital, and with which sedative?**
-
-- *When:* Choose treatment
-- *Options:* Discharge with short benzodiazepine course / Observe with symptom-triggered treatment / Admit with phenobarbital or ICU care
-- *It depends on:* withdrawal score, prior withdrawal seizures or delirium, vital signs, other sedatives, liver disease, home support
-- *AI today:* Validated tools
-- *Guidance to check:* ASAM: Alcohol withdrawal management
-- <sub>`emerge-124`, draft</sub>
-
-</details>
-
-<details>
-<summary><b>Altered mental state</b> (1)</summary>
-
-**🟡 Do head CT or lumbar puncture in a confused older adult before blaming a urine infection?**
+**🔺 Order a head CT after a seizure in a heavy drinker, or accept it as withdrawal?**
 
 - *When:* Choose tests
-- *Options:* Medical delirium workup only / Head CT / Head CT and lumbar puncture
+- *Options:* Head CT now / Observe with benzodiazepine and no CT / Head CT plus EEG or lumbar puncture
+- *It depends on:* hours since last drink, first seizure, focal signs, head injury, blood thinner or liver disease, return to usual state
+- *AI today:* Early research
+- *Guidance to check:* ASAM: Alcohol withdrawal management; ACR: Seizures and epilepsy
+- *Documents:* [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020)
+- <sub>`emerge-151`, reviewed by an AI specialist</sub>
+
+**🟡 Treat alcohol withdrawal at home, in observation, on a ward or in ICU?**
+
+- *When:* Judge risk and stage
+- *Options:* Home with a short benzodiazepine or gabapentin course / Observation with symptom-triggered treatment / Ward admission / ICU with phenobarbital added
+- *It depends on:* withdrawal score, prior withdrawal seizures or delirium, vital signs, other sedatives, liver disease, home support
+- *AI today:* Validated tools
+- *Guidance to check:* ASAM: Alcohol withdrawal management; SAEM: Alcohol withdrawal in the emergency department
+- *Documents:* [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020); [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol…](https://doi.org/10.1111/acem.14911) (2024)
+- <sub>`emerge-124`, reviewed by an AI specialist</sub>
+
+**🟡 Discharge an intoxicated patient by behavior, or wait for the alcohol level to fall?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge when safe to walk and decide / Wait for a lower level / Stay until withdrawal risk is clear
+- *It depends on:* walking and speech, head injury, other drugs, withdrawal signs, sober adult, driving plans
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-152`, reviewed by an AI specialist</sub>
+
+**🟡 Prescribe a craving-reducing drug at an emergency discharge, or leave it to the clinic?**
+
+- *When:* Hand over and follow up
+- *Options:* Naltrexone now / Acamprosate or gabapentin if naltrexone is unsuitable / Refer without starting
+- *It depends on:* wish to cut down, opioid use, liver disease, kidney function, withdrawal treated, follow-up access
+- *AI today:* Early research
+- *Guidance to check:* SAEM: Alcohol use disorder in the emergency department
+- *Documents:* [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol…](https://doi.org/10.1111/acem.14911) (2024)
+- <sub>`emerge-153`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Altered mental state</b> (3)</summary>
+
+**🔺 Do head CT or lumbar puncture in a confused older adult before blaming a urine infection?**
+
+- *When:* Choose tests
+- *Options:* Medical delirium workup only / Head CT / Head CT and lumbar puncture, antibiotics first if meningitis is likely
 - *It depends on:* fall, anticoagulant use, fever, neck stiffness, focal signs, usual cognition
 - *AI today:* Early research
 - *Guidance to check:* ACEP: Geriatric emergency department care; ACR: Altered mental status imaging
-- <sub>`emerge-022`, challenged by a second AI</sub>
+- *Documents:* [ACR Appropriateness Criteria® Altered Mental Status, Coma, Delirium, and Psychosis: 2024 Update](https://doi.org/10.1016/j.jacr.2024.08.018) (2024)
+- <sub>`emerge-022`, reviewed by an AI specialist</sub>
+
+**🔺 Is confusion in a patient on cancer immunotherapy a drug effect, infection or spread to the brain?**
+
+- *When:* Diagnose
+- *Options:* Hormone and calcium tests with steroid ready / Brain MRI and lumbar puncture / Treat as infection while tests run
+- *It depends on:* drug and last dose, sodium and calcium, blood pressure, fever, headache or focal sign, cortisol and thyroid tests
+- *AI today:* Early research
+- *Guidance to check:* ASCO: Immune-related adverse events
+- *Documents:* [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint…](https://doi.org/10.1200/jco.21.01440) (2021)
+- <sub>`emerge-154`, reviewed by an AI specialist</sub>
+
+**🔺 Send an older adult home with family when delirium has a clear, treatable cause?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with next-day review / Observation unit / Admit, with delirium care
+- *It depends on:* cause found, night-time safety, round-the-clock supervision, walking, swallowing tablets, usual cognition
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Geriatric emergency department care
+- <sub>`emerge-155`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Ambulance care</b> (9)</summary>
+
+**🔺 Drive past the nearest hospital to a cath lab when the ambulance ECG shows a blocked artery?**
+
+- *When:* Triage
+- *Options:* Direct to cath lab hospital with early activation / Nearest hospital for thrombolysis / Meet air or critical care crew
+- *It depends on:* ECG certainty, symptom time, extra travel time, shock or arrest, thrombolysis at nearest hospital, weather and crew
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Acute coronary syndromes; AHA: Mission Lifeline
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`emerge-156`, reviewed by an AI specialist</sub>
+
+**🔺 Send a helicopter or a ground ambulance for a critically ill or injured patient?**
+
+- *When:* Triage
+- *Options:* Ground ambulance / Helicopter / Ground crew meets the helicopter
+- *It depends on:* road and flight time, time-critical treatment needed, care the ground crew can't give, weather, landing site, injury severity
+- *AI today:* Validated tools
+- *Guidance to check:* NAEMSP/ACEP: Air medical services use
+- *Documents:* [Appropriate Air Medical Services Utilization and Recommendations for Integration of Air…](https://doi.org/10.1080/10903127.2021.1967534) (2021)
+- <sub>`emerge-157`, reviewed by an AI specialist</sub>
+
+**🔺 Send a low-urgency emergency caller to a nurse line, clinic or home visit instead of an ambulance?**
+
+- *When:* Triage
+- *Options:* Ambulance / Nurse or doctor by phone / Community paramedic visit / Ride to clinic or urgent care
+- *It depends on:* main complaint, age, breathing or chest symptoms, repeat calls, language or hearing barrier, someone with the patient
+- *AI today:* Validated tools
+- *Guidance to check:* NAEMSP: Mobile integrated health care
+- <sub>`emerge-158`, reviewed by an AI specialist</sub>
+
+**🔺 Take a sexual assault survivor to the nearest hospital or to one with a forensic examiner?**
+
+- *When:* Triage
+- *Options:* Hospital with forensic examiner / Trauma center for serious injury / Nearest hospital with remote examiner
+- *It depends on:* serious injury or strangulation, survivor's choice, extra travel time, age, hours since assault, examiner on duty
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Ambulance care of sexual assault survivors
+- *Documents:* [EMS Care of Survivors of Sexual Assault - A Position Statement and Resource Document of NAEMSP](https://doi.org/10.1080/10903127.2025.2579074) (2026)
+- <sub>`emerge-159`, reviewed by an AI specialist</sub>
+
+**🔺 Take a hospice patient in crisis to hospital, or treat symptoms at home?**
+
+- *When:* Choose treatment
+- *Options:* Treat at home with hospice by phone / Transport to inpatient hospice / Hospital for comfort or a reversible problem
+- *It depends on:* medical order on file, patient or family wish today, symptom cause, hospice nurse arrival time, comfort drugs at home, caregiver coping
+- *AI today:* Human judgment
+- *Guidance to check:* NAEMSP/AAHPM: Ambulance care of hospice patients
+- *Documents:* [EMS Care of Adult Hospice Patients- a Position Statement and Resource Document of NAEMSP and…](https://doi.org/10.1080/10903127.2023.2193978) (2023)
+- <sub>`emerge-160`, reviewed by an AI specialist</sub>
+
+**🔺 Stop resuscitation on scene for a medical cardiac arrest, or transport with compressions?**
+
+- *When:* Dose and deliver
+- *Options:* Stop on scene after physician contact / Continue on scene / Transport early for heart-lung bypass or a reversible cause
+- *It depends on:* witnessed collapse, shock given, pulse regained at any time, exhaled carbon dioxide, overdose or cold or pregnancy, heart-lung bypass within reach
+- *AI today:* Validated tools
+- *Guidance to check:* NAEMSP: Termination of resuscitation; AHA: Ethics of resuscitation
+- *Documents:* [Termination of resuscitation in nontraumatic cardiopulmonary arrest](https://doi.org/10.3109/10903127.2011.598621) (2011); [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation…](https://doi.org/10.1161/cir.0000000000001371) (2025)
+- <sub>`emerge-161`, reviewed by an AI specialist</sub>
+
+**🔺 Use lights and siren on the way to hospital?**
+
+- *When:* Dose and deliver
+- *Options:* Normal driving / Lights and siren / Stop or meet another crew for treatment
+- *It depends on:* treatment needed within minutes, airway or bleeding control, minutes saved, traffic and weather, crew working unbelted
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Lights and siren vehicle operations
+- *Documents:* [Joint Statement on Lights &amp; Siren Vehicle Operations on Emergency Medical Services Responses](https://doi.org/10.1080/10903127.2022.2044417) (2022)
+- <sub>`emerge-162`, reviewed by an AI specialist</sub>
+
+**🔺 Leave a patient at home who refuses ambulance transport?**
+
+- *When:* Hand over and follow up
+- *Options:* Respect refusal with advice and callback / Physician speaks with patient by phone / Transport under emergency or mental health law
+- *It depends on:* understanding of the risk, alcohol or drugs, head injury or low sugar, vital signs, suicide risk, adult staying with them
+- *AI today:* Human judgment
+- *Guidance to check:* ACEP: Informed refusal
+- <sub>`emerge-163`, reviewed by an AI specialist</sub>
+
+**🔺 Transport an older adult who only asked for help getting up after a fall?**
+
+- *When:* Hand over and follow up
+- *Options:* Transport to emergency department / Stay home with next-day clinic or falls referral / Community paramedic visit
+- *It depends on:* reason for fall, head strike or blood thinner, walking now, new confusion, repeat calls, help at home
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Older adults after low-acuity falls
+- *Documents:* [Prehospital Care of Older Adults Following Perceived Low-Acuity Falls and Related "Lift…](https://doi.org/10.1080/10903127.2026.2748380) (2026)
+- <sub>`emerge-164`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -163,32 +441,65 @@
 - *It depends on:* skin signs, gut symptoms, blood pressure, exposure timing, previous reactions, asthma
 - *AI today:* Early research
 - *Guidance to check:* AAAAI/ACAAI: Anaphylaxis practice parameter
+- *Documents:* [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024)
 - <sub>`emerge-003`, reviewed by an AI specialist</sub>
 
-**🟡 How long to observe after symptoms resolve before discharge?**
+**🟡 Observe how long after anaphylaxis symptoms resolve before discharge?**
 
 - *When:* Monitor
 - *Options:* Discharge after one hour / Observe six hours or more / Admit
 - *It depends on:* epinephrine doses, initial severity, asthma, distance from care, autoinjector access
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AAAAI/ACAAI: Anaphylaxis practice parameter
+- *Documents:* [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024)
 - *Also faced in:* [Allergy and immunology](allergy-and-immunology.md)
-- <sub>`emerge-023`, challenged by a second AI</sub>
+- <sub>`emerge-023`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Animal bite</b> (1)</summary>
+<summary><b>Animal bite</b> (4)</summary>
+
+**🟡 Give preventive antibiotics for a cat bite or a hand bite that is not infected?**
+
+- *When:* Prevent and screen
+- *Options:* Short oral antibiotic / Wound washing and recheck without antibiotics / Hand surgeon when joint or tendon may be entered
+- *It depends on:* animal, depth, hand or joint site, immune status or liver disease, crush injury, hours since bite
+- *AI today:* Early research
+- *Guidance to check:* IDSA: Skin and soft tissue infections
+- *Documents:* [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014)
+- <sub>`emerge-165`, reviewed by an AI specialist</sub>
+
+**🟡 Offer HIV or hepatitis B prevention after a human bite that broke the skin?**
+
+- *When:* Prevent and screen
+- *Options:* Neither, with wound care and advice / Hepatitis B vaccine with or without immune globulin / HIV prevention drugs plus baseline tests
+- *It depends on:* blood in the biter's mouth, biter's infection status, hours since bite, hepatitis B vaccine response, wound depth
+- *AI today:* Early research
+- *Guidance to check:* CDC: Nonoccupational HIV postexposure prophylaxis; CDC: Hepatitis B postexposure prophylaxis
+- *Documents:* [Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other…](https://doi.org/10.15585/mmwr.rr7401a1) (2025)
+- <sub>`emerge-166`, reviewed by an AI specialist</sub>
 
 **🟡 Start rabies prevention now or wait for animal observation or testing?**
 
 - *When:* Prevent and screen
-- *Options:* Start now / Wait for animal result / No treatment
+- *Options:* Start vaccine and immune globulin now / Vaccine alone if previously vaccinated / Wait for animal observation or test / No treatment
 - *It depends on:* animal species, animal availability, bite or bat exposure, local rabies pattern, prior vaccination
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* CDC: Rabies postexposure prophylaxis
+- *Documents:* [Health Alert Network CDCHAN-00533: increase in rabies exposures and post-exposure prophylaxis…](https://www.cdc.gov/han/php/notices/han00533.html) (2026); [Rabies Post-exposure Prophylaxis Guidance](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html) (2026)
 - *Also faced in:* [Infectious disease](infectious-disease.md), [Primary care and prevention](primary-care-and-prevention.md), [Public health, travel and occupational medicine](public-health-travel-and-occupational-medicine.md)
-- <sub>`emerge-024`, challenged by a second AI</sub>
+- <sub>`emerge-024`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a small dog bite at once in a person without a working spleen?**
+
+- *When:* Choose treatment
+- *Options:* Preventive oral antibiotic now / Blood cultures and intravenous antibiotics for any fever / Wound care with next-day review
+- *It depends on:* spleen status, fever or chills, blood pressure, hours since bite, vaccine history, penicillin allergy
+- *AI today:* Early research
+- *Guidance to check:* IDSA: Skin and soft tissue infections; CDC: Capnocytophaga
+- *Documents:* [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014)
+- <sub>`emerge-167`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -202,22 +513,23 @@
 - *It depends on:* bone tenderness site, weight bearing, age, altered sensation, time since injury
 - *AI today:* Validated tools
 - *Guidance to check:* ACR: Acute trauma to the ankle; Ottawa Hospital Research Institute: Ottawa ankle rules
-- <sub>`emerge-025`, challenged by a second AI</sub>
+- <sub>`emerge-025`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Aortic dissection</b> (2)</summary>
 
-**🟡 Order CT angiography of the aorta in chest or back pain with a normal chest X-ray?**
+**🔺 Order CT angiography of the aorta in chest or back pain with a normal chest X-ray?**
 
 - *When:* Choose tests
-- *Options:* CT angiography now / D-dimer first / Pursue other diagnosis
+- *Options:* CT angiography now / D-dimer first when clinical risk is low / Esophageal heart ultrasound or MRI / Pursue other diagnosis
 - *It depends on:* pain onset and character, pulse or pressure difference, neurologic deficit, connective tissue disease, D-dimer, known aneurysm
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Thoracic aortic dissection; ACC/AHA: Aortic disease
+- *Documents:* [Clinical policy: critical issues in the evaluation and management of adult patients with…](https://doi.org/10.1016/j.annemergmed.2014.11.002) (2015); [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - *Also faced in:* [Cardiology](cardiology.md)
-- <sub>`emerge-026`, challenged by a second AI</sub>
+- <sub>`emerge-026`, reviewed by an AI specialist</sub>
 
 **🔺 Start heart rate control before a vasodilator, or give fluid or blood first?**
 
@@ -226,21 +538,23 @@
 - *It depends on:* blood pressure, heart rate, tamponade signs, dissection type, asthma, limb or organ ischemia
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: Aortic disease; ACEP: Thoracic aortic dissection
-- <sub>`emerge-027`, challenged by a second AI</sub>
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`emerge-027`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Appendicitis</b> (2)</summary>
 
-**🟡 In a child with possible appendicitis, use ultrasound, CT, MRI or observation?**
+**🟡 Use ultrasound, CT, MRI or observation for a child with possible appendicitis?**
 
 - *When:* Choose tests
 - *Options:* Ultrasound first / MRI or CT / Observe and re-examine / Surgical consult without imaging
 - *It depends on:* risk score, symptom duration, ultrasound availability, body size, white cell count
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Suspected appendicitis; ACR: Suspected appendicitis in children
-- <sub>`emerge-028`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department…](https://doi.org/10.1016/j.annemergmed.2023.01.015) (2023)
+- <sub>`emerge-028`, reviewed by an AI specialist</sub>
 
 **🟡 Act on or observe when ultrasound does not show the appendix?**
 
@@ -249,21 +563,41 @@
 - *It depends on:* risk score, white cell count, exam change, secondary ultrasound signs, pain duration
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Suspected appendicitis; ACR: Suspected appendicitis in children
-- <sub>`emerge-029`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department…](https://doi.org/10.1016/j.annemergmed.2023.01.015) (2023)
+- <sub>`emerge-029`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Asthma attack</b> (3)</summary>
+<summary><b>Asthma attack</b> (6)</summary>
+
+**🔺 Add fetal monitoring or early admission for an asthma attack in pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* Standard treatment and usual discharge rules / Longer observation with fetal monitoring / Admit to high-care bed with obstetrics
+- *It depends on:* weeks of pregnancy, oxygen level, carbon dioxide level, response to first hour, fetal movement, past severe attacks
+- *AI today:* Early research
+- *Guidance to check:* NIH: Asthma management
+- <sub>`emerge-168`, reviewed by an AI specialist</sub>
 
 **🟡 Add intravenous magnesium when a severe asthma attack persists after initial inhaled treatment and steroids?**
 
-- *When:* Dose and deliver
+- *When:* Choose treatment
 - *Options:* Continue inhaled treatment / Add magnesium / Escalate to ICU support
 - *It depends on:* lung function or severity score, oxygen level, blood pressure, age, treatment response, prior intubation
 - *AI today:* Validated tools
 - *Guidance to check:* NIH: Asthma management; CPS: Acute asthma in children
-- <sub>`emerge-030`, challenged by a second AI</sub>
+- *Documents:* [AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma](https://doi.org/10.1089/respcare.12897) (2025)
+- <sub>`emerge-030`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue drug when a near-silent chest cannot draw in inhaled treatment?**
+
+- *When:* Choose treatment
+- *Options:* Epinephrine into muscle / Magnesium by vein / Ketamine
+- *It depends on:* air entry, alertness, blood pressure, magnesium already given, heart disease, possible anaphylaxis
+- *AI today:* Early research
+- *Guidance to check:* NIH: Asthma management
+- <sub>`emerge-169`, reviewed by an AI specialist</sub>
 
 **🔺 Intubate or keep trying other support when a patient with severe asthma is tiring?**
 
@@ -273,7 +607,7 @@
 - *AI today:* Early research
 - *Guidance to check:* NIH: Asthma management; ATS: Noninvasive ventilation for acute respiratory failure
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`emerge-031`, challenged by a second AI</sub>
+- <sub>`emerge-031`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge a child whose wheeze improved, or observe longer for relapse?**
 
@@ -284,10 +618,20 @@
 - *Guidance to check:* NIH: Asthma management; CPS: Acute asthma in children
 - <sub>`emerge-004`, reviewed by an AI specialist</sub>
 
+**🟡 Which inhaler plan to start at discharge alongside steroid tablets after an adult asthma attack?**
+
+- *When:* Hand over and follow up
+- *Options:* Restart or start daily inhaled steroid / Steroid-formoterol for control and relief / Steroid-albuterol reliever
+- *It depends on:* current controller, reliever overuse, past ICU stay, cost and coverage, inhaler skill, follow-up access
+- *AI today:* Early research
+- *Guidance to check:* NIH: Asthma management; ATS: As-needed inhaled corticosteroids in asthma
+- *Documents:* [2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma…](https://doi.org/10.1016/j.jaci.2020.10.003) (2020); [As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical…](https://doi.org/10.1093/ajrccm/aamag577) (2027)
+- <sub>`emerge-170`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Atrial fibrillation</b> (3)</summary>
+<summary><b>Atrial fibrillation</b> (4)</summary>
 
 **🔺 Is rapid atrial fibrillation causing the low blood pressure or responding to another illness?**
 
@@ -296,16 +640,28 @@
 - *It depends on:* heart rate, fever or sepsis signs, bleeding, chronic or new rhythm, bedside heart ultrasound, volume status
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/ACCP/HRS: Atrial fibrillation
-- <sub>`emerge-032`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`emerge-032`, reviewed by an AI specialist</sub>
 
 **🔺 Cardiovert atrial fibrillation that clearly began within two days, or control the rate and recheck?**
 
 - *When:* Choose treatment
 - *Options:* Electrical or drug cardioversion now / Rate control with early recheck / Image for clot before cardioversion
-- *It depends on:* current anticoagulation, stroke risk, symptoms, heart function, earlier episodes that stopped by themselves, follow-up access
+- *It depends on:* hours since onset, stroke risk score, current anticoagulation, heart function, earlier episodes that stopped by themselves, follow-up access
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/ACCP/HRS: Atrial fibrillation; CAEP: Acute atrial fibrillation and flutter best practices
-- <sub>`emerge-033`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`emerge-033`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug slows rapid atrial fibrillation when the heart is failing?**
+
+- *When:* Choose treatment
+- *Options:* Amiodarone / Digoxin / Low-dose beta-blocker once stable / Electrical cardioversion
+- *It depends on:* ejection fraction, blood pressure, lung congestion, anticoagulation, thyroid disease, beta-blocker already taken
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: Atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`emerge-171`, reviewed by an AI specialist</sub>
 
 **🟡 Start an oral anticoagulant before discharge or leave it to the follow-up clinic?**
 
@@ -314,7 +670,8 @@
 - *It depends on:* stroke risk score, bleeding risk, kidney function, cardioversion done, follow-up access, drug cost
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/ACCP/HRS: Atrial fibrillation; CAEP: Acute atrial fibrillation and flutter best practices
-- <sub>`emerge-034`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`emerge-034`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -324,11 +681,37 @@
 **🔺 Give antibiotics before lumbar puncture in suspected bacterial meningitis?**
 
 - *When:* Choose treatment
-- *Options:* Antibiotics now then puncture / Puncture first / Treat without puncture
+- *Options:* Antibiotics with steroid now, then puncture / Puncture first / Treat without puncture
 - *It depends on:* expected delay, need for CT, shock, rash, immune status, bleeding risk
 - *AI today:* Early research
 - *Guidance to check:* IDSA: Bacterial meningitis
-- <sub>`emerge-035`, challenged by a second AI</sub>
+- *Documents:* [Practice guidelines for the management of bacterial meningitis](https://doi.org/10.1086/425368) (2004)
+- <sub>`emerge-035`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Bleeding limb injury</b> (2)</summary>
+
+**🔺 Use a tourniquet, wound packing or direct pressure for this bleeding limb?**
+
+- *When:* Choose treatment
+- *Options:* Direct pressure / Packing with pressure / Tourniquet above the wound
+- *It depends on:* spurting blood, wound site, amputation, response to pressure, shock, rescuer training
+- *AI today:* Early research
+- *Guidance to check:* ACS: Stop the Bleed hemorrhage control
+- <sub>`emerge-172`, reviewed by an AI specialist</sub>
+
+**🔺 Convert a tourniquet to a pressure dressing, or leave it on until surgery?**
+
+- *When:* Monitor
+- *Options:* Loosen under direct watch with packing ready / Leave on until the operating room / Move it closer to the wound
+- *It depends on:* hours in place, shock, amputation, wound can be watched, time to surgery, reason it was placed
+- *AI today:* Early research
+- *Guidance to check:* DoD: Joint Trauma System limb bleeding
+- *Documents:* [Standardizing Tourniquet Reassessment and Conversion Across TCCC Tiers: TCCC Guidelines…](https://doi.org/10.55460/j.spec.oper.med.2026.m4v1-o3y7) (2026)
+- *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
+- <sub>`emerge-173`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -342,6 +725,7 @@
 - *It depends on:* which anticoagulant, bleeding site, blood pressure, last dose time, kidney function, clot risk
 - *AI today:* Early research
 - *Guidance to check:* ACC: Bleeding on oral anticoagulants; FDA: andexanet safety communication
+- *Documents:* [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral…](https://doi.org/10.1016/j.jacc.2020.04.053) (2020); [Update on the Safety of Andexxa](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa) (2025)
 - *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`emerge-005`, reviewed by an AI specialist</sub>
 
@@ -356,18 +740,18 @@
 - *Options:* No CT and discharge / Observe with repeat exam and blood tests / Abdominal CT
 - *It depends on:* belly wall bruising, mental state, tenderness, vomiting, liver tests, injury mechanism
 - *AI today:* Validated tools
-- *Guidance to check:* PECARN: Pediatric abdominal trauma rule; ACR: Major blunt trauma
+- *Guidance to check:* PECARN: Pediatric abdominal trauma rule
 - *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
-- <sub>`emerge-036`, challenged by a second AI</sub>
+- <sub>`emerge-036`, reviewed by an AI specialist</sub>
 
 **🔺 Go to surgery or CT when bedside ultrasound shows free fluid after blunt trauma?**
 
 - *When:* Diagnose
 - *Options:* Operating room now / CT with contrast / Repeat ultrasound with resuscitation
 - *It depends on:* blood pressure, response to blood, fluid amount, pelvic fracture, pregnancy, scan quality
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACS: Trauma initial assessment; EAST: Blunt abdominal trauma evaluation
-- <sub>`emerge-037`, challenged by a second AI</sub>
+- <sub>`emerge-037`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -388,43 +772,96 @@
 <details>
 <summary><b>Brain hemorrhage</b> (1)</summary>
 
-**🔺 Lower blood pressure and reverse anticoagulation at once for bleeding inside the brain?**
+**🔺 Start blood pressure lowering, reversal and a neurosurgery call together for bleeding in the brain?**
 
 - *When:* Choose treatment
-- *Options:* Blood pressure lowering and reversal now / Urgent neurosurgical transfer / Comfort-focused care after family discussion
-- *It depends on:* blood pressure, anticoagulant type and last dose, alertness, bleed size and site, blood in ventricles, neurosurgery access
-- *AI today:* Validated tools
+- *Options:* All together now / Blood pressure lowering and neurosurgery call when no blood thinner is active / Treat, then transfer to a neurosurgical center / Comfort-focused care after family discussion
+- *It depends on:* blood pressure, blood thinner type and last dose, alertness, bleed size and site, blood in ventricles, known care wishes
+- *AI today:* Early research
 - *Guidance to check:* AHA/ASA: Spontaneous intracerebral hemorrhage
-- <sub>`emerge-125`, draft</sub>
+- *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From…](https://doi.org/10.1161/str.0000000000000541) (2026)
+- <sub>`emerge-125`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Bronchiolitis</b> (2)</summary>
+<summary><b>Bronchiolitis</b> (1)</summary>
 
 **🟡 Admit or send home an infant with bronchiolitis who is feeding less than usual?**
 
 - *When:* Judge risk and stage
 - *Options:* Home with return advice / Short observation / Admit
 - *It depends on:* age, prematurity, oxygen level, feeding and wet diapers, day of illness, pauses in breathing
-- *AI today:* Validated tools
-- *Guidance to check:* AAP: Bronchiolitis; CPS: Bronchiolitis
-- *Also faced in:* [Pediatrics and newborn care](pediatrics-and-newborn-care.md)
-- <sub>`emerge-038`, challenged by a second AI</sub>
-
-**🔺 Step up from low-flow to high-flow oxygen in an infant tiring with bronchiolitis?**
-
-- *When:* Monitor
-- *Options:* Continue low-flow oxygen / Trial high-flow oxygen / Pressure support in pediatric ICU
-- *It depends on:* work of breathing trend, oxygen level, breathing rate, pauses in breathing, age, prematurity
 - *AI today:* Early research
 - *Guidance to check:* AAP: Bronchiolitis; CPS: Bronchiolitis
-- <sub>`emerge-039`, challenged by a second AI</sub>
+- *Documents:* [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014); [Bronchiolitis: Recommendations for diagnosis, monitoring and management of children one to 24…](https://cps.ca/en/documents/position/bronchiolitis) (2021)
+- *Also faced in:* [Pediatrics and newborn care](pediatrics-and-newborn-care.md)
+- <sub>`emerge-038`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiac arrest</b> (1)</summary>
+<summary><b>Cardiac arrest</b> (9)</summary>
+
+**🔺 Start resuscitation on arrival when a do-not-resuscitate order is reported but not seen?**
+
+- *When:* Triage
+- *Options:* Start while the order is checked / Withhold resuscitation / Stop early once wishes are confirmed
+- *It depends on:* order found or not, who reports it, relationship to the patient, signs of irreversible death, time since collapse, advanced illness
+- *AI today:* Human judgment
+- *Guidance to check:* AHA: Ethics of resuscitation
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation…](https://doi.org/10.1161/cir.0000000000001371) (2025)
+- <sub>`emerge-174`, reviewed by an AI specialist</sub>
+
+**🔺 Change pad position, add a second defibrillator or give a drug when shocks keep failing?**
+
+- *When:* Choose treatment
+- *Options:* Continue standard shocks with an antiarrhythmic drug / Move pads to front and back / Double sequential shocks / Short-acting beta-blocker
+- *It depends on:* pad position, number of shocks, epinephrine doses given, second defibrillator at hand, suspected blocked artery, heart-lung bypass access
+- *AI today:* Early research
+- *Guidance to check:* AHA: Adult advanced life support
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`emerge-175`, reviewed by an AI specialist</sub>
+
+**🔺 Disconnect the ventilator or decompress the chest when a patient with asthma arrests?**
+
+- *When:* Choose treatment
+- *Options:* Disconnect and let trapped air out / Decompress both sides of the chest / Replace or reposition the tube
+- *It depends on:* breath stacking, airway pressure, breath sounds, lung sliding on ultrasound, tube position, chest rise
+- *AI today:* Early research
+- *Guidance to check:* AHA: Special circumstances of resuscitation
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`emerge-176`, reviewed by an AI specialist</sub>
+
+**🔺 Give a clot-dissolving drug during cardiac arrest when a lung clot is suspected?**
+
+- *When:* Choose treatment
+- *Options:* Clot-dissolving drug with continued compressions / Heart-lung bypass or clot removal / Standard resuscitation only
+- *It depends on:* proven or suspected clot, right heart size on ultrasound, leg swelling, first rhythm, recent surgery or bleeding, bypass access
+- *AI today:* Early research
+- *Guidance to check:* AHA: Special circumstances of resuscitation; AHA/ACC: Acute pulmonary embolism
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026)
+- <sub>`emerge-177`, reviewed by an AI specialist</sub>
+
+**🔺 Give calcium during cardiac arrest when high potassium is suspected but not confirmed?**
+
+- *When:* Choose treatment
+- *Options:* Calcium plus potassium-lowering drugs now / Standard resuscitation until the result / Dialysis or bypass during resuscitation
+- *It depends on:* dialysis or kidney failure, last ECG, bedside potassium result, potassium-raising drugs, muscle breakdown, time to result
+- *AI today:* Early research
+- *Guidance to check:* AHA: Special circumstances of resuscitation
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`emerge-178`, reviewed by an AI specialist</sub>
+
+**🔺 Invite family into the room during resuscitation?**
+
+- *When:* Dose and deliver
+- *Options:* Invite with a support person / Regular updates outside the room / Bring in briefly before stopping
+- *It depends on:* family wish, trained staff to support them, room safety, age of the patient, family distress, cultural needs
+- *AI today:* Human judgment
+- *Guidance to check:* AHA: Ethics of resuscitation
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation…](https://doi.org/10.1161/cir.0000000000001371) (2025)
+- <sub>`emerge-179`, reviewed by an AI specialist</sub>
 
 **🔺 Stop resuscitation or continue in the emergency department?**
 
@@ -433,7 +870,70 @@
 - *It depends on:* witnessed collapse, first rhythm, time without flow, exhaled carbon dioxide, reversible cause, known wishes
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: Cardiopulmonary resuscitation and emergency cardiovascular care
-- <sub>`emerge-040`, challenged by a second AI</sub>
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`emerge-040`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, refer for heart-lung bypass or stop after a long resuscitation in a child?**
+
+- *When:* Monitor
+- *Options:* Continue / Heart-lung bypass / Stop with family present
+- *It depends on:* witnessed collapse, first rhythm, duration, cold or poisoning, exhaled carbon dioxide trend, bypass access
+- *AI today:* Early research
+- *Guidance to check:* AHA/AAP: Pediatric advanced life support
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- <sub>`emerge-180`, reviewed by an AI specialist</sub>
+
+**🔺 Stop resuscitation when bedside ultrasound shows no heart movement?**
+
+- *When:* Monitor
+- *Options:* Continue and rescan at next rhythm check / Stop resuscitation / Treat a reversible cause seen on the scan
+- *It depends on:* heart rhythm, exhaled carbon dioxide, time since collapse, reversible cause, image quality, length of pause for the scan
+- *AI today:* Early research
+- *Guidance to check:* AHA: Adult advanced life support; ACEP: Emergency ultrasound
+- *Documents:* [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`emerge-181`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Cardiac tamponade</b> (4)</summary>
+
+**🔺 Is fluid around the heart on bedside ultrasound the cause of this patient's low blood pressure?**
+
+- *When:* Diagnose
+- *Options:* Treat as tamponade and prepare drainage / Urgent formal echocardiogram / Treat another cause of shock
+- *It depends on:* right heart collapse, inferior vena cava size, pulse change with breathing, heart rate, speed of fluid build-up, other causes of shock
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Emergency ultrasound
+- <sub>`emerge-182`, reviewed by an AI specialist</sub>
+
+**🔺 Drain a tamponade in the department now, or support with fluid and transfer?**
+
+- *When:* Choose treatment
+- *Options:* Ultrasound-guided drainage now / Small fluid bolus and urgent transfer / Surgical drainage
+- *It depends on:* blood pressure trend, risk of arrest, operator skill, transfer time, blood thinners or clotting problem, likely cause
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-183`, reviewed by an AI specialist</sub>
+
+**🔺 Use a needle or go straight to surgery for tamponade from chest injury or aortic dissection?**
+
+- *When:* Choose treatment
+- *Options:* Straight to operating room / Open the chest in the department / Drain a small volume as a bridge to surgery
+- *It depends on:* cause, blood pressure, signs of life, clot seen on ultrasound, time to operating room, surgeon on site
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Aortic disease; ACS: Advanced Trauma Life Support
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`emerge-184`, reviewed by an AI specialist</sub>
+
+**🔺 Delay intubation until the fluid is drained in a breathless patient with tamponade?**
+
+- *When:* Dose and deliver
+- *Options:* Drain awake first / Oxygen and spontaneous breathing while preparing / Intubate with vasopressor running and drainage ready
+- *It depends on:* blood pressure, oxygen level, mental state, how soon drainage can start, airway threat, cooperation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-185`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -445,23 +945,36 @@
 - *When:* Judge risk and stage
 - *Options:* Oral treatment at home / Long-acting or outpatient intravenous treatment / Admit
 - *It depends on:* fever and heart rate, spread rate, diabetes, immune status, failed oral treatment, home support
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* IDSA: Skin and soft tissue infections
-- <sub>`emerge-041`, challenged by a second AI</sub>
+- *Documents:* [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014)
+- <sub>`emerge-041`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chest pain</b> (3)</summary>
+<summary><b>Chest pain</b> (8)</summary>
 
-**🟡 Activate the cath lab for an ECG that suggests a blocked artery without classic ST elevation?**
+**🔺 Activate the cath lab for an ECG that suggests a blocked artery without classic ST elevation?**
 
 - *When:* Triage
 - *Options:* Activate cath lab / Urgent cardiology call with repeat ECG / Continue troponin pathway
 - *It depends on:* ECG pattern, ongoing pain, serial ECG change, posterior leads, old ECG, shock
 - *AI today:* Authorized product, such as Powerful Medical Queen of Hearts
-- *Guidance to check:* ACC/AHA: Acute coronary syndromes; ACEP: ST-elevation myocardial infarction
-- <sub>`emerge-042`, challenged by a second AI</sub>
+- *Guidance to check:* ACC/AHA: Acute coronary syndromes; ACC/AHA: Chest pain evaluation
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025); [DEN250044 Queen of Hearts (ACS AI ECG Model)](https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250044.pdf) (2026)
+- *Also faced in:* [Cardiology](cardiology.md)
+- <sub>`emerge-042`, reviewed by an AI specialist</sub>
+
+**🔺 Add right-sided or back leads when the first chest pain ECG is unclear?**
+
+- *When:* Choose tests
+- *Options:* Back leads / Right-sided leads / Both sets / Repeat standard ECG only
+- *It depends on:* inferior lead changes, ST depression in front leads, low blood pressure, ongoing pain, old ECG, time since onset
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Chest pain evaluation; ACC/AHA: Acute coronary syndromes
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`emerge-186`, reviewed by an AI specialist</sub>
 
 **🟡 Repeat troponin or rule out a heart attack on a single early sample?**
 
@@ -470,7 +983,28 @@
 - *It depends on:* time since pain onset, assay type, first troponin value, ECG, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: Chest pain evaluation; ACEP: Non-ST-elevation acute coronary syndromes
-- <sub>`emerge-043`, challenged by a second AI</sub>
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021); [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department…](https://doi.org/10.1016/j.annemergmed.2018.07.045) (2018)
+- <sub>`emerge-043`, reviewed by an AI specialist</sub>
+
+**🔺 Activate the cath lab when a paced rhythm or left bundle branch block hides the chest pain ECG?**
+
+- *When:* Diagnose
+- *Options:* Activate cath lab / Urgent cardiology call with repeat ECG and ultrasound / Troponin pathway
+- *It depends on:* ST change against QRS direction, ongoing pain, shock, old ECG, wall motion on ultrasound, serial change
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: Acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`emerge-187`, reviewed by an AI specialist</sub>
+
+**🔺 Is a raised troponin in kidney failure a new heart attack or this patient's usual level?**
+
+- *When:* Diagnose
+- *Options:* Repeat and act on the change / Treat as heart attack now / Treat fluid overload or other cause
+- *It depends on:* change on repeat test, earlier troponin values, ECG, symptom timing, fluid overload, missed dialysis
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Chest pain evaluation
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`emerge-188`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge without stress testing or coronary CT when troponins are negative?**
 
@@ -479,7 +1013,147 @@
 - *It depends on:* HEART score, age, ECG, recent cardiac testing, known coronary disease, follow-up access
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: Chest pain evaluation; ACEP: Non-ST-elevation acute coronary syndromes
-- <sub>`emerge-044`, challenged by a second AI</sub>
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021); [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department…](https://doi.org/10.1016/j.annemergmed.2018.07.045) (2018)
+- <sub>`emerge-044`, reviewed by an AI specialist</sub>
+
+**🟡 Let a recent normal stress test or coronary CT shorten this chest pain workup?**
+
+- *When:* Judge risk and stage
+- *Options:* Discharge once troponins are negative / New coronary CT or stress imaging / Admit to cardiology
+- *It depends on:* test type and date, image quality, earlier plaque or narrowing, troponin, ECG, change in symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Chest pain evaluation
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`emerge-189`, reviewed by an AI specialist</sub>
+
+**🔺 Which first treatment for chest pain after cocaine or methamphetamine?**
+
+- *When:* Choose treatment
+- *Options:* Benzodiazepine, aspirin and nitrate / Emergency angiography / CT angiography for dissection first
+- *It depends on:* ECG, heart rate and blood pressure, agitation, time since use, tearing pain, troponin
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Chest pain evaluation
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`emerge-190`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Cold injury to skin</b> (3)</summary>
+
+**🔺 Image blood flow tonight after thawing deep frostbite, or examine again tomorrow?**
+
+- *When:* Judge risk and stage
+- *Options:* Bone scan or angiography tonight / Transfer tonight to a frostbite center / Repeat exam for shallow injury
+- *It depends on:* color and feeling after thaw, blister type, extent beyond fingertips or toes, hours since thaw, scanner access, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Frostbite; ABA: Frostbite
+- *Documents:* [Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359) (2024)
+- <sub>`emerge-191`, reviewed by an AI specialist</sub>
+
+**🔺 Start iloprost before transfer for severe frostbite, or transfer first?**
+
+- *When:* Choose treatment
+- *Options:* Iloprost here, then transfer / Transfer first for iloprost or a clot-dissolving drug / Supportive care when too late to help
+- *It depends on:* depth after rewarming, hours since thaw, blood pressure, bleeding or trauma, drug on hand, transfer time
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Frostbite; FDA: iloprost label
+- *Documents:* [Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359) (2024)
+- <sub>`emerge-192`, reviewed by an AI specialist</sub>
+
+**🔺 Thaw frostbitten feet in the field now, or protect them until hospital?**
+
+- *When:* Choose treatment
+- *Options:* Warm water thaw with pain relief now / Pad, keep dry and evacuate, allowing slow thaw / Warm the core first
+- *It depends on:* risk of refreezing, travel time, need to walk out, core temperature, warm water and pain relief on hand, shelter
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Frostbite
+- *Documents:* [Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359) (2024)
+- <sub>`emerge-193`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Collapsed newborn at home</b> (6)</summary>
+
+**🔺 Order a head CT in a collapsed baby when no infection or heart cause is clear?**
+
+- *When:* Choose tests
+- *Options:* Head CT now / Bedside head ultrasound while stabilizing, then CT or MRI / Treat for sepsis and reassess
+- *It depends on:* bruising or mouth injury, soft spot and head size, seizures, story that changes, blood count drop, vitamin K at birth
+- *AI today:* Early research
+- *Guidance to check:* AAP: Abusive head trauma in infants and children
+- <sub>`emerge-194`, reviewed by an AI specialist</sub>
+
+**🔺 Send ammonia and metabolic samples at once in a sleepy, vomiting newborn, or treat as sepsis first?**
+
+- *When:* Choose tests
+- *Options:* Metabolic samples with sepsis tests now, then glucose / Sepsis tests first, metabolic samples if no response / Phone metabolic specialist before sampling
+- *It depends on:* age in days, feeding before illness, blood gas and glucose, newborn screen result, family history of infant death, breathing rate
+- *AI today:* Early research
+- *Guidance to check:* ACMG: Newborn screening and acute metabolic illness
+- <sub>`emerge-195`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a grey, floppy baby in the first month for infection alone, or for several causes at once?**
+
+- *When:* Diagnose
+- *Options:* Antibiotics and careful fluid alone / Antibiotics plus prostaglandin for a closing heart duct / Antibiotics plus steroid or metabolic treatment
+- *It depends on:* age in days, foot pulses and arm to leg oxygen gap, liver size, glucose, sodium and potassium, temperature
+- *AI today:* Early research
+- *Guidance to check:* AAP: Neonatal resuscitation and emergency care; AHA: Pediatric advanced life support
+- <sub>`emerge-196`, reviewed by an AI specialist</sub>
+
+**🔺 Give hydrocortisone to a shocked newborn before hormone tests are back?**
+
+- *When:* Choose treatment
+- *Options:* Hydrocortisone now after drawing blood / Glucose and saline while calling endocrinology / Pursue sepsis or heart disease without steroid
+- *It depends on:* sodium and potassium, glucose, genital exam, age in days, newborn screen result, response to fluid
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: Congenital adrenal hyperplasia
+- <sub>`emerge-197`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate a newborn on a prostaglandin infusion before transfer, or let the baby breathe unaided?**
+
+- *When:* Dose and deliver
+- *Options:* Transfer breathing unaided with airway team ready / Mask pressure support / Intubate before leaving
+- *It depends on:* pauses in breathing, infusion rate, travel time, work of breathing, blood pressure, crew airway skill
+- *AI today:* Early research
+- *Guidance to check:* AHA: Congenital heart disease in the newborn; AAP: Neonatal and pediatric transport
+- <sub>`emerge-198`, reviewed by an AI specialist</sub>
+
+**🔺 Wait for the newborn transport team, or send a sick baby at once with the local crew?**
+
+- *When:* Hand over and follow up
+- *Options:* Wait and stabilize with remote specialist advice / Local crew now with hospital nurse or doctor / Meet the team part way
+- *It depends on:* diagnosis and time limit, airway stability, infusions running, travel time, crew newborn experience, transport team arrival time
+- *AI today:* Early research
+- *Guidance to check:* AAP: Neonatal and pediatric transport; CMS: EMTALA
+- *Documents:* [Development of consensus guidelines for classification of emergent neonatal transports using a…](https://doi.org/10.1038/s41372-026-02900-w) (2026)
+- <sub>`emerge-199`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Collapsed patient with heart pump</b> (2)</summary>
+
+**🔺 Shock ventricular tachycardia in a patient with a heart pump who is still awake?**
+
+- *When:* Choose treatment
+- *Options:* Sedate and shock / Antiarrhythmic drug with pump team advice / Correct electrolytes and fluid while monitoring
+- *It depends on:* perfusion, pump flow, time in the rhythm, implanted defibrillator, potassium, right heart failure
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Ventricular arrhythmias
+- <sub>`emerge-200`, reviewed by an AI specialist</sub>
+
+**🔺 Start chest compressions in an unresponsive patient with an implanted heart pump and no pulse?**
+
+- *When:* Choose treatment
+- *Options:* Chest compressions while power and cables are checked / Restore pump power first if perfusion looks adequate / Treat another cause of coma
+- *It depends on:* pump hum and alarms, skin color and capillary refill, exhaled carbon dioxide, blood pressure by Doppler, breathing, known treatment limits
+- *AI today:* Early research
+- *Guidance to check:* AHA: Special circumstances of resuscitation
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`emerge-201`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -494,7 +1168,7 @@
 - *AI today:* Validated tools
 - *Guidance to check:* ATS/IDSA: Community-acquired pneumonia; ACEP: Community-acquired pneumonia
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`emerge-045`, challenged by a second AI</sub>
+- <sub>`emerge-045`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -508,7 +1182,7 @@
 - *It depends on:* sputum color and volume, breathlessness, chest X-ray, ventilation need, inflammatory markers, prior resistant bacteria
 - *AI today:* Validated tools
 - *Guidance to check:* VA/DoD: COPD; ATS: COPD exacerbations
-- <sub>`emerge-046`, challenged by a second AI</sub>
+- <sub>`emerge-046`, reviewed by an AI specialist</sub>
 
 **🔺 Start noninvasive ventilation or adjust controlled oxygen first when carbon dioxide is high?**
 
@@ -518,21 +1192,84 @@
 - *AI today:* Validated tools
 - *Guidance to check:* ATS: Noninvasive ventilation for acute respiratory failure; VA/DoD: COPD
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`emerge-047`, challenged by a second AI</sub>
+- <sub>`emerge-047`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Croup</b> (1)</summary>
+<summary><b>Corneal scratch or splash</b> (4)</summary>
 
-**🟡 Add nebulized epinephrine to a steroid in a child with croup?**
+**🟡 Give numbing eye drops to take home for a simple corneal scratch?**
+
+- *When:* Choose treatment
+- *Options:* One day's supply of numbing drops / Oral pain relief only / Anti-inflammatory eye drops
+- *It depends on:* scratch size and depth, contact lens wear, time since injury, foreign body or infection, past eye surgery, ability to follow limits
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Topical anesthetics for corneal abrasion
+- *Documents:* [Use of Topical Anesthetics in the Management of Patients With Simple Corneal Abrasions:…](https://doi.org/10.1016/j.annemergmed.2024.01.004) (2024)
+- <sub>`emerge-202`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a metal fragment from the cornea here, or send it to an eye specialist?**
+
+- *When:* Choose treatment
+- *Options:* Remove here and recheck next day / Same-day eye specialist / Shield the eye and get orbital CT before any removal
+- *It depends on:* depth, position over the pupil, high-speed injury, leak on dye test, vision, operator skill
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-203`, reviewed by an AI specialist</sub>
+
+**🟡 Which antibiotic eye drop or ointment, if any, for a corneal scratch?**
+
+- *When:* Choose treatment
+- *Options:* Standard antibiotic ointment or drops / Drops that cover Pseudomonas, next-day recheck / Same-day eye specialist and cultures / No antibiotic
+- *It depends on:* contact lens wear, plant or soil injury, white spot on the cornea, scratch depth, allergy, eye clinic access
+- *AI today:* Early research
+- *Guidance to check:* AAO: Bacterial keratitis
+- <sub>`emerge-204`, reviewed by an AI specialist</sub>
+
+**🔺 Stop rinsing a chemical splash once the eye surface pH reads normal?**
+
+- *When:* Monitor
+- *Options:* Pause and recheck pH before stopping / Sweep under the lids and rinse again / Keep rinsing during urgent eye specialist transfer
+- *It depends on:* acid or alkali, pH after a few minutes' pause, particles under the lids, time rinsed, corneal clouding, pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-205`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Croup</b> (3)</summary>
+
+**🔺 Suspect bacterial tracheitis when croup is not improving after epinephrine?**
+
+- *When:* Diagnose
+- *Options:* Airway team, operating room scope and antibiotics / Repeat epinephrine with close watching / Neck imaging for abscess or object if stable
+- *It depends on:* high fever, ill look, drooling or neck stiffness, thick secretions, oxygen need, vaccine record
+- *AI today:* Early research
+- *Guidance to check:* CPS: Croup management in the emergency department
+- *Documents:* [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017)
+- <sub>`emerge-206`, reviewed by an AI specialist</sub>
+
+**🔺 Add nebulized epinephrine to a steroid in a child with croup?**
 
 - *When:* Choose treatment
 - *Options:* Steroid alone / Steroid plus nebulized epinephrine / Call airway team
 - *It depends on:* noisy breathing at rest, chest retractions, agitation or drowsiness, oxygen level, response to steroid, prior airway problem
 - *AI today:* Validated tools
 - *Guidance to check:* CPS: Croup management in the emergency department
-- <sub>`emerge-048`, challenged by a second AI</sub>
+- *Documents:* [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017)
+- <sub>`emerge-048`, reviewed by an AI specialist</sub>
+
+**🔺 Send a child with croup home after nebulized epinephrine, or keep watching?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after several quiet hours / Repeat epinephrine and observe / Admit
+- *It depends on:* hours since epinephrine, noisy breathing at rest, doses needed, age under six months, distance from hospital, earlier intubation
+- *AI today:* Validated tools
+- *Guidance to check:* CPS: Croup management in the emergency department
+- *Documents:* [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017)
+- <sub>`emerge-207`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -546,7 +1283,7 @@
 - *It depends on:* number of shocks, device readout, ischemia symptoms, electrolytes, heart failure signs, missed medicines
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: Ventricular arrhythmias
-- <sub>`emerge-049`, challenged by a second AI</sub>
+- <sub>`emerge-049`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -559,22 +1296,24 @@
 - *Options:* Oral fluids after ondansetron / Nasogastric fluids / Intravenous fluids
 - *It depends on:* dehydration score, mental state, vomiting after ondansetron, glucose, sodium, age
 - *AI today:* Validated tools
-- *Guidance to check:* CDC: Acute gastroenteritis in children; CPS: Oral rehydration and ondansetron
-- <sub>`emerge-050`, challenged by a second AI</sub>
+- *Guidance to check:* CPS: Oral rehydration and ondansetron; IDSA: Infectious diarrhea
+- *Documents:* [2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and…](https://doi.org/10.1093/cid/cix669) (2017)
+- <sub>`emerge-050`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Diabetic ketoacidosis</b> (3)</summary>
+<summary><b>Diabetic ketoacidosis</b> (7)</summary>
 
-**🟡 Diagnose ketoacidosis when glucose is near normal but the patient is vomiting or acidotic?**
+**🔺 Diagnose ketoacidosis when glucose is near normal but the patient is vomiting or acidotic?**
 
 - *When:* Diagnose
 - *Options:* Start ketoacidosis treatment / Treat starvation or alcoholic ketosis / Search for another acidosis cause
 - *It depends on:* blood ketones, pH, SGLT2 inhibitor use, pregnancy, recent fasting or surgery, alcohol use
 - *AI today:* Early research
 - *Guidance to check:* ADA: Hyperglycemic crises in adults; FDA: SGLT2 inhibitor ketoacidosis warning
-- <sub>`emerge-051`, challenged by a second AI</sub>
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-051`, reviewed by an AI specialist</sub>
 
 **🟡 Manage mild ketoacidosis with injected insulin outside the ICU or admit for an insulin infusion?**
 
@@ -583,45 +1322,312 @@
 - *It depends on:* pH, alertness, trigger illness, pregnancy, kidney or heart disease, nurse staffing
 - *AI today:* Validated tools
 - *Guidance to check:* ADA: Hyperglycemic crises in adults
-- <sub>`emerge-052`, challenged by a second AI</sub>
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-052`, reviewed by an AI specialist</sub>
 
-**🟡 Delay insulin until potassium is replaced in ketoacidosis?**
+**🔺 Treat a pregnant patient with ketoacidosis in ICU, on the labor unit or after transfer?**
+
+- *When:* Judge risk and stage
+- *Options:* ICU with obstetric team / Labor unit with critical care support / Stabilize then transfer to a higher-level center
+- *It depends on:* weeks pregnant, blood pH and ketones, fetal heart tracing, blood pressure, trigger illness, local obstetric and ICU cover
+- *AI today:* Early research
+- *Guidance to check:* ACOG: Pregestational diabetes; ADA: Hyperglycemic crises in adults
+- <sub>`emerge-208`, reviewed by an AI specialist</sub>
+
+**🔺 Give bicarbonate for very low blood pH in ketoacidosis?**
+
+- *When:* Choose treatment
+- *Options:* No bicarbonate, continue fluid and insulin / Bicarbonate infusion with potassium checks / Dialysis for kidney failure
+- *It depends on:* blood pH, potassium level, blood pressure on treatment, breathing effort, kidney failure, response to insulin
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-209`, reviewed by an AI specialist</sub>
+
+**🟡 Use a balanced fluid or saline first in ketoacidosis?**
+
+- *When:* Choose treatment
+- *Options:* Balanced fluid / Saline / Saline first then switch
+- *It depends on:* chloride and sodium level, potassium level, kidney function, brain injury, blood pressure, expected volume
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-210`, reviewed by an AI specialist</sub>
+
+**🔺 Delay insulin until potassium is replaced in ketoacidosis?**
 
 - *When:* Dose and deliver
-- *Options:* Start insulin with potassium / Replace potassium before insulin / Start insulin without potassium
+- *Options:* Start insulin with potassium in the fluid / Replace potassium before insulin / Start insulin and hold potassium while it is high
 - *It depends on:* potassium level, ECG, kidney function, urine output, acidosis severity, time to replacement
 - *AI today:* Early research
 - *Guidance to check:* ADA: Hyperglycemic crises in adults
-- *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md)
-- <sub>`emerge-053`, challenged by a second AI</sub>
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- *Also faced in:* [Critical care](critical-care.md), [Endocrinology and diabetes](endocrinology-and-diabetes.md)
+- <sub>`emerge-053`, reviewed by an AI specialist</sub>
+
+**🔺 Give the usual fluid and potassium for ketoacidosis in a patient on dialysis?**
+
+- *When:* Dose and deliver
+- *Options:* Insulin with little fluid and no routine potassium / Small boluses for low pressure / Insulin plus urgent dialysis
+- *It depends on:* lung findings, blood pressure, potassium and ECG, usual dry weight, last dialysis, urine output
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-211`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Dialysis patient emergencies</b> (6)</summary>
+
+**🔺 Which cause to treat first when blood pressure stays low after dialysis?**
+
+- *When:* Diagnose
+- *Options:* Small fluid bolus and recheck / Drain or refer for fluid around the heart / Treat as sepsis / Heart attack or bleeding pathway
+- *It depends on:* fluid removed, bedside heart ultrasound, fever or catheter, ECG, black stools or access bleeding, usual pressure
+- *AI today:* Early research
+- *Guidance to check:* NKF: Hemodialysis emergencies
+- *Documents:* [Hemodialysis Emergencies: Core Curriculum 2021](https://doi.org/10.1053/j.ajkd.2020.11.024) (2021)
+- <sub>`emerge-212`, reviewed by an AI specialist</sub>
+
+**🔺 Give antibiotics at once for fever in a patient with a dialysis catheter and no other source?**
+
+- *When:* Choose treatment
+- *Options:* Blood cultures, broad antibiotics and admit / Cultures, dose given at dialysis and home with a firm recall / Cultures, antibiotics and urgent catheter removal if unstable
+- *It depends on:* blood pressure, chills during dialysis, exit site, past resistant staph, new back pain or murmur, ability to return
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: Vascular access; IDSA: Intravascular catheter infection
+- *Documents:* [Clinical practice guidelines for the diagnosis and management of intravascular…](https://doi.org/10.1086/599376) (2009); [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020)
+- <sub>`emerge-213`, reviewed by an AI specialist</sub>
+
+**🔺 Which bridge to dialysis when lungs flood after missed sessions?**
+
+- *When:* Choose treatment
+- *Options:* Mask ventilation and nitrate while dialysis is called in / Intubate then dialyze / Transfer with ventilation support to a dialysis center / Add loop diuretic if urine is still passed
+- *It depends on:* blood pressure, oxygen level, alertness, potassium and ECG, remaining urine output, time to dialysis
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-214`, reviewed by an AI specialist</sub>
+
+**🔺 Which step next when a dialysis fistula keeps bleeding despite direct pressure?**
+
+- *When:* Choose treatment
+- *Options:* Longer fingertip pressure with a clotting dressing / Skin stitch at the puncture site / Tourniquet or clamp and emergency surgeon / Reverse dialysis heparin
+- *It depends on:* thin or ulcerated skin over the site, bleeding rate, blood pressure, last heparin and blood thinner use, aneurysm of the fistula, surgeon access
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: Vascular access; NKF: Hemodialysis emergencies
+- *Documents:* [Hemodialysis Emergencies: Core Curriculum 2021](https://doi.org/10.1053/j.ajkd.2020.11.024) (2021)
+- <sub>`emerge-215`, reviewed by an AI specialist</sub>
+
+**🔺 Dialyze tonight or send home a patient who missed a session but looks well?**
+
+- *When:* Hand over and follow up
+- *Options:* Dialyze tonight / Home with potassium binder and confirmed next-day slot / Observe on a monitor until morning dialysis
+- *It depends on:* potassium and ECG, breathlessness, oxygen level, confirmed next slot, transport, working access
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-216`, reviewed by an AI specialist</sub>
+
+**🔺 Keep giving emergency-only dialysis or find a regular place for a patient without coverage?**
+
+- *When:* Hand over and follow up
+- *Options:* Treat as emergency-only again / Social work referral for a regular place / Admit until a place is arranged
+- *It depends on:* state emergency coverage rules, immigration status, number of emergency visits, clinic willing to accept, patient wishes, access type
+- *AI today:* Human judgment
+- *Guidance to check:* CMS: EMTALA; CMS: Emergency Medicaid
+- <sub>`emerge-217`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Diving injury</b> (5)</summary>
+
+**🔺 Treat dizziness or weakness after a dive as bubble disease, ear pressure injury or stroke?**
+
+- *When:* Diagnose
+- *Options:* Oxygen and call a dive physician for recompression / Ear exam and urgent ear specialist / Stroke imaging while oxygen runs
+- *It depends on:* minutes from surfacing to symptoms, depth and dive time, trouble clearing ears, hearing loss, limb weakness, stroke risk
+- *AI today:* Early research
+- *Guidance to check:* UHMS: Decompression sickness; Divers Alert Network: Decompression illness
+- *Documents:* [Consensus guideline: Pre-hospital management of decompression illness: expert review of key…](https://pubmed.ncbi.nlm.nih.gov/30028914/) (2018); [Hyperbaric treatment for decompression sickness: current recommendations](https://pubmed.ncbi.nlm.nih.gov/31683368/) (2019)
+- <sub>`emerge-218`, reviewed by an AI specialist</sub>
+
+**🔺 Recompress a diver with only mild pain, rash or tiredness, or treat with oxygen locally?**
+
+- *When:* Choose treatment
+- *Options:* Transfer to a chamber / Oxygen and observation on dive physician advice / In-water recompression by a trained team when no chamber can be reached
+- *It depends on:* neurologic exam, symptom progress, hours since dive, response to oxygen, distance to chamber, dive physician advice
+- *AI today:* Early research
+- *Guidance to check:* UHMS: Decompression illness; Divers Alert Network: Decompression illness
+- *Documents:* [Consensus guideline: Pre-hospital management of decompression illness: expert review of key…](https://pubmed.ncbi.nlm.nih.gov/30028914/) (2018)
+- <sub>`emerge-219`, reviewed by an AI specialist</sub>
+
+**🔺 Recompress a diver with stroke-like signs on surfacing when brain imaging is normal?**
+
+- *When:* Choose treatment
+- *Options:* Recompress now / Drain a collapsed lung, then recompress / Stroke treatment when bubbles are unlikely
+- *It depends on:* time from surfacing, rapid ascent, chest pain or lung collapse, neurologic exam, other stroke causes, chamber access
+- *AI today:* Early research
+- *Guidance to check:* UHMS: Air or gas embolism; AHA: Gas embolism in cardiac arrest
+- *Documents:* [Hyperbaric Treatment of Air or Gas Embolism: Current Recommendations](https://pubmed.ncbi.nlm.nih.gov/40249721/) (2025)
+- <sub>`emerge-220`, reviewed by an AI specialist</sub>
+
+**🔺 Send a diver to a distant chamber by road or by air?**
+
+- *When:* Hand over and follow up
+- *Options:* Road with continuous oxygen / Low-altitude or sea-level cabin aircraft / Treat at a nearer hospital chamber with remote advice
+- *It depends on:* road time, highest altitude on route, cabin pressure, symptom severity, collapsed lung, oxygen supply
+- *AI today:* Early research
+- *Guidance to check:* UHMS: Decompression illness
+- *Documents:* [Consensus guideline: Pre-hospital management of decompression illness: expert review of key…](https://pubmed.ncbi.nlm.nih.gov/30028914/) (2018)
+- <sub>`emerge-221`, reviewed by an AI specialist</sub>
+
+**🟡 Tell a treated diver when to fly home and whether to dive again?**
+
+- *When:* Hand over and follow up
+- *Options:* Delay flight and pause diving / Dive physician clearance before either / Stop diving for good
+- *It depends on:* remaining symptoms, days since treatment, number of past episodes, lung or heart shunt risk, dive profile, job needs
+- *AI today:* Early research
+- *Guidance to check:* Divers Alert Network: Flying after diving; UHMS: Decompression sickness
+- <sub>`emerge-222`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Drowning</b> (5)</summary>
+
+**🔺 Protect the neck with a collar after drowning, or put breathing first without one?**
+
+- *When:* Triage
+- *Options:* No collar without signs of injury / Hand support of the neck while breaths are given / Collar and neck CT after breathing is secure
+- *It depends on:* witnessed dive or fall, neck pain, limb weakness, facial injury, alcohol, alertness
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Drowning
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of…](https://doi.org/10.1177/10806032241227460) (2024)
+- <sub>`emerge-223`, reviewed by an AI specialist</sub>
+
+**🟡 Give antibiotics after drowning when fever or chest shadows appear?**
+
+- *When:* Choose treatment
+- *Options:* Hold antibiotics and re-examine / Cultures and antibiotics for likely pneumonia / Early antibiotics after heavily contaminated water
+- *It depends on:* hours since event, water contamination, fever pattern, sputum, ventilator use, immune status
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Drowning
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of…](https://doi.org/10.1177/10806032241227460) (2024)
+- <sub>`emerge-224`, reviewed by an AI specialist</sub>
+
+**🔺 Use mask ventilation or intubate when oxygen stays low after drowning?**
+
+- *When:* Choose treatment
+- *Options:* High-flow oxygen / Mask ventilation / Intubate with lung-protective settings
+- *It depends on:* oxygen level, alertness, vomiting, breathing effort, foam in the airway, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Drowning; AHA: Drowning resuscitation
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of…](https://doi.org/10.1177/10806032241227460) (2024)
+- <sub>`emerge-225`, reviewed by an AI specialist</sub>
+
+**🔺 Keep resuscitating a cold drowned patient, or stop?**
+
+- *When:* Monitor
+- *Options:* Continue while rewarming / Transfer for extracorporeal rewarming / Stop
+- *It depends on:* water temperature, minutes under water, core temperature, potassium, age, distance to extracorporeal support
+- *AI today:* Validated tools
+- *Guidance to check:* Wilderness Medical Society: Drowning; AHA: Cardiac arrest in special circumstances
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of…](https://doi.org/10.1177/10806032241227460) (2024)
+- <sub>`emerge-226`, reviewed by an AI specialist</sub>
+
+**🟡 Send home a person rescued from the water who now looks well?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after several hours of normal checks / Observe longer / Admit
+- *It depends on:* hours since rescue, oxygen level on room air, lung sounds, alertness, cough or foam, home supervision
+- *AI today:* Validated tools
+- *Guidance to check:* Wilderness Medical Society: Drowning
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of…](https://doi.org/10.1177/10806032241227460) (2024)
+- <sub>`emerge-227`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Early pregnancy bleeding</b> (2)</summary>
 
-**🟡 Do pelvic ultrasound now when the pregnancy hormone level is below the usual visible range?**
+**🔺 Do pelvic ultrasound now when the pregnancy hormone level is below the usual visible range?**
 
 - *When:* Choose tests
 - *Options:* Ultrasound now / Repeat hormone in 48 hours / Gynecology consult
 - *It depends on:* pain, vital signs, hormone level, ectopic risk factors, bedside ultrasound, weeks since last period
 - *AI today:* Early research
 - *Guidance to check:* ACEP: Early pregnancy; ACOG: Tubal ectopic pregnancy
-- <sub>`emerge-054`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Initial Evaluation and Management of Patients…](https://doi.org/10.1016/j.annemergmed.2016.11.002) (2017)
+- <sub>`emerge-054`, reviewed by an AI specialist</sub>
 
-**🟡 Discharge a stable patient with a pregnancy of unknown location?**
+**🔺 Discharge a stable patient with a pregnancy of unknown location?**
 
 - *When:* Hand over and follow up
 - *Options:* Discharge with 48-hour recheck / Gynecology review now / Admit for observation
 - *It depends on:* pain, free fluid, hormone level, ability to return, ectopic risk factors
 - *AI today:* Validated tools
 - *Guidance to check:* ACOG: Tubal ectopic pregnancy; ACEP: Early pregnancy
-- <sub>`emerge-055`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Initial Evaluation and Management of Patients…](https://doi.org/10.1016/j.annemergmed.2016.11.002) (2017)
+- <sub>`emerge-055`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Emergency airway</b> (1)</summary>
+<summary><b>Electrical and lightning injury</b> (4)</summary>
+
+**🔺 Treat the pulseless first when lightning strikes several people?**
+
+- *When:* Triage
+- *Options:* Pulseless and breathless people first / Usual disaster triage order / Move everyone to shelter before care
+- *It depends on:* number struck, breathing and pulse, rescuers present, continuing storm danger, time since strike, defibrillator nearby
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Lightning injuries
+- *Documents:* [Wilderness Medical Society practice guidelines for the prevention and treatment of lightning…](https://doi.org/10.1016/j.wem.2014.08.011) (2014)
+- <sub>`emerge-228`, reviewed by an AI specialist</sub>
+
+**🔺 Is a cold, blue, weak limb after lightning a passing nerve effect or a blocked artery?**
+
+- *When:* Diagnose
+- *Options:* Observe with hourly pulse checks / CT angiography or vascular surgeon / Spine MRI or CT
+- *It depends on:* hours since strike, pulses by Doppler, skin color, feeling, back pain, limb swelling
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: Lightning injuries
+- *Documents:* [Wilderness Medical Society practice guidelines for the prevention and treatment of lightning…](https://doi.org/10.1016/j.wem.2014.08.011) (2014)
+- <sub>`emerge-229`, reviewed by an AI specialist</sub>
+
+**🟡 Monitor the fetus after an electric shock in the second half of pregnancy?**
+
+- *When:* Monitor
+- *Options:* Fetal heart check then home / Several hours of fetal monitoring / Admit under obstetrics
+- *It depends on:* weeks of pregnancy, current path, voltage, fainting, contractions or bleeding, fetal movement
+- *AI today:* Early research
+- *Guidance to check:* SOGC: Trauma in pregnancy
+- <sub>`emerge-230`, reviewed by an AI specialist</sub>
+
+**🟡 Send home a toddler with a mouth burn from biting an electric cord?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with bleeding instructions and early burn clinic / Admit for observation / Transfer to a burn center
+- *It depends on:* burn depth, corner of mouth involved, bleeding, able to drink, caregiver reliability, distance to hospital
+- *AI today:* Early research
+- *Guidance to check:* ABA: Burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
+- <sub>`emerge-231`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Emergency airway</b> (8)</summary>
+
+**🔺 Which cause to treat first when oxygen falls suddenly in a newly intubated patient?**
+
+- *When:* Diagnose
+- *Options:* Disconnect and ventilate by hand / Pull back or replace the tube / Clear a blocked tube / Decompress a collapsed lung
+- *It depends on:* carbon dioxide trace, tube depth, airway pressure, breath sounds, lung sliding on ultrasound, ventilator and oxygen supply
+- *AI today:* Early research
+- *Guidance to check:* ASA: Difficult airway management
+- <sub>`emerge-232`, reviewed by an AI specialist</sub>
 
 **🔺 Use rapid sequence intubation, an awake technique or a surgical airway when a hard airway is predicted?**
 
@@ -630,13 +1636,124 @@
 - *It depends on:* airway anatomy, oxygen reserve, blood pressure, neck swelling or trauma, cooperation, time available
 - *AI today:* Early research
 - *Guidance to check:* ASA: Difficult airway management; ACEP: Emergency airway management
+- *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022)
 - *Also faced in:* [Critical care](critical-care.md)
-- <sub>`emerge-126`, draft</sub>
+- <sub>`emerge-126`, reviewed by an AI specialist</sub>
+
+**🔺 Which approach when vomit or blood floods the airway during intubation?**
+
+- *When:* Dose and deliver
+- *Options:* Suction ahead of the scope throughout / Turn or tilt the patient and clear / Block the gullet with a first tube then intubate / Front-of-neck access
+- *It depends on:* volume and speed of flow, oxygen level, suction power, view of the cords, mask ventilation possible, spine injury risk
+- *AI today:* Early research
+- *Guidance to check:* ASA: Difficult airway management
+- <sub>`emerge-233`, reviewed by an AI specialist</sub>
+
+**🔺 Which first-hour ventilator plan suits this newly intubated emergency patient?**
+
+- *When:* Dose and deliver
+- *Options:* Small breaths sized by height / Slow rate with long breath out / Fast rate to match severe acidosis / Normal carbon dioxide for brain injury
+- *It depends on:* asthma or COPD, blood acidity before intubation, height, airway pressure, oxygen need, brain injury
+- *AI today:* Early research
+- *Guidance to check:* ATS/SCCM: Acute respiratory distress syndrome ventilation
+- <sub>`emerge-234`, reviewed by an AI specialist</sub>
+
+**🔺 Which front-of-neck route when a small child cannot be ventilated or intubated?**
+
+- *When:* Dose and deliver
+- *Options:* Needle through the neck membrane / Surgical tracheostomy / Scalpel and small tube in an older child
+- *It depends on:* age, neck landmarks felt, supraglottic airway tried, route for breathing out, surgeon on site, equipment for children
+- *AI today:* Early research
+- *Guidance to check:* ASA: Difficult airway management
+- *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022)
+- <sub>`emerge-235`, reviewed by an AI specialist</sub>
+
+**🔺 Which oxygen method before intubating a patient whose oxygen level is already low?**
+
+- *When:* Dose and deliver
+- *Options:* Mask pressure support / High-flow nasal oxygen / Bag and mask with pressure valve / Slow sedation to allow mask oxygen
+- *It depends on:* vomiting risk, alertness and cooperation, face injury, body weight, collapsed lung, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Endotracheal intubation; SCCM: Rapid sequence intubation in critically ill adults
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Requiring Endotracheal…](https://www.acep.org/patient-care/clinical-policies/endotracheal-intubation) (2025); [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation…](https://doi.org/10.1097/ccm.0000000000006000) (2023)
+- <sub>`emerge-236`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue step after a first intubation attempt fails but oxygen level is holding?**
+
+- *When:* Dose and deliver
+- *Options:* Change position, blade or operator and try once more / Supraglottic airway / Mask ventilation while expert help comes / Front-of-neck access early if oxygen starts to fall
+- *It depends on:* oxygen level trend, view obtained, ease of mask ventilation, blood or swelling, operator experience, paralytic given
+- *AI today:* Early research
+- *Guidance to check:* ASA: Difficult airway management
+- *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022)
+- <sub>`emerge-237`, reviewed by an AI specialist</sub>
+
+**🟡 Which sedation plan after a long-acting paralytic when blood pressure is low?**
+
+- *When:* Dose and deliver
+- *Options:* Opioid with light sedative now / Ketamine / Raise vasopressor to allow sedation
+- *It depends on:* paralytic and time given, induction drug and its duration, blood pressure, vasopressor running, painful injury, seizure
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Pain, agitation and sedation in the ICU
+- <sub>`emerge-238`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Eye injury</b> (1)</summary>
+<summary><b>Emergency vascular access</b> (5)</summary>
+
+**🔺 Keep trying for a vein or switch to a bone needle during adult cardiac arrest?**
+
+- *When:* Dose and deliver
+- *Options:* One more vein attempt / Bone needle now / Central line by a second operator
+- *It depends on:* failed attempts, expected delay, first rhythm, team size, limb injury or earlier bone needle, access site quality
+- *AI today:* Early research
+- *Guidance to check:* AHA: Adult advanced life support
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001376) (2025)
+- <sub>`emerge-239`, reviewed by an AI specialist</sub>
+
+**🔺 Place a bone needle at once or try for a vein in a child in shock?**
+
+- *When:* Dose and deliver
+- *Options:* Bone needle now / One quick vein attempt then bone needle / Ultrasound-guided vein by a second operator
+- *It depends on:* perfusion, visible veins, attempts so far, age and bone size, limb fracture, team skill
+- *AI today:* Early research
+- *Guidance to check:* AHA/AAP: Pediatric advanced life support; SCCM: Pediatric sepsis
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- <sub>`emerge-240`, reviewed by an AI specialist</sub>
+
+**🔺 Which access next when vein attempts fail in an adult in shock who still has a pulse?**
+
+- *When:* Dose and deliver
+- *Options:* Bone needle / Ultrasound-guided arm vein / Central line / Use the existing port or dialysis catheter
+- *It depends on:* drugs needed now, visible veins on ultrasound, limb fracture or infection, existing port or dialysis catheter, operator skill, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Emergency ultrasound
+- <sub>`emerge-241`, reviewed by an AI specialist</sub>
+
+**🟡 Which site for an urgent central line: neck, below the collarbone or groin?**
+
+- *When:* Dose and deliver
+- *Options:* Internal jugular vein / Subclavian vein / Femoral vein
+- *It depends on:* clotting problem, lung disease, neck collar or injury, ability to lie flat, dialysis need, infection risk
+- *AI today:* Early research
+- *Guidance to check:* ASA: Central venous access; CDC: Intravascular catheter infection prevention
+- *Documents:* [ACR Appropriateness Criteria® Central Venous Access Device and Site Selection](https://doi.org/10.1016/j.jacr.2023.02.021) (2023)
+- <sub>`emerge-242`, reviewed by an AI specialist</sub>
+
+**🔺 Leave in place, remove or repair when a large central line is found in an artery?**
+
+- *When:* Monitor
+- *Options:* Leave in place and call vascular surgery / Endovascular or open repair / Remove and press if small and compressible
+- *It depends on:* catheter size, artery entered, new neurologic signs, neck swelling, blood thinners, surgeon availability
+- *AI today:* Early research
+- *Guidance to check:* ASA: Central venous access
+- <sub>`emerge-243`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Eye injury</b> (2)</summary>
 
 **🔺 Treat as a ruptured eyeball after injury when the exam is limited by swelling?**
 
@@ -644,23 +1761,34 @@
 - *Options:* Shield eye and call ophthalmology / Orbital CT first / Treat as surface injury
 - *It depends on:* mechanism, vision, pupil shape, bleeding inside the eye, metal striking metal, CT findings
 - *AI today:* Early research
-- *Guidance to check:* AAO: Open globe injury; ACR: Orbital imaging and vision loss
-- <sub>`emerge-056`, challenged by a second AI</sub>
+- *Guidance to check:* ACR: Orbital imaging and vision loss
+- <sub>`emerge-056`, reviewed by an AI specialist</sub>
+
+**🔺 Cut the outer eyelid tendon at the bedside for a tense, bulging eye after injury?**
+
+- *When:* Choose treatment
+- *Options:* Cut now at the bedside / Eye specialist to the bedside at once / Orbital CT first when vision and pressure are safe
+- *It depends on:* vision, pupil reaction, eye pressure, hardness of the eyelids, minutes of vision loss, time to eye specialist
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Also faced in:* [Ophthalmology](ophthalmology.md)
+- <sub>`emerge-244`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Eyelid and orbital infection</b> (1)</summary>
 
-**🟡 Order orbital CT for a child with a red, swollen eyelid and fever?**
+**🔺 Order orbital CT for a child with a red, swollen eyelid and fever?**
 
 - *When:* Choose tests
-- *Options:* Oral antibiotics with recheck / Orbital CT with contrast / Admit and observe before CT
+- *Options:* Oral antibiotics with next-day recheck / Orbital CT with contrast / Admit on intravenous antibiotics and observe before CT
 - *It depends on:* pain with eye movement, bulging eye, vision, ability to open eye, age, response to antibiotics
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AAP: Acute bacterial sinusitis; ACR: Orbital imaging and vision loss
+- *Documents:* [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in…](https://doi.org/10.1542/peds.2013-1071) (2013)
 - *Also faced in:* [Ophthalmology](ophthalmology.md)
-- <sub>`emerge-057`, challenged by a second AI</sub>
+- <sub>`emerge-057`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -674,22 +1802,41 @@
 - *It depends on:* walking test, reason for fall, home support, cognition, medicines, previous falls
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Geriatric emergency department care; CDC: STEADI fall prevention
+- *Documents:* [Physical and Occupational Therapist Evaluations for Fall Prevention in the Emergency…](https://doi.org/10.1111/acem.70201) (2026)
 - <sub>`emerge-007`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Febrile seizure</b> (1)</summary>
+<summary><b>Febrile seizure</b> (3)</summary>
 
-**🟡 Do a lumbar puncture in a young child after a febrile seizure?**
+**🔺 Do a lumbar puncture in a young child after a febrile seizure?**
 
 - *When:* Choose tests
-- *Options:* No lumbar puncture / Observe and re-examine / Lumbar puncture
-- *It depends on:* age, vaccine status, prior antibiotics, neck stiffness, seizure duration, return to baseline
+- *Options:* No lumbar puncture / Observe and re-examine / Lumbar puncture with antibiotics
+- *It depends on:* age, vaccine status, prior antibiotics, neck stiffness or rash, seizure duration, return to baseline
 - *AI today:* Early research
 - *Guidance to check:* AAP: Simple febrile seizure evaluation
 - *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
-- <sub>`emerge-058`, challenged by a second AI</sub>
+- <sub>`emerge-058`, reviewed by an AI specialist</sub>
+
+**🔺 Order imaging or an EEG after a long, one-sided or repeated febrile seizure?**
+
+- *When:* Choose tests
+- *Options:* Observe without imaging / Outpatient MRI or EEG through neurology / Emergency MRI or CT
+- *It depends on:* seizure length, focal signs, return to usual state, repeat within a day, development, head injury or shunt
+- *AI today:* Early research
+- *Guidance to check:* ACR: Seizures in children
+- <sub>`emerge-245`, reviewed by an AI specialist</sub>
+
+**🟡 Prescribe a rescue drug to take home after a febrile seizure?**
+
+- *When:* Hand over and follow up
+- *Options:* First-aid advice only / Rectal or nasal benzodiazepine with training / Neurology referral before prescribing
+- *It depends on:* longest seizure, repeat seizures, distance from ambulance help, breathing problems, age, caregiver able to give it
+- *AI today:* Early research
+- *Guidance to check:* AAP: Febrile seizures
+- <sub>`emerge-246`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -699,35 +1846,80 @@
 **🔺 Do a lumbar puncture in a well-looking infant aged 22 to 60 days with fever?**
 
 - *When:* Choose tests
-- *Options:* Lumbar puncture and antibiotics / Blood and urine tests only / Observe without puncture
-- *It depends on:* exact age, inflammatory markers, urine result, prematurity, virus test, parental preference
+- *Options:* Lumbar puncture and antibiotics / No puncture when blood and urine markers are low / Antibiotics without puncture / Hospital observation without either
+- *It depends on:* exact age, inflammatory markers, urine result, prematurity, herpes exposure or skin blisters, parental preference
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: Well-appearing febrile infants 8 to 60 days old
+- *Documents:* [Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old](https://doi.org/10.1542/peds.2021-052228) (2021)
 - *Also faced in:* [Infectious disease](infectious-disease.md)
-- <sub>`emerge-059`, challenged by a second AI</sub>
+- <sub>`emerge-059`, reviewed by an AI specialist</sub>
 
 **🔺 Send home while blood and urine cultures are pending?**
 
 - *When:* Hand over and follow up
-- *Options:* Home with next-day review / Observe in hospital / Admit on antibiotics
+- *Options:* Home without antibiotics and next-day review / Home on antibiotics for urine infection with next-day review / Observe in hospital / Admit on antibiotics
 - *It depends on:* age, inflammatory markers, urine result, appearance, reliable return within 24 hours
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: Well-appearing febrile infants 8 to 60 days old
-- <sub>`emerge-060`, challenged by a second AI</sub>
+- *Documents:* [Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old](https://doi.org/10.1542/peds.2021-052228) (2021); [Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in…](https://doi.org/10.1542/peds.2026-078565) (2026)
+- <sub>`emerge-060`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Fever on immune-suppressing drugs</b> (4)</summary>
+
+**🔺 Order chest CT for fever on strong immune suppression when the chest X-ray is clear?**
+
+- *When:* Choose tests
+- *Options:* Chest CT now / Virus tests and early recheck / Chest CT plus fungal and Pneumocystis tests
+- *It depends on:* oxygen level on walking, cough, white cell count, preventive drugs taken, mold or tuberculosis exposure, virus test
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute respiratory illness in immunocompromised patients
+- <sub>`emerge-247`, reviewed by an AI specialist</sub>
+
+**🔺 Send home a well-looking patient on a biologic or steroid who has a fever?**
+
+- *When:* Judge risk and stage
+- *Options:* Home with next-day review / Observe until first results / Cultures, antibiotics and admit
+- *It depends on:* which drug and dose, combination treatment, white cell count, localized symptoms, tuberculosis exposure, next-day access
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-248`, reviewed by an AI specialist</sub>
+
+**🔺 Give antibiotics before a source is found in a well-looking transplant recipient with fever?**
+
+- *When:* Choose treatment
+- *Options:* Cultures then broad antibiotics now / Targeted tests first while transplant team is called / Observe without antibiotics if a virus explains it
+- *It depends on:* organ and time since transplant, rejection treatment, white cell count, blood pressure, central line or stent, virus test
+- *AI today:* Early research
+- *Guidance to check:* AST: Infection after organ transplant
+- <sub>`emerge-249`, reviewed by an AI specialist</sub>
+
+**🔺 Inject steroid for a long-term steroid user who is feverish and vomiting but has normal pressure?**
+
+- *When:* Dose and deliver
+- *Options:* Inject hydrocortisone now / Raise the oral dose and watch it stay down / Keep the usual dose and observe
+- *It depends on:* steroid dose and duration, doses missed, vomiting after tablets, sodium and glucose, lightheadedness, infection severity
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: Glucocorticoid-induced adrenal insufficiency
+- *Documents:* [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis…](https://doi.org/10.1210/clinem/dgae250) (2024)
+- <sub>`emerge-250`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Fever with low white cells</b> (1)</summary>
 
-**🟡 Give antibiotics at once and admit, or send home a low-risk chemotherapy patient with fever?**
+**🔺 Admit, or send home after a first antibiotic dose, a chemotherapy patient with fever?**
 
 - *When:* Judge risk and stage
-- *Options:* Antibiotics within the hour and admit / First dose then outpatient oral antibiotics / Await blood count before antibiotics
+- *Options:* Antibiotics within the hour and admit / Antibiotics within the hour, watch for hours, then tablets at home / Antibiotics within the hour and observation unit
 - *It depends on:* neutrophil count, risk score, blood pressure, cancer type, central line, distance from hospital
 - *AI today:* Validated tools
 - *Guidance to check:* IDSA: Fever and neutropenia in cancer; ASCO/IDSA: Outpatient management of fever and neutropenia
-- <sub>`emerge-127`, draft</sub>
+- *Documents:* [Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: American…](https://doi.org/10.1200/jco.2017.77.6211) (2018)
+- <sub>`emerge-127`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -740,8 +1932,8 @@
 - *Options:* No emergency imaging / Outpatient MRI / Emergency MRI or CT
 - *It depends on:* age, focal onset, return to baseline, head injury, neurologic exam, shunt or cancer history
 - *AI today:* Early research
-- *Guidance to check:* ACR: Seizures in children; AAN: First nonfebrile seizure in children
-- <sub>`emerge-061`, challenged by a second AI</sub>
+- *Guidance to check:* ACR: Seizures in children
+- <sub>`emerge-061`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -754,8 +1946,40 @@
 - *Options:* Emergency hand surgery / Intravenous antibiotics and recheck / Oral antibiotics at home
 - *It depends on:* finger held bent, pain on straightening, tendon sheath tenderness, puncture or fight bite, diabetes, time course
 - *AI today:* Early research
-- *Guidance to check:* ASSH: Hand infections; IDSA: Skin and soft tissue infections
-- <sub>`emerge-062`, challenged by a second AI</sub>
+- *Guidance to check:* ASSH/ACEP: Hand surgery consultation and transfer; IDSA: Skin and soft tissue infections
+- <sub>`emerge-062`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hand laceration</b> (3)</summary>
+
+**🟡 Explore, scan or refer for a hidden tendon cut when the finger still moves?**
+
+- *When:* Choose tests
+- *Options:* Explore under local anesthetic through full movement / Ultrasound / Close skin, splint and hand surgeon within days
+- *It depends on:* pain or weakness against resistance, wound site and depth, finger position when cut, numbness, glass, cooperation
+- *AI today:* Early research
+- *Guidance to check:* ASSH/ACEP: Hand surgery consultation and transfer
+- <sub>`emerge-251`, reviewed by an AI specialist</sub>
+
+**🟡 Drain blood under a nail, remove the nail and repair the bed, or leave it?**
+
+- *When:* Choose treatment
+- *Options:* Drain through the nail / Remove nail and repair bed / Leave alone with pain relief
+- *It depends on:* nail still attached, nail fold cut, share of nail affected, fingertip fracture, pain, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-252`, reviewed by an AI specialist</sub>
+
+**🟡 Dress, trim and close, or call a hand surgeon for a fingertip with lost tissue?**
+
+- *When:* Choose treatment
+- *Options:* Moist dressings and natural healing / Trim bone and close / Hand surgeon for a flap or graft
+- *It depends on:* bone showing, size and angle of loss, nail bed damage, which finger, age, work and hobbies
+- *AI today:* Early research
+- *Guidance to check:* ASSH/ACEP: Hand surgery consultation and transfer
+- <sub>`emerge-253`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -767,46 +1991,63 @@
 - *When:* Choose treatment
 - *Options:* Thrombolysis then transfer / Transfer for primary angioplasty / Stabilize shock and get cardiology advice
 - *It depends on:* expected transfer time, symptom duration, bleeding risk, shock, age, ECG territory
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: Acute coronary syndromes
-- <sub>`emerge-128`, draft</sub>
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`emerge-128`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Heat stroke</b> (1)</summary>
 
-**🔺 Immerse in ice water or use evaporative cooling when heat illness causes confusion?**
+**🔺 Immerse in cold water or use evaporative cooling when heat illness causes confusion?**
 
 - *When:* Choose treatment
-- *Options:* Ice water immersion / Evaporative cooling with ice packs / Intubate and cool in parallel
+- *Options:* Cold or ice water immersion, including a tarp bath / Evaporative cooling with fans and ice packs / Cooling blankets or catheter when others are not possible
 - *It depends on:* core temperature, exertional or classic type, age, airway status, seizures, staff and equipment
 - *AI today:* Early research
-- *Guidance to check:* Wilderness Medical Society: Heat illness; CDC: Heat-related illness
-- <sub>`emerge-063`, challenged by a second AI</sub>
+- *Guidance to check:* Wilderness Medical Society: Heat illness; AHA: Life-threatening hyperthermia
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of…](https://doi.org/10.1177/10806032241227924) (2024)
+- <sub>`emerge-063`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>High blood sugar without crisis</b> (1)</summary>
+
+**🟡 Start or change diabetes medicine at discharge for very high glucose without ketoacidosis?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge on new or adjusted medicine with early clinic visit / Discharge unchanged with early clinic visit / Observe or admit to start insulin
+- *It depends on:* glucose and ketones, known or new diabetes, current medicines, kidney function, infection or steroid trigger, follow-up access
+- *AI today:* Early research
+- *Guidance to check:* ADA: Standards of care, hyperglycemia treatment
+- <sub>`emerge-254`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>High potassium</b> (2)</summary>
 
-**🟡 Give intravenous calcium when potassium is high but the ECG looks normal?**
-
-- *When:* Choose treatment
-- *Options:* Calcium now / Shift potassium and monitor / Repeat sample first
-- *It depends on:* potassium level, rate of rise, kidney failure, hemolyzed sample, ongoing tissue breakdown, rate-slowing drugs
-- *AI today:* Validated tools
-- *Guidance to check:* AHA: Cardiac arrest in special circumstances, hyperkalemia
-- <sub>`emerge-064`, challenged by a second AI</sub>
-
 **🔺 Call for emergency dialysis or continue medical treatment for high potassium?**
 
 - *When:* Choose treatment
 - *Options:* Medical treatment with repeat tests / Urgent dialysis / Transfer for dialysis
-- *It depends on:* response to treatment, urine output, ECG changes, missed dialysis, fluid overload, acidosis
+- *It depends on:* potassium level and trend after treatment, urine output, ECG changes, missed dialysis, fluid overload, acidosis
 - *AI today:* Early research
 - *Guidance to check:* AHA: Cardiac arrest in special circumstances, hyperkalemia; KDIGO: Acute kidney injury
-- <sub>`emerge-065`, challenged by a second AI</sub>
+- <sub>`emerge-065`, reviewed by an AI specialist</sub>
+
+**🔺 Give intravenous calcium when potassium is high but the ECG looks normal?**
+
+- *When:* Choose treatment
+- *Options:* Calcium now / Shift potassium on a monitor and repeat ECG / Repeat sample at once on a monitor when hemolysis is likely
+- *It depends on:* potassium level, rate of rise, kidney failure, hemolyzed sample, ongoing tissue breakdown, rate-slowing drugs
+- *AI today:* Early research
+- *Guidance to check:* AHA: Cardiac arrest in special circumstances, hyperkalemia
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025)
+- <sub>`emerge-064`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -815,12 +2056,13 @@
 
 **🟡 Give a nerve block instead of relying on opioids for hip fracture pain?**
 
-- *When:* Dose and deliver
+- *When:* Choose treatment
 - *Options:* Nerve block / Low-dose opioid / Combined approach
 - *It depends on:* anticoagulant use, delirium risk, kidney function, breathing reserve, operator skill, ability to consent
 - *AI today:* Early research
 - *Guidance to check:* AAOS: Hip fractures in older adults; ACEP: Ultrasound-guided nerve blocks
-- <sub>`emerge-066`, challenged by a second AI</sub>
+- *Documents:* [Management of Hip Fractures in Older Adults](https://guidelinecentral.com/guideline/9553) (2021)
+- <sub>`emerge-066`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -832,16 +2074,16 @@
 - *When:* Prevent and screen
 - *Options:* Offer opt-out test / Offer only if risk factors / Refer for outpatient testing
 - *It depends on:* age, previous test date, risk exposure, local prevalence, ability to receive results
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* USPSTF: HIV screening; CDC: HIV testing in health care settings
-- <sub>`emerge-067`, challenged by a second AI</sub>
+- <sub>`emerge-067`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Hot swollen joint</b> (1)</summary>
 
-**🟡 Aspirate a hot swollen joint when gout seems the likely cause?**
+**🔺 Aspirate a hot swollen joint when gout seems the likely cause?**
 
 - *When:* Choose tests
 - *Options:* Aspirate now / Treat as gout with close recheck / Orthopedic aspiration of artificial joint
@@ -849,12 +2091,111 @@
 - *AI today:* Early research
 - *Guidance to check:* IDSA: Prosthetic joint infection; ACR: Suspected septic arthritis imaging
 - *Also faced in:* [Rheumatology](rheumatology.md)
-- <sub>`emerge-068`, challenged by a second AI</sub>
+- <sub>`emerge-068`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hypothermia</b> (1)</summary>
+<summary><b>Human trafficking and partner violence</b> (4)</summary>
+
+**🔺 Separate a patient from a controlling companion before asking about violence or trafficking?**
+
+- *When:* Triage
+- *Options:* Ask alone now with a professional interpreter / Find a clinical reason to separate first / Defer questions and arrange a safe return
+- *It depends on:* companion answers or won't leave, injury pattern, fear, language barrier, documents held by others, staff safety
+- *AI today:* Early research
+- *Guidance to check:* ENA: Human trafficking awareness; USPSTF: Intimate partner violence screening
+- *Documents:* [Human Trafficking Awareness in the Emergency Care Setting: Joint Position Statement](https://doi.org/10.1097/jfn.0000000000000504) (2024)
+- <sub>`emerge-255`, reviewed by an AI specialist</sub>
+
+**🔺 Call an advocate, a hotline or the police when an adult discloses trafficking?**
+
+- *When:* Choose treatment
+- *Options:* Advocate or hotline with consent / Safe follow-up plan without outside contact / Police or required report with patient told first
+- *It depends on:* adult's wish, immediate danger, state reporting law, children at risk, phone safety, immigration fear
+- *AI today:* Human judgment
+- *Guidance to check:* ENA: Human trafficking awareness
+- *Documents:* [Human Trafficking Awareness in the Emergency Care Setting: Joint Position Statement](https://doi.org/10.1097/jfn.0000000000000504) (2024)
+- <sub>`emerge-256`, reviewed by an AI specialist</sub>
+
+**🔺 Report suspected trafficking of a teenager who asks you not to?**
+
+- *When:* Choose treatment
+- *Options:* Report now and keep safe in hospital / Child abuse team tonight with report / Clarify facts with a private interview first
+- *It depends on:* age, state law, danger tonight, who is waiting outside, suicide or running-away risk, urgent medical needs
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: Child trafficking and exploitation
+- *Documents:* [Human Trafficking and Exploitation of Children and Adolescents: Policy Statement](https://doi.org/10.1542/peds.2025-072214) (2025)
+- <sub>`emerge-257`, reviewed by an AI specialist</sub>
+
+**🔺 Let a patient go home tonight when a partner has been violent?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with safety plan and advocate contact / Shelter or safe address tonight / Stay in hospital until safe
+- *It depends on:* strangulation or gun threat, rising violence, pregnancy, children at home, patient's own fear, safe place available
+- *AI today:* Validated tools
+- *Guidance to check:* CAEP: Intimate partner violence in the emergency department; USPSTF: Intimate partner violence screening
+- *Documents:* [CAEP Position Statement Executive Summary : Where is the love? Intimate partner violence (IPV)…](https://doi.org/10.1007/s43678-022-00386-x) (2022)
+- <sub>`emerge-258`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hyperosmolar diabetic crisis</b> (3)</summary>
+
+**🟡 Treat very high glucose with some ketones as hyperosmolar crisis, ketoacidosis or both?**
+
+- *When:* Diagnose
+- *Options:* Fluids first and delay insulin / Ketoacidosis treatment with early insulin / Mixed plan with insulin started alongside fluids
+- *It depends on:* blood ketones, pH and bicarbonate, calculated osmolality, alertness, diabetes type, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-259`, reviewed by an AI specialist</sub>
+
+**🔺 Place a patient in hyperosmolar crisis in ICU, step-down or a ward bed?**
+
+- *When:* Judge risk and stage
+- *Options:* ICU / Step-down unit / Ward with frequent tests
+- *It depends on:* alertness, osmolality, blood pressure, kidney injury, trigger illness, staff for hourly tests
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-260`, reviewed by an AI specialist</sub>
+
+**🔺 Slow the first-hour fluid in hyperosmolar crisis with heart or kidney failure?**
+
+- *When:* Dose and deliver
+- *Options:* Usual first-hour rate / Small boluses with recheck after each / Slow fluid with early ICU and blood pressure drugs
+- *It depends on:* blood pressure, lung crackles or ultrasound lines, urine output, heart pumping strength, usual dialysis, sodium level
+- *AI today:* Early research
+- *Guidance to check:* ADA: Hyperglycemic crises in adults
+- *Documents:* [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024)
+- <sub>`emerge-261`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hypothermia</b> (3)</summary>
+
+**🔺 Look for infection, low thyroid or drugs in an older person found cold indoors?**
+
+- *When:* Choose tests
+- *Options:* Rewarm with glucose and toxicology tests / Add cultures and early antibiotics / Add thyroid and cortisol tests with treatment if likely
+- *It depends on:* failure to warm as expected, blood pressure, glucose, sedatives or alcohol, thyroid history, infection signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-262`, reviewed by an AI specialist</sub>
+
+**🔺 Keep giving shocks when a very cold heart stays in ventricular fibrillation, or rewarm first?**
+
+- *When:* Choose treatment
+- *Options:* Continue standard shocks while rewarming / Pause shocks until warmer / Go straight to extracorporeal rewarming with compressions
+- *It depends on:* core temperature, shocks already given, cause of cold, potassium, rewarming method, distance to extracorporeal support
+- *AI today:* Early research
+- *Guidance to check:* AHA: Cardiac arrest in special circumstances; Wilderness Medical Society: Accidental hypothermia
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and…](https://doi.org/10.1016/j.wem.2019.10.002) (2019)
+- <sub>`emerge-263`, reviewed by an AI specialist</sub>
 
 **🔺 Rewarm externally or refer for extracorporeal rewarming in severe hypothermia?**
 
@@ -863,12 +2204,13 @@
 - *It depends on:* core temperature, pulse and rhythm, blood pressure, potassium, asphyxia before cooling, distance to center
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: Cardiac arrest in special circumstances, hypothermia; Wilderness Medical Society: Accidental hypothermia
-- <sub>`emerge-069`, challenged by a second AI</sub>
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and…](https://doi.org/10.1016/j.wem.2019.10.002) (2019)
+- <sub>`emerge-069`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Imminent delivery</b> (1)</summary>
+<summary><b>Imminent delivery</b> (4)</summary>
 
 **🔺 Deliver in the emergency department or move a laboring patient to an obstetric unit?**
 
@@ -877,7 +2219,91 @@
 - *It depends on:* urge to push, cervical dilation, contraction frequency, previous births, distance to unit, weeks pregnant
 - *AI today:* Early research
 - *Guidance to check:* CMS: EMTALA; ACOG: Hospital-based triage of obstetric patients
-- <sub>`emerge-070`, challenged by a second AI</sub>
+- <sub>`emerge-070`, reviewed by an AI specialist</sub>
+
+**🔺 Deliver a breech baby in the emergency department, or move for cesarean?**
+
+- *When:* Dose and deliver
+- *Options:* Hands-off delivery here with help for arms and head / Move now for cesarean / Slow contractions during transfer
+- *It depends on:* how much of the baby is out, foot or bottom first, cord showing, weeks pregnant, minutes to operating room, skilled help
+- *AI today:* Early research
+- *Guidance to check:* SOGC: Vaginal breech birth
+- <sub>`emerge-264`, reviewed by an AI specialist</sub>
+
+**🔺 Keep warming and drying, or start mask breaths for a newborn not breathing after sudden birth?**
+
+- *When:* Dose and deliver
+- *Options:* Warm, dry and stimulate / Mask breaths / Mask breaths plus chest compressions if the heart rate stays very low
+- *It depends on:* breathing and tone, heart rate, seconds since birth, weeks pregnant, meconium, mask size at hand
+- *AI today:* Early research
+- *Guidance to check:* AHA/AAP: Neonatal resuscitation
+- *Documents:* [Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of…](https://doi.org/10.1161/cir.0000000000001367) (2025)
+- <sub>`emerge-265`, reviewed by an AI specialist</sub>
+
+**🔺 Which step buys time when the cord comes out before the baby far from an operating room?**
+
+- *When:* Dose and deliver
+- *Options:* Lift baby's head by hand and go for cesarean / Add bladder filling and contraction-stopping drug for transfer / Deliver vaginally now
+- *It depends on:* cord pulsation, fetal heart rate, how open the cervix is, baby's position, weeks pregnant, travel time
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-266`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Inconsolable crying infant</b> (3)</summary>
+
+**🔺 Which tests for a crying infant whose full undressed exam looks normal?**
+
+- *When:* Choose tests
+- *Options:* Feed, soothe and re-examine without tests / Urine test and eye stain / Belly ultrasound / Head imaging and injury evaluation
+- *It depends on:* age, fever or vomiting, crying length and pattern, bruises, eye redness, urine infection risk
+- *AI today:* Early research
+- *Guidance to check:* AAP: Abusive head trauma in infants and children
+- <sub>`emerge-267`, reviewed by an AI specialist</sub>
+
+**🔺 Release a hair wrapped round a baby's toe with cream, by cutting or in surgery?**
+
+- *When:* Choose treatment
+- *Options:* Unwrap or cut at the bedside / Hair-removal cream if skin is intact / Surgical release tonight
+- *It depends on:* toe color and refill, depth in the skin, strand visible, broken skin, time present, toe or genital site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-268`, reviewed by an AI specialist</sub>
+
+**🟡 Send home an infant whose crying has stopped, or observe longer?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with safe-soothing advice and next-day review / Observe through a feed and sleep / Admit
+- *It depends on:* repeat exam, feeding, age under three months, caregiver exhaustion or fear of harm, vomiting, clinic access
+- *AI today:* Early research
+- *Guidance to check:* AAP: Abusive head trauma in infants and children
+- <sub>`emerge-269`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Inhaled object in a child</b> (2)</summary>
+
+**🔺 Move an awake child with noisy breathing after choking, or bring the airway team to the child?**
+
+- *When:* Dose and deliver
+- *Options:* Keep upright and calm for airway team here / Move to operating room with airway team / Transfer to children's hospital with airway crew
+- *It depends on:* stridor at rest, voice or cry, oxygen level, position of comfort, distance to scope, skilled crew
+- *AI today:* Early research
+- *Guidance to check:* AAP: Pediatric transport; AHA: Pediatric basic life support
+- <sub>`emerge-270`, reviewed by an AI specialist</sub>
+
+**🔺 Which step next when back blows and thrusts fail and a choking child goes limp?**
+
+- *When:* Dose and deliver
+- *Options:* CPR with mouth check before breaths / Laryngoscopy and forceps removal / Tube to push object past the windpipe fork / Front-of-neck airway
+- *It depends on:* age, visible object, chest rise with mask breaths, pulse, laryngoscope and forceps at hand, staff skill
+- *AI today:* Early research
+- *Guidance to check:* AHA: Pediatric basic life support
+- *Documents:* [Part 6: Pediatric Basic Life Support: 2025 American Heart Association and American Academy of…](https://doi.org/10.1161/cir.0000000000001370) (2025)
+- <sub>`emerge-271`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -891,21 +2317,145 @@
 - *It depends on:* airway and blood pressure stability, time-critical diagnosis, distance, transport crew, accepting bed
 - *AI today:* Early research
 - *Guidance to check:* CMS: EMTALA; ACEP: Interfacility transfer
-- <sub>`emerge-071`, challenged by a second AI</sub>
+- <sub>`emerge-071`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Intussusception</b> (1)</summary>
 
-**🟡 Order bowel ultrasound in a young child with episodes of crying or unexplained drowsiness?**
+**🔺 Order bowel ultrasound in a young child with episodes of crying or unexplained drowsiness?**
 
 - *When:* Choose tests
 - *Options:* Ultrasound now / Observe and re-examine / Surgical consult without waiting for imaging
 - *It depends on:* age, pain pattern, vomiting, blood in stool, abdominal mass, recent viral illness
 - *AI today:* Early research
-- *Guidance to check:* ACR: suspected intussusception
+- *Guidance to check:* ACR: Vomiting in infants; AAP: Imaging of children in the emergency department
 - <sub>`emerge-008`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Joint dislocation</b> (7)</summary>
+
+**🟡 Order another view or CT for a locked shoulder when the front X-ray looks normal?**
+
+- *When:* Choose tests
+- *Options:* Side or armpit view X-ray / CT / Bedside ultrasound
+- *It depends on:* seizure or electric shock, arm stuck turned inward, views already taken, age, hours since injury, nerve function
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute shoulder pain
+- *Documents:* [ACR Appropriateness Criteria® Acute Shoulder Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.015) (2025)
+- <sub>`emerge-272`, reviewed by an AI specialist</sub>
+
+**🟡 Reduce a dislocated artificial hip in the emergency department, or call orthopedics first?**
+
+- *When:* Choose treatment
+- *Options:* Reduce under sedation / Orthopedic reduction in the operating room / Reduce, then admit for revision planning
+- *It depends on:* fracture around the implant, weeks since surgery, number of past dislocations, nerve function, sedation risk, implant type
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-273`, reviewed by an AI specialist</sub>
+
+**🔺 Reduce a dislocated natural hip here, or move to the operating room or a trauma center?**
+
+- *When:* Choose treatment
+- *Options:* Reduce under sedation now / Operating room reduction / Transfer when it cannot be reduced here
+- *It depends on:* hours since injury, fracture of the thigh bone neck, nerve function, other injuries, sedation risk, team skill
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-274`, reviewed by an AI specialist</sub>
+
+**🟡 Reduce a toddler's pulled elbow without an X-ray?**
+
+- *When:* Choose treatment
+- *Options:* Reduce now / X-ray first / Splint and recheck next day after failed attempts
+- *It depends on:* pull on the arm or a fall, swelling, bone tenderness, age, hand pulse and movement, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-275`, reviewed by an AI specialist</sub>
+
+**🔺 Straighten a deformed ankle before X-ray?**
+
+- *When:* Choose treatment
+- *Options:* Straighten and splint now / X-ray first when skin and pulse are safe / Cover, give antibiotics and go to surgery when open
+- *It depends on:* tight or white skin, foot pulse, feeling, open wound, wait for X-ray, pain control
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-276`, reviewed by an AI specialist</sub>
+
+**🟡 Try to reduce a dislocated shoulder without sedation or prior X-ray?**
+
+- *When:* Dose and deliver
+- *Options:* Reduce without sedation / Joint injection or nerve block first / X-ray first / Sedated reduction
+- *It depends on:* first or repeat dislocation, injury mechanism, age, nerve or pulse deficit, muscle spasm, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute shoulder pain; ACEP: Procedural sedation and analgesia
+- *Documents:* [ACR Appropriateness Criteria® Acute Shoulder Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.015) (2025)
+- <sub>`emerge-105`, reviewed by an AI specialist</sub>
+
+**🔺 Discharge after an elbow dislocation is reduced, or keep for repeat checks?**
+
+- *When:* Hand over and follow up
+- *Options:* Splint and early orthopedic visit / Observe with repeat pulse and nerve checks / CT angiography or orthopedic admission
+- *It depends on:* wrist pulse, nerve function, stability on movement, fracture, forearm tightness, injury energy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-277`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Kidney infection</b> (5)</summary>
+
+**🔺 Scan the kidneys now for a suspected kidney infection, or treat first?**
+
+- *When:* Choose tests
+- *Options:* No scan / Ultrasound / CT with contrast / MRI if pregnant
+- *It depends on:* diabetes or weak immunity, stone history, creatinine rise, pregnancy, shock, no response after about three days
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute pyelonephritis
+- *Documents:* [ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.017) (2022)
+- <sub>`emerge-278`, reviewed by an AI specialist</sub>
+
+**🟡 Is fever with a urine infection in a man from the kidney or the prostate?**
+
+- *When:* Diagnose
+- *Options:* Short antibiotic course / Longer course that reaches the prostate / Drain retention and call urology
+- *It depends on:* pelvic or rectal pain, tender prostate, slow stream or retention, flank pain, recent biopsy or catheter, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* IDSA: Complicated urinary tract infection
+- *Documents:* [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines…](https://doi.org/10.1093/cid/ciaf462) (2026)
+- <sub>`emerge-279`, reviewed by an AI specialist</sub>
+
+**🔺 Admit a pregnant patient with a kidney infection who looks well?**
+
+- *When:* Judge risk and stage
+- *Options:* Admit for intravenous antibiotics / Observe through first doses, then tablets / Injected dose with next-day obstetric review
+- *It depends on:* weeks pregnant, vomiting, breathing rate and oxygen level, contractions, past preterm birth, ability to return daily
+- *AI today:* Early research
+- *Guidance to check:* ACOG: Urinary tract infection in pregnancy
+- *Documents:* [Urinary Tract Infections in Pregnant Individuals](https://doi.org/10.1097/aog.0000000000005269) (2023)
+- <sub>`emerge-280`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a kidney infection at home, in observation or in hospital?**
+
+- *When:* Judge risk and stage
+- *Options:* Home on tablets / First injected dose, observe then home / Admit for intravenous treatment
+- *It depends on:* blood pressure and heart rate, vomiting, diabetes or weak immunity, single kidney or stent, past resistant organism, home support
+- *AI today:* Early research
+- *Guidance to check:* IDSA: Complicated urinary tract infection
+- <sub>`emerge-281`, reviewed by an AI specialist</sub>
+
+**🔺 Cover an old resistant urine organism in the first antibiotic dose?**
+
+- *When:* Choose treatment
+- *Options:* Carbapenem now / Other drug matched to the old culture / Usual first choice with early culture review
+- *It depends on:* sepsis signs, months since that culture, organism and sensitivities, recent antibiotics, allergy, local resistance
+- *AI today:* Early research
+- *Guidance to check:* IDSA: Complicated urinary tract infection
+- *Documents:* [Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on…](https://doi.org/10.1093/cid/ciaf460) (2026)
+- <sub>`emerge-282`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -919,7 +2469,9 @@
 - *It depends on:* age, prior stones, fever, pregnancy, single kidney, aneurysm risk
 - *AI today:* Validated tools
 - *Guidance to check:* ACR: Acute onset flank pain; AUA: Surgical management of stones
-- <sub>`emerge-072`, challenged by a second AI</sub>
+- *Documents:* [ACR Appropriateness Criteria® Acute Onset Flank Pain-Suspicion of Stone Disease (Urolithiasis)](https://doi.org/10.1016/j.jacr.2023.08.020) (2023); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026)
+- *Also faced in:* [Urology](urology.md)
+- <sub>`emerge-072`, reviewed by an AI specialist</sub>
 
 **🔺 Call urology for urgent drainage when a blocking stone comes with possible infection?**
 
@@ -928,6 +2480,7 @@
 - *It depends on:* fever, urinalysis, blood pressure and lactate, stone size and kidney swelling on imaging, single kidney, immune status or pregnancy
 - *AI today:* Early research
 - *Guidance to check:* AUA: Surgical management of stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026)
 - <sub>`emerge-009`, reviewed by an AI specialist</sub>
 
 </details>
@@ -957,7 +2510,8 @@
 - *It depends on:* baby or adult tooth, time out of mouth, storage liquid, root damage, socket fracture, inhalation risk
 - *AI today:* Early research
 - *Guidance to check:* AAPD: Acute dental trauma; AAE: Traumatic dental injuries
-- <sub>`emerge-073`, challenged by a second AI</sub>
+- *Documents:* [Recommended Guidelines of the American Association of Endodontists for the Treatment of…](https://doi.org/10.1016/j.joen.2026.04.002) (2026); [International Association of Dental Traumatology guidelines for the management of traumatic…](https://doi.org/10.1111/edt.12573) (2020)
+- <sub>`emerge-073`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -971,7 +2525,7 @@
 - *It depends on:* placenta location on prior scan, blood loss, pain and uterine firmness, blood pressure, fetal heart rate, weeks pregnant
 - *AI today:* Early research
 - *Guidance to check:* SOGC: Placenta previa; ACR: Second and third trimester vaginal bleeding
-- <sub>`emerge-074`, challenged by a second AI</sub>
+- <sub>`emerge-074`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -985,21 +2539,51 @@
 - *It depends on:* understanding, reasoning, intoxication, cognitive impairment, suicide risk, language barrier
 - *AI today:* Human judgment
 - *Guidance to check:* ACEP: Informed refusal; CMS: EMTALA
-- <sub>`emerge-075`, challenged by a second AI</sub>
+- <sub>`emerge-075`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Limb fracture</b> (1)</summary>
+<summary><b>Limb fracture</b> (4)</summary>
 
 **🟡 Treat as fractured when the X-ray looks normal but the bone is tender?**
 
 - *When:* Diagnose
 - *Options:* Splint and repeat imaging / CT or MRI now / Treat as sprain
 - *It depends on:* tenderness site, mechanism, growth plate age, X-ray views, function, osteoporosis
-- *AI today:* Authorized product, such as Gleamer BoneView
-- *Guidance to check:* ACR: Acute hand and wrist trauma; AAOS: Distal radius fractures
-- <sub>`emerge-076`, challenged by a second AI</sub>
+- *AI today:* Early research
+- *Guidance to check:* ACR: Acute hand and wrist trauma; ACR: Acute hip pain
+- *Documents:* [ACR Appropriateness Criteria® Acute Hip Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.039) (2025); [ACR Appropriateness Criteria® Acute Hand and Wrist Trauma](https://doi.org/10.1016/j.jacr.2019.02.029) (2019)
+- <sub>`emerge-076`, reviewed by an AI specialist</sub>
+
+**🟡 Reduce a displaced wrist fracture in a frail older adult, or splint it as it lies?**
+
+- *When:* Choose treatment
+- *Options:* Reduce under local block and splint / Splint without reduction / Same-day orthopedic review
+- *It depends on:* function before injury, numb thumb or fingers, tight skin, degree of displacement, bleeding and sedation risk, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAOS: Distal radius fractures; ASSH: Distal radius fractures
+- *Documents:* [American Academy of Orthopaedic Surgeons/American Society for Surgery of the Hand Clinical…](https://doi.org/10.5435/jaaos-d-21-00719) (2022)
+- <sub>`emerge-283`, reviewed by an AI specialist</sub>
+
+**🟡 Set a child's bent forearm or wrist fracture tonight, or splint it and let it remodel?**
+
+- *When:* Choose treatment
+- *Options:* Reduce under sedation or block / Splint and orthopedic clinic within days / Operating room
+- *It depends on:* age, degree of bend, distance from growth plate, nerve or pulse deficit, open skin, sedation risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-284`, reviewed by an AI specialist</sub>
+
+**🟡 Send a child with a buckle fracture of the wrist home in a removable splint without clinic visits?**
+
+- *When:* Hand over and follow up
+- *Options:* Removable splint or bandage and advice / Cast and clinic / Orthopedic review for a full break
+- *It depends on:* both bone edges intact, age, tenderness site, pain, abuse concern, parent confidence
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
+- <sub>`emerge-285`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1013,6 +2597,7 @@
 - *It depends on:* fever, weight bearing, inflammatory markers and white cell count, hip ultrasound fluid, age, Lyme disease exposure
 - *AI today:* Validated tools
 - *Guidance to check:* PIDS/IDSA: Acute bacterial arthritis in children; ACR: Acutely limping child
+- *Documents:* [Clinical Practice Guideline by the Pediatric Infectious Diseases Society (PIDS) and the…](https://doi.org/10.1093/jpids/piad089) (2024)
 - <sub>`emerge-011`, reviewed by an AI specialist</sub>
 
 </details>
@@ -1027,7 +2612,39 @@
 - *It depends on:* sulfonylurea or long-acting insulin use, kidney function, age, food intake, cause found, home supervision
 - *AI today:* Early research
 - *Guidance to check:* ADA: Standards of care, hypoglycemia; Endocrine Society: Management of hypoglycemia in diabetes
-- <sub>`emerge-077`, challenged by a second AI</sub>
+- <sub>`emerge-077`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Low potassium or magnesium</b> (3)</summary>
+
+**🟡 Which tests for repeated low potassium with no clear cause?**
+
+- *When:* Choose tests
+- *Options:* Urine potassium and acid-base tests / Aldosterone and renin tests / Thyroid tests / Stop the likely drug and retest
+- *It depends on:* blood pressure, acid-base result, diuretic or laxative use, vomiting or diarrhea, family history, weakness attacks
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: Primary aldosteronism
+- <sub>`emerge-286`, reviewed by an AI specialist</sub>
+
+**🟡 Give magnesium alongside potassium before the magnesium result is back?**
+
+- *When:* Choose treatment
+- *Options:* Give both now / Potassium now, magnesium when the result is back / Potassium by mouth only when mild
+- *It depends on:* potassium level, QT interval or rhythm change, alcohol or diuretic use, diarrhea, kidney function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-287`, reviewed by an AI specialist</sub>
+
+**🔺 Replace low potassium by mouth, by arm vein or through a central line?**
+
+- *When:* Dose and deliver
+- *Options:* By mouth / Arm vein on a monitor / By mouth and vein together / Central line in a high-care area
+- *It depends on:* potassium level, ECG change or weakness, vomiting, kidney function, digoxin use, bed with a monitor
+- *AI today:* Early research
+- *Guidance to check:* FDA: potassium chloride injection label
+- <sub>`emerge-288`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1041,46 +2658,133 @@
 - *It depends on:* symptom severity, sodium level, speed of onset, fluid status, liver disease or alcohol use, other causes of confusion
 - *AI today:* Early research
 - *Guidance to check:* US expert panel: Hyponatremia evaluation and treatment
+- *Documents:* [Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations](https://doi.org/10.1016/j.amjmed.2013.07.006) (2013)
 - *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md), [Nephrology](nephrology.md)
-- <sub>`emerge-078`, challenged by a second AI</sub>
+- <sub>`emerge-078`, reviewed by an AI specialist</sub>
 
 **🔺 Actively re-lower sodium when it has risen faster than planned in the emergency department?**
 
 - *When:* Monitor
 - *Options:* Stop sodium and recheck / Give free water with or without desmopressin / Continue current plan
 - *It depends on:* size and speed of rise, starting sodium, alcohol use, malnutrition, low potassium, urine output
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* US expert panel: Hyponatremia evaluation and treatment
-- <sub>`emerge-079`, challenged by a second AI</sub>
+- *Documents:* [Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations](https://doi.org/10.1016/j.amjmed.2013.07.006) (2013)
+- <sub>`emerge-079`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Lower GI bleeding</b> (1)</summary>
 
-**🟡 Order CT angiography or plan colonoscopy for heavy rectal bleeding?**
+**🔺 Order CT angiography or plan colonoscopy for heavy rectal bleeding?**
 
 - *When:* Choose tests
 - *Options:* CT angiography now / Upper endoscopy first / Inpatient colonoscopy / Outpatient follow-up
 - *It depends on:* blood pressure, ongoing bleeding, kidney function, anticoagulant use, possible upper source, recent polyp removal
 - *AI today:* Validated tools
 - *Guidance to check:* ACG: Lower gastrointestinal bleeding; ACR: Lower gastrointestinal tract bleeding
+- *Documents:* [Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline](https://doi.org/10.14309/ajg.0000000000002130) (2023)
 - *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md), [Radiology](radiology.md)
-- <sub>`emerge-080`, challenged by a second AI</sub>
+- <sub>`emerge-080`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Major trauma</b> (1)</summary>
+<summary><b>Major trauma</b> (6)</summary>
+
+**🔺 Call the full trauma team for an older adult after a low fall with near-normal vital signs?**
+
+- *When:* Triage
+- *Options:* Full trauma team / Limited team with early senior review / Emergency physician review with early CT
+- *It depends on:* usual and current blood pressure, pulse, blood thinner, alertness, suspected injuries, frailty
+- *AI today:* Validated tools
+- *Guidance to check:* ACS: Geriatric trauma management; ACS: Field triage of injured patients
+- *Documents:* [Best Practices Guidelines: Geriatric Trauma Management](https://ww2.facs.org/media/ubyj2ubl/best-practices-guidelines-geriatric-trauma.pdf) (2023); [Geriatric trauma triage: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000005181) (2026)
+- *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
+- <sub>`emerge-289`, reviewed by an AI specialist</sub>
+
+**🔺 Put a neck collar on this injured person before transport?**
+
+- *When:* Triage
+- *Options:* Collar with limited movement / Stretcher and self-protection without a collar / Support in the position found
+- *It depends on:* neurologic signs, neck pain, alertness, penetrating wound, agitation or airway trouble, stiff fused spine
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Spinal cord injury care; ACS: Spinal motion restriction
+- *Documents:* [Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries - A NAEMSP…](https://doi.org/10.1080/10903127.2025.2541258) (2025)
+- <sub>`emerge-290`, reviewed by an AI specialist</sub>
 
 **🔺 Order whole-body CT or targeted imaging after blunt trauma?**
 
 - *When:* Choose tests
 - *Options:* Whole-body CT / Targeted CT / X-ray and observation / Operating room without CT
 - *It depends on:* mechanism, blood pressure, exam reliability, age, pregnancy, bedside ultrasound
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACR: Major blunt trauma; ACS: Imaging in trauma
-- <sub>`emerge-129`, draft</sub>
+- *Documents:* [ACR Appropriateness Criteria® Major Blunt Trauma: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.030) (2026)
+- <sub>`emerge-129`, reviewed by an AI specialist</sub>
+
+**🔺 Apply a pelvic binder before imaging after a high-energy crash with low blood pressure?**
+
+- *When:* Choose treatment
+- *Options:* Binder now before any imaging / Pelvis X-ray first when pressure is stable / No binder when the pattern suggests an isolated hip fracture
+- *It depends on:* blood pressure, pelvic pain or instability, mechanism, leg length or rotation, bedside ultrasound, age
+- *AI today:* Early research
+- *Guidance to check:* ACS: Trauma initial assessment; WTA: Pelvic fracture
+- <sub>`emerge-291`, reviewed by an AI specialist</sub>
+
+**🔺 Give tranexamic acid to a bleeding trauma patient before hospital or on arrival?**
+
+- *When:* Choose treatment
+- *Options:* Give now after lifesaving steps / Give on arrival if still bleeding / Withhold when more than three hours have passed
+- *It depends on:* hours since injury, blood pressure and pulse, suspected bleeding site, head injury, clot history, transport time
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP/ACEP/ACS: Tranexamic acid in trauma; AAST/ACS: Damage-control resuscitation
+- *Documents:* [American Association for the Surgery of Trauma/American College of Surgeons Committee on…](https://doi.org/10.1097/ta.0000000000004088) (2024)
+- <sub>`emerge-292`, reviewed by an AI specialist</sub>
+
+**🟡 Send home after a high-energy crash when all scans are clean?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after repeat exam / Observe several hours / Admit
+- *It depends on:* repeat head-to-toe exam, belly wall bruising, alcohol or drugs, pain control, walking, age and support
+- *AI today:* Early research
+- *Guidance to check:* ACS: Trauma initial assessment; EAST: Blunt abdominal trauma evaluation
+- <sub>`emerge-293`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Medical clearance before psychiatric care</b> (3)</summary>
+
+**🔺 Accept new psychosis in an older adult as psychiatric, or search for a medical cause first?**
+
+- *When:* Diagnose
+- *Options:* Delirium workup with drug review, blood tests and head imaging / Add EEG or lumbar puncture / Psychiatric referral after focused exam
+- *It depends on:* speed of onset, attention and alertness, drug changes, fever, focal signs, seeing things rather than hearing voices
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Adult psychiatric patient; ACEP: Geriatric emergency department care
+- *Documents:* [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric…](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017)
+- <sub>`emerge-294`, reviewed by an AI specialist</sub>
+
+**🟡 Order more tests because the psychiatric hospital asks for them before accepting?**
+
+- *When:* Hand over and follow up
+- *Options:* Doctor-to-doctor call before testing / Order tests only if they change care / Do tests while transfer goes ahead
+- *It depends on:* history and exam findings, first or known illness, medical care at receiving unit, drug levels needed, delay caused
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Adult psychiatric patient
+- *Documents:* ['Medical Clearance' of Patients With Acute Mental Health Needs in the Emergency Department: A…](https://pubmed.ncbi.nlm.nih.gov/31978283/) (2019); [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric…](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017)
+- <sub>`emerge-295`, reviewed by an AI specialist</sub>
+
+**🔺 Stop a psychiatric transfer for a fast pulse, fever or high blood pressure that persists?**
+
+- *When:* Hand over and follow up
+- *Options:* Hold and investigate / Treat withdrawal or pain, then recheck / Transfer with a monitoring plan
+- *It depends on:* temperature, alcohol or drug withdrawal, antipsychotic with stiffness, overdose, pain or fear, usual blood pressure
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Adult psychiatric patient
+- <sub>`emerge-296`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1092,23 +2796,45 @@
 - *When:* Choose treatment
 - *Options:* Antibiotics now / Delayed prescription / Observe with pain relief
 - *It depends on:* age, one or both ears, ear drainage, fever, pain severity, follow-up access
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AAP: Acute otitis media; CDC: Outpatient antibiotic stewardship
-- <sub>`emerge-081`, challenged by a second AI</sub>
+- *Documents:* [The diagnosis and management of acute otitis media](https://doi.org/10.1542/peds.2012-3488) (2013)
+- <sub>`emerge-081`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Minor head injury</b> (3)</summary>
+<summary><b>Minor head injury</b> (6)</summary>
 
 **🟡 Does this adult with a minor head injury need a CT?**
 
 - *When:* Choose tests
 - *Options:* Head CT / Observe / Discharge with advice
-- *It depends on:* age, coma score, vomiting, memory loss, signs of skull fracture, blood thinners, intoxication or seizure
+- *It depends on:* age, coma score, vomiting or seizure, memory loss, signs of skull fracture, blood thinners
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Mild traumatic brain injury
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the…](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023)
 - <sub>`emerge-012`, reviewed by an AI specialist</sub>
+
+**🔺 Scan again when headache or confusion worsens days after a normal head CT?**
+
+- *When:* Choose tests
+- *Options:* Repeat head CT / MRI or neck vessel imaging / Concussion care without imaging
+- *It depends on:* days since injury, blood thinner, vomiting, neurologic change, age, neck pain
+- *AI today:* Early research
+- *Guidance to check:* ACR: Head trauma; ACEP: Mild traumatic brain injury
+- *Documents:* [ACR Appropriateness Criteria® Head Trauma: 2021 Update](https://doi.org/10.1016/j.jacr.2021.01.006) (2021)
+- <sub>`emerge-297`, reviewed by an AI specialist</sub>
+
+**🔺 Scan an intoxicated person with a head injury now, or watch until sober?**
+
+- *When:* Choose tests
+- *Options:* Head CT now / Hourly checks, then decide when sober / Head and neck CT together
+- *It depends on:* coma score trend, signs of skull fracture, vomiting, blood thinner or liver disease, age, time since last drink
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Mild traumatic brain injury
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the…](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023)
+- <sub>`emerge-298`, reviewed by an AI specialist</sub>
 
 **🟡 Scan or observe a young child after a fall with a normal exam?**
 
@@ -1117,16 +2843,74 @@
 - *It depends on:* age, fall height, loss of consciousness, vomiting, scalp swelling, parent report of behavior
 - *AI today:* Validated tools
 - *Guidance to check:* CDC: Pediatric mild traumatic brain injury; PECARN: Pediatric head injury rule
-- <sub>`emerge-082`, challenged by a second AI</sub>
+- *Documents:* [Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild…](https://doi.org/10.1001/jamapediatrics.2018.2853) (2018)
+- <sub>`emerge-082`, reviewed by an AI specialist</sub>
+
+**🟡 Use a blood test for brain proteins to decide on head CT in an adult with a mild injury?**
+
+- *When:* Choose tests
+- *Options:* Blood test, then CT if raised / CT directly / Clinical rule without the blood test
+- *It depends on:* hours since injury, coma score, age, clinical rule result, blood thinner, neurologic signs
+- *AI today:* Validated tools
+- *Guidance to check:* DoD: Brain injury blood test; ACEP: Mild traumatic brain injury
+- *Documents:* [Analyzer TBI Test Information Sheet](https://health.mil/Reference-Center/Technical-Documents/2025/07/24/Analyzer-TBI-Test-Information-Sheet) (2025)
+- <sub>`emerge-299`, reviewed by an AI specialist</sub>
 
 **🟡 Observe or repeat CT after a normal first scan in a patient on an anticoagulant?**
 
-- *When:* Hand over and follow up
+- *When:* Monitor
 - *Options:* Discharge with return advice / Observe / Repeat head CT
-- *It depends on:* drug type, age, injury mechanism, symptoms, INR, home supervision
-- *AI today:* Validated tools
+- *It depends on:* drug type, antiplatelet use, age, injury mechanism, symptoms, neurological exam, INR, home supervision
+- *AI today:* Early research
 - *Guidance to check:* ACEP: Mild traumatic brain injury
-- <sub>`emerge-083`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the…](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023)
+- <sub>`emerge-083`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Narrow complex tachycardia</b> (4)</summary>
+
+**🔺 Is a fixed regular rate near 150 in a sick adult sinus rhythm, flutter or another arrhythmia?**
+
+- *When:* Diagnose
+- *Options:* Treat fever, bleeding, pain or sepsis / Vagal maneuver or adenosine to unmask flutter / Synchronized cardioversion if the rhythm is causing shock
+- *It depends on:* rate variation over time, P or flutter waves, fever or bleeding, oxygen level, blood pressure, old ECG
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Supraventricular tachycardia
+- *Documents:* [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1161/cir.0000000000000311) (2016)
+- <sub>`emerge-300`, reviewed by an AI specialist</sub>
+
+**🔺 Is a very fast heart rate in an infant sinus rhythm or supraventricular tachycardia?**
+
+- *When:* Diagnose
+- *Options:* Treat fever, fluid loss or pain / Ice to the face / Adenosine / Synchronized cardioversion
+- *It depends on:* rate for age, beat-to-beat variation, visible P waves, sudden or gradual onset, fever or fluid loss, perfusion
+- *AI today:* Early research
+- *Guidance to check:* AHA/AAP: Pediatric advanced life support
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- *Also faced in:* [Pediatrics and newborn care](pediatrics-and-newborn-care.md)
+- <sub>`emerge-301`, reviewed by an AI specialist</sub>
+
+**🔺 Try a modified Valsalva, adenosine or an electric shock first for a narrow fast regular rhythm?**
+
+- *When:* Choose treatment
+- *Options:* Modified Valsalva first / Adenosine / Synchronized cardioversion
+- *It depends on:* blood pressure and mental state, chest pain or lung edema, rhythm regularity, earlier response to adenosine, severe wheeze, vein access
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Supraventricular tachycardia; AHA: Adult advanced life support
+- *Documents:* [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1161/cir.0000000000000311) (2016)
+- <sub>`emerge-302`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug next when a narrow fast regular rhythm returns or persists after adenosine?**
+
+- *When:* Choose treatment
+- *Options:* Repeat adenosine through a better vein / Calcium channel blocker / Beta-blocker / Synchronized cardioversion
+- *It depends on:* blood pressure, heart function, rhythm seen during adenosine, injection site and speed, beta-blocker or calcium channel blocker taken today, earlier ECG
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Supraventricular tachycardia
+- *Documents:* [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1161/cir.0000000000000311) (2016)
+- <sub>`emerge-303`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1136,11 +2920,12 @@
 **🟡 Clear the neck on examination alone or order CT in an older adult after a low fall?**
 
 - *When:* Choose tests
-- *Options:* Clear clinically / Neck CT / Collar and MRI
-- *It depends on:* age, midline tenderness, neurologic signs, alertness, distracting injury, neck movement
+- *Options:* Clear clinically / Neck CT / Neck CT then MRI for neurologic signs
+- *It depends on:* age, midline tenderness, neurologic signs, alertness, distracting injury, stiff or fused spine
 - *AI today:* Validated tools
-- *Guidance to check:* ACR: Suspected spine trauma; Ottawa Hospital Research Institute: Canadian C-spine rule
-- <sub>`emerge-084`, challenged by a second AI</sub>
+- *Guidance to check:* ACR: Acute spinal trauma; Ottawa Hospital Research Institute: Canadian C-spine rule
+- *Documents:* [ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.013) (2025)
+- <sub>`emerge-084`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1154,7 +2939,8 @@
 - *It depends on:* pain out of proportion, spread rate, shock, lactate and sodium, gas on imaging, diabetes
 - *AI today:* Validated tools
 - *Guidance to check:* IDSA: Skin and soft tissue infections; ACR: Soft tissue infection imaging
-- <sub>`emerge-085`, challenged by a second AI</sub>
+- *Documents:* [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014)
+- <sub>`emerge-085`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1168,22 +2954,69 @@
 - *It depends on:* visible bleeding site, bleeding duration, anticoagulant use, blood pressure, bleeding disorder, prior packing
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: Nosebleed
-- <sub>`emerge-086`, challenged by a second AI</sub>
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`emerge-086`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Object in nose or ear</b> (2)</summary>
+
+**🔺 Try to remove a button battery from a child's nose or ear here, or send to a specialist now?**
+
+- *When:* Choose treatment
+- *Options:* One attempt here at once under direct view / Sedate and remove here / Immediate specialist transfer
+- *It depends on:* battery visible, time in place, discharge or bleeding, swelling, cooperation, distance to specialist
+- *AI today:* Early research
+- *Guidance to check:* National Capital Poison Center: Button battery ingestion
+- <sub>`emerge-304`, reviewed by an AI specialist</sub>
+
+**🟡 Which removal method first for an object in a young child's nose or ear?**
+
+- *When:* Dose and deliver
+- *Options:* Parent's blown breath or suction / Hook, forceps or balloon catheter / Water rinse of the ear / Sedated removal or specialist clinic
+- *It depends on:* object shape and material, how deep, eardrum intact, bleeding or swelling, earlier attempts, cooperation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-305`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Observation unit</b> (2)</summary>
+
+**🟡 Use observation or full admission for a patient who needs more hours of care?**
+
+- *When:* Judge risk and stage
+- *Options:* Observation unit / Inpatient admission / Home with next-day visit
+- *It depends on:* single clear question to answer, expected hours, vital sign stability, nursing needs, age and walking, other active illnesses
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Observation medicine; CMS: Two-midnight rule
+- <sub>`emerge-306`, reviewed by an AI specialist</sub>
+
+**🟡 Convert to admission when an observation patient has not met the goal by the time limit?**
+
+- *When:* Monitor
+- *Options:* Admit / Extend a few hours with a set endpoint / Discharge with next-day follow-up
+- *It depends on:* goal set at entry, symptom trend, test still pending, new problem, oxygen or drip need, home support
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Observation medicine; CMS: Two-midnight rule
+- <sub>`emerge-307`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Opioid overdose</b> (1)</summary>
 
-**🟡 Discharge, keep observing or start an infusion after a person wakes with naloxone?**
+**🔺 Discharge, keep observing or start an infusion after a person wakes with naloxone?**
 
 - *When:* Monitor
 - *Options:* Discharge with take-home naloxone / Observe longer / Naloxone infusion and admission
-- *It depends on:* opioid type and duration, repeat sedation, oxygen level, breathing rate, other sedatives taken, safe company at home
+- *It depends on:* opioid type and duration, repeat sedation, oxygen level, breathing rate, alcohol or sedatives such as medetomidine, safe company at home
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Opioids; ACMT: Naloxone and opioid toxicity
 - *Also faced in:* [Toxicology and poisoning](toxicology-and-poisoning.md)
-- <sub>`emerge-130`, draft</sub>
+- <sub>`emerge-130`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1193,11 +3026,12 @@
 **🟡 Start buprenorphine in the emergency department?**
 
 - *When:* Choose treatment
-- *Options:* Start in department / Prescribe home start / Refer without starting
+- *Options:* Start in department / Prescribe home start / Give long-acting injection / Refer without starting
 - *It depends on:* withdrawal severity, last opioid and type, methadone use, pregnancy, patient readiness, follow-up access
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Opioids; ASAM: Opioid use disorder treatment
-- <sub>`emerge-131`, draft</sub>
+- *Documents:* [Clinical Policy: Critical Issues Related to Opioids in Adult Patients Presenting to the…](https://doi.org/10.1016/j.annemergmed.2020.06.049) (2020)
+- <sub>`emerge-131`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1211,7 +3045,8 @@
 - *It depends on:* symptoms, lung ultrasound, skin fold pattern, ventilation status, recent procedure
 - *AI today:* Authorized product, such as GE HealthCare Critical Care Suite
 - *Guidance to check:* ACR: Acute respiratory illness imaging
-- <sub>`emerge-087`, challenged by a second AI</sub>
+- *Documents:* [K223491 Critical Care Suite with Pneumothorax Detection AI Algorithm, Critical Care Suite 2.1](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223491) (2023)
+- <sub>`emerge-087`, reviewed by an AI specialist</sub>
 
 **🟡 Observe, aspirate or drain a first spontaneous pneumothorax in a stable patient?**
 
@@ -1226,20 +3061,6 @@
 </details>
 
 <details>
-<summary><b>Poisoning</b> (1)</summary>
-
-**🔺 Which tests, decontamination and observation time for an overdose of an unknown substance?**
-
-- *When:* Choose tests
-- *Options:* Supportive care and timed observation / Activated charcoal / Antidote and ICU / Poison center advice first
-- *It depends on:* mental state, vital signs and pupils, ECG intervals, time since ingestion, medicines in the home, acetaminophen and salicylate levels
-- *AI today:* Early research
-- *Guidance to check:* America's Poison Centers: Poison center consultation; ACEP: Acute toxic ingestion
-- <sub>`emerge-132`, draft</sub>
-
-</details>
-
-<details>
 <summary><b>Possible abuse</b> (1)</summary>
 
 **🔺 Does this injury in a child or dependent older adult warrant a protective services report?**
@@ -1249,21 +3070,23 @@
 - *It depends on:* injury pattern, developmental or functional ability, story consistency, delay in care, past visits, home safety
 - *AI today:* Early research
 - *Guidance to check:* AAP: Suspected child physical abuse; ACEP: Geriatric emergency department care
-- <sub>`emerge-088`, challenged by a second AI</sub>
+- *Documents:* [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015)
+- <sub>`emerge-088`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Postpartum hemorrhage</b> (1)</summary>
 
-**🔺 What next when bleeding continues after the first uterus-contracting drug in an emergency birth?**
+**🔺 Which step next when bleeding continues after the first uterus-contracting drug in an emergency birth?**
 
 - *When:* Choose treatment
 - *Options:* Second uterotonic and tranexamic acid / Uterine balloon or vacuum device / Massive transfusion and operating room
 - *It depends on:* measured blood loss, uterine tone, retained placenta, vaginal tears, blood pressure, clotting tests
 - *AI today:* Early research
 - *Guidance to check:* ACOG: Postpartum hemorrhage; SOGC: Postpartum hemorrhage
-- <sub>`emerge-089`, challenged by a second AI</sub>
+- *Documents:* [ACOG Clinical Practice Update: Use of Nonsurgical Hemorrhage-Control Devices for Postpartum…](https://doi.org/10.1097/aog.0000000000006024) (2025); [Guideline No. 431: Postpartum Hemorrhage and Hemorrhagic Shock](https://doi.org/10.1016/j.jogc.2022.10.002) (2022)
+- <sub>`emerge-089`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1275,28 +3098,80 @@
 - *When:* Choose treatment
 - *Options:* Magnesium and blood pressure treatment now / Blood pressure treatment and obstetric review / Seek another cause
 - *It depends on:* blood pressure, headache or visual symptoms, weeks pregnant or days since birth, platelets and liver tests, kidney function, reflexes
-- *AI today:* Validated tools
-- *Guidance to check:* ACOG: Gestational hypertension and preeclampsia; ACEP: Late pregnancy and postpartum emergencies
-- <sub>`emerge-090`, challenged by a second AI</sub>
+- *AI today:* Early research
+- *Guidance to check:* ACOG: Gestational hypertension and preeclampsia; SOGC: Hypertensive disorders of pregnancy
+- *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
+- <sub>`emerge-090`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Procedural sedation</b> (1)</summary>
+<summary><b>Procedural sedation</b> (6)</summary>
+
+**🔺 Go ahead, wait or change the plan when an urgent sedation patient has just eaten?**
+
+- *When:* Choose treatment
+- *Options:* Sedate now / Nerve block or lighter sedation / Wait / Breathing tube in the operating room
+- *It depends on:* limb or life at risk, last meal, GLP-1 drug use, vomiting or bowel blockage, airway risk, depth of sedation needed
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Unscheduled procedural sedation
+- *Documents:* [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2:…](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026)
+- <sub>`emerge-308`, reviewed by an AI specialist</sub>
+
+**🟡 Which method for a frightened child who needs stitches or a bone set?**
+
+- *When:* Choose treatment
+- *Options:* Numbing gel with distraction / Nasal pain relief or sedative / Nitrous oxide / Ketamine
+- *It depends on:* age, pain and length of procedure, distress, sleep apnea or airway problem, vein access, parent wishes
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Unscheduled procedural sedation; AAP: Sedation of children for procedures
+- *Documents:* [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2:…](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026)
+- <sub>`emerge-309`, reviewed by an AI specialist</sub>
 
 **🔺 Proceed with sedation in the emergency department or move to the operating room?**
 
 - *When:* Dose and deliver
 - *Options:* Sedate here / Regional block instead / Operating room anesthesia
-- *It depends on:* airway anatomy, comorbidities, procedure urgency, last meal, age, staffing
+- *It depends on:* airway anatomy, other illnesses, urgency, sedation depth needed, age and frailty, trained staff
 - *AI today:* Early research
-- *Guidance to check:* ACEP: Procedural sedation and analgesia; ASA: Moderate procedural sedation
-- <sub>`emerge-091`, challenged by a second AI</sub>
+- *Guidance to check:* ACEP: Unscheduled procedural sedation; ASA: Moderate procedural sedation
+- *Documents:* [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2:…](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026)
+- <sub>`emerge-091`, reviewed by an AI specialist</sub>
+
+**🟡 Which sedative for an adult having a short painful procedure in the department?**
+
+- *When:* Dose and deliver
+- *Options:* Propofol with an opioid / Ketamine / Propofol with ketamine / Etomidate
+- *It depends on:* blood pressure, expected pain and length, muscle relaxation needed, heart and lung disease, age and frailty, psychosis
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Unscheduled procedural sedation
+- *Documents:* [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2:…](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026)
+- *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
+- <sub>`emerge-310`, reviewed by an AI specialist</sub>
+
+**🔺 Which step next when a sedated patient's chest moves but no air enters?**
+
+- *When:* Monitor
+- *Options:* Jaw thrust and suction / Oxygen by mask with steady pressure / Deepen with propofol / Paralyze and intubate
+- *It depends on:* carbon dioxide trace, noisy breathing, oxygen level trend, secretions, drug given, vein access
+- *AI today:* Early research
+- *Guidance to check:* ASA: Moderate procedural sedation
+- <sub>`emerge-311`, reviewed by an AI specialist</sub>
+
+**🟡 Discharge or keep watching when a sedated patient is still drowsy, vomiting or has no escort?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with responsible adult / Observe longer / Keep overnight
+- *It depends on:* alertness against usual, oxygen level without oxygen, repeated vomiting, responsible adult, time since last dose, reversal drug given
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Unscheduled procedural sedation
+- *Documents:* [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2:…](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026)
+- <sub>`emerge-312`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pulmonary embolism</b> (3)</summary>
+<summary><b>Pulmonary embolism</b> (6)</summary>
 
 **🟡 Use D-dimer, go straight to CT angiography, or do neither when a lung clot is possible?**
 
@@ -1304,27 +3179,59 @@
 - *Options:* No testing / D-dimer with adjusted threshold / CT angiography now
 - *It depends on:* pretest probability, clinical rule-out criteria, age, pregnancy, cancer, oxygen level
 - *AI today:* Validated tools
-- *Guidance to check:* ACEP: Acute venous thromboembolic disease; ASH: Venous thromboembolism diagnosis
-- <sub>`emerge-092`, challenged by a second AI</sub>
+- *Guidance to check:* AHA/ACC: Acute pulmonary embolism; ACEP: Acute venous thromboembolic disease
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026); [2026 guideline updates for acute pulmonary embolism](https://doi.org/10.1016/j.ajem.2026.11.033) (2026)
+- <sub>`emerge-092`, reviewed by an AI specialist</sub>
+
+**🔺 Which test for a possible lung clot when contrast allergy or kidney failure makes CT risky?**
+
+- *When:* Choose tests
+- *Options:* Lung ventilation-perfusion scan / Leg ultrasound first / CT angiography with precautions / Anticoagulate and image later
+- *It depends on:* type of earlier contrast reaction, eGFR and dialysis, chest X-ray, leg symptoms, blood pressure, clot likelihood
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: Acute pulmonary embolism; ACR: Suspected pulmonary embolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026)
+- <sub>`emerge-313`, reviewed by an AI specialist</sub>
 
 **🟡 Is this small or single branch filling defect on CT a real clot that needs treatment?**
 
 - *When:* Diagnose
 - *Options:* Treat as clot / Leg ultrasound and radiology re-read / Withhold anticoagulation with follow-up
 - *It depends on:* clot location, image quality, symptoms, leg ultrasound, cancer, bleeding risk
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* CHEST: Antithrombotic therapy for venous thromboembolism; ACR: Suspected pulmonary embolism
-- <sub>`emerge-093`, challenged by a second AI</sub>
+- <sub>`emerge-093`, reviewed by an AI specialist</sub>
 
 **🟡 Send home on an oral anticoagulant or admit?**
 
 - *When:* Judge risk and stage
 - *Options:* Discharge on oral anticoagulant / Observation stay / Admit monitored or ICU bed
-- *It depends on:* risk score, right heart strain, troponin, oxygen need, bleeding risk, home support
+- *It depends on:* clinical severity category, right heart strain, troponin and lactate, oxygen need, bleeding risk, home support
 - *AI today:* Validated tools
-- *Guidance to check:* ACEP: Acute venous thromboembolic disease; CHEST: Antithrombotic therapy for venous thromboembolism
+- *Guidance to check:* AHA/ACC: Acute pulmonary embolism; ACEP: Acute venous thromboembolic disease
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026); [2026 guideline updates for acute pulmonary embolism](https://doi.org/10.1016/j.ajem.2026.11.033) (2026)
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`emerge-094`, challenged by a second AI</sub>
+- <sub>`emerge-094`, reviewed by an AI specialist</sub>
+
+**🟡 Which first anticoagulant once a lung clot is confirmed in the emergency department?**
+
+- *When:* Choose treatment
+- *Options:* Oral anticoagulant alone / Low-molecular-weight heparin / Unfractionated heparin infusion
+- *It depends on:* blood pressure and right heart strain, planned clot procedure, kidney function, bleeding risk, pregnancy, body weight
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: Acute pulmonary embolism; CHEST: Antithrombotic therapy for venous thromboembolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026); [2026 guideline updates for acute pulmonary embolism](https://doi.org/10.1016/j.ajem.2026.11.033) (2026)
+- <sub>`emerge-314`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate or avoid it when a patient with a large lung clot is tiring and near collapse?**
+
+- *When:* Dose and deliver
+- *Options:* High-flow oxygen and vasopressor without a tube / Clot-dissolving drug first / Intubate with vasopressor running / Bypass support first
+- *It depends on:* blood pressure, right heart function, oxygen level, mental state, vasopressor running, clot team or bypass access
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: Acute pulmonary embolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026); [2026 guideline updates for acute pulmonary embolism](https://doi.org/10.1016/j.ajem.2026.11.033) (2026)
+- <sub>`emerge-315`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1338,7 +3245,143 @@
 - *It depends on:* blood pressure, pH, oxygen reserve, airway threat, right heart failure, predicted difficulty
 - *AI today:* Early research
 - *Guidance to check:* SCCM: Rapid sequence intubation in critically ill adults; ACEP: Emergency airway management
-- <sub>`emerge-095`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Requiring Endotracheal…](https://www.acep.org/patient-care/clinical-policies/endotracheal-intubation) (2025); [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation…](https://doi.org/10.1097/ccm.0000000000006000) (2023)
+- <sub>`emerge-095`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Resuscitating a sick child</b> (4)</summary>
+
+**🔺 Treat a child's fast pulse with normal blood pressure as early shock, or as fever and distress?**
+
+- *When:* Diagnose
+- *Options:* Start shock treatment / Treat fever and pain, then recheck within the hour / Get blood gas and lactate while watching closely
+- *It depends on:* skin refill time and temperature, alertness, pulse rate for age, urine output, lactate, change after fever falls
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: Pediatric advanced life support; AAP: Pediatric sepsis
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- <sub>`emerge-316`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate a child in shock now, or resuscitate first and keep the child breathing?**
+
+- *When:* Choose treatment
+- *Options:* Resuscitate with fluid and vasoactive drug, then intubate / High-flow or mask pressure support / Intubate now for airway or breathing failure
+- *It depends on:* blood pressure and pulses, alertness, exhaustion, oxygen level, heart muscle function, senior help available
+- *AI today:* Early research
+- *Guidance to check:* AHA: Pediatric advanced life support; SCCM: Surviving Sepsis Campaign children's guidelines
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- <sub>`emerge-317`, reviewed by an AI specialist</sub>
+
+**🔺 Give smaller fluid boluses to a shocked child with possible heart failure, ketoacidosis or malnutrition?**
+
+- *When:* Dose and deliver
+- *Options:* Standard boluses with recheck after each / Small slow boluses with recheck / Vasoactive drug with little fluid
+- *It depends on:* liver size and lung crackles, heart ultrasound, glucose and ketones, nutrition state, bleeding or stool loss, response to first bolus
+- *AI today:* Early research
+- *Guidance to check:* AHA: Pediatric advanced life support; SCCM: Surviving Sepsis Campaign children's guidelines
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025); [Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic…](https://doi.org/10.1097/pcc.0000000000003927) (2026)
+- <sub>`emerge-318`, reviewed by an AI specialist</sub>
+
+**🟡 Which weight to use for drug doses when a sick child can't be weighed?**
+
+- *When:* Dose and deliver
+- *Options:* Length-based tape adjusted for build / Parent's recent weight / Age-based formula / Bed scale as soon as possible
+- *It depends on:* age, body length, body build, parent's recent weight, drug type, time available
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: Pediatric advanced life support; AAP: Pediatric readiness in the emergency department
+- *Documents:* [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy…](https://doi.org/10.1161/cir.0000000000001368) (2025)
+- <sub>`emerge-319`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Rhabdomyolysis</b> (5)</summary>
+
+**🔺 Measure muscle compartment pressure in a drowsy patient found lying on a swollen limb?**
+
+- *When:* Choose tests
+- *Options:* Measure pressure now / Surgeon to bedside now without measuring / Hourly repeat exam
+- *It depends on:* limb firmness, time on the limb, pain on stretch, sensation, blood pressure, surgeon access
+- *AI today:* Early research
+- *Guidance to check:* AAOS: Acute compartment syndrome; AAST: Rhabdomyolysis
+- *Documents:* [(Interpretation of 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of Acute…](https://doi.org/10.7507/1002-1892.202603087) (2026)
+- <sub>`emerge-320`, reviewed by an AI specialist</sub>
+
+**🟡 Order a creatine kinase after a long time on the floor, a seizure or hard exercise?**
+
+- *When:* Choose tests
+- *Options:* Creatine kinase with kidney tests and ECG / Kidney tests and potassium first / No blood tests
+- *It depends on:* time on floor, muscle pain or swelling, dark urine, creatinine, potassium, stimulant or statin use
+- *AI today:* Early research
+- *Guidance to check:* AAST: Rhabdomyolysis
+- *Documents:* [Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee…](https://doi.org/10.1136/tsaco-2021-000836) (2022)
+- <sub>`emerge-321`, reviewed by an AI specialist</sub>
+
+**🟡 Send home a fit adult with muscle breakdown after exercise?**
+
+- *When:* Judge risk and stage
+- *Options:* Home with oral fluids and next-day blood test / Observe on intravenous fluid / Admit
+- *It depends on:* creatinine, creatine kinase level and trend, potassium and phosphate, dark urine, heat illness, sickle cell trait
+- *AI today:* Validated tools
+- *Guidance to check:* AAST: Rhabdomyolysis
+- *Documents:* [Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee…](https://doi.org/10.1136/tsaco-2021-000836) (2022)
+- <sub>`emerge-322`, reviewed by an AI specialist</sub>
+
+**🟡 Add bicarbonate to the fluids for muscle breakdown?**
+
+- *When:* Choose treatment
+- *Options:* Saline or balanced fluid alone / Bicarbonate for severe acidosis or dangerous potassium only / Dialysis instead
+- *It depends on:* blood pH, potassium and ECG, calcium level, urine output, kidney function
+- *AI today:* Early research
+- *Guidance to check:* EAST: Rhabdomyolysis; AAST: Rhabdomyolysis
+- *Documents:* [Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee…](https://doi.org/10.1136/tsaco-2021-000836) (2022); [Management of rhabdomyolysis: A practice management guideline from the Eastern Association for…](https://doi.org/10.1016/j.amjsurg.2021.11.022) (2022)
+- <sub>`emerge-323`, reviewed by an AI specialist</sub>
+
+**🔺 Push fluid at full rate for muscle breakdown in a patient with heart or kidney failure?**
+
+- *When:* Dose and deliver
+- *Options:* Full rate guided by urine output / Slower rate with frequent checks / Stop fluid and call for dialysis when no urine comes
+- *It depends on:* urine output, creatinine and potassium trend, heart pumping strength, lung findings, creatine kinase trend, usual dialysis
+- *AI today:* Early research
+- *Guidance to check:* AAST: Rhabdomyolysis; EAST: Rhabdomyolysis
+- *Documents:* [Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee…](https://doi.org/10.1136/tsaco-2021-000836) (2022)
+- <sub>`emerge-324`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Rib and chest wall injury</b> (3)</summary>
+
+**🟡 Order chest CT in an older adult with rib pain after a fall when the X-ray looks normal?**
+
+- *When:* Choose tests
+- *Options:* Treat as rib fracture without CT / Chest CT / Bedside ultrasound
+- *It depends on:* frailty, number of tender ribs, oxygen level, injury energy, blood thinner use, breath and cough strength
+- *AI today:* Early research
+- *Guidance to check:* ACR: Rib fractures; ACS: Geriatric trauma management
+- *Documents:* [ACR Appropriateness Criteria® Rib Fractures](https://doi.org/10.1016/j.jacr.2019.02.019) (2019)
+- <sub>`emerge-325`, reviewed by an AI specialist</sub>
+
+**🔺 Cover an open chest wound with a vented seal, leave it unsealed, or place a chest tube now?**
+
+- *When:* Choose treatment
+- *Options:* Vented seal with close watching / Loose plain dressing / Chest tube through a separate cut and wound cover
+- *It depends on:* wound size, air moving through the wound, breathing effort, blood pressure, assisted ventilation, transport time
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Traumatic pneumothorax; ACS: Trauma initial assessment
+- *Documents:* [Prehospital Trauma Compendium: Traumatic Pneumothorax Care: Position Statement and Resource…](https://doi.org/10.1080/10903127.2024.2416978) (2024)
+- <sub>`emerge-326`, reviewed by an AI specialist</sub>
+
+**🔺 Try mask ventilation or intubate when an older adult with rib fractures starts to tire?**
+
+- *When:* Choose treatment
+- *Options:* High-flow oxygen with better pain relief / Mask ventilation / Intubate
+- *It depends on:* oxygen level, carbon dioxide level, alertness, air leak in the chest, pain control, treatment wishes
+- *AI today:* Early research
+- *Guidance to check:* EAST: Rib fractures in older adults
+- *Documents:* [Non-surgical management and analgesia strategies for older adults with multiple rib fractures:…](https://doi.org/10.1097/ta.0000000000003830) (2023)
+- <sub>`emerge-327`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1352,39 +3395,44 @@
 - *It depends on:* weeks of pregnancy or days since birth, blood pressure, epilepsy history, headache, focal signs, platelets
 - *AI today:* Early research
 - *Guidance to check:* ACOG: Gestational hypertension and preeclampsia
-- <sub>`emerge-096`, challenged by a second AI</sub>
+- *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
+- <sub>`emerge-096`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Sepsis</b> (4)</summary>
 
-**🟡 Treat this fever with a fast heart rate as sepsis or as a simple infection?**
+**🔺 Treat this fever with a fast heart rate as sepsis or as a simple infection?**
 
 - *When:* Diagnose
 - *Options:* Start sepsis bundle / Targeted tests and early recheck / Treat simple infection
 - *It depends on:* lactate, organ dysfunction, mental state, immune status, suspected source, blood pressure
 - *AI today:* Authorized product, such as Prenosis Sepsis ImmunoScore
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines; CDC: Hospital Sepsis Program Core Elements
-- <sub>`emerge-097`, challenged by a second AI</sub>
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026); [DEN230036 Sepsis ImmunoScore](https://www.accessdata.fda.gov/cdrh_docs/pdf23/DEN230036.pdf) (2024)
+- <sub>`emerge-097`, reviewed by an AI specialist</sub>
 
-**🟡 Give broad antibiotics immediately or finish a rapid workup first when shock is absent?**
+**🔺 Give broad antibiotics immediately or finish a rapid workup first when shock is absent?**
 
 - *When:* Choose treatment
 - *Options:* Antibiotics now / Rapid workup then decide / Withhold and monitor
 - *It depends on:* likelihood of infection, blood pressure, lactate, time since arrival, alternative diagnosis
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines; CMS: SEP-1 sepsis measure
-- <sub>`emerge-098`, challenged by a second AI</sub>
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- <sub>`emerge-098`, reviewed by an AI specialist</sub>
 
 **🔺 Give the full initial fluid volume in septic shock with heart failure or dialysis?**
 
 - *When:* Dose and deliver
 - *Options:* Full volume / Small boluses with reassessment / Early vasopressor with less fluid
 - *It depends on:* heart function, lung congestion on ultrasound, blood pressure, lactate, dialysis status, oxygen need
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines; CMS: SEP-1 sepsis measure
-- <sub>`emerge-099`, challenged by a second AI</sub>
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- *Also faced in:* [Critical care](critical-care.md)
+- <sub>`emerge-099`, reviewed by an AI specialist</sub>
 
 **🔺 Is this patient responding to initial treatment, or is ICU care needed despite improved blood pressure?**
 
@@ -1393,7 +3441,8 @@
 - *It depends on:* repeat lactate, urine output, mental state, breathing rate, vasopressor need, source control
 - *AI today:* Validated tools
 - *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
-- <sub>`emerge-100`, challenged by a second AI</sub>
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- <sub>`emerge-100`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1407,12 +3456,12 @@
 - *It depends on:* advance directive or portable medical order, surrogate availability, usual function, reversibility, prognosis, stated values
 - *AI today:* Human judgment
 - *Guidance to check:* ACEP: Ethical issues at the end of life; National POLST: Portable medical orders
-- <sub>`emerge-133`, draft</sub>
+- <sub>`emerge-133`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe agitation</b> (1)</summary>
+<summary><b>Severe agitation</b> (5)</summary>
 
 **🔺 Use medication or restraint when an agitated patient does not calm with talking?**
 
@@ -1421,7 +3470,45 @@
 - *It depends on:* immediate danger, likely cause, age, oxygen level, QT interval, pregnancy
 - *AI today:* Human judgment
 - *Guidance to check:* ACEP: Severe agitation; CMS: Restraint and seclusion rules
-- <sub>`emerge-101`, challenged by a second AI</sub>
+- *Documents:* [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Out-of-Hospital or…](https://doi.org/10.1016/j.annemergmed.2023.09.010) (2024)
+- <sub>`emerge-101`, reviewed by an AI specialist</sub>
+
+**🔺 Which calming medicine for a severely agitated child or teenager?**
+
+- *When:* Choose treatment
+- *Options:* Calm room and sensory help without drugs / Extra dose of usual medicine / New tablet or liquid sedative / Injection
+- *It depends on:* likely cause, autism or developmental delay, home medicines, earlier bad reaction, weight, will take tablets
+- *AI today:* Early research
+- *Guidance to check:* AAP: Child and adolescent mental health emergencies
+- *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
+- <sub>`emerge-328`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient sedated by injection for agitation to close airway monitoring?**
+
+- *When:* Monitor
+- *Options:* Regular nurse checks in current bed / Continuous oxygen and carbon dioxide monitoring / Resuscitation room for airway support
+- *It depends on:* drugs and number of doses, alcohol or opioids taken, alertness score, oxygen and exhaled carbon dioxide, body size, face-down restraint
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Severe agitation
+- <sub>`emerge-329`, reviewed by an AI specialist</sub>
+
+**🔺 Remove restraints now, or keep them on after sedation starts to work?**
+
+- *When:* Monitor
+- *Options:* Remove all now / Step down to fewer restraints with an observer / Continue with timed reassessment
+- *It depends on:* calm and follows requests, recent violence, sedation depth, limb circulation, time in restraint, staff present
+- *AI today:* Human judgment
+- *Guidance to check:* CMS: Restraint and seclusion rules
+- <sub>`emerge-330`, reviewed by an AI specialist</sub>
+
+**🔺 Release a patient in police custody to jail, or keep for medical care?**
+
+- *When:* Hand over and follow up
+- *Options:* Release with written care plan / Observe before release / Admit under guard
+- *It depends on:* possible swallowed drugs, withdrawal risk, injury or stun gun use, suicide risk, abnormal vital signs, care available in jail
+- *AI today:* Early research
+- *Guidance to check:* NCCHC: Health services in jails
+- <sub>`emerge-331`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1432,15 +3519,92 @@
 
 - *When:* Choose treatment
 - *Options:* Transfuse now / Intravenous iron and clinic follow-up / Admit for workup without transfusion
-- *It depends on:* hemoglobin, symptoms, heart disease, active bleeding, iron deficiency, transfusion wishes
-- *AI today:* Validated tools
+- *It depends on:* hemoglobin, symptoms, current heart attack or heart disease, active bleeding, iron deficiency, transfusion wishes
+- *AI today:* Early research
 - *Guidance to check:* AABB: Red blood cell transfusion; AGA: Iron deficiency anemia
-- <sub>`emerge-102`, challenged by a second AI</sub>
+- *Documents:* [Red Blood Cell Transfusion: 2023 AABB International Guidelines](https://doi.org/10.1001/jama.2023.12914) (2023); [Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice…](https://doi.org/10.7326/annals-25-00706) (2025)
+- <sub>`emerge-102`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe high blood pressure</b> (1)</summary>
+<summary><b>Severe headache</b> (6)</summary>
+
+**🔺 Image the neck arteries for new headache and neck pain after minor strain or neck manipulation?**
+
+- *When:* Choose tests
+- *Options:* CT angiography of head and neck / MRI with artery views / No imaging with early recheck
+- *It depends on:* sudden or tearing onset, small pupil or drooping lid, dizziness or focal sign, connective tissue disease, recent infection, similar past headaches
+- *AI today:* Early research
+- *Guidance to check:* AHA: Cervical artery dissection
+- *Documents:* [Treatment and Outcomes of Cervical Artery Dissection in Adults: A Scientific Statement From…](https://doi.org/10.1161/str.0000000000000457) (2024)
+- <sub>`emerge-332`, reviewed by an AI specialist</sub>
+
+**🔺 Scan the brain veins for a new headache in late pregnancy or the weeks after birth?**
+
+- *When:* Choose tests
+- *Options:* MRI with vein scan / CT with vein scan when MRI is delayed / Blood pressure and preeclampsia tests first / Treat as migraine or puncture headache with next-day recheck
+- *It depends on:* blood pressure and protein in urine, seizure or focal sign, eye nerve swelling, epidural or spinal, clot history, worse lying down
+- *AI today:* Early research
+- *Guidance to check:* AHA: Cerebral venous thrombosis; ACR: Headache
+- *Documents:* [Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the…](https://doi.org/10.1161/str.0000000000000456) (2024)
+- <sub>`emerge-333`, reviewed by an AI specialist</sub>
+
+**🔺 Is headache after a lumbar puncture or epidural just low pressure, or something dangerous?**
+
+- *When:* Diagnose
+- *Options:* Treat as low-pressure headache with close follow-up / Brain imaging with vein scan / Blood tests, antibiotics and repeat puncture for infection
+- *It depends on:* relief on lying flat, days since puncture, fever or neck stiffness, seizure or focal sign, recent birth, change to constant pain
+- *AI today:* Early research
+- *Guidance to check:* ASRA: Postdural puncture headache; AHA: Cerebral venous thrombosis
+- *Documents:* [Evidence-based clinical practice guidelines on postdural puncture headache: a consensus report…](https://doi.org/10.1136/rapm-2023-104817) (2024)
+- <sub>`emerge-334`, reviewed by an AI specialist</sub>
+
+**🟡 Which first treatment for a severe migraine attack in the emergency department?**
+
+- *When:* Choose treatment
+- *Options:* Intravenous prochlorperazine or metoclopramide / Greater occipital nerve block / Intravenous ketorolac / Subcutaneous sumatriptan
+- *It depends on:* drugs already taken, QT interval, heart or stroke history, kidney function, pregnancy, past movement side effects
+- *AI today:* Early research
+- *Guidance to check:* AHS: Emergency treatment of migraine
+- *Documents:* [2025 guideline update to acute treatment of migraine for adults in the emergency department:…](https://doi.org/10.1111/head.70016) (2026)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`emerge-335`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment next when a migraine has not settled after the first injected drug?**
+
+- *When:* Choose treatment
+- *Options:* Nerve block / Injected drug from another class / Valproate if pregnancy is excluded / Look again for a dangerous cause
+- *It depends on:* time since first dose, side effects, new features on repeat exam, QT interval, pregnancy, attack duration
+- *AI today:* Early research
+- *Guidance to check:* AHS: Emergency treatment of migraine
+- *Documents:* [2025 guideline update to acute treatment of migraine for adults in the emergency department:…](https://doi.org/10.1111/head.70016) (2026)
+- <sub>`emerge-336`, reviewed by an AI specialist</sub>
+
+**🟡 Add one steroid dose before discharge to stop a treated migraine from coming back?**
+
+- *When:* Dose and deliver
+- *Options:* One steroid dose / No steroid, oral rescue plan / Nerve block before leaving
+- *It depends on:* attack duration, past early return of pain, diabetes, steroid courses this year, active infection, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AHS: Emergency treatment of migraine
+- *Documents:* [2025 guideline update to acute treatment of migraine for adults in the emergency department:…](https://doi.org/10.1111/head.70016) (2026)
+- <sub>`emerge-337`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Severe high blood pressure</b> (3)</summary>
+
+**🔺 Is this very high blood pressure damaging an organ now?**
+
+- *When:* Diagnose
+- *Options:* Treat as an emergency by vein / Targeted tests before deciding / Treat pain or anxiety and recheck
+- *It depends on:* chest pain or breathlessness, neurologic signs, eye exam, creatinine and urine, ECG and troponin, pregnancy or recent birth
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: High blood pressure in adults
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025)
+- <sub>`emerge-338`, reviewed by an AI specialist</sub>
 
 **🟡 Treat very high blood pressure now when there are no signs of organ damage?**
 
@@ -1449,21 +3613,33 @@
 - *It depends on:* symptoms, repeat readings, pain or anxiety, missed medicines, kidney function, follow-up access
 - *AI today:* Early research
 - *Guidance to check:* ACEP: Asymptomatic elevated blood pressure; ACC/AHA: High blood pressure in adults
-- <sub>`emerge-103`, challenged by a second AI</sub>
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025); [Clinical Policy: A Critical Issue in the Outpatient Management of Adult Patients Presenting to…](https://doi.org/10.1016/j.annemergmed.2024.09.016) (2025)
+- <sub>`emerge-103`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug by vein first when very high blood pressure is harming an organ?**
+
+- *When:* Choose treatment
+- *Options:* Nicardipine or clevidipine / Labetalol or esmolol / Nitroglycerin / Benzodiazepine or phentolamine for stimulant excess
+- *It depends on:* organ at risk, heart rate, asthma, heart failure, kidney function, stimulant use
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: High blood pressure in adults
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025)
+- <sub>`emerge-339`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Sexual assault</b> (1)</summary>
 
-**🔺 Start HIV prevention drugs and emergency contraception after a sexual assault?**
+**🔺 Add HIV prevention drugs to emergency contraception and infection treatment after a sexual assault?**
 
 - *When:* Prevent and screen
-- *Options:* Start HIV prevention course / Emergency contraception and infection treatment only / Forensic exam and advocate first
-- *It depends on:* hours since assault, type of exposure, assailant HIV status if known, pregnancy test, kidney function, patient wishes
+- *Options:* HIV prevention course plus contraception and infection treatment / Contraception and infection treatment without HIV drugs / First HIV doses now with specialist review next day
+- *It depends on:* hours since assault, type of exposure, assailant HIV status and treatment if known, pregnancy test, kidney function, patient wishes
 - *AI today:* Early research
 - *Guidance to check:* CDC: Nonoccupational HIV postexposure prophylaxis; CDC: Sexually transmitted infections treatment, sexual assault
-- <sub>`emerge-134`, draft</sub>
+- *Documents:* [Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other…](https://doi.org/10.15585/mmwr.rr7401a1) (2025)
+- <sub>`emerge-134`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1477,12 +3653,12 @@
 - *It depends on:* diagnostic certainty, pending results, vital sign trend, time since last exam, repeat visit, handover quality
 - *AI today:* Early research
 - *Guidance to check:* ACEP: Transitions of care; AHRQ: Handoffs and signouts
-- <sub>`emerge-104`, challenged by a second AI</sub>
+- <sub>`emerge-104`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Shock</b> (1)</summary>
+<summary><b>Shock</b> (2)</summary>
 
 **🔺 Is undifferentiated low blood pressure due to fluid loss, pump failure, obstruction or vessel dilation?**
 
@@ -1493,33 +3669,31 @@
 - *Guidance to check:* ACEP: Emergency ultrasound; AHA: Cardiogenic shock
 - <sub>`emerge-014`, reviewed by an AI specialist</sub>
 
-</details>
-
-<details>
-<summary><b>Shoulder dislocation</b> (1)</summary>
-
-**🟡 Try to reduce a dislocated shoulder without sedation or prior X-ray?**
+**🔺 Start a vasopressor through an arm vein, or wait for a central line?**
 
 - *When:* Dose and deliver
-- *Options:* Reduce without sedation / Joint injection or nerve block first / X-ray first / Sedated reduction
-- *It depends on:* first or repeat dislocation, injury mechanism, age, nerve or pulse deficit, muscle spasm, patient preference
+- *Options:* Start through a good arm vein now / Bone needle as a bridge / Central line first
+- *It depends on:* blood pressure, vein size and site, expected hours of infusion, drug and strength, operator at hand, nurse able to watch the site
 - *AI today:* Early research
-- *Guidance to check:* ACR: Acute shoulder pain; ACEP: Procedural sedation and analgesia
-- <sub>`emerge-105`, challenged by a second AI</sub>
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign adult guidelines
+- *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
+- *Also faced in:* [Critical care](critical-care.md)
+- <sub>`emerge-340`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Sickle cell pain</b> (1)</summary>
 
-**🟡 Repeat opioid doses quickly or search for chest syndrome, stroke or infection in a sickle cell crisis?**
+**🔺 Look for chest syndrome, stroke or infection while treating a sickle cell pain crisis?**
 
-- *When:* Dose and deliver
-- *Options:* Rapid repeat opioid dosing / Add workup for chest syndrome / Hematology consult and transfusion / Admit
-- *It depends on:* time since arrival, individual pain plan, oxygen level, fever, chest X-ray, hemoglobin against usual
+- *When:* Choose tests
+- *Options:* Rapid repeat opioid doses alone / Rapid opioid doses plus chest X-ray, blood tests and cultures / Rapid opioid doses plus urgent hematology call for transfusion
+- *It depends on:* oxygen level, fever, chest pain or cough, neurologic signs, hemoglobin against usual, individual pain plan
 - *AI today:* Early research
 - *Guidance to check:* ASH: Sickle cell disease acute and chronic pain; NIH: Sickle cell disease management
-- <sub>`emerge-135`, draft</sub>
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: management of acute…](https://doi.org/10.1182/bloodadvances.2020001851) (2020); [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`emerge-135`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1531,14 +3705,25 @@
 - *When:* Choose treatment
 - *Options:* Drainage alone / Drainage plus oral antibiotic / Intravenous antibiotic and admission
 - *It depends on:* abscess size, surrounding redness, fever, immune status, prior resistant staph, body site
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* IDSA: Skin and soft tissue infections; CDC: MRSA skin infections
-- <sub>`emerge-106`, challenged by a second AI</sub>
+- *Documents:* [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014)
+- <sub>`emerge-106`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Slow heart rate</b> (1)</summary>
+<summary><b>Slow heart rate</b> (4)</summary>
+
+**🔺 Admit for antibiotic by vein when new heart block may be from Lyme disease?**
+
+- *When:* Choose treatment
+- *Options:* Admit with monitoring and antibiotic by vein / Antibiotic tablets with early repeat ECG / Temporary pacing with antibiotic
+- *It depends on:* PR interval, degree of block, fainting, tick exposure or rash, season and region, other cause of block
+- *AI today:* Early research
+- *Guidance to check:* IDSA/AAN/ACR: Lyme disease
+- *Documents:* [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American…](https://doi.org/10.1093/cid/ciaa1215) (2021)
+- <sub>`emerge-341`, reviewed by an AI specialist</sub>
 
 **🔺 Start pacing now or trial medication when a slow heart rate causes low blood pressure?**
 
@@ -1547,7 +3732,28 @@
 - *It depends on:* heart block type, mental state, response to atropine, potassium, rate-slowing drugs, ischemia on ECG
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: Bradycardia and conduction delay; AHA: Adult bradycardia algorithm
-- <sub>`emerge-107`, challenged by a second AI</sub>
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1161/cir.0000000000000628) (2019)
+- <sub>`emerge-107`, reviewed by an AI specialist</sub>
+
+**🔺 Which fix first when an external pacemaker fires but no pulse follows?**
+
+- *When:* Monitor
+- *Options:* Raise current and move pads / Epinephrine or dopamine infusion / Transvenous pacing wire
+- *It depends on:* pulse by ultrasound or artery line, pad position, pacing current, potassium and acidity, drug overdose, sedation
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Bradycardia and conduction delay; AHA: Adult advanced life support
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025); [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1161/cir.0000000000000628) (2019)
+- <sub>`emerge-342`, reviewed by an AI specialist</sub>
+
+**🟡 Send home an athlete or older adult found to have a slow heart rate and no symptoms?**
+
+- *When:* Hand over and follow up
+- *Options:* Home without tests / Home with heart monitor and clinic / Reduce a rate-slowing drug / Admit for monitoring
+- *It depends on:* rhythm and block type, QRS width, rate-slowing drugs, fitness, fainting history, heart disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: Bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1161/cir.0000000000000628) (2019)
+- <sub>`emerge-343`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1562,30 +3768,75 @@
 - *AI today:* Early research
 - *Guidance to check:* ABA: Inhalation injury; ACS: Trauma airway management
 - *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md), [Plastic surgery and burns](plastic-surgery-and-burns.md)
-- <sub>`emerge-108`, challenged by a second AI</sub>
+- <sub>`emerge-108`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Status epilepticus</b> (2)</summary>
 
-**🟡 Is a patient who stays drowsy after shaking stops still having hidden seizures on rapid EEG?**
+**🔺 Is a patient who stays drowsy after shaking stops still having hidden seizures on rapid EEG?**
 
 - *When:* Diagnose
 - *Options:* Treat as ongoing seizures / Keep recording and get expert EEG review / Look for another cause of drowsiness
 - *It depends on:* rapid EEG pattern and seizure burden, time since shaking stopped, sedatives given, eye or facial twitching, usual mental state, head CT
-- *AI today:* Authorized product, such as Ceribell Clarity
+- *AI today:* Authorized product, such as Ceribell Status Epilepticus Monitor
 - *Guidance to check:* AES: Convulsive status epilepticus; ACEP: Seizures
-- <sub>`emerge-109`, challenged by a second AI</sub>
+- *Documents:* [510(k) K223504: Ceribell Status Epilepticus Monitor](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223504.pdf) (2023)
+- <sub>`emerge-109`, reviewed by an AI specialist</sub>
 
 **🔺 Give a second-line drug or intubate when a seizure continues after a benzodiazepine?**
 
 - *When:* Dose and deliver
 - *Options:* Repeat benzodiazepine / Second-line antiseizure drug / Intubate with anesthetic infusion
 - *It depends on:* benzodiazepine dose given, seizure duration, airway and oxygen level, glucose, pregnancy, known epilepsy drugs
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AES: Convulsive status epilepticus; ACEP: Seizures
+- *Documents:* [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the…](https://doi.org/10.1016/j.annemergmed.2024.02.018) (2024)
 - <sub>`emerge-015`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Strangulation injury</b> (4)</summary>
+
+**🔺 Order CT angiography of the neck after strangulation when the exam looks near normal?**
+
+- *When:* Choose tests
+- *Options:* CT angiography / Observe without imaging / MRI and MR angiography
+- *It depends on:* loss of consciousness, voice or swallowing change, neck marks or swelling, neurologic signs, ligature or hanging, loss of bladder control
+- *AI today:* Early research
+- *Guidance to check:* Training Institute on Strangulation Prevention: Imaging after strangulation; EAST: Blunt neck artery injury
+- *Documents:* [Recommendations for the Medical/Radiographic Evaluation of Acute Adult/Adolescent Non/Near…](https://allianceforhope.com/file-downloads/616) (2022)
+- <sub>`emerge-344`, reviewed by an AI specialist</sub>
+
+**🔺 Judge outlook early in a person still unconscious after hanging, or give full treatment first?**
+
+- *When:* Judge risk and stage
+- *Options:* Full treatment with later outlook testing / Time-limited trial agreed with family / Comfort-focused care
+- *It depends on:* cardiac arrest before arrival, pupils, coma score after resuscitation, brain CT, drugs or alcohol taken, known wishes
+- *AI today:* Early research
+- *Guidance to check:* NCS: Devastating brain injury
+- <sub>`emerge-345`, reviewed by an AI specialist</sub>
+
+**🔺 Secure the airway early when the voice changes after strangulation?**
+
+- *When:* Choose treatment
+- *Options:* Look with a flexible scope / Intubate early with neck surgery backup / Watch upright in a monitored bed
+- *It depends on:* stridor, noisy or painful swallowing, neck swelling, air under the skin, oxygen level, surgical backup
+- *AI today:* Early research
+- *Guidance to check:* ACS: Trauma airway management
+- <sub>`emerge-346`, reviewed by an AI specialist</sub>
+
+**🔺 Send this person home tonight after strangulation by a partner?**
+
+- *When:* Hand over and follow up
+- *Options:* Safe place with return advice and advocate contact / Observe overnight / Admit under trauma or neurology
+- *It depends on:* attacker's access, imaging result, new symptoms, safe adult to stay, pregnancy, children at home
+- *AI today:* Early research
+- *Guidance to check:* Training Institute on Strangulation Prevention: Care after strangulation; ACEP: Intimate partner violence
+- *Documents:* [Recommendations for the Medical/Radiographic Evaluation of Acute Adult/Adolescent Non/Near…](https://allianceforhope.com/file-downloads/616) (2022)
+- <sub>`emerge-347`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1599,7 +3850,8 @@
 - *It depends on:* last known well time, disabling deficit, glucose, anticoagulant use, seizure at onset
 - *AI today:* Validated tools
 - *Guidance to check:* AHA/ASA: Early management of ischemic stroke; ACEP: Acute ischemic stroke
-- <sub>`emerge-110`, challenged by a second AI</sub>
+- *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
+- <sub>`emerge-110`, reviewed by an AI specialist</sub>
 
 **🔺 Give clot-dissolving treatment when stroke symptoms are mild or the onset time is unclear?**
 
@@ -1608,7 +3860,8 @@
 - *It depends on:* disabling deficit, last known well time, MRI or perfusion findings, anticoagulant use, blood pressure, recent surgery or bleeding
 - *AI today:* Validated tools
 - *Guidance to check:* AHA/ASA: Early management of ischemic stroke; ACEP: Acute ischemic stroke
-- <sub>`emerge-136`, draft</sub>
+- *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026); [Clinical Policy: Use of Thrombolytics for the Management of Acute Ischemic Stroke in the…](https://doi.org/10.1016/j.annemergmed.2024.07.023) (2024)
+- <sub>`emerge-136`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1622,8 +3875,9 @@
 - *It depends on:* time of onset, retinal exam, jaw pain or scalp tenderness, age, vascular risk, anticoagulant use
 - *AI today:* Early research
 - *Guidance to check:* AHA: Central retinal artery occlusion; AAO: Retinal and ophthalmic artery occlusions
+- *Documents:* [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025)
 - *Also faced in:* [Ophthalmology](ophthalmology.md)
-- <sub>`emerge-111`, challenged by a second AI</sub>
+- <sub>`emerge-111`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1637,7 +3891,22 @@
 - *It depends on:* current intent, plan, access to firearms, prior attempts, support, intoxication
 - *AI today:* Validated tools
 - *Guidance to check:* VA/DoD: Suicide risk assessment and management; ACEP: Adult psychiatric patient
+- *Documents:* [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric…](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017)
 - <sub>`emerge-016`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Suspected leg clot</b> (1)</summary>
+
+**🟡 Give one anticoagulant dose and scan tomorrow when leg ultrasound is unavailable tonight?**
+
+- *When:* Choose treatment
+- *Options:* One dose now and scan next day / No dose and scan next day when probability is low / Transfer or CT tonight when a lung clot is possible
+- *It depends on:* clinical probability score, D-dimer, bleeding risk, kidney function, breathlessness or chest pain, ability to return
+- *AI today:* Validated tools
+- *Guidance to check:* ACEP: Acute venous thromboembolic disease; CHEST: Antithrombotic therapy for venous thromboembolism
+- <sub>`emerge-348`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1651,7 +3920,8 @@
 - *It depends on:* object type and number, age, battery size, time since swallowing, symptoms, position on repeat X-ray
 - *AI today:* Early research
 - *Guidance to check:* NASPGHAN: Foreign body ingestion in children; National Capital Poison Center: Button battery ingestion
-- <sub>`emerge-112`, challenged by a second AI</sub>
+- *Documents:* [Battery Ingestion Triage and Treatment Guideline](https://www.poison.org:443/battery/guideline) (2018)
+- <sub>`emerge-112`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1662,11 +3932,12 @@
 
 - *When:* Judge risk and stage
 - *Options:* Discharge / Observation with monitoring / Admit
-- *It depends on:* ECG, heart disease, exertional onset, troponin, blood pressure, injury
+- *It depends on:* age, ECG, heart disease, exertional onset, family history of sudden death, troponin, blood pressure, injury
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/HRS: Syncope; ACEP: Syncope
+- *Documents:* [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
 - *Also faced in:* [Cardiology](cardiology.md)
-- <sub>`emerge-113`, challenged by a second AI</sub>
+- <sub>`emerge-113`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1678,24 +3949,26 @@
 - *When:* Choose treatment
 - *Options:* No treatment / Vaccine only / Vaccine and immune globulin
 - *It depends on:* vaccine doses, last booster date, wound contamination, immune status, record reliability
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* CDC: Tetanus wound management
-- <sub>`emerge-114`, challenged by a second AI</sub>
+- *Documents:* [Clinical Guidance for Wound Management to Prevent Tetanus](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html) (2026)
+- <sub>`emerge-114`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Thunderclap headache</b> (1)</summary>
 
-**🟡 Do a lumbar puncture or CT angiogram after a normal early head CT?**
+**🔺 Do a lumbar puncture or CT angiogram after a normal early head CT?**
 
 - *When:* Choose tests
 - *Options:* Stop testing / Lumbar puncture / CT angiography
 - *It depends on:* hours since onset, scanner quality, neck stiffness, anemia, family aneurysm history
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Acute headache; AHA/ASA: Aneurysmal subarachnoid hemorrhage
+- *Documents:* [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting…](https://doi.org/10.1016/j.annemergmed.2019.07.009) (2019)
 - *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
-- <sub>`emerge-115`, challenged by a second AI</sub>
+- <sub>`emerge-115`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1709,8 +3982,9 @@
 - *It depends on:* risk score, brain and vessel imaging, atrial fibrillation, symptom type and duration, rapid clinic access, repeat events
 - *AI today:* Validated tools
 - *Guidance to check:* ACEP: Suspected transient ischemic attack; AHA/ASA: Secondary stroke prevention
+- *Documents:* [Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department…](https://doi.org/10.1161/str.0000000000000418) (2023)
 - *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
-- <sub>`emerge-137`, draft</sub>
+- <sub>`emerge-137`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1724,21 +3998,68 @@
 - *It depends on:* weeks pregnant, contractions, bleeding, uterine tenderness, fetal heart tracing, injury mechanism
 - *AI today:* Early research
 - *Guidance to check:* EAST: Pregnancy and trauma; SOGC: Trauma in pregnancy
-- <sub>`emerge-116`, challenged by a second AI</sub>
+- *Documents:* [Trauma in pregnancy: A systematic review, meta-analysis, and practice management guideline…](https://doi.org/10.1097/ta.0000000000004661) (2025)
+- <sub>`emerge-116`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Triage acuity</b> (2)</summary>
+<summary><b>Traumatic cardiac arrest</b> (5)</summary>
 
-**🟡 Upgrade the triage level when vital signs look normal but the story sounds high risk?**
+**🔺 Decompress both sides of the chest after arrest from injury, or only when chest injury is suspected?**
 
-- *When:* Triage
-- *Options:* Keep assigned level / Upgrade to immediate bed / Senior clinician review at triage
-- *It depends on:* age, presenting complaint, immune status, beta-blocker use, pain severity, nurse concern
-- *AI today:* Validated tools
-- *Guidance to check:* ENA: Emergency Severity Index; CAEP: Canadian Triage and Acuity Scale
-- <sub>`emerge-117`, challenged by a second AI</sub>
+- *When:* Choose treatment
+- *Options:* Open or needle both sides now / Decompress the suspect side / Control bleeding and airway without decompression
+- *It depends on:* chest wounds or bruising, breath sounds, sliding lung on ultrasound, resistance to ventilation, mechanism, time since arrest
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Traumatic circulatory arrest; ACS: Trauma initial assessment
+- *Documents:* [Prehospital Trauma Compendium: Prehospital Management of Adults with Traumatic Out-of-Hospital…](https://doi.org/10.1080/10903127.2024.2428668) (2025)
+- <sub>`emerge-349`, reviewed by an AI specialist</sub>
+
+**🔺 Give compressions and breaths first, or fix injuries first, when a child arrests after injury?**
+
+- *When:* Choose treatment
+- *Options:* Compressions and breaths with reversible causes treated alongside / Bleeding control or chest decompression first / Withhold when injuries cannot be survived
+- *It depends on:* low oxygen or drowning, head injury, visible bleeding, chest injury, cause unclear, distance to trauma center
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Pediatric traumatic circulatory arrest; AAP: Pediatric trauma
+- *Documents:* [Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital…](https://doi.org/10.1542/peds.2026-079371) (2026)
+- <sub>`emerge-350`, reviewed by an AI specialist</sub>
+
+**🔺 Open the chest in the emergency department for a child who arrives pulseless after injury?**
+
+- *When:* Choose treatment
+- *Options:* Open the chest now / Continue with blood and chest decompression only / Stop resuscitation
+- *It depends on:* signs of life, penetrating or blunt injury, chest source on ultrasound, minutes without a pulse, age, surgeon available
+- *AI today:* Early research
+- *Guidance to check:* EAST: Emergency department thoracotomy in children; Pediatric Trauma Society: Emergency department thoracotomy in children
+- *Documents:* [Emergency department thoracotomy in children: A Pediatric Trauma Society, Western Trauma…](https://doi.org/10.1097/ta.0000000000003879) (2023)
+- <sub>`emerge-351`, reviewed by an AI specialist</sub>
+
+**🔺 Start with chest compressions, or with bleeding, airway and chest control, in an adult arrest after injury?**
+
+- *When:* Choose treatment
+- *Options:* Bleeding, airway and chest control plus blood, compressions if hands allow / Standard medical arrest care when injury looks minor / All together with a full team
+- *It depends on:* possible medical cause, visible bleeding, chest injury, airway status, blood available, number of rescuers
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Traumatic circulatory arrest
+- *Documents:* [Prehospital Trauma Compendium: Prehospital Management of Adults with Traumatic Out-of-Hospital…](https://doi.org/10.1080/10903127.2024.2428668) (2025)
+- <sub>`emerge-352`, reviewed by an AI specialist</sub>
+
+**🔺 Stop resuscitation after injury when ultrasound shows no heart movement?**
+
+- *When:* Monitor
+- *Options:* Stop / Continue until reversible causes are treated / Open the chest or go to the operating room
+- *It depends on:* heart movement, minutes without a pulse, reversible causes treated, signs of life, core temperature, mechanism
+- *AI today:* Early research
+- *Guidance to check:* NAEMSP: Traumatic circulatory arrest; EAST: Emergency department thoracotomy
+- *Documents:* [Prehospital Trauma Compendium: Prehospital Management of Adults with Traumatic Out-of-Hospital…](https://doi.org/10.1080/10903127.2024.2428668) (2025)
+- <sub>`emerge-353`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Triage acuity</b> (5)</summary>
 
 **🟡 Send this patient to fast track rather than a monitored main department bed?**
 
@@ -1747,12 +4068,160 @@
 - *It depends on:* expected tests, mobility, vital signs, age, comorbidities
 - *AI today:* Validated tools
 - *Guidance to check:* ENA: Emergency Severity Index; ACEP: Emergency department crowding
-- <sub>`emerge-118`, challenged by a second AI</sub>
+- <sub>`emerge-118`, reviewed by an AI specialist</sub>
+
+**🔺 Upgrade a child whose pulse or breathing rate is high for age but who looks well?**
+
+- *When:* Triage
+- *Options:* Keep level with early repeat vital signs / Upgrade to a monitored bed / Senior clinician look at triage
+- *It depends on:* age-based limits, temperature, behavior and skin color, parent worry, immune problem or line, recent visit
+- *AI today:* Validated tools
+- *Guidance to check:* ENA: Emergency Severity Index; CAEP: Canadian Triage and Acuity Scale
+- <sub>`emerge-354`, reviewed by an AI specialist</sub>
+
+**🔺 Upgrade the triage level when vital signs look normal but the story sounds high risk?**
+
+- *When:* Triage
+- *Options:* Keep assigned level / Upgrade to immediate bed / Senior clinician review at triage
+- *It depends on:* age, presenting complaint, immune status, beta-blocker use, pain severity, nurse concern
+- *AI today:* Validated tools
+- *Guidance to check:* ENA: Emergency Severity Index; CAEP: Canadian Triage and Acuity Scale
+- <sub>`emerge-117`, reviewed by an AI specialist</sub>
+
+**🔺 Move up someone who has waited for hours after an early low-risk triage?**
+
+- *When:* Monitor
+- *Options:* Keep place with timed rechecks / Start tests from the waiting room / Next available bed / Resuscitation room now
+- *It depends on:* repeat vital signs, new or worse symptoms, age, results already back, hours waited, staff concern
+- *AI today:* Validated tools
+- *Guidance to check:* ACEP: Emergency department crowding; ENA: Emergency Severity Index
+- <sub>`emerge-355`, reviewed by an AI specialist</sub>
+
+**🔺 Call back tonight a patient who left before being seen?**
+
+- *When:* Hand over and follow up
+- *Options:* Call now and ask to return / Welfare check by police or ambulance / Next-day call or clinic message
+- *It depends on:* triage complaint and vital signs, abnormal results, age or dependence, suicide risk, working phone number
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Emergency department crowding
+- <sub>`emerge-356`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Upper GI bleeding</b> (1)</summary>
+<summary><b>Unsafe discharge</b> (5)</summary>
+
+**🟡 Admit an older adult who can't manage at home but has no acute illness?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with next-day services and phone call / Observation with therapy and social work / Admit / Short-stay nursing facility
+- *It depends on:* walking and toilet ability, confusion, change from last month, carer present tonight, missed injury or infection, home services
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Geriatric emergency department care
+- <sub>`emerge-357`, reviewed by an AI specialist</sub>
+
+**🔺 Call back a discharged patient when a culture or final imaging read differs from the plan?**
+
+- *When:* Hand over and follow up
+- *Options:* Call and bring back tonight / Call and change treatment by phone / Message primary care for follow-up
+- *It depends on:* result and organism, treatment given at the visit, age and immune status, symptoms by phone, working phone number, primary care access
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-358`, reviewed by an AI specialist</sub>
+
+**🔺 Discharge a patient whose heart rate or breathing rate is still abnormal with no cause found?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with next-day recheck / Observe and repeat vital signs / Further tests for clot, infection or bleeding
+- *It depends on:* vital sign trend, age, usual values and medicines, pain or anxiety, tests done so far, ability to return
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-359`, reviewed by an AI specialist</sub>
+
+**🟡 Hand over a starter supply of medicine, or rely on a prescription?**
+
+- *When:* Hand over and follow up
+- *Options:* Prescription only / First doses given in hand / Full course supplied before leaving
+- *It depends on:* harm if a dose is missed, pharmacy open, cost and insurance, transport, misuse risk, reading ability
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Geriatric emergency department care
+- <sub>`emerge-360`, reviewed by an AI specialist</sub>
+
+**🔺 Hold a patient with no home overnight, or discharge to the street or a shelter?**
+
+- *When:* Hand over and follow up
+- *Options:* Shelter or medical respite with transport / Stay until morning social work / Admit for care that can't be done outside
+- *It depends on:* weather, walking and wounds, medicine storage, mental state, shelter bed confirmed, time of night
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`emerge-361`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Upper airway obstruction</b> (5)</summary>
+
+**🔺 Use a bedside scope, order CT or go to the operating room for suspected adult epiglottitis?**
+
+- *When:* Choose tests
+- *Options:* Bedside flexible scope with airway team ready / CT neck with airway clinician present / Operating room first
+- *It depends on:* stridor, drooling or muffled voice, ability to lie flat, oxygen level, speed of onset, possible abscess
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-362`, reviewed by an AI specialist</sub>
+
+**🔺 Give oxygen by neck, face or both when a breathless patient has a neck opening and no history?**
+
+- *When:* Diagnose
+- *Options:* Oxygen to both face and neck / Neck only with small mask or tube / Intubate by mouth if the upper airway is open
+- *It depends on:* surgical records or alert bracelet, air movement at the neck, exhaled carbon dioxide at each site, oxygen level, voice prosthesis, scar pattern
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Tracheostomy care
+- *Also faced in:* [Ear, nose and throat](ear-nose-and-throat.md)
+- <sub>`emerge-363`, reviewed by an AI specialist</sub>
+
+**🔺 Give nebulized epinephrine or put the tube back for stridor soon after a breathing tube is removed?**
+
+- *When:* Choose treatment
+- *Options:* Nebulized epinephrine and steroid with close watch / High-flow oxygen or heliox as a short bridge / Reintubate with smaller tube and airway expert
+- *It depends on:* breathing effort, oxygen level, time since removal, difficulty of the first intubation, secretions, alertness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-364`, reviewed by an AI specialist</sub>
+
+**🔺 Suction, change or remove a blocked tracheostomy tube in a patient who cannot breathe?**
+
+- *When:* Choose treatment
+- *Options:* Remove inner tube and suction / Change the tube / Remove the tube and give oxygen by mouth and neck / Intubate by mouth
+- *It depends on:* whether a suction catheter passes, removable inner tube, days since surgery, oxygen level, whether the upper airway is open, child or adult
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
+- <sub>`emerge-365`, reviewed by an AI specialist</sub>
+
+**🔺 Which step next when back blows and thrusts fail to clear a choking adult?**
+
+- *When:* Choose treatment
+- *Options:* Chest compressions with mouth checks once unresponsive / Laryngoscopy with forceps / Push the object into one lung with a tube / Front-of-neck access
+- *It depends on:* still conscious or not, any air movement, object seen on laryngoscopy, object type, pregnancy or large body, equipment at hand
+- *AI today:* Early research
+- *Guidance to check:* AHA: Adult basic life support
+- *Documents:* [Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for…](https://doi.org/10.1161/cir.0000000000001369) (2025)
+- <sub>`emerge-366`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Upper GI bleeding</b> (3)</summary>
+
+**🔺 Order CT angiography before endoscopy for gut bleeding in a patient with an aortic graft?**
+
+- *When:* Choose tests
+- *Options:* CT angiography and vascular surgeon now / Endoscopy first / Straight to the operating room if unstable
+- *It depends on:* time since graft, small warning bleed, fever or back pain, blood pressure, kidney function, vascular surgeon access
+- *AI today:* Early research
+- *Guidance to check:* ACR: Nonvariceal upper gastrointestinal bleeding
+- <sub>`emerge-367`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge or admit after vomiting blood when the patient is now stable?**
 
@@ -1761,8 +4230,19 @@
 - *It depends on:* bleeding score, hemoglobin, urea, liver disease, anticoagulant use, melena
 - *AI today:* Validated tools
 - *Guidance to check:* ACG: Upper gastrointestinal and ulcer bleeding
+- *Documents:* [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021)
 - *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md)
-- <sub>`emerge-119`, challenged by a second AI</sub>
+- <sub>`emerge-119`, reviewed by an AI specialist</sub>
+
+**🟡 Give erythromycin before endoscopy to a patient vomiting blood?**
+
+- *When:* Choose treatment
+- *Options:* Erythromycin infusion before the scope / No prokinetic / Delay the scope for resuscitation first
+- *It depends on:* time to endoscopy, QT interval, interacting drugs, fresh blood or clots, potassium level
+- *AI today:* Early research
+- *Guidance to check:* ACG: Upper gastrointestinal and ulcer bleeding
+- *Documents:* [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021)
+- <sub>`emerge-368`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1776,7 +4256,92 @@
 - *It depends on:* alertness, rate of bleeding, blood pressure, oxygen level, aspiration risk, endoscopy timing
 - *AI today:* Early research
 - *Guidance to check:* AASLD: Portal hypertension and varices; ACG: Upper gastrointestinal and ulcer bleeding
-- <sub>`emerge-120`, challenged by a second AI</sub>
+- *Documents:* [AASLD Practice Guidance on risk stratification and management of portal hypertension and…](https://doi.org/10.1097/hep.0000000000000647) (2024)
+- <sub>`emerge-120`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Vomiting in adults</b> (5)</summary>
+
+**🔺 Order an ECG and troponin in an older or diabetic adult whose main symptom is vomiting?**
+
+- *When:* Choose tests
+- *Options:* ECG alone / ECG with serial troponin / No heart tests
+- *It depends on:* age, diabetes, known heart disease, sweating or breathlessness, upper belly or jaw discomfort, contacts with the same illness
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: Chest pain evaluation
+- <sub>`emerge-369`, reviewed by an AI specialist</sub>
+
+**🔺 Scan for a blocked bowel when an adult vomits without diarrhea?**
+
+- *When:* Choose tests
+- *Options:* CT now / Hernia check, treat and re-examine / Treat as stomach infection and discharge
+- *It depends on:* past abdominal surgery, belly swelling, passing gas or stool, hernia, pain pattern, age
+- *AI today:* Early research
+- *Guidance to check:* ACR: Suspected small bowel obstruction
+- <sub>`emerge-370`, reviewed by an AI specialist</sub>
+
+**🔺 Which antiemetic for an adult with a long QT interval?**
+
+- *When:* Choose treatment
+- *Options:* Drug with little QT effect / Usual drug with ECG monitoring / Fluids and electrolytes first, then reassess
+- *It depends on:* corrected QT, potassium and magnesium, other QT drugs, Parkinson disease, sedation risk, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* FDA: ondansetron label; FDA: droperidol label
+- <sub>`emerge-371`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug for a vomiting flare in a patient with known diabetic stomach paralysis?**
+
+- *When:* Choose treatment
+- *Options:* Metoclopramide / Erythromycin / Haloperidol or droperidol
+- *It depends on:* past response, QT interval, past movement side effects, ketones and glucose, opioid or weight-loss injection use, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AGA: Gastroparesis; FDA: metoclopramide label
+- *Documents:* [AGA Clinical Practice Guideline on Management of Gastroparesis](https://doi.org/10.1053/j.gastro.2025.08.004) (2025)
+- <sub>`emerge-372`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug for cannabis hyperemesis when ondansetron has not worked?**
+
+- *When:* Choose treatment
+- *Options:* Haloperidol or droperidol / Capsaicin cream on the belly / Both together
+- *It depends on:* QT interval, potassium level, past movement side effects, sedation, skin tolerance of cream, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* SAEM: Cannabinoid hyperemesis syndrome
+- *Documents:* [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol…](https://doi.org/10.1111/acem.14911) (2024)
+- <sub>`emerge-373`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Waiting for a psychiatric bed</b> (3)</summary>
+
+**🟡 Restart all home medicines while a patient waits for a psychiatric bed?**
+
+- *When:* Dose and deliver
+- *Options:* Restart all confirmed medicines / Restart essential ones and check levels or retitrate / Hold until psychiatry or pharmacy review
+- *It depends on:* confirmed medicine list, last doses taken, overdose or level results, QT interval, kidney function, clozapine or lithium use
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Boarding of psychiatric patients
+- <sub>`emerge-374`, reviewed by an AI specialist</sub>
+
+**🔺 Keep one-to-one watching, or step down to regular checks while waiting?**
+
+- *When:* Monitor
+- *Options:* Continuous one-to-one / Video or shared sitter / Timed checks in a safe room
+- *It depends on:* current suicidal intent, attempt in the department, room safety, agitation, leaving risk, days waiting
+- *AI today:* Early research
+- *Guidance to check:* Joint Commission: Suicide risk reduction
+- <sub>`emerge-375`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen the medical workup when a patient waiting for a psychiatric bed becomes confused or feverish?**
+
+- *When:* Monitor
+- *Options:* New medical exam and tests now / Treat likely withdrawal or drug effect / Ask psychiatry to adjust treatment
+- *It depends on:* new drugs given, stiffness or sweating, alcohol or sedative withdrawal, eating and drinking, vital sign trend, head injury
+- *AI today:* Early research
+- *Guidance to check:* ACEP: Boarding of psychiatric patients; ACEP: Adult psychiatric patient
+- <sub>`emerge-376`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1790,12 +4355,22 @@
 - *It depends on:* blood pressure trend, heart function, QT interval, symptom duration, sedation risk, potassium
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: Ventricular arrhythmias; AHA: Adult tachycardia algorithm
-- <sub>`emerge-121`, challenged by a second AI</sub>
+- *Documents:* [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025)
+- <sub>`emerge-121`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Wound care</b> (1)</summary>
+<summary><b>Wound care</b> (4)</summary>
+
+**🟡 Look further for glass, wood or plastic when the X-ray shows nothing?**
+
+- *When:* Choose tests
+- *Options:* Ultrasound / Explore under local anesthetic / CT or MRI / Return advice only
+- *It depends on:* object material, patient feels something, wound depth, full view of the wound base, infection signs, body site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-377`, reviewed by an AI specialist</sub>
 
 **🟡 Close this wound now, delay closure or leave it open?**
 
@@ -1804,7 +4379,200 @@
 - *It depends on:* time since injury, contamination, bite source, body site, diabetes, tendon or joint involvement
 - *AI today:* Early research
 - *Guidance to check:* IDSA: Skin and soft tissue infections
-- <sub>`emerge-122`, challenged by a second AI</sub>
+- <sub>`emerge-122`, reviewed by an AI specialist</sub>
+
+**🟡 Give antibiotics or explore a nail puncture of the foot?**
+
+- *When:* Choose treatment
+- *Options:* Clean and recheck without antibiotics / Preventive antibiotic / X-ray and surgical exploration
+- *It depends on:* depth, through a shoe sole, diabetes or poor blood flow, retained material, days since injury, bone or joint pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-378`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a cut ear or lip border here, or call a specialist?**
+
+- *When:* Choose treatment
+- *Options:* Repair here / Repair here with drainage and pressure dressing / Facial surgeon tonight
+- *It depends on:* cartilage showing, lip border crossed, tissue missing, blood collecting under ear skin, bite, child cooperation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`emerge-379`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+240 of 377 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 163 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Highlights of the 2025 American Heart Association Guidelines for CPR and ECC](https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en) (2025) | AHA | 10 | AI read the summary |
+| [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024) | ADA with EASD, JBDS, AACE and DTS | 9 | AI read the summary |
+| [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001380) (2025) | AHA | 9 | AI read the summary |
+| [Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001368) (2025) | AHA/AAP | 7 | AI read the summary |
+| [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 6 | AI read the summary |
+| [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 6 | AI read the summary |
+| [Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections](https://academic.oup.com/cid/article/59/2/e10/2895845) (2014) | IDSA | 5 | AI saw it only in search results |
+| [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://doi.org/10.1097/ccm.0000000000007075) (2026) | SCCM/ESICM | 5 | AI saw it only in search results |
+| [Unscheduled Procedural Sedation Multidisciplinary Delphi Consensus Guidelines, Part 2: Clinical Practice](https://www.acmt.net/wp-content/uploads/2026/08/Part-2-Unscheduled-Procedural-Sedation.pdf) (2026) | ACEP and partners | 5 | AI opened the full text |
+| [Wilderness Medical Society Clinical Practice Guidelines for the Treatment and Prevention of Drowning: 2024 Update](https://doi.org/10.1177/10806032241227460) (2024) | Wilderness Medical Society | 5 | AI read the summary |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 4 | AI opened the full text |
+| [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001309) (2025) | ACC/AHA | 4 | AI read the summary |
+| [2026 guideline updates for acute pulmonary embolism](https://doi.org/10.1016/j.ajem.2026.11.033) (2026) | Am J Emerg Med (review) | 4 | AI read the summary |
+| [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001376) (2025) | AHA | 4 | AI read the summary |
+| [Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee Clinical Consensus Document](https://doi.org/10.1136/tsaco-2021-000836) (2022) | AAST | 4 | AI opened the full text |
+| [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000311) (2016) | ACC/AHA/HRS | 3 | AI saw it only in search results |
+| [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000628) (2019) | ACC/AHA/HRS | 3 | AI saw it only in search results |
+| [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 3 | AI opened the full text |
+| [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 3 | AI read the summary |
+| [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001356) (2025) | AHA/ACC | 3 | AI read the summary |
+| [2025 guideline update to acute treatment of migraine for adults in the emergency department: The American Headache Society evidence assessment of parenteral pharmacotherapies](https://doi.org/10.1111/head.70016) (2026) | American Headache Society | 3 | AI read the summary |
+| [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017) | CPS | 3 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric Patient in the Emergency Department](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017) | ACEP | 3 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury: Approved by ACEP Board of Directors, February 1, 2023 Clinical Policy Endorsed by the Emergency Nurses Association (April 5, 2023)](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023) | ACEP | 3 | AI read the summary |
+| [Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update](https://journals.sagepub.com/doi/full/10.1177/10806032231222359) (2024) | Wilderness Medical Society | 3 | AI opened the full text |
+| [Consensus guideline: Pre-hospital management of decompression illness: expert review of key principles and controversies](https://pubmed.ncbi.nlm.nih.gov/30028914/) (2018) | UHMS/Divers Alert Network | 3 | AI read the summary |
+| [Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Heart Failure Syndromes](https://guidelinecentral.com/guideline/1971959) (2022) | ACEP | 3 | AI read the summary |
+| [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol use disorder and cannabinoid hyperemesis syndrome management in the emergency department](https://doi.org/10.1111/acem.14911) (2024) | SAEM | 3 | AI read the summary |
+| [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001371) (2025) | AHA | 3 | AI read the summary |
+| [Prehospital Trauma Compendium: Prehospital Management of Adults with Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement and Resource Document of NAEMSP, ACS-COT, and ACEP](https://doi.org/10.1080/10903127.2024.2428668) (2025) | NAEMSP/ACS-COT/ACEP | 3 | AI read the summary |
+| [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 2 | AI read the summary |
+| [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021) | ACG | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Shoulder Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.015) (2025) | ACR | 2 | AI read the summary |
+| [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024) | AAAAI/ACAAI | 2 | AI read the summary |
+| [Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV - CDC Recommendations, United States, 2025](https://doi.org/10.15585/mmwr.rr7401a1) (2025) | CDC | 2 | AI opened the full text |
+| [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department Patients With Suspected Appendicitis: Approved by ACEP Board of Directors February 1, 2023](https://doi.org/10.1016/j.annemergmed.2023.01.015) (2023) | ACEP | 2 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department Patients With Suspected Non-ST-Elevation Acute Coronary Syndromes](https://doi.org/10.1016/j.annemergmed.2018.07.045) (2018) | ACEP | 2 | AI read the summary |
+| [Clinical Policy: Critical Issues in the Initial Evaluation and Management of Patients Presenting to the Emergency Department in Early Pregnancy](https://doi.org/10.1016/j.annemergmed.2016.11.002) (2017) | ACEP | 2 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Management of Adult Patients Requiring Endotracheal Intubation in the Emergency Department](https://www.acep.org/patient-care/clinical-policies/endotracheal-intubation) (2025) | ACEP | 2 | AI opened the full text |
+| [Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations](https://doi.org/10.1016/j.amjmed.2013.07.006) (2013) | US expert panel | 2 | AI read the summary |
+| [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](https://doi.org/10.1210/clinem/dgae250) (2024) | European Society of Endocrinology/Endocrine Society | 2 | AI opened the full text |
+| [Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old](https://doi.org/10.1542/peds.2021-052228) (2021) | AAP | 2 | AI read the summary |
+| [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 2 | AI read the summary |
+| [Hemodialysis Emergencies: Core Curriculum 2021](https://doi.org/10.1053/j.ajkd.2020.11.024) (2021) | National Kidney Foundation (AJKD core curriculum) | 2 | AI read the summary |
+| [Human Trafficking Awareness in the Emergency Care Setting: Joint Position Statement](https://doi.org/10.1097/jfn.0000000000000504) (2024) | ENA and partners | 2 | AI saw it only in search results |
+| [Recommendations for the Medical/Radiographic Evaluation of Acute Adult/Adolescent Non/Near Fatal Strangulation](https://allianceforhope.com/file-downloads/616) (2022) | Training Institute on Strangulation Prevention | 2 | AI saw it only in search results |
+| [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient](https://doi.org/10.1097/ccm.0000000000006000) (2023) | SCCM | 2 | AI read the summary |
+| [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and Treatment of Patients With Kidney and/or Ureteral Stones](https://doi.org/10.1097/ju.0000000000004842) (2026) | AUA | 2 | AI read the summary |
+| [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 2 | AI saw it only in search results |
+| [Wilderness Medical Society Clinical Practice Guidelines for the Out-of-Hospital Evaluation and Treatment of Accidental Hypothermia: 2019 Update](https://doi.org/10.1016/j.wem.2019.10.002) (2019) | Wilderness Medical Society | 2 | AI read the summary |
+| [Wilderness Medical Society practice guidelines for the prevention and treatment of lightning injuries: 2014 update](https://doi.org/10.1016/j.wem.2014.08.011) (2014) | Wilderness Medical Society | 2 | AI read the summary |
+| ['Medical Clearance' of Patients With Acute Mental Health Needs in the Emergency Department: A Literature Review and Practice Recommendations](https://pubmed.ncbi.nlm.nih.gov/31978283/) (2019) | Wisconsin ACEP and Wisconsin Psychiatric Association | 1 | AI read the summary |
+| [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000498) (2017) | ACC/AHA/HRS | 1 | AI saw it only in search results |
+| [2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea](https://doi.org/10.1093/cid/cix669) (2017) | IDSA | 1 | AI read the summary |
+| [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2020.04.053) (2020) | ACC | 1 | AI saw it only in search results |
+| [2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group](https://doi.org/10.1016/j.jaci.2020.10.003) (2020) | NIH | 1 | AI read the summary |
+| [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.02.018) (2025) | ACC | 1 | AI saw it only in search results |
+| [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000541) (2026) | AHA/ASA | 1 | AI read the summary |
+| [510(k) K223504: Ceribell Status Epilepticus Monitor](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223504.pdf) (2023) | FDA | 1 | AI saw it only in search results |
+| [AARC and PALISI Clinical Practice Guideline: Pediatric Critical Asthma](https://doi.org/10.1089/respcare.12897) (2025) | AARC/PALISI | 1 | AI read the summary |
+| [AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis](https://doi.org/10.1097/hep.0000000000000647) (2024) | AASLD | 1 | AI saw it only in search results |
+| [ACOG Clinical Practice Update: Use of Nonsurgical Hemorrhage-Control Devices for Postpartum Hemorrhage Management](https://doi.org/10.1097/aog.0000000000006024) (2025) | ACOG | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Hand and Wrist Trauma](https://doi.org/10.1016/j.jacr.2019.02.029) (2019) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Hip Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.039) (2025) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Onset Flank Pain-Suspicion of Stone Disease (Urolithiasis)](https://doi.org/10.1016/j.jacr.2023.08.020) (2023) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Pelvic Pain in the Reproductive Age Group: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.014) (2024) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.017) (2022) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.013) (2025) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Altered Mental Status, Coma, Delirium, and Psychosis: 2024 Update](https://doi.org/10.1016/j.jacr.2024.08.018) (2024) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Central Venous Access Device and Site Selection](https://doi.org/10.1016/j.jacr.2023.02.021) (2023) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Head Trauma: 2021 Update](https://doi.org/10.1016/j.jacr.2021.01.006) (2021) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Major Blunt Trauma: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.030) (2026) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Rib Fractures](https://doi.org/10.1016/j.jacr.2019.02.019) (2019) | ACR | 1 | AI read the summary |
+| [AGA Clinical Practice Guideline on Management of Gastroparesis](https://doi.org/10.1053/j.gastro.2025.08.004) (2025) | AGA | 1 | AI read the summary |
+| [American Academy of Orthopaedic Surgeons/American Society for Surgery of the Hand Clinical Practice Guideline Summary Management of Distal Radius Fractures](https://doi.org/10.5435/jaaos-d-21-00719) (2022) | AAOS/ASSH | 1 | AI opened the full text |
+| [American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma: Clinical protocol for damage-control resuscitation for the adult trauma patient](https://doi.org/10.1097/ta.0000000000004088) (2024) | AAST/ACS-COT | 1 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain](https://doi.org/10.1182/bloodadvances.2020001851) (2020) | ASH | 1 | AI opened the full text |
+| [Analyzer TBI Test Information Sheet](https://health.mil/Reference-Center/Technical-Documents/2025/07/24/Analyzer-TBI-Test-Information-Sheet) (2025) | Traumatic Brain Injury Center of Excellence (DoD) | 1 | AI saw it only in search results |
+| [Appropriate Air Medical Services Utilization and Recommendations for Integration of Air Medical Services Resources into the EMS System of Care: A Joint Position Statement and Resource Document of NAEMSP, ACEP, and AMPA](https://doi.org/10.1080/10903127.2021.1967534) (2021) | NAEMSP/ACEP/AMPA | 1 | AI read the summary |
+| [As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1093/ajrccm/aamag577) (2027) | ATS | 1 | AI read the summary |
+| [Battery Ingestion Triage and Treatment Guideline](https://www.poison.org:443/battery/guideline) (2018) | National Capital Poison Center | 1 | AI saw it only in search results |
+| [Best Practices Guidelines: Geriatric Trauma Management](https://ww2.facs.org/media/ubyj2ubl/best-practices-guidelines-geriatric-trauma.pdf) (2023) | ACS | 1 | AI opened the full text |
+| [Bronchiolitis: Recommendations for diagnosis, monitoring and management of children one to 24 months of age](https://cps.ca/en/documents/position/bronchiolitis) (2021) | CPS | 1 | AI saw it only in search results |
+| [CAEP Position Statement Executive Summary : Where is the love? Intimate partner violence (IPV) in the Emergency Department (ED)](https://doi.org/10.1007/s43678-022-00386-x) (2022) | CAEP | 1 | AI saw it only in search results |
+| [Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children](https://doi.org/10.1001/jamapediatrics.2018.2853) (2018) | CDC | 1 | AI saw it only in search results |
+| [Clinical Guidance for Wound Management to Prevent Tetanus](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html) (2026) | CDC | 1 | AI opened the full text |
+| [Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021](https://doi.org/10.15585/mmwr.rr7002a1) (2021) | CDC | 1 | AI opened the full text |
+| [Clinical Policy: A Critical Issue in the Outpatient Management of Adult Patients Presenting to the Emergency Department With Asymptomatic Elevated Blood Pressure: Approved by the ACEP Board of Directors January 22, 2025](https://doi.org/10.1016/j.annemergmed.2024.09.016) (2025) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues Related to Opioids in Adult Patients Presenting to the Emergency Department](https://doi.org/10.1016/j.annemergmed.2020.06.049) (2020) | ACEP | 1 | AI read the summary |
+| [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Out-of-Hospital or Emergency Department Patients Presenting With Severe Agitation: Approved by the ACEP Board of Directors, October 6, 2023](https://doi.org/10.1016/j.annemergmed.2023.09.010) (2024) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Headache](https://doi.org/10.1016/j.annemergmed.2019.07.009) (2019) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Seizures: Approved by the ACEP Board of Directors, April 17, 2024](https://doi.org/10.1016/j.annemergmed.2024.02.018) (2024) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Policy: Use of Thrombolytics for the Management of Acute Ischemic Stroke in the Emergency Department](https://doi.org/10.1016/j.annemergmed.2024.07.023) (2024) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Practice Guideline by the Pediatric Infectious Diseases Society (PIDS) and the Infectious Diseases Society of America (IDSA): 2023 Guideline on Diagnosis and Management of Acute Bacterial Arthritis in Pediatrics](https://doi.org/10.1093/jpids/piad089) (2024) | PIDS/IDSA | 1 | AI read the summary |
+| [Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in Children From 8 Days to 5 Years of Age](https://doi.org/10.1542/peds.2026-078565) (2026) | AAP | 1 | AI read the summary |
+| [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
+| [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI](https://doi.org/10.1093/cid/ciaf462) (2026) | IDSA | 1 | AI read the summary |
+| [Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections-Selection of Antibiotic Therapy for Complicated Urinary Tract Infections](https://doi.org/10.1093/cid/ciaf460) (2026) | IDSA | 1 | AI read the summary |
+| [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease](https://doi.org/10.1093/cid/ciaa1215) (2021) | IDSA/AAN/ACR | 1 | AI read the summary |
+| [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
+| [Clinical policy: critical issues in the evaluation and management of adult patients with suspected acute nontraumatic thoracic aortic dissection](https://doi.org/10.1016/j.annemergmed.2014.11.002) (2015) | ACEP | 1 | AI saw it only in search results |
+| [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years](https://doi.org/10.1542/peds.2013-1071) (2013) | AAP | 1 | AI read the summary |
+| [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014) | AAP | 1 | AI read the summary |
+| [Clinical practice guidelines for the diagnosis and management of intravascular catheter-related infection: 2009 Update by the Infectious Diseases Society of America](https://doi.org/10.1086/599376) (2009) | IDSA | 1 | AI read the summary |
+| [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024) | AAO | 1 | AI saw it only in search results |
+| [DEN230036 Sepsis ImmunoScore](https://www.accessdata.fda.gov/cdrh_docs/pdf23/DEN230036.pdf) (2024) | FDA | 1 | AI saw it only in search results |
+| [DEN250044 Queen of Hearts (ACS AI ECG Model)](https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250044.pdf) (2026) | FDA | 1 | AI opened the full text |
+| [Development of consensus guidelines for classification of emergent neonatal transports using a Delphi process](https://doi.org/10.1038/s41372-026-02900-w) (2026) | Children's Hospitals Neonatal Consortium | 1 | AI read the summary |
+| [Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000456) (2024) | AHA | 1 | AI read the summary |
+| [Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000418) (2023) | AHA | 1 | AI read the summary |
+| [EMS Care of Adult Hospice Patients- a Position Statement and Resource Document of NAEMSP and AAHPM](https://doi.org/10.1080/10903127.2023.2193978) (2023) | NAEMSP/AAHPM | 1 | AI read the summary |
+| [EMS Care of Survivors of Sexual Assault - A Position Statement and Resource Document of NAEMSP](https://doi.org/10.1080/10903127.2025.2579074) (2026) | NAEMSP | 1 | AI read the summary |
+| [Emergency department thoracotomy in children: A Pediatric Trauma Society, Western Trauma Association, and Eastern Association for the Surgery of Trauma systematic review and practice management guideline](https://doi.org/10.1097/ta.0000000000003879) (2023) | Pediatric Trauma Society/WTA/EAST | 1 | AI read the summary |
+| [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome](https://doi.org/10.1111/ene.16073) (2023) | EAN/Peripheral Nerve Society | 1 | AI read the summary |
+| [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014) | NIH (NHLBI) | 1 | AI saw it only in search results |
+| [Evidence-based clinical practice guidelines on postdural puncture headache: a consensus report from a multisociety international working group](https://doi.org/10.1136/rapm-2023-104817) (2024) | ASRA and partner societies | 1 | AI read the summary |
+| [Geriatric trauma triage: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000005181) (2026) | WTA | 1 | AI saw it only in search results |
+| [Guideline No. 431: Postpartum Hemorrhage and Hemorrhagic Shock](https://doi.org/10.1016/j.jogc.2022.10.002) (2022) | SOGC | 1 | AI read the summary |
+| [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025) | ABA | 1 | AI saw it only in search results |
+| [Guidelines for Reasonable and Appropriate Care in the Emergency Department 2 (GRACE-2): Low-risk, recurrent abdominal pain in the emergency department](https://doi.org/10.1111/acem.14495) (2022) | SAEM (GRACE-2) | 1 | AI read the summary |
+| [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department](https://doi.org/10.1111/acem.14728) (2023) | SAEM | 1 | AI read the summary |
+| [Health Alert Network CDCHAN-00533: increase in rabies exposures and post-exposure prophylaxis errors](https://www.cdc.gov/han/php/notices/han00533.html) (2026) | CDC | 1 | AI saw it only in search results |
+| [Human Trafficking and Exploitation of Children and Adolescents: Policy Statement](https://doi.org/10.1542/peds.2025-072214) (2025) | AAP | 1 | AI read the summary |
+| [Hyperbaric Treatment of Air or Gas Embolism: Current Recommendations](https://pubmed.ncbi.nlm.nih.gov/40249721/) (2025) | UHMS | 1 | AI read the summary |
+| [Hyperbaric treatment for decompression sickness: current recommendations](https://pubmed.ncbi.nlm.nih.gov/31683368/) (2019) | UHMS | 1 | AI read the summary |
+| [International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth](https://doi.org/10.1111/edt.12573) (2020) | IADT | 1 | AI read the summary |
+| [Joint Statement on Lights &amp; Siren Vehicle Operations on Emergency Medical Services Responses](https://doi.org/10.1080/10903127.2022.2044417) (2022) | NAEMSP and partners | 1 | AI saw it only in search results |
+| [K223491 Critical Care Suite with Pneumothorax Detection AI Algorithm, Critical Care Suite 2.1](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223491) (2023) | FDA | 1 | AI saw it only in search results |
+| [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020) | NKF | 1 | AI read the summary |
+| [Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement](https://doi.org/10.1001/jamanetworkopen.2023.27739) (2023) | America's Poison Centers, AACT, ACMT, CAPCC | 1 | AI read the summary |
+| [Management of Hip Fractures in Older Adults](https://guidelinecentral.com/guideline/9553) (2021) | AAOS | 1 | AI saw it only in search results |
+| [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 1 | AI read the summary |
+| [Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline](https://doi.org/10.14309/ajg.0000000000002130) (2023) | ACG | 1 | AI read the summary |
+| [Management of rhabdomyolysis: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1016/j.amjsurg.2021.11.022) (2022) | EAST | 1 | AI read the summary |
+| [Non-surgical management and analgesia strategies for older adults with multiple rib fractures: A systematic review, meta-analysis, and joint practice management guideline from the Eastern Association for the Surgery of Trauma and the Chest Wall Injury Society](https://doi.org/10.1097/ta.0000000000003830) (2023) | EAST/Chest Wall Injury Society | 1 | AI read the summary |
+| [Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: American Society of Clinical Oncology and Infectious Diseases Society of America Clinical Practice Guideline Update](https://doi.org/10.1200/jco.2017.77.6211) (2018) | ASCO/IDSA | 1 | AI read the summary |
+| [Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001367) (2025) | AHA/AAP | 1 | AI read the summary |
+| [Part 6: Pediatric Basic Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001370) (2025) | AHA/AAP | 1 | AI read the summary |
+| [Part 7: Adult Basic Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001369) (2025) | AHA | 1 | AI read the summary |
+| [Physical and Occupational Therapist Evaluations for Fall Prevention in the Emergency Department: A Geriatric ED Guidelines 2.0 Systematic Review](https://doi.org/10.1111/acem.70201) (2026) | Geriatric ED Guidelines 2.0 | 1 | AI opened the full text |
+| [Practice guidelines for the management of bacterial meningitis](https://doi.org/10.1086/425368) (2004) | IDSA | 1 | AI saw it only in search results |
+| [Prehospital Care of Older Adults Following Perceived Low-Acuity Falls and Related "Lift Assist" Encounters: An NAEMSP Position Statement and Resource Document](https://doi.org/10.1080/10903127.2026.2748380) (2026) | NAEMSP | 1 | AI read the summary |
+| [Prehospital Trauma Compendium: Prehospital Management of Pediatric Traumatic Out-of-Hospital Circulatory Arrest - A Joint Position Statement and Resource Document of NAEMSP, ACS-COT, ACEP, and AAP](https://doi.org/10.1542/peds.2026-079371) (2026) | NAEMSP/ACS-COT/ACEP/AAP | 1 | AI read the summary |
+| [Prehospital Trauma Compendium: Prehospital Management of Spinal Cord Injuries - A NAEMSP Comprehensive Review and Analysis of the Literature](https://doi.org/10.1080/10903127.2025.2541258) (2025) | NAEMSP | 1 | AI read the summary |
+| [Prehospital Trauma Compendium: Traumatic Pneumothorax Care: Position Statement and Resource Document of NAEMSP](https://doi.org/10.1080/10903127.2024.2416978) (2024) | NAEMSP | 1 | AI read the summary |
+| [Rabies Post-exposure Prophylaxis Guidance](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html) (2026) | CDC | 1 | AI opened the full text |
+| [Recommended Guidelines of the American Association of Endodontists for the Treatment of Traumatic Dental Injuries](https://doi.org/10.1016/j.joen.2026.04.002) (2026) | AAE | 1 | AI saw it only in search results |
+| [Red Blood Cell Transfusion: 2023 AABB International Guidelines](https://doi.org/10.1001/jama.2023.12914) (2023) | AABB | 1 | AI read the summary |
+| [Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines](https://doi.org/10.7326/annals-25-00706) (2025) | AABB | 1 | AI read the summary |
+| [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025) | AAO | 1 | AI saw it only in search results |
+| [Standardizing Tourniquet Reassessment and Conversion Across TCCC Tiers: TCCC Guidelines Proposed Change 25-2](https://doi.org/10.55460/j.spec.oper.med.2026.m4v1-o3y7) (2026) | Committee on Tactical Combat Casualty Care | 1 | AI read the summary |
+| [Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026](https://doi.org/10.1097/pcc.0000000000003927) (2026) | SCCM | 1 | AI read the summary |
+| [Termination of resuscitation in nontraumatic cardiopulmonary arrest](https://doi.org/10.3109/10903127.2011.598621) (2011) | NAEMSP | 1 | AI read the summary |
+| [The diagnosis and management of acute otitis media](https://doi.org/10.1542/peds.2012-3488) (2013) | AAP | 1 | AI read the summary |
+| [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015) | AAP | 1 | AI read the summary |
+| [Trauma in pregnancy: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000004661) (2025) | EAST | 1 | AI read the summary |
+| [Treatment and Outcomes of Cervical Artery Dissection in Adults: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000457) (2024) | AHA | 1 | AI read the summary |
+| [Update on the Safety of Andexxa](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa) (2025) | FDA | 1 | AI opened the full text |
+| [Urinary Tract Infections in Pregnant Individuals](https://doi.org/10.1097/aog.0000000000005269) (2023) | ACOG | 1 | AI read the summary |
+| [Use of Topical Anesthetics in the Management of Patients With Simple Corneal Abrasions: Consensus Guidelines From the American College of Emergency Physicians](https://doi.org/10.1016/j.annemergmed.2024.01.004) (2024) | ACEP | 1 | AI read the summary |
+| [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update](https://doi.org/10.1177/10806032241227924) (2024) | Wilderness Medical Society | 1 | AI read the summary |
+| [(Interpretation of 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of Acute Compartment Syndrome Evidence-Based Clinical Practice Guideline)](https://doi.org/10.7507/1002-1892.202603087) (2026) | AAOS (summary by others) | 1 | AI read the summary |
 
 </details>
 
@@ -1819,14 +4587,19 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first? ([Critical care](critical-care.md))
 - Treat suspected brain swelling in a child with diabetic ketoacidosis before any imaging? ([Critical care](critical-care.md))
 - Drain a suspected peritonsillar abscess, or treat with antibiotics and recheck? ([Ear, nose and throat](ear-nose-and-throat.md))
+- Put back a tracheostomy tube that fell out, or intubate through the mouth? ([Ear, nose and throat](ear-nose-and-throat.md))
 - Take a child with a choking episode but normal X-ray for bronchoscopy? ([Ear, nose and throat](ear-nose-and-throat.md))
 - Tap the ascites on admission in a patient with cirrhosis, even without fever? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Transfer now to a transplant center for acute liver injury with confusion or raised INR? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Admit an older adult with several rib fractures to ICU, a ward or send home? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Go straight to surgery or get CT angiography for an injured limb with a weak pulse? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Hold blood pressure low until bleeding is controlled, or raise it toward normal after injury? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Send the patient home with an opioid or non-opioid pain relief only? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Give vitamin K for a very high INR without bleeding? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
 - Start an antiseizure drug after one unprovoked seizure? ([Neurology and stroke](neurology-and-stroke.md))
 - Deliver the baby at once during maternal cardiac arrest? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Which step next when leg bending and pressure above the pubic bone have not freed the shoulders? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Start high-flow oxygen on the ward for an infant with bronchiolitis whose breathing is harder? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Give a clot-dissolving drug for frostbite with no blood flow after rewarming? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Transfer this burn to a burn center now, or treat locally with remote burn advice? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Swab for strep throat, treat, or do neither? ([Primary care and prevention](primary-care-and-prevention.md))

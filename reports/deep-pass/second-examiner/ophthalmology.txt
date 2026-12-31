@@ -1,0 +1,22 @@
+ophtha-074	guideline id	Ask for a dilated eye exam in an infant with suspected abusive head injury?
+ophtha-137	guideline id	Get an MRI now or watch a new sixth nerve palsy in an older adult with diabetes or hypertension?
+ophtha-019	guideline id	Get urgent artery imaging for a new third nerve palsy, even if the pupil is normal?
+ophtha-141	guideline id	Add a lid weight or sew the lids partly shut when facial palsy leaves the eye exposed?
+ophtha-157	guideline id	Add eye injections to vein treatment when infection reaches the eye from the blood?
+ophtha-177	guideline id	Correct blood pressure and anemia at once when sight is lost after long surgery or dialysis?
+ophtha-234	guideline id	Laser, inject or watch new retinal vessels found in sickle cell disease?
+ophtha-235	guideline id	Order MRI, blood tests or gene tests first for unexplained slow optic nerve loss?
+ophtha-238	guideline id	Cover the eyes with amniotic membrane in the first days of Stevens-Johnson syndrome?
+ophtha-240	guideline id	Continue the antibody infusion when hearing or blood sugar worsens during thyroid eye disease treatment?
+ophtha-252	guideline id	Stop adalimumab in a child whose joint-related uveitis has been quiet for two years?
+ophtha-130	guideline id	Check the retina before a GLP-1 drug, pump or surgery drops glucose fast?
+ophtha-131	guideline id	Add fenofibrate to slow early diabetic retinopathy?
+ophtha-199	guideline id	Which added tests when optic neuritis is painless, both-sided or keeps getting worse?
+ophtha-242	Source named the wrong ACR topic; Horner syndrome criteria exist	Scan the neck arteries tonight for a new small pupil with a slightly droopy lid?
+ophtha-113	Choosing a biopsy is stage 3, as in sibling rows	Biopsy for cancer when one eye stays red for months despite drops?
+ophtha-030	Values decide between vision risk and heart benefit, so C	Stop a GLP-1 drug after sudden vision loss from ischemic optic neuropathy?
+ophtha-178	Patient priorities decide, so oversight C	Restart an erection pill after ischemic optic neuropathy in one eye?
+ophtha-126	Two choices folded into one question	Which operation, if any, for a child's cloudy cornea that blocks vision?
+ophtha-063	Two choices folded; options only answer how often	How often to check eye pressure for life after cataract surgery in infancy?
+ophtha-249	Two choices folded; options turn on the spinal tap	Do a spinal tap before treating syphilis in the eye as neurosyphilis?
+ophtha-127	Missing staged option: membrane stripping without a graft	Operate now for Fuchs corneal dystrophy, or manage with drops and wait?

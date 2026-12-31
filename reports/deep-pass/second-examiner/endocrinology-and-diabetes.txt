@@ -1,0 +1,25 @@
+endocr-072	choosing a test is stage 3	Which test finds the cause once primary adrenal insufficiency is confirmed?
+endocr-145	choosing a test is stage 3	Test for inherited benign high calcium before sending someone for parathyroid surgery?
+endocr-209	choosing a test is stage 3	Which next step when thyroglobulin rises but neck ultrasound is clear?
+endocr-095	choosing treatment is stage 6	Which urgent step for life-threatening cortisol excess with infection, psychosis or very low potassium?
+endocr-050	missed adrenal crisis can kill, so C	Give steroids and hold immunotherapy for suspected pituitary inflammation from a checkpoint inhibitor?
+endocr-114	Choosing Wisely campaign closed in 2023	Replace correction-only insulin in a nursing home resident with another plan?
+endocr-097	no such Pediatric Endocrine Society guideline exists	Bring on puberty with testosterone or with fertility hormones in a boy with permanent pituitary-type deficiency?
+endocr-098	no such Pediatric Endocrine Society guideline exists	Wait, test further or give a short sex hormone course for late puberty in a healthy teenager?
+endocr-149	thyroid antibody status missing from inputs	Start levothyroxine for a mildly raised TSH found in early pregnancy?
+endocr-002	guideline id	Which hormone tests or repeat imaging does an adrenal mass found by chance need?
+endocr-076	guideline id	Rescan, image further or remove a dense adrenal mass with normal hormone tests?
+endocr-074	guideline id	Biopsy an adrenal mass in a patient who already has cancer?
+endocr-075	guideline id	Remove the adrenal gland or treat the effects of mild cortisol excess?
+endocr-080	guideline id	Send for ketones and same-day insulin when glucose jumps on a checkpoint inhibitor?
+endocr-081	guideline id	Treat, watch or test further when thyroid levels change on a checkpoint inhibitor?
+endocr-006	guideline id	Advise delaying conception until A1c and medicines are safer for pregnancy?
+endocr-100	guideline id	Change to an automated pump before conception in type 1 diabetes, or stay on injections?
+endocr-108	guideline id	Start yearly eye, kidney and nerve checks now in this child with diabetes, or wait?
+endocr-013	guideline id	Order a liver stiffness test for an adult with type 2 diabetes or obesity?
+endocr-154	guideline id	Postpone surgery, start an insulin infusion or correct and proceed when morning glucose is high?
+endocr-188	guideline id	Stop, space out or repeat MRI for a small pituitary lesion found by chance?
+endocr-058	guideline id	Which first treatment for irregular periods and excess hair in polycystic ovary syndrome?
+endocr-203	guideline id	Keep looking for a hidden tumor or start burosumab when an adult wastes phosphate?
+endocr-215	guideline id	Start a systemic drug for spreading thyroid cancer that no longer takes up iodine, or watch?
+endocr-227	guideline id	Add a GLP-1 drug or pramlintide to insulin in an adult with type 1 diabetes and obesity?

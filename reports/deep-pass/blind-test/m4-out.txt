@@ -1,0 +1,21 @@
+m4-01|Right|Real weaning decision; urine output and sodium, weight and stool losses drive it; options and clinician-confirmed oversight are sound.|
+m4-02|Needs a fix|Real decision, but MRSA and Pseudomonas cover are separate choices, and withholding is unsafe in shock.|Replace options with: MRSA plus antipseudomonal cover / antipseudomonal only / MRSA cover only / narrow cover / hold until cultures only if no shock. Lower maturity to 1 unless a named validated score is cited.
+m4-03|Right|Standard circuit choice; liver failure, lactate, bleeding and heparin reaction truly decide it; options complete.|
+m4-04|Right|Real wound decision; dead tissue, bone infection, bleeding and seal are the true contraindications; options realistic.|
+m4-05|Right|Matches ASCO/ASH: treatment aim, hemoglobin, iron status and clot risk decide; all four options are realistic.|
+m4-06|Right|Real incidental-finding decision; thickness, tamoxifen and risk factors decide; SOGC and ACOG are the right sources.|
+m4-07|Right|Real inpatient decision; fentanyl timing, pain, QT and follow-up decide; options include low-dose start and refusal.|
+m4-08|Right|Real intraoperative choice; other tube and fertility wish decide; hCG follow-up after tube-sparing surgery is included.|
+m4-09|Right|Real decision after the ZAP trial; observation, laser and lens removal are the realistic options.|
+m4-10|Needs a fix|Real decision, but "Local policy" ignores a published guideline; vessel-wall MRI and reversible-spasm features are missing inputs.|Change source to ESO 2023 guideline on primary angiitis of the CNS. Add inputs: vessel-wall MRI enhancement; thunderclap headache or trigger suggesting reversible vasoconstriction.
+m4-11|Needs a fix|Real decision, but SPA has issued no one-hour statement and ASA 2023 kept two hours.|Change second source to Canadian Pediatric Anesthesia Society 2019 statement on clear fluid fasting (ASA 2023 kept as the two-hour position). Move stage from 7 to 1.
+m4-12|Right|Values-driven timing decision; time since surgery, weight stability, nutrients and age decide; ACOG bulletin 105 still current.|
+m4-13|Right|Real decision; vaccine status, age, urine result and appearance decide; options match ACEP policy era practice.|
+m4-14|Right|Real decision with a validated index (bilirubin, INR, AST, white cells, albumin); options and clinician-decides oversight are sound.|
+m4-15|Right|Matches the 2022 drug allergy parameter; severity, time elapsed and alternatives decide; severe skin reactions are screened.|
+m4-16|Right|Matches IDSA: change a catheter in over two weeks, culture from the new one, then treat.|
+m4-17|Right|Real imaging decision; timing, vessel imaging and MRI barriers decide; options and sources are appropriate.|
+m4-18|Right|Real pathology decision; precautions, staff and consent decide; referral to a prion program is included.|
+m4-19|Right|Real safety decision before puncture; ultrasound staging is a validated classification; options cover drainage, surgery and watching.|
+m4-20|Right|Real pediatric decision; surgery frequency, distal spread and bevacizumab toxicity checks decide; the new gene therapy is adults only.|
+m4-21|Right|Matches AAD 2021; lesion number, thickness and downtime decide between spot and field treatment.|

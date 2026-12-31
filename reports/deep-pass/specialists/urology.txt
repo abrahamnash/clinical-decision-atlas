@@ -1,0 +1,43 @@
+UROLOGY REVIEW NOTES
+
+Counts: 253 rows read. Accepted as they stand 182. Fixed 71. Dropped 0. Added 13. check.py: OK.
+Of the 71 fixes: 50 only attach a guideline id already on file; 12 replace "Local policy" or add a body
+(catheter rows 15, 16, 17, 243, 245; hydrocele 56; newborn outlet blockage 153; retention spine MRI 244;
+women's stress leakage 200, 201, 203, 204); 9 change content (13 unsafe option; 21, 42, 50, 152, 202 oversight
+B to C; 26 kind; 124 missing option; 141 discontinued products).
+
+Lookups (10 of 12 used)
+1. Belzutifan plus pembrolizumab after kidney cancer surgery: FDA approved 12 June 2026. Row 87 is current.
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-belzutifan-pembrolizumab-adjuvant-treatment-renal-cell-carcinoma
+2. Atezolizumab for tumor DNA found after bladder removal: FDA approved 15 May 2026 with Signatera CDx. Row 124 is
+   current; nivolumab by stage added as the missing option (that approval recalled, not rechecked).
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-atezolizumab-adjuvant-treatment-muscle-invasive-bladder-cancer-patients-molecular
+3. Cretostimogene: still described as investigational in July 2026 reports; no approval found. Rows 32 and 35 rightly omit it.
+   https://www.onclive.com/view/cretostimogene-grenadenorepvec-elicits-durable-complete-responses-and-bladder-preservation-in-bcg-unresponsive-nmibc
+4. Newly metastatic prostate cancer: capivasertib with abiraterone approved 12 June 2026 (PTEN-deficient); lutetium
+   PSMA therapy with a pathway blocker approved 31 July 2026. Used in the new row.
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-capivasertib-abiraterone-and-prednisone-pten-deficient-androgen-pathway-modulation
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-lutetium-lu-177-vipivotide-tetraxetan-androgen-receptor-pathway-inhibitor-therapy
+5. Desmopressin for adult nocturia: Noctiva brand discontinued in the US; the Nocdurna US licence was due to end
+   October 2023. Row 141 changed to off-label tablets, last choice.
+   https://www.drugs.com/mtm/noctiva-nasal.html   https://adisinsight.springer.com/drugs/800036233
+6. Gemcitabine bladder system (Inlexzo): label still carcinoma in situ with or without papillary tumors; no
+   papillary-only approval found. Row 35 input stands.
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer
+7. USPSTF prostate screening: 2018 statement still final; update in development (Oct 2026). Rows 178, 181 stand.
+   https://www.uspreventiveservicestaskforce.org/uspstf/document/final-recommendation-statement/prostate-cancer-screening
+8. PubMed: no new AUA guideline since 2024 on testosterone, erectile dysfunction, stress incontinence, Peyronie's,
+   cryptorchidism or adrenal mass by title search.
+9-10. PubMed: CUA documents exist for catheter use (doi 10.5489/cuaj.6697), incidental adrenal mass
+   (10.5489/cuaj.8248), erectile dysfunction (10.5489/cuaj.7572), testosterone deficiency (10.5489/cuaj.7252),
+   cryptorchidism (10.5489/cuaj.4585). Used as sources; none is in guides/, so those rows carry no id.
+
+For a human specialist to check first
+1. The 13 stone rows now tagged B10,B11,B12: only abstracts of the 2026 three-part guideline were read; confirm each topic is in it.
+2. Sources I named from memory, not opened: AAP hernia and hydrocele report (row 56), ACR low back pain (244),
+   ASCO metastatic kidney cancer and the salvage radiation guideline Parts I-II (new rows), IDSA asymptomatic bacteriuria.
+3. Oversight raised to C on elective, values-driven surgery (21, 42, 50, 152, 202); rows 99, 139, 161 and 237 left at B. Decide one rule.
+4. Still "Local policy" with no North American guideline found: torsion surgery rows 221-225, posterior valves 154-156,
+   hypospadias 71-72, fistula 241-242, gas-forming kidney infection and abscess 74-75, prostatitis 182-183.
+5. Penile cancer rows cite NCCN (not opened) with a European id (A21); row 25 carries a German id (C20).
+6. Row 4: an injection that causes a testosterone surge, even after a receptor blocker, is arguable when the spine is threatened.

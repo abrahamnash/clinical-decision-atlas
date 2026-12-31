@@ -1,0 +1,30 @@
+REHABILITATION MEDICINE REVIEW NOTES
+
+Counts (247 rows read): accepted as they stand 187; fixed 59; dropped 1; added 10. check.py: OK.
+Of the 59 fixes, 45 only attach a guideline id already on file (source text unchanged); 14 change content:
+- 11 rows cited the Ontario Neurotrauma Foundation, which closed in 2021 (60-63 -> Living Concussion Guidelines; 107, 108, 110, 111, 237, 240, 241 -> CAN-TBI)
+- 107 depression after stroke or brain injury: urgent psychiatric review added as an option, oversight B -> C
+- 142 child with neuromuscular weakness: breath stacking with manual assisted cough added as an option
+- 220 walking program after stroke: tongue stimulation device (PoNS, cleared June 2026) added, with FDA source
+- 36 burn splinting (Local policy kept): positioning recommendations C15 attached
+Dropped: 187 (spasticity drugs in pregnancy) repeats 159.
+Added (10): stopping seizure prevention a week after brain injury; clot prevention after a brain bleed on the rehab unit; surgery referral for lumbar spinal stenosis; feeding tube timing in motor neuron disease; knee arthritis injection or nerve ablation; complex regional pain syndrome; arm lymphedema after breast cancer; child's return to school after concussion; personal powered exoskeleton; center or home cardiac rehab.
+Local policy rows checked (23): all kept as Local policy; no North American guideline body fits, ids attached where a review is on file (36, 88).
+
+Facts looked up (8 searches)
+- Ontario Neurotrauma Foundation closed 31 March 2021; adult concussion guideline is now the Living Concussion Guidelines; moderate to severe guideline is CAN-TBI. https://www.sciontario.org/?p=14650 ; https://kite-uhn.com/brain-injury/en/onf-and-inesss ; https://concussionsontario.org/concussion/about
+- ARC-EX: home use cleared 14 Nov 2025 (K251821), so row 206 "clinic then home" is current. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251821.pdf
+- Personal exoskeletons sit in the Medicare brace benefit from 1 Jan 2024; payment rate set April 2024. https://ir.rewalk.com/news-releases/news-release-details/medicare-coverage-solidified-rewalk-personal-exoskeleton ; https://golifeward.com/medicare
+- VA/DoD post-acute mild brain injury guideline is still version 3.0, June 2021. https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/rehab/mtbi/
+- BrainScope TBI (K183241): aid for adults 18-85, coma score 13-15, within 72 hours, being considered for head CT; row 58 readiness 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf18/K183241.pdf
+- Neurocritical Care Society 2024 seizure prophylaxis guideline: if used, levetiracetam and 7 days or less. https://link.springer.com/10.1007/s12028-023-01907-x
+- PoNS cleared for chronic stroke gait deficit, June 2026; Xeomin and Botox child arm spasticity labels widened to cerebral palsy, June 2026 (row 55 is calf, unchanged). https://www.neurologylive.com/view/fda-clears-pons-device-stroke-rehabilitation-expanding-neurostimulation-beyond-ms-indication ; https://practicalneurology.com/news/xeomin-label-expanded-for-pediatric-upper-limb-spasticity-associated-with-cerebral-palsy/2487631/
+- Phagenyx De Novo (DEN220025) for severe dysphagia after stroke; row 152 option stands. https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN220025.pdf
+
+What a human specialist should check first
+1. Sources of the 10 added rows were written from memory, not opened: NASS stenosis, AAN and Canadian ALS, AAOS and rheumatology knee, the complex regional pain guideline, APTA lymphedema, AHA home cardiac rehab.
+2. Row 220: the PoNS option rests on news reports of the June 2026 clearance; confirm the FDA record and that it belongs beside standard gait training.
+3. Row 102: a time-limited opioid trial is still listed for chronic back pain; VA/DoD wording may argue for removing it.
+4. Paralyzed Veterans guideline rows (about 25) carry no id because only the publications list (B7) is on file; open the individual guidelines.
+5. Six rows list seven inputs (19, 50, 58, 183, 212, 237); left as written.
+6. Heterotopic ossification, storming and post-traumatic hydrocephalus rows rest on Local policy and reviews only.

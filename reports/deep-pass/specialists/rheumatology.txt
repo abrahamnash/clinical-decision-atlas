@@ -1,0 +1,22 @@
+Rheumatology review notes
+Rows read: 254. Accepted as they stand: 218. Fixed: 34. Dropped: 2. Added: 8.
+Of the 34 fixes, 21 only attach a guideline id already on file (ACR lupus nephritis, reproductive health, vasculitis, vaccination, rheumatoid arthritis, IgG4); 13 change content: source (5), options (4), merged duplicate (2 rows absorbed), maturity (1), question form (1), oversight raised to C (1, lupus pericarditis with heart compression).
+All 55 "Local policy" rows checked: 3 moved to a named North American source (rows 23, 150, 240). Most of the rest are legitimately Local policy because only European (EULAR) guidance exists (Behcet, pseudogout treatment, Raynaud, scleroderma kidney crisis and skin, reactive arthritis, pre-rheumatoid arthritis).
+
+Facts looked up (8 lookups)
+1. Avacopan: CDER proposed withdrawal 27 April 2026; drug still marketed pending hearing; liver-injury label update May 2026. Row 14 is current. https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos ; https://www.federalregister.gov/documents/2026/04/30/2026-08455/chemocentryx-inc-proposal-to-withdraw-approval-of-new-drug-application-for-tavneos-avacopan-capsule
+2. Obinutuzumab approved for moderate to severe lupus 4 December 2026 (label does not support severe active brain lupus); subcutaneous anifrolumab pen approved April 2026; litifilimab missed its lupus endpoints. Row 127 is current. https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus ; https://www.healio.com/news/rheumatology/20261204/fda-approves-gazyva-for-adults-with-systemic-lupus-erythematosus
+3. Brepocitinib (Lisraya) approved for adult dermatomyositis 27 August 2026. Row 153 is current. https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults
+4. Ianalumab (Khondaya) approved for severe Sjogren disease 15 December 2026. Row 220 is current. https://www.healio.com/news/rheumatology/20261215/fda-approves-ianalumab-as-first-targeted-therapy-for-sjgrens-disease
+5. Secukinumab approved for polymyalgia after steroid failure or intolerance, 17 November 2026; sarilumab since 2023. Row 165 is current. https://www.healio.com/news/rheumatology/20261117/fda-approves-cosentyx-for-adults-with-polymyalgia-rheumatica
+6. Deucravacitinib approved for psoriatic arthritis March 2026; tildrakizumab decision date was 29 October 2026 (outcome not confirmed by me). https://www.rheum-live.com/view/first-half-2026-rheumatology-recap ; https://www.rheum-live.com/view/what-we-re-looking-forward-rheumatology-h2-2026
+7. AHA/ASA 2024 primary stroke prevention guideline has an antiphospholipid section; used as source for row 23. I confirmed the section exists, not the exact wording on aspirin. https://pubmed.ncbi.nlm.nih.gov/39429201/
+8. 2025 approvals already reflected in rows (inebilizumab for IgG4 disease, upadacitinib for giant cell arteritis, sublingual cyclobenzaprine, vagus nerve stimulator for rheumatoid arthritis). https://www.rheum-live.com/view/rheumatology-in-2025-year-in-review
+
+What a human specialist should check first
+1. Row 14 (avacopan): the FDA hearing outcome could make this row obsolete at any time.
+2. Row 23 source: confirm the AHA/ASA primary prevention wording on aspirin for antibody carriers without clots.
+3. Row 240 source: the 2013 Scleroderma Foundation/PHA screening recommendations are old; confirm no newer North American document.
+4. JAK inhibitor placement in rows 44, 189, 190, 191: labels require prior TNF inhibitor failure; I fixed 44 and 190 only.
+5. New rows on Kawasaki disease (steroids up front, fever after immune globulin) overlap pediatrics and cardiology; confirm ownership. Lupus nephritis and ANCA induction choices sit in Nephrology, osteoarthritis in Orthopedics, Pneumocystis and hepatitis B prevention elsewhere.
+6. Row 187 may need tildrakizumab confirmed, and rows 180-185 (pseudogout) and 243/250 (scleroderma kidney crisis) rest on no North American guideline.

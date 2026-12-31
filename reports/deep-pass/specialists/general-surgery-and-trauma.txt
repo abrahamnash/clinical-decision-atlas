@@ -1,0 +1,21 @@
+General surgery and trauma: specialist review of the deep pass
+
+Counts: 248 rows read. Accepted as they stand 222. Fixed 26. Dropped 0. Added 12. check.py review: OK.
+Fixes by type: guideline id missing where the guide was already on file 14; source body did not cover the question 3; readiness (maturity) overstated 3; stage 2; oversight raised to C 1; wrong problem label 1; input that does not change the answer 2; options out of step with trials 1.
+Adds: incidental gallbladder cancer; route for infected pancreatic necrosis; surgery for lower gut bleeding; bowel preparation before colorectal surgery (guide C4 was collected but unused); limb artery injury work-up; three newborn defects (gastroschisis, diaphragm hernia, esophageal atresia; planned in the deep pass but never written); acute gut artery blockage; alcohol screening after injury; fever without a spleen; heparin around abdominal surgery.
+
+Facts looked up (6 of 12 lookups used)
+1. Claire OCT System (row 83): FDA premarket approval P250008, 3 March 2026, adjunct to standard margin evaluation of lumpectomy tissue, not for diagnosis. Maturity 3 stands. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250008
+2. a2z-Unified-Triage (row 3): 510(k) K252366, 24 Nov 2025, worklist triage for seven abdomen-pelvis CT findings including free air and small bowel obstruction. Maturity 3 stands. Two later devices from the same firm (Abdo-Triage, Omni-Triage with bowel perforation) were cleared in 2026; the row names only the first. https://fda.innolitics.com/device/K252366 ; https://www.itnonline.com/content/a2z-radiology-receives-fda-approval-a2z-omni-triage
+3. Andexxa (andexanet alfa): US sales ended 22 Dec 2025 after an FDA safety communication. Rows 38 and 163 correctly omit it; no change. https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication
+4. Ezplaz freeze-dried plasma (row 36): FDA licensed 29 July 2026 for adults when other plasma is not available. Option wording stands. https://fda.gov/news-events/press-announcements/fda-licenses-first-ever-freeze-dried-plasma-product-us
+5. FiiRST-2 (row 41): factor concentrates not superior to plasma, stopped for futility; CRYOSTAT-2 found no benefit of early empiric cryoprecipitate. Options reordered and narrowed. https://pubmed.ncbi.nlm.nih.gov/40982282/
+6. EAST aortic balloon guideline 2025 (rows 39, 40): conditionally against in unstable patients with bleeding below the diaphragm, conditionally for in traumatic arrest. Option order already matches; no change. https://pubmed.ncbi.nlm.nih.gov/40166770/
+
+What a human specialist should check first
+1. Rows 40 and 39: whether the aortic balloon should remain a listed option for shock at all, given the EAST conditional recommendation against.
+2. Row 41 and row 36: fibrinogen and plasma product options against the local massive transfusion protocol.
+3. Rows 173 and 176: I replaced the source with WTA and EAST penetrating neck documents from memory; no guide id is on file for them.
+4. The three newborn rows and the gut artery row are new and cite APSA, the Canadian diaphragm hernia collaborative or local policy without a document opened.
+5. Maturity 2 rows resting on a grade rather than a score (49 spleen, 120 cholecystitis, 160 older-adult triage, 183 belly pressure) were left; a stricter reader may lower them.
+6. Rows 126 and 127 (bile duct injury timing and referral) overlap in options; kept as two decisions.

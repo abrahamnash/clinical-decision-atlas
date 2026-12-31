@@ -1,0 +1,30 @@
+t2-01|Right|Real viable-pregnancy trauma disposition; tracing, contractions, bleeding and mechanism drive 4-6 h versus 24 h monitoring; clinician-decides is safe.|
+t2-02|Right|Real pathologic-discharge decision; MRI, duct excision and surveillance match ACR criteria; ductography is now a minor alternative.|
+t2-03|Right|Real perinatal decision; ACOG Clinical Consensus 10 (2025) is current; severity and co-use determine referral; reporting rules are relevant.|
+t2-04|Right|Real ED disposition; inputs match EAST and SOGC triggers for prolonged monitoring; options realistic. Overlaps t2-01.|
+t2-05|Right|Core ED question; HINTS-type exam by trained clinician is validated; GRACE-3 current; options and clinician-decides oversight are sound.|
+t2-06|Needs a fix|Real decision, but ACOG perinatal mental health guidance does not cover acute agitation; diphenhydramine and combined therapy missing.|Source: AAEP Project BETA agitation consensus (plus ACEP); add options "haloperidol plus lorazepam or diphenhydramine" and note oral offer first.
+t2-07|Right|Real first-line choice; CANMAT/ICOCS 2025 OCD guideline exists and is current; severity, access and comorbidity change the answer.|
+t2-08|Right|Real postadrenalectomy decision; degree of hypercortisolism and postoperative cortisol decide; AAES 2022 and Endocrine Society sources fit.|
+t2-09|Right|Real recurrence decision after nonoperative care; appendicolith, abscess and fitness matter; options realistic; SAGES guideline current.|
+t2-10|Right|Real disposition judgement; lactate trend, pressor need and source control matter; validated scores exist; no FDA product for this exact question.|
+t2-11|Right|Real intraoperative decision; ischemia time, combined venous injury and examinability drive prophylactic fasciotomy; WTA and AAOS apply.|
+t2-12|Right|Real post-discharge planning decision; inputs fit; options match VA/DoD 2024 follow-up and caring-contact recommendations.|
+t2-13|Right|Real neck-breather emergency; laryngectomy versus tracheostomy unknown, so oxygen to both sites first is correct; options sound.|
+t2-14|Right|Real and dangerous; FDA 2020 clozapine hypomotility warning supports urgent assessment; red-flag inputs separate the options.|
+t2-15|Right|Real decision; ADA 2024 consensus reserves bicarbonate for pH below 7.0; potassium and pH inputs are the right ones.|
+t2-16|Right|Real ED procedure choice; depth, skin integrity, perfusion and site decide depilatory, incision or theatre; no national guideline exists.|
+t2-17|Right|Real test-ordering decision; exposure, symptoms, urine and renal markers change yield; AAST consensus exists; suggest-and-confirm is safe.|
+t2-18|Right|Real repair-or-refer decision; cartilage, vermilion border, tissue loss and hematoma are the correct discriminators.|
+t2-19|Needs a fix|Real decision, but it is a treatment choice, published guidance exists, and liver function testing is missing from inputs.|Stage 6; source: CIRSE 2024 standards on portal/hepatic vein embolization and E-AHPBA-ESSO-ESSR liver function consensus; add input "liver function test (e.g. indocyanine green)"; name ALPPS within staged resection.
+t2-20|Right|Real time-critical decision; omitting andexanet is correct since US withdrawal December 2025; drug-specific options are realistic.|
+t2-21|Right|Real protocol choice; accelerated theta-burst is FDA-cleared; seizure risk, urgency and coverage change the answer; CANMAT 2023 covers it.|
+t2-22|Right|Real time-critical step; breathing, tone and heart rate at 60 seconds decide ventilation; matches neonatal resuscitation algorithm.|
+t2-23|Right|Real triage; Kanavel signs and bite mechanism separate surgical tenosynovitis from cellulitis; options realistic; clinician decides.|
+t2-24|Right|Real diagnostic question; listed features are the recognised bipolarity markers; validated screeners exist; options and oversight are safe.|
+t2-25|Right|Real ED decision; instability, operator skill, coagulopathy and cause (dissection, trauma) decide drainage versus transfer or surgery.|
+t2-26|Needs a fix|Real PDSS decision, but subcutaneous olanzapine (Weltruza, FDA October 2026) has its own label and no observation requirement.|Source: add "FDA: Weltruza (subcutaneous olanzapine) label" beside the olanzapine pamoate label; state that the 3-hour observation and REMS apply only to the intramuscular pamoate product.
+t2-27|Right|Real controversy; age, mesenteric base width, imaging certainty and heterotaxy heart disease drive Ladd versus observation; APSA review applies.|
+t2-28|Right|Real decision; age, defect size and incarceration decide; AAP Section on Surgery advises waiting until age 4-5.|
+t2-29|Right|Real and commonly missed; non-healing, induration, nodes and immunosuppression mandate biopsy; options realistic with a safety-netted trial.|
+t2-30|Right|Real, values-laden decision; relapse history, severity and current drug drive it; ACOG 2023 guidance current; clinician decides.|

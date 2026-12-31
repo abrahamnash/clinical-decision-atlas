@@ -1,5 +1,7 @@
 # Super prompt: go deeper, one condition at a time
 
+> **Update, 31 December 2026.** The deep pass across all 37 specialties used the four briefs in [`deep/`](deep/) instead of this prompt. This one is still useful for a single condition. Two lessons from that pass: have reviewers judge about 25 decisions at a time, not 250, and give documents by their ID in `data/guidelines.csv`.
+
 The first pass lists the main decisions in every specialty. This prompt takes one condition and maps every decision in its care, each tied to a guideline that has been opened. Paste everything below the line into Claude Code, opened in this repo.
 
 ---

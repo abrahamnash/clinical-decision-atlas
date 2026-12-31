@@ -1,0 +1,25 @@
+z5-01|Right|Real hepatology decision; pattern, bilirubin/INR, timeline and serology drive it; RUCAM/Hy's law support maturity 2; clinician decides.|
+z5-02|Right|Real referral decision; admissions, non-adherence and homelessness are the accepted triggers for assertive community treatment; options realistic.|
+z5-03|Right|Sound ward approach: stability check, ECG, treat the cause before the rate; matches AHA tachycardia algorithm; clinician decides.|
+z5-04|Right|Current after MARS2 and the 2025 ASCO update: surgery only for selected early epithelioid disease; non-surgical option listed.|
+z5-05|Right|Real radiation decision; 45 Gy twice daily versus 66-70 Gy once daily both accepted; inputs change the choice.|
+z5-06|Needs a fix|Real diagnostic problem, but the commonest non-dental toothache cause, jaw muscle and joint pain, is missing, as is trigeminal neuralgia.|Add options "Jaw muscle or joint pain care" and "Refer for nerve pain (trigeminal neuralgia)"; add input "chewing-muscle tenderness, electric-shock triggers".
+z5-07|Needs a fix|Real burn ICU decision, but bladder pressure and missed causes are inputs with no matching option; it is a treatment choice, not monitoring.|Add option "Treat the cause: abdominal decompression, escharotomy, cyanide antidote, bleeding control"; change stage 8 to 6.
+z5-08|Right|Matches ACR manual and ATA: avoid in thyroid storm, plan cover in overt disease, time contrast around radioiodine.|
+z5-09|Right|ScanNav Anatomy PNB holds FDA De Novo (2022) for highlighting block anatomy before needling; clinician decides; options sensible.|
+z5-10|Right|Real decision in ASAM/AAAP 2024 guideline; ongoing use, prior primary psychosis and episode danger properly drive taper versus continue.|
+z5-11|Right|Real ED imaging decision; frailty, rib count, oxygen and anticoagulant change CT yield and disposition; sources current.|
+z5-12|Right|Matches CDC 2021: test of cure for throat infection at 7-14 days, retest at three months, culture for suspected failure.|
+z5-13|Right|CINA-CSpine is FDA-cleared (2024) triage software; flag prompts urgent read, clinician decides; collar kept in every option.|
+z5-14|Right|Matches NIAID addendum thresholds: tiny wheal home feeding, moderate supervised feeding, large refer; inputs appropriate.|
+z5-15|Needs a fix|Real trauma decision with sound options, but "Local policy" is not a guidance body when published guidance exists.|Replace source with "WSES: pelvic trauma; EAST: pelvic fracture hemorrhage"; add input "sphincter injury".
+z5-16|Needs a fix|Real decision, but AAP replaced its 2014 report in February 2026: cooling started 6-24 hours has small benefit, not simply unproven.|Reword option to "Cool if under 24 hours (small expected benefit)"; add "No cooling beyond 24 hours"; add input "gestational age 36 weeks or more"; cite AAP 2026 clinical report.
+z5-17|Right|Real medication-error decision; dose, timing, physiology and antidote risk drive it; poison centre in options; clinician decides.|
+z5-18|Right|Real follow-up decision; 2026 AHA/ACC acute PE guideline covers post-PE screening; perfusion scan after echo is standard.|
+z5-19|Right|Matches McMaster CAPS guideline and ASFA: anticoagulation plus steroids with plasma exchange or immune globulin; clinician decides.|
+z5-20|Right|Real thoracic decision; fistula status, sepsis and flap availability choose between window, flap, Clagett closure or drain.|
+z5-21|Right|Matches ASPS practice parameter; taped field test, lid margin height and brow position separate blepharoplasty, ptosis repair and brow lift.|
+z5-22|Right|Correct: test only idiopathic, heritable or drug-induced PAH, not unstable or veno-occlusive disease; responders need repeat catheterization.|
+z5-23|Right|Matches AAD Choosing Wisely: confirm fungus before oral antifungals; psoriasis and trauma mimic it; options realistic.|
+z5-24|Right|Real referral decision; early progressive diffuse disease with lung involvement fits transplant criteria; heart involvement and smoking exclude.|
+z5-25|Right|Real pediatric neurosurgery choice covered by CNS 2023 guideline; bone-only versus duraplasty trade reoperation against leak risk.|

@@ -4,36 +4,44 @@ Last updated 31 December 2026. Start here to pick up the work in a new chat.
 
 ## State
 
-- **Active project.** Version 0.3: 2,758 decisions, 37 specialties, 1,357 clinical problems.
+- **Active project.** Version 0.4: 9,945 decisions, 37 specialties, about 1,950 clinical problems. The deep pass is finished.
+- 6,799 decisions (68%) name at least one of 2,961 documents. The rest name only a body, or "Local policy".
 - The 3D map is `map/index.html`. Every specialty has a page in `specialties/`.
-- The first pass did not meet its own bar. In a blind test, 41 of 68 decisions were right, 27 needed a change and none were wrong. The bar is 90%.
+- **It does not meet its own bar.** In the last blind test, 122 of 148 decisions were right (82%), 26 needed a change and none were wrong. The bar is 90%.
 - No clinician has reviewed anything.
+
+## What the deep pass taught us
+
+- Looking up guidance before writing raised the blind score from 60% to about 84%.
+- A second AI examiner reading 250 decisions at a time changed the substance of 4% of them, and the blind score didn't move. Blind judges reading 25 at a time find faults in 17%. **Small batches find more.**
+- About half of the new decisions had no guideline attached when written. Often a fitting one was already on file.
 
 ## Next step
 
-Run the deeper pass on 8 to 10 conditions in one specialty. Hematology is suggested, because it holds the diseases most often confused with Gaucher disease. Paste [`prompts/super_prompt.md`](prompts/super_prompt.md) into a new Claude Code session opened in this repo, and set CONDITIONS.
+Put one specialty in front of a clinician. Pick the smallest useful piece: 25 decisions, about 30 minutes. Compare the clinician's verdicts with the AI judges' before spending more on AI checking.
 
-- **The rule that changed:** open the current guideline before writing a decision. Most faults came from guidelines named from memory.
-- **Stop if** fewer than 27 of 30 sampled decisions are right. Fix the instructions before going on.
-- **Size:** about 150 decisions for the trial. The whole of medicine might be 15,000 to 25,000, at several times the usage of the first pass. That is a rough estimate.
+If more AI checking is wanted, have one agent judge 25 decisions at a time with [`prompts/blind_test.md`](prompts/blind_test.md), and apply its fixes. That is about 400 agents for the whole Atlas, so start with one specialty.
 
 ## Waiting on Abraham
 
-- Which specialty goes first?
 - Which two or three clinicians could review their own specialty?
 - When should this repo go public? Once it is, GitHub Pages can serve the 3D map as a live link.
 
-## How specialties were merged
+## How the data fits together
 
-Agents write rows to `data/deep/`. When two specialties held the same decision, one row was kept and the other specialty was listed in `data/shared.csv`. For new rows, use [`prompts/find_duplicates.md`](prompts/find_duplicates.md) and add the matches to that file by hand. The one-off script used the first time isn't here, and isn't needed.
+- `data/deep/*.txt` is the source. The three scripts in the README build everything else.
+- `data/ids.csv` holds permanent IDs. Never reuse one. `data/retired_ids.csv` says where old ones went.
+- `data/guidelines.csv` lists the documents. `opened` says how far AI read each one. `checked` says whether PubMed or Crossref has the same title for that link. `flag` marks a document that is retired, replaced or under question.
+- `data/shared.csv` and `data/links.csv` join specialties.
+- `prompts/deep/` and `scripts/deep/` hold the agents' instructions and the checks they ran. They expect a scratch folder called `work/`, which isn't kept.
 
 ## Known gaps
 
-- 481 decisions are draft only. They were added by the specialist reviewers, and nobody has checked them.
-- 110 smaller guideline bodies, about 5% of all source mentions, have no web link yet. `scripts/build_map.py` lists them.
-- Guideline names are bodies and topics, not dated documents.
-- Emergency medicine, cardiology and rare disease had an earlier, lighter process and weren't in the blind test.
-- `reports/specialists/` says what each reviewer couldn't check and what a human should look at first.
+- Most documents were read only as abstracts, or seen only in search results.
+- Pages of the AUA, NCCN and AAO were not opened, because their terms bar AI use.
+- The 2026 hypertrophic cardiomyopathy guideline carries a notice of concern from its journal (23 December 2026). Those decisions rest on the 2024 version.
+- Homepages of about 300 smaller bodies were filled in from memory and not opened, and 37 have none. In `data/sources.csv` they are marked `check_terms`.
+- `reports/deep-pass/specialists/` says what each reviewer couldn't check and what a human should look at first.
 
 ## Rules to keep
 

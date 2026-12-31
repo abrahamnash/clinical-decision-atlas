@@ -1,0 +1,31 @@
+infect-003	guideline id	Release a tuberculosis patient from airborne isolation?
+infect-075	guideline id	Restart antibiotics in an ICU patient when fever returns soon after they were stopped?
+infect-004	guideline id	Stop broad antibiotics at 48 hours when cultures are negative but the source is unclear?
+infect-080	guideline id	Hold antibiotics until a brain abscess is aspirated, or start them now?
+infect-082	guideline id	Which first antibiotics for a brain abscess, by likely source?
+infect-083	guideline id	Change a brain abscess from intravenous to oral drugs, or stop, when the scan still shows a ring?
+infect-110	guideline id	Start steroids or immune globulin for possible autoimmune encephalitis before infection tests are back?
+infect-111	guideline id	Stop acyclovir after one negative herpes test of the spinal fluid?
+infect-116	guideline id	Which first drug for suspected typhoid in a returned traveler?
+infect-130	guideline id	Stop or continue antibiotics after a heart pump driveline infection improves?
+infect-162	guideline id	Which infection checks before starting a biologic, high-dose steroid or targeted immune drug?
+infect-192	guideline id	What next when the tuberculosis blood test is indeterminate or borderline?
+infect-216	guideline id	Accept an organ from a donor with a bloodstream infection or meningitis?
+infect-238	guideline id	Give linezolid to a patient taking an antidepressant or methadone?
+infect-244	guideline id	Test and treat for bird flu a patient who is ill after contact with sick cattle or poultry?
+infect-059	guideline id	Is this emergency patient with a blood culture ordered at high risk of sepsis within 24 hours?
+infect-279	guideline id	Add exchange transfusion to drug treatment for severe babesiosis?
+infect-183	guideline id	Which antifungal prevention during acute leukemia, donor stem cell transplant or graft-versus-host disease?
+infect-204	guideline id	Give a preventive antibiotic during chemotherapy expected to cause long neutropenia?
+infect-286	guideline id	Which tablet for a woman's bladder infection resistant to the usual drugs?
+infect-232	guideline id	Use an older drug instead of a newest one for a carbapenem-resistant urinary infection?
+infect-013	Maturity 2 without a validated score for stopping; set to 1	Stop pneumonia antibiotics at day 3 to 5 or continue the course?
+infect-044	Stage wrong: choosing a lumbar puncture is test selection	Do a lumbar puncture in syphilis with eye, ear or neurologic symptoms?
+infect-237	Stage and kind wrong: contact screening is prevention, verb is screen	Screen roommates and unit when a resistant organism is found after days without precautions?
+infect-219	Wrong problem: treatment row filed under prevention	Treat suspected Pneumocystis pneumonia before a lung sample is taken?
+infect-220	Wrong problem: treatment row filed under prevention	Add steroids for Pneumocystis pneumonia in a patient without HIV?
+infect-195	Wrong problem: pelvic bone under pressure ulcer is not long bone	Give antibiotics for bone infection under a pressure ulcer when no flap surgery is planned?
+infect-196	Wrong problem: covers any bone or joint, not long bone	Use oral instead of intravenous antibiotics for bone or joint infection in an adult?
+infect-217	Source: no ASTCT Epstein-Barr guideline exists; row is organ transplant	Does a rising Epstein-Barr virus level after transplant need action before a lump or fever appears?
+infect-252	Input about a newborn does not belong to this patient	Which protection after chickenpox exposure in a pregnant or immune-suppressed person without immunity?
+infect-270	Two choices folded: second dose and monitoring are not rivals	Add a second penicillin dose a week later for early syphilis in pregnancy?

@@ -1,0 +1,22 @@
+nutrit-002	guideline id	Delay major elective surgery to treat malnutrition first?
+nutrit-004	guideline id	Refer an adult with obesity to an intensive behavior program, or counsel in clinic?
+nutrit-085	Patient wish and values decide; oversight should be C	Raise weight again when a patient has asked not to discuss it?
+nutrit-064	Source replaced by 2026 faltering weight guideline	Admit an infant with poor weight gain, or manage with a feeding plan at home?
+nutrit-090	guideline id	Judge weight on a cerebral palsy chart or a standard chart in a child with cerebral palsy?
+nutrit-104	Stage wrong: choosing the operation plan is treatment choice	Plan one operation or two stages for a body mass index above 60?
+nutrit-107	Filed under wrong problem; epilepsy diet is not diabetes	Which feeding plan when a child on a ketogenic diet is too ill to eat?
+nutrit-108	Filed under wrong problem; epilepsy diet is not diabetes	Continue a child's ketogenic diet for epilepsy after a few months, or stop it?
+nutrit-012	Missing option: laparoscopy when imaging is negative but signs persist	Reoperate without imaging for fast heart rate and pain days after weight-loss surgery?
+nutrit-133	guideline id	Use liquid nutrition before bowel surgery in a malnourished adult with Crohn's disease?
+nutrit-134	Second source statement could not be confirmed to exist	Which step next when a chyle leak continues on a very low fat diet?
+nutrit-022	guideline id	Reposition a new nose or mouth feeding tube based on its tip position on x-ray?
+nutrit-146	guideline id	Unblock a clogged feeding tube at the bedside, or replace it?
+nutrit-157	guideline id	Offer a drug to raise a low breast milk supply?
+nutrit-033	guideline id	Remove or save the line when a home intravenous nutrition patient has a bloodstream infection?
+nutrit-167	guideline id	Which plan to prevent oxalate kidney stones in short bowel with the colon in place?
+nutrit-198	guideline id	Give a sugar drink shortly before surgery to a patient with diabetes?
+nutrit-199	guideline id	Let a patient eat on the first day after bowel surgery, or wait for bowel movement?
+nutrit-224	guideline id	Hold a GLP-1 drug before elective surgery or sedated endoscopy?
+nutrit-233	guideline id	Which workup for fast weight gain after treatment of a tumor near the pituitary?
+nutrit-069	guideline id	Give IV thiamine before test results in a confused malnourished or alcohol-dependent adult?
+nutrit-066	Two choices folded: fortifier type and timing	Which fortifier should be added to human milk for a very preterm baby?

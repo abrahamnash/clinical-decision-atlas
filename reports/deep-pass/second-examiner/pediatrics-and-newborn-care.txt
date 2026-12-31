@@ -1,0 +1,28 @@
+pediat-079	guideline id	Give immune globulin to a newborn whose mother has chickenpox around birth?
+pediat-081	guideline id	Support breastfeeding when a mother with HIV on treatment wants to breastfeed?
+pediat-103	guideline id	Refer a teenager who fainted to cardiology, or reassure after an ECG?
+pediat-122	guideline id	Try a bronchodilator or saline mist in a wheezing infant with bronchiolitis, or suction alone?
+pediat-127	guideline id	Treat as simple constipation or test for a hidden cause in a constipated child?
+pediat-012	guideline id	Order a head CT or observe a child after a blow to the head?
+pediat-160	guideline id	Give measles and chickenpox vaccines now or wait after immune globulin or steroids?
+pediat-060	guideline id	Return a teenager to full sport after a concussion?
+pediat-172	guideline id	Send home, observe or admit a child with croup after a steroid dose?
+pediat-179	guideline id	Use CPAP or a breathing tube first for a very preterm baby just after birth?
+pediat-025	guideline id	Admit a teenager with anorexia for medical stabilization?
+pediat-186	guideline id	Book retinopathy eye exams for a preterm baby, and when is the first one due?
+pediat-201	guideline id	Order an ultrasound today for a young baby with forceful milky vomiting?
+pediat-036	guideline id	Give vaccine or immune globulin to a baby exposed to measles?
+pediat-231	guideline id	Order a hip ultrasound for a baby born breech or with an uncertain hip exam?
+pediat-271	guideline id	Give preventive fluconazole to an extremely preterm baby with a central line?
+pediat-274	guideline id	Remove a newborn's central line, or treat through it, after a positive blood culture?
+pediat-297	guideline id	Give iron to a child with restless sleep or leg discomfort and a low-normal ferritin?
+pediat-068	guideline id	Offer buprenorphine to a teenager with opioid use disorder?
+pediat-110	AAOS/POSNA publish no guidance on bow legs	Watch, X-ray or refer a young child with bow legs or knock knees?
+pediat-184	wrong problem; no AAOS/POSNA toe-walking guidance exists	Watch, treat or investigate a child over three who still walks on tiptoe?
+pediat-138	choosing an added drug is stage 6; IDSA guideline attached	Give dexamethasone with the first antibiotic to a child with likely bacterial meningitis?
+pediat-219	no validated model for this testing choice	Order reading disorder testing now, or give extra reading help first, for a struggling young reader?
+pediat-228	prognostic scores do not settle a values decision	Continue or withdraw intensive care for a newborn with severe brain injury after cooling?
+pediat-289	values decide and infant death is at stake	Which sleep plan with a breastfeeding parent who intends to share a bed with the baby?
+pediat-220	maturity 0 legal choice resting on family values	Which school plan to request for a child missing class because of a long illness?
+pediat-299	shared values decision, like other clearance rows	Clear a teenager with one kidney for contact sport?
+pediat-296	AASM has no parasomnia guideline; named the real one	Order a video EEG for night-time screaming or thrashing, or reassure?

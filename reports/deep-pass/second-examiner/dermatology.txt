@@ -1,0 +1,28 @@
+dermat-076	guideline id	Stop isotretinoin when mood worsens during treatment?
+dermat-078	filed under actinic keratosis; decision is skin cancer prevention	Start nicotinamide tablets for a person who keeps getting sun-related skin cancers?
+dermat-079	biopsy-first decision belongs to stage 3, like similar rows	Biopsy a rough scaly lower lip or treat the whole lip first?
+dermat-098	guideline id	Image the brain, heart or spine of a baby with a large segmental hemangioma?
+dermat-010	guideline id	Is a red swollen lower leg cellulitis, or a noninfectious mimic?
+dermat-118	guideline id	Which treatment for dermatomyositis that is active in the skin but not the muscles?
+dermat-015	tick exposure missing though it decides the tick-borne option	Give antibiotics before any tests to a patient with fever and a nonblanching purple rash?
+dermat-021	guideline id	Measure bile acids or take a skin biopsy for severe itch in late pregnancy?
+dermat-140	guideline id	Biopsy a thick, sore or ulcerated patch in an adult woman's vulvar lichen sclerosus?
+dermat-141	no CUA statement on adult male lichen sclerosus exists	Circumcise a man with foreskin lichen sclerosus, or continue strong steroid cream?
+dermat-153	surveillance after surgery is follow-up, stage 9	Add circulating tumor DNA blood tests to scans after melanoma surgery?
+dermat-160	surveillance after treatment is follow-up, stage 9	Follow Merkel cell carcinoma with blood tests as well as scans?
+dermat-029	guideline id	Call a surgeon tonight for skin infection with pain out of proportion?
+dermat-163	guideline id	Start a biologic for psoriasis when a blood test shows past hepatitis B?
+dermat-177	guideline id	Test for Lynch syndrome in a person with a sebaceous skin tumor?
+dermat-040	guideline id	Treat all contacts at once when one care home resident has scabies?
+dermat-191	guideline id	Is itch a month after scabies treatment ongoing infestation or an after-effect?
+dermat-193	guideline id	Scan a soft lump that looks like a lipoma before removing it?
+dermat-195	guideline id	Inject, drain or remove a red swollen skin cyst?
+dermat-041	diagnostic score does not answer the admission question	Admit a patient with rash, fever and facial swelling weeks after starting a new drug?
+dermat-053	no validated score for stopping drugs before diagnosis	Stop every nonessential drug now for a new rash with skin pain or mouth sores?
+dermat-203	guideline id	Send in a person with shingles who develops confusion, severe headache or weakness?
+dermat-042	AAO has no eye shingles management statement, only vaccine policy	Get same-day eye review for shingles on the forehead or nose?
+dermat-047	cream option missing for a frail patient	Leave a slow-growing basal cell cancer untreated in a frail older person?
+dermat-050	guideline id	Continue blood thinners through skin cancer surgery?
+dermat-225	guideline id	Start antibiotics for a red, sore wound a few days after skin surgery?
+dermat-227	verb is refer, so kind is contact	Refer for donor stem cell transplant in advanced skin lymphoma, and how soon?
+dermat-244	giant birth mole filed under suspicious lesion, not birthmarks	Order a brain and spine MRI for a baby born with a giant mole?

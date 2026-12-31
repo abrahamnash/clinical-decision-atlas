@@ -4,32 +4,92 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/plastic-surgery-and-burns.md)
 
-**66 decisions across 28 clinical problems.** Open a problem to see its decisions, in order of care.
+**249 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 30 · 🔺 Clinician decides: 36
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 115 · 🔺 Clinician decides: 134
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Breast implant problem</b> (3)</summary>
+<summary><b>Breast implant problem</b> (10)</summary>
 
 **🟡 Sample new fluid around a breast implant years after surgery?**
 
 - *When:* Choose tests
-- *Options:* aspirate and send lymphoma markers / treat as infection and aspirate / repeat ultrasound soon if trace fluid
+- *Options:* aspirate and send lymphoma and squamous cancer markers / aspirate plus biopsy of any mass / drain and culture as infection with cancer markers added / repeat ultrasound soon if trace fluid
 - *It depends on:* years since placement, implant surface, swelling or mass, trauma, fever, ultrasound
 - *AI today:* Early research
-- *Guidance to check:* NCCN: T-cell lymphomas; FDA: breast implants
+- *Guidance to check:* ASPS: breast implant-associated lymphoma; FDA: breast implants
+- *Documents:* [UPDATE: Reports of Squamous Cell Carcinoma (SCC) in the Capsule Around Breast Implants - FDA…](https://www.fda.gov/medical-devices/safety-communications/update-reports-squamous-cell-carcinoma-scc-capsule-around-breast-implants-fda-safety-communication) (2023); [Breast Implant-Associated Malignancies: Current Recommendations for Workup and Management](https://doi.org/10.1097/prs.0000000000012796) (2026)
 - <sub>`plasti-001`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead with first breast implants after the boxed warning and checklist talk?**
+
+- *When:* Choose treatment
+- *Options:* go ahead after time to think / lift or fat grafting instead / postpone / decline
+- *It depends on:* age and approved age for implant type, autoimmune disease, family breast cancer, accepts repeat surgery and imaging, mental health, pregnancy plans
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: breast implants
+- *Documents:* [What to Know About Breast Implants](https://www.fda.gov/consumers/consumer-updates/5-things-know-about-breast-implants) (2023)
+- <sub>`plasti-067`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a hard, tight breast implant, or leave it alone?**
+
+- *When:* Choose treatment
+- *Options:* watch / remove capsule and change implant / change implant position with or without mesh / remove implant without replacing it
+- *It depends on:* pain, shape change, years since placement, past radiation, new fluid or mass, implant above or under muscle
+- *AI today:* Early research
+- *Guidance to check:* FDA: breast implants
+- <sub>`plasti-068`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a ruptured silicone implant that causes no symptoms?**
+
+- *When:* Choose treatment
+- *Options:* remove or replace electively / keep and repeat imaging after counselling / remove with affected scar tissue and lump
+- *It depends on:* MRI or ultrasound finding, gel outside the capsule, implant age and brand, surgical risk, wish for new implants, planned breast cancer imaging
+- *AI today:* Early research
+- *Guidance to check:* FDA: breast implants
+- <sub>`plasti-069`, reviewed by an AI specialist</sub>
+
+**🔺 Remove implants and capsule for whole-body symptoms blamed on breast implants?**
+
+- *When:* Choose treatment
+- *Options:* look for other causes first / remove implant and leave thin normal capsule / remove implant and capsule / keep implants
+- *It depends on:* symptoms and start date, other causes tested, capsule look and thickness, implant surface and position, rupture, patient goals
+- *AI today:* Early research
+- *Guidance to check:* FDA: breast implants
+- *Documents:* [What to Know About Breast Implants](https://www.fda.gov/consumers/consumer-updates/5-things-know-about-breast-implants) (2023)
+- <sub>`plasti-070`, reviewed by an AI specialist</sub>
 
 **🔺 Remove textured implants that cause no symptoms?**
 
 - *When:* Choose treatment
 - *Options:* keep and report changes / remove or exchange after counselling / image first if exam is uncertain
-- *It depends on:* implant brand and surface, years in place, surgical risk, anxiety, personal cancer history, implant age
+- *It depends on:* implant brand and surface, years in place, surgical risk, anxiety, personal cancer history, recall status of the device
 - *AI today:* Early research
 - *Guidance to check:* FDA: breast implants
+- *Documents:* [CDRH Statement: CDRH's Continued Commitment to Breast Implant Safety](https://www.fda.gov/medical-devices/medical-devices-news-and-events/cdrh-statement-cdrhs-continued-commitment-breast-implant-safety) (2024)
 - <sub>`plasti-002`, reviewed by an AI specialist</sub>
+
+**🔺 Treat squamous cancer in an implant capsule with capsule removal alone, or wider treatment?**
+
+- *When:* Choose treatment
+- *Options:* whole capsule removal with clear edges / wider chest wall surgery / surgery plus radiation or chemotherapy / drug treatment when it cannot be removed
+- *It depends on:* chest wall or muscle invasion, capsule edges, nodes and distant spread, past radiation, fitness, tumor board view
+- *AI today:* Early research
+- *Guidance to check:* FDA: breast implants
+- *Documents:* [UPDATE: Reports of Squamous Cell Carcinoma (SCC) in the Capsule Around Breast Implants - FDA…](https://www.fda.gov/medical-devices/safety-communications/update-reports-squamous-cell-carcinoma-scc-capsule-around-breast-implants-fda-safety-communication) (2023); [Breast Implant-Associated Malignancies: Current Recommendations for Workup and Management](https://doi.org/10.1097/prs.0000000000012796) (2026)
+- <sub>`plasti-071`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for confirmed lymphoma around a breast implant?**
+
+- *When:* Choose treatment
+- *Options:* remove implant and whole capsule / surgery plus brentuximab or chemotherapy for spread / surgery plus radiation for leftover disease
+- *It depends on:* PET scan extent, mass or fluid only, capsule edge clear or not, lymph nodes, other implant, fitness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: T-cell lymphomas; ASPS: breast implant-associated lymphoma
+- *Documents:* [Breast Implant-Associated Malignancies: Current Recommendations for Workup and Management](https://doi.org/10.1097/prs.0000000000012796) (2026)
+- <sub>`plasti-072`, reviewed by an AI specialist</sub>
 
 **🟡 Order an ultrasound or MRI to look for silent rupture of silicone implants?**
 
@@ -38,12 +98,80 @@
 - *It depends on:* years since placement, implant type, last imaging, shape change or pain, MRI safety, cost
 - *AI today:* Early research
 - *Guidance to check:* FDA: breast implants; ACR: breast implant evaluation
+- *Documents:* [What to Know About Breast Implants](https://www.fda.gov/consumers/consumer-updates/5-things-know-about-breast-implants) (2023); [ACR Appropriateness Criteria® Breast Implant Evaluation: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.013) (2026)
 - <sub>`plasti-003`, reviewed by an AI specialist</sub>
+
+**🔺 Take a patient back tonight for a swollen, painful breast after implant surgery?**
+
+- *When:* Monitor
+- *Options:* return to surgery now / urgent ultrasound if stable and unclear / watch a small stable bruise with repeat checks
+- *It depends on:* hours since surgery, size difference, tight or bruised skin, blood pressure and hemoglobin, blood thinner, fever
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-073`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Breast reconstruction</b> (4)</summary>
+<summary><b>Breast reconstruction</b> (17)</summary>
+
+**🟡 Order a CT angiogram before belly tissue breast reconstruction?**
+
+- *When:* Choose tests
+- *Options:* CT angiogram / MR angiogram / handheld Doppler alone
+- *It depends on:* past belly surgery or liposuction, one or both breasts, kidney function, contrast allergy, body size, surgeon's use of handheld Doppler
+- *AI today:* Early research
+- *Guidance to check:* ACR: imaging before belly flap breast reconstruction
+- <sub>`plasti-074`, reviewed by an AI specialist</sub>
+
+**🔺 Offer breast reconstruction now to a patient who smokes, is heavy or has diabetes?**
+
+- *When:* Judge risk and stage
+- *Options:* mastectomy now and reconstruct after risks improve / reconstruct now with clear consent / lower-risk staged plan / aesthetic flat closure
+- *It depends on:* nicotine use, body mass index, blood sugar control, cancer urgency, combined number of risks, implant or flap plan
+- *AI today:* Validated tools
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction; ACS: surgical risk calculator
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
+- <sub>`plasti-075`, reviewed by an AI specialist</sub>
+
+**🔺 Keep the nipple or remove it when a mastectomy with reconstruction is planned?**
+
+- *When:* Choose treatment
+- *Options:* keep nipple and sample tissue beneath it / reduce or lift the breast first, then keep nipple / remove nipple and rebuild or tattoo later
+- *It depends on:* nipple discharge or retraction, tumor to nipple distance on imaging, inflammatory cancer, breast size and droop, smoking or past radiation, patient wish
+- *AI today:* Early research
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction; NCCN: breast cancer
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
+- <sub>`plasti-076`, reviewed by an AI specialist</sub>
+
+**🟡 Pause tamoxifen before a free flap breast reconstruction?**
+
+- *When:* Choose treatment
+- *Options:* keep taking it / short pause agreed with oncology / change to another hormone drug / delay elective surgery
+- *It depends on:* cancer recurrence risk, past clot, clotting disorder, free flap or implant, planned time off the drug, menopause status
+- *AI today:* Early research
+- *Guidance to check:* FDA: tamoxifen label; US expert consensus: anticancer drugs and breast reconstruction
+- *Documents:* [Anticancer Agents and Their Impact on Breast Reconstruction: A Guide for Plastic Surgeons…](https://doi.org/10.1097/prs.0000000000012325) (2026)
+- <sub>`plasti-077`, reviewed by an AI specialist</sub>
+
+**🔺 Place the final implant at mastectomy, or an expander first?**
+
+- *When:* Choose treatment
+- *Options:* expander then implant / final implant in the same operation / delay until the skin has healed / own tissue flap instead
+- *It depends on:* skin flap thickness and blood flow, wanted size compared with current size, smoking or diabetes, planned radiation, breast droop, wish for fewer operations
+- *AI today:* Early research
+- *Guidance to check:* ASPS: implant breast reconstruction
+- <sub>`plasti-078`, reviewed by an AI specialist</sub>
+
+**🔺 Put the breast implant above or under the chest muscle?**
+
+- *When:* Choose treatment
+- *Options:* above the muscle / under the muscle / delay above-muscle placement until skin recovers / own tissue flap if skin is poor
+- *It depends on:* skin flap thickness and blood flow, smoking, planned or past radiation, athletic or manual work, chest muscle pain, mesh use
+- *AI today:* Early research
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
+- <sub>`plasti-079`, reviewed by an AI specialist</sub>
 
 **🔺 Reconstruct at the time of mastectomy, later, or stay flat?**
 
@@ -52,25 +180,94 @@
 - *It depends on:* planned radiation, smoking, diabetes and body weight, tumor stage, wish for flat closure, recovery time
 - *AI today:* Early research
 - *Guidance to check:* NCCN: breast cancer; ASTRO/ASCO/SSO: postmastectomy radiation
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025); [Postmastectomy Radiation Therapy: An ASTRO/ASCO/SSO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2025.05.001) (2025)
 - <sub>`plasti-004`, reviewed by an AI specialist</sub>
+
+**🔺 Support a breast implant with skin-derived or synthetic mesh, or use none?**
+
+- *When:* Choose treatment
+- *Options:* human skin-derived mesh / absorbable synthetic mesh / no mesh
+- *It depends on:* skin flap blood flow, implant above or under muscle, infection risk from smoking or diabetes, planned radiation, product history, consent to unapproved use
+- *AI today:* Early research
+- *Guidance to check:* FDA: mesh in breast reconstruction; Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025); [Acellular Dermal Matrix (ADM) Products Used in Implant-Based Breast Reconstruction Differ in…](https://cacmap.fda.gov/medical-devices/safety-communications/acellular-dermal-matrix-adm-products-used-implant-based-breast-reconstruction-differ-complication) (2021)
+- <sub>`plasti-080`, reviewed by an AI specialist</sub>
 
 **🔺 Use an implant or the patient's own tissue after chest radiation?**
 
 - *When:* Choose treatment
-- *Options:* own tissue flap / implant with counselling / implant plus back muscle flap
+- *Options:* own tissue flap / implant with counselling / implant plus back muscle flap / stay flat or use an external prosthesis
 - *It depends on:* radiated skin quality, donor tissue, prior abdominal surgery, clotting risk, smoking, willingness for long surgery
 - *AI today:* Early research
-- *Guidance to check:* ASPS: autologous breast reconstruction; NCCN: breast cancer
+- *Guidance to check:* ASPS: autologous breast reconstruction; Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
 - <sub>`plasti-005`, reviewed by an AI specialist</sub>
+
+**🟡 Continue antibiotics while drains stay in after breast reconstruction?**
+
+- *When:* Dose and deliver
+- *Options:* stop within a day of surgery / short course after discharge for high risk / continue until drains are out
+- *It depends on:* implant or expander used, mesh used, past radiation, body size and diabetes, resistant germ carriage, allergy or gut infection history
+- *AI today:* Early research
+- *Guidance to check:* ASPS: implant breast reconstruction; CDC: surgical site infection prevention
+- <sub>`plasti-081`, reviewed by an AI specialist</sub>
+
+**🔺 Do the next reconstruction operation within months of chest radiation, or wait longer?**
+
+- *When:* Dose and deliver
+- *Options:* wait until skin has softened / operate at the planned minimum interval / fat graft the skin first / operate early only for a threatened expander
+- *It depends on:* months since radiation ended, skin tightness and redness, flap or implant exchange, expander pain or thinning skin, cancer treatment still running, smoking
+- *AI today:* Early research
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
+- <sub>`plasti-082`, reviewed by an AI specialist</sub>
+
+**🔺 Finish the reconstruction today when mastectomy skin looks short of blood in the operating room?**
+
+- *When:* Dose and deliver
+- *Options:* stop, close and return later / trim poor skin and use an underfilled expander / bring in own tissue / go ahead if perfusion is good
+- *It depends on:* skin color and bleeding edges, dye perfusion scan, flap thickness, smoking, past radiation, implant or own tissue
+- *AI today:* Early research
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
+- <sub>`plasti-083`, reviewed by an AI specialist</sub>
+
+**🔺 Radiate the breast expander, or swap in the final implant before radiation?**
+
+- *When:* Dose and deliver
+- *Options:* radiate expander and swap months later / swap before radiation if treatment is not delayed / remove expander and plan a later flap
+- *It depends on:* need for radiation confirmed, time left before radiation must start, chemotherapy plan, skin healing, expander metal port, own tissue available
+- *AI today:* Early research
+- *Guidance to check:* ASPS: implant breast reconstruction; ASTRO/ASCO/SSO: postmastectomy radiation
+- *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025); [Postmastectomy Radiation Therapy: An ASTRO/ASCO/SSO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2025.05.001) (2025)
+- <sub>`plasti-084`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on dark mastectomy skin over an implant, or watch it?**
+
+- *When:* Monitor
+- *Options:* dressings or nitroglycerin ointment with close checks / take fluid out of the expander / cut out and close early / remove the implant
+- *It depends on:* days since surgery, full or partial depth, size of dark area, implant or flap beneath, redness or drainage, chemotherapy or radiation date
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-085`, reviewed by an AI specialist</sub>
 
 **🔺 Save or remove a breast expander with spreading redness?**
 
 - *When:* Monitor
-- *Options:* IV antibiotics and drain / wash out and exchange device / remove device
+- *Options:* oral antibiotics with next-day review if mild / IV antibiotics and drain / wash out and exchange device / remove device
 - *It depends on:* fever and white cell count, fluid on ultrasound, wound opening, organism, radiation, response to antibiotics
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`plasti-006`, reviewed by an AI specialist</sub>
+
+**🔺 Which step for a tight, painful implant after chest radiation?**
+
+- *When:* Monitor
+- *Options:* watch with therapy / release or remove capsule and change implant with fat grafting / change to own tissue flap / remove and stay flat
+- *It depends on:* tightness grade, pain, skin quality, own tissue available, cancer recurrence excluded, smoking and fitness
+- *AI today:* Early research
+- *Guidance to check:* ASPS: implant breast reconstruction
+- <sub>`plasti-086`, reviewed by an AI specialist</sub>
 
 **🟡 Send a patient home the same day after mastectomy with implant or expander reconstruction?**
 
@@ -78,13 +275,42 @@
 - *Options:* overnight stay / same-day discharge / same-day discharge with next-day nurse call
 - *It depends on:* pain and nausea control, drain care teaching, home support, sleep apnea, bleeding concern, travel distance
 - *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`plasti-054`, draft</sub>
+- *Guidance to check:* American Society of Breast Surgeons: home recovery after mastectomy
+- <sub>`plasti-054`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Breast reduction</b> (1)</summary>
+<summary><b>Breast reduction</b> (7)</summary>
+
+**🟡 Order a mammogram before breast reduction when no screening is due?**
+
+- *When:* Choose tests
+- *Options:* no extra imaging / screening mammogram if due by age or risk / diagnostic imaging for a finding
+- *It depends on:* age, last mammogram, new lump or discharge, family history or gene variant, past chest radiation, breast density
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: breast cancer screening; ACR: breast cancer screening
+- *Documents:* [Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.5534) (2024); [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025)
+- <sub>`plasti-087`, reviewed by an AI specialist</sub>
+
+**🔺 Move the nipple as a free graft in a very large breast reduction?**
+
+- *When:* Choose treatment
+- *Options:* keep nipple on its blood supply / free nipple graft / smaller reduction or two stages
+- *It depends on:* nipple to fold distance, planned tissue removed, smoking or diabetes, past breast surgery or radiation, wish for feeding and feeling, bleeding seen at nipple
+- *AI today:* Early research
+- *Guidance to check:* ASPS: reduction mammaplasty
+- *Documents:* [American Society of Plastic Surgeons Evidence-Based Clinical Practice Guideline Revision:…](https://doi.org/10.1097/prs.0000000000008860) (2022)
+- <sub>`plasti-088`, reviewed by an AI specialist</sub>
+
+**🔺 Offer breast reduction to a teenager now, or wait?**
+
+- *When:* Choose treatment
+- *Options:* surgery now with patient and parent consent / wait and recheck growth / support bra and weight care / counselling first
+- *It depends on:* breast size stable for months, age at first period, pain and skin rash, weight change, distress and sport limits, future breastfeeding wishes
+- *AI today:* Early research
+- *Guidance to check:* ASPS: reduction mammaplasty
+- <sub>`plasti-089`, reviewed by an AI specialist</sub>
 
 **🟡 Offer breast reduction without a set tissue weight or prior physical therapy?**
 
@@ -93,18 +319,102 @@
 - *It depends on:* neck back or shoulder pain, skin rash, body size, smoking and diabetes, age or future breastfeeding, insurer rule
 - *AI today:* Early research
 - *Guidance to check:* ASPS: reduction mammaplasty
+- *Documents:* [American Society of Plastic Surgeons Evidence-Based Clinical Practice Guideline Revision:…](https://doi.org/10.1097/prs.0000000000008860) (2022)
 - <sub>`plasti-007`, reviewed by an AI specialist</sub>
+
+**🟡 Operate on male breast growth, or look for a cause and wait?**
+
+- *When:* Choose treatment
+- *Options:* stop the cause and watch / image or biopsy a suspicious lump / short drug trial for early pain / surgery for long-standing tissue
+- *It depends on:* age and duration, hard or one-sided lump, drugs steroids or cannabis, testis exam and hormone tests, pain or distress, body weight
+- *AI today:* Early research
+- *Guidance to check:* ASPS: gynecomastia; ACR: male breast symptoms
+- *Documents:* [Management of gynecomastia in adolescence and adults: the clinical practice guidelines from…](https://doi.org/10.1007/s40618-026-02915-2) (2026)
+- <sub>`plasti-090`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when breast reduction tissue shows unexpected cancer?**
+
+- *When:* Choose treatment
+- *Options:* breast imaging and tumor board first / remove more tissue plus radiation / mastectomy / node testing with either surgery
+- *It depends on:* invasive or in-place cancer, tissue marked by side and site, edge status, receptor results, MRI and mammogram findings, gene risk
+- *AI today:* Early research
+- *Guidance to check:* NCCN: breast cancer
+- <sub>`plasti-091`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue when the nipple turns blue during or soon after breast reduction?**
+
+- *When:* Monitor
+- *Options:* release stitches and recheck in minutes / return to surgery for blood or twisted stalk / convert to free nipple graft / ointment and hourly checks if only partly affected
+- *It depends on:* minutes to hours since change, color and refill, blood collecting, stitches too tight, tissue stalk length, smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-092`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Burn infection</b> (2)</summary>
+<summary><b>Burn infection</b> (8)</summary>
+
+**🟡 Give preventive antibiotics when dead burn tissue is removed in surgery?**
+
+- *When:* Prevent and screen
+- *Options:* no antibiotic / single dose around surgery / short course aimed at known germs
+- *It depends on:* burn size, days since burn, known germs on the wound, graft or donor skin used, implant or central line, drug allergy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-093`, reviewed by an AI specialist</sub>
+
+**🟡 Treat new punched-out sores in a healing burn or donor site as herpes?**
+
+- *When:* Diagnose
+- *Options:* start antiviral and send swab / swab and await result if well / antiviral plus antibiotic when both are likely
+- *It depends on:* clustered small sores, fever, face burn, swab result, liver or lung involvement, bacterial infection signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-094`, reviewed by an AI specialist</sub>
+
+**🔺 What to do when a burn wound biopsy shows invasive mold?**
+
+- *When:* Choose treatment
+- *Options:* urgent wide removal plus body-wide antifungal / limited removal, antifungal and early second look / amputation plus antifungal / comfort-focused care
+- *It depends on:* depth of invasion, black or spreading edge, burn size, mold type, liver and kidney function, sepsis
+- *AI today:* Early research
+- *Guidance to check:* IDSA: aspergillosis; DoD Joint Trauma System: invasive fungal infection in war wounds
+- <sub>`plasti-095`, reviewed by an AI specialist</sub>
+
+**🔺 Which first antibiotics for a septic burn patient colonized with resistant bacteria?**
+
+- *When:* Choose treatment
+- *Options:* broad drug aimed at known germs / add a second drug until results return / newer resistant-germ drug with specialist advice
+- *It depends on:* recent culture results, unit resistance pattern, kidney function, shock, source in blood lung or wound, past antibiotics
+- *AI today:* Early research
+- *Guidance to check:* IDSA: antimicrobial-resistant gram-negative infections
+- *Documents:* [Infectious Diseases Society of America 2026 Guidance on the Treatment of…](https://doi.org/10.1093/cid/ciag481) (2026)
+- <sub>`plasti-096`, reviewed by an AI specialist</sub>
+
+**🟡 Adjust antibiotic doses by blood level in a patient with a large burn?**
+
+- *When:* Dose and deliver
+- *Options:* standard dose / higher or longer infusion with level checks / level-guided dose change with a pharmacist
+- *It depends on:* kidney clearance trend, burn size, drug type, days since burn, resistant germ, kidney replacement
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-097`, reviewed by an AI specialist</sub>
+
+**🟡 Change central lines on a schedule, or only when needed, in a large burn?**
+
+- *When:* Monitor
+- *Options:* change only for suspected infection or malfunction / scheduled change to a new site / remove and use arm vein access
+- *It depends on:* days in place, line through or near burned skin, fever or positive culture, sites left, need for the line
+- *AI today:* Early research
+- *Guidance to check:* CDC: catheter-related infection prevention
+- <sub>`plasti-098`, reviewed by an AI specialist</sub>
 
 **🔺 Start antibiotics for fever and a fast heart rate in a patient with a large burn?**
 
 - *When:* Monitor
 - *Options:* culture and start / culture and watch closely / culture, excise suspect wound and start
-- *It depends on:* temperature trend, platelet count, new feeding intolerance, insulin needs, wound change, culture results
+- *It depends on:* temperature trend, new organ failure or confusion, platelet count, new feeding intolerance or insulin need, wound change, culture results
 - *AI today:* Early research
 - *Guidance to check:* ABA: burn sepsis and infection definitions
 - <sub>`plasti-008`, reviewed by an AI specialist</sub>
@@ -112,7 +422,7 @@
 **🔺 Take a burn wound back for excision when it changes color or smells?**
 
 - *When:* Monitor
-- *Options:* change topical drug and recheck next day / biopsy then decide / urgent excision
+- *Options:* change topical drug and recheck next day / biopsy then decide / urgent excision plus body-wide antibiotic or antifungal
 - *It depends on:* dark or green patches, graft loss, tissue biopsy result, sepsis signs, fungal risk, days since burn
 - *AI today:* Early research
 - *Guidance to check:* ABA: burn sepsis and infection definitions
@@ -121,7 +431,43 @@
 </details>
 
 <details>
-<summary><b>Burn recovery</b> (2)</summary>
+<summary><b>Burn recovery</b> (6)</summary>
+
+**🟡 Biopsy a sore that will not heal in an old burn scar?**
+
+- *When:* Choose tests
+- *Options:* biopsy several sites now / treat pressure or infection and recheck in weeks / remove the whole ulcer for diagnosis
+- *It depends on:* years since burn, weeks open, raised or rolled edge, repeated injury, smell or bleeding, swollen nodes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-099`, reviewed by an AI specialist</sub>
+
+**🟡 Which next treatment when healed-burn itch still disturbs sleep despite moisturizer?**
+
+- *When:* Choose treatment
+- *Options:* antihistamine / gabapentin or pregabalin / laser or massage for thick scar / combined treatment
+- *It depends on:* sleep loss, kidney function, age, drowsiness or opioid use, skin breakdown, scar thickness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-100`, reviewed by an AI specialist</sub>
+
+**🟡 Clear a burn survivor to return to hot or heavy work?**
+
+- *When:* Hand over and follow up
+- *Options:* full return / graded return with cooling and breaks / heat or work testing first / different job
+- *It depends on:* grafted body area, heat symptoms with exercise, hand strength, open wounds, protective clothing needs, sleep and stress symptoms
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-101`, reviewed by an AI specialist</sub>
+
+**🟡 Discharge a burn inpatient home, or to inpatient rehabilitation?**
+
+- *When:* Hand over and follow up
+- *Options:* home with clinic and outpatient therapy / inpatient rehabilitation / skilled nursing facility / stay in burn unit
+- *It depends on:* open wound area, dressing ability at home, pain controlled on oral drugs, walking and hand function, nutrition intake, housing and support
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation coverage
+- <sub>`plasti-055`, reviewed by an AI specialist</sub>
 
 **🟡 Refer a burn survivor for trauma-focused therapy at the first clinic visit?**
 
@@ -130,21 +476,41 @@
 - *It depends on:* nightmares and avoidance, screening score, suicidal thoughts, past mental illness, return to work or school, pain and itch
 - *AI today:* Validated tools
 - *Guidance to check:* VA/DoD: posttraumatic stress disorder
+- *Documents:* [The Management of Posttraumatic Stress Disorder and Acute Stress Disorder: Synopsis of the…](https://doi.org/10.7326/m23-2757) (2024)
 - <sub>`plasti-010`, reviewed by an AI specialist</sub>
 
-**🟡 Discharge a burn inpatient home, or to inpatient rehabilitation?**
+**🟡 Taper opioids at discharge after a large burn, or continue them?**
 
 - *When:* Hand over and follow up
-- *Options:* home with clinic and outpatient therapy / inpatient rehabilitation / stay in burn unit
-- *It depends on:* open wound area, dressing ability at home, pain controlled on oral drugs, walking and hand function, nutrition intake, housing and support
+- *Options:* taper before discharge / taper after discharge with weekly review / change to buprenorphine / continue until the next surgery
+- *It depends on:* days on opioids and current dose, next surgery or dressing pain, past opioid use disorder, nerve pain, sleep apnea or sedatives, clinic access
 - *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`plasti-055`, draft</sub>
+- *Guidance to check:* CDC: opioid prescribing for pain
+- *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022)
+- <sub>`plasti-102`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Burn scar and keloid</b> (2)</summary>
+<summary><b>Burn scar and keloid</b> (6)</summary>
+
+**🟡 Add laser treatment to a thick burn scar early, or wait a year?**
+
+- *When:* Choose treatment
+- *Options:* silicone, pressure and massage alone / vascular laser for red scar / fractional laser with steroid / surgical release
+- *It depends on:* months since healing, redness or thickness, itch and pain, joint tightness, skin tone, open areas
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-103`, reviewed by an AI specialist</sub>
+
+**🟡 Cut out a keloid that came back, or keep injecting it?**
+
+- *When:* Choose treatment
+- *Options:* repeat steroid injection plus silicone / steroid plus fluorouracil injection / excision plus injections or short-course radiation / leave alone
+- *It depends on:* prior treatments, site, size, skin tone, radiation suitability, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* FDA: triamcinolone injection label
+- <sub>`plasti-012`, reviewed by an AI specialist</sub>
 
 **🟡 Release a tight burn scar now or wait for it to soften?**
 
@@ -156,19 +522,37 @@
 - *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`plasti-011`, reviewed by an AI specialist</sub>
 
-**🟡 Cut out a keloid that came back, or keep injecting it?**
+**🟡 Which keloid treatment during pregnancy or in a young child?**
 
 - *When:* Choose treatment
-- *Options:* repeat steroid injection plus silicone / excision plus injections / excision plus short-course radiation
-- *It depends on:* prior treatments, site, size, skin tone, radiation suitability, pregnancy
+- *Options:* silicone and pressure only / limited steroid injections / no treatment now and review after birth or in months
+- *It depends on:* weeks of pregnancy or age, growth rate, pain or itch, body site, past treatments, needle tolerance
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`plasti-012`, reviewed by an AI specialist</sub>
+- <sub>`plasti-104`, reviewed by an AI specialist</sub>
+
+**🟡 Which plan for an ear keloid that has never been treated?**
+
+- *When:* Choose treatment
+- *Options:* steroid injections plus pressure earring / removal plus injections / removal plus radiation in adults / no treatment
+- *It depends on:* size and stalk, earlobe or upper ear, itch or pain, age and pregnancy, ability to attend repeat visits, piercing plans
+- *AI today:* Early research
+- *Guidance to check:* FDA: triamcinolone injection label
+- <sub>`plasti-105`, reviewed by an AI specialist</sub>
+
+**🔺 Which skin cover after releasing a tight neck or armpit burn scar?**
+
+- *When:* Choose treatment
+- *Options:* local skin flap / thick or full skin graft / dermal template then graft / expanded or free flap
+- *It depends on:* size of gap, healthy skin nearby, prior surgery, child growth, ability to splint, smoking and fitness for long surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-106`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Burn wound</b> (4)</summary>
+<summary><b>Burn wound</b> (15)</summary>
 
 **🟡 Send a patient with a small burn home, or admit for pain control and dressings?**
 
@@ -177,40 +561,146 @@
 - *It depends on:* pain during dressing change, hand or face burn, burn depth, home help, travel distance, safety at home
 - *AI today:* Early research
 - *Guidance to check:* ABA: burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
 - <sub>`plasti-013`, reviewed by an AI specialist</sub>
 
 **🟡 Treat this burn as deep and unlikely to heal within three weeks on its own?**
 
 - *When:* Diagnose
 - *Options:* plan early excision / dress and re-examine in 48 to 72 hours / treat with dressings alone
-- *It depends on:* color and blanching, pain, hours since burn, cause, imaging result, age
+- *It depends on:* imaging result, body site, thermal or other cause, hours since burn, color and blanching, pain
 - *AI today:* Authorized product, such as DeepView AI System
 - *Guidance to check:* ABA: advanced burn life support
+- *Documents:* [Q2 2026 AI/ML FDA Clearances and De Novos](https://innolitics.com/articles/q-ai-ml-fda-clearances-and-de-novos/) (2026)
 - *Also faced in:* [Dermatology](dermatology.md), [General surgery and trauma](general-surgery-and-trauma.md)
 - <sub>`plasti-014`, reviewed by an AI specialist</sub>
+
+**🟡 Send a person with diabetes and a small foot burn to a burn center?**
+
+- *When:* Judge risk and stage
+- *Options:* burn center or foot team this week with blood flow tests / admit now / home dressings with offloading and early recheck
+- *It depends on:* numbness and foot pulses, burn depth, infection or bone exposure, A1c, ability to stay off the foot, prior ulcer
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
+- <sub>`plasti-107`, reviewed by an AI specialist</sub>
+
+**🟡 Avoid a skin graft on a deep partial burn by using a skin cell product?**
+
+- *When:* Choose treatment
+- *Options:* donated-cell sheet in adults / sprayed own skin cells in adults / thin skin graft / dressings and recheck
+- *It depends on:* true depth after debridement, wound size, adult or child, infection, allergy to product materials, access and cost
+- *AI today:* Early research
+- *Guidance to check:* FDA: StrataGraft label; FDA: RECELL System
+- *Documents:* [RECELL approval summary, PMA BP170122/575](https://fda.gov/media/175574/download) (2023); [Mallinckrodt Receives FDA Label Update for StrataGraft Xenotransplantation Requirements](https://dermatologytimes.com/view/mallinckrodt-receives-fda-label-update-for-stratagraft-xenotransplantation-requirements)
+- <sub>`plasti-108`, reviewed by an AI specialist</sub>
+
+**🔺 Cut away a large deep burn in the first days, or stage it later?**
+
+- *When:* Choose treatment
+- *Options:* near-total removal within days / staged removal every few days / wait until stable
+- *It depends on:* burn size and depth, shock resolved, smoke injury, age and frailty, blood supply and donor skin, days since burn
+- *AI today:* Early research
+- *Guidance to check:* ABA: surgical management of the burn wound
+- <sub>`plasti-109`, reviewed by an AI specialist</sub>
+
+**🔺 Graft a deep face burn early, or wait for it to declare itself?**
+
+- *When:* Choose treatment
+- *Options:* dress and re-examine for up to two or three weeks / early removal by facial area and thick sheet graft / protect eyes and release lids first
+- *It depends on:* depth on repeated exams, eyelid or lip exposure, days since burn, age, donor skin color match, infection
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-110`, reviewed by an AI specialist</sub>
+
+**🟡 Graft a hand burn of uncertain depth this week, or splint, exercise and wait?**
+
+- *When:* Choose treatment
+- *Options:* splint, therapy and recheck within days / enzyme or surgical removal then reassess depth / early sheet graft
+- *It depends on:* depth on exam or blood flow scan, back of hand or palm, finger movement, days since burn, work needs, ability to do therapy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-111`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a deep genital burn, or manage it with dressings?**
+
+- *When:* Choose treatment
+- *Options:* dressings and watch for separation / urinary catheter plus dressings / early removal and graft / divert stool for deep anal burns
+- *It depends on:* depth, trapped or swollen foreskin, urine flow, stool soiling, infection, days since burn
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-112`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a burn blister, or leave it whole?**
+
+- *When:* Choose treatment
+- *Options:* leave whole and cover / drain and leave the roof / remove the roof and dress
+- *It depends on:* blister size and tension, palm or sole, already torn, cloudy fluid, need to judge depth, ability to protect it
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-113`, reviewed by an AI specialist</sub>
 
 **🟡 Remove dead burn tissue with an enzyme or with surgery?**
 
 - *When:* Choose treatment
-- *Options:* surgical excision / enzyme debridement / dressings and later review
-- *It depends on:* burn depth, cause of burn, body site, burn size, bleeding risk or blood thinner, pineapple or papaya allergy
+- *Options:* surgical excision and graft / enzyme debridement then graft what will not heal / dressings and later review
+- *It depends on:* burn depth, cause of burn, face genital or diabetic foot site, burn size, age, bleeding risk or pineapple or papaya allergy
 - *AI today:* Early research
 - *Guidance to check:* FDA: NexoBrid label
+- *Documents:* [FDA approves pediatric indication for NexoBrid for treatment of thermal burns](https://www.healio.com/news/dermatology/20240820/fda-approves-pediatric-indication-for-nexobrid-for-treatment-of-thermal-burns) (2024)
 - <sub>`plasti-015`, reviewed by an AI specialist</sub>
+
+**🟡 Use a whole sheet or a meshed skin graft after removing a burn?**
+
+- *When:* Choose treatment
+- *Options:* sheet graft / narrowly meshed graft / widely meshed graft with an overlay or cell spray / temporary donor skin or dermal template, own skin graft later
+- *It depends on:* body site, area to cover, donor skin left, bleeding in the bed, infection, wound over a joint
+- *AI today:* Early research
+- *Guidance to check:* ABA: surgical management of the burn wound
+- <sub>`plasti-114`, reviewed by an AI specialist</sub>
 
 **🔺 Which cover for a large excised burn when healthy donor skin is scarce?**
 
 - *When:* Choose treatment
-- *Options:* widely meshed graft plus donor skin overlay / sprayed skin cells plus meshed graft / dermal template then thin graft / temporary donor skin
-- *It depends on:* donor skin left, burn depth, body site, infection, patient fitness, product access
+- *Options:* widely meshed graft plus donor skin overlay / sprayed skin cells plus meshed graft / dermal template then thin graft or lab-grown skin / temporary donor skin
+- *It depends on:* donor skin left, burn size and depth, body site, infection, patient fitness, product access
 - *AI today:* Early research
-- *Guidance to check:* FDA: RECELL System
+- *Guidance to check:* FDA: RECELL System; FDA: Epicel
+- *Documents:* [RECELL approval summary, PMA BP170122/575](https://fda.gov/media/175574/download) (2023); [Annual Safety Update for the Pediatric Advisory Committee (PAC), Epicel (cultured epidermal…](https://fda.gov/media/178539/download)
 - <sub>`plasti-016`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood-saving plan for a large burn removal operation?**
+
+- *When:* Dose and deliver
+- *Options:* tourniquet and diluted epinephrine alone / add tranexamic acid / add clotting tests to guide products / split into smaller operations
+- *It depends on:* burn area to remove, hours since burn, hemoglobin and clotting tests, clot history, kidney function or seizures, body site
+- *AI today:* Early research
+- *Guidance to check:* ABA: blood transfusion in burn care
+- *Documents:* [American Burn Association Clinical Practice Guideline on Blood Product Transfusion in Burn Care](https://doi.org/10.1093/jbcr/iraf021) (2025)
+- <sub>`plasti-115`, reviewed by an AI specialist</sub>
+
+**🟡 Which dressing for a clean partial-thickness burn: long-wearing silver or daily cream?**
+
+- *When:* Dose and deliver
+- *Options:* long-wearing silver or foam dressing / daily antimicrobial cream / antibiotic ointment with nonstick gauze / temporary skin substitute
+- *It depends on:* burn depth and drainage, days since burn, infection signs, pain with changes, home help and travel, silver or sulfa allergy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-116`, reviewed by an AI specialist</sub>
+
+**🟡 Graft again, or dress and wait, when part of a skin graft fails?**
+
+- *When:* Monitor
+- *Options:* dressings and let it close / treat infection then regraft / regraft now / temporary donor skin or vacuum dressing first
+- *It depends on:* percent lost, cause such as blood, infection or movement, exposed tendon or bone, nutrition, donor skin left, joint or face site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-117`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Burned child</b> (2)</summary>
+<summary><b>Burned child</b> (6)</summary>
 
 **🔺 Report this toddler's scald as possible abuse?**
 
@@ -219,7 +709,18 @@
 - *It depends on:* burn pattern and edges, story that fits or not, developmental stage, delay seeking care, other injuries, prior concerns
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: child physical abuse evaluation
+- *Documents:* [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015)
 - <sub>`plasti-017`, reviewed by an AI specialist</sub>
+
+**🔺 Send an infant with a small scald home, or admit?**
+
+- *When:* Triage
+- *Options:* home with recheck in two to three days / admit for fluids and pain control / admit for a safety review / transfer to a burn center
+- *It depends on:* burn size and depth, feeding and wet diapers, pain control, face hand or genital site, story that fits, clinic visit within days
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn center referral; AAP: child physical abuse evaluation
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
+- <sub>`plasti-118`, reviewed by an AI specialist</sub>
 
 **🔺 Treat a feverish child with a small burn as toxic shock?**
 
@@ -230,10 +731,38 @@
 - *Guidance to check:* CDC: toxic shock syndrome
 - <sub>`plasti-018`, reviewed by an AI specialist</sub>
 
+**🟡 Graft a toddler's deep palm burn early, or splint and wait?**
+
+- *When:* Choose treatment
+- *Options:* dressings, splint and review for two to three weeks / early graft / later release if the palm tightens
+- *It depends on:* depth on repeated exams, days since burn, finger curling, therapy and splint tolerance, family travel, whether the injury story fits
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-119`, reviewed by an AI specialist</sub>
+
+**🔺 Add sugar-containing maintenance fluid to burn resuscitation in a small child?**
+
+- *When:* Dose and deliver
+- *Options:* add sugar-containing maintenance fluid / resuscitation fluid alone with glucose checks / start tube feeding and reduce fluid
+- *It depends on:* weight and age, blood glucose, burn size, feeding tolerance, sodium level, urine output
+- *AI today:* Early research
+- *Guidance to check:* ABA: advanced burn life support
+- <sub>`plasti-120`, reviewed by an AI specialist</sub>
+
+**🟡 Which pain and sedation plan for a child's burn dressing change?**
+
+- *When:* Dose and deliver
+- *Options:* oral or nasal pain drug plus distraction / procedural sedation / general anesthesia / long-wearing dressing to avoid changes
+- *It depends on:* age and weight, dressing size, fear and past experience, airway or lung problem, food in the last hours, trained staff present
+- *AI today:* Early research
+- *Guidance to check:* AAP: pediatric procedural sedation
+- *Documents:* [Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After…](https://doi.org/10.1542/peds.2019-1000) (2019)
+- <sub>`plasti-121`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Carpal tunnel syndrome</b> (2)</summary>
+<summary><b>Carpal tunnel syndrome</b> (5)</summary>
 
 **🟡 Order nerve tests before carpal tunnel surgery, or rely on the exam?**
 
@@ -242,6 +771,7 @@
 - *It depends on:* symptom score, thumb muscle wasting, night symptoms, neck disease or neuropathy, prior surgery
 - *AI today:* Validated tools
 - *Guidance to check:* AAOS: carpal tunnel syndrome
+- *Documents:* [American Academy of Orthopaedic Surgeons/ASSH Clinical Practice Guideline Summary Management…](https://doi.org/10.5435/jaaos-d-24-01179) (2025); [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice…](https://doi.org/10.1007/s11606-026-10968-5) (2026)
 - <sub>`plasti-019`, reviewed by an AI specialist</sub>
 
 **🔺 Release the median nerve tonight when numbness worsens after a wrist fracture?**
@@ -250,13 +780,92 @@
 - *Options:* reduce and recheck within hours / release tonight / release with fracture fixation
 - *It depends on:* numbness trend, pain level, response to reduction, swelling, bleeding risk, compartment signs
 - *AI today:* Early research
-- *Guidance to check:* AAOS: distal radius fracture
+- *Guidance to check:* Local policy
 - <sub>`plasti-020`, reviewed by an AI specialist</sub>
+
+**🟡 Which technique for a first carpal tunnel release: open, endoscopic or ultrasound-guided?**
+
+- *When:* Choose treatment
+- *Options:* open release / endoscopic release / ultrasound-guided release where trained
+- *It depends on:* prior wrist surgery or injury, wrist stiffness, need for fast return to work, anesthesia choice, mass in the tunnel, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* AAOS: carpal tunnel syndrome
+- *Documents:* [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice…](https://doi.org/10.1007/s11606-026-10968-5) (2026)
+- <sub>`plasti-122`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen a carpal tunnel release when pain or numbness is worse the next day?**
+
+- *When:* Monitor
+- *Options:* loosen dressing and examine today / reopen today for bleeding or suspected nerve injury / ultrasound today, then decide
+- *It depends on:* new thumb weakness or numb area, dressing tightness, swelling or bleeding, blood thinner, anesthetic worn off, endoscopic or open
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-123`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat a steroid injection when carpal tunnel numbness returns, or move to surgery?**
+
+- *When:* Monitor
+- *Options:* surgical release / one repeat injection / night splint and review
+- *It depends on:* months of relief, constant numbness, thumb muscle wasting, diabetes, pregnancy, wish to avoid surgery
+- *AI today:* Early research
+- *Guidance to check:* AAOS: carpal tunnel syndrome
+- *Documents:* [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice…](https://doi.org/10.1007/s11606-026-10968-5) (2026)
+- <sub>`plasti-124`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chronic leg wound</b> (2)</summary>
+<summary><b>Child hand differences</b> (5)</summary>
+
+**🟡 Which tests before surgery for a baby born with a short forearm bone or missing thumb?**
+
+- *When:* Choose tests
+- *Options:* blood count with heart and kidney ultrasound / the same plus chromosome breakage test / genetics review first, then targeted tests
+- *It depends on:* heart murmur, blood counts, spine or gut problems, skin spots and growth, family history, one or both sides
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-125`, reviewed by an AI specialist</sub>
+
+**🔺 Rebuild a child's small or missing thumb, or turn the index finger into a thumb?**
+
+- *When:* Choose treatment
+- *Options:* tendon and ligament surgery on the thumb / index finger moved to the thumb position / no surgery with therapy
+- *It depends on:* base joint stable, thumb muscles, index finger motion, grip the child already uses, heart or blood disease, family view
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-126`, reviewed by an AI specialist</sub>
+
+**🔺 Release a tight band around a newborn's limb tonight, or plan it later?**
+
+- *When:* Choose treatment
+- *Options:* release now / recheck every few hours beside a hand surgeon / planned staged release when flow is good
+- *It depends on:* color and refill beyond the band, swelling trend, skin breakdown, nerve function, limb viability, prematurity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-127`, reviewed by an AI specialist</sub>
+
+**🟡 Separate a child's joined fingers before the first birthday, or wait?**
+
+- *When:* Choose treatment
+- *Options:* early surgery for border or bone-joined fingers / surgery around one to two years / no surgery for mild webbing
+- *It depends on:* which fingers, bone or skin only, finger bending or tethering with growth, syndrome or band injury, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-128`, reviewed by an AI specialist</sub>
+
+**🟡 Tie off or surgically remove a newborn's extra finger?**
+
+- *When:* Choose treatment
+- *Options:* remove at the base under local numbing / tie or clip a very thin stalk / planned surgery later in the first year / leave it
+- *It depends on:* stalk width, bone or nail in the digit, thumb or little finger side, family history, other birth differences, infant health
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-129`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Chronic leg wound</b> (5)</summary>
 
 **🟡 Test limb blood flow before debriding or compressing this leg wound?**
 
@@ -274,30 +883,119 @@
 - *It depends on:* percent area change at four weeks, offloading or compression use, blood flow, infection, product evidence, coverage
 - *AI today:* Early research
 - *Guidance to check:* SVS/APMA/SVM: diabetic foot; CMS: skin substitutes
+- *Documents:* [Final Local Coverage Determinations (LCDs) for Certain Skin Substitutes Withdrawn](https://cms.gov/newsroom/fact-sheets/upcoming-update-final-local-coverage-determinations-lcds-certain-skin-substitutes) (2025); [Guidelines on interventions to enhance healing of foot ulcers in people with diabetes (IWGDF…](https://doi.org/10.1002/dmrr.3644) (2024)
 - <sub>`plasti-022`, reviewed by an AI specialist</sub>
+
+**🔺 Choose leg amputation over more attempts to heal a long-standing leg wound?**
+
+- *When:* Choose treatment
+- *Options:* keep treating with a set review date / flap or bone surgery to save limb / amputation / comfort-focused wound care
+- *It depends on:* months and operations so far, bone infection, blood flow options left, pain, walking now and likely with prosthesis, patient goals
+- *AI today:* Early research
+- *Guidance to check:* SVS: limb-threatening ischemia
+- *Documents:* [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019)
+- <sub>`plasti-130`, reviewed by an AI specialist</sub>
+
+**🟡 Skin graft a clean venous leg ulcer, or keep to compression?**
+
+- *When:* Choose treatment
+- *Options:* continue compression / treat leaking vein first / thin or pinch skin graft plus compression / cell-based product plus compression
+- *It depends on:* size and months open, compression use, surface vein leak treated, artery flow, infection, heart failure or leg swelling
+- *AI today:* Early research
+- *Guidance to check:* SVS/AVF: venous leg ulcers
+- <sub>`plasti-131`, reviewed by an AI specialist</sub>
+
+**🟡 Continue a skin product after several applications, or change course?**
+
+- *When:* Monitor
+- *Options:* stop and re-check the cause / finish the planned course / change to skin graft or flap / standard care alone
+- *It depends on:* wound area change, number of applications, offloading or compression use, bone infection or cancer checked, blood flow, coverage limits
+- *AI today:* Early research
+- *Guidance to check:* SVS/AVF: venous leg ulcers
+- <sub>`plasti-132`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cleft and craniofacial</b> (3)</summary>
+<summary><b>Cleft and craniofacial</b> (13)</summary>
+
+**🟡 Order a sleep study before surgery for nasal speech in a child with a cleft?**
+
+- *When:* Choose tests
+- *Options:* sleep study first / sleep questions and overnight oxygen check / go ahead and check sleep after surgery
+- *It depends on:* snoring or pauses, small jaw or syndrome, tonsil size, planned operation type, body weight, earlier palate surgery
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024); [The Impact of Velopharyngeal Surgery on the Polysomnographic Parameters After Cleft Palate…](https://doi.org/10.1097/scs.0000000000004295) (2018)
+- <sub>`plasti-133`, reviewed by an AI specialist</sub>
+
+**🟡 Order gene tests for a baby whose cleft looks isolated?**
+
+- *When:* Choose tests
+- *Options:* genetics referral first / chromosome microarray / gene panel or exome / no test now with recheck as the child grows
+- *It depends on:* palate only or lip and palate, small jaw, heart or calcium problem, growth and development, family history, family wishes
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-134`, reviewed by an AI specialist</sub>
+
+**🔺 Scan a lump or pit on the midline of a child's nose or brow before cutting it?**
+
+- *When:* Choose tests
+- *Options:* MRI first / MRI plus CT of the skull base / ultrasound first / no scan for a typical outer brow cyst
+- *It depends on:* midline or side, pit with hair, swelling with crying, past meningitis or infection, age, skin openings
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-135`, reviewed by an AI specialist</sub>
+
+**🟡 Close, cover or leave a hole in the palate after cleft repair?**
+
+- *When:* Choose treatment
+- *Options:* leave it if no symptoms / dental plate over the hole / surgical re-repair with local tissue / tongue flap or other tissue for a large or repeat hole
+- *It depends on:* food or fluid through the nose, speech effect, hole size and site, age, planned bone graft, earlier repairs
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-136`, reviewed by an AI specialist</sub>
 
 **🔺 Escalate from positioning to surgery for a small-jawed newborn's blocked airway?**
 
 - *When:* Choose treatment
-- *Options:* side or prone position with monitoring / nasal airway or breathing support / jaw lengthening or tongue surgery
-- *It depends on:* oxygen dips, carbon dioxide level, weight gain, sleep study, other airway narrowing, syndrome
+- *Options:* side or prone position with monitoring / nasal airway, palate plate or breathing support / jaw lengthening or tongue surgery / tracheostomy
+- *It depends on:* oxygen dips, carbon dioxide level, weight gain, sleep study, other airway narrowing on camera exam, syndrome
 - *AI today:* Early research
 - *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024); [The effect of mandibular distraction osteogenesis on airway obstruction and polysomnographic…](https://doi.org/10.1016/j.jcms.2018.05.030) (2018)
 - <sub>`plasti-023`, reviewed by an AI specialist</sub>
 
-**🔺 Repair a baby's cleft palate at about 6 months, or wait until about 12 months?**
+**🟡 Fit a bone-conduction hearing band in infancy when one or both ear canals are closed?**
 
 - *When:* Choose treatment
-- *Options:* repair near 12 months / repair near 6 months / delay past 12 months until airway is safe
-- *It depends on:* airway obstruction or small jaw, weight gain, cleft width, syndrome, middle ear fluid, anesthesia risk
+- *Options:* headband device now / hearing and speech checks without a device / implant when older, placed clear of ear rebuilding / canal surgery later if anatomy allows
+- *It depends on:* one or both ears, hearing test by bone, inner ear function, speech progress, later ear rebuilding, family preference
 - *AI today:* Early research
 - *Guidance to check:* ACPA: cleft and craniofacial team care
-- <sub>`plasti-056`, draft</sub>
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-137`, reviewed by an AI specialist</sub>
+
+**🟡 Mold a baby's wide cleft lip and nose before repair, or go straight to lip surgery?**
+
+- *When:* Choose treatment
+- *Options:* lip repair in the first months without molding / nose and gum molding or taping first / lip adhesion first for a very wide cleft
+- *It depends on:* cleft width, one or both sides, age in weeks, family ability to attend weekly visits, skin irritation, team experience
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-138`, reviewed by an AI specialist</sub>
+
+**🟡 Mold a newborn's misshapen ear now, or wait?**
+
+- *When:* Choose treatment
+- *Options:* start molding in the first weeks / recheck within a week for self-correction / ear surgery around school age if it bothers the child
+- *It depends on:* age in days or weeks, shape fold or missing tissue, change since birth, skin health, family ability to manage tape
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-139`, reviewed by an AI specialist</sub>
 
 **🔺 Operate for nasal-sounding speech in a child after cleft palate repair, or continue therapy?**
 
@@ -306,12 +1004,52 @@
 - *It depends on:* air escape on speech exam, palate movement on scope or video X-ray, gap size, age, sleep apnea, 22q11 deletion
 - *AI today:* Early research
 - *Guidance to check:* ACPA: cleft and craniofacial team care
-- <sub>`plasti-057`, draft</sub>
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024); [The Impact of Velopharyngeal Surgery on the Polysomnographic Parameters After Cleft Palate…](https://doi.org/10.1097/scs.0000000000004295) (2018)
+- <sub>`plasti-057`, reviewed by an AI specialist</sub>
+
+**🔺 Rebuild a child's missing outer ear with rib, a porous implant or a prosthesis?**
+
+- *When:* Choose treatment
+- *Options:* rib cartilage in stages / porous implant with skin cover / removable prosthesis / no rebuilding
+- *It depends on:* age and chest size, hairline and skin quality, one or both ears, hearing plan, jaw surgery planned, child's own wish
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-140`, reviewed by an AI specialist</sub>
+
+**🟡 Remove the adenoids in a child with a repaired or hidden cleft palate?**
+
+- *When:* Choose treatment
+- *Options:* try nasal steroid or breathing mask first / partial upper adenoid removal / full removal after speech review / tonsils alone
+- *It depends on:* sleep apnea severity, nasal speech, split uvula or palate notch, ear fluid, 22q11 deletion, nasal steroid trial
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-141`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a baby's cleft palate at about 6 months, or wait until about 12 months?**
+
+- *When:* Choose treatment
+- *Options:* repair near 12 months / repair near 6 months / delay past 12 months until airway is safe
+- *It depends on:* airway obstruction or small jaw, weight gain, cleft width, syndrome, middle ear fluid, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* ACPA: cleft and craniofacial team care
+- *Documents:* [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or…](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024)
+- <sub>`plasti-056`, reviewed by an AI specialist</sub>
+
+**🔺 Return a child to the operating room for bleeding or noisy breathing after palate repair?**
+
+- *When:* Monitor
+- *Options:* return now / nose airway, positioning and ICU / gentle pressure and close watch if bleeding is minor
+- *It depends on:* bleeding rate, oxygen level, small jaw or syndrome, tongue swelling, hours since surgery, blood count
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-142`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cosmetic and body contouring</b> (5)</summary>
+<summary><b>Cosmetic and body contouring</b> (16)</summary>
 
 **🟡 Give blood-thinning shots after a tummy tuck or combined body surgery?**
 
@@ -322,6 +1060,15 @@
 - *Guidance to check:* ASPS: preventing venous thromboembolism
 - <sub>`plasti-024`, reviewed by an AI specialist</sub>
 
+**🟡 Send special mycobacteria cultures for a wound that will not heal after cosmetic surgery abroad?**
+
+- *When:* Choose tests
+- *Options:* tissue for mycobacteria and routine culture / drain and image deeper pockets with cultures / standard antibiotics and recheck in days if mild
+- *It depends on:* weeks since surgery, country and clinic, lumps along scars, failed standard antibiotics, implant or mesh left, immune status
+- *AI today:* Early research
+- *Guidance to check:* CDC: medical tourism; ATS/IDSA: nontuberculous mycobacteria
+- <sub>`plasti-143`, reviewed by an AI specialist</sub>
+
 **🔺 Treat sudden low oxygen during liposuction or buttock fat grafting as fat embolism?**
 
 - *When:* Diagnose
@@ -329,7 +1076,17 @@
 - *It depends on:* oxygen and carbon dioxide trace, blood pressure, fat injected into buttock, local anesthetic total, minutes since injection, heart rhythm
 - *AI today:* Early research
 - *Guidance to check:* ASPS: gluteal fat grafting; ASRA: local anesthetic toxicity
-- <sub>`plasti-058`, draft</sub>
+- *Documents:* [Statement on Patient Safety During Gluteal Fat Grafting Endorsed by the International Society…](https://doi.org/10.1007/s00266-023-03282-6) (2023); [The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local…](https://doi.org/10.1097/aap.0000000000000720) (2018)
+- <sub>`plasti-058`, reviewed by an AI specialist</sub>
+
+**🔺 Do body contouring now after major weight loss, or wait?**
+
+- *When:* Judge risk and stage
+- *Options:* wait for stable weight / correct nutrition then book / operate now for disabling skin fold / decline
+- *It depends on:* months of stable weight, body mass index, still losing on a GLP-1 drug, protein iron and vitamin levels, smoking or diabetes, rash or movement limits
+- *AI today:* Early research
+- *Guidance to check:* ASPS: skin excess after massive weight loss
+- <sub>`plasti-144`, reviewed by an AI specialist</sub>
 
 **🟡 Do this combined cosmetic operation in an office suite, or in hospital with an overnight stay?**
 
@@ -338,7 +1095,17 @@
 - *It depends on:* planned operating time, liposuction volume, body mass index, sleep apnea, anesthesia risk class, clot risk score
 - *AI today:* Early research
 - *Guidance to check:* ASPS: ambulatory surgery patient safety; ASA: office-based anesthesia
-- <sub>`plasti-059`, draft</sub>
+- <sub>`plasti-059`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead with a tummy tuck or facelift when the nicotine test is positive?**
+
+- *When:* Judge risk and stage
+- *Options:* postpone and retest / smaller operation with less skin lifted / decline / go ahead only after specific consent
+- *It depends on:* cigarettes, vape or patch use, test type and timing, skin flap size, past wound trouble, urgency, diabetes
+- *AI today:* Early research
+- *Guidance to check:* SPAQI: smoking cessation before surgery
+- *Documents:* [Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement on…](https://doi.org/10.1213/ane.0000000000004508) (2020)
+- <sub>`plasti-145`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?**
 
@@ -346,22 +1113,98 @@
 - *Options:* defer and refer to mental health / proceed after mental health review / decline surgery
 - *It depends on:* screening questionnaire result, distress out of proportion to defect, prior cosmetic procedures, mood and suicide risk, expectations
 - *AI today:* Validated tools
-- *Guidance to check:* Local policy
-- <sub>`plasti-060`, draft</sub>
+- *Guidance to check:* AAO-HNS: rhinoplasty
+- *Documents:* [Clinical Practice Guideline: Improving Nasal Form and Function after Rhinoplasty](https://doi.org/10.1177/0194599816683153) (2017)
+- *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
+- <sub>`plasti-060`, reviewed by an AI specialist</sub>
 
-**🔺 Dissolve filler at once when skin blanches or sight changes after injection?**
+**🔺 Agree to buttock enlargement with fat transfer, or steer to something else?**
 
 - *When:* Choose treatment
-- *Options:* flood area with dissolving enzyme now / enzyme plus emergency eye transfer / urgent specialist transfer if filler cannot be dissolved
-- *It depends on:* filler type, vision, pain, skin color and refill, minutes since injection, treated area
+- *Options:* fat above the muscle only with live ultrasound / smaller volume or two stages / buttock implant or lift / decline
+- *It depends on:* body mass index, fat available, ultrasound to keep fat above muscle, surgeon's daily case number, clot risk, state rules
+- *AI today:* Early research
+- *Guidance to check:* ASPS: gluteal fat grafting
+- *Documents:* [Statement on Patient Safety During Gluteal Fat Grafting Endorsed by the International Society…](https://doi.org/10.1007/s00266-023-03282-6) (2023)
+- <sub>`plasti-146`, reviewed by an AI specialist</sub>
+
+**🔺 Agree to cosmetic surgery requested by a healthy teenager?**
+
+- *When:* Choose treatment
+- *Options:* operate with teen assent and parent consent / wait until growth ends / mental health review first / decline
+- *It depends on:* growth of the body part finished, own wish or pressure from others, body image screen, real function problem, parent view, approved age for device
+- *AI today:* Human judgment
+- *Guidance to check:* ASPS: plastic surgery for teenagers
+- <sub>`plasti-147`, reviewed by an AI specialist</sub>
+
+**🟡 Give cosmetic botulinum toxin in pregnancy, breastfeeding or nerve-muscle disease?**
+
+- *When:* Choose treatment
+- *Options:* postpone / decline and offer non-drug options / treat only after specialist advice
+- *It depends on:* pregnancy or feeding, myasthenia or motor nerve disease, other toxin doses in recent months, swallowing trouble, interacting drugs, reason for treatment
+- *AI today:* Early research
+- *Guidance to check:* FDA: botulinum toxin labels
+- <sub>`plasti-148`, reviewed by an AI specialist</sub>
+
+**🔺 Repair separated belly muscles after pregnancy, or keep to core therapy?**
+
+- *When:* Choose treatment
+- *Options:* core muscle therapy / muscle repair with tummy tuck / hernia repair with muscle repair / wait until family is complete
+- *It depends on:* gap width, hernia present, months since birth, future pregnancy plans, back pain or weakness, loose skin
+- *AI today:* Early research
+- *Guidance to check:* ASPS: abdominoplasty
+- <sub>`plasti-149`, reviewed by an AI specialist</sub>
+
+**🔺 Which emergency step when skin blanches or sight changes after filler injection?**
+
+- *When:* Choose treatment
+- *Options:* flood area with dissolving enzyme now / enzyme plus emergency eye and stroke transfer / urgent specialist transfer if filler cannot be dissolved
+- *It depends on:* vision, stroke signs, filler type, pain, skin color and refill, minutes since injection
 - *AI today:* Early research
 - *Guidance to check:* ASDS: injectable filler complications
 - <sub>`plasti-025`, reviewed by an AI specialist</sub>
 
+**🔺 Add more dilute lidocaine during liposuction, or stop at the running total?**
+
+- *When:* Dose and deliver
+- *Options:* stop at the limit / split into two sessions / finish under general anesthesia with less lidocaine / stop and treat if toxicity signs appear
+- *It depends on:* total given by body weight, liver disease, interacting drugs, body areas left, sedation level, early ringing ears or numb mouth
+- *AI today:* Early research
+- *Guidance to check:* ASPS: liposuction; ASRA: local anesthetic toxicity
+- *Documents:* [The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local…](https://doi.org/10.1097/aap.0000000000000720) (2018)
+- <sub>`plasti-150`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen a facelift wound at once for new one-sided swelling and pain?**
+
+- *When:* Monitor
+- *Options:* open at bedside then operating room / operating room now / drain a small late collection by needle / control blood pressure and recheck in minutes
+- *It depends on:* rate of swelling, breathing or voice change, skin color, blood pressure, hours since surgery, blood thinner
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-151`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a drooping lid after cosmetic botulinum toxin, or look for another cause?**
+
+- *When:* Monitor
+- *Options:* wait for it to wear off / pressor eye drops / same-day nerve or muscle disease workup
+- *It depends on:* days since injection, one or both sides, pupil size, double vision, swallowing or arm weakness, eye pressure or heart disease
+- *AI today:* Early research
+- *Guidance to check:* FDA: botulinum toxin labels; FDA: oxymetazoline eye drop label
+- <sub>`plasti-152`, reviewed by an AI specialist</sub>
+
+**🟡 Which first treatment for a red lump at a filler site weeks or months later?**
+
+- *When:* Monitor
+- *Options:* culture and antibiotics, then enzyme / dissolve hyaluronic filler / steroid tablet or injection once infection is excluded / biopsy
+- *It depends on:* time since injection, filler type, warmth or pus, recent illness vaccine or dental work, many sites or one, immune suppression
+- *AI today:* Early research
+- *Guidance to check:* ASDS: injectable filler complications
+- <sub>`plasti-153`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Dupuytren contracture</b> (1)</summary>
+<summary><b>Dupuytren contracture</b> (4)</summary>
 
 **🟡 Treat a bent finger with collagenase, needle release or open surgery?**
 
@@ -370,12 +1213,41 @@
 - *It depends on:* joint and angle, palpable cord, blood thinner, prior recurrence, tolerance of recovery time, hand function
 - *AI today:* Early research
 - *Guidance to check:* FDA: Xiaflex label
+- *Documents:* [Surgery, Needle Fasciotomy, or Collagenase Injection for Dupuytren Contracture : A Randomized…](https://doi.org/10.7326/m23-1485) (2024); [Xiaflex prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125338s117lbl.pdf) (2021)
 - <sub>`plasti-026`, reviewed by an AI specialist</sub>
+
+**🟡 Treat an early palm cord now, or wait until the finger bends further?**
+
+- *When:* Choose treatment
+- *Options:* watch and recheck / needle release or injection now / steroid injection for a painful lump / radiation for early advancing disease
+- *It depends on:* joint and angle, palm flat on table, speed of change, age at onset and family history, painful lumps, hand function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-154`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when a finger bends again after earlier Dupuytren treatment?**
+
+- *When:* Choose treatment
+- *Options:* watch / repeat needle release or collagenase / repeat surgery with skin graft / joint fusion or amputation
+- *It depends on:* earlier treatment type, new cord or scar, joint stiffness, finger blood flow and feeling, skin shortage, hand function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-155`, reviewed by an AI specialist</sub>
+
+**🟡 Treat loss of finger bending after collagenase as a torn tendon?**
+
+- *When:* Monitor
+- *Options:* urgent ultrasound or MRI and hand surgeon review / explore and repair now / splint and re-examine within days as swelling settles
+- *It depends on:* active bending at each joint, sudden pop, swelling and pain, days since straightening, skin tear, ultrasound or MRI
+- *AI today:* Early research
+- *Guidance to check:* FDA: Xiaflex label
+- *Documents:* [Xiaflex prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125338s117lbl.pdf) (2021)
+- <sub>`plasti-156`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Electrical and chemical burn</b> (2)</summary>
+<summary><b>Electrical and chemical burn</b> (9)</summary>
 
 **🔺 Admit for heart monitoring after an electric shock with a normal first ECG?**
 
@@ -386,6 +1258,44 @@
 - *Guidance to check:* ABA: electrical injury
 - <sub>`plasti-027`, reviewed by an AI specialist</sub>
 
+**🔺 How to keep white phosphorus from reigniting in a burn before surgery?**
+
+- *When:* Triage
+- *Options:* cover with soaked dressings and transfer / irrigate and pick out particles now / urgent surgical removal
+- *It depends on:* visible smoking particles, burn area, eye involvement, water supply, calcium and heart rhythm, time to surgery
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: burn care
+- *Documents:* [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025)
+- <sub>`plasti-157`, reviewed by an AI specialist</sub>
+
+**🔺 Which first cleaning for a chemical burn: water at once, brushing first or a special agent?**
+
+- *When:* Triage
+- *Options:* copious water at once / brush off powder then water / phenol: special wipe agent plus water / poison center advice before metals get wet
+- *It depends on:* dry powder or liquid, chemical name, reacts with water, eye involvement, area covered, staff protection
+- *AI today:* Early research
+- *Guidance to check:* CDC/ATSDR: chemical exposure medical management
+- <sub>`plasti-158`, reviewed by an AI specialist</sub>
+
+**🔺 Amputate early, or look again in a day, after a high-voltage limb burn?**
+
+- *When:* Choose treatment
+- *Options:* remove dead muscle and look again / amputate now / vessel repair with early flap cover
+- *It depends on:* dead muscle at first release, pulses and blood flow scan, kidney injury and potassium, nerve function, sepsis, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-159`, reviewed by an AI specialist</sub>
+
+**🔺 Give calcium by gel, injection or artery for a hydrofluoric acid burn?**
+
+- *When:* Choose treatment
+- *Options:* calcium gel / gel then injection into the skin / infusion into an artery for fingers / intravenous calcium with heart monitoring
+- *It depends on:* acid strength, body site and area, pain after rinsing, minutes since contact, blood calcium and ECG, inhaled or swallowed
+- *AI today:* Early research
+- *Guidance to check:* CDC/ATSDR: hydrogen fluoride exposure
+- *Documents:* [Medical Management Guidelines for Hydrogen Fluoride](https://wwwn.cdc.gov/TSp/MMG/MMGDetails.aspx?mmgid=1142&toxid=250)
+- <sub>`plasti-160`, reviewed by an AI specialist</sub>
+
 **🔺 Open the arm compartments early after a high-voltage injury?**
 
 - *When:* Choose treatment
@@ -393,12 +1303,103 @@
 - *It depends on:* compartment tightness, pain on stretch, pulse and sensation, urine color, creatine kinase, contact sites
 - *AI today:* Early research
 - *Guidance to check:* ABA: electrical injury; AAOS: acute compartment syndrome
+- *Documents:* [(Interpretation of 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of Acute…](https://doi.org/10.7507/1002-1892.202603087) (2026)
 - <sub>`plasti-028`, reviewed by an AI specialist</sub>
+
+**🟡 Splint, operate early or wait after a child burns the corner of the mouth on a cord?**
+
+- *When:* Choose treatment
+- *Options:* mouth splint for months / early removal and repair / wait for scar to mature then repair
+- *It depends on:* depth and lip corner involved, days since burn, bleeding, tooth and jaw growth, splint tolerance, feeding
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-161`, reviewed by an AI specialist</sub>
+
+**🔺 What to add when urine turns dark after a high-voltage burn?**
+
+- *When:* Dose and deliver
+- *Options:* more fluid to a higher urine target / urgent release and removal of dead muscle plus fluid / add bicarbonate or mannitol / kidney replacement
+- *It depends on:* urine color and output, creatine kinase, potassium, kidney function, limb tightness, acid level
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: burn care
+- <sub>`plasti-162`, reviewed by an AI specialist</sub>
+
+**🟡 Book later checks after a low-voltage shock with only a small burn?**
+
+- *When:* Hand over and follow up
+- *Options:* burn clinic follow-up / eye and nerve checks as well / no visit but written warning signs
+- *It depends on:* current path through head or chest, numbness, vision change, memory or mood change, pregnancy, burn depth
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral: Advice on Transfer and Consultation](https://burncenters.com/wp-content/uploads/2026/02/EmergTrtmtBurns_LgPoster_BRCA_DIG.pdf) (2026)
+- <sub>`plasti-163`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Facial injury</b> (1)</summary>
+<summary><b>Eyelid surgery</b> (1)</summary>
+
+**🟡 Offer upper eyelid surgery for skin that blocks the upper field of vision?**
+
+- *When:* Choose treatment
+- *Options:* upper lid skin removal / repair of the lid-lifting muscle / brow lift / no surgery
+- *It depends on:* visual field test with and without taping, lid edge height, brow position, dry eye, blood thinner, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ASPS: eyelid surgery for upper visual field improvement
+- *Documents:* [Health-Related Quality-of-Life Outcomes for Upper Blepharoplasty and Blepharoptosis Surgery: A…](https://doi.org/10.1016/j.ophtha.2025.07.014) (2025)
+- <sub>`plasti-164`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Facial injury</b> (9)</summary>
+
+**🟡 Give preventive antibiotics to an adult with a face fracture outside the lower jaw?**
+
+- *When:* Prevent and screen
+- *Options:* no antibiotic / antibiotic only around surgery / short course for a dirty open wound
+- *It depends on:* operation planned, open or contaminated wound, sinus back wall or spinal fluid leak, bite wound, weak immunity, hours since surgery
+- *AI today:* Early research
+- *Guidance to check:* SIS: antibiotics for traumatic facial fractures
+- *Documents:* [Surgical Infection Society Guidelines for Antibiotic Use in Patients with Traumatic Facial…](https://doi.org/10.1089/sur.2020.107) (2021)
+- <sub>`plasti-165`, reviewed by an AI specialist</sub>
+
+**🔺 Explore a deep cheek cut tonight for a cut face nerve or saliva duct?**
+
+- *When:* Triage
+- *Options:* clean now and repair in the operating room within days / explore tonight / close the skin when movement and duct are intact
+- *It depends on:* movement of each face area before numbing, cut site relative to eye corner, saliva in the wound, contamination, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-166`, reviewed by an AI specialist</sub>
+
+**🟡 Close a child's dog bite to the face at the bedside or in the operating room?**
+
+- *When:* Choose treatment
+- *Options:* wash, close under sedation or local numbing, and give antibiotic / wash and repair in the operating room with antibiotic / leave open or delay when infected
+- *It depends on:* depth and tissue loss, eyelid, lip or nose edge, duct or nerve damage, age and cooperation, hours since bite, skull bone injury in an infant
+- *AI today:* Early research
+- *Guidance to check:* IDSA: skin and soft tissue infections
+- *Documents:* [Antibiotic prophylaxis in injury: an American Association for the Surgery of Trauma Critical…](https://doi.org/10.1136/tsaco-2023-001304) (2024)
+- <sub>`plasti-167`, reviewed by an AI specialist</sub>
+
+**🟡 Fix a broken cheekbone or arch, or leave it to heal?**
+
+- *When:* Choose treatment
+- *Options:* no surgery with a soft diet and recheck / lift the arch through a small cut / open repair with plates
+- *It depends on:* face flattening after swelling, mouth opening, double vision, eye exam result, displacement on CT, days since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-168`, reviewed by an AI specialist</sub>
+
+**🔺 Reattach a torn-off ear, lip, nose or scalp with vessel repair, or cover it another way?**
+
+- *When:* Choose treatment
+- *Options:* vessel repair and reattachment / put a small piece back as a graft / close now and rebuild later / skin graft or flap cover
+- *It depends on:* part and size, usable vessels, clean cut or crush, cold and warm time, bite contamination, other injuries
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-169`, reviewed by an AI specialist</sub>
 
 **🔺 Repair a child's orbital floor fracture today when the eye looks normal?**
 
@@ -409,24 +1410,88 @@
 - *Guidance to check:* Local policy
 - <sub>`plasti-029`, reviewed by an AI specialist</sub>
 
+**🔺 Repair an adult's broken eye socket floor, and how soon?**
+
+- *When:* Choose treatment
+- *Options:* watch and re-examine after swelling settles / repair within about two weeks / urgent repair for a trapped muscle / delay repair until the injured eye is safe
+- *It depends on:* double vision near straight ahead, sunken eye, muscle trapped, slow heart rate or vomiting, break size on CT, eye injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-170`, reviewed by an AI specialist</sub>
+
+**🔺 Watch, plate, fill or remove the frontal sinus after a forehead fracture?**
+
+- *When:* Choose treatment
+- *Options:* watch with repeat CT / plate the front wall / block or fill the sinus / open the sinus into the skull space with neurosurgery
+- *It depends on:* front or back wall broken, displacement, drainage path damaged, spinal fluid leak, brain injury, reliable follow-up
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-171`, reviewed by an AI specialist</sub>
+
+**🔺 Which breathing tube route when many face fractures need the teeth wired together?**
+
+- *When:* Dose and deliver
+- *Options:* tube through the nose / tube brought out under the chin / tube by mouth behind the teeth / tracheostomy
+- *It depends on:* skull base fracture, nose fractures, missing teeth gap, expected days on a ventilator, neck injury, planned operations
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-172`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Gender-related surgery</b> (1)</summary>
+<summary><b>Gender-related surgery</b> (5)</summary>
+
+**🔺 Book gender-related surgery for an adult now, or ask for more assessment first?**
+
+- *When:* Judge risk and stage
+- *Options:* book surgery / fix health risks first / ask for further mental health or team review / defer
+- *It depends on:* assessment letters, capacity and consent, time on hormones for this operation, uncontrolled mental illness, smoking and weight, insurer and state rules
+- *AI today:* Human judgment
+- *Guidance to check:* WPATH: transgender and gender diverse health; Endocrine Society: gender incongruence
+- <sub>`plasti-173`, reviewed by an AI specialist</sub>
 
 **🔺 Delay chest surgery for gender dysphoria in a person under 19?**
 
 - *When:* Choose treatment
-- *Options:* delay until at least 19 with mental health support / refer for full team review without booking surgery
+- *Options:* delay until at least 19 with mental health support / full team review without booking surgery / surgery case by case only where law, team and family agree
 - *It depends on:* age, state law, mental health review, patient and parent views, past treatment, functional distress
 - *AI today:* Human judgment
-- *Guidance to check:* ASPS: gender surgery in children and adolescents
+- *Guidance to check:* ASPS: gender surgery in children and adolescents; WPATH: transgender and gender diverse health
+- *Documents:* [Position Statement on Gender Surgery for Children and Adolescents](https://www.plasticsurgery.org/documents/health-policy/positions/2026-gender-surgery-children-adolescents.pdf) (2026)
 - <sub>`plasti-030`, reviewed by an AI specialist</sub>
+
+**🔺 Which chest operation for an adult who wants a flat male chest?**
+
+- *When:* Choose treatment
+- *Options:* two long cuts with free nipple grafts / cut around the nipple / keep nipple on a tissue stalk / flat closure without nipples
+- *It depends on:* breast size and skin stretch, nipple position, wish for nipple feeling, scar history and keloid, smoking, wish for no nipples
+- *AI today:* Early research
+- *Guidance to check:* WPATH: transgender and gender diverse health
+- <sub>`plasti-174`, reviewed by an AI specialist</sub>
+
+**🔺 Which genital operation for a transgender woman seeking surgery?**
+
+- *When:* Choose treatment
+- *Options:* full-depth vagina with genital skin / belly lining or bowel for depth / vulva without a canal / testis removal alone
+- *It depends on:* wish for vaginal sex, genital skin available after puberty blockers, hair removal done, past pelvic surgery or radiation, able to dilate for life, fertility wishes
+- *AI today:* Early research
+- *Guidance to check:* WPATH: transgender and gender diverse health
+- <sub>`plasti-175`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a urine leak or narrowing after penis construction now, or divert and wait?**
+
+- *When:* Monitor
+- *Options:* bladder tube and wait for healing / stretch or cut the narrowing / staged open repair / permanent opening behind the scrotum
+- *It depends on:* unable to pass urine or infection, weeks since surgery, leak site and size, narrowing on dye study, flap blood supply, wish to stand to urinate
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-176`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hand infection</b> (1)</summary>
+<summary><b>Hand infection</b> (5)</summary>
 
 **🔺 Explore the knuckle joint after a cut from punching someone's mouth?**
 
@@ -435,12 +1500,49 @@
 - *It depends on:* joint capsule view in fist position, hours since injury, swelling, X-ray, tendon function, immune status
 - *AI today:* Early research
 - *Guidance to check:* IDSA: skin and soft tissue infections
+- *Documents:* [Antibiotic prophylaxis in injury: an American Association for the Surgery of Trauma Critical…](https://doi.org/10.1136/tsaco-2023-001304) (2024)
 - <sub>`plasti-031`, reviewed by an AI specialist</sub>
+
+**🟡 Take tissue for special cultures from a slow, lumpy hand infection after a fish tank or garden injury?**
+
+- *When:* Choose tests
+- *Options:* biopsy for mycobacteria and fungus before new drugs / start a likely drug after sampling / surgical clearing of the tendon lining with cultures
+- *It depends on:* weeks of symptoms, water, fish or plant exposure, failed antibiotics, tendon or joint swelling, steroid shots or weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-177`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a painful, blistered fingertip as herpes instead of an abscess?**
+
+- *When:* Diagnose
+- *Options:* swab, cover and start an antiviral without cutting / drain because pus is confirmed deep in the pad / swab and recheck next day
+- *It depends on:* grouped clear blisters, soft or tense finger pad, mouth or genital sores, thumb sucking or health work, earlier episodes, weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-178`, reviewed by an AI specialist</sub>
+
+**🟡 Drain a red, swollen nail fold or finger pad, or start with soaks and antibiotics?**
+
+- *When:* Choose treatment
+- *Options:* warm soaks with or without antibiotic / lift the nail fold and drain / open the finger pad and culture
+- *It depends on:* pus or fluctuation, tense throbbing finger pad, hours to days of symptoms, diabetes or weak immunity, blisters suggesting herpes, tendon sheath signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-179`, reviewed by an AI specialist</sub>
+
+**🔺 Take a hand with deep palm or web space swelling to surgery tonight, or scan first?**
+
+- *When:* Choose treatment
+- *Options:* drain in the operating room tonight / urgent ultrasound, CT or MRI, then decide tonight / antibiotics with repeat exam within hours if no pus
+- *It depends on:* lost palm hollow or fingers held apart, pain on finger motion, fever or shock, hours of symptoms, diabetes, drug injection
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-180`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hand trauma</b> (5)</summary>
+<summary><b>Hand trauma</b> (16)</summary>
 
 **🔺 Take a paint or grease injection injury of the finger straight to surgery?**
 
@@ -458,7 +1560,17 @@
 - *It depends on:* image quality and views, site of tenderness, deformity, age and growth plates, injury force
 - *AI today:* Authorized product, such as Rayvolve
 - *Guidance to check:* ACR: acute hand and wrist trauma
+- *Documents:* [ACR Appropriateness Criteria® Acute Hand and Wrist Trauma](https://doi.org/10.1016/j.jacr.2019.02.029) (2019); [Rayvolve 510(k) K260378](https://fda.innolitics.com/device/K260378) (2026)
 - <sub>`plasti-033`, reviewed by an AI specialist</sub>
+
+**🟡 Explore a child's crushed fingertip when the nail is lifted off its fold?**
+
+- *When:* Choose treatment
+- *Options:* formal washout, fracture reduction, nail bed repair and antibiotic / bedside washout and repair with splint and antibiotic / splint and close review if skin intact
+- *It depends on:* growth plate fracture, nail position, bleeding at the fold, age, hours since injury, contamination
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-035`, reviewed by an AI specialist</sub>
 
 **🟡 Fix this broken finger or hand bone with surgery, or splint it?**
 
@@ -469,14 +1581,23 @@
 - *Guidance to check:* Local policy
 - <sub>`plasti-034`, reviewed by an AI specialist</sub>
 
-**🟡 Explore a child's crushed fingertip when the nail is lifted off its fold?**
+**🔺 Rebuild a lost thumb with a toe, or by another method?**
 
 - *When:* Choose treatment
-- *Options:* formal washout and nail bed repair / bedside repair with splint / splint and close review if skin intact
-- *It depends on:* growth plate fracture, nail position, bleeding at the fold, age, hours since injury, contamination
+- *Options:* toe-to-thumb transfer / deepen the web or lengthen the bone / move the index finger to the thumb position / prosthesis or no surgery
+- *It depends on:* level of loss, base joint present, other fingers, blood vessels and smoking, job and hobbies, view on losing a toe
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`plasti-035`, reviewed by an AI specialist</sub>
+- <sub>`plasti-181`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a cut finger flexor tendon now, or rebuild it later?**
+
+- *When:* Choose treatment
+- *Options:* repair within the first one to two weeks / rebuild with a graft, often in stages / leave alone or fuse the end joint when only the deep tendon is cut
+- *It depends on:* days since injury, how far the tendon end has pulled back, contamination, nerve or artery cut, finger motion, ability to attend therapy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-182`, reviewed by an AI specialist</sub>
 
 **🔺 Replant this amputated finger, or close the stump?**
 
@@ -485,12 +1606,157 @@
 - *It depends on:* which finger and level, cut or crush, cold and warm time, smoking, age, job and wishes
 - *AI today:* Early research
 - *Guidance to check:* Local policy
+- *Documents:* [Patient-Reported and Functional Outcomes After Revision Amputation and Replantation of Digit…](https://doi.org/10.1001/jamasurg.2019.0418) (2019)
 - <sub>`plasti-036`, reviewed by an AI specialist</sub>
+
+**🟡 Splint or explore a middle knuckle that cannot straighten fully after a cut or jam?**
+
+- *When:* Choose treatment
+- *Options:* splint the middle joint straight for weeks / open repair of the tendon slip / splint and re-examine within a week if unclear
+- *It depends on:* open or closed injury, active straightening against resistance, bone fragment, days since injury, stiffness, ultrasound result
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-183`, reviewed by an AI specialist</sub>
+
+**🟡 Splint or operate on a fingertip that droops after a mallet injury?**
+
+- *When:* Choose treatment
+- *Options:* full-time splint for weeks / pin or fix the joint / repair an open tendon cut / accept the droop when late and painless
+- *It depends on:* joint alignment on side X-ray, bone fragment size, open or closed injury, days since injury, ability to wear a splint, open growth plate
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-184`, reviewed by an AI specialist</sub>
+
+**🟡 Splint or repair a torn ligament at the inner base of the thumb?**
+
+- *When:* Choose treatment
+- *Options:* splint or cast for weeks / surgical repair / ultrasound or MRI first when unclear / ligament rebuild or joint fusion when late
+- *It depends on:* side-to-side looseness compared with other thumb, firm end point, bone fragment, ligament trapped on ultrasound or MRI, weeks since injury, job
+- *AI today:* Early research
+- *Guidance to check:* ACR: acute hand and wrist trauma
+- *Documents:* [ACR Appropriateness Criteria® Acute Hand and Wrist Trauma](https://doi.org/10.1016/j.jacr.2019.02.029) (2019)
+- <sub>`plasti-185`, reviewed by an AI specialist</sub>
+
+**🟡 Which operation for a scaphoid fracture that has not healed?**
+
+- *When:* Choose treatment
+- *Options:* screw alone if stable / bone graft plus screw / graft with its own blood supply / partial wrist fusion or bone removal for arthritis
+- *It depends on:* months since injury, fracture site, blood supply on MRI, bone collapse on CT, wrist arthritis, smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-186`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for a fracture-dislocation of the finger's middle joint?**
+
+- *When:* Choose treatment
+- *Options:* splint that blocks full straightening with early motion / dynamic traction or pins / screws or plate / joint surface graft from the wrist
+- *It depends on:* share of joint surface broken, joint stable when bent, days since injury, X-ray alignment, hand demands
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-187`, reviewed by an AI specialist</sub>
+
+**🔺 Which parts to rebuild first when a saw has cut several fingers?**
+
+- *When:* Dose and deliver
+- *Options:* thumb first, then the best remaining parts / move a usable part to the thumb position / replant some and close other stumps / close all stumps
+- *It depends on:* thumb involved, number and level of cuts, cut or crush, condition of each part, cold time, other injuries
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Patient-Reported and Functional Outcomes After Revision Amputation and Replantation of Digit…](https://doi.org/10.1001/jamasurg.2019.0418) (2019)
+- <sub>`plasti-188`, reviewed by an AI specialist</sub>
+
+**🟡 Explore a repaired flexor tendon that has stopped moving the finger, or continue therapy?**
+
+- *When:* Monitor
+- *Options:* urgent scan and repeat repair if ruptured / continue therapy and review scar release after months / staged graft or joint fusion
+- *It depends on:* days since repair, sudden pop or slow loss, passive motion, ultrasound or MRI result, infection signs, therapy attendance
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-189`, reviewed by an AI specialist</sub>
+
+**🔺 Return to surgery tonight for a replanted finger that turns pale or purple?**
+
+- *When:* Monitor
+- *Options:* loosen dressings and stitches, then recheck within the hour / return now to redo the artery or vein / leeches with antibiotic cover for a blocked vein / amputate if beyond rescue
+- *It depends on:* color and refill, skin temperature trend, hours since surgery, bleeding on pinprick, blood pressure and spasm, vessel quality
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-190`, reviewed by an AI specialist</sub>
+
+**🟡 Start active finger motion in the first days after flexor tendon repair, or keep it passive?**
+
+- *When:* Monitor
+- *Options:* early active motion with a therapist / early passive motion / full splinting for several weeks
+- *It depends on:* repair strength, days since surgery, bone or nerve repair, age and ability to follow a program, swelling, therapist access
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Maximizing hand function following zone II flexor tendon repair: A systematic review and…](https://doi.org/10.1016/j.jham.2024.100152) (2024); [A systematic review of patient outcomes for primary pediatric flexor tendon repairs](https://doi.org/10.1016/j.jham.2024.100062) (2024)
+- <sub>`plasti-191`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Infant head shape</b> (2)</summary>
+<summary><b>Hand tumors and poor circulation</b> (6)</summary>
+
+**🔺 Which first treatment when a drug is injected into a hand or arm artery by mistake?**
+
+- *When:* Triage
+- *Options:* blood thinner, pain relief and limb raised, with vascular call / clot-dissolving or vessel-opening drug by catheter / open compartments now if tight
+- *It depends on:* minutes to hours since injection, substance, finger color and feeling, compartment tightness, bleeding risk, catheter still in place
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-192`, reviewed by an AI specialist</sub>
+
+**🟡 Scan a firm finger lump before removing it, or go straight to surgery?**
+
+- *When:* Choose tests
+- *Options:* X-ray plus ultrasound / MRI before surgery / remove without a scan when small and typical / needle or open biopsy first if worrying
+- *It depends on:* growth speed, pain and cold sensitivity, joint or tendon attachment, shines through with light, X-ray change, skin change
+- *AI today:* Early research
+- *Guidance to check:* ACR: soft tissue masses
+- *Documents:* [ACR Appropriateness Criteria® Soft Tissue Masses: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.009) (2023)
+- <sub>`plasti-193`, reviewed by an AI specialist</sub>
+
+**🔺 Which blood flow test for a cold, white finger with a sore that will not heal?**
+
+- *When:* Choose tests
+- *Options:* finger pressures and ultrasound / CT angiography / catheter angiography with treatment ready / emergency vascular surgeon first when threatened
+- *It depends on:* one or many fingers, pulses and hand refill test, vibrating tools or palm trauma, smoking, autoimmune disease or dialysis fistula, hours since onset
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-194`, reviewed by an AI specialist</sub>
+
+**🔺 Add botulinum toxin or hand artery surgery when finger sores persist despite drugs?**
+
+- *When:* Choose treatment
+- *Options:* botulinum toxin injections / cut the nerves around the arteries / bypass a blocked segment / limited removal of dead tissue
+- *It depends on:* cause of poor flow, blocked artery on angiogram, drugs tried, infection or dead tissue, pain, smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-195`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a clotted palm artery from repeated hand blows, or treat with drugs?**
+
+- *When:* Choose treatment
+- *Options:* stop the trauma and start artery drugs / clot-dissolving drug through a catheter / remove the segment with or without a vein graft
+- *It depends on:* finger color and sores, other hand arteries open, bulge in the artery, days since onset, bleeding risk, job and smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-196`, reviewed by an AI specialist</sub>
+
+**🟡 Scrape out a benign finger bone tumor now, or let the fracture through it heal first?**
+
+- *When:* Choose treatment
+- *Options:* splint, let it heal, then scrape out / scrape out and fix now / watch with X-rays if small and painless / biopsy first if features worry
+- *It depends on:* fracture present and aligned, tumor size, cortex thinning, pain, many tumors, worrying X-ray features
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-197`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Infant head shape</b> (5)</summary>
 
 **🟡 Refer an infant's misshapen head as possible fused skull sutures, or treat as positional?**
 
@@ -499,21 +1765,95 @@
 - *It depends on:* head shape from above, ear and forehead position, ridge over a suture, age in months, neck tightness, head growth curve
 - *AI today:* Early research
 - *Guidance to check:* AAP: craniosynostosis; CNS: positional plagiocephaly
-- <sub>`plasti-061`, draft</sub>
+- <sub>`plasti-061`, reviewed by an AI specialist</sub>
 
-**🔺 Which operation for an infant's single fused skull suture: early endoscopic or later open repair?**
+**🟡 Order a scan for suspected fused skull sutures, or refer on the exam alone?**
+
+- *When:* Choose tests
+- *Options:* refer without a scan / ultrasound of the sutures / low-dose CT requested by the craniofacial team
+- *It depends on:* typical head shape and ridge, age, more than one suture, pressure signs, surgeon preference, radiation and sedation
+- *AI today:* Early research
+- *Guidance to check:* AAP: craniosynostosis
+- *Documents:* [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/)
+- <sub>`plasti-198`, reviewed by an AI specialist</sub>
+
+**🟡 Fit a helmet, or keep repositioning, for a baby's positional flat head?**
 
 - *When:* Choose treatment
-- *Options:* endoscopic strip removal plus helmet / open skull reshaping later in infancy / spring-assisted expansion
-- *It depends on:* age in months, which suture, signs of raised pressure, syndrome or gene result, family ability to manage a helmet, blood loss risk
+- *Options:* repositioning and physical therapy / helmet in the window of fast growth / recheck measurements in one to two months
+- *It depends on:* age in months, measured asymmetry, change after repositioning and therapy, neck tightness, prematurity, family view on daily wear
+- *AI today:* Validated tools
+- *Guidance to check:* CNS: positional plagiocephaly
+- *Documents:* [Plagiocephaly Severity Scale to Aid in Clinical Treatment Recommendations](https://doi.org/10.1097/scs.0000000000003520) (2017)
+- <sub>`plasti-199`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood-saving plan for a baby's skull suture surgery?**
+
+- *When:* Dose and deliver
+- *Options:* tranexamic acid during surgery / tranexamic acid plus iron or erythropoietin before surgery / cross-matched donor blood alone / blood recovery device added
+- *It depends on:* weight and age, starting blood count, open or endoscopic operation, clotting or seizure history, syndrome, family views on transfusion
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`plasti-062`, draft</sub>
+- <sub>`plasti-200`, reviewed by an AI specialist</sub>
+
+**🔺 How to check for raised brain pressure in a child with fused sutures before or after surgery?**
+
+- *When:* Monitor
+- *Options:* eye nerve exam on a set schedule / eye scan or visual electrical test when exam is hard / pressure monitor overnight / urgent scan and neurosurgeon when symptoms appear
+- *It depends on:* headache or behavior change, optic nerve swelling, head growth curve, syndrome or many sutures, age, earlier skull surgery
+- *AI today:* Early research
+- *Guidance to check:* AAP: craniosynostosis
+- *Documents:* [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/)
+- <sub>`plasti-201`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Lymphedema</b> (2)</summary>
+<summary><b>Leg injury reconstruction</b> (1)</summary>
+
+**🔺 Cover an open shin fracture with a flap within days, or keep cleaning and wait?**
+
+- *When:* Choose treatment
+- *Options:* flap cover within about a week / more washouts with a vacuum dressing first / local flap or graft if small / discuss amputation
+- *It depends on:* exposed bone or metal, wound size, days since injury, contamination, artery injury on CT angiogram, patient stability
+- *AI today:* Early research
+- *Guidance to check:* ACS: orthopaedic trauma best practices
+- *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
+- <sub>`plasti-202`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Lymphedema</b> (5)</summary>
+
+**🔺 Join lymph channels to veins during lymph node removal to prevent swelling?**
+
+- *When:* Prevent and screen
+- *Options:* no preventive surgery and measure limb regularly / preventive joining in same operation / spare mapped arm channels only
+- *It depends on:* armpit or groin nodes, planned node radiation, body mass index, breast cancer melanoma or squamous cancer, dye mapping, microsurgeon available
+- *AI today:* Early research
+- *Guidance to check:* American Venous Forum/AVLS: lymphedema
+- *Documents:* [Microsurgical treatment of lower extremity lymphedema: An umbrella systematic review…](https://doi.org/10.1016/j.jvsv.2026.102520) (2026); [Barcelona Consensus Paper on Reconstructive Lymphedema Surgery: A Delphi Study](https://doi.org/10.1097/prs.0000000000012201) (2026)
+- <sub>`plasti-203`, reviewed by an AI specialist</sub>
+
+**🔺 Offer debulking surgery for leg swelling in severe obesity, or treat weight first?**
+
+- *When:* Choose treatment
+- *Options:* weight-loss drug or surgery first plus compression / remove the mass now for disabling size / compression alone
+- *It depends on:* body mass index, lymph scan, giant thigh fold or walking limits, repeated skin infection, sleep apnea and heart disease, weight treatment tried
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-204`, reviewed by an AI specialist</sub>
+
+**🔺 Offer liposuction for painful, uneven leg fat thought to be lipedema?**
+
+- *When:* Choose treatment
+- *Options:* compression and exercise / treat weight and vein disease first / staged liposuction / combine liposuction with ongoing compression
+- *It depends on:* pain and easy bruising, feet spared, body mass index, vein or lymph disease, compression and exercise tried, insurer rule
+- *AI today:* Early research
+- *Guidance to check:* US lipedema standard of care committee: lipedema
+- *Documents:* [Lipedema World Alliance Delphi Consensus-Based Position Paper on the Definition and Management…](https://doi.org/10.1038/s41467-025-68232-z) (2026)
+- <sub>`plasti-205`, reviewed by an AI specialist</sub>
 
 **🔺 Offer lymphedema surgery when compression therapy no longer improves the limb?**
 
@@ -522,7 +1862,8 @@
 - *It depends on:* pitting or firm fat-heavy swelling, dye mapping of lymph channels, cellulitis episodes, compression use, body mass index, cancer status
 - *AI today:* Early research
 - *Guidance to check:* American Association of Plastic Surgeons: lymphedema surgery
-- <sub>`plasti-063`, draft</sub>
+- *Documents:* [Microsurgical treatment of lower extremity lymphedema: An umbrella systematic review…](https://doi.org/10.1016/j.jvsv.2026.102520) (2026); [Barcelona Consensus Paper on Reconstructive Lymphedema Surgery: A Delphi Study](https://doi.org/10.1097/prs.0000000000012201) (2026)
+- <sub>`plasti-063`, reviewed by an AI specialist</sub>
 
 **🟡 Start compression when arm measures rise after lymph node surgery but no swelling shows?**
 
@@ -531,31 +1872,43 @@
 - *It depends on:* bioimpedance change from baseline, arm volume change, nodes removed, radiation to nodes, body mass index, heaviness or tightness
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: survivorship; APTA: breast cancer lymphedema
-- <sub>`plasti-064`, draft</sub>
+- <sub>`plasti-064`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Major burn</b> (7)</summary>
+<summary><b>Major burn</b> (21)</summary>
+
+**🔺 Send a burned patient with other injuries to a trauma center or a burn center first?**
+
+- *When:* Triage
+- *Options:* trauma center first then burn center / burn center first / one center that does both / nearest hospital to stabilize
+- *It depends on:* bleeding or low blood pressure, head or chest injury, burn size, smoke injury, distance to each center, combined center nearby
+- *AI today:* Early research
+- *Guidance to check:* ACS: advanced trauma life support; ABA: burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
+- <sub>`plasti-206`, reviewed by an AI specialist</sub>
 
 **🔺 Transfer this burn to a burn center now, or treat locally with remote burn advice?**
 
 - *When:* Triage
 - *Options:* transfer now / treat locally with same-day photo review / book burn clinic within days
-- *It depends on:* burn size, burn depth, face hands feet or genital burns, smoke or electrical injury, age and other illness, distance
+- *It depends on:* burn size and depth, face hands feet or genital burns, smoke, electrical or chemical injury, other trauma, age and other illness, distance
 - *AI today:* Early research
 - *Guidance to check:* ABA: burn center referral
+- *Documents:* [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025)
 - *Also faced in:* [Emergency medicine](emergency-medicine.md), [General surgery and trauma](general-surgery-and-trauma.md)
 - <sub>`plasti-037`, reviewed by an AI specialist</sub>
 
-**🟡 Trust the referring team's burn size estimate, or re-map it before setting fluids?**
+**🔺 Which burned patients get burn beds first when a disaster fills every burn center?**
 
-- *When:* Judge risk and stage
-- *Options:* re-map on a body chart now / start on the estimate and re-map on arrival / use image-based mapping plus exam
-- *It depends on:* areas of simple redness, body shape, child body proportions, wound photos, gap between estimates
-- *AI today:* Early research
-- *Guidance to check:* ABA: advanced burn life support; DoD Joint Trauma System: burn care
-- <sub>`plasti-038`, reviewed by an AI specialist</sub>
+- *When:* Triage
+- *Options:* burn center now / delayed burn center transfer with local care / outpatient care / comfort-focused care
+- *It depends on:* burn size, age, smoke injury, other injuries, beds and staff, chance of survival
+- *AI today:* Validated tools
+- *Guidance to check:* ABA: burn mass casualty triage
+- *Documents:* [Actionable, Revised (v.3), and Amplified American Burn Association Triage Tables for Mass…](https://doi.org/10.1093/jbcr/iraa050) (2020)
+- <sub>`plasti-207`, reviewed by an AI specialist</sub>
 
 **🔺 Offer comfort-focused care instead of full treatment for a burn that few survive?**
 
@@ -566,6 +1919,15 @@
 - *Guidance to check:* ACS: trauma palliative care
 - <sub>`plasti-039`, reviewed by an AI specialist</sub>
 
+**🟡 Trust the referring team's burn size estimate, or re-map it before setting fluids?**
+
+- *When:* Judge risk and stage
+- *Options:* re-map on a body chart now / start on the estimate and re-map on arrival / use image-based mapping plus exam
+- *It depends on:* areas of simple redness, body shape, child body proportions, wound photos, gap between estimates
+- *AI today:* Early research
+- *Guidance to check:* ABA: advanced burn life support; DoD Joint Trauma System: burn care
+- <sub>`plasti-038`, reviewed by an AI specialist</sub>
+
 **🟡 Add albumin to salt solution during the first day of burn resuscitation?**
 
 - *When:* Choose treatment
@@ -573,7 +1935,18 @@
 - *It depends on:* burn size, projected total fluid, urine output, hours since burn, smoke injury, swelling
 - *AI today:* Early research
 - *Guidance to check:* ABA: burn shock resuscitation
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
 - <sub>`plasti-040`, reviewed by an AI specialist</sub>
+
+**🔺 Deliver the baby now, or continue the pregnancy, after a large burn in late pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* continue with fetal monitoring / steroids and planned early delivery / deliver now
+- *It depends on:* weeks of pregnancy, burn size, smoke injury and oxygen, fetal heart tracing, shock or sepsis, labor
+- *AI today:* Early research
+- *Guidance to check:* ACOG: critical care in pregnancy
+- *Documents:* [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019)
+- <sub>`plasti-208`, reviewed by an AI specialist</sub>
 
 **🔺 Do an escharotomy now for a deep burn that wraps around a limb or the chest?**
 
@@ -581,18 +1954,107 @@
 - *Options:* escharotomy now / elevate and recheck hourly / discuss by video then cut before transfer
 - *It depends on:* fingertip Doppler signal, tightness, ventilator pressures, burn depth, hours since burn, time to burn center
 - *AI today:* Early research
-- *Guidance to check:* ABA: advanced burn life support; DoD Joint Trauma System: burn care
+- *Guidance to check:* ABA: escharotomy and decompressive therapies in burns; DoD Joint Trauma System: burn care
+- *Documents:* [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025)
 - <sub>`plasti-041`, reviewed by an AI specialist</sub>
+
+**🟡 Give propranolol to calm the racing heart and muscle loss after a large burn?**
+
+- *When:* Choose treatment
+- *Options:* start and adjust to heart rate / wait until resuscitation is over / do not give
+- *It depends on:* burn size, age, days since burn, blood pressure and vasopressor use, asthma or heart block, sepsis
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-209`, reviewed by an AI specialist</sub>
+
+**🟡 Replace oxandrolone with another muscle-building drug in a wasting burn patient?**
+
+- *When:* Choose treatment
+- *Options:* feeding, exercise and beta blocker without a hormone / testosterone if the level is low / no new drug and recheck weight
+- *It depends on:* burn size, weeks since burn, sex and testosterone level, liver tests, prostate or breast cancer, nutrition and exercise progress
+- *AI today:* Early research
+- *Guidance to check:* FDA: oxandrolone approval withdrawal
+- *Documents:* [Determination That Oxandrin (Oxandrolone) Tablets, 2.5 Milligrams and 10 Milligrams, Were…](https://regulations.justia.com/regulations/fedreg/2023/09/13/2023-19796.html) (2023)
+- <sub>`plasti-210`, reviewed by an AI specialist</sub>
+
+**🟡 Start tube feeding within hours of a large burn, or let the patient try to eat?**
+
+- *When:* Choose treatment
+- *Options:* small-bowel or stomach tube feeding within hours / eat with supplements and count calories / wait until shock settles
+- *It depends on:* burn size, ventilator, vasopressor dose, bowel function, usual nutrition, ability to meet needs by mouth
+- *AI today:* Early research
+- *Guidance to check:* SCCM/ASPEN: nutrition support in critical illness; DoD Joint Trauma System: burn care
+- <sub>`plasti-211`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue when a burned patient stays in shock despite far more fluid than planned?**
+
+- *When:* Choose treatment
+- *Options:* Albumin or plasma / Vasopressor after heart ultrasound / Treat the cause, such as high belly pressure, tight burns, cyanide or bleeding / Kidney replacement or blood filtering
+- *It depends on:* total fluid so far, albumin already given, blood pressure, heart function on ultrasound, bladder pressure, missed bleeding or cyanide poisoning
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn shock resuscitation
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
+- <sub>`plasti-219`, reviewed by an AI specialist</sub>
 
 **🟡 Change the hourly fluid rate when urine output is off target in the first day?**
 
 - *When:* Dose and deliver
-- *Options:* lower the rate / raise the rate / hold the rate and recheck in an hour
+- *Options:* lower the rate / raise the rate / hold the rate and recheck in an hour / add albumin instead of more fluid
 - *It depends on:* hourly urine output, burn size, hours since burn, total fluid so far, lactate trend, heart or kidney disease
-- *AI today:* Validated tools
+- *AI today:* Authorized product, such as Burn Navigator
 - *Guidance to check:* ABA: burn shock resuscitation
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
 - *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
 - <sub>`plasti-042`, reviewed by an AI specialist</sub>
+
+**🟡 Give early burn fluids by vein, or by mouth or feeding tube, for a moderate-size burn?**
+
+- *When:* Dose and deliver
+- *Options:* intravenous fluid / drinks or tube fluid with hourly urine checks / both together
+- *It depends on:* burn size, alertness and vomiting, blood pressure, intravenous access and supplies, age, time to burn center
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn mass casualty care; DoD Joint Trauma System: burn care
+- <sub>`plasti-212`, reviewed by an AI specialist</sub>
+
+**🟡 Raise the dose of clot-preventing shots in a patient with a large burn?**
+
+- *When:* Dose and deliver
+- *Options:* standard dose / higher or weight-based dose with blood level checks / compression devices alone while bleeding risk is high
+- *It depends on:* burn size, weight, kidney function, anti-Xa blood level, planned surgery or bleeding, central lines
+- *AI today:* Early research
+- *Guidance to check:* ABA: deep venous thrombosis prophylaxis in burns; WTA: venous thromboembolism prevention
+- *Documents:* [Increased Prophylactic Enoxaparin Dosing Is Associated With Improved Achievement of Target…](https://doi.org/10.1016/j.jss.2025.12.032) (2026)
+- <sub>`plasti-213`, reviewed by an AI specialist</sub>
+
+**🟡 Start burn fluids with a lower-volume or a higher-volume formula?**
+
+- *When:* Dose and deliver
+- *Options:* lower-volume formula then hourly adjustment / higher-volume formula then hourly adjustment / military quick-rate rule then hourly adjustment
+- *It depends on:* burn size, measured or pre-burn weight, obesity, hours since burn, high-voltage or smoke injury, heart or kidney disease
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn shock resuscitation; DoD Joint Trauma System: burn care
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
+- <sub>`plasti-214`, reviewed by an AI specialist</sub>
+
+**🟡 Which pain plan for an adult's daily burn dressing changes?**
+
+- *When:* Dose and deliver
+- *Options:* opioid plus acetaminophen before care / add ketamine or a nerve block / add anxiety drug or distraction methods / change to a long-wearing dressing
+- *It depends on:* pain at rest and with care, opioid tolerance or use disorder, kidney function and age, airway status, dressing size, anxiety
+- *AI today:* Early research
+- *Guidance to check:* ABA: acute burn pain
+- *Documents:* [American Burn Association Guidelines on the Management of Acute Pain in the Adult Burn…](https://doi.org/10.1093/jbcr/iraa119) (2020)
+- <sub>`plasti-215`, reviewed by an AI specialist</sub>
+
+**🔺 Check eye pressure during fluid resuscitation of a patient with a burned, swollen face?**
+
+- *When:* Monitor
+- *Options:* check now and repeat over the first day / urgent eye team review / release tight lids at once if pressure is high or vision is threatened
+- *It depends on:* burn size, deep face burn, total fluid and albumin, bulging or tight lids, pupil response, hours since burn
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn shock resuscitation
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024); [Evaluation of novel guidelines for management of burn patients at risk of orbital compartment…](https://doi.org/10.1080/01676830.2026.2730251) (2026)
+- <sub>`plasti-216`, reviewed by an AI specialist</sub>
 
 **🔺 Open the abdomen when bladder pressure climbs during burn resuscitation?**
 
@@ -600,13 +2062,79 @@
 - *Options:* cut fluids and deepen sedation / release trunk burns / drain fluid by catheter / open the abdomen
 - *It depends on:* bladder pressure trend, urine output, ventilator pressures, total fluid given, trunk burns, response to sedation
 - *AI today:* Early research
-- *Guidance to check:* DoD Joint Trauma System: burn care
+- *Guidance to check:* ABA: burn shock resuscitation; DoD Joint Trauma System: burn care
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024); [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025)
 - <sub>`plasti-043`, reviewed by an AI specialist</sub>
+
+**🟡 Titrate burn fluids with bedside computer software, or by a nurse-led protocol?**
+
+- *When:* Monitor
+- *Options:* nurse-led hourly protocol / computer advice confirmed by the nurse and doctor / remote burn center direction
+- *It depends on:* burn size, staff experience, hourly urine accuracy, kidney failure or urine-raising drug, patient age and weight, software access
+- *AI today:* Validated tools
+- *Guidance to check:* ABA: burn shock resuscitation
+- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
+- <sub>`plasti-217`, reviewed by an AI specialist</sub>
+
+**🟡 Transfuse red cells at a low or a higher hemoglobin level in a burned adult?**
+
+- *When:* Monitor
+- *Options:* wait for the low threshold / transfuse earlier for heart disease or active bleeding / limit blood draws and add iron before transfusing
+- *It depends on:* hemoglobin trend, burn size, active or expected surgical bleeding, heart disease, shock or low oxygen, patient beliefs
+- *AI today:* Early research
+- *Guidance to check:* ABA: blood transfusion in burn care
+- *Documents:* [American Burn Association Clinical Practice Guideline on Blood Product Transfusion in Burn Care](https://doi.org/10.1093/jbcr/iraf021) (2025)
+- <sub>`plasti-218`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Microsurgical flap</b> (3)</summary>
+<summary><b>Microsurgical flap</b> (8)</summary>
+
+**🔺 Offer a hand transplant, or prostheses, after loss of both hands?**
+
+- *When:* Choose treatment
+- *Options:* prostheses and therapy / transplant center assessment / nerve and muscle surgery for better prosthesis control
+- *It depends on:* both hands or one, prosthesis trial, infection or cancer history, kidney function, drug-taking reliability, support and goals
+- *AI today:* Early research
+- *Guidance to check:* OPTN: vascularized composite transplant
+- <sub>`plasti-220`, reviewed by an AI specialist</sub>
+
+**🔺 Which flap to rebuild a jaw after cancer or radiation bone death?**
+
+- *When:* Choose treatment
+- *Options:* leg bone flap / shoulder blade or hip bone flap / plate with soft tissue flap / no bone rebuild
+- *It depends on:* length and site of bone loss, leg artery scan, skin and lining lost, wish for dental implants, frailty and outlook, past neck surgery or radiation
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`plasti-221`, reviewed by an AI specialist</sub>
+
+**🟡 Add aspirin or a heparin drip to keep a free flap open?**
+
+- *When:* Dose and deliver
+- *Options:* preventive heparin alone / add aspirin / heparin infusion after a revised clot
+- *It depends on:* clot found during surgery, vessel quality, preventive heparin already given, drain output and hemoglobin, head and neck or breast site, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ERAS: head and neck free flap surgery
+- <sub>`plasti-222`, reviewed by an AI specialist</sub>
+
+**🔺 Which clot plan for a free flap in a patient with past clots or a clotting disorder?**
+
+- *When:* Dose and deliver
+- *Options:* standard preventive heparin / full-dose or infusion heparin with hematology / choose a flap without vessel joining / delay surgery
+- *It depends on:* clot type and date, clotting disorder found, current blood thinner, bleeding risk, estrogen or tamoxifen use, non-free-flap choice
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-223`, reviewed by an AI specialist</sub>
+
+**🟡 Give a vasopressor or more fluid for low blood pressure after free flap surgery?**
+
+- *When:* Monitor
+- *Options:* fluid bolus / low-dose vasopressor / check for bleeding and transfuse / reduce epidural or sedation
+- *It depends on:* blood pressure trend, urine output, fluid balance, hemoglobin and drain output, flap signal, epidural or sedation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-066`, reviewed by an AI specialist</sub>
 
 **🔺 Take a free flap back to surgery when its color or signal changes?**
 
@@ -625,39 +2153,68 @@
 - *It depends on:* refill speed and color, findings at re-exploration, hemoglobin, transfusion consent, antibiotic cover, days since surgery
 - *AI today:* Early research
 - *Guidance to check:* FDA: medicinal leeches
-- <sub>`plasti-065`, draft</sub>
+- <sub>`plasti-065`, reviewed by an AI specialist</sub>
 
-**🟡 Give a vasopressor or more fluid for low blood pressure after free flap surgery?**
+**🔺 Which cover after a free flap has died?**
 
 - *When:* Monitor
-- *Options:* fluid bolus / low-dose vasopressor / check for bleeding and transfuse / reduce epidural or sedation
-- *It depends on:* blood pressure trend, urine output, fluid balance, hemoglobin and drain output, flap signal, epidural or sedation
+- *Options:* clean up and second free flap / local or regional flap / skin graft or vacuum dressing / amputation or implant removal
+- *It depends on:* reason for failure, exposed bone vessel or implant, infection, vessels left, fitness and nutrition, cancer treatment date
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`plasti-066`, draft</sub>
+- <sub>`plasti-224`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Nerve injury</b> (3)</summary>
+<summary><b>Nerve injury</b> (10)</summary>
 
-**🟡 Explore a numb or weak hand after a clean cut now, or wait for recovery?**
+**🟡 Which test first for an adult's limp arm after a high-energy crash?**
 
-- *When:* Choose treatment
-- *Options:* explore within days / nerve ultrasound first / observe with nerve tests in weeks
-- *It depends on:* open or closed injury, sharp or blunt, exact deficit, tendon or artery injury, days since injury
+- *When:* Choose tests
+- *Options:* MRI of the neck and arm nerves / CT myelogram when root tearing is likely or MRI is unclear / nerve tests at three to four weeks plus MRI
+- *It depends on:* days since injury, which muscles work, eyelid droop, neck injury, metal implants, pulse
 - *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`plasti-045`, reviewed by an AI specialist</sub>
+- *Guidance to check:* ACR: plexopathy
+- <sub>`plasti-225`, reviewed by an AI specialist</sub>
 
 **🟡 Bridge this nerve gap with the patient's own nerve, donor nerve or a tube?**
 
 - *When:* Choose treatment
-- *Options:* own nerve graft / processed donor nerve / tube for a short gap
-- *It depends on:* gap length, sensory or motor nerve, wound bed, donor site cost, age, prior repair
+- *Options:* own nerve graft / processed donor nerve / tube for a short sensory gap / nerve transfer instead when the gap is long or late
+- *It depends on:* gap length, sensory or motor nerve, wound bed, donor site cost, age, time since injury and distance to muscle
 - *AI today:* Early research
 - *Guidance to check:* FDA: Avance label
+- *Documents:* [AVANCE (acellular nerve allograft-arwx) prescribing information](https://www.fda.gov/media/189971/download) (2025); [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024)
 - <sub>`plasti-046`, reviewed by an AI specialist</sub>
+
+**🟡 Explore a numb or weak hand after a clean cut now, or wait for recovery?**
+
+- *When:* Choose treatment
+- *Options:* explore within days / nerve ultrasound first when loss is partial or unclear / hand clinic recheck within a week when feeling is only dulled
+- *It depends on:* depth and site of cut, exact feeling and movement lost, tendon or artery injury, days since injury, glass or knife, reliable exam
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-045`, reviewed by an AI specialist</sub>
+
+**🔺 Nerve graft, nerve transfer or tendon transfer for a high arm nerve injury months later?**
+
+- *When:* Choose treatment
+- *Options:* graft at the injury site / nerve transfer close to the muscle / tendon transfer / therapy and splints alone
+- *It depends on:* months since injury, distance from injury to muscle, healthy donor nerves, muscle signals on needle test, joint stiffness, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024)
+- <sub>`plasti-226`, reviewed by an AI specialist</sub>
+
+**🔺 Operate early on an adult's arm nerves torn near the neck, or wait for recovery?**
+
+- *When:* Choose treatment
+- *Options:* surgery within weeks when roots are torn / repeat exams for about three months, then surgery / explore now for a sharp open wound / tendon or muscle transfer when late
+- *It depends on:* root tearing on scan, open or stretch injury, weeks since injury, recovery on repeat exams, needle test, other injuries
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-227`, reviewed by an AI specialist</sub>
 
 **🟡 Operate on a baby's birth-related arm weakness, or keep watching?**
 
@@ -668,10 +2225,57 @@
 - *Guidance to check:* Canadian OBPI Working Group: obstetrical brachial plexus injury
 - <sub>`plasti-047`, reviewed by an AI specialist</sub>
 
+**🔺 Release or move shoulder muscles in a child whose arm stays stiff after a birth nerve injury?**
+
+- *When:* Choose treatment
+- *Options:* stretching and splints / botulinum toxin with a cast / tendon release or transfer / bone rotation surgery in an older child
+- *It depends on:* age, outward rotation, joint shape on MRI or ultrasound, hand-to-mouth function, therapy so far, muscle strength
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-228`, reviewed by an AI specialist</sub>
+
+**🟡 Release the ulnar nerve at the elbow in place, or move it forward?**
+
+- *When:* Choose treatment
+- *Options:* night splint and activity change / release in place / release and move the nerve forward / trim the bony bump
+- *It depends on:* nerve slipping over the bone on bending, hand muscle wasting, nerve test result, earlier surgery, elbow deformity or arthritis, months of symptoms
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
+- <sub>`plasti-229`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for a painful nerve lump in an amputation stump?**
+
+- *When:* Choose treatment
+- *Options:* nerve block with drug and socket changes / move the nerve end into a muscle nerve / wrap or bury the nerve end in muscle / nerve stimulator
+- *It depends on:* pain at one tender point, relief from a nerve block, socket fit, phantom pain, drugs tried, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* VA/DoD: lower limb amputation rehabilitation; ASIPP: peripheral nerve stimulation for chronic pain
+- *Documents:* [Targeted Muscle Reinnervation Treats Neuroma and Phantom Pain in Major Limb Amputees: A…](https://doi.org/10.1097/sla.0000000000003088) (2019); [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024); [Comprehensive Evidence-Based Guidelines for Implantable Peripheral Nerve Stimulation (PNS) in…](https://pubmed.ncbi.nlm.nih.gov/39565237/) (2024)
+- <sub>`plasti-230`, reviewed by an AI specialist</sub>
+
+**🔺 Re-explore tonight for numbness or weakness found just after hand or arm surgery?**
+
+- *When:* Monitor
+- *Options:* loosen dressings and recheck once the block wears off / return to surgery tonight / urgent ultrasound, then explore within days
+- *It depends on:* nerve block still active, tight dressing or swelling, exact nerve lost, nerve seen intact at surgery, severe pain, pulse
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-231`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Pressure injury</b> (1)</summary>
+<summary><b>Pressure injury</b> (4)</summary>
+
+**🔺 Divert stool with a colostomy before a flap near the anus?**
+
+- *When:* Choose treatment
+- *Options:* better bowel program first / colostomy then flap / flap without diversion / colostomy for care and comfort without flap
+- *It depends on:* wound soiling, bowel program results, distance from anus, spinal cord injury level, past flap failure, patient wishes and life expectancy
+- *AI today:* Early research
+- *Guidance to check:* Paralyzed Veterans of America: pressure ulcers in spinal cord injury
+- <sub>`plasti-232`, reviewed by an AI specialist</sub>
 
 **🔺 Offer flap surgery for a deep pelvic pressure wound, or keep to dressings?**
 
@@ -680,23 +2284,32 @@
 - *It depends on:* bone infection, nutrition, spasm control, smoking, turning support, prior recurrence
 - *AI today:* Early research
 - *Guidance to check:* NPIAP: pressure injuries; WHS: pressure ulcers
+- *Documents:* [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth…](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025)
 - *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`plasti-048`, reviewed by an AI specialist</sub>
+
+**🟡 Start sitting after pelvic flap surgery, or keep bed rest longer?**
+
+- *When:* Monitor
+- *Options:* short timed sits and build up / longer bed rest on special surface / stop and recheck by surgeon
+- *It depends on:* weeks since surgery, wound fully closed, redness after a trial sit, seat cushion and pressure map, spasm, lung or clot risk in bed
+- *AI today:* Early research
+- *Guidance to check:* Paralyzed Veterans of America: pressure ulcers in spinal cord injury
+- <sub>`plasti-233`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when a pressure wound flap opens or breaks down?**
+
+- *When:* Monitor
+- *Options:* off-load and dress / return to surgery to clean and move flap again / treat bone infection then new flap / stop at long-term dressings
+- *It depends on:* days since surgery, blood or infection, bone infection on sample, sitting or shear, spasm and nutrition, tissue left for another flap
+- *AI today:* Early research
+- *Guidance to check:* Paralyzed Veterans of America: pressure ulcers in spinal cord injury
+- <sub>`plasti-234`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe frostbite</b> (2)</summary>
-
-**🔺 Give a clot-dissolving drug for frostbite with no blood flow after rewarming?**
-
-- *When:* Choose treatment
-- *Options:* clot-dissolving drug / iloprost / rewarming and wound care alone
-- *It depends on:* time since rewarming, perfusion scan, bleeding risk, trauma, refreezing, joints affected
-- *AI today:* Early research
-- *Guidance to check:* ABA: severe frostbite; FDA: Aurlumyn label
-- *Also faced in:* [Emergency medicine](emergency-medicine.md)
-- <sub>`plasti-049`, reviewed by an AI specialist</sub>
+<summary><b>Severe frostbite</b> (6)</summary>
 
 **🔺 Amputate frostbitten toes early or wait for a clear line?**
 
@@ -705,40 +2318,192 @@
 - *It depends on:* wet infection or sepsis, bone scan or MR angiography, weeks since injury, pain, housing, diabetes
 - *AI today:* Early research
 - *Guidance to check:* ABA: severe frostbite; Wilderness Medical Society: frostbite
+- *Documents:* [American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite](https://doi.org/10.1093/jbcr/irad022) (2024); [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of…](https://doi.org/10.1177/10806032231222359) (2024)
 - <sub>`plasti-050`, reviewed by an AI specialist</sub>
+
+**🟡 Drain frostbite blisters, or leave them?**
+
+- *When:* Choose treatment
+- *Options:* leave whole and protect / drain clear blisters and dress / remove torn blisters and dress
+- *It depends on:* clear or bloody fluid, tension or already torn, joint movement, infection signs, still in the field, tetanus status
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: frostbite
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of…](https://doi.org/10.1177/10806032231222359) (2024)
+- <sub>`plasti-235`, reviewed by an AI specialist</sub>
+
+**🔺 Give a clot-dissolving drug for frostbite with no blood flow after rewarming?**
+
+- *When:* Choose treatment
+- *Options:* clot-dissolving drug / iloprost / clot-dissolving drug followed by iloprost / rewarming and wound care alone
+- *It depends on:* hours since rewarming, blood flow scan, bleeding risk or recent injury, refreezing, joints affected, adult or child
+- *AI today:* Early research
+- *Guidance to check:* ABA: severe frostbite; FDA: Aurlumyn label
+- *Documents:* [American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite](https://doi.org/10.1093/jbcr/irad022) (2024); [FDA Approves First Medication to Treat Severe Frostbite](https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-treat-severe-frostbite) (2024)
+- *Also faced in:* [Emergency medicine](emergency-medicine.md)
+- <sub>`plasti-049`, reviewed by an AI specialist</sub>
+
+**🔺 What can still help severe frostbite when care starts more than a day after thawing?**
+
+- *When:* Choose treatment
+- *Options:* iloprost / hyperbaric oxygen in addition to iloprost / wound care alone and wait for a line
+- *It depends on:* hours since thawing, blood flow scan, blister level, bleeding risk, hyperbaric chamber access, infection
+- *AI today:* Early research
+- *Guidance to check:* Wilderness Medical Society: frostbite; FDA: Aurlumyn label
+- *Documents:* [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of…](https://doi.org/10.1177/10806032231222359) (2024); [FDA Approves First Medication to Treat Severe Frostbite](https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-treat-severe-frostbite) (2024)
+- <sub>`plasti-236`, reviewed by an AI specialist</sub>
+
+**🔺 Which clot or vessel drug for a child with severe frostbite after rewarming?**
+
+- *When:* Choose treatment
+- *Options:* iloprost outside its adult label / clot-dissolving drug / both in sequence / wound care alone
+- *It depends on:* age and weight, hours since rewarming, blood flow scan, depth and joints affected, head injury or bleeding, access to monitoring
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [A Frostbite Treatment Guideline for Pediatric Patients](https://doi.org/10.1093/jbcr/iraf166) (2025); [Frostbite in Children: A Case Series and Development of a New Iloprost-Driven Protocol: Les…](https://doi.org/10.1177/22925503261424890) (2026)
+- <sub>`plasti-237`, reviewed by an AI specialist</sub>
+
+**🔺 Discharge a patient without housing whose frostbite is still healing?**
+
+- *When:* Hand over and follow up
+- *Options:* medical respite bed / stay in hospital / shelter with outreach nurse visits
+- *It depends on:* wound depth, shelter tonight, risk of refreezing, ability to walk and dress wounds, substance use, follow-up access
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`plasti-238`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Skin cancer reconstruction</b> (1)</summary>
+<summary><b>Skin cancer reconstruction</b> (6)</summary>
+
+**🔺 Cover bare skull after scalp cancer removal with a template, local flap or free flap?**
+
+- *When:* Choose treatment
+- *Options:* drill bone or place dermal template then graft / local scalp flap with graft / free flap / dressings alone for comfort
+- *It depends on:* bone covering left, defect size, clear edges, radiation past or planned, frailty and anesthesia risk, smoking
+- *AI today:* Early research
+- *Guidance to check:* ASPS: reconstruction after skin cancer removal; NCCN: squamous cell skin cancer
+- <sub>`plasti-239`, reviewed by an AI specialist</sub>
+
+**🔺 Cover this nose defect with a forehead flap, local flap or skin graft?**
+
+- *When:* Choose treatment
+- *Options:* heal by itself or skin graft / local nasal flap / staged forehead flap with cartilage / prosthetic nose
+- *It depends on:* size and subunit, cartilage or lining missing, clear edges, smoking or past radiation, able to have staged surgery, wish for simplest care
+- *AI today:* Early research
+- *Guidance to check:* ASPS: reconstruction after skin cancer removal
+- <sub>`plasti-240`, reviewed by an AI specialist</sub>
 
 **🟡 Rebuild the face right after skin cancer removal, or wait for clear margins?**
 
 - *When:* Choose treatment
-- *Options:* close now if margins clear / temporary cover and wait / skin graft now and flap later
+- *Options:* close now if margins clear / temporary cover and wait / skin graft now and flap later / let it heal by itself
 - *It depends on:* margin status, tumor type and recurrence, site, defect size, patient fitness, exposed bone or cartilage
 - *AI today:* Early research
-- *Guidance to check:* NCCN: melanoma; NCCN: squamous cell skin cancer
+- *Guidance to check:* ASPS: reconstruction after skin cancer removal; NCCN: squamous cell skin cancer
 - <sub>`plasti-051`, reviewed by an AI specialist</sub>
 
-</details>
-
-<details>
-<summary><b>Smoke inhalation</b> (1)</summary>
-
-**🔺 Give the cyanide antidote before any lab proof after an enclosed-space fire?**
+**🔺 Repair a facial nerve branch cut or removed with cancer the same day?**
 
 - *When:* Choose treatment
-- *Options:* give now / support and repeat lactate / treat carbon monoxide first and reassess
-- *It depends on:* consciousness, blood pressure, lactate, soot in airway, cardiac arrest, carbon monoxide level
+- *Options:* join or graft nerve in same operation / nerve transfer / eye protection and static lift / later muscle transfer
+- *It depends on:* branch and gap length, weakness before surgery, clear nerve edge, eye closure, planned radiation, age and outlook
 - *AI today:* Early research
-- *Guidance to check:* FDA: Cyanokit label
-- <sub>`plasti-052`, reviewed by an AI specialist</sub>
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`plasti-241`, reviewed by an AI specialist</sub>
+
+**🔺 Which repair for a full-thickness lip defect after cancer removal?**
+
+- *When:* Choose treatment
+- *Options:* direct closure / lip-switch flap / sliding local flaps / free flap
+- *It depends on:* share of lip lost, mouth corner involved, denture or mouth opening needs, past radiation, neck surgery planned, frailty
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`plasti-242`, reviewed by an AI specialist</sub>
+
+**🔺 Act tonight on a dark or swollen tip of a facial flap?**
+
+- *When:* Monitor
+- *Options:* release stitches or drain blood now / return to operating room / leeches for blue congestion / dressings and wait for a clear line once stable
+- *It depends on:* hours since surgery, blue or white color, refill, blood under flap, tight stitches or kinked stalk, smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-243`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Toxic epidermal necrolysis</b> (1)</summary>
+<summary><b>Smoke inhalation</b> (7)</summary>
+
+**🔺 Intubate a patient with face burns or smoke exposure before transfer?**
+
+- *When:* Triage
+- *Options:* intubate now / look with a scope and recheck often / transfer awake with an airway-skilled escort
+- *It depends on:* hoarse voice or noisy breathing, burns inside the mouth, burn size and expected fluid, alertness, transfer time, scope view of the throat
+- *AI today:* Early research
+- *Guidance to check:* ABA: advanced burn life support
+- <sub>`plasti-244`, reviewed by an AI specialist</sub>
+
+**🟡 Look down the airway with a scope to confirm smoke injury?**
+
+- *When:* Choose tests
+- *Options:* bronchoscopy within the first day / treat on history and exam / chest CT plus bronchoscopy if unsure
+- *It depends on:* enclosed-space fire, soot or voice change, oxygen need, already intubated, carbon monoxide level, stability
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: burn care
+- <sub>`plasti-245`, reviewed by an AI specialist</sub>
+
+**🟡 Add inhaled heparin for a ventilated patient with confirmed smoke injury?**
+
+- *When:* Choose treatment
+- *Options:* no inhaled heparin, repeat airway clearance / inhaled heparin with a bronchodilator / add inhaled acetylcysteine as well
+- *It depends on:* grade of injury on scope, bleeding risk or low platelets, wheeze, ventilator filter blockage, casts or plugs, local protocol
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: burn care
+- *Documents:* [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025); [Nebulized Heparin in Burn Patients with Inhalation Trauma-Safety and Feasibility](https://doi.org/10.3390/jcm9040894) (2020)
+- <sub>`plasti-246`, reviewed by an AI specialist</sub>
+
+**🔺 Do a tracheostomy early in a ventilated patient with smoke injury and neck or face burns?**
+
+- *When:* Choose treatment
+- *Options:* keep the mouth tube and try to extubate / tracheostomy through unburned skin / graft the neck first then tracheostomy
+- *It depends on:* neck burn depth, expected weeks on ventilator, planned face surgery, tube problems, airway swelling, survival outlook
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-247`, reviewed by an AI specialist</sub>
+
+**🔺 Give a cyanide antidote or hyperbaric oxygen after smoke exposure in a closed space?**
+
+- *When:* Choose treatment
+- *Options:* high-flow oxygen alone / hydroxocobalamin plus oxygen / hyperbaric oxygen once stable
+- *It depends on:* carbon monoxide level, lactate, coma or seizure, low blood pressure, pregnancy, hours since exposure
+- *AI today:* Early research
+- *Guidance to check:* ACEP: carbon monoxide poisoning; FDA: Cyanokit label
+- *Documents:* [New Clinical Policy for Adult Patients with Acute Carbon Monoxide Poisoning (ACEP Now article)](https://www.acepnow.com/article/new-clinical-policy-for-adult-patients-with-acute-carbon-monoxide-poisoning/) (2025)
+- <sub>`plasti-248`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for an artificial lung (veno-venous ECMO) when smoke injury makes oxygen dangerously low?**
+
+- *When:* Choose treatment
+- *Options:* face-down positioning and optimal ventilation / refer for ECMO now / time-limited trial of ECMO with set review / comfort-focused care
+- *It depends on:* oxygen level on best ventilator settings, days ventilated, burn size and survival chance, bleeding and planned surgery, other organ failure
+- *AI today:* Early research
+- *Guidance to check:* ELSO: adult respiratory failure
+- <sub>`plasti-249`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a breathing tube placed before transfer once the burned patient reaches the burn center?**
+
+- *When:* Monitor
+- *Options:* remove the tube today / look with a scope then decide / keep the tube until swelling peaks and falls
+- *It depends on:* reason for intubation, lip and airway swelling on scope, burn size and expected fluid, alertness, air leak around the tube, surgery due
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-250`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Toxic epidermal necrolysis</b> (2)</summary>
 
 **🔺 Move a patient with drug-related skin peeling to a burn unit or ICU tonight?**
 
@@ -747,7 +2512,108 @@
 - *It depends on:* skin area detached, rate of spread, age, blood urea and glucose, eye and airway involvement, stability
 - *AI today:* Validated tools
 - *Guidance to check:* Society of Dermatology Hospitalists: Stevens-Johnson syndrome and toxic epidermal necrolysis
+- *Documents:* [Society of Dermatology Hospitalists supportive care guidelines for the management of…](https://doi.org/10.1016/j.jaad.2020.02.066) (2020)
 - <sub>`plasti-053`, reviewed by an AI specialist</sub>
+
+**🔺 Leave loose skin in place, or remove it and cover the wounds, in toxic epidermal necrolysis?**
+
+- *When:* Choose treatment
+- *Options:* leave skin and use nonstick dressings / remove loose or infected skin and use synthetic or donor cover / long-wearing silver dressings
+- *It depends on:* percent detached, skin still attached as a cover, infection signs, pain and dressing tolerance, clotting, days since onset
+- *AI today:* Early research
+- *Guidance to check:* ABA: toxic epidermal necrolysis; Society of Dermatology Hospitalists: Stevens-Johnson syndrome supportive care
+- *Documents:* [Society of Dermatology Hospitalists supportive care guidelines for the management of…](https://doi.org/10.1016/j.jaad.2020.02.066) (2020)
+- <sub>`plasti-251`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+106 of 249 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 78 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024) | ACPA | 10 | AI opened the full text |
+| [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario Health (Cancer Care Ontario) Clinical Practice Guideline](https://doi.org/10.3390/curroncol32060357) (2025) | Ontario Health (Cancer Care Ontario) | 9 | AI opened the full text |
+| [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024) | ABA | 7 | AI read the summary |
+| [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025) | ABA | 5 | AI saw it only in search results |
+| [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025) | DoD Joint Trauma System | 4 | AI saw it only in search results |
+| [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](https://doi.org/10.1007/s11606-026-10968-5) (2026) | AAOS (synopsis) | 3 | AI read the summary |
+| [Breast Implant-Associated Malignancies: Current Recommendations for Workup and Management](https://doi.org/10.1097/prs.0000000000012796) (2026) | Plastic and Reconstructive Surgery (review) | 3 | AI read the summary |
+| [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024) | German guideline group | 3 | AI read the summary |
+| [What to Know About Breast Implants](https://www.fda.gov/consumers/consumer-updates/5-things-know-about-breast-implants) (2023) | FDA | 3 | AI saw it only in search results |
+| [Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Frostbite: 2024 Update](https://doi.org/10.1177/10806032231222359) (2024) | Wilderness Medical Society | 3 | AI read the summary |
+| [ACR Appropriateness Criteria® Acute Hand and Wrist Trauma](https://doi.org/10.1016/j.jacr.2019.02.029) (2019) | ACR | 2 | AI read the summary |
+| [American Burn Association Clinical Practice Guideline on Blood Product Transfusion in Burn Care](https://doi.org/10.1093/jbcr/iraf021) (2025) | ABA | 2 | AI read the summary |
+| [American Burn Association Clinical Practice Guidelines on the Treatment of Severe Frostbite](https://doi.org/10.1093/jbcr/irad022) (2024) | ABA | 2 | AI read the summary |
+| [American Society of Plastic Surgeons Evidence-Based Clinical Practice Guideline Revision: Reduction Mammaplasty](https://doi.org/10.1097/prs.0000000000008860) (2022) | ASPS | 2 | AI read the summary |
+| [Antibiotic prophylaxis in injury: an American Association for the Surgery of Trauma Critical Care Committee clinical consensus document](https://doi.org/10.1136/tsaco-2023-001304) (2024) | AAST | 2 | AI saw it only in search results |
+| [Barcelona Consensus Paper on Reconstructive Lymphedema Surgery: A Delphi Study](https://doi.org/10.1097/prs.0000000000012201) (2026) | International Delphi panel | 2 | AI read the summary |
+| [FDA Approves First Medication to Treat Severe Frostbite](https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-treat-severe-frostbite) (2024) | FDA | 2 | AI saw it only in search results |
+| [Microsurgical treatment of lower extremity lymphedema: An umbrella systematic review supporting the American Venous Forum and the American Vein and Lymphatic Society clinical practice guidelines on management of lymphedema](https://doi.org/10.1016/j.jvsv.2026.102520) (2026) | AVF/AVLS | 2 | AI opened the full text |
+| [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/) | Multidisciplinary US meeting | 2 | AI saw it only in search results |
+| [Patient-Reported and Functional Outcomes After Revision Amputation and Replantation of Digit Amputations: The FRANCHISE Multicenter International Retrospective Cohort Study](https://doi.org/10.1001/jamasurg.2019.0418) (2019) | Trial group (JAMA Surgery) | 2 | AI read the summary |
+| [Postmastectomy Radiation Therapy: An ASTRO/ASCO/SSO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2025.05.001) (2025) | ASTRO/ASCO/SSO | 2 | AI read the summary |
+| [RECELL approval summary, PMA BP170122/575](https://fda.gov/media/175574/download) (2023) | FDA | 2 | AI saw it only in search results |
+| [Society of Dermatology Hospitalists supportive care guidelines for the management of Stevens-Johnson syndrome/toxic epidermal necrolysis in adults](https://doi.org/10.1016/j.jaad.2020.02.066) (2020) | Society of Dermatology Hospitalists | 2 | AI read the summary |
+| [Statement on Patient Safety During Gluteal Fat Grafting Endorsed by the International Society for Aesthetic Plastic Surgery (ISAPS), American Society of Plastic Surgeons (ASPS), the Aesthetic Society, the Plastic Surgery Foundation (PSF), the Aesthetic Surgery Education and Research Foundation (ASERF), the International Society of Plastic Regenerative Surgeons (ISPRES), the International Federation for Adipose Therapeutics and Science (IFATS) and](https://doi.org/10.1007/s00266-023-03282-6) (2023) | ISAPS/ASPS/The Aesthetic Society and others | 2 | AI saw it only in search results |
+| [The Impact of Velopharyngeal Surgery on the Polysomnographic Parameters After Cleft Palate Repair](https://doi.org/10.1097/scs.0000000000004295) (2018) | Cohort (J Craniofac Surg) | 2 | AI read the summary |
+| [The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017](https://doi.org/10.1097/aap.0000000000000720) (2018) | ASRA | 2 | AI read the summary |
+| [UPDATE: Reports of Squamous Cell Carcinoma (SCC) in the Capsule Around Breast Implants - FDA Safety Communication](https://www.fda.gov/medical-devices/safety-communications/update-reports-squamous-cell-carcinoma-scc-capsule-around-breast-implants-fda-safety-communication) (2023) | FDA | 2 | AI saw it only in search results |
+| [Xiaflex prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125338s117lbl.pdf) (2021) | FDA | 2 | AI saw it only in search results |
+| [A Frostbite Treatment Guideline for Pediatric Patients](https://doi.org/10.1093/jbcr/iraf166) (2025) | Single children's hospital | 1 | AI read the summary |
+| [A systematic review of patient outcomes for primary pediatric flexor tendon repairs](https://doi.org/10.1016/j.jham.2024.100062) (2024) | Review (J Hand Microsurg) | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Breast Implant Evaluation: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.013) (2026) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Soft Tissue Masses: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.009) (2023) | ACR (radiology) | 1 | AI read the summary |
+| [AVANCE (acellular nerve allograft-arwx) prescribing information](https://www.fda.gov/media/189971/download) (2025) | FDA | 1 | AI saw it only in search results |
+| [Acellular Dermal Matrix (ADM) Products Used in Implant-Based Breast Reconstruction Differ in Complication Rates: FDA Safety Communication](https://cacmap.fda.gov/medical-devices/safety-communications/acellular-dermal-matrix-adm-products-used-implant-based-breast-reconstruction-differ-complication) (2021) | FDA | 1 | AI saw it only in search results |
+| [Actionable, Revised (v.3), and Amplified American Burn Association Triage Tables for Mass Casualties: A Civilian Defense Guideline](https://doi.org/10.1093/jbcr/iraa050) (2020) | ABA | 1 | AI read the summary |
+| [American Academy of Orthopaedic Surgeons/ASSH Clinical Practice Guideline Summary Management of Carpal Tunnel Syndrome](https://doi.org/10.5435/jaaos-d-24-01179) (2025) | AAOS/ASSH | 1 | AI opened the full text |
+| [American Burn Association Guidelines on the Management of Acute Pain in the Adult Burn Patient: A Review of the Literature, a Compilation of Expert Opinion, and Next Steps](https://doi.org/10.1093/jbcr/iraa119) (2020) | ABA | 1 | AI read the summary |
+| [Annual Safety Update for the Pediatric Advisory Committee (PAC), Epicel (cultured epidermal autografts), HDE BH 990200/94](https://fda.gov/media/178539/download) | FDA | 1 | AI saw it only in search results |
+| [Anticancer Agents and Their Impact on Breast Reconstruction: A Guide for Plastic Surgeons Based on Systematic Review and Expert Consensus](https://doi.org/10.1097/prs.0000000000012325) (2026) | US multidisciplinary expert panel | 1 | AI read the summary |
+| [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 1 | AI opened the full text |
+| [CDRH Statement: CDRH's Continued Commitment to Breast Implant Safety](https://www.fda.gov/medical-devices/medical-devices-news-and-events/cdrh-statement-cdrhs-continued-commitment-breast-implant-safety) (2024) | FDA | 1 | AI saw it only in search results |
+| [Clinical Practice Guideline: Improving Nasal Form and Function after Rhinoplasty](https://doi.org/10.1177/0194599816683153) (2017) | AAO-HNS | 1 | AI read the summary |
+| [Comprehensive Evidence-Based Guidelines for Implantable Peripheral Nerve Stimulation (PNS) in the Management of Chronic Pain: From the American Society Of Interventional Pain Physicians (ASIPP)](https://pubmed.ncbi.nlm.nih.gov/39565237/) (2024) | ASIPP | 1 | AI read the summary |
+| [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019) | ACOG | 1 | AI saw it only in search results |
+| [Determination That Oxandrin (Oxandrolone) Tablets, 2.5 Milligrams and 10 Milligrams, Were Withdrawn From Sale for Reasons of Safety or Effectiveness](https://regulations.justia.com/regulations/fedreg/2023/09/13/2023-19796.html) (2023) | FDA (Federal Register) | 1 | AI saw it only in search results |
+| [Evaluation of novel guidelines for management of burn patients at risk of orbital compartment syndrome](https://doi.org/10.1080/01676830.2026.2730251) (2026) | Single-institution study | 1 | AI read the summary |
+| [FDA approves pediatric indication for NexoBrid for treatment of thermal burns](https://www.healio.com/news/dermatology/20240820/fda-approves-pediatric-indication-for-nexobrid-for-treatment-of-thermal-burns) (2024) | Healio (FDA approval news) | 1 | AI saw it only in search results |
+| [Final Local Coverage Determinations (LCDs) for Certain Skin Substitutes Withdrawn](https://cms.gov/newsroom/fact-sheets/upcoming-update-final-local-coverage-determinations-lcds-certain-skin-substitutes) (2025) | CMS | 1 | AI saw it only in search results |
+| [Frostbite in Children: A Case Series and Development of a New Iloprost-Driven Protocol: Les engelures chez les enfants : une série de cas et l'élaboration d'un nouveau protocole faisant appel à l'iloprost](https://doi.org/10.1177/22925503261424890) (2026) | Canadian hospital group | 1 | AI read the summary |
+| [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019) | Global Vascular Guidelines (SVS and partners) | 1 | AI read the summary |
+| [Guidelines for Burn Patient Referral: Advice on Transfer and Consultation](https://burncenters.com/wp-content/uploads/2026/02/EmergTrtmtBurns_LgPoster_BRCA_DIG.pdf) (2026) | American Burn Association text on Burn and Reconstructive Centers of America poster | 1 | AI saw it only in search results |
+| [Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures](https://doi.org/10.1542/peds.2019-1000) (2019) | AAP | 1 | AI read the summary |
+| [Guidelines on interventions to enhance healing of foot ulcers in people with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3644) (2024) | IWGDF | 1 | AI read the summary |
+| [Health-Related Quality-of-Life Outcomes for Upper Blepharoplasty and Blepharoptosis Surgery: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2025.07.014) (2025) | AAO | 1 | AI read the summary |
+| [Increased Prophylactic Enoxaparin Dosing Is Associated With Improved Achievement of Target anti-Xa Levels; Implementation of the Western Trauma Association Venous-Thromboembolism Guidelines](https://doi.org/10.1016/j.jss.2025.12.032) (2026) | Burn and trauma center using Western Trauma Association guidelines | 1 | AI read the summary |
+| [Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections](https://doi.org/10.1093/cid/ciag481) (2026) | IDSA | 1 | AI read the summary |
+| [Lipedema World Alliance Delphi Consensus-Based Position Paper on the Definition and Management of Lipedema: Results from the 2023 Lipedema World Congress in Potsdam](https://doi.org/10.1038/s41467-025-68232-z) (2026) | Lipedema World Alliance | 1 | AI read the summary |
+| [Mallinckrodt Receives FDA Label Update for StrataGraft Xenotransplantation Requirements](https://dermatologytimes.com/view/mallinckrodt-receives-fda-label-update-for-stratagraft-xenotransplantation-requirements) | Dermatology Times (FDA label news) | 1 | AI saw it only in search results |
+| [Management of gynecomastia in adolescence and adults: the clinical practice guidelines from the Italian Society of Andrology and Sexual Medicine (SIAMS)](https://doi.org/10.1007/s40618-026-02915-2) (2026) | SIAMS (Italy) | 1 | AI read the summary |
+| [Maximizing hand function following zone II flexor tendon repair: A systematic review and meta-analysis of rehabilitation strategies](https://doi.org/10.1016/j.jham.2024.100152) (2024) | Review (J Hand Microsurg) | 1 | AI read the summary |
+| [Medical Management Guidelines for Hydrogen Fluoride](https://wwwn.cdc.gov/TSp/MMG/MMGDetails.aspx?mmgid=1142&toxid=250) | ATSDR | 1 | AI saw it only in search results |
+| [Nebulized Heparin in Burn Patients with Inhalation Trauma-Safety and Feasibility](https://doi.org/10.3390/jcm9040894) (2020) | Randomized trial group | 1 | AI saw it only in search results |
+| [New Clinical Policy for Adult Patients with Acute Carbon Monoxide Poisoning (ACEP Now article)](https://www.acepnow.com/article/new-clinical-policy-for-adult-patients-with-acute-carbon-monoxide-poisoning/) (2025) | ACEP | 1 | AI saw it only in search results |
+| [Plagiocephaly Severity Scale to Aid in Clinical Treatment Recommendations](https://doi.org/10.1097/scs.0000000000003520) (2017) | Cohort (J Craniofac Surg) | 1 | AI read the summary |
+| [Position Statement on Gender Surgery for Children and Adolescents](https://www.plasticsurgery.org/documents/health-policy/positions/2026-gender-surgery-children-adolescents.pdf) (2026) | ASPS | 1 | AI saw it only in search results |
+| [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth Edition](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025) | NPIAP/EPUAP/PPPIA | 1 | AI saw it only in search results |
+| [Q2 2026 AI/ML FDA Clearances and De Novos](https://innolitics.com/articles/q-ai-ml-fda-clearances-and-de-novos/) (2026) | Innolitics (FDA device news) | 1 | AI saw it only in search results |
+| [Rayvolve 510(k) K260378](https://fda.innolitics.com/device/K260378) (2026) | FDA record (Innolitics) | 1 | AI saw it only in search results |
+| [Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.5534) (2024) | USPSTF | 1 | AI read the summary |
+| [Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement on Perioperative Smoking Cessation](https://doi.org/10.1213/ane.0000000000004508) (2020) | SPAQI | 1 | AI read the summary |
+| [Surgery, Needle Fasciotomy, or Collagenase Injection for Dupuytren Contracture : A Randomized Controlled Trial](https://doi.org/10.7326/m23-1485) (2024) | Trial (Annals of Internal Medicine) | 1 | AI read the summary |
+| [Surgical Infection Society Guidelines for Antibiotic Use in Patients with Traumatic Facial Fractures](https://doi.org/10.1089/sur.2020.107) (2021) | Surgical Infection Society | 1 | AI read the summary |
+| [Targeted Muscle Reinnervation Treats Neuroma and Phantom Pain in Major Limb Amputees: A Randomized Clinical Trial](https://doi.org/10.1097/sla.0000000000003088) (2019) | Trial (Annals of Surgery) | 1 | AI read the summary |
+| [The Management of Posttraumatic Stress Disorder and Acute Stress Disorder: Synopsis of the 2023 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline](https://doi.org/10.7326/m23-2757) (2024) | VA/DoD | 1 | AI read the summary |
+| [The effect of mandibular distraction osteogenesis on airway obstruction and polysomnographic parameters in children with Robin sequence](https://doi.org/10.1016/j.jcms.2018.05.030) (2018) | Cohort (J Craniomaxillofac Surg) | 1 | AI read the summary |
+| [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015) | AAP | 1 | AI read the summary |
+| [(Interpretation of 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of Acute Compartment Syndrome Evidence-Based Clinical Practice Guideline)](https://doi.org/10.7507/1002-1892.202603087) (2026) | AAOS (summary by others) | 1 | AI read the summary |
 
 </details>
 
@@ -756,11 +2622,16 @@
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
 - Plate a broken lower jaw or use wiring or a soft diet? ([Dental and oral health](dental-and-oral-health.md))
+- Add an immune drug to supportive care for toxic epidermal necrolysis? ([Dermatology](dermatology.md))
 - Is a fast-growing painful ulcer pyoderma gangrenosum rather than infection? ([Dermatology](dermatology.md))
 - Intubate early after a facial burn or smoke exposure when breathing is still comfortable? ([Emergency medicine](emergency-medicine.md))
 - Explore in the operating room now or image first when necrotizing infection is suspected? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Which operation for a baby with one fused skull suture: endoscopic strip or open remodeling? ([Neurosurgery and spine](neurosurgery-and-spine.md))
+- Cast or screw a scaphoid fracture through the waist or upper end? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
+- Explore the radial nerve now, or wait, when the wrist drops after a humerus fracture? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Inject steroid again, or release the pulley, for a trigger finger that has come back? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Offer surgery now, or a splint or steroid injection first, for carpal tunnel syndrome? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
+- Operate on thumb base arthritis, and by bone removal, fusion or implant? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Try to save this badly injured leg, or amputate early? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Wash out a swollen, bent finger tonight, or start antibiotics and watch? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Start propranolol for a baby's hemangioma, or watch it? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))

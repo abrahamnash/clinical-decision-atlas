@@ -1,0 +1,10 @@
+gastro-071	guideline id	Which test next for a raised alkaline phosphatase with otherwise near-normal liver enzymes?
+gastro-077	Surgical infection guideline covers antibiotic length; was not cited	Stop antibiotics soon after drainage or give a longer course for cholangitis?
+gastro-091	Plozasiran, approved 2025 for inherited chylomicronemia, was missing	Which long-term treatment to prevent another attack after high-triglyceride pancreatitis?
+gastro-098	guideline id	Change autoimmune hepatitis drugs before and during pregnancy?
+gastro-189	guideline id	Give albumin for a day, or start a vasoconstrictor now, for kidney injury in cirrhosis with ascites?
+gastro-214	Choosing a test is recommend, not classify	Which test first when liver tests rise in a liver transplant recipient?
+gastro-221	guideline id	Scope now or repeat stool tests for lasting diarrhea in advanced HIV or after a transplant?
+gastro-037	guideline id	Work up urgently for biliary atresia in a baby still jaundiced after two weeks?
+gastro-259	No validated model chooses resection versus transplant; maturity 1	Resect a small liver cancer or go for transplant?
+gastro-043	guideline id	Remove a swallowed button battery or stuck food immediately, or wait?

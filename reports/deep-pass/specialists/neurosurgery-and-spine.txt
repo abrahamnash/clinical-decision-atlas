@@ -1,0 +1,26 @@
+neurosurgery-and-spine: specialist review notes
+
+COUNTS
+251 rows read. 193 accepted as they stand, 45 fixed, 1 dropped, 12 added. check.py review: OK.
+Fixes by cause: 26 guideline id on file not attached; 9 Local policy or wrong body replaced (SNIS tumor embolization, SNIS dural fistula x2, AAN trigeminal neuralgia x3, AO Spine deformity, craniopharyngioma moved off NCCN, plus IDs); 4 stage or kind; 3 question form; 2 oversight raised to C (vorasidenib, added artery embolization); 1 outdated option removed (tranexamic acid in aneurysm bleed); 1 maturity (goal row to 0); 1 missing deciding fact (enhancement for vorasidenib).
+Dropped: row 82 (same as 78 and 121).
+Added: essential tremor procedure, vestibular schwannoma, repeat surgery for returning glioblastoma, child with refractory brain pressure, repeat angiogram after a negative one, platelets for antiplatelet bleed, persistent Cushing disease, prolactinoma surgery, idiopathic intracranial hypertension procedure, craniosynostosis, collar clearance in unresponsive adult, birth injury of arm nerves.
+
+FACTS LOOKED UP (9 lookups)
+1. Andexxa: FDA safety communication 18 Dec 2025; US sales ended 22 Dec 2025; license revoked. No row lists it; new platelet row avoids it. https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa
+2. Middle meningeal artery embolization: Onyx (adjunct to surgery), TRUFILL n-BCA (adjunct to surgery, Dec 2025), SQUID (PMA P250009, 30 Jan 2026, adjunct to usual care, clot 10 mm or thicker). Rows 229, 230, 238 are current. https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250009B.pdf ; https://www.accessdata.fda.gov/cdrh_docs/pdf/P990040S034B.pdf ; https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030004S035B.pdf
+3. AAN trigeminal neuralgia guideline (2008) still listed by AAN. https://www.aan.com/Guidelines/Home/GuidelineDetail/301
+4. SNIS: intracranial dural arteriovenous shunts (JNIS 2017) and head, neck and brain tumor embolization (JNIS 2012). https://jnis.bmj.com/content/4/4/251.long ; https://old.snisonline.org/wp-content/uploads/2019/08/20190430111917Intracranial-AV-Shunts.pdf
+5. AHA/ASA 2023 aneurysm bleed guideline: routine antifibrinolytic did not improve outcome. https://pubmed.ncbi.nlm.nih.gov/37212182/
+6. River venous sinus stent: FDA humanitarian device exemption H230002, 30 Mar 2026, adults with idiopathic intracranial hypertension after failed drugs. https://www.accessdata.fda.gov/cdrh_docs/pdf23/H230002B.pdf
+7. AI products: Annalise Enterprise CTB Triage-OH (K231094) and CINA-CSpine are cleared triage tools; Rapid SDH cleared Nov 2023. Rows 56, 97, 228 stand. https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231094.pdf
+8. Depo-Provera label: meningioma warning approved 12 Dec 2025. Row 11 stands. https://www.nbcnews.com/health/womens-health/fda-approves-label-change-depo-provera-adding-brain-tumor-warning-rcna249568
+9. Exablate Neuro: essential tremor one side plus staged second side (9 months apart); P150038/S037 letter. https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037A.pdf
+
+FOR A HUMAN SPECIALIST TO CHECK FIRST
+1. Row 233: dexamethasone for chronic subdural stays as an option though both trials went against it; decide keep or remove.
+2. Row 10: craniopharyngioma now Local policy; confirm no North American body covers it. Rows 39, 40, 6 lean on older SNIS documents (2012, 2017).
+3. New rows 9 to 12 of the additions (intracranial hypertension, craniosynostosis, collar clearance, birth nerve injury) cite Local policy or bodies not opened this session (EAST, Pituitary Society prolactinoma, Endocrine Society, CNS vestibular schwannoma, AAN essential tremor): confirm titles.
+4. Overlap with other specialties: vestibular schwannoma (ear, nose and throat), intracranial hypertension (neurology), platelet and reversal rows (critical care).
+5. Maturity 2 rows rest on named scores not written in the row (PHASES, Spetzler-Martin, Borden, ETV Success Score, SINS, IMPACT, BIG, PECARN); confirm each fits its question.
+6. Many European or expert-panel documents carry guideline ids (EANO, ESCMID, AO Spine); sources name them only where no North American body exists.

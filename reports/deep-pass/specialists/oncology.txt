@@ -1,0 +1,52 @@
+ONCOLOGY REVIEW NOTES (reviewer pass, 2026-12-31)
+
+COUNTS
+Rows read: 307. Accepted as they stand: 265. Fixed: 40. Dropped: 2. Added: 5. check.py oncology review: OK.
+Of the 40 fixes: 28 attach a guideline id already on file to a row left at "-"; 12 are substantive
+(source 9, 194, 235; missing or narrowed option 33, 235; stage or kind 75, 88, 107, 232, 305; ai_task 59;
+duplicates 81 and 252). Drops: 230 (same as 81), 242 (pathologist's decision, held in pathology).
+Adds: first-line liver cancer drugs; non-metastatic castration-resistant prostate cancer; breast radiation
+schedule; mesothelioma surgery; Wilms tumor surgery or chemotherapy first.
+Local policy rows: 72 (kept as second source for surrogate consent law, ASCO id D14 attached);
+258 (missed radiation days: no North American guideline found, kept).
+
+LOOKUPS (7 of 12 used)
+1. FDA oncology approval notifications page, searched then opened (first 100,000 of 168,656 characters read):
+   https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications
+   Confirmed as approved, so rows stand: giredestrant adjuvant (23 Nov 2026) and with everolimus; camizestrant
+   with CDK4/6 inhibitor (accelerated, 4 Sep 2026); trastuzumab deruxtecan for residual HER2-positive disease
+   and before surgery (15 May 2026) and first line with pertuzumab (15 Dec 2025); tucatinib maintenance
+   (7 Oct 2026); palbociclib HER2-positive maintenance (24 Jun 2026); sacituzumab govitecan first-line
+   triple-negative, two indications (24 Jun 2026); datopotamab deruxtecan triple-negative (22 May 2026);
+   lirafugratinib (23 Sep 2026) and zenocutuzumab (8 May 2026) in cholangiocarcinoma; bezuclastinib with
+   sunitinib for stromal tumor (24 Nov 2026); neladalkib (accelerated, 17 Nov 2026); zidesamtinib (22 Jul 2026);
+   belzutifan with lenvatinib (24 Sep 2026); zanidatamab first-line gastric (25 Aug 2026); capivasertib
+   (12 Jun 2026), talazoparib (26 Oct 2026) and lutetium PSMA (31 Jul 2026) in hormone-sensitive prostate
+   cancer; atezolizumab adjuvant mismatch repair-deficient colon; dostarlimab rectal (accelerated, 19 Oct 2026);
+   vusolimogene oderparepvec with nivolumab (accelerated, 6 Aug 2026); lurbinectedin maintenance (2 Oct 2025).
+   Changed a row: daraxonrasib (26 Aug 2026) is for after one prior treatment or when multiagent treatment is
+   unsuitable, so row 235 no longer shows it as an open first-line choice.
+   Not on the part of the page read: mirvetuximab, inavolisib, elacestrant (older approvals; not rechecked).
+2. ArteraAI Breast: FDA 510(k) K254115, decision 4 May 2026, prognosis of distant metastasis in early
+   hormone-positive, HER2-negative breast cancer. Row 48 maturity 3 stands.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K254115
+3. Withdrawals: lurbinectedin second-line small cell indication withdrawn 30 Sep 2026 (maintenance use kept);
+   tazemetostat withdrawn 2026. No row lists either as an option; rows 272 and 275 are correct.
+   https://www.fda.gov/drugs/resources-information-approved-drugs/withdrawn-cancer-accelerated-approvals
+   https://www.curetoday.com/view/fda-withdraws-zepzelca-approval-for-previously-treated-small-cell-lung-cancer
+4. ASCO immune side effect guideline: 2021 version still current; update part 2 (heart, kidney, joints) was out
+   for comment to 21 Aug 2026, not yet published. Rows 163 to 174 keep D1/D2.
+   https://pubmed.ncbi.nlm.nih.gov/34724392/
+5. ASCO pleural mesothelioma update 2025: surgery only for highly selected early epithelioid cases at expert
+   centers. Basis for the added mesothelioma surgery row. https://ascopubs.org/doi/10.1200/JCO-24-02425
+6. ASCO antiemetics: 2020 update still the current version. Rows 84 and 91 stand.
+   https://pubmed.ncbi.nlm.nih.gov/32658626/
+(Search results only for items 3 to 6; pages not opened in full.)
+
+FOR A HUMAN SPECIALIST TO CHECK FIRST
+1. Rows 55, 197, 212, 147, 26: drugs approved in the last four months of 2026; labels were not opened, only FDA notices.
+2. Row 235/236: daraxonrasib place in first line; confirm wording against the label and the next ASCO update.
+3. Cross-specialty copies: 157 (cardiology), 243 (urology, pathology), 293 (urology), 263 (dermatology), 31 (neurosurgery).
+4. Row 258 still "Local policy"; rows 202 and 216 lean on a device label and a general valve guideline.
+5. Maturity 2 claims with no single named score: rows 7, 28, 109, 139.
+6. Added prostate and breast radiation rows have no guideline id on file; add the AUA/SUO and ASTRO documents.

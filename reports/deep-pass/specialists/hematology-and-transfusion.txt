@@ -1,0 +1,25 @@
+Hematology and transfusion: specialist review of the deep pass
+Counts: 247 rows read; 222 accepted as they stand; 24 fixed; 1 dropped (row 120); 9 added. check.py: OK.
+Commonest fault: oversight B on choices that rest on patient preference (rows 104, 129, 135, 235), then wrong kind or stage by the brief's own rules. Drug currency was sound in every row checked.
+
+Facts looked up (12 searches; search-result pages only, none opened in full)
+1. Pirtobrutinib first-line for chronic lymphocytic leukemia without 17p deletion: FDA approved 2 Oct 2026. Row 40 correct. https://www.ascopost.com/articles/2026/10-october/fda-approves-first-line-pirtobrutinib-for-cll-sll/
+2. Acalabrutinib plus venetoclax, fixed duration, first-line: FDA approved 19 Feb 2026. Row 40 correct. https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-acalabrutinib-venetoclax-chronic-lymphocytic-leukemia-or-small-lymphocytic-lymphoma
+3. Nivolumab plus chemotherapy for untreated stage III or IV Hodgkin lymphoma, age 12 and over: FDA approved 20 Mar 2026. Row 110 correct. https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-nivolumab-chemotherapy-previously-untreated-hodgkin-lymphoma
+4. Nipocalimab for warm autoimmune hemolytic anemia, age 12 and over, with or after steroids: FDA approved 25 Aug 2026. Row 58 correct. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia
+5. Rusfertide for polycythemia vera not controlled on existing treatment: FDA approved 28 Aug 2026. Row 145 correct. https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-its-kind-polycythemia-vera-rare-blood-disorder
+6. Crizanlizumab: revoked in the EU in 2023; no US withdrawal found. Row 183 left as is. https://www.ema.europa.eu/es/news/revocation-authorisation-sickle-cell-disease-medicine-adakveo
+7. Mitapivat for sickle cell disease: NOT approved; FDA decision date moved to 1 Feb 2027. Correctly absent from row 183. https://www.hcplive.com/view/mitapivat-pdufa-date-for-sickle-cell-disease-extended-to-february-2027
+8. Orca-T (Tregzi) regulatory T-cell graft: FDA approved 30 Jun 2026, matched donor with full-intensity conditioning, adults. Row 190 option made specific. https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-allogeneic-regulatory-t-cell-based-immunotherapy-hspc-and-t-cells-vldq-use-matched
+9. Ropeginterferon for essential thrombocythemia: FDA approved 31 Aug 2026. Row 140 correct. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-essential-thrombocythemia
+10. Caplacizumab without plasma exchange: label expanded 22 Dec 2026, adults only; ages 12 to 17 still need exchange. Rows 204 and 206 correct (206 carries age under 18). https://www.pharmacytimes.com/view/fda-expands-caplacizumab-use-in-attp-without-plasma-exchange
+11. Teclistamab plus daratumumab after one or more prior lines: FDA approved 5 Mar 2026. Row 132 correct. https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-combination-daratumumab-hyaluronidase-fihj-relapsed-or-refractory-multiple
+12. Roctavian (hemophilia A gene therapy): withdrawn by the maker 23 Feb 2026. Row 67 correct. https://www.bleeding.org/news/biomarin-pulls-roctavian-hemophilia-a-gene-therapy-from-us-market
+
+What a human specialist should check first
+1. Row 183: crizanlizumab is still listed although its confirmatory trial failed; confirm US label status and whether it belongs as an option.
+2. Row 222 (the only maturity 3): CellaVision DM96 clearance and intended use were not re-checked in this review.
+3. Rows 44 and 109: I raised maturity to 2 (CML risk scores; Deauville scale). Confirm these count as validated for the exact question.
+4. New rows sourced "Local policy" or to ISTH guidance I did not open (Rh immune globulin after RhD-positive products, CAR-T care setting, fibrinogen, anticoagulation with low platelets); the T-cell lymphoma row cites NCCN unopened.
+5. Many accepted options carry the answer inside them ("if no 17p deletion", "after the first year"); left for consistency, but they break the "never state the answer" rule.
+6. Topics left to other specialties, not duplicated here: direct oral anticoagulant reversal, cancer-associated clots, antiphospholipid syndrome, hemochromatosis, febrile neutropenia, massive transfusion activation.

@@ -1,0 +1,21 @@
+hemato-054	stage: treatment choice after INR known, not triage	Reverse warfarin with vitamin K alone, or add prothrombin complex concentrate or plasma?
+hemato-080	guideline id	Continue, switch or stop the anticoagulant for repeated minor bleeding or bruising?
+hemato-004	guideline id	When to restart the anticoagulant after a major bleed?
+hemato-102	guideline id	Pause, lower or switch the kinase inhibitor after a new lung effusion or artery blockage?
+hemato-103	guideline id	Stop the kinase inhibitor before conception, or at a positive test, in chronic myeloid leukemia?
+hemato-107	source: ISTH guidance and score exist, not local policy	Is abnormal clotting due to disseminated coagulation, liver failure or dilution?
+hemato-108	source: platelet guideline does not cover plasma or fibrinogen	Give platelets, plasma or fibrinogen for poor clotting tests when there is no bleeding?
+hemato-117	guideline id	Wait for a cord blood factor level before circumcision in a hemophilia carrier's newborn son?
+hemato-118	stage: choosing mode of birth is treatment choice	Plan a vaginal or cesarean birth for a carrier expecting a boy at risk of severe hemophilia?
+hemato-122	source: MASAC guidance covers deferring immune suppression on emicizumab	Start immune suppression at once for acquired hemophilia in a frail older adult, or delay?
+hemato-020	guideline id	Is the platelet count safe for an epidural in late pregnancy?
+hemato-159	guideline id	Start lenalidomide for transfusion-dependent anemia with chromosome 5q loss?
+hemato-163	source: IMWG kidney guidance addresses this exact choice	Start myeloma treatment today for kidney failure from light chains before the marrow result is back?
+hemato-196	source: AABB bulletin exists, not local policy	Give Rh immune globulin after RhD-positive platelets or red cells go to an RhD-negative girl or woman?
+hemato-212	maturity: no validated model for choosing second drug	Add a second drug when acute graft-versus-host disease does not improve on steroids?
+hemato-214	maturity: no validated score for starting complement blocker	Start a complement blocker for suspected small-vessel clotting disease after transplant?
+hemato-215	maturity: consensus criteria, no validated model for defibrotide start	Start defibrotide now for weight gain, painful liver and rising bilirubin after transplant?
+hemato-222	guideline id	Hold the iron chelator when a patient with thalassemia develops a fever?
+hemato-042	source: KDIGO complement conference covers this; id attached	Start a complement blocker for suspected atypical hemolytic uremic syndrome?
+hemato-067	guideline id	Accept the software's suggested white cell types on a digital blood smear, or reclassify them?
+hemato-240	guideline id	Which anticoagulant for a new clot in someone with severe kidney failure?

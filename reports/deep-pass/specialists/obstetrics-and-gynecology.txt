@@ -1,0 +1,53 @@
+Obstetrics and gynecology: specialist review of the deep pass
+
+COUNTS
+311 rows read. Accepted as they stand 240. Fixed 69. Dropped 2. Added 13. Final list 322.
+Of the 69 fixes: 58 only attach a guideline id already on file; 11 change content
+(3 Local policy or wrong-body sources replaced, 3 maturity or predict corrections, 1 unsafe option,
+1 row that merged three conditions, 1 near duplicate narrowed, 2 doubtful sources replaced).
+Dropped: 96 (same as 137), 303 (same as 299).
+Local policy kept on 26, 49, 66, 138: I know of no North American guidance on burst ovarian cyst with
+bleeding, impacted fetal head, cord prolapse or vaginal cuff opening.
+check.py: OK (abbreviation notes only: IVF, G6PD, HELLP, RSV).
+
+FACTS LOOKED UP (10 searches)
+1. Relacorilant with nab-paclitaxel: FDA approved 25 March 2026 for platinum-resistant ovarian cancer after
+   one to three regimens including bevacizumab. Row 198 stands.
+   https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-relacorilant-nab-paclitaxel-platinum-resistant-epithelial-ovarian-fallopian-tube-or
+2. Delivery Date AI: FDA De Novo DEN250007 granted 11 Feb 2026; predicted delivery date in singleton
+   pregnancies without a reliable due date. Matches row 250, maturity 3 stands.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?id=DEN250007
+3. Fetal EchoScan (BrightHeart): 510(k) K242342, later K251071 and K252294; aid for findings suggesting heart
+   defects at the second-trimester anatomy scan; not for multiple pregnancy. Row 114 stands.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf24/K242342.pdf
+4. Sonio Suspect: 510(k) K243614, cleared 21 Feb 2025; concurrent reading aid for abnormal fetal findings,
+   11 to 41 weeks. Row 119 stands.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243614.pdf
+5. Mifepristone: FDA review of the REMS still open in mid 2026; a federal court in July 2026 sent the 2023
+   REMS back to FDA. No label change found. Rows 11, 13, 15, 190 stand, with access and state law as inputs.
+   https://www.everycrsreport.com/files/2026-05-28_LSB10919_a7bf06dd9da414f1e15cc1bce840f459580e6a50.html
+6. Niraparib: first-line maintenance narrowed on 18 June 2025 to HRD-positive tumors. Used in the new
+   maintenance row (guide D10).
+   https://prod-prorx.optum.com/content/dam/optum3/professional-optumrx/resources/pdfs/clinicalupdate-zejula-062425.pdf
+7. ACOG documents: Practice Bulletin 183 (postpartum hemorrhage) not replaced, only updated for devices;
+   Clinical Practice Guideline 11 is Diagnosis of Endometriosis; a Clinical Practice Update on zuranolone and
+   Committee Statement 26 on maternal immunization exist.
+   https://www.methodistcollege.edu/hubfs/ACOG-%20Updates%202026%20OB%20Managers%20Meeting.pdf
+8. RSV: Abrysvo at 32 to 36 weeks, one lifetime dose, or infant nirsevimab or clesrovimab; CDC and ACOG
+   differ on the season window. Used in the new vaccine row.
+   https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html
+9. Depo-Provera: meningioma warning added to the label 12 Dec 2025. Row 64 stands.
+   https://www.nbcnews.com/health/womens-health/fda-approves-label-change-depo-provera-adding-brain-tumor-warning-rcna249568
+10. Elinzanetant (Lynkuet): FDA approved 24 Oct 2025 for hot flashes, with liver test monitoring. Row 183 stands.
+   https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f42884ff-7dff-419c-8a0c-affe2ed73818
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. The 13 added rows carry no guideline on file (except ovarian maintenance and spina bifida); their sources
+   are from my memory of ACOG, NIH, CDC, AASLD, SAMHSA, EAST and AUA titles and were not opened.
+2. Rows citing NCCN (38, 39, 40, 82, 86, 165, 197, 199, 202, 203, 305) could not be opened under the rules.
+3. Abortion rows 11 to 16 and 190: recheck when FDA ends its mifepristone REMS review.
+4. Gynecologic cancer drug rows 42, 84, 85, 198, 202: indications change every few months; 84 and 198 sit at
+   oversight B while their neighbors are C.
+5. Maturity 2 on rows without "predict" (133, 172, 182, 189, 238, 241): the named score is implied, not stated.
+6. Pairs left in as distinct but close: 193 and 267 (progesterone), 229 and 231 (hemorrhage devices),
+   192 and 274 (infected uterus).

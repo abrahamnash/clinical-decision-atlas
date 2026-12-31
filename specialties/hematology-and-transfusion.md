@@ -4,22 +4,23 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/hematology-and-transfusion.md)
 
-**67 decisions across 29 clinical problems.** Open a problem to see its decisions, in order of care.
+**253 decisions across 40 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 26 · 🔺 Clinician decides: 41
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 93 · 🔺 Clinician decides: 160
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute leukemia</b> (5)</summary>
+<summary><b>Acute leukemia</b> (17)</summary>
 
 **🔺 Start all-trans retinoic acid before gene tests confirm suspected promyelocytic leukemia?**
 
 - *When:* Triage
-- *Options:* start immediately / wait for gene result / transfer first
+- *Options:* start now where the patient is / start now and transfer to a leukemia center / rapid gene test first if suspicion is low
 - *It depends on:* smear appearance, fibrinogen, platelet count, bleeding, white cell count, pregnancy
 - *AI today:* Early research
-- *Guidance to check:* NCCN: acute myeloid leukemia
+- *Guidance to check:* Cancer Care Alberta: acute promyelocytic leukemia; NCCN: acute myeloid leukemia
+- *Documents:* [Acute Promyelocytic Leukemia, Clinical Practice LYHE-008, Version 3](https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-lyhe008-apl.pdf) (2025)
 - <sub>`hemato-001`, reviewed by an AI specialist</sub>
 
 **🔺 Start urgent white cell lowering for a very high count in newly found acute leukemia?**
@@ -29,7 +30,8 @@
 - *It depends on:* white cell count, breathlessness or confusion, leukemia type, fibrinogen and bleeding, kidney function, time to chemotherapy
 - *AI today:* Early research
 - *Guidance to check:* ASFA: therapeutic apheresis guidelines
-- <sub>`hemato-052`, draft</sub>
+- *Documents:* [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach…](https://doi.org/10.1002/jca.70141) (2026)
+- <sub>`hemato-052`, reviewed by an AI specialist</sub>
 
 **🔺 Which risk group and treatment intensity for a child with new lymphoblastic leukemia?**
 
@@ -38,7 +40,48 @@
 - *It depends on:* age, white cell count, leukemia genetics, spinal fluid result, early residual disease, steroid pretreatment
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: pediatric acute lymphoblastic leukemia
-- <sub>`hemato-053`, draft</sub>
+- *Documents:* [Pediatric Acute Lymphoblastic Leukemia, Version 2.2025, NCCN Clinical Practice Guidelines In…](https://doi.org/10.6004/jnccn.2025.0006) (2025)
+- <sub>`hemato-053`, reviewed by an AI specialist</sub>
+
+**🔺 Add blinatumomab in first remission of B-cell lymphoblastic leukemia when no residual disease is found?**
+
+- *When:* Choose treatment
+- *Options:* add blinatumomab cycles to chemotherapy / chemotherapy alone / donor transplant for very high-risk genetics
+- *It depends on:* age, leukemia genetics, residual disease depth, CD19 on the cells, seizures or nerve problems, access to infusion care
+- *AI today:* Early research
+- *Guidance to check:* ASH: acute lymphoblastic leukemia in adolescents and young adults guideline; FDA: blinatumomab label
+- *Documents:* [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic…](https://doi.org/10.1182/bloodadvances.2021006469) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-068`, reviewed by an AI specialist</sub>
+
+**🔺 Add chemotherapy or gemtuzumab to tretinoin and arsenic for confirmed promyelocytic leukemia?**
+
+- *When:* Choose treatment
+- *Options:* tretinoin plus arsenic alone / add gemtuzumab / add idarubicin / tretinoin plus chemotherapy without arsenic
+- *It depends on:* white cell count at diagnosis, QT interval, heart function, age, bleeding, pregnancy
+- *AI today:* Validated tools
+- *Guidance to check:* Cancer Care Alberta: acute promyelocytic leukemia; NCCN: acute myeloid leukemia
+- *Documents:* [Acute Promyelocytic Leukemia, Clinical Practice LYHE-008, Version 3](https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-lyhe008-apl.pdf) (2025)
+- <sub>`hemato-069`, reviewed by an AI specialist</sub>
+
+**🔺 Go to donor transplant in first remission of acute myeloid leukemia, or finish treatment without it?**
+
+- *When:* Choose treatment
+- *Options:* donor transplant / chemotherapy consolidation, with or without tablet maintenance / continue venetoclax-based treatment
+- *It depends on:* genetic risk group, residual disease, age and comorbidity score, donor availability, daily function, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* ASH: acute myeloid leukemia in older adults guideline; NCCN: acute myeloid leukemia
+- *Documents:* [American Society of Hematology 2025 guidelines for treating newly diagnosed acute myeloid…](https://doi.org/10.1182/bloodadvances.2025017934) (2026); [Management of Acute Myeloid Leukemia in Older Patients: An Updated Canadian Consensus](https://doi.org/10.3390/curroncol33070429) (2026); [2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults](https://doi.org/10.1182/blood.2026036780) (2026)
+- <sub>`hemato-070`, reviewed by an AI specialist</sub>
+
+**🔺 Leave out intensive chemotherapy at the start of Philadelphia-positive lymphoblastic leukemia?**
+
+- *When:* Choose treatment
+- *Options:* kinase inhibitor plus steroids, then blinatumomab / kinase inhibitor plus reduced chemotherapy / kinase inhibitor plus intensive chemotherapy
+- *It depends on:* age and fitness, heart or artery disease, ABL1 mutation, spinal fluid result, response at three months, blinatumomab access
+- *AI today:* Early research
+- *Guidance to check:* ASH: acute lymphoblastic leukemia in adolescents and young adults guideline; NCCN: acute lymphoblastic leukemia
+- *Documents:* [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic…](https://doi.org/10.1182/bloodadvances.2021006469) (2026)
+- <sub>`hemato-071`, reviewed by an AI specialist</sub>
 
 **🔺 Offer intensive chemotherapy or lower-intensity treatment to an older adult with acute myeloid leukemia?**
 
@@ -47,7 +90,57 @@
 - *It depends on:* physical function, heart and kidney function, gene and chromosome risk, other illnesses, patient goals
 - *AI today:* Validated tools
 - *Guidance to check:* ASH: acute myeloid leukemia in older adults guideline; NCCN: acute myeloid leukemia
+- *Documents:* [American Society of Hematology 2025 guidelines for treating newly diagnosed acute myeloid…](https://doi.org/10.1182/bloodadvances.2025017934) (2026); [Management of Acute Myeloid Leukemia in Older Patients: An Updated Canadian Consensus](https://doi.org/10.3390/curroncol33070429) (2026)
 - <sub>`hemato-002`, reviewed by an AI specialist</sub>
+
+**🔺 Start chemotherapy during pregnancy for new acute leukemia, or deliver or end the pregnancy first?**
+
+- *When:* Choose treatment
+- *Options:* start pregnancy-compatible chemotherapy now / deliver first if near term / end pregnancy then treat / short bridge with leukapheresis or steroids
+- *It depends on:* weeks of pregnancy, leukemia type, bleeding or infection, white cell count, fetal condition, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`hemato-072`, reviewed by an AI specialist</sub>
+
+**🔺 Use a pediatric-type regimen with asparaginase for a young adult with lymphoblastic leukemia?**
+
+- *When:* Choose treatment
+- *Options:* pediatric-type regimen at full asparaginase dose / pediatric-type regimen with capped or reduced asparaginase / adult-type regimen
+- *It depends on:* age, body mass index, liver disease, past clot or pancreatitis, Philadelphia chromosome result, access to an experienced center
+- *AI today:* Early research
+- *Guidance to check:* ASH: acute lymphoblastic leukemia in adolescents and young adults guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic…](https://doi.org/10.1182/bloodadvances.2021006469) (2026)
+- <sub>`hemato-073`, reviewed by an AI specialist</sub>
+
+**🔺 Which immune treatment first for relapsed B-cell lymphoblastic leukemia in a child or adult?**
+
+- *When:* Choose treatment
+- *Options:* blinatumomab / inotuzumab / engineered T-cell (CAR-T) therapy / chemotherapy to shrink disease, then immune treatment
+- *It depends on:* time to relapse, blast burden, CD19 and CD22 on the cells, liver disease, earlier transplant, age
+- *AI today:* Early research
+- *Guidance to check:* ASH: relapsed acute lymphoblastic leukemia in adolescents and young adults guideline; NCCN: acute lymphoblastic leukemia
+- *Documents:* [American Society of Hematology 2026 guidelines for management of relapsed/refractory acute…](https://doi.org/10.1182/bloodadvances.2021006479) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-074`, reviewed by an AI specialist</sub>
+
+**🔺 Which targeted drug, if any, to add to intensive induction for a fit adult with acute myeloid leukemia?**
+
+- *When:* Choose treatment
+- *Options:* FLT3 inhibitor plus standard chemotherapy / gemtuzumab plus standard chemotherapy / liposomal daunorubicin-cytarabine / standard chemotherapy alone
+- *It depends on:* FLT3 mutation and type, core-binding factor change and CD33, earlier chemotherapy or marrow disease, age, QT interval, speed of gene results
+- *AI today:* Early research
+- *Guidance to check:* NCCN: acute myeloid leukemia; ASH: acute myeloid leukemia in older adults guideline
+- *Documents:* [American Society of Hematology 2025 guidelines for treating newly diagnosed acute myeloid…](https://doi.org/10.1182/bloodadvances.2025017934) (2026); [2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults](https://doi.org/10.1182/blood.2026036780) (2026)
+- <sub>`hemato-075`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment at first relapse of acute myeloid leukemia?**
+
+- *When:* Choose treatment
+- *Options:* tablet matched to the mutation / intensive salvage chemotherapy then transplant / venetoclax plus azacitidine if not used before / comfort-focused care or trial
+- *It depends on:* repeat FLT3, IDH, NPM1 and KMT2A results, length of remission, earlier venetoclax, fitness and donor, QT interval, patient goals
+- *AI today:* Early research
+- *Guidance to check:* NCCN: acute myeloid leukemia; Canadian Leukemia Study Group: acute myeloid leukemia in older patients
+- *Documents:* [Management of Acute Myeloid Leukemia in Older Patients: An Updated Canadian Consensus](https://doi.org/10.3390/curroncol33070429) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026); [2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults](https://doi.org/10.1182/blood.2026036780) (2026)
+- <sub>`hemato-076`, reviewed by an AI specialist</sub>
 
 **🔺 Change treatment when measurable residual disease is found while in remission?**
 
@@ -56,21 +149,73 @@
 - *It depends on:* test method and level, time point, leukemia genetics, donor availability, age, prior treatment
 - *AI today:* Early research
 - *Guidance to check:* NCCN: acute lymphoblastic leukemia; NCCN: acute myeloid leukemia
+- *Documents:* [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic…](https://doi.org/10.1182/bloodadvances.2021006469) (2026); [NCCN Guidelines® Insights: Acute Myeloid Leukemia, Version 3.2026](https://doi.org/10.6004/jnccn.2026.0028) (2026)
 - <sub>`hemato-003`, reviewed by an AI specialist</sub>
+
+**🟡 Delay, shorten or stop venetoclax when blood counts stay low after remission of acute myeloid leukemia?**
+
+- *When:* Monitor
+- *Options:* delay next cycle, then shorten venetoclax days / delay and repeat the marrow / stop venetoclax and keep azacitidine / continue on schedule
+- *It depends on:* neutrophil and platelet count, days below target, latest marrow result, infections, TP53 status, transplant plans
+- *AI today:* Early research
+- *Guidance to check:* FDA: venetoclax label; Canadian Leukemia Study Group: acute myeloid leukemia in older patients
+- *Documents:* [Management of Acute Myeloid Leukemia in Older Patients: An Updated Canadian Consensus](https://doi.org/10.3390/curroncol33070429) (2026); [VENCLEXTA (venetoclax) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lbl.pdf) (2026)
+- <sub>`hemato-077`, reviewed by an AI specialist</sub>
+
+**🔺 Give asparaginase again after an allergic reaction, a clot or pancreatitis?**
+
+- *When:* Monitor
+- *Options:* switch to an Erwinia product after allergy / restart same drug with anticoagulant or closer monitoring / stop asparaginase for good
+- *It depends on:* type and severity of reaction, asparaginase activity level, clot site and anticoagulant, amylase, lipase and scan, doses left, leukemia risk
+- *AI today:* Early research
+- *Guidance to check:* ASH: acute lymphoblastic leukemia in adolescents and young adults guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic…](https://doi.org/10.1182/bloodadvances.2021006469) (2026)
+- <sub>`hemato-078`, reviewed by an AI specialist</sub>
+
+**🔺 Start steroids now for fever and breathlessness on a menin, IDH or arsenic-based leukemia drug?**
+
+- *When:* Monitor
+- *Options:* steroids now and continue the drug / steroids now and pause the drug / steroids plus antibiotics while causes are sorted out
+- *It depends on:* days since drug started, oxygen level and chest imaging, weight gain or swelling, white cell rise, kidney function, infection tests
+- *AI today:* Early research
+- *Guidance to check:* FDA: revumenib label; Cancer Care Alberta: acute promyelocytic leukemia
+- *Documents:* [REVUFORJ (revumenib) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218944s000lbl.pdf) (2024); [Acute Promyelocytic Leukemia, Clinical Practice LYHE-008, Version 3](https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-lyhe008-apl.pdf) (2025)
+- <sub>`hemato-079`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Anticoagulant bleeding</b> (2)</summary>
+<summary><b>Anticoagulant bleeding</b> (4)</summary>
 
 **🔺 Reverse warfarin with vitamin K alone, or add prothrombin complex concentrate or plasma?**
 
-- *When:* Triage
+- *When:* Choose treatment
 - *Options:* vitamin K alone / vitamin K plus prothrombin complex concentrate / vitamin K plus plasma
 - *It depends on:* INR, bleeding site and severity, urgency of surgery, reason for anticoagulation, heart failure or fluid overload
 - *AI today:* Early research
 - *Guidance to check:* ASH: optimal management of anticoagulation therapy guideline; ACC: bleeding on oral anticoagulants
-- <sub>`hemato-054`, draft</sub>
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024893) (2018); [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral…](https://doi.org/10.1016/j.chest.2026.11.048) (2026); [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral…](https://doi.org/10.1016/j.jacc.2020.04.053) (2020)
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
+- <sub>`hemato-054`, reviewed by an AI specialist</sub>
+
+**🟡 Continue, switch or stop the anticoagulant for repeated minor bleeding or bruising?**
+
+- *When:* Monitor
+- *Options:* continue and treat the bleeding site / stop aspirin or interacting drug / switch anticoagulant or correct dose / stop anticoagulant
+- *It depends on:* bleeding site and frequency, hemoglobin trend, dose fit for kidney function and weight, aspirin or other interacting drugs, clot or stroke risk
+- *AI today:* Early research
+- *Guidance to check:* ACC: bleeding on oral anticoagulants
+- *Documents:* [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral…](https://doi.org/10.1016/j.jacc.2020.04.053) (2020)
+- <sub>`hemato-080`, reviewed by an AI specialist</sub>
+
+**🟡 What to change when periods become very heavy on an anticoagulant?**
+
+- *When:* Monitor
+- *Options:* continue anticoagulant and add hormonal treatment / switch anticoagulant / add tranexamic acid once clot is no longer recent / lower dose if past first treatment phase
+- *It depends on:* time since clot, current drug, hemoglobin and ferritin, contraception need, fibroids, wish to conceive
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-081`, reviewed by an AI specialist</sub>
 
 **🔺 When to restart the anticoagulant after a major bleed?**
 
@@ -79,22 +224,43 @@
 - *It depends on:* bleeding site and control, original reason and clot risk, kidney function, repeat imaging, patient wishes
 - *AI today:* Early research
 - *Guidance to check:* ACC: bleeding on oral anticoagulants; ASH: optimal management of anticoagulation therapy guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024893) (2018); [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral…](https://doi.org/10.1016/j.chest.2026.11.048) (2026); [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral…](https://doi.org/10.1016/j.jacc.2020.04.053) (2020)
 - *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`hemato-004`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Anticoagulant management</b> (2)</summary>
+<summary><b>Anticoagulant management</b> (7)</summary>
+
+**🟡 Use a direct oral anticoagulant after bariatric surgery or at very high body weight?**
+
+- *When:* Choose treatment
+- *Options:* direct oral anticoagulant / direct oral anticoagulant with a level check / warfarin / low molecular weight heparin early after surgery
+- *It depends on:* type and date of surgery, body weight, reason for anticoagulant, kidney function, drug level if measured, warfarin feasibility
+- *AI today:* Early research
+- *Guidance to check:* ISTH: direct oral anticoagulants in obesity
+- *Documents:* [Use of direct oral anticoagulants in patients with obesity for treatment and prevention of…](https://doi.org/10.1111/jth.15358) (2021)
+- <sub>`hemato-082`, reviewed by an AI specialist</sub>
 
 **🟡 Stop the anticoagulant before a procedure, and is heparin bridging needed?**
 
 - *When:* Dose and deliver
 - *Options:* continue / stop without bridging / stop with bridging / delay procedure
 - *It depends on:* procedure bleeding risk, drug type, kidney function, reason for anticoagulant, time since last clot, valve type
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* CHEST: perioperative antithrombotic therapy; Thrombosis Canada: perioperative anticoagulant management
+- *Documents:* [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians…](https://doi.org/10.1016/j.chest.2022.07.025) (2022); [Surgical and procedural bleed risk stratification for anticoagulated patients undergoing…](https://doi.org/10.1016/j.jtha.2025.12.031) (2026)
 - <sub>`hemato-005`, reviewed by an AI specialist</sub>
+
+**🔺 Add heparin for a single low INR in a patient with a mechanical heart valve?**
+
+- *When:* Monitor
+- *Options:* raise warfarin and recheck in days / add heparin until INR recovers / one-time warfarin boost without heparin
+- *It depends on:* valve position and type, how low and how long, atrial fibrillation or past stroke, reason for low INR, bleeding risk, kidney function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-083`, reviewed by an AI specialist</sub>
 
 **🟡 Change the warfarin dose for a single INR slightly out of range?**
 
@@ -105,66 +271,332 @@
 - *Guidance to check:* ASH: optimal management of anticoagulation therapy guideline
 - <sub>`hemato-006`, reviewed by an AI specialist</sub>
 
+**🟡 Offer home INR testing, with or without self-adjusted warfarin doses?**
+
+- *When:* Hand over and follow up
+- *Options:* clinic testing / home testing with clinic dosing / home testing with self-dosing / switch to a direct oral anticoagulant if eligible
+- *It depends on:* INR stability, skill and eyesight, support at home, years of treatment ahead, clinic travel, device coverage
+- *AI today:* Early research
+- *Guidance to check:* ASH: optimal management of anticoagulation therapy guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024893) (2018)
+- <sub>`hemato-084`, reviewed by an AI specialist</sub>
+
+**🔺 Stop the anticoagulant for a patient nearing the end of life?**
+
+- *When:* Hand over and follow up
+- *Options:* continue / switch to a simpler drug or lower dose / stop
+- *It depends on:* expected survival, reason for anticoagulant, time since clot, bleeding or bruising, swallowing and kidney function, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`hemato-085`, reviewed by an AI specialist</sub>
+
+**🔺 When to restart the full-dose anticoagulant after surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* restart next day / wait two to three days / low preventive dose first then full dose / delay longer for bleeding
+- *It depends on:* procedure bleeding risk, bleeding at the site, clot or stroke risk, kidney function, epidural catheter, drug type
+- *AI today:* Early research
+- *Guidance to check:* CHEST: perioperative antithrombotic therapy
+- *Documents:* [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians…](https://doi.org/10.1016/j.chest.2022.07.025) (2022); [Surgical and procedural bleed risk stratification for anticoagulated patients undergoing…](https://doi.org/10.1016/j.jtha.2025.12.031) (2026)
+- <sub>`hemato-086`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Aplastic anemia</b> (1)</summary>
+<summary><b>Aplastic anemia</b> (6)</summary>
+
+**🟡 Start preventive antibiotic and mold-active antifungal drugs in severe aplastic anemia?**
+
+- *When:* Prevent and screen
+- *Options:* both antibiotic and antifungal / antifungal only / neither, with urgent fever plan
+- *It depends on:* neutrophil count, expected time to recovery, past fungal infection, liver tests, heart rhythm and drug interactions, antithymocyte globulin planned
+- *AI today:* Early research
+- *Guidance to check:* ASH: aplastic anemia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and…](https://doi.org/10.1182/bloodadvances.2025019051) (2026)
+- <sub>`hemato-087`, reviewed by an AI specialist</sub>
+
+**🔺 Wait for telomere and inherited marrow failure tests before treating severe aplastic anemia?**
+
+- *When:* Choose tests
+- *Options:* send tests and start treatment / wait for results before transplant conditioning / treat without testing
+- *It depends on:* age, family history of marrow, lung or liver disease, body features, neutrophil count, donor plans, test turnaround time
+- *AI today:* Early research
+- *Guidance to check:* ASH: aplastic anemia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and…](https://doi.org/10.1182/bloodadvances.2025019051) (2026)
+- <sub>`hemato-088`, reviewed by an AI specialist</sub>
 
 **🔺 Go straight to donor transplant or give immune suppression first in severe aplastic anemia?**
 
 - *When:* Choose treatment
-- *Options:* matched sibling transplant / immune suppression plus eltrombopag / alternative donor transplant
-- *It depends on:* age, matched sibling donor, neutrophil count, active infection, other illnesses, inherited marrow failure testing
+- *Options:* matched sibling transplant / immune suppression plus eltrombopag / matched unrelated donor transplant / half-matched donor transplant
+- *It depends on:* age, matched sibling or unrelated donor, neutrophil count, active infection, other illnesses, inherited marrow failure testing
+- *AI today:* Early research
+- *Guidance to check:* ASH: aplastic anemia guideline; ASTCT: transplant for severe aplastic anemia
+- *Documents:* [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and…](https://doi.org/10.1182/bloodadvances.2025019051) (2026); [Allogeneic Hematopoietic Cell Transplantation for the Treatment of Severe Aplastic Anemia:…](https://doi.org/10.1016/j.jtct.2024.09.017) (2024)
+- <sub>`hemato-055`, reviewed by an AI specialist</sub>
+
+**🟡 Treat or watch moderate aplastic anemia that does not need regular transfusion?**
+
+- *When:* Choose treatment
+- *Options:* watch with regular counts / cyclosporine with or without eltrombopag / treat as severe disease
+- *It depends on:* trend in counts, transfusions, infections, age and work, hemoglobinuria clone, inherited marrow failure tests
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`hemato-055`, draft</sub>
+- <sub>`hemato-089`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when aplastic anemia returns after an earlier response?**
+
+- *When:* Monitor
+- *Options:* restart or raise cyclosporine / second antithymocyte globulin course / donor transplant
+- *It depends on:* age, time since response, whether cyclosporine was being lowered, donor available, new chromosome change, infection
+- *AI today:* Early research
+- *Guidance to check:* ASH: aplastic anemia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and…](https://doi.org/10.1182/bloodadvances.2025019051) (2026)
+- <sub>`hemato-090`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when severe aplastic anemia has not responded to first immune suppression?**
+
+- *When:* Monitor
+- *Options:* donor transplant / second antithymocyte globulin course / wait longer on cyclosporine and eltrombopag
+- *It depends on:* months since treatment, neutrophil count, age, donor type available, new clone or chromosome change, organ function
+- *AI today:* Early research
+- *Guidance to check:* ASH: aplastic anemia guideline; ASTCT: transplant for severe aplastic anemia
+- *Documents:* [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and…](https://doi.org/10.1182/bloodadvances.2025019051) (2026); [Allogeneic Hematopoietic Cell Transplantation for the Treatment of Severe Aplastic Anemia:…](https://doi.org/10.1016/j.jtct.2024.09.017) (2024)
+- <sub>`hemato-091`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>CAR-T cell therapy</b> (1)</summary>
+<summary><b>CAR-T cell therapy</b> (4)</summary>
+
+**🔺 Give CAR-T cell therapy and early monitoring in hospital or as an outpatient?**
+
+- *When:* Dose and deliver
+- *Options:* outpatient infusion with daily review / hospital stay through the high-risk days / outpatient with planned admission at first fever
+- *It depends on:* product and expected timing of fever, disease burden, caregiver and distance from center, organ and nerve health, infection, access to same-day review
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-092`, reviewed by an AI specialist</sub>
+
+**🔺 Give growth factor, stored stem cells or test the marrow for low counts weeks after CAR-T cell therapy?**
+
+- *When:* Monitor
+- *Options:* growth factor and watch / stored stem cell boost / marrow biopsy for relapse or new marrow disease / thrombopoietic drug
+- *It depends on:* neutrophil count and days low, counts before infusion, ferritin and C-reactive protein, infections, stored stem cells, marrow disease
+- *AI today:* Validated tools
+- *Guidance to check:* ASTCT: grading of cell therapy toxicities
+- *Documents:* [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026)
+- <sub>`hemato-093`, reviewed by an AI specialist</sub>
 
 **🔺 Give tocilizumab or steroids for fever and confusion after engineered T-cell (CAR-T) infusion?**
 
-- *When:* Dose and deliver
+- *When:* Monitor
 - *Options:* supportive care / tocilizumab / steroids / both and ICU
 - *It depends on:* temperature, blood pressure, oxygen need, neurologic score, days since infusion, infection tests
 - *AI today:* Early research
 - *Guidance to check:* ASTCT: cytokine release and neurotoxicity grading; ASCO: immune-related adverse events in CAR T-cell therapy
+- *Documents:* [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026)
 - <sub>`hemato-007`, reviewed by an AI specialist</sub>
+
+**🔺 Is a late tremor, facial weakness or new lump after CAR-T cell therapy caused by the treated cells?**
+
+- *When:* Hand over and follow up
+- *Options:* biopsy and test tissue for the CAR gene / start steroids for delayed nerve toxicity / treat as relapse or infection after tests
+- *It depends on:* months since infusion, product target, CAR-T cell level in blood, brain MRI and spinal fluid, biopsy, T-cell clone test
+- *AI today:* Early research
+- *Guidance to check:* ASTCT: grading of cell therapy toxicities; FDA: ciltacabtagene label
+- *Documents:* [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026); [Package Insert and Medication Guide - CARVYKTI](https://www.fda.gov/media/156560/download) (2025)
+- <sub>`hemato-094`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chronic lymphocytic leukemia</b> (1)</summary>
+<summary><b>Chronic lymphocytic leukemia</b> (6)</summary>
+
+**🟡 Biopsy now when one lymph node grows fast in chronic lymphocytic leukemia and transformation is suspected?**
+
+- *When:* Choose tests
+- *Options:* PET scan, then biopsy the most active site / biopsy the enlarging node directly / restart or change the leukemia drug and recheck in days
+- *It depends on:* speed of growth, lactate dehydrogenase, fever or weight loss, PET uptake and safest site, recent pause of targeted drug, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic lymphocytic leukemia
+- *Documents:* [Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: Mayo Clinic Systematic Management and…](https://doi.org/10.1016/j.mayocp.2026.03.001) (2026)
+- <sub>`hemato-095`, reviewed by an AI specialist</sub>
 
 **🟡 Start treatment for chronic lymphocytic leukemia or keep watching?**
 
 - *When:* Choose treatment
-- *Options:* watch and wait / continuous targeted tablet / fixed-duration combination
-- *It depends on:* stage, symptoms, hemoglobin and platelets, lymphocyte doubling time, TP53 status, node size
+- *Options:* watch and wait / start treatment / treat an immune cause of low counts first
+- *It depends on:* stage, symptoms, hemoglobin and platelets, lymphocyte doubling time, node size, large or growing spleen
 - *AI today:* Validated tools
-- *Guidance to check:* NCCN: chronic lymphocytic leukemia
+- *Guidance to check:* iwCLL: chronic lymphocytic leukemia; NCCN: chronic lymphocytic leukemia
+- *Documents:* [Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: Mayo Clinic Systematic Management and…](https://doi.org/10.1016/j.mayocp.2026.03.001) (2026); [NCCN Guidelines® Insights: Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, Version…](https://doi.org/10.6004/jnccn.2026.0012) (2026)
 - <sub>`hemato-008`, reviewed by an AI specialist</sub>
 
-</details>
+**🔺 Treat immune anemia or low platelets on their own, or treat the chronic lymphocytic leukemia as well?**
 
-<details>
-<summary><b>Chronic myeloid leukemia</b> (1)</summary>
+- *When:* Choose treatment
+- *Options:* steroids alone / steroids plus rituximab / start leukemia treatment with steroids / steroids plus immunoglobulin
+- *It depends on:* hemoglobin or platelet count, direct antiglobulin test, marrow involvement, response to steroids, current leukemia drug, infection
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic lymphocytic leukemia
+- <sub>`hemato-096`, reviewed by an AI specialist</sub>
 
-**🟡 Switch or stop the kinase inhibitor based on the latest BCR-ABL1 level?**
+**🟡 Which first treatment for chronic lymphocytic leukemia: fixed-duration venetoclax pair or continuous tablet?**
+
+- *When:* Choose treatment
+- *Options:* venetoclax plus obinutuzumab / venetoclax plus acalabrutinib / continuous covalent BTK inhibitor / pirtobrutinib if no 17p deletion
+- *It depends on:* TP53 and 17p status, IGHV status, atrial fibrillation or anticoagulant, kidney function, node size, preference on visits and duration
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic lymphocytic leukemia; FDA: pirtobrutinib label
+- *Documents:* [Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: Mayo Clinic Systematic Management and…](https://doi.org/10.1016/j.mayocp.2026.03.001) (2026); [NCCN Guidelines® Insights: Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, Version…](https://doi.org/10.6004/jnccn.2026.0012) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-097`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when chronic lymphocytic leukemia progresses after a BTK inhibitor and venetoclax?**
+
+- *When:* Choose treatment
+- *Options:* pirtobrutinib / engineered T-cell (CAR-T) therapy / venetoclax again after a long remission / donor transplant or trial
+- *It depends on:* reason venetoclax stopped and time since, resistance mutations, TP53 status, fitness, speed of growth, cell therapy access
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic lymphocytic leukemia; ASTCT: transplant and cell therapy in chronic lymphocytic leukemia
+- *Documents:* [NCCN Guidelines® Insights: Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, Version…](https://doi.org/10.6004/jnccn.2026.0012) (2026); [Clinical Practice Recommendations on the Role Of Allogeneic Hematopoietic Cell Transplantation…](https://doi.org/10.1016/j.jtct.2025.06.002) (2025); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-098`, reviewed by an AI specialist</sub>
+
+**🟡 Change the BTK inhibitor when new atrial fibrillation or troublesome bruising appears?**
 
 - *When:* Monitor
-- *Options:* continue / switch drug / attempt treatment-free remission
-- *It depends on:* BCR-ABL1 trend, time on treatment, adherence, side effects, resistance mutation, pregnancy plans
-- *AI today:* Validated tools
-- *Guidance to check:* NCCN: chronic myeloid leukemia
-- <sub>`hemato-009`, reviewed by an AI specialist</sub>
+- *Options:* continue and treat the heart rhythm / switch to a more selective covalent inhibitor / switch to pirtobrutinib / change to venetoclax-based treatment
+- *It depends on:* heart rate and symptoms, stroke risk score, anticoagulant or aspirin use, bleeding severity, which inhibitor, leukemia control
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic lymphocytic leukemia
+- *Also faced in:* [Cardiology](cardiology.md)
+- <sub>`hemato-099`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hemolytic anemia</b> (2)</summary>
+<summary><b>Chronic myeloid leukemia</b> (6)</summary>
+
+**🟡 Which first kinase inhibitor for new chronic-phase chronic myeloid leukemia?**
+
+- *When:* Choose treatment
+- *Options:* imatinib / dasatinib, nilotinib or bosutinib / asciminib
+- *It depends on:* disease risk score, age, heart or artery disease, lung disease, wish to stop treatment later, pregnancy plans
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: chronic myeloid leukemia; FDA: asciminib label
+- *Documents:* [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-100`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for blast phase chronic myeloid leukemia?**
+
+- *When:* Choose treatment
+- *Options:* kinase inhibitor plus chemotherapy, then transplant / kinase inhibitor plus lower-intensity treatment / kinase inhibitor alone for comfort / trial
+- *It depends on:* myeloid or lymphoid blasts, ABL1 mutation, earlier inhibitors, fitness, donor availability, heart and artery disease
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic myeloid leukemia
+- <sub>`hemato-101`, reviewed by an AI specialist</sub>
+
+**🔺 Pause, lower or switch the kinase inhibitor after a new lung effusion or artery blockage?**
+
+- *When:* Monitor
+- *Options:* pause then restart at a lower dose / switch to a drug with less of that risk / stop and monitor if the response is deep
+- *It depends on:* which inhibitor, effusion size and oxygen level, type of artery event, BCR-ABL1 level, known mutations, heart risk factors
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic myeloid leukemia
+- *Documents:* [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024)
+- <sub>`hemato-102`, reviewed by an AI specialist</sub>
+
+**🔺 Stop the kinase inhibitor before conception, or at a positive test, in chronic myeloid leukemia?**
+
+- *When:* Monitor
+- *Options:* stop before trying to conceive and monitor / stop at once on a positive test and monitor / switch to interferon
+- *It depends on:* depth and length of molecular response, weeks of pregnancy, which inhibitor, blood counts, age and fertility, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic myeloid leukemia
+- *Documents:* [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024)
+- <sub>`hemato-103`, reviewed by an AI specialist</sub>
+
+**🟡 Switch the kinase inhibitor when the BCR-ABL1 level misses its milestone?**
+
+- *When:* Monitor
+- *Options:* continue and recheck sooner / check adherence and test for mutations / switch drug / refer for transplant review
+- *It depends on:* BCR-ABL1 trend, time on treatment, adherence, side effects, resistance mutation, drug interactions
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: chronic myeloid leukemia
+- *Documents:* [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024)
+- <sub>`hemato-009`, reviewed by an AI specialist</sub>
+
+**🔺 Try stopping the kinase inhibitor after years of deep response in chronic myeloid leukemia?**
+
+- *When:* Monitor
+- *Options:* stop and test monthly / lower the dose first, then stop / continue treatment
+- *It depends on:* years on treatment, length of deep molecular response, earlier resistance or advanced phase, transcript type, access to monthly testing, patient preference
+- *AI today:* Early research
+- *Guidance to check:* NCCN: chronic myeloid leukemia
+- *Documents:* [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024)
+- <sub>`hemato-104`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Chronic myelomonocytic leukemia</b> (2)</summary>
+
+**🟡 Is a lasting high monocyte count reactive, or chronic myelomonocytic leukemia?**
+
+- *When:* Diagnose
+- *Options:* treat the cause and repeat counts / blood gene panel and monocyte flow test / marrow with chromosomes and genes
+- *It depends on:* months of high monocytes, infection or inflammation, low counts or abnormal smear, spleen size, monocyte subset test, gene panel
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myelodysplastic syndromes
+- <sub>`hemato-105`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for transplant, treat with drugs or watch in chronic myelomonocytic leukemia?**
+
+- *When:* Choose treatment
+- *Options:* refer for transplant / hypomethylating drug / hydroxyurea / watch
+- *It depends on:* risk score with gene results, blast percentage, white cell count and spleen, low counts, age and donor, symptoms
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: myelodysplastic syndromes
+- *Documents:* [Molecular-Based Ecosystem to Improve Personalized Medicine in Chronic Myelomonocytic Leukemia](https://doi.org/10.1200/jco-25-02116) (2026)
+- <sub>`hemato-106`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Disseminated intravascular coagulation</b> (2)</summary>
+
+**🔺 Is abnormal clotting due to disseminated coagulation, liver failure or dilution?**
+
+- *When:* Diagnose
+- *Options:* treat the trigger and repeat tests in hours / replace fibrinogen and factors for dilution / give vitamin K and assess liver failure
+- *It depends on:* platelet count and trend, fibrinogen trend, factor VIII level, infection or cancer or pregnancy, liver function, fluid and blood given
+- *AI today:* Validated tools
+- *Guidance to check:* ISTH: disseminated intravascular coagulation
+- <sub>`hemato-107`, reviewed by an AI specialist</sub>
+
+**🔺 Give platelets, plasma or fibrinogen for poor clotting tests when there is no bleeding?**
+
+- *When:* Choose treatment
+- *Options:* treat the trigger and hold blood products / give platelets below a set count / correct before a procedure / give heparin when clotting dominates
+- *It depends on:* bleeding, platelet count, fibrinogen, planned procedure, acute promyelocytic leukemia, clot or purple fingers
+- *AI today:* Early research
+- *Guidance to check:* ISTH: disseminated intravascular coagulation; AABB: platelet transfusion
+- *Documents:* [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025)
+- <sub>`hemato-108`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hemolytic anemia</b> (9)</summary>
+
+**🔺 Add steroids or blood after stopping a medicine suspected of causing sudden hemolysis?**
+
+- *When:* Triage
+- *Options:* stop the medicine and watch / stop and add steroids while antibody tests run / stop and transfuse now
+- *It depends on:* days since drug started, hemoglobin and rate of fall, chest pain or confusion, direct antiglobulin test, G6PD status, kidney function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-109`, reviewed by an AI specialist</sub>
 
 **🔺 Is new hemolysis immune, mechanical or inherited, and is it dangerous today?**
 
@@ -175,6 +607,36 @@
 - *Guidance to check:* Local policy
 - <sub>`hemato-010`, reviewed by an AI specialist</sub>
 
+**🟡 Trust a normal G6PD level taken during or soon after hemolysis?**
+
+- *When:* Diagnose
+- *Options:* accept the result / avoid triggers and repeat after recovery / order gene test
+- *It depends on:* timing of the test, reticulocyte count, recent transfusion, sex, ancestry and family history, trigger drug or food
+- *AI today:* Early research
+- *Guidance to check:* CPIC: medicines in G6PD deficiency
+- *Documents:* [Expanded Clinical Pharmacogenetics Implementation Consortium Guideline for Medication Use in…](https://doi.org/10.1002/cpt.2735) (2023)
+- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
+- <sub>`hemato-110`, reviewed by an AI specialist</sub>
+
+**🟡 Add rituximab to steroids at diagnosis of warm autoimmune hemolytic anemia?**
+
+- *When:* Choose treatment
+- *Options:* steroids alone / steroids plus rituximab now / add rituximab only if response is slow
+- *It depends on:* hemoglobin and rate of fall, reticulocyte response, hepatitis B status, age and diabetes, lymphoma or lupus, vaccine status
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the…](https://doi.org/10.1016/j.blre.2019.100648) (2020)
+- <sub>`hemato-111`, reviewed by an AI specialist</sub>
+
+**🔺 Remove all, part or none of the spleen in a child with hereditary spherocytosis?**
+
+- *When:* Choose treatment
+- *Options:* keep the spleen / partial removal / full removal after vaccines
+- *It depends on:* age, hemoglobin and transfusions, growth and tiredness, gallstones, vaccines completed, family preference
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-112`, reviewed by an AI specialist</sub>
+
 **🔺 Transfuse in severe autoimmune hemolysis when no fully compatible blood can be found?**
 
 - *When:* Choose treatment
@@ -184,67 +646,209 @@
 - *Guidance to check:* Local policy
 - <sub>`hemato-011`, reviewed by an AI specialist</sub>
 
+**🟡 Use a medicine flagged as risky in a patient with G6PD deficiency?**
+
+- *When:* Choose treatment
+- *Options:* use a different drug / give with blood count checks / give as usual
+- *It depends on:* drug risk class, enzyme activity, sex and gene result, hemoglobin now, seriousness of the condition treated, alternatives
+- *AI today:* Early research
+- *Guidance to check:* CPIC: medicines in G6PD deficiency
+- *Documents:* [Expanded Clinical Pharmacogenetics Implementation Consortium Guideline for Medication Use in…](https://doi.org/10.1002/cpt.2735) (2023)
+- <sub>`hemato-113`, reviewed by an AI specialist</sub>
+
+**🟡 Which next treatment when warm autoimmune hemolysis returns as steroids are lowered?**
+
+- *When:* Choose treatment
+- *Options:* rituximab / nipocalimab / mycophenolate or azathioprine / spleen removal
+- *It depends on:* earlier rituximab use and response, steroid dose needed, infection risk, underlying lymphoma or lupus, age, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* FDA: nipocalimab label
+- *Documents:* [Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the…](https://doi.org/10.1016/j.blre.2019.100648) (2020); [FDA Approves First Drug for Warm Autoimmune Hemolytic Anemia](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia) (2026)
+- <sub>`hemato-114`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for cold agglutinin disease causing anemia?**
+
+- *When:* Choose treatment
+- *Options:* keep warm and watch / rituximab with or without bendamustine / sutimlimab / trial
+- *It depends on:* hemoglobin and transfusion need, finger and toe symptoms, marrow lymphoma clone, urgency, age and infection risk, vaccine status
+- *AI today:* Early research
+- *Guidance to check:* FDA: sutimlimab label
+- *Documents:* [Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the…](https://doi.org/10.1016/j.blre.2019.100648) (2020); [Diagnosis and management of cold agglutinin disease](https://doi.org/10.1182/hematology.2025000718) (2025)
+- <sub>`hemato-115`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Hemophagocytic syndrome</b> (1)</summary>
+<summary><b>Hemophagocytic syndrome</b> (2)</summary>
 
 **🔺 Start treatment for suspected hemophagocytic syndrome before the workup is finished?**
 
 - *When:* Choose treatment
-- *Options:* treat the trigger only / steroids / etoposide-based treatment / cytokine blocker
-- *It depends on:* fever, ferritin, blood counts, triglycerides and fibrinogen, marrow findings, trigger such as infection or lymphoma
+- *Options:* treat the trigger and recheck within hours / steroids plus trigger treatment / steroids plus etoposide / anakinra or another cytokine blocker
+- *It depends on:* fever, ferritin, blood counts, triglycerides and fibrinogen, marrow findings, organ failure and trigger
 - *AI today:* Validated tools
-- *Guidance to check:* Local policy
+- *Guidance to check:* Histiocyte Society: hemophagocytic lymphohistiocytosis in critical illness
+- *Documents:* [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic…](https://doi.org/10.1097/ccm.0000000000005361) (2022)
 - <sub>`hemato-012`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug to add when hemophagocytic syndrome worsens on steroids?**
+
+- *When:* Monitor
+- *Options:* etoposide / anakinra / ruxolitinib / emapalumab
+- *It depends on:* trigger found, organ failure, ferritin trend, liver function and blood counts, pregnancy, inherited form
+- *AI today:* Early research
+- *Guidance to check:* Histiocyte Society: hemophagocytic lymphohistiocytosis in critical illness; FDA: emapalumab label
+- *Documents:* [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic…](https://doi.org/10.1097/ccm.0000000000005361) (2022)
+- <sub>`hemato-116`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hemophilia</b> (3)</summary>
+<summary><b>Hemophilia</b> (12)</summary>
 
 **🔺 Give factor before imaging after a head injury in hemophilia?**
 
 - *When:* Triage
-- *Options:* give factor now then CT / CT first / observe without factor
+- *Options:* give factor now then CT / give recombinant factor VIIa or the plan's product for an inhibitor then CT / CT first only if it causes no delay
 - *It depends on:* severity, inhibitor status, current preventive drug, injury mechanism, neurologic signs, time since last dose
-- *AI today:* Human judgment
+- *AI today:* Early research
 - *Guidance to check:* National Bleeding Disorders Foundation: emergency department care in hemophilia
 - <sub>`hemato-013`, reviewed by an AI specialist</sub>
+
+**🟡 Wait for a cord blood factor level before circumcision in a hemophilia carrier's newborn son?**
+
+- *When:* Choose tests
+- *Options:* test cord blood and delay circumcision / test a vein sample after birth and delay circumcision / treat with factor now for signs of bleeding
+- *It depends on:* family factor type and severity, cord sample quality, factor IX naturally low at birth, vacuum or forceps birth, bleeding or bulging fontanelle
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: perinatal care in bleeding disorders
+- *Documents:* [MASAC Document 265: Guidelines for Pregnancy and Perinatal Management of Women with Inherited…](https://www.bleeding.org/sites/default/files/document/files/265_0.pdf) (2021)
+- <sub>`hemato-117`, reviewed by an AI specialist</sub>
+
+**🟡 Attempt immune tolerance for a new factor VIII inhibitor when emicizumab already prevents bleeds?**
+
+- *When:* Choose treatment
+- *Options:* immune tolerance plus emicizumab / immune tolerance alone / emicizumab alone / wait for inhibitor level to fall
+- *It depends on:* inhibitor level and peak, time since inhibitor appeared, age, vein access, bleeds on emicizumab, family burden
+- *AI today:* Early research
+- *Guidance to check:* ISTH: congenital hemophilia treatment guideline
+- *Documents:* [International Society on Thrombosis and Haemostasis clinical practice guideline for treatment…](https://doi.org/10.1016/j.jtha.2024.05.026) (2024)
+- <sub>`hemato-119`, reviewed by an AI specialist</sub>
+
+**🔺 Give an anticoagulant for atrial fibrillation to an older man with hemophilia?**
+
+- *When:* Choose treatment
+- *Options:* no antithrombotic / anticoagulant with factor levels kept up / left atrial appendage closure
+- *It depends on:* stroke risk score, baseline factor level, bleeds per year, current preventive drug, brain or gut bleeding history, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-120`, reviewed by an AI specialist</sub>
+
+**🔺 Give emicizumab from diagnosis in acquired hemophilia, or treat bleeds with other agents only?**
+
+- *When:* Choose treatment
+- *Options:* bypassing agent or porcine factor for bleeds only / emicizumab prevention with recombinant factor VIIa for breakthrough bleeds / watch minor skin bleeding closely
+- *It depends on:* bleeding site and severity, age, heart or artery disease, past clot, inhibitor level, assays available
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: emicizumab in acquired hemophilia
+- *Documents:* [MASAC Document 292: Clinical Practice Recommendations on the Off-Label Use of Emicizumab for…](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-292-national-bleeding-disorder-clinical-practice-recommendations-on-the-off-label-use-of-emicizumab-for-the-treatment-of-acquired-hemophilia-a) (2025)
+- <sub>`hemato-121`, reviewed by an AI specialist</sub>
 
 **🔺 Move from factor infusions to a non-factor preventive drug or gene therapy?**
 
 - *When:* Choose treatment
-- *Options:* continue factor / emicizumab / rebalancing agent / gene therapy
-- *It depends on:* hemophilia type, inhibitor history, bleeds per year, vein access, liver health, age
+- *Options:* continue factor / emicizumab (hemophilia A only) / rebalancing agent / gene therapy (adults with hemophilia B only)
+- *It depends on:* hemophilia type, inhibitor history, bleeds per year, clot and gallbladder history, liver health, age
 - *AI today:* Early research
-- *Guidance to check:* National Bleeding Disorders Foundation: hemophilia treatment products; FDA: hemophilia gene therapy labeling
+- *Guidance to check:* National Bleeding Disorders Foundation: licensed bleeding disorder products; FDA: etranacogene dezaparvovec label
+- *Documents:* [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of…](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026); [MASAC Document 295: Recommendation on the Use and Management of Antithrombin Inhibitor](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-295-recommendation-on-the-use-and-management-of-antithrombin-inhibitor) (2025); [BioMarin pulls Roctavian hemophilia A gene therapy from US market](https://www.bleeding.org/news/biomarin-pulls-roctavian-hemophilia-a-gene-therapy-from-us-market) (2026)
 - *Also faced in:* [Genetics and rare disease](genetics-and-rare-disease.md)
 - <sub>`hemato-014`, reviewed by an AI specialist</sub>
+
+**🔺 Plan a vaginal or cesarean birth for a carrier expecting a boy at risk of severe hemophilia?**
+
+- *When:* Choose treatment
+- *Options:* vaginal birth without vacuum or forceps / planned cesarean / transfer care to a center with hemophilia support
+- *It depends on:* baby's sex and gene result, mother's third-trimester factor level, obstetric history, hemophilia center nearby, mother's preference
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: perinatal care in bleeding disorders
+- *Documents:* [MASAC Document 265: Guidelines for Pregnancy and Perinatal Management of Women with Inherited…](https://www.bleeding.org/sites/default/files/document/files/265_0.pdf) (2021)
+- <sub>`hemato-118`, reviewed by an AI specialist</sub>
+
+**🔺 Start immune suppression at once for acquired hemophilia in a frail older adult, or delay?**
+
+- *When:* Choose treatment
+- *Options:* steroids alone / steroids plus rituximab or cyclophosphamide / delay while emicizumab prevents bleeds / treat underlying cause first
+- *It depends on:* factor VIII and inhibitor levels, infection risk, frailty, diabetes, cancer or autoimmune trigger, emicizumab in use
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: emicizumab in acquired hemophilia
+- *Documents:* [MASAC Document 292: Clinical Practice Recommendations on the Off-Label Use of Emicizumab for…](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-292-national-bleeding-disorder-clinical-practice-recommendations-on-the-off-label-use-of-emicizumab-for-the-treatment-of-acquired-hemophilia-a) (2025)
+- <sub>`hemato-122`, reviewed by an AI specialist</sub>
+
+**🟡 Start regular bleed prevention in an infant with severe hemophilia before the first joint bleed?**
+
+- *When:* Choose treatment
+- *Options:* emicizumab (hemophilia A only) / regular factor infusions / emicizumab plus small planned factor exposure / delay and treat first bleed
+- *It depends on:* hemophilia A or B, age and weight, vein access, bleeds so far, inhibitor risk from family or gene, planned procedures
+- *AI today:* Early research
+- *Guidance to check:* ISTH: congenital hemophilia treatment guideline; National Bleeding Disorders Foundation: licensed bleeding disorder products
+- *Documents:* [International Society on Thrombosis and Haemostasis clinical practice guideline for treatment…](https://doi.org/10.1016/j.jtha.2024.05.026) (2024)
+- <sub>`hemato-123`, reviewed by an AI specialist</sub>
 
 **🔺 Which agent to stop bleeding in a patient with a factor VIII inhibitor?**
 
 - *When:* Choose treatment
-- *Options:* recombinant factor VIIa / activated prothrombin complex concentrate / porcine factor VIII / high-dose factor VIII
-- *It depends on:* inhibitor level, bleeding site, emicizumab use, inherited or acquired inhibitor, clot risk, prior response
+- *Options:* recombinant factor VIIa / activated prothrombin complex concentrate if not on emicizumab / porcine factor VIII (acquired only) / high-dose factor VIII for a low inhibitor level
+- *It depends on:* inhibitor level, bleeding site, emicizumab or rebalancing drug use, inherited or acquired inhibitor, clot risk, prior response
 - *AI today:* Early research
-- *Guidance to check:* National Bleeding Disorders Foundation: hemophilia treatment products
+- *Guidance to check:* National Bleeding Disorders Foundation: licensed bleeding disorder products; National Bleeding Disorders Foundation: emicizumab in acquired hemophilia
+- *Documents:* [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of…](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026); [MASAC Document 292: Clinical Practice Recommendations on the Off-Label Use of Emicizumab for…](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-292-national-bleeding-disorder-clinical-practice-recommendations-on-the-off-label-use-of-emicizumab-for-the-treatment-of-acquired-hemophilia-a) (2025)
 - <sub>`hemato-015`, reviewed by an AI specialist</sub>
+
+**🔺 How to cover surgery in a patient taking emicizumab or a rebalancing drug?**
+
+- *When:* Dose and deliver
+- *Options:* continue drug without extra factor for a minor procedure / continue drug plus factor at product-specific dose / continue drug plus recombinant factor VIIa for inhibitors / delay surgery and replan
+- *It depends on:* size of surgery, which preventive drug, antithrombin level, inhibitor status, past clot, access to special factor assays
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: licensed bleeding disorder products; National Bleeding Disorders Foundation: antithrombin inhibitor use
+- *Documents:* [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of…](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026); [MASAC Document 295: Recommendation on the Use and Management of Antithrombin Inhibitor](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-295-recommendation-on-the-use-and-management-of-antithrombin-inhibitor) (2025)
+- <sub>`hemato-124`, reviewed by an AI specialist</sub>
+
+**🔺 Hold a rebalancing drug when new leg, chest or head pain appears?**
+
+- *When:* Monitor
+- *Options:* hold drug and scan for clot now / scan for bleeding first / continue drug and review after imaging
+- *It depends on:* symptom type, antithrombin level, recent factor or bypassing doses, clot risks, last bleed, line in place
+- *AI today:* Early research
+- *Guidance to check:* National Bleeding Disorders Foundation: antithrombin inhibitor use; FDA: fitusiran label
+- *Documents:* [MASAC Document 295: Recommendation on the Use and Management of Antithrombin Inhibitor](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-295-recommendation-on-the-use-and-management-of-antithrombin-inhibitor) (2025)
+- <sub>`hemato-125`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Heparin-induced thrombocytopenia</b> (2)</summary>
+<summary><b>Heparin-induced thrombocytopenia</b> (4)</summary>
 
 **🔺 Stop heparin and send antibody tests when platelets fall in hospital?**
 
 - *When:* Diagnose
-- *Options:* continue heparin / stop heparin and test / stop and start alternative anticoagulant
-- *It depends on:* 4Ts score, timing of heparin, size of platelet fall, new clot, other causes
+- *Options:* continue heparin and look for other causes / stop heparin, test and give preventive-dose alternative / stop heparin, test and give full-dose alternative
+- *It depends on:* 4Ts score, timing of heparin, size of platelet fall, new clot, bleeding risk, other causes
 - *AI today:* Validated tools
 - *Guidance to check:* ASH: heparin-induced thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024489) (2018)
 - *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`hemato-016`, reviewed by an AI specialist</sub>
+
+**🔺 Add immune globulin when platelets stay low or clots spread despite the right anticoagulant?**
+
+- *When:* Choose treatment
+- *Options:* continue same anticoagulant and recheck its effect / add immune globulin / add plasma exchange
+- *It depends on:* platelet trend, new clots or limb threat, days since heparin stopped, anticoagulant level, bleeding, kidney and heart function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-126`, reviewed by an AI specialist</sub>
 
 **🔺 Which non-heparin anticoagulant to use while heparin-induced thrombocytopenia is confirmed?**
 
@@ -253,12 +857,51 @@
 - *It depends on:* kidney function, liver function, bleeding risk, planned procedures, clot severity, pregnancy
 - *AI today:* Early research
 - *Guidance to check:* ASH: heparin-induced thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024489) (2018)
 - <sub>`hemato-017`, reviewed by an AI specialist</sub>
+
+**🔺 When to move from an injected drug to an oral anticoagulant in heparin-induced thrombocytopenia?**
+
+- *When:* Monitor
+- *Options:* continue injected drug / direct oral anticoagulant now / warfarin overlapped after platelets recover
+- *It depends on:* platelet recovery, clot and its severity, liver and kidney function, planned procedures, drug interactions, limb threat
+- *AI today:* Early research
+- *Guidance to check:* ASH: heparin-induced thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024489) (2018)
+- <sub>`hemato-127`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Immune thrombocytopenia</b> (4)</summary>
+<summary><b>Immune thrombocytopenia</b> (11)</summary>
+
+**🔺 What to give first for life-threatening bleeding in immune thrombocytopenia?**
+
+- *When:* Triage
+- *Options:* platelets plus immune globulin plus high-dose steroid / add thrombopoietic drug or tranexamic acid / emergency splenectomy if bleeding continues
+- *It depends on:* bleeding site, platelet count, antiplatelet or anticoagulant use, kidney function, past clot, earlier treatment response
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-128`, reviewed by an AI specialist</sub>
+
+**🟡 Add rituximab or a thrombopoietic drug to steroids as first treatment for adult immune thrombocytopenia?**
+
+- *When:* Choose treatment
+- *Options:* steroids alone / steroids plus thrombopoietic drug / steroids plus rituximab
+- *It depends on:* platelet count, bleeding, clot risk, infection and vaccine status, pregnancy plans, diabetes or other steroid risk
+- *AI today:* Early research
+- *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and…](https://doi.org/10.1182/bloodadvances.2026021269) (2026)
+- <sub>`hemato-056`, reviewed by an AI specialist</sub>
+
+**🔺 Give an anticoagulant when a patient with immune low platelets has a clot or atrial fibrillation?**
+
+- *When:* Choose treatment
+- *Options:* full dose / reduced dose while count is low / raise platelets first then start / withhold and recheck count daily
+- *It depends on:* platelet count and trend, bleeding, clot site and age, stroke risk, antiphospholipid antibodies, thrombopoietic drug use
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-129`, reviewed by an AI specialist</sub>
 
 **🔺 Observe or treat a child with very low platelets but only skin bruising?**
 
@@ -267,25 +910,57 @@
 - *It depends on:* bleeding severity, platelet count, activity level, distance from hospital, family concern
 - *AI today:* Early research
 - *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2019 guidelines for immune thrombocytopenia](https://doi.org/10.1182/bloodadvances.2019000966) (2019)
 - <sub>`hemato-018`, reviewed by an AI specialist</sub>
+
+**🟡 Start a thrombopoietic drug in a child whose low platelets persist and limit daily life?**
+
+- *When:* Choose treatment
+- *Options:* observe / thrombopoietic drug / rituximab / splenectomy
+- *It depends on:* bleeding, time since diagnosis, quality of life, activity limits, response to first treatment, inherited cause excluded
+- *AI today:* Early research
+- *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2019 guidelines for immune thrombocytopenia](https://doi.org/10.1182/bloodadvances.2019000966) (2019)
+- <sub>`hemato-130`, reviewed by an AI specialist</sub>
+
+**🔺 Treat immune thrombocytopenia now in pregnancy, or wait until near delivery?**
+
+- *When:* Choose treatment
+- *Options:* observe with regular counts / steroids / immune globulin / steroids plus immune globulin near delivery
+- *It depends on:* platelet count and trend, bleeding, weeks of pregnancy, planned epidural or cesarean, blood pressure and liver tests, earlier affected baby
+- *AI today:* Early research
+- *Guidance to check:* ACOG: thrombocytopenia in pregnancy
+- <sub>`hemato-131`, reviewed by an AI specialist</sub>
+
+**🔺 Treat or watch an adult with newly found immune thrombocytopenia and little or no bleeding?**
+
+- *When:* Choose treatment
+- *Options:* observe with repeat counts / short steroid course as an outpatient / admit and treat
+- *It depends on:* platelet count and trend, bleeding, age over 60, anticoagulant or antiplatelet use, fall risk, access to urgent care
+- *AI today:* Early research
+- *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2019 guidelines for immune thrombocytopenia](https://doi.org/10.1182/bloodadvances.2019000966) (2019)
+- <sub>`hemato-132`, reviewed by an AI specialist</sub>
+
+**🔺 What next when thrombopoietic drugs and rituximab have both failed?**
+
+- *When:* Choose treatment
+- *Options:* switch thrombopoietic drug / rilzabrutinib or fostamatinib / mycophenolate / splenectomy
+- *It depends on:* bleeding, time since diagnosis, liver and infection risk, high blood pressure, fitness for surgery, certainty of diagnosis
+- *AI today:* Early research
+- *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and…](https://doi.org/10.1182/bloodadvances.2026021269) (2026)
+- <sub>`hemato-133`, reviewed by an AI specialist</sub>
 
 **🔺 Which second-line treatment when platelets fall as steroids are tapered?**
 
 - *When:* Choose treatment
-- *Options:* thrombopoietin receptor agonist / rituximab / fostamatinib or rilzabrutinib / splenectomy
-- *It depends on:* disease duration, clot risk, infection risk, pregnancy plans, fitness for surgery, preference for tablets
+- *Options:* thrombopoietic drug / rituximab / rilzabrutinib, fostamatinib or mycophenolate / splenectomy after the first year
+- *It depends on:* time since diagnosis, clot risk, infection and hepatitis B status, pregnancy plans, fitness for surgery, preference for tablets
 - *AI today:* Early research
 - *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and…](https://doi.org/10.1182/bloodadvances.2026021269) (2026)
 - <sub>`hemato-019`, reviewed by an AI specialist</sub>
-
-**🟡 Add rituximab or a thrombopoietic drug to steroids as first treatment for adult immune thrombocytopenia?**
-
-- *When:* Choose treatment
-- *Options:* steroids alone / steroids plus thrombopoietic drug / steroids plus rituximab / observe
-- *It depends on:* platelet count, bleeding, clot risk, infection and vaccine status, pregnancy plans, diabetes or other steroid risk
-- *AI today:* Early research
-- *Guidance to check:* ASH: immune thrombocytopenia guideline
-- <sub>`hemato-056`, draft</sub>
 
 **🔺 Is the platelet count safe for an epidural in late pregnancy?**
 
@@ -294,20 +969,32 @@
 - *It depends on:* platelet count and trend, bleeding history, cause of low platelets, preeclampsia, anticoagulant use
 - *AI today:* Early research
 - *Guidance to check:* ACOG: thrombocytopenia in pregnancy; Society for Obstetric Anesthesia and Perinatology: neuraxial procedures with thrombocytopenia
+- *Documents:* [The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on…](https://doi.org/10.1213/ane.0000000000005355) (2021)
 - <sub>`hemato-020`, reviewed by an AI specialist</sub>
+
+**🟡 Taper or stop a thrombopoietic drug after months of stable platelets?**
+
+- *When:* Monitor
+- *Options:* continue same dose / taper slowly with weekly counts / switch drug
+- *It depends on:* platelet count and stability, time on drug, other treatment, clot risk, bleeding when doses missed, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ASH: immune thrombocytopenia guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and…](https://doi.org/10.1182/bloodadvances.2026021269) (2026)
+- <sub>`hemato-134`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Iron deficiency anemia</b> (2)</summary>
+<summary><b>Iron deficiency anemia</b> (4)</summary>
 
 **🟡 Is a normal ferritin hiding iron deficiency in a patient with chronic inflammation or kidney disease?**
 
 - *When:* Diagnose
 - *Options:* treat as iron deficiency / treat the inflammation and recheck / add soluble transferrin receptor or reticulocyte hemoglobin
-- *It depends on:* ferritin, transferrin saturation, C-reactive protein, eGFR, red cell size, heart failure
+- *It depends on:* ferritin, fasting transferrin saturation, C-reactive protein, eGFR, red cell size, heart failure
 - *AI today:* Early research
-- *Guidance to check:* AGA: gastrointestinal evaluation of iron deficiency anemia
+- *Guidance to check:* ASH: iron deficiency diagnosis guideline; AGA: gastrointestinal evaluation of iron deficiency anemia
+- *Documents:* [American Society of Hematology 2026 guidelines for diagnosis of iron deficiency](https://doi.org/10.1182/bloodadvances.2025015950) (2026)
 - <sub>`hemato-021`, reviewed by an AI specialist</sub>
 
 **🟡 Switch from oral to intravenous iron?**
@@ -317,12 +1004,111 @@
 - *It depends on:* response to oral iron, side effects, ongoing blood loss, trimester, bowel disease or bariatric surgery, time to surgery
 - *AI today:* Early research
 - *Guidance to check:* AGA: management of iron deficiency anemia; ACOG: anemia in pregnancy
+- *Documents:* [AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review](https://doi.org/10.1016/j.cgh.2024.03.046) (2024); [Management of iron deficiency in children, adults, and pregnant individuals: evidence-based…](https://doi.org/10.1016/s2352-3026%2825%2900038-9) (2025)
 - <sub>`hemato-022`, reviewed by an AI specialist</sub>
+
+**🟡 Which intravenous iron product for this patient?**
+
+- *When:* Choose treatment
+- *Options:* ferric derisomaltose or low-molecular-weight iron dextran / ferric carboxymaltose with phosphate checks / ferumoxytol / iron sucrose over several visits
+- *It depends on:* low phosphate or bone disease risk, need for repeat courses, number of visits possible, past iron reaction, MRI planned soon, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AGA: management of iron deficiency anemia; FDA: ferric carboxymaltose label
+- *Documents:* [AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review](https://doi.org/10.1016/j.cgh.2024.03.046) (2024); [Expert consensus guidelines: Intravenous iron uses, formulations, administration, and…](https://doi.org/10.1002/ajh.27220) (2024); [Intravenous iron administration and management of adverse events: a systematic review and…](https://doi.org/10.1016/j.bja.2026.04.073) (2026)
+- <sub>`hemato-135`, reviewed by an AI specialist</sub>
+
+**🔺 Restart the iron infusion after flushing or chest tightness, or stop for good?**
+
+- *When:* Monitor
+- *Options:* pause, watch and restart slowly / stop and give epinephrine for anaphylaxis / stop today and plan another product
+- *It depends on:* blood pressure, wheeze or swelling, oxygen level, how fast symptoms settle, past drug allergy, product and infusion rate
+- *AI today:* Early research
+- *Guidance to check:* AGA: management of iron deficiency anemia
+- *Documents:* [AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review](https://doi.org/10.1016/j.cgh.2024.03.046) (2024); [Expert consensus guidelines: Intravenous iron uses, formulations, administration, and…](https://doi.org/10.1002/ajh.27220) (2024); [Intravenous iron administration and management of adverse events: a systematic review and…](https://doi.org/10.1016/j.bja.2026.04.073) (2026)
+- <sub>`hemato-136`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Lymphoma</b> (4)</summary>
+<summary><b>Less common lymphomas</b> (5)</summary>
+
+**🔺 Start treatment tonight for suspected Burkitt lymphoma before staging is finished?**
+
+- *When:* Triage
+- *Options:* tumor lysis prevention and low-dose lead-in treatment now / same-day transfer with tumor lysis prevention started / biopsy tonight, then treat
+- *It depends on:* lactate dehydrogenase, uric acid, potassium and creatinine, airway or bowel blockage, biopsy result so far, HIV status, nerve symptoms
+- *AI today:* Early research
+- *Guidance to check:* NCCN: B-cell lymphomas
+- <sub>`hemato-137`, reviewed by an AI specialist</sub>
+
+**🔺 Cut immunosuppression alone first, or add rituximab at once, for lymphoma after organ transplant?**
+
+- *When:* Choose treatment
+- *Options:* reduce immunosuppression and recheck in weeks / reduce and add rituximab / reduce and add rituximab plus chemotherapy / surgery or radiation for one site
+- *It depends on:* biopsy type and CD20, organ transplanted and rejection risk, symptoms and bulk, Epstein-Barr virus status, organ function, age
+- *AI today:* Early research
+- *Guidance to check:* NCCN: B-cell lymphomas; AST: post-transplant lymphoproliferative disorders
+- *Documents:* [The IPTA Nashville consensus conference on post-transplant lymphoproliferative disorders after…](https://doi.org/10.1111/petr.14781) (2024)
+- <sub>`hemato-138`, reviewed by an AI specialist</sub>
+
+**🔺 Include own-cell transplant in the first treatment of a fit adult with mantle cell lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* BTK inhibitor plus chemoimmunotherapy without transplant / same plus transplant / BTK inhibitor and antibody without chemotherapy / watch slow disease
+- *It depends on:* TP53 status, growth rate and cell type, age and fitness, residual disease after induction, heart rhythm problem, symptoms
+- *AI today:* Early research
+- *Guidance to check:* NCCN: B-cell lymphomas
+- *Documents:* [B-Cell Lymphomas, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0042) (2026)
+- <sub>`hemato-139`, reviewed by an AI specialist</sub>
+
+**🔺 Which first treatment for peripheral T-cell lymphoma, and transplant in first remission?**
+
+- *When:* Choose treatment
+- *Options:* brentuximab-based chemotherapy / standard chemotherapy with or without etoposide / either, then own-cell transplant in first remission / trial
+- *It depends on:* lymphoma subtype, CD30 on the cells, ALK status, age and fitness, stage and risk score, nerve damage
+- *AI today:* Early research
+- *Guidance to check:* NCCN: T-cell lymphomas
+- <sub>`hemato-140`, reviewed by an AI specialist</sub>
+
+**🔺 Which follow-on treatment after primary brain lymphoma responds to methotrexate?**
+
+- *When:* Choose treatment
+- *Options:* thiotepa-based own-cell transplant / chemotherapy without transplant / reduced-dose whole-brain radiation / tablet maintenance or observation
+- *It depends on:* response on MRI, age and daily function, memory and thinking, kidney and heart function, spinal fluid or eye disease, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ASTCT: transplantation and cell therapy in large B-cell lymphoma; NCCN: central nervous system cancers
+- *Documents:* [ASTCT Clinical Practice Recommendations for Transplantation and Cellular Therapies in Diffuse…](https://doi.org/10.1016/j.jtct.2023.06.012) (2023)
+- <sub>`hemato-141`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Light chain amyloidosis</b> (2)</summary>
+
+**🟡 Sample belly fat and marrow first, or go straight to a heart or kidney biopsy?**
+
+- *When:* Choose tests
+- *Options:* fat plus marrow sampling, organ biopsy if negative / heart or kidney biopsy first / test stored tissue from an earlier biopsy
+- *It depends on:* free light chain ratio and immunofixation, heart markers and echocardiogram, urine protein, bleeding risk, family history of amyloidosis, typing available
+- *AI today:* Early research
+- *Guidance to check:* ASH: diagnosis of light chain amyloidosis guideline
+- *Documents:* [American Society of Hematology 2026 guidelines on diagnosis of light chain amyloidosis](https://doi.org/10.1182/bloodadvances.2025017073) (2026)
+- <sub>`hemato-142`, reviewed by an AI specialist</sub>
+
+**🔺 Give the full four-drug regimen or a gentler start when the heart is badly affected?**
+
+- *When:* Dose and deliver
+- *Options:* full daratumumab-based four-drug regimen / same drugs at lower or stepwise doses / daratumumab alone first / comfort-focused care
+- *It depends on:* heart stage by troponin and natriuretic peptide, blood pressure, ejection fraction, nerve damage, clone genetics, fitness for transplant
+- *AI today:* Validated tools
+- *Guidance to check:* FDA: daratumumab and hyaluronidase label; NCCN: systemic light chain amyloidosis
+- *Documents:* [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-143`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Lymphoma</b> (13)</summary>
 
 **🟡 Is a needle biopsy enough for a suspicious lymph node, or remove the whole node?**
 
@@ -334,6 +1120,65 @@
 - *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
 - <sub>`hemato-023`, reviewed by an AI specialist</sub>
 
+**🔺 Choose a polatuzumab-based regimen, standard or more intensive chemotherapy for new large B-cell lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* polatuzumab-based regimen / standard rituximab-based chemotherapy / infusional intensified regimen / fewer cycles for low-risk early disease
+- *It depends on:* prognostic index, cell of origin, stage and bulk, MYC and BCL2 rearrangement, nerve damage, heart function
+- *AI today:* Validated tools
+- *Guidance to check:* Canadian Hematology Consensus Group: first-line large B-cell lymphoma; NCCN: B-cell lymphomas
+- *Documents:* [Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of…](https://doi.org/10.3390/curroncol33110644) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-144`, reviewed by an AI specialist</sub>
+
+**🟡 Give high-dose methotrexate to prevent brain relapse in high-risk large B-cell lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* no preventive treatment / brain MRI and spinal fluid test, then decide / high-dose methotrexate after main treatment
+- *It depends on:* brain relapse risk score, testis, kidney or adrenal involvement, nerve symptoms, kidney function, age, risk of delaying main treatment
+- *AI today:* Validated tools
+- *Guidance to check:* Canadian Hematology Consensus Group: first-line large B-cell lymphoma; NCCN: B-cell lymphomas
+- *Documents:* [Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of…](https://doi.org/10.3390/curroncol33110644) (2026)
+- <sub>`hemato-145`, reviewed by an AI specialist</sub>
+
+**🔺 Go on to own-cell transplant after an immunotherapy-based response in relapsed Hodgkin lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* own-cell transplant after complete response / more salvage treatment first / continue immunotherapy without transplant / donor transplant referral
+- *It depends on:* PET response, time to relapse, earlier brentuximab or nivolumab, age and fitness, lung function, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ASTCT: transplantation in classical Hodgkin lymphoma; NCCN: Hodgkin lymphoma
+- *Documents:* [American Society of Transplantation and Cellular Therapy Clinical Practice Recommendations for…](https://doi.org/10.1016/j.jtct.2025.12.944) (2026)
+- <sub>`hemato-146`, reviewed by an AI specialist</sub>
+
+**🔺 Leave out radiation in early-stage Hodgkin lymphoma with a clear interim PET scan?**
+
+- *When:* Choose treatment
+- *Options:* chemotherapy alone / shorter chemotherapy plus radiation / more chemotherapy without radiation
+- *It depends on:* Deauville score, tumor bulk, number of sites, age and sex, closeness to breast, heart or lung, smoking
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: Hodgkin lymphoma
+- *Documents:* [Hodgkin Lymphoma, Version 1.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0006) (2026)
+- <sub>`hemato-147`, reviewed by an AI specialist</sub>
+
+**🔺 Start treatment or observe a patient with symptom-free advanced follicular lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* observe / rituximab alone / chemoimmunotherapy
+- *It depends on:* tumor bulk, symptoms, blood counts, organ compression, rate of growth, patient preference
+- *AI today:* Early research
+- *Guidance to check:* NCCN: B-cell lymphomas
+- <sub>`hemato-058`, reviewed by an AI specialist</sub>
+
+**🔺 Which first regimen for advanced Hodgkin lymphoma?**
+
+- *When:* Choose treatment
+- *Options:* nivolumab-based chemotherapy / brentuximab-based chemotherapy / escalated regimen guided by PET / bleomycin-based chemotherapy, reduced by PET
+- *It depends on:* age, lung function, nerve damage, autoimmune disease, risk score, fertility wishes
+- *AI today:* Early research
+- *Guidance to check:* NCCN: Hodgkin lymphoma; FDA: nivolumab label
+- *Documents:* [Hodgkin Lymphoma, Version 1.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0006) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-148`, reviewed by an AI specialist</sub>
+
 **🔺 Which treatment at first relapse of large B-cell lymphoma?**
 
 - *When:* Choose treatment
@@ -341,30 +1186,63 @@
 - *It depends on:* time from first treatment to relapse, fitness, prior response, heart and kidney function, access to a cell therapy center
 - *AI today:* Early research
 - *Guidance to check:* NCCN: B-cell lymphomas
-- <sub>`hemato-057`, draft</sub>
+- *Documents:* [ASTCT Clinical Practice Recommendations for Transplantation and Cellular Therapies in Diffuse…](https://doi.org/10.1016/j.jtct.2023.06.012) (2023)
+- <sub>`hemato-057`, reviewed by an AI specialist</sub>
 
-**🟡 Start treatment or observe a patient with symptom-free advanced follicular lymphoma?**
+**🟡 Which treatment for follicular lymphoma at first relapse?**
 
 - *When:* Choose treatment
-- *Options:* observe / rituximab alone / chemoimmunotherapy
-- *It depends on:* tumor bulk, symptoms, blood counts, organ compression, rate of growth, patient preference
+- *Options:* watch if no symptoms / lenalidomide-rituximab plus epcoritamab or tafasitamab / different chemoimmunotherapy / own-cell transplant if early relapse
+- *It depends on:* repeat biopsy for transformation, symptoms and bulk, relapse within two years, earlier drugs, infection risk, travel for injections
 - *AI today:* Early research
-- *Guidance to check:* NCCN: B-cell lymphomas
-- <sub>`hemato-058`, draft</sub>
+- *Guidance to check:* Canadian Hematology Consensus Group: relapsed follicular lymphoma; NCCN: B-cell lymphomas
+- *Documents:* [Canadian Hematology Consensus Group Recommendations for the Management of Relapsed and/or…](https://doi.org/10.3390/curroncol33080451) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-149`, reviewed by an AI specialist</sub>
 
-**🔺 Cut back or step up Hodgkin lymphoma treatment after the interim PET scan?**
+**🔺 Which treatment when large B-cell lymphoma returns after CAR-T cell therapy?**
+
+- *When:* Choose treatment
+- *Options:* bispecific antibody / antibody-drug combination / radiation to limited disease, with or without drugs / comfort-focused care or trial
+- *It depends on:* time since cell therapy, CD19 and CD20 on new biopsy, blood counts and infections, number of sites, earlier drugs, patient goals
+- *AI today:* Early research
+- *Guidance to check:* NCCN: B-cell lymphomas; FDA: epcoritamab label
+- *Documents:* [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-150`, reviewed by an AI specialist</sub>
+
+**🔺 Reduce the dose or leave out doxorubicin for a frail or over-80 patient with large B-cell lymphoma?**
+
+- *When:* Dose and deliver
+- *Options:* reduced-dose regimen after steroid lead-in / regimen without doxorubicin / full dose with support / comfort-focused care
+- *It depends on:* geriatric assessment, ejection fraction, daily function before illness, albumin, response to steroid lead-in, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* Canadian Hematology Consensus Group: first-line large B-cell lymphoma; NCCN: B-cell lymphomas
+- *Documents:* [Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of…](https://doi.org/10.3390/curroncol33110644) (2026)
+- <sub>`hemato-151`, reviewed by an AI specialist</sub>
+
+**🟡 Biopsy, rescan or radiate a spot still active on PET at the end of large B-cell lymphoma treatment?**
+
+- *When:* Monitor
+- *Options:* biopsy the spot / repeat scan in weeks / radiate a single remaining spot / start second-line treatment if biopsy is positive
+- *It depends on:* Deauville score, change from earlier scan, single or many spots, biopsy safety, infection or healing, time since last cycle
+- *AI today:* Early research
+- *Guidance to check:* Canadian Hematology Consensus Group: first-line large B-cell lymphoma; NCCN: B-cell lymphomas
+- *Documents:* [Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of…](https://doi.org/10.3390/curroncol33110644) (2026)
+- <sub>`hemato-152`, reviewed by an AI specialist</sub>
+
+**🔺 Cut back or step up advanced Hodgkin lymphoma treatment after the interim PET scan?**
 
 - *When:* Monitor
 - *Options:* reduce treatment / continue unchanged / escalate / biopsy residual uptake
 - *It depends on:* Deauville score, stage, regimen, age, lung function, infection or inflammation
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: Hodgkin lymphoma
+- *Documents:* [Hodgkin Lymphoma, Version 1.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0006) (2026)
 - <sub>`hemato-024`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Massive bleeding</b> (1)</summary>
+<summary><b>Massive bleeding</b> (3)</summary>
 
 **🔺 Give RhD-positive red cells to a bleeding woman of childbearing age whose blood type is unknown?**
 
@@ -373,31 +1251,141 @@
 - *It depends on:* age and sex, RhD-negative stock, bleeding rate, time to blood type result, known antibodies
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`hemato-059`, draft</sub>
+- <sub>`hemato-059`, reviewed by an AI specialist</sub>
 
-</details>
-
-<details>
-<summary><b>Myelodysplastic syndromes</b> (1)</summary>
-
-**🔺 Which first treatment for myelodysplastic syndrome with anemia?**
+**🔺 Give tranexamic acid for major bleeding that is not from injury or childbirth?**
 
 - *When:* Choose treatment
-- *Options:* erythropoietin-type drug or luspatercept / hypomethylating drug / donor transplant / transfusion support only
-- *It depends on:* risk score, blast percentage, erythropoietin level, gene and chromosome findings, transfusion need, fitness for transplant
-- *AI today:* Validated tools
-- *Guidance to check:* NCCN: myelodysplastic syndromes
-- <sub>`hemato-060`, draft</sub>
+- *Options:* give tranexamic acid / hold it and control the source / use local or topical tranexamic acid
+- *It depends on:* bleeding site, hours since onset, past clot or stent, seizures, kidney function, blood in the urinary tract
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-153`, reviewed by an AI specialist</sub>
+
+**🔺 Replace fibrinogen in major bleeding, and with cryoprecipitate or concentrate?**
+
+- *When:* Choose treatment
+- *Options:* cryoprecipitate / fibrinogen concentrate / continue plasma-based transfusion and recheck
+- *It depends on:* fibrinogen level or clot-strength test, bleeding rate, cause such as childbirth or heart surgery, products already given, thaw time and stock, clot risk
+- *AI today:* Early research
+- *Guidance to check:* ISTH: factor concentrates for perioperative bleeding
+- *Documents:* [Use of factor concentrates for the management of perioperative bleeding: guidance from the…](https://doi.org/10.1016/j.jtha.2026.07.030) (2026); [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5)
+- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
+- <sub>`hemato-154`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Myeloma</b> (4)</summary>
+<summary><b>Mastocytosis and histiocytic disease</b> (2)</summary>
+
+**🔺 Treat the mast cells or the linked blood cancer first in advanced systemic mastocytosis?**
+
+- *When:* Choose treatment
+- *Options:* avapritinib / midostaurin / treat the linked blood cancer first / donor transplant after response
+- *It depends on:* KIT D816V result, platelet count, organ damage, linked blood cancer type and risk, past brain bleed, fitness for transplant
+- *AI today:* Early research
+- *Guidance to check:* NCCN: systemic mastocytosis; FDA: avapritinib label
+- *Documents:* [NCCN Guidelines® Insights: Systemic Mastocytosis, Version 3.2024](https://doi.org/10.6004/jnccn.2024.0030) (2024)
+- <sub>`hemato-155`, reviewed by an AI specialist</sub>
+
+**🔺 Use a BRAF or MEK blocker for Erdheim-Chester or adult Langerhans cell disease?**
+
+- *When:* Choose treatment
+- *Options:* BRAF blocker / MEK blocker / cladribine or cytarabine / local treatment, stopping smoking or watching limited disease
+- *It depends on:* BRAF V600E and related mutations, organs involved, brain or heart disease, symptoms, ejection fraction, smoking with lung disease
+- *AI today:* Early research
+- *Guidance to check:* NCCN: histiocytic neoplasms; Histiocyte Society: Langerhans cell histiocytosis in adults
+- *Documents:* [Erdheim-Chester disease: consensus recommendations for evaluation, diagnosis, and treatment in…](https://doi.org/10.1182/blood.2019003507) (2020); [International expert consensus recommendations for the diagnosis and treatment of Langerhans…](https://doi.org/10.1182/blood.2021014343) (2022)
+- <sub>`hemato-156`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Megaloblastic anemia</b> (1)</summary>
+
+**🟡 Treat a borderline vitamin B12 level, or test methylmalonic acid first?**
+
+- *When:* Diagnose
+- *Options:* treat now / add methylmalonic acid then decide / test and treat the same day / repeat level later
+- *It depends on:* numbness or memory change, blood count and red cell size, kidney function, metformin or acid blocker use, nitrous oxide use, folate level
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-157`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Myelodysplastic syndromes</b> (5)</summary>
+
+**🔺 Go to donor transplant now or wait in myelodysplastic syndrome?**
+
+- *When:* Choose treatment
+- *Options:* transplant now / hypomethylating drug first then transplant / delay until progression / no transplant
+- *It depends on:* risk score with gene results, TP53 status, blast percentage, age and other illnesses, donor availability, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* ASTCT: transplant for myelodysplastic syndrome; NCCN: myelodysplastic syndromes
+- *Documents:* [Hematopoietic Cell Transplantation in the Management of Myelodysplastic Syndrome: An…](https://doi.org/10.1016/j.jtct.2022.11.014) (2023); [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026)
+- <sub>`hemato-158`, reviewed by an AI specialist</sub>
+
+**🟡 Start lenalidomide for transfusion-dependent anemia with chromosome 5q loss?**
+
+- *When:* Choose treatment
+- *Options:* lenalidomide / erythropoietin-type drug or luspatercept / refer for transplant
+- *It depends on:* other chromosome changes, TP53 mutation, neutrophil and platelet counts, kidney function, clot history, pregnancy potential
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myelodysplastic syndromes; FDA: lenalidomide label
+- *Documents:* [NCCN Guidelines® Insights: Myelodysplastic Syndromes, Version 2.2025](https://doi.org/10.6004/jnccn.2025.0013) (2025); [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026)
+- <sub>`hemato-159`, reviewed by an AI specialist</sub>
+
+**🟡 Start luspatercept or an erythropoietin-type drug for anemia in lower-risk myelodysplastic syndrome?**
+
+- *When:* Choose treatment
+- *Options:* erythropoietin-type drug / luspatercept / watch until symptoms
+- *It depends on:* erythropoietin level, ring sideroblasts or SF3B1 mutation, transfusion burden, blood pressure and clot history, visits, symptoms
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myelodysplastic syndromes; FDA: luspatercept label
+- *Documents:* [FDA Approves Luspatercept-aamt as First-Line Treatment for Adult Patients With Lower-Risk MDS…](https://ascopost.com/news/august-2023/fda-approves-luspatercept-aamt-as-first-line-treatment-for-adult-patients-with-lower-risk-mds-and-anemia-who-may-require-transfusions) (2023); [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026); [NCCN Guidelines® Insights: Myelodysplastic Syndromes, Version 2.2025](https://doi.org/10.6004/jnccn.2025.0013) (2025)
+- <sub>`hemato-160`, reviewed by an AI specialist</sub>
+
+**🔺 Change to another treatment, transplant or comfort care when a hypomethylating drug stops working?**
+
+- *When:* Monitor
+- *Options:* trial / venetoclax or mutation-targeted drug / transplant / stop and give supportive care
+- *It depends on:* months on drug, blast percentage, new treatable mutation, fitness and frailty, infections, patient goals
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myelodysplastic syndromes
+- *Documents:* [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026)
+- <sub>`hemato-161`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug next when lower-risk myelodysplastic syndrome still needs transfusions after first treatment?**
+
+- *When:* Monitor
+- *Options:* imetelstat / luspatercept / hypomethylating drug / repeat marrow and refer for transplant
+- *It depends on:* earlier drugs, ring sideroblasts, neutrophil and platelet counts, new mutations or blasts, chromosome 5q loss, transplant fitness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myelodysplastic syndromes; FDA: imetelstat label
+- *Documents:* [FDA approves imetelstat for low- to intermediate-1 risk myelodysplastic syndromes with…](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent) (2024); [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026)
+- <sub>`hemato-162`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Myeloma</b> (11)</summary>
+
+**🔺 Start myeloma treatment today for kidney failure from light chains before the marrow result is back?**
+
+- *When:* Triage
+- *Options:* dexamethasone plus bortezomib-based treatment now / fluids and steroids now, rest after marrow / urgent kidney biopsy first / add light chain removal
+- *It depends on:* free light chain level, creatinine and urine output, calcium, urine protein type, anti-inflammatory or contrast exposure, infection
+- *AI today:* Early research
+- *Guidance to check:* IMWG: myeloma kidney impairment; NCCN: multiple myeloma
+- *Documents:* [Management of multiple myeloma-related renal impairment: recommendations from the…](https://doi.org/10.1016/s1470-2045%2823%2900223-1) (2023)
+- <sub>`hemato-163`, reviewed by an AI specialist</sub>
 
 **🔺 Start steroids and urgent radiotherapy for back pain with possible spinal cord compression?**
 
 - *When:* Triage
-- *Options:* steroids and radiotherapy / surgical decompression / systemic therapy first / MRI before treating
+- *Options:* steroids now and MRI within hours / steroids plus radiotherapy / steroids plus surgical decompression / steroids plus urgent systemic therapy
 - *It depends on:* leg weakness, bladder or bowel change, whole-spine MRI, spinal stability, known myeloma
 - *AI today:* Early research
 - *Guidance to check:* NCCN: multiple myeloma
@@ -412,14 +1400,15 @@
 - *Guidance to check:* NCCN: multiple myeloma
 - <sub>`hemato-026`, reviewed by an AI specialist</sub>
 
-**🟡 Treat high-risk smoldering myeloma or keep monitoring?**
+**🔺 Add drug treatment to radiation for a single plasma cell tumor?**
 
-- *When:* Judge risk and stage
-- *Options:* active monitoring / daratumumab / trial
-- *It depends on:* marrow plasma cell percentage, blood protein level, free light chain ratio, genetic risk, imaging, patient preference
-- *AI today:* Validated tools
-- *Guidance to check:* NCCN: multiple myeloma; FDA: daratumumab and hyaluronidase label
-- <sub>`hemato-061`, draft</sub>
+- *When:* Choose treatment
+- *Options:* Radiation alone, then monitoring / Radiation plus drug treatment or a trial for high-risk features / Surgery for instability or soft tissue tumor plus radiation / Treat as myeloma if more disease is found
+- *It depends on:* bone or soft tissue site, clonal cells in marrow, whole-body PET or MRI, tumor size, light chain ratio, spine or fracture risk
+- *AI today:* Early research
+- *Guidance to check:* European expert panel: solitary plasmacytoma; NCCN: multiple myeloma
+- *Documents:* [International Myeloma Working Group Recommendations for the Diagnosis and Management of…](https://doi.org/10.1200/jco-26-00410) (2026)
+- <sub>`hemato-164`, reviewed by an AI specialist</sub>
 
 **🔺 Do an early stem cell transplant or defer it to first relapse?**
 
@@ -428,30 +1417,261 @@
 - *It depends on:* age and fitness, genetic risk, residual disease, kidney function, response to first treatment, patient preference
 - *AI today:* Early research
 - *Guidance to check:* NCCN: multiple myeloma; ASTCT: transplantation and cellular therapy in multiple myeloma
+- *Documents:* [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026); [First Line Treatment of Newly Diagnosed Transplant Eligible Multiple Myeloma Recommendations…](https://doi.org/10.1016/j.clml.2024.10.012) (2025)
 - <sub>`hemato-027`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a small plasma cell or B-cell clone thought to be damaging the kidneys, nerves or skin?**
+
+- *When:* Choose treatment
+- *Options:* treat the clone / biopsy the affected organ first / treat other causes and watch
+- *It depends on:* biopsy proof of the link, organ function trend, antibody type, clone cell type, other causes, frailty
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-165`, reviewed by an AI specialist</sub>
+
+**🔺 Treat high-risk smoldering myeloma or keep monitoring?**
+
+- *When:* Choose treatment
+- *Options:* active monitoring / daratumumab / trial
+- *It depends on:* marrow plasma cell percentage, blood protein level, free light chain ratio, genetic risk, imaging, patient preference
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: multiple myeloma; FDA: daratumumab and hyaluronidase label
+- *Documents:* [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-061`, reviewed by an AI specialist</sub>
+
+**🟡 Use four, three or two drugs for new myeloma in an older adult not having transplant?**
+
+- *When:* Choose treatment
+- *Options:* four-drug treatment with anti-CD38 antibody / daratumumab, lenalidomide and dexamethasone / two drugs or reduced doses
+- *It depends on:* frailty score, daily function, infections and falls, nerve damage, kidney function, travel and support
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO: multiple myeloma treatment; FDA: daratumumab and hyaluronidase label
+- *Documents:* [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-166`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment at first relapse of myeloma?**
+
+- *When:* Choose treatment
+- *Options:* ciltacabtagene cell therapy / teclistamab plus daratumumab / three-drug pomalidomide- or carfilzomib-based treatment / talquetamab plus daratumumab
+- *It depends on:* lenalidomide resistance, anti-CD38 antibody resistance, speed of relapse, frailty and infections, earlier BCMA treatment, distance to center
+- *AI today:* Early research
+- *Guidance to check:* ASCO: multiple myeloma treatment; FDA: teclistamab label
+- *Documents:* [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026); [Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3](https://doi.org/10.1200/jco-26-02399) (2027); [Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.1](https://doi.org/10.1200/jco-26-01139) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-167`, reviewed by an AI specialist</sub>
+
+**🔺 Space out or pause a bispecific antibody after repeated infections in myeloma?**
+
+- *When:* Monitor
+- *Options:* pause until recovered, then longer interval / continue and add immunoglobulin / stop and watch in deep remission
+- *It depends on:* infection type and severity, depth of response, IgG level, neutrophil count, months on treatment, vaccines and preventive drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: teclistamab label; NCCN: multiple myeloma
+- <sub>`hemato-168`, reviewed by an AI specialist</sub>
+
+**🔺 Stop maintenance treatment after years of deep myeloma remission?**
+
+- *When:* Monitor
+- *Options:* continue lenalidomide / lower the dose / stop and monitor closely
+- *It depends on:* residual disease on repeat tests, genetic risk, years on treatment, infections or low counts, second cancer, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ASCO: multiple myeloma treatment
+- *Documents:* [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026)
+- <sub>`hemato-169`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Myeloproliferative neoplasms</b> (2)</summary>
+<summary><b>Myeloproliferative neoplasms</b> (10)</summary>
 
-**🔺 Refer a patient with myelofibrosis for donor transplant now, or start a kinase inhibitor for symptoms?**
+**🟡 Test for a JAK2 mutation or look for another cause of a high hematocrit first?**
+
+- *When:* Choose tests
+- *Options:* JAK2 test and erythropoietin level together / stop or treat the cause and recheck / urgent phlebotomy while testing
+- *It depends on:* erythropoietin level, oxygen level and sleep apnea, smoking, testosterone or gliflozin use, platelet and white cell count, spleen size or clot
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloproliferative neoplasms
+- <sub>`hemato-170`, reviewed by an AI specialist</sub>
+
+**🔺 Refer a patient with myelofibrosis for transplant advice now, or only if a kinase inhibitor fails?**
 
 - *When:* Judge risk and stage
-- *Options:* refer for transplant / kinase inhibitor / observe / trial
-- *It depends on:* risk score, age and fitness, blast percentage, gene mutations, transfusion need, donor availability
+- *Options:* refer now and start a kinase inhibitor for symptoms / refer now without a kinase inhibitor / kinase inhibitor and refer later / observe
+- *It depends on:* risk score, high-risk gene or chromosome changes, age and fitness, blast percentage, transfusion need, spleen size and symptoms
 - *AI today:* Validated tools
-- *Guidance to check:* NCCN: myeloproliferative neoplasms
-- <sub>`hemato-062`, draft</sub>
+- *Guidance to check:* ASH: myelofibrosis guideline; NCCN: myeloproliferative neoplasms
+- *Documents:* [American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults](https://doi.org/10.1182/bloodadvances.2026021650) (2026)
+- <sub>`hemato-062`, reviewed by an AI specialist</sub>
 
 **🟡 Add a cell-lowering drug to phlebotomy and aspirin in polycythemia vera?**
 
 - *When:* Choose treatment
-- *Options:* phlebotomy and aspirin only / hydroxyurea / interferon / ruxolitinib
+- *Options:* phlebotomy and aspirin only / add hydroxyurea / add interferon
 - *It depends on:* age, prior clot, hematocrit control, platelet and white cell counts, spleen symptoms, pregnancy plans
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: myeloproliferative neoplasms
-- <sub>`hemato-063`, draft</sub>
+- <sub>`hemato-063`, reviewed by an AI specialist</sub>
+
+**🟡 Start a platelet-lowering drug in essential thrombocythemia, and which one?**
+
+- *When:* Choose treatment
+- *Options:* aspirin or watch only / hydroxyurea / interferon / anagrelide
+- *It depends on:* age over 60, past clot, JAK2 or other driver mutation, platelet count, heart disease risks, pregnancy plans
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: myeloproliferative neoplasms; FDA: ropeginterferon label
+- *Documents:* [FDA Approves New Treatment for Essential Thrombocythemia](https://www.aabb.org/news-resources/news/article/2026/09/02/fda-approves-new-treatment-for-essential-thrombocythemia) (2026)
+- <sub>`hemato-171`, reviewed by an AI specialist</sub>
+
+**🔺 Stop aspirin when a very high platelet count comes with bleeding?**
+
+- *When:* Choose treatment
+- *Options:* stop aspirin and lower platelets by drug / stop aspirin and add platelet removal by apheresis / keep aspirin and watch
+- *It depends on:* bleeding site, platelet count, von Willebrand factor activity, past clot, urgent surgery, other blood thinners
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloproliferative neoplasms
+- <sub>`hemato-172`, reviewed by an AI specialist</sub>
+
+**🔺 Treat for transplant or for comfort when a myeloproliferative disease turns into leukemia?**
+
+- *When:* Choose treatment
+- *Options:* intensive chemotherapy then transplant / hypomethylating drug plus venetoclax or targeted drug / trial / supportive care
+- *It depends on:* age and fitness, donor, TP53 and targetable mutations, spleen size, earlier drugs, patient goals
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloproliferative neoplasms
+- <sub>`hemato-173`, reviewed by an AI specialist</sub>
+
+**🟡 Which kinase inhibitor to start in symptomatic myelofibrosis?**
+
+- *When:* Choose treatment
+- *Options:* ruxolitinib / fedratinib / momelotinib / pacritinib
+- *It depends on:* platelet count, hemoglobin and transfusions, spleen size, symptom score, kidney function, nerve disease or thiamine level
+- *AI today:* Early research
+- *Guidance to check:* ASH: myelofibrosis guideline; NCCN: myeloproliferative neoplasms
+- *Documents:* [American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults](https://doi.org/10.1182/bloodadvances.2026021650) (2026)
+- <sub>`hemato-174`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment through pregnancy with thrombocythemia or polycythemia?**
+
+- *When:* Choose treatment
+- *Options:* low-dose aspirin only / aspirin plus heparin / add interferon / stop hydroxyurea and switch to interferon
+- *It depends on:* past clot, past pregnancy loss or preeclampsia, platelet count, hematocrit, bleeding, drug taken at conception
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloproliferative neoplasms
+- <sub>`hemato-175`, reviewed by an AI specialist</sub>
+
+**🟡 Switch drug or treat the anemia when hemoglobin falls on ruxolitinib for myelofibrosis?**
+
+- *When:* Monitor
+- *Options:* keep the drug and treat anemia / switch to momelotinib or pacritinib / lower the dose / repeat marrow for progression
+- *It depends on:* weeks since starting, spleen and symptom control, transfusion need, platelet count, erythropoietin level, new blasts or mutations
+- *AI today:* Early research
+- *Guidance to check:* ASH: myelofibrosis guideline
+- *Documents:* [American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults](https://doi.org/10.1182/bloodadvances.2026021650) (2026)
+- <sub>`hemato-176`, reviewed by an AI specialist</sub>
+
+**🟡 Which change when polycythemia vera is not controlled or hydroxyurea is not tolerated?**
+
+- *When:* Monitor
+- *Options:* ruxolitinib / ropeginterferon / add rusfertide / adjust hydroxyurea and phlebotomy
+- *It depends on:* hematocrit and phlebotomies per year, skin ulcers or low counts, itch and spleen symptoms, iron deficiency symptoms, clot, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloproliferative neoplasms; FDA: rusfertide label
+- *Documents:* [FDA Approves First-of-its-Kind Drug for Polycythemia Vera](https://www.aabb.org/news-resources/news/article/2026/08/31/fda-approves-first-of-its-kind-drug-for-polycythemia-vera) (2026)
+- <sub>`hemato-177`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Neutropenia</b> (4)</summary>
+
+**🔺 Admit a well-looking infant with fever and long-standing autoimmune neutropenia?**
+
+- *When:* Triage
+- *Options:* admit for intravenous antibiotics / one antibiotic dose, observe and next-day review
+- *It depends on:* age in months, neutrophil count, appearance, source of fever, past serious infection, antibodies or marrow already confirmed
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-178`, reviewed by an AI specialist</sub>
+
+**🔺 Give growth factor when a new medicine has wiped out the neutrophils?**
+
+- *When:* Triage
+- *Options:* stop the drug and give antibiotics plus growth factor / stop the drug and watch in hospital / stop the drug and do marrow first
+- *It depends on:* neutrophil count, fever or sore throat, suspect drug and start date, age and kidney function, other cell lines, sepsis signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-179`, reviewed by an AI specialist</sub>
+
+**🟡 Accept a lifelong mildly low neutrophil count as Duffy-null, or investigate further?**
+
+- *When:* Diagnose
+- *Options:* Duffy typing and no further tests if null / repeat counts over several weeks / marrow and gene tests
+- *It depends on:* Duffy blood type, earlier counts, serious infections or mouth ulcers, other cell lines, new medicines, family history
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Establishing Absolute Neutrophil Count and White Blood Cell Count Reference Intervals for the…](https://doi.org/10.1182/bloodadvances.2026020900) (2026)
+- <sub>`hemato-180`, reviewed by an AI specialist</sub>
+
+**🔺 Refer a child with severe congenital neutropenia for transplant, or stay on growth factor?**
+
+- *When:* Choose treatment
+- *Options:* continue growth factor with yearly marrow / raise growth factor dose / refer for transplant
+- *It depends on:* growth factor dose needed, serious infections, gene involved, new chromosome or receptor mutation in marrow, donor match, organ function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-181`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Paroxysmal nocturnal hemoglobinuria</b> (5)</summary>
+
+**🔺 Take the home antibiotic supply first or come straight in for fever on a complement blocker?**
+
+- *When:* Triage
+- *Options:* take home antibiotics now and travel in / come straight in for antibiotics within the hour / call an ambulance
+- *It depends on:* temperature, headache or rash, blood pressure, vaccine dates, daily preventive antibiotic, time to hospital
+- *AI today:* Early research
+- *Guidance to check:* FDA: complement inhibitor labels
+- <sub>`hemato-182`, reviewed by an AI specialist</sub>
+
+**🟡 Send flow cytometry for paroxysmal nocturnal hemoglobinuria in this patient?**
+
+- *When:* Choose tests
+- *Options:* send flow cytometry now / complete other hemolysis tests first / do not test
+- *It depends on:* direct antiglobulin test, dark urine, clot at an unusual site, marrow failure, lactate dehydrogenase, unexplained low counts
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Expert Consensus on the Diagnosis and Monitoring of Paroxysmal Nocturnal Hemoglobinuria (PNH):…](https://doi.org/10.1111/ejh.70294) (2027); [IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of…](https://doi.org/10.1002/ajh.70561) (2026)
+- <sub>`hemato-183`, reviewed by an AI specialist</sub>
+
+**🔺 Start a complement blocker or keep watching when a hemoglobinuria clone is found?**
+
+- *When:* Choose treatment
+- *Options:* start a complement blocker / repeat tests and watch / treat the marrow failure first
+- *It depends on:* clone size, lactate dehydrogenase, clot history, transfusion need, kidney function, marrow failure
+- *AI today:* Early research
+- *Guidance to check:* FDA: complement inhibitor labels
+- *Documents:* [Expert Consensus on the Diagnosis and Monitoring of Paroxysmal Nocturnal Hemoglobinuria (PNH):…](https://doi.org/10.1111/ejh.70294) (2027); [IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of…](https://doi.org/10.1002/ajh.70561) (2026)
+- <sub>`hemato-184`, reviewed by an AI specialist</sub>
+
+**🟡 Which complement blocker, or a switch, for paroxysmal nocturnal hemoglobinuria?**
+
+- *When:* Choose treatment
+- *Options:* ravulizumab or another C5 blocker / iptacopan / pegcetacoplan / add danicopan to a C5 blocker
+- *It depends on:* hemoglobin and reticulocytes on treatment, ability to take tablets without missing doses, infusion access, past serious infection, pregnancy plans, body weight
+- *AI today:* Early research
+- *Guidance to check:* FDA: complement inhibitor labels
+- <sub>`hemato-185`, reviewed by an AI specialist</sub>
+
+**🔺 Give an extra complement blocker dose for new dark urine and falling hemoglobin on treatment?**
+
+- *When:* Monitor
+- *Options:* give an extra or early dose / treat the trigger, transfuse if needed and watch / change dose schedule or drug class
+- *It depends on:* time since last dose, missed tablets, infection or surgery trigger, lactate dehydrogenase, hemoglobin, clot symptoms
+- *AI today:* Early research
+- *Guidance to check:* FDA: complement inhibitor labels
+- *Documents:* [IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of…](https://doi.org/10.1002/ajh.70561) (2026); [Expert Consensus on the Diagnosis and Monitoring of Paroxysmal Nocturnal Hemoglobinuria (PNH):…](https://doi.org/10.1111/ejh.70294) (2027)
+- <sub>`hemato-186`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -465,12 +1685,43 @@
 - *It depends on:* INR, procedure bleeding risk, liver disease, warfarin use, platelet count and fibrinogen, fluid overload risk
 - *AI today:* Early research
 - *Guidance to check:* AABB: plasma transfusion
-- <sub>`hemato-064`, draft</sub>
+- <sub>`hemato-064`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Platelet transfusion</b> (1)</summary>
+<summary><b>Platelet transfusion</b> (4)</summary>
+
+**🟡 Is a poor platelet rise after transfusion immune, and are matched platelets needed?**
+
+- *When:* Diagnose
+- *Options:* repeat with fresh group-matched platelets and a one-hour count / order tissue-matched or crossmatched platelets / treat other causes and transfuse only for bleeding
+- *It depends on:* count one hour after transfusion, infection or large spleen, tissue-type antibody test, blood group match and age of units, past pregnancies or transfusions, bleeding
+- *AI today:* Early research
+- *Guidance to check:* AABB: platelet transfusion
+- *Documents:* [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025)
+- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
+- <sub>`hemato-187`, reviewed by an AI specialist</sub>
+
+**🔺 Give platelets for a brain bleed in a patient who takes aspirin or clopidogrel?**
+
+- *When:* Choose treatment
+- *Options:* no platelets / give platelets before urgent brain surgery / give platelets for a low count
+- *It depends on:* platelet count, planned brain surgery, bleed size and growth, which antiplatelet drug, recent stent, time since last dose
+- *AI today:* Early research
+- *Guidance to check:* AABB: platelet transfusion
+- *Documents:* [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025)
+- <sub>`hemato-188`, reviewed by an AI specialist</sub>
+
+**🟡 Give platelets to prevent bleeding at a very low count after chemotherapy or transplant?**
+
+- *When:* Choose treatment
+- *Options:* transfuse one dose now / no transfusion and watch for bleeding / transfuse at a higher threshold for added risks
+- *It depends on:* platelet count, bleeding signs, fever or infection, own-cell or donor transplant, inpatient or outpatient, planned procedures
+- *AI today:* Early research
+- *Guidance to check:* AABB: platelet transfusion
+- *Documents:* [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025)
+- <sub>`hemato-189`, reviewed by an AI specialist</sub>
 
 **🟡 Give platelets before a central line or lumbar puncture when the count is low?**
 
@@ -479,12 +1730,47 @@
 - *It depends on:* platelet count, procedure type, cause of low count, anticoagulant or antiplatelet use, active bleeding
 - *AI today:* Early research
 - *Guidance to check:* AABB: platelet transfusion
+- *Documents:* [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025)
+- *Also faced in:* [Critical care](critical-care.md)
 - <sub>`hemato-028`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Red cell transfusion</b> (3)</summary>
+<summary><b>Rare clotting and platelet disorders</b> (3)</summary>
+
+**🟡 Look for an inherited cause before treating long-standing low platelets as immune again?**
+
+- *When:* Diagnose
+- *Options:* gene panel for inherited low platelets / repeat immune treatment / observe without treatment
+- *It depends on:* lifelong low count, relatives affected, platelet size on smear, response to immune globulin or steroids, hearing or kidney problems, blood cancer in family
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-190`, reviewed by an AI specialist</sub>
+
+**🔺 Give plasma or concentrate before surgery in factor XI deficiency, or tranexamic acid alone?**
+
+- *When:* Dose and deliver
+- *Options:* tranexamic acid alone / plasma before surgery / factor XI concentrate where licensed / low-dose recombinant factor VIIa for an inhibitor
+- *It depends on:* personal bleeding history, factor XI level, surgery site, inhibitor or past plasma exposure, heart failure, clot risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-191`, reviewed by an AI specialist</sub>
+
+**🔺 How to cover surgery in Glanzmann thrombasthenia or Bernard-Soulier syndrome?**
+
+- *When:* Dose and deliver
+- *Options:* tranexamic acid plus local measures / matched platelets / recombinant factor VIIa / matched platelets plus tranexamic acid
+- *It depends on:* size of surgery, platelet antibodies, earlier transfusion response, platelet count, future pregnancy or transplant plans, past clot
+- *AI today:* Early research
+- *Guidance to check:* FDA: coagulation factor VIIa label
+- *Documents:* [Preoperative diagnosis and management of inherited bleeding disorders in female adolescents…](https://doi.org/10.1503/cjs.005922) (2023)
+- <sub>`hemato-192`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Red cell transfusion</b> (7)</summary>
 
 **🔺 How to proceed when a bleeding patient, or a child's parent, refuses blood?**
 
@@ -502,8 +1788,39 @@
 - *It depends on:* hemoglobin, symptoms, heart disease or acute heart attack, active bleeding, age, patient wishes
 - *AI today:* Early research
 - *Guidance to check:* AABB: red cell transfusion
+- *Documents:* [Red Blood Cell Transfusion: 2023 AABB International Guidelines](https://doi.org/10.1001/jama.2023.12914) (2023); [Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice…](https://doi.org/10.7326/annals-25-00706) (2025)
 - *Also faced in:* [Critical care](critical-care.md)
 - <sub>`hemato-030`, reviewed by an AI specialist</sub>
+
+**🔺 Transfuse to a higher hemoglobin target during a heart attack?**
+
+- *When:* Choose treatment
+- *Options:* transfuse at the higher threshold / keep the lower restrictive threshold / transfuse slowly with a diuretic
+- *It depends on:* hemoglobin, ongoing chest pain, type of heart attack, heart failure or fluid overload, bleeding, antibodies to red cells
+- *AI today:* Early research
+- *Guidance to check:* AABB: red cell transfusion in acute myocardial infarction
+- *Documents:* [Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice…](https://doi.org/10.7326/annals-25-00706) (2025)
+- <sub>`hemato-193`, reviewed by an AI specialist</sub>
+
+**🟡 Slow, split or add a diuretic when transfusing someone at risk of fluid overload?**
+
+- *When:* Dose and deliver
+- *Options:* single unit at slow rate / slow unit plus diuretic / split unit / postpone if stable
+- *It depends on:* heart failure, kidney failure, age and body weight, fluid balance today, units planned, blood pressure and oxygen level
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-194`, reviewed by an AI specialist</sub>
+
+**🟡 Which special red cells to order: irradiated, washed or antigen-matched?**
+
+- *When:* Dose and deliver
+- *Options:* standard unit / irradiated unit / washed unit / antigen-matched unit
+- *It depends on:* stem cell transplant or cellular therapy, purine drug or Hodgkin lymphoma, severe past allergic reaction, sickle cell or thalassemia, red cell antibodies, urgency
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-195`, reviewed by an AI specialist</sub>
 
 **🔺 Continue transfusions when a patient with advanced blood cancer moves to hospice care?**
 
@@ -512,12 +1829,23 @@
 - *It depends on:* symptoms relieved by transfusion, transfusion frequency, patient goals, hospice policy, travel burden, prognosis
 - *AI today:* Human judgment
 - *Guidance to check:* Local policy
-- <sub>`hemato-065`, draft</sub>
+- <sub>`hemato-065`, reviewed by an AI specialist</sub>
+
+**🟡 Give Rh immune globulin after RhD-positive platelets or red cells go to an RhD-negative girl or woman?**
+
+- *When:* Hand over and follow up
+- *Options:* no immune globulin and repeat antibody screen / immune globulin after platelets / red cell exchange plus immune globulin after red cells
+- *It depends on:* age and childbearing potential, product and volume given, existing anti-D antibody, time since transfusion, platelet count and bleeding, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AABB: Rh immune globulin use
+- *Documents:* [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5); [Association Bulletin #24-02: Use of Rh Immune Globulin and Considerations in the Setting of…](https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab24-02.pdf) (2024)
+- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
+- <sub>`hemato-196`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Sickle cell disease</b> (8)</summary>
+<summary><b>Sickle cell disease</b> (20)</summary>
 
 **🟡 Is this child with sickle cell disease due for brain artery ultrasound to screen for stroke risk?**
 
@@ -526,7 +1854,28 @@
 - *It depends on:* age, genotype, last velocity result, prior stroke, current transfusion or hydroxyurea
 - *AI today:* Validated tools
 - *Guidance to check:* ASH: sickle cell disease cerebrovascular guideline; NIH: sickle cell disease expert panel
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis,…](https://doi.org/10.1182/bloodadvances.2019001142) (2020); [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014); [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024)
 - <sub>`hemato-031`, reviewed by an AI specialist</sub>
+
+**🟡 Stop daily penicillin when a child with sickle cell disease turns five?**
+
+- *When:* Prevent and screen
+- *Options:* stop penicillin / complete vaccines then stop / continue long term
+- *It depends on:* spleen removed or not, past serious pneumococcal infection, pneumococcal vaccines completed, genotype, speed of access to care for fever, family preference
+- *AI today:* Early research
+- *Guidance to check:* AAP: health supervision in sickle cell disease; NIH: sickle cell disease expert panel
+- *Documents:* [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024); [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`hemato-197`, reviewed by an AI specialist</sub>
+
+**🟡 Transfuse before planned surgery in sickle cell disease, and by simple or exchange transfusion?**
+
+- *When:* Prevent and screen
+- *Options:* simple transfusion / exchange transfusion / no transfusion
+- *It depends on:* length and type of surgery, hemoglobin level, genotype, past chest syndrome or stroke, red cell antibodies, organ damage
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease transfusion guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020)
+- <sub>`hemato-198`, reviewed by an AI specialist</sub>
 
 **🔺 Can a child with sickle cell disease and fever go home after antibiotics, or must they be admitted?**
 
@@ -535,6 +1884,7 @@
 - *It depends on:* temperature, appearance, white cell count, oxygen level, vaccine and penicillin adherence, access to return care
 - *AI today:* Early research
 - *Guidance to check:* NIH: sickle cell disease expert panel
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
 - <sub>`hemato-032`, reviewed by an AI specialist</sub>
 
 **🔺 Start exchange transfusion for new stroke signs in sickle cell disease before brain imaging is done?**
@@ -544,7 +1894,28 @@
 - *It depends on:* neurologic deficit, age, hemoglobin and hemoglobin S percentage, time since onset, apheresis and line access
 - *AI today:* Early research
 - *Guidance to check:* ASH: sickle cell disease cerebrovascular guideline
-- <sub>`hemato-066`, draft</sub>
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis,…](https://doi.org/10.1182/bloodadvances.2019001142) (2020)
+- <sub>`hemato-066`, reviewed by an AI specialist</sub>
+
+**🔺 Transfuse now or watch closely a child with sickle cell disease and a suddenly larger spleen?**
+
+- *When:* Triage
+- *Options:* small-volume transfusion then recheck / cautious fluids until blood arrives then small transfusion / admit with frequent spleen and blood checks
+- *It depends on:* spleen size against usual, hemoglobin fall from baseline, pulse and blood pressure, platelet count, reticulocyte count, red cell antibodies
+- *AI today:* Early research
+- *Guidance to check:* AAP: health supervision in sickle cell disease; NIH: sickle cell disease expert panel
+- *Documents:* [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024); [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`hemato-199`, reviewed by an AI specialist</sub>
+
+**🟡 Order a heart ultrasound to look for high lung pressure in an adult with sickle cell disease?**
+
+- *When:* Choose tests
+- *Options:* echocardiogram now / no scan while symptom-free / walk test and natriuretic peptide first
+- *It depends on:* breathlessness, walking distance, natriuretic peptide level, oxygen level, past lung clot, sleep apnea
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease cardiopulmonary and kidney guideline
+- *Documents:* [American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and…](https://doi.org/10.1182/bloodadvances.2019000916) (2019)
+- <sub>`hemato-200`, reviewed by an AI specialist</sub>
 
 **🔺 Is new chest pain with a lung shadow acute chest syndrome, pneumonia or a clot?**
 
@@ -553,17 +1924,29 @@
 - *It depends on:* oxygen level, chest imaging, fever, hemoglobin fall, recent pain crisis, leg symptoms
 - *AI today:* Early research
 - *Guidance to check:* NIH: sickle cell disease expert panel; ASH: sickle cell disease transfusion guideline
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
 - <sub>`hemato-033`, reviewed by an AI specialist</sub>
 
-**🔺 Use exchange rather than simple transfusion for acute chest syndrome?**
+**🔺 Pursue gene therapy or donor transplant instead of continuing disease-modifying drugs?**
 
 - *When:* Choose treatment
-- *Options:* simple transfusion / automated exchange / manual exchange / hold transfusion
-- *It depends on:* oxygen need, speed of decline, starting hemoglobin, hemoglobin S percentage, vascular access, antibody history
+- *Options:* gene therapy / matched sibling transplant / half-matched donor transplant / continue drug therapy
+- *It depends on:* age, crisis frequency, organ damage, matched sibling donor, fertility wishes, stroke history
+- *AI today:* Human judgment
+- *Guidance to check:* ASH: sickle cell disease stem cell transplantation guideline; FDA: sickle cell gene therapy labeling
+- *Documents:* [American Society of Hematology 2021 guidelines for sickle cell disease: stem cell…](https://doi.org/10.1182/bloodadvances.2021004394c) (2021); [FDA Approves First Gene Therapy for Young Children with Sickle Cell Disease](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease) (2026)
+- *Also faced in:* [Genetics and rare disease](genetics-and-rare-disease.md)
+- <sub>`hemato-036`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the spleen after a splenic crisis in a child with sickle cell disease?**
+
+- *When:* Choose treatment
+- *Options:* remove the spleen / teach parents spleen checks and wait / regular transfusions until older
+- *It depends on:* number and severity of episodes, age, vaccines completed, lasting low counts from the spleen, genotype, distance from hospital
 - *AI today:* Early research
-- *Guidance to check:* ASH: sickle cell disease transfusion guideline
-- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
-- <sub>`hemato-034`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AAP: health supervision in sickle cell disease; NIH: sickle cell disease expert panel
+- *Documents:* [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024); [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`hemato-201`, reviewed by an AI specialist</sub>
 
 **🟡 Start hydroxyurea in a young child who has no symptoms?**
 
@@ -572,17 +1955,50 @@
 - *It depends on:* age, genotype, fetal hemoglobin level, blood counts, family preference, ability to monitor
 - *AI today:* Early research
 - *Guidance to check:* NIH: sickle cell disease expert panel
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014); [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024); [National Alliance of Sickle Cell Centers Consensus Recommendations on Sickle Cell Disease…](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2841331) (2025)
 - <sub>`hemato-035`, reviewed by an AI specialist</sub>
 
-**🔺 Pursue gene therapy or donor transplant instead of continuing disease-modifying drugs?**
+**🔺 Start regular transfusions after an abnormal brain artery ultrasound in a child with sickle cell disease?**
 
 - *When:* Choose treatment
-- *Options:* gene therapy / matched donor transplant / continue drug therapy
-- *It depends on:* age, crisis frequency, organ damage, matched sibling donor, fertility wishes, stroke history
-- *AI today:* Human judgment
-- *Guidance to check:* ASH: sickle cell disease stem cell transplantation guideline; FDA: sickle cell gene therapy labeling
-- *Also faced in:* [Genetics and rare disease](genetics-and-rare-disease.md)
-- <sub>`hemato-036`, reviewed by an AI specialist</sub>
+- *Options:* regular transfusions for at least a year / regular transfusions, then hydroxyurea if arteries are normal / hydroxyurea alone where transfusion is not possible
+- *It depends on:* velocity result and repeat, age, genotype, brain MRI and artery imaging, red cell antibodies, access to transfusion and iron monitoring
+- *AI today:* Validated tools
+- *Guidance to check:* ASH: sickle cell disease cerebrovascular guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis,…](https://doi.org/10.1182/bloodadvances.2019001142) (2020)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`hemato-202`, reviewed by an AI specialist</sub>
+
+**🔺 Start regular transfusions during pregnancy with sickle cell disease?**
+
+- *When:* Choose treatment
+- *Options:* transfuse only for complications / start regular simple transfusion / start regular exchange
+- *It depends on:* past severe crises or pregnancy loss, complications this pregnancy, hemoglobin, red cell antibodies or past transfusion reaction, iron load, stroke history
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease transfusion guideline; SMFM: sickle cell disease in pregnancy
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020); [Consult Series #68: Sickle cell disease in pregnancy](https://www.smfm.org/news/smfm-consult-series-68--sickle-cell-disease-in-pregnancy) (2023)
+- <sub>`hemato-203`, reviewed by an AI specialist</sub>
+
+**🔺 Use exchange rather than simple transfusion for acute chest syndrome?**
+
+- *When:* Choose treatment
+- *Options:* simple transfusion / automated exchange / manual exchange / hold transfusion
+- *It depends on:* oxygen need, speed of decline, starting hemoglobin, hemoglobin S percentage, vascular access, antibody history
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease transfusion guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020)
+- *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
+- <sub>`hemato-034`, reviewed by an AI specialist</sub>
+
+**🟡 Raise, hold or keep the hydroxyurea dose at this blood count in sickle cell disease?**
+
+- *When:* Dose and deliver
+- *Options:* raise the dose / keep the dose / hold until counts recover then restart lower
+- *It depends on:* neutrophil and platelet count, reticulocyte count, red cell size and fetal hemoglobin, eGFR, recent crises, missed doses
+- *AI today:* Early research
+- *Guidance to check:* NIH: sickle cell disease expert panel; AAP: health supervision in sickle cell disease
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014); [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024); [National Alliance of Sickle Cell Centers Consensus Recommendations on Sickle Cell Disease…](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2841331) (2025)
+- <sub>`hemato-204`, reviewed by an AI specialist</sub>
 
 **🟡 Which opioid and route should be used now for a pain crisis that is not settling?**
 
@@ -591,12 +2007,53 @@
 - *It depends on:* individual pain plan, home opioid use, prior doses and response, sedation, kidney function, oxygen level
 - *AI today:* Early research
 - *Guidance to check:* ASH: sickle cell disease pain guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: management of acute…](https://doi.org/10.1182/bloodadvances.2020001851) (2020)
 - <sub>`hemato-037`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, taper or stop long-term daily opioids for chronic sickle cell pain?**
+
+- *When:* Monitor
+- *Options:* continue with shared goals and naloxone / slow taper while adding other pain treatment / switch to buprenorphine
+- *It depends on:* daily function, benefit the patient reports, dose and sedating drugs, sleep apnea, signs of misuse, bone or nerve cause of pain
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease pain guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: management of acute…](https://doi.org/10.1182/bloodadvances.2020001851) (2020)
+- <sub>`hemato-205`, reviewed by an AI specialist</sub>
+
+**🔺 Stop hydroxyurea when a patient with sickle cell disease plans pregnancy or finds she is pregnant?**
+
+- *When:* Monitor
+- *Options:* stop and monitor / stop and begin regular transfusions / continue or restart later after specialist discussion
+- *It depends on:* weeks of pregnancy, severity before treatment, past chest syndrome or stroke, ability to transfuse, breastfeeding plans, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* SMFM: sickle cell disease in pregnancy
+- *Documents:* [Consult Series #68: Sickle cell disease in pregnancy](https://www.smfm.org/news/smfm-consult-series-68--sickle-cell-disease-in-pregnancy) (2023)
+- <sub>`hemato-206`, reviewed by an AI specialist</sub>
+
+**🟡 Which step to take when sickle cell crises continue on hydroxyurea?**
+
+- *When:* Monitor
+- *Options:* improve adherence and raise the dose / add L-glutamine or crizanlizumab / start regular transfusions / refer for transplant or gene therapy
+- *It depends on:* missed doses and fetal hemoglobin response, crises per year, age, organ damage, antibody history, donor and gene therapy eligibility
+- *AI today:* Early research
+- *Guidance to check:* NIH: sickle cell disease expert panel; FDA: L-glutamine and crizanlizumab labels
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`hemato-207`, reviewed by an AI specialist</sub>
+
+**🔺 Withhold blood or transfuse again when hemoglobin falls after a transfusion in sickle cell disease?**
+
+- *When:* Monitor
+- *Options:* withhold blood and give immune globulin and steroids with erythropoietin / add eculizumab when hemolysis continues / transfuse matched blood with immune treatment for life-threatening anemia
+- *It depends on:* days since transfusion, hemoglobin against pre-transfusion level, hemoglobin A percentage, reticulocyte count, heart strain or confusion, new antibodies
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell disease transfusion guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020); [How do we manage hyperhemolysis syndrome](https://doi.org/10.1111/trf.17995) (2024)
+- <sub>`hemato-208`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Stem cell transplant</b> (1)</summary>
+<summary><b>Stem cell transplant</b> (9)</summary>
 
 **🔺 Is new diarrhea or rash after donor transplant graft-versus-host disease?**
 
@@ -605,12 +2062,99 @@
 - *It depends on:* days since transplant, stool volume, infection tests, medicines, biopsy, immune suppressant level
 - *AI today:* Early research
 - *Guidance to check:* NCCN: hematopoietic cell transplantation
+- *Documents:* [Clinical Management of Acute Graft-Versus-Host Disease: An Evidence-Based Review from the…](https://doi.org/10.1016/j.jtct.2026.04.053) (2026)
 - <sub>`hemato-038`, reviewed by an AI specialist</sub>
+
+**🔺 Full-intensity, reduced-intensity or no donor transplant for an older adult in remission?**
+
+- *When:* Judge risk and stage
+- *Options:* reduced-intensity transplant / full-intensity transplant / build fitness, then reassess / non-transplant treatment
+- *It depends on:* comorbidity index, geriatric assessment, relapse risk, residual disease, heart, lung and liver function, caregiver support
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: hematopoietic cell transplantation
+- <sub>`hemato-209`, reviewed by an AI specialist</sub>
+
+**🔺 Which donor for a patient without a matched sibling?**
+
+- *When:* Choose treatment
+- *Options:* matched unrelated donor / half-matched relative / mismatched unrelated donor / cord blood
+- *It depends on:* tissue match, donor age, donor-specific antibodies, urgency, inherited blood cancer risk in relatives, patient weight and cell dose
+- *AI today:* Early research
+- *Guidance to check:* NMDP: allogeneic donor selection
+- *Documents:* [Allogeneic Hematopoietic Cell Donor Selection: Contemporary Guidelines from the NMDP/CIBMTR](https://doi.org/10.1016/j.jtct.2025.07.004) (2025)
+- <sub>`hemato-210`, reviewed by an AI specialist</sub>
+
+**🔺 Which plan to prevent graft-versus-host disease?**
+
+- *When:* Choose treatment
+- *Options:* cyclophosphamide after transplant plus other drugs / calcineurin blocker plus methotrexate, with or without abatacept or antithymocyte globulin / regulatory T-cell graft product with tacrolimus alone
+- *It depends on:* donor match, blood or marrow graft, conditioning intensity, relapse risk, heart disease, access to graft processing
+- *AI today:* Early research
+- *Guidance to check:* NCCN: hematopoietic cell transplantation; FDA: abatacept label
+- *Documents:* [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-211`, reviewed by an AI specialist</sub>
+
+**🔺 Add a second drug when acute graft-versus-host disease does not improve on steroids?**
+
+- *When:* Monitor
+- *Options:* ruxolitinib / remestemcel-L in a child / continue steroids and recheck in days / trial
+- *It depends on:* days on steroids, skin, gut and liver stage, platelet count, active infection, blood biomarkers, age under 18
+- *AI today:* Early research
+- *Guidance to check:* ASTCT: acute graft-versus-host disease; FDA: ruxolitinib label
+- *Documents:* [Clinical Management of Acute Graft-Versus-Host Disease: An Evidence-Based Review from the…](https://doi.org/10.1016/j.jtct.2026.04.053) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-212`, reviewed by an AI specialist</sub>
+
+**🔺 Give donor lymphocytes when donor cells fall or leukemia returns after transplant?**
+
+- *When:* Monitor
+- *Options:* taper immune suppression / donor lymphocytes with or without drug treatment / targeted or hypomethylating drug / second transplant
+- *It depends on:* donor cell percentage and trend, residual disease, active graft-versus-host disease, immune suppressant level, time since transplant, target mutation
+- *AI today:* Early research
+- *Guidance to check:* NCCN: hematopoietic cell transplantation
+- <sub>`hemato-213`, reviewed by an AI specialist</sub>
+
+**🔺 Start a complement blocker for suspected small-vessel clotting disease after transplant?**
+
+- *When:* Monitor
+- *Options:* narsoplimab / eculizumab / change calcineurin drug and control blood pressure, recheck in days
+- *It depends on:* lactate dehydrogenase and platelets, red cell fragments, urine protein, blood pressure, terminal complement level, calcineurin drug level
+- *AI today:* Early research
+- *Guidance to check:* FDA: narsoplimab label
+- *Documents:* [FDA approves first drug to treat serious complication of stem cell transplant](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-serious-complication-stem-cell-transplant) (2026)
+- <sub>`hemato-214`, reviewed by an AI specialist</sub>
+
+**🔺 Start defibrotide now for weight gain, painful liver and rising bilirubin after transplant?**
+
+- *When:* Monitor
+- *Options:* defibrotide now / fluid restriction and recheck within hours / treat another cause such as infection, drug injury or graft-versus-host disease
+- *It depends on:* days since transplant, bilirubin trend, weight gain and fluid, liver ultrasound, kidney or lung failure, active bleeding
+- *AI today:* Early research
+- *Guidance to check:* FDA: defibrotide label
+- <sub>`hemato-215`, reviewed by an AI specialist</sub>
+
+**🔺 Which next drug for chronic graft-versus-host disease when steroids are not enough?**
+
+- *When:* Monitor
+- *Options:* ruxolitinib / belumosudil / axatilimab / light treatment of blood cells (photopheresis)
+- *It depends on:* organs involved, lung function trend, blood counts, infections, earlier drugs, drug interactions
+- *AI today:* Early research
+- *Guidance to check:* NCCN: hematopoietic cell transplantation; FDA: axatilimab label
+- *Documents:* [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
+- <sub>`hemato-216`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thalassemia</b> (2)</summary>
+<summary><b>Thalassemia</b> (8)</summary>
+
+**🔺 Is it safe to try for pregnancy now with transfusion-dependent thalassemia?**
+
+- *When:* Prevent and screen
+- *Options:* go ahead and stop chelators at conception / delay for intensive chelation / advise against pregnancy
+- *It depends on:* heart T2\* and ejection fraction, liver iron, diabetes and thyroid function, partner carrier test, chelator in use, red cell antibodies
+- *AI today:* Early research
+- *Guidance to check:* ACOG: hemoglobinopathies in pregnancy
+- <sub>`hemato-217`, reviewed by an AI specialist</sub>
 
 **🟡 Is small red cell size due to thalassemia trait rather than iron deficiency?**
 
@@ -621,6 +2165,56 @@
 - *Guidance to check:* ACOG: hemoglobinopathies in pregnancy; CDC: thalassemia
 - <sub>`hemato-039`, reviewed by an AI specialist</sub>
 
+**🟡 Add mitapivat or luspatercept for anemia or transfusion need in an adult with thalassemia?**
+
+- *When:* Choose treatment
+- *Options:* continue current care / mitapivat with liver monitoring / luspatercept
+- *It depends on:* alpha or beta type, transfusion need, cirrhosis and liver tests, past clot and spleen removal, blood-forming masses outside bone, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* FDA: mitapivat label for thalassemia; FDA: luspatercept label
+- *Documents:* [AQVESME (mitapivat) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216196Orig1s007lbl.pdf) (2026)
+- <sub>`hemato-218`, reviewed by an AI specialist</sub>
+
+**🔺 Choose donor transplant, gene therapy or lifelong transfusion for a child with severe thalassemia?**
+
+- *When:* Choose treatment
+- *Options:* matched sibling transplant / gene therapy / continue transfusion and chelation / other donor transplant
+- *It depends on:* age, matched sibling donor, liver iron and scarring, heart iron, fertility wishes, family view of chemotherapy risk
+- *AI today:* Early research
+- *Guidance to check:* FDA: thalassemia gene therapy labels
+- *Documents:* [FDA Approves First Gene Therapy for Young Children with Sickle Cell Disease](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease) (2026)
+- <sub>`hemato-219`, reviewed by an AI specialist</sub>
+
+**🔺 Start regular transfusions in a child with beta thalassemia, or keep watching?**
+
+- *When:* Choose treatment
+- *Options:* start regular transfusions / see every few months without transfusion / time-limited transfusion trial
+- *It depends on:* hemoglobin on two separate checks, growth and puberty, facial bone change or fractures, spleen size, genotype, symptoms
+- *AI today:* Early research
+- *Guidance to check:* Thalassemia Western Consortium: transfusion in beta thalassemia
+- *Documents:* [The transfusion management of beta thalassemia in the United States](https://pmc.ncbi.nlm.nih.gov/articles/9292563) (2021)
+- <sub>`hemato-220`, reviewed by an AI specialist</sub>
+
+**🔺 Which iron chelation when heart iron is high and the heart is failing in thalassemia?**
+
+- *When:* Choose treatment
+- *Options:* continuous deferoxamine plus deferiprone / continuous deferoxamine alone / raise deferasirox dose with early rescan
+- *It depends on:* heart T2\* on MRI, ejection fraction, rhythm problems, neutrophil count, kidney function, current chelator and adherence
+- *AI today:* Early research
+- *Guidance to check:* FDA: deferiprone and deferoxamine labels
+- *Documents:* [TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia](https://doi.org/10.1002/hem3.70095) (2025)
+- <sub>`hemato-221`, reviewed by an AI specialist</sub>
+
+**🔺 Hold the iron chelator when a patient with thalassemia develops a fever?**
+
+- *When:* Monitor
+- *Options:* hold chelator, check counts and give broad antibiotics now / hold chelator, check counts today and treat by the result
+- *It depends on:* which chelator, neutrophil count today, abdominal pain or diarrhea, spleen removed, central line, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* FDA: deferiprone label
+- *Documents:* [TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia](https://doi.org/10.1002/hem3.70095) (2025)
+- <sub>`hemato-222`, reviewed by an AI specialist</sub>
+
 **🟡 Start or intensify iron chelation in a regularly transfused patient?**
 
 - *When:* Monitor
@@ -628,20 +2222,22 @@
 - *It depends on:* liver iron on MRI, heart T2\* on MRI, ferritin trend, units transfused, kidney and liver function, adherence
 - *AI today:* Early research
 - *Guidance to check:* FDA: deferasirox labeling
+- *Documents:* [TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia](https://doi.org/10.1002/hem3.70095) (2025)
 - <sub>`hemato-040`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thrombotic microangiopathy</b> (2)</summary>
+<summary><b>Thrombotic microangiopathy</b> (6)</summary>
 
 **🔺 Start plasma exchange before the ADAMTS13 enzyme result is back?**
 
 - *When:* Triage
-- *Options:* start plasma exchange and steroids / add caplacizumab to plasma exchange / wait for result / treat another cause
-- *It depends on:* platelet count, red cell fragments, creatinine, PLASMIC score, neurologic signs, cancer or transplant history
+- *Options:* plasma exchange and steroids / plasma exchange, steroids and caplacizumab / steroids and caplacizumab with exchange on standby / treat another cause while awaiting result
+- *It depends on:* platelet count, red cell fragments, creatinine, PLASMIC score, neurologic or heart signs, cancer or transplant history
 - *AI today:* Validated tools
-- *Guidance to check:* ASFA: therapeutic apheresis guidelines
+- *Guidance to check:* ISTH: thrombotic thrombocytopenic purpura guideline; ASFA: therapeutic apheresis guidelines
+- *Documents:* [2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic…](https://doi.org/10.1016/j.jtha.2025.06.002) (2025); [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach…](https://doi.org/10.1002/jca.70141) (2026)
 - *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
 - <sub>`hemato-041`, reviewed by an AI specialist</sub>
 
@@ -651,13 +2247,64 @@
 - *Options:* start complement blocker / continue plasma exchange / supportive care
 - *It depends on:* ADAMTS13 activity, stool Shiga toxin test, kidney function, pregnancy or postpartum, trigger drugs, vaccination status
 - *AI today:* Early research
-- *Guidance to check:* FDA: eculizumab labeling
+- *Guidance to check:* FDA: eculizumab labeling; KDIGO: atypical hemolytic uremic syndrome
+- *Documents:* [The role of complement in kidney disease: conclusions from a Kidney Disease: Improving Global…](https://doi.org/10.1016/j.kint.2024.05.015) (2024)
 - <sub>`hemato-042`, reviewed by an AI specialist</sub>
+
+**🟡 Start regular recombinant ADAMTS13 in congenital disease between attacks?**
+
+- *When:* Choose treatment
+- *Options:* regular recombinant enzyme / regular plasma infusions / watch and treat attacks
+- *It depends on:* enzyme level and gene result, attacks and organ damage, pregnancy, plasma reactions, vein access, drug access
+- *AI today:* Early research
+- *Guidance to check:* ISTH: thrombotic thrombocytopenic purpura guideline; FDA: recombinant ADAMTS13 label
+- *Documents:* [2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic…](https://doi.org/10.1016/j.jtha.2025.06.002) (2025)
+- <sub>`hemato-223`, reviewed by an AI specialist</sub>
+
+**🔺 Treat immune thrombotic thrombocytopenic purpura with caplacizumab instead of plasma exchange?**
+
+- *When:* Choose treatment
+- *Options:* plasma exchange plus caplacizumab plus immune suppression / caplacizumab plus immune suppression with exchange on standby / plasma exchange plus immune suppression
+- *It depends on:* ADAMTS13 activity, coma or stroke or seizure, troponin and heart rhythm, age under 18, bleeding, time to an exchange center
+- *AI today:* Early research
+- *Guidance to check:* ISTH: thrombotic thrombocytopenic purpura guideline; FDA: caplacizumab label
+- *Documents:* [2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic…](https://doi.org/10.1016/j.jtha.2025.06.002) (2025); [FDA Expands Caplacizumab Use in aTTP Without Plasma Exchange](https://www.pharmacytimes.com/view/fda-expands-caplacizumab-use-in-attp-without-plasma-exchange) (2026)
+- <sub>`hemato-224`, reviewed by an AI specialist</sub>
+
+**🟡 Give rituximab when ADAMTS13 falls but the patient still feels well?**
+
+- *When:* Monitor
+- *Options:* give rituximab / repeat enzyme sooner and wait / use another immune suppressant
+- *It depends on:* ADAMTS13 activity trend, past relapses, time since last rituximab, infection and hepatitis B status, pregnancy plans, platelet count
+- *AI today:* Early research
+- *Guidance to check:* ISTH: thrombotic thrombocytopenic purpura guideline
+- *Documents:* [2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic…](https://doi.org/10.1016/j.jtha.2025.06.002) (2025)
+- <sub>`hemato-225`, reviewed by an AI specialist</sub>
+
+**🟡 Stop caplacizumab now, or continue until the ADAMTS13 enzyme recovers?**
+
+- *When:* Monitor
+- *Options:* stop now / continue and repeat enzyme weekly / continue and strengthen immune suppression
+- *It depends on:* ADAMTS13 activity trend, platelet count, days since last exchange, bleeding, immune suppression given, exchange used or not
+- *AI today:* Early research
+- *Guidance to check:* FDA: caplacizumab label
+- *Documents:* [FDA Expands Caplacizumab Use in aTTP Without Plasma Exchange](https://www.pharmacytimes.com/view/fda-expands-caplacizumab-use-in-attp-without-plasma-exchange) (2026)
+- <sub>`hemato-226`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Transfusion reaction</b> (1)</summary>
+<summary><b>Transfusion reaction</b> (5)</summary>
+
+**🔺 Is falling hemoglobin days after transfusion a delayed hemolytic reaction or bleeding?**
+
+- *When:* Diagnose
+- *Options:* repeat antibody tests and hold transfusion if stable / transfuse antigen-negative units / search for bleeding / start immune treatment for hyperhemolysis
+- *It depends on:* days since transfusion, jaundice or dark urine, new antibody or positive antiglobulin test, sickle cell disease, bleeding signs, reticulocyte count
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-227`, reviewed by an AI specialist</sub>
 
 **🔺 Is new breathlessness during transfusion fluid overload, lung injury or allergy?**
 
@@ -665,13 +2312,44 @@
 - *Options:* stop and give diuretic / stop and support breathing / treat anaphylaxis
 - *It depends on:* blood pressure, temperature, chest X-ray, fluid balance, heart function, rash or wheeze
 - *AI today:* Early research
-- *Guidance to check:* CDC: hemovigilance module
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
 - <sub>`hemato-043`, reviewed by an AI specialist</sub>
+
+**🟡 Restart the same unit after mild hives settle?**
+
+- *When:* Monitor
+- *Options:* restart slowly under watch / stop for good and report / stop and treat as anaphylaxis
+- *It depends on:* rash extent, wheeze or throat swelling, blood pressure, fever, response to antihistamine, time left on unit
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-228`, reviewed by an AI specialist</sub>
+
+**🔺 Start antibiotics at once for fever and shaking chills during a transfusion?**
+
+- *When:* Monitor
+- *Options:* stop, culture patient and unit, start antibiotics / stop and treat as acute hemolysis / stop and give fever medicine while testing
+- *It depends on:* temperature rise, blood pressure, product type, back pain or dark urine, neutrophil count, label and identity check
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-229`, reviewed by an AI specialist</sub>
+
+**🟡 Premedicate, wash the unit or do neither for the next transfusion after an allergic reaction?**
+
+- *When:* Hand over and follow up
+- *Options:* standard unit without premedication / antihistamine first / washed or plasma-reduced unit / washed unit with epinephrine ready
+- *It depends on:* severity of past reaction, number of reactions, plasma content of product, haptoglobin or IgA deficiency, urgency
+- *AI today:* Early research
+- *Guidance to check:* Canadian Blood Services: clinical guide to transfusion
+- *Documents:* [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022)
+- <sub>`hemato-230`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tumor lysis syndrome</b> (1)</summary>
+<summary><b>Tumor lysis syndrome</b> (3)</summary>
 
 **🔺 Give rasburicase rather than allopurinol before starting leukemia or lymphoma treatment?**
 
@@ -682,10 +2360,29 @@
 - *Guidance to check:* NCCN: B-cell lymphomas; FDA: rasburicase labeling
 - <sub>`hemato-044`, reviewed by an AI specialist</sub>
 
+**🔺 Start dialysis for tumor lysis, or keep going with fluids and rasburicase?**
+
+- *When:* Triage
+- *Options:* dialysis now / rasburicase and fluids, repeat tests within hours / move to intensive care with dialysis on standby
+- *It depends on:* potassium and ECG, urine output, phosphate and calcium, creatinine trend, fluid overload, cancer treatment still running
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-231`, reviewed by an AI specialist</sub>
+
+**🔺 Start venetoclax for chronic lymphocytic leukemia in hospital or in the clinic?**
+
+- *When:* Dose and deliver
+- *Options:* clinic start with timed blood tests / hospital stay for the first doses / shrink disease first, then start
+- *It depends on:* largest node, lymphocyte count, kidney function, uric acid and potassium, interacting drugs, ability to return for same-day blood tests
+- *AI today:* Validated tools
+- *Guidance to check:* FDA: venetoclax label
+- *Documents:* [VENCLEXTA (venetoclax) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lbl.pdf) (2026)
+- <sub>`hemato-232`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Unexplained low blood counts</b> (3)</summary>
+<summary><b>Unexplained low blood counts</b> (6)</summary>
 
 **🔺 Admit today or arrange an urgent clinic visit for newly found low counts in more than one cell line?**
 
@@ -705,6 +2402,24 @@
 - *Guidance to check:* NCCN: myelodysplastic syndromes
 - <sub>`hemato-046`, reviewed by an AI specialist</sub>
 
+**🔺 Do a marrow test before giving steroids to a child with more than one low blood count?**
+
+- *When:* Choose tests
+- *Options:* marrow test before any steroid / steroids now for organ-threatening swelling with leukemia team / watch and repeat counts
+- *It depends on:* smear and blast cells, bone pain or limp, liver, spleen or node size, chest mass, bleeding, neutrophil count and fever
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-233`, reviewed by an AI specialist</sub>
+
+**🟡 Which test comes first for low counts with a large spleen?**
+
+- *When:* Choose tests
+- *Options:* liver ultrasound with vein flow / blood flow cytometry and gene tests / marrow biopsy / infection tests
+- *It depends on:* liver disease signs, lymph nodes, fever or travel, blood smear, blood protein or lymphocyte clone, ancestry and bone pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`hemato-234`, reviewed by an AI specialist</sub>
+
 **🟡 Accept the software's suggested white cell types on a digital blood smear, or reclassify them?**
 
 - *When:* Diagnose
@@ -712,21 +2427,23 @@
 - *It depends on:* cell images, suggested cell class, analyzer flags, white cell count, prior counts, clinical details
 - *AI today:* Authorized product, such as CellaVision DM96
 - *Guidance to check:* Local policy
-- <sub>`hemato-067`, draft</sub>
+- *Documents:* [510(k) K243144: X100 with Full Field Peripheral Blood Smear (PBS) Application](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243144.pdf) (2025)
+- <sub>`hemato-067`, reviewed by an AI specialist</sub>
+
+**🟡 Refer or simply follow a person whose gene test shows a blood cell clone but normal counts?**
+
+- *When:* Hand over and follow up
+- *Options:* yearly blood count with heart risk care / refer to hematology / marrow now
+- *It depends on:* gene and size of clone, number of mutations, blood counts and red cell size, past or planned chemotherapy, age, heart disease risk
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: myelodysplastic syndromes
+- *Documents:* [Clonal Hematopoiesis of Indeterminate Potential and Clonal Cytopenias of Undetermined…](https://doi.org/10.1002/ajh.70205) (2026)
+- <sub>`hemato-235`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Venous thromboembolism</b> (5)</summary>
-
-**🔺 Give clot prevention during pregnancy or after birth to someone with a past clot?**
-
-- *When:* Prevent and screen
-- *Options:* watch closely / postpartum heparin only / heparin through pregnancy and postpartum
-- *It depends on:* cause of past clot, known thrombophilia, mode of birth, body mass index, bleeding risk
-- *AI today:* Early research
-- *Guidance to check:* ASH: venous thromboembolism in pregnancy guideline; ACOG: thromboembolism in pregnancy
-- <sub>`hemato-047`, reviewed by an AI specialist</sub>
+<summary><b>Venous thromboembolism</b> (14)</summary>
 
 **🟡 Can a clot be ruled out with D-dimer, or is imaging needed?**
 
@@ -735,25 +2452,127 @@
 - *It depends on:* clinical probability score, age, pregnancy, active cancer, recent surgery, symptom duration
 - *AI today:* Validated tools
 - *Guidance to check:* ASH: venous thromboembolism diagnosis guideline
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024828) (2018)
 - <sub>`hemato-048`, reviewed by an AI specialist</sub>
 
-**🟡 Can a patient with a new lung clot be treated at home?**
+**🔺 Can a patient with a new lung clot be treated at home?**
 
 - *When:* Judge risk and stage
 - *Options:* discharge on oral anticoagulant / observe briefly / admit
-- *It depends on:* blood pressure and heart rate, oxygen level, right heart strain, bleeding risk, cancer, home support
+- *It depends on:* blood pressure and heart rate, oxygen level, right heart strain and troponin, bleeding risk, cancer, home support
 - *AI today:* Validated tools
-- *Guidance to check:* ASH: venous thromboembolism treatment guideline; CHEST: antithrombotic therapy for venous thromboembolism
+- *Guidance to check:* AHA/ACC: acute pulmonary embolism guideline; ASH: venous thromboembolism treatment guideline
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1016/j.jacc.2025.11.005) (2026); [American Society of Hematology 2020 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2020001830) (2020)
 - <sub>`hemato-049`, reviewed by an AI specialist</sub>
 
-**🟡 Stop anticoagulation at three to six months, or continue long term?**
+**🔺 Anticoagulate a portal or gut vein clot found by chance on a scan?**
+
+- *When:* Choose treatment
+- *Options:* anticoagulate now / screen varices while starting anticoagulant / repeat scan in weeks to months / urgent surgical review for gut ischemia
+- *It depends on:* new or old clot, extent and gut vein involvement, cirrhosis, varices, cancer or marrow disease, belly pain
+- *AI today:* Early research
+- *Guidance to check:* AGA: portal vein thrombosis in cirrhosis
+- *Documents:* [AGA Clinical Practice Update on Management of Portal Vein Thrombosis in Patients With…](https://doi.org/10.1053/j.gastro.2024.10.038) (2025); [Anticoagulation for stroke prevention in atrial fibrillation and treatment of venous…](https://doi.org/10.1016/j.jtha.2024.05.023) (2024)
+- <sub>`hemato-236`, reviewed by an AI specialist</sub>
+
+**🟡 Give an anticoagulant for a superficial vein clot in the leg?**
+
+- *When:* Choose treatment
+- *Options:* pain relief and repeat ultrasound / low-dose fondaparinux or rivaroxaban for weeks / full-dose anticoagulant
+- *It depends on:* clot length, distance from the deep vein junction, varicose veins, cancer or past clot, pregnancy, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* CHEST: antithrombotic therapy for venous thromboembolism
+- *Documents:* [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel…](https://doi.org/10.1016/j.chest.2021.07.055) (2021)
+- <sub>`hemato-237`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a central line that has caused an arm vein clot, or keep it and anticoagulate?**
+
+- *When:* Choose treatment
+- *Options:* keep line and anticoagulate / anticoagulate and remove line / remove line without anticoagulant if bleeding risk is high
+- *It depends on:* line still needed and working, line infection, arm or face swelling, platelet count and bleeding, other vein access, cancer
+- *AI today:* Early research
+- *Guidance to check:* American Venous Forum: upper extremity deep vein thrombosis
+- *Documents:* [The American Venous Forum clinical practice guideline on the care of patients with upper…](https://doi.org/10.1016/j.jvsv.2026.102461) (2026)
+- <sub>`hemato-238`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a clot limited to the calf veins, or repeat the ultrasound first?**
+
+- *When:* Choose treatment
+- *Options:* anticoagulant for three months / short anticoagulant course / repeat ultrasound within a week without treatment
+- *It depends on:* symptoms, clot length and distance from knee vein, active cancer, past clot, bleeding risk, hospital stay or immobility
+- *AI today:* Early research
+- *Guidance to check:* CHEST: antithrombotic therapy for venous thromboembolism
+- *Documents:* [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel…](https://doi.org/10.1016/j.chest.2021.07.055) (2021)
+- <sub>`hemato-239`, reviewed by an AI specialist</sub>
+
+**🔺 Which anticoagulant for a new clot in someone with severe kidney failure?**
+
+- *When:* Choose treatment
+- *Options:* unfractionated heparin then warfarin / apixaban / low molecular weight heparin at reduced dose with levels
+- *It depends on:* eGFR or dialysis, body weight, bleeding history, clot severity, planned procedures, interacting drugs
+- *AI today:* Early research
+- *Guidance to check:* ASH: optimal management of anticoagulation therapy guideline; FDA: apixaban label
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024893) (2018); [Direct Oral Anticoagulants in Primary and Secondary Prevention of Thrombotic Events: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.033) (2026)
+- <sub>`hemato-240`, reviewed by an AI specialist</sub>
+
+**🔺 Give a full-dose anticoagulant for a clot when chemotherapy has dropped the platelet count?**
+
+- *When:* Dose and deliver
+- *Options:* full dose with platelet transfusion support / reduced dose while the count is low / pause the anticoagulant until the count recovers
+- *It depends on:* platelet count and expected duration, days since the clot, clot site and size, bleeding, blood cancer or transplant, platelet transfusion support
+- *AI today:* Early research
+- *Guidance to check:* ISTH: cancer-associated clots with low platelets
+- <sub>`hemato-241`, reviewed by an AI specialist</sub>
+
+**🔺 Schedule the birth for a pregnant patient on full-dose heparin, or await labor?**
+
+- *When:* Dose and deliver
+- *Options:* scheduled birth with heparin stopped beforehand / await labor and stop at first contractions / switch to unfractionated heparin near birth
+- *It depends on:* time since clot, dose and timing of last injection, cervix and past births, epidural wish, distance from hospital, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* ASH: venous thromboembolism in pregnancy guideline; ACOG: thromboembolism in pregnancy
+- *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024802) (2018)
+- <sub>`hemato-242`, reviewed by an AI specialist</sub>
+
+**🔺 Change treatment when a new clot forms despite taking an anticoagulant?**
+
+- *When:* Monitor
+- *Options:* continue and fix adherence / switch to low molecular weight heparin / raise heparin dose / switch to warfarin for antiphospholipid syndrome
+- *It depends on:* missed doses, drug and dose, drug interactions or poor absorption, cancer, antiphospholipid antibodies, proof the clot is new
+- *AI today:* Early research
+- *Guidance to check:* ASH: venous thromboembolism treatment guideline
+- *Documents:* [American Society of Hematology 2020 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2020001830) (2020)
+- <sub>`hemato-243`, reviewed by an AI specialist</sub>
+
+**🟡 Stop anticoagulation at six weeks, or continue, in a child with a provoked clot?**
+
+- *When:* Hand over and follow up
+- *Options:* stop at six weeks / continue to three months / continue while line or trigger remains
+- *It depends on:* blocked vein on repeat scan, lung clot, trigger still present, cancer, past clot, antiphospholipid antibodies
+- *AI today:* Early research
+- *Guidance to check:* ASH: pediatric venous thromboembolism guideline
+- *Documents:* [American Society of Hematology/International Society on Thrombosis and Haemostasis 2024…](https://doi.org/10.1182/bloodadvances.2024015328) (2025)
+- <sub>`hemato-244`, reviewed by an AI specialist</sub>
+
+**🔺 Stop anticoagulation at three to six months, or continue long term?**
 
 - *When:* Hand over and follow up
 - *Options:* stop / continue full dose / continue reduced dose
 - *It depends on:* provoking factor, sex, bleeding risk, prior clots, D-dimer after stopping, patient preference
 - *AI today:* Validated tools
 - *Guidance to check:* ASH: venous thromboembolism treatment guideline; CHEST: antithrombotic therapy for venous thromboembolism
+- *Documents:* [American Society of Hematology 2020 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2020001830) (2020); [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel…](https://doi.org/10.1016/j.chest.2021.07.055) (2021)
 - <sub>`hemato-050`, reviewed by an AI specialist</sub>
+
+**🟡 Stop anticoagulation in a woman whose clot came with the pill, pregnancy or hormone therapy?**
+
+- *When:* Hand over and follow up
+- *Options:* stop after primary treatment / test inherited clotting risk then decide / continue long term
+- *It depends on:* hormone stopped, clot site, inherited clotting result, family history, future pregnancy plans, bleeding or heavy periods
+- *AI today:* Early research
+- *Guidance to check:* ASH: thrombophilia testing guideline
+- *Documents:* [American Society of Hematology 2023 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2023010177) (2023)
+- <sub>`hemato-245`, reviewed by an AI specialist</sub>
 
 **🟡 Test for inherited or antiphospholipid clotting disorders after a first clot?**
 
@@ -762,7 +2581,249 @@
 - *It depends on:* provoking factor, age, clot site, pregnancy losses, family history, whether result changes treatment
 - *AI today:* Early research
 - *Guidance to check:* ASH: thrombophilia testing guideline
+- *Documents:* [American Society of Hematology 2023 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2023010177) (2023)
 - <sub>`hemato-051`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Von Willebrand disease</b> (8)</summary>
+
+**🟡 Do a desmopressin trial before relying on it for bleeding or surgery?**
+
+- *When:* Choose tests
+- *Options:* trial with timed levels / skip trial and plan von Willebrand concentrate / use tranexamic acid alone for minor bleeds
+- *It depends on:* disease type, baseline von Willebrand level, age under 2, heart or artery disease, past low sodium or seizures, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease management guideline; National Bleeding Disorders Foundation: licensed bleeding disorder products
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021); [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of…](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026)
+- <sub>`hemato-246`, reviewed by an AI specialist</sub>
+
+**🟡 Order extra tests for type 2B or 2N disease before giving desmopressin?**
+
+- *When:* Choose tests
+- *Options:* targeted gene test / platelet or factor VIII binding test / treat bleeds with concentrate until type is known
+- *It depends on:* platelet count, activity to antigen ratio, factor VIII level, earlier diagnosis of mild hemophilia A, inheritance pattern in family
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease diagnosis guideline
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003265) (2021)
+- <sub>`hemato-247`, reviewed by an AI specialist</sub>
+
+**🟡 Test for von Willebrand disease now when an adult reports easy bruising or heavy bleeding?**
+
+- *When:* Choose tests
+- *Options:* score bleeding first and test only if raised / test von Willebrand levels and factor VIII now / look for a medicine or other cause first
+- *It depends on:* bleeding score, family history, heavy periods or bleeding after birth, bleeding after surgery or dental work, medicines, planned surgery
+- *AI today:* Validated tools
+- *Guidance to check:* ASH: von Willebrand disease diagnosis guideline
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003265) (2021)
+- <sub>`hemato-248`, reviewed by an AI specialist</sub>
+
+**🟡 Diagnose type 1 disease from one mildly low von Willebrand level, or repeat the tests?**
+
+- *When:* Diagnose
+- *Options:* repeat when well / diagnose type 1 and plan treatment / test platelet function for another bleeding disorder
+- *It depends on:* level and activity, bleeding history, recent illness or stress, pregnancy or estrogen use, age and earlier levels, family history
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease diagnosis guideline
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003265) (2021)
+- <sub>`hemato-249`, reviewed by an AI specialist</sub>
+
+**🟡 Start regular von Willebrand factor infusions for repeated joint, gut or nose bleeds?**
+
+- *When:* Choose treatment
+- *Options:* treat bleeds as they come / regular concentrate infusions / tranexamic acid plus local treatment / endoscopy for treatable gut lesions
+- *It depends on:* bleeds per year, bleeding site, disease type, iron and transfusion need, vein access, age
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease management guideline; National Bleeding Disorders Foundation: licensed bleeding disorder products
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021); [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of…](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026)
+- <sub>`hemato-250`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for heavy periods in a woman with von Willebrand disease?**
+
+- *When:* Choose treatment
+- *Options:* hormonal treatment (intrauterine device or pill) / tranexamic acid / hormonal treatment plus tranexamic acid / desmopressin or concentrate
+- *It depends on:* wish to conceive, clot risk, hemoglobin and ferritin, desmopressin response, earlier treatment, uterine cause
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease management guideline
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021); [Preoperative diagnosis and management of inherited bleeding disorders in female adolescents…](https://doi.org/10.1503/cjs.005922) (2023)
+- <sub>`hemato-251`, reviewed by an AI specialist</sub>
+
+**🔺 Raise von Willebrand levels before a labor epidural, or use other pain relief?**
+
+- *When:* Dose and deliver
+- *Options:* epidural without treatment / give concentrate then epidural / avoid epidural and use other pain relief
+- *It depends on:* third-trimester level and activity, disease type, platelet count, bleeding history, time to delivery, concentrate on site
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease management guideline; National Bleeding Disorders Foundation: perinatal care in bleeding disorders
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021); [MASAC Document 265: Guidelines for Pregnancy and Perinatal Management of Women with Inherited…](https://www.bleeding.org/sites/default/files/document/files/265_0.pdf) (2021)
+- <sub>`hemato-252`, reviewed by an AI specialist</sub>
+
+**🔺 Which cover for surgery in von Willebrand disease, and for how many days?**
+
+- *When:* Dose and deliver
+- *Options:* tranexamic acid alone / desmopressin plus tranexamic acid / von Willebrand concentrate with daily level checks
+- *It depends on:* size and site of surgery, disease type, baseline levels, desmopressin trial result, past clot, bleeding with earlier surgery
+- *AI today:* Early research
+- *Guidance to check:* ASH: von Willebrand disease management guideline
+- *Documents:* [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021); [Preoperative diagnosis and management of inherited bleeding disorders in female adolescents…](https://doi.org/10.1503/cjs.005922) (2023)
+- <sub>`hemato-253`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Waldenstrom macroglobulinemia</b> (2)</summary>
+
+**🔺 Start plasma exchange tonight for blurred vision or nosebleeds before the viscosity result?**
+
+- *When:* Triage
+- *Options:* plasma exchange now / eye exam and urgent viscosity test, exchange line ready / small blood removal while arranging exchange
+- *It depends on:* IgM level, retinal veins, bleeding, confusion or headache, heart failure, planned red cell transfusion
+- *AI today:* Early research
+- *Guidance to check:* ASFA: therapeutic apheresis guidelines; NCCN: Waldenstrom macroglobulinemia
+- *Documents:* [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach…](https://doi.org/10.1002/jca.70141) (2026)
+- <sub>`hemato-254`, reviewed by an AI specialist</sub>
+
+**🟡 Which first treatment for Waldenstrom macroglobulinemia, or keep watching?**
+
+- *When:* Choose treatment
+- *Options:* watch if no symptoms / continuous BTK inhibitor / bendamustine plus rituximab / proteasome inhibitor-based treatment
+- *It depends on:* symptoms and hemoglobin, IgM level and flare risk, MYD88 and CXCR4 results, heart rhythm or bleeding problem, nerve damage, preference on duration
+- *AI today:* Early research
+- *Guidance to check:* NCCN: Waldenstrom macroglobulinemia
+- *Documents:* [Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma, Version 2.2024, NCCN Clinical…](https://doi.org/10.6004/jnccn.2024.0001) (2024)
+- <sub>`hemato-255`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+193 of 253 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 119 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026) | FDA | 17 | AI opened the full text |
+| [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014) | NIH (NHLBI) | 9 | AI saw it only in search results |
+| [Clinical Guide to Transfusion, Chapter 10: Transfusion reactions](https://profedu.blood.ca/en/node/991032224) (2022) | Canadian Blood Services | 7 | AI opened the full text |
+| [Health Supervision for Children and Adolescents With Sickle Cell Disease: Clinical Report](https://www.hscsnhealthplan.org/sites/default/files/SCD%20-%20Health%20Supervision%20for%20Children%20%26%20Adolescents%20with%20SCD.pdf) (2024) | AAP | 6 | AI opened the full text |
+| [ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003264) (2021) | ASH/ISTH/NHF/WFH | 5 | AI read the summary |
+| [American Society of Hematology 2026 guidelines for frontline management of acute lymphoblastic leukemia in adolescents and young adults](https://doi.org/10.1182/bloodadvances.2021006469) (2026) | ASH | 5 | AI opened the full text |
+| [American Society of Hematology 2026 guidelines for the diagnosis and management of severe and very severe acquired aplastic anemia](https://doi.org/10.1182/bloodadvances.2025019051) (2026) | ASH | 5 | AI opened the full text |
+| [Chronic Myeloid Leukemia, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0007) (2024) | NCCN | 5 | AI read the summary |
+| [MASAC Document 299: Recommendations Concerning Products Licensed for the Treatment of Hemophilia and Selected Disorders of the Coagulation System](https://www.bleeding.org/sites/default/files/document/files/MASAC-Products-Licensed.pdf) (2026) | NBDF | 5 | AI opened the full text |
+| [Myelodysplastic Syndromes: 2026 Update on Diagnosis, Risk-Stratification and Management](https://doi.org/10.1002/ajh.70405) (2026) | Am J Hematol review | 5 | AI read the summary |
+| [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025) | AABB/ICTMG | 5 | AI read the summary |
+| [Treatment of Multiple Myeloma: ASCO-Ontario Health (Cancer Care Ontario) Living Guideline](https://doi.org/10.1200/jco-25-02587) (2026) | ASCO and Ontario Health | 5 | AI read the summary |
+| [2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic purpura](https://doi.org/10.1016/j.jtha.2025.06.002) (2025) | ISTH | 4 | AI opened the full text |
+| [American Society of Hematology 2018 guidelines for management of venous thromboembolism: optimal management of anticoagulation therapy](https://doi.org/10.1182/bloodadvances.2018024893) (2018) | ASH | 4 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020) | ASH | 4 | AI opened the full text |
+| [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and second-line therapy for adults with primary ITP](https://doi.org/10.1182/bloodadvances.2026021269) (2026) | ASH | 4 | AI opened the full text |
+| [Canadian Hematology Consensus Group (CHCG) Recommendations for First-Line Management of Diffuse Large B-Cell Lymphoma](https://doi.org/10.3390/curroncol33110644) (2026) | Canadian Hematology Consensus Group | 4 | AI opened the full text |
+| [Management of Acute Myeloid Leukemia in Older Patients: An Updated Canadian Consensus](https://doi.org/10.3390/curroncol33070429) (2026) | Canadian Leukemia Study Group | 4 | AI opened the full text |
+| [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2020.04.053) (2020) | ACC | 3 | AI saw it only in search results |
+| [2027 ELN Recommendations for the Diagnosis and Management of Acute Myeloid Leukemia in Adults](https://doi.org/10.1182/blood.2026036780) (2026) | ELN | 3 | AI read the summary |
+| [AGA Clinical Practice Update on Management of Iron Deficiency Anemia: Expert Review](https://doi.org/10.1016/j.cgh.2024.03.046) (2024) | AGA | 3 | AI read the summary |
+| [ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003265) (2021) | ASH/ISTH/NHF/WFH | 3 | AI read the summary |
+| [ASTCT Consensus Grading for Toxicities after Immune Effector Cell Therapy](https://doi.org/10.1016/j.jtct.2026.05.020) (2026) | ASTCT | 3 | AI read the summary |
+| [Acute Promyelocytic Leukemia, Clinical Practice LYHE-008, Version 3](https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-lyhe008-apl.pdf) (2025) | Cancer Care Alberta | 3 | AI opened the full text |
+| [American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia](https://doi.org/10.1182/bloodadvances.2018024489) (2018) | ASH | 3 | AI read the summary |
+| [American Society of Hematology 2019 guidelines for immune thrombocytopenia](https://doi.org/10.1182/bloodadvances.2019000966) (2019) | ASH | 3 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism](https://doi.org/10.1182/bloodadvances.2020001830) (2020) | ASH | 3 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis, and treatment of cerebrovascular disease in children and adults](https://doi.org/10.1182/bloodadvances.2019001142) (2020) | ASH | 3 | AI read the summary |
+| [American Society of Hematology 2025 guidelines for treating newly diagnosed acute myeloid leukemia in older adults](https://doi.org/10.1182/bloodadvances.2025017934) (2026) | ASH | 3 | AI opened the full text |
+| [American Society of Hematology 2026 guidelines for the management of myelofibrosis in adults](https://doi.org/10.1182/bloodadvances.2026021650) (2026) | ASH | 3 | AI opened the full text |
+| [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2021.07.055) (2021) | CHEST | 3 | AI read the summary |
+| [Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma: Mayo Clinic Systematic Management and Risk-Adapted Therapy for Lymphoid Malignancies (lySMART) Consensus Guidelines 2026](https://doi.org/10.1016/j.mayocp.2026.03.001) (2026) | Mayo Clinic | 3 | AI read the summary |
+| [Diagnosis and treatment of autoimmune hemolytic anemia in adults: Recommendations from the First International Consensus Meeting](https://doi.org/10.1016/j.blre.2019.100648) (2020) | First International Consensus Meeting | 3 | AI read the summary |
+| [Expert Consensus on the Diagnosis and Monitoring of Paroxysmal Nocturnal Hemoglobinuria (PNH): An Algorithmic Approach in an Era of New Treatments](https://doi.org/10.1111/ejh.70294) (2027) | Italian expert panel | 3 | AI opened the full text |
+| [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach From the Writing Committee of the American Society for Apheresis: The Tenth Special Issue](https://doi.org/10.1002/jca.70141) (2026) | ASFA | 3 | AI read the summary |
+| [Hodgkin Lymphoma, Version 1.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0006) (2026) | NCCN | 3 | AI read the summary |
+| [IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria](https://doi.org/10.1002/ajh.70561) (2026) | International PNH Interest Group | 3 | AI read the summary |
+| [MASAC Document 265: Guidelines for Pregnancy and Perinatal Management of Women with Inherited Bleeding Disorders and Carriers of Hemophilia A or B](https://www.bleeding.org/sites/default/files/document/files/265_0.pdf) (2021) | NBDF | 3 | AI opened the full text |
+| [MASAC Document 292: Clinical Practice Recommendations on the Off-Label Use of Emicizumab for the Treatment of Acquired Hemophilia A](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-292-national-bleeding-disorder-clinical-practice-recommendations-on-the-off-label-use-of-emicizumab-for-the-treatment-of-acquired-hemophilia-a) (2025) | NBDF | 3 | AI opened the full text |
+| [MASAC Document 295: Recommendation on the Use and Management of Antithrombin Inhibitor](https://www.bleeding.org/healthcare-professionals/guidelines-on-care/masac-documents/masac-document-295-recommendation-on-the-use-and-management-of-antithrombin-inhibitor) (2025) | NBDF | 3 | AI opened the full text |
+| [NCCN Guidelines® Insights: Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma, Version 2.2026](https://doi.org/10.6004/jnccn.2026.0012) (2026) | NCCN | 3 | AI read the summary |
+| [Preoperative diagnosis and management of inherited bleeding disorders in female adolescents and adults](https://doi.org/10.1503/cjs.005922) (2023) | Canadian Journal of Surgery (review) | 3 | AI opened the full text |
+| [TIF Guidelines for the Management of Transfusion-Dependent β-Thalassemia](https://doi.org/10.1002/hem3.70095) (2025) | Thalassaemia International Federation | 3 | AI saw it only in search results |
+| [ASTCT Clinical Practice Recommendations for Transplantation and Cellular Therapies in Diffuse Large B Cell Lymphoma](https://doi.org/10.1016/j.jtct.2023.06.012) (2023) | ASTCT | 2 | AI read the summary |
+| [Allogeneic Hematopoietic Cell Transplantation for the Treatment of Severe Aplastic Anemia: Evidence-Based Guidelines From the American Society for Transplantation and Cellular Therapy](https://doi.org/10.1016/j.jtct.2024.09.017) (2024) | ASTCT | 2 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: management of acute and chronic pain](https://doi.org/10.1182/bloodadvances.2020001851) (2020) | ASH | 2 | AI opened the full text |
+| [American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing](https://doi.org/10.1182/bloodadvances.2023010177) (2023) | ASH | 2 | AI opened the full text |
+| [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5) | AABB and others | 2 | AI opened the full text |
+| [Clinical Management of Acute Graft-Versus-Host Disease: An Evidence-Based Review from the ASTCT Committee on Practice Guidelines](https://doi.org/10.1016/j.jtct.2026.04.053) (2026) | ASTCT | 2 | AI read the summary |
+| [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic Lymphohistiocytosis in Critically Ill Children and Adults](https://doi.org/10.1097/ccm.0000000000005361) (2022) | Histiocyte Society, endorsed by SCCM | 2 | AI read the summary |
+| [Consult Series #68: Sickle cell disease in pregnancy](https://www.smfm.org/news/smfm-consult-series-68--sickle-cell-disease-in-pregnancy) (2023) | SMFM | 2 | AI saw it only in search results |
+| [Expanded Clinical Pharmacogenetics Implementation Consortium Guideline for Medication Use in the Context of G6PD Genotype](https://doi.org/10.1002/cpt.2735) (2023) | CPIC | 2 | AI opened the full text |
+| [Expert consensus guidelines: Intravenous iron uses, formulations, administration, and management of reactions](https://doi.org/10.1002/ajh.27220) (2024) | US expert panel | 2 | AI read the summary |
+| [FDA Approves First Gene Therapy for Young Children with Sickle Cell Disease](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease) (2026) | FDA | 2 | AI opened the full text |
+| [FDA Expands Caplacizumab Use in aTTP Without Plasma Exchange](https://www.pharmacytimes.com/view/fda-expands-caplacizumab-use-in-attp-without-plasma-exchange) (2026) | FDA (reported by Pharmacy Times) | 2 | AI opened the full text |
+| [International Society on Thrombosis and Haemostasis clinical practice guideline for treatment of congenital hemophilia A and B based on the Grading of Recommendations Assessment, Development, and Evaluation methodology](https://doi.org/10.1016/j.jtha.2024.05.026) (2024) | ISTH | 2 | AI read the summary |
+| [Intravenous iron administration and management of adverse events: a systematic review and Network for the Advancement of Patient Blood Management, Haemostasis and Thrombosis consensus recommendations](https://doi.org/10.1016/j.bja.2026.04.073) (2026) | NATA | 2 | AI read the summary |
+| [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2026.11.048) (2026) | CHEST | 2 | AI read the summary |
+| [NCCN Guidelines® Insights: Myelodysplastic Syndromes, Version 2.2025](https://doi.org/10.6004/jnccn.2025.0013) (2025) | NCCN | 2 | AI read the summary |
+| [National Alliance of Sickle Cell Centers Consensus Recommendations on Sickle Cell Disease Health Maintenance: A Consensus Statement](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2841331) (2025) | National Alliance of Sickle Cell Centers | 2 | AI opened the full text |
+| [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 2 | AI read the summary |
+| [Red Cell Transfusion in Acute Myocardial Infarction: AABB International Clinical Practice Guidelines](https://doi.org/10.7326/annals-25-00706) (2025) | AABB | 2 | AI read the summary |
+| [Surgical and procedural bleed risk stratification for anticoagulated patients undergoing planned surgery: guidance from the ISTH SSC Subcommittee on Perioperative and Critical Care Thrombosis and Hemostasis](https://doi.org/10.1016/j.jtha.2025.12.031) (2026) | ISTH | 2 | AI read the summary |
+| [VENCLEXTA (venetoclax) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/208573s032lbl.pdf) (2026) | FDA | 2 | AI opened the full text |
+| [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2025.11.005) (2026) | AHA/ACC and partners | 1 | AI read the summary |
+| [510(k) K243144: X100 with Full Field Peripheral Blood Smear (PBS) Application](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243144.pdf) (2025) | FDA | 1 | AI saw it only in search results |
+| [AGA Clinical Practice Update on Management of Portal Vein Thrombosis in Patients With Cirrhosis: Expert Review](https://doi.org/10.1053/j.gastro.2024.10.038) (2025) | AGA | 1 | AI read the summary |
+| [AQVESME (mitapivat) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216196Orig1s007lbl.pdf) (2026) | FDA | 1 | AI saw it only in search results |
+| [Allogeneic Hematopoietic Cell Donor Selection: Contemporary Guidelines from the NMDP/CIBMTR](https://doi.org/10.1016/j.jtct.2025.07.004) (2025) | NMDP and CIBMTR | 1 | AI opened the full text |
+| [American Society of Hematology 2018 guidelines for management of venous thromboembolism: diagnosis of venous thromboembolism](https://doi.org/10.1182/bloodadvances.2018024828) (2018) | ASH | 1 | AI read the summary |
+| [American Society of Hematology 2018 guidelines for management of venous thromboembolism: venous thromboembolism in the context of pregnancy](https://doi.org/10.1182/bloodadvances.2018024802) (2018) | ASH | 1 | AI read the summary |
+| [American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and kidney disease](https://doi.org/10.1182/bloodadvances.2019000916) (2019) | ASH | 1 | AI opened the full text |
+| [American Society of Hematology 2021 guidelines for sickle cell disease: stem cell transplantation](https://doi.org/10.1182/bloodadvances.2021004394c) (2021) | ASH | 1 | AI read the summary |
+| [American Society of Hematology 2026 guidelines for diagnosis of iron deficiency](https://doi.org/10.1182/bloodadvances.2025015950) (2026) | ASH | 1 | AI opened the full text |
+| [American Society of Hematology 2026 guidelines for management of relapsed/refractory acute lymphoblastic leukemia in adolescents and young adults](https://doi.org/10.1182/bloodadvances.2021006479) (2026) | ASH | 1 | AI opened the full text |
+| [American Society of Hematology 2026 guidelines on diagnosis of light chain amyloidosis](https://doi.org/10.1182/bloodadvances.2025017073) (2026) | ASH | 1 | AI opened the full text |
+| [American Society of Hematology/International Society on Thrombosis and Haemostasis 2024 updated guidelines for treatment of venous thromboembolism in pediatric patients](https://doi.org/10.1182/bloodadvances.2024015328) (2025) | ASH/ISTH | 1 | AI opened the full text |
+| [American Society of Transplantation and Cellular Therapy Clinical Practice Recommendations for Transplantation in Classical Hodgkin Lymphoma](https://doi.org/10.1016/j.jtct.2025.12.944) (2026) | ASTCT | 1 | AI read the summary |
+| [Anticoagulation for stroke prevention in atrial fibrillation and treatment of venous thromboembolism and portal vein thrombosis in cirrhosis: guidance from the SSC of the ISTH](https://doi.org/10.1016/j.jtha.2024.05.023) (2024) | ISTH | 1 | AI read the summary |
+| [Association Bulletin #24-02: Use of Rh Immune Globulin and Considerations in the Setting of Supply Shortages and Limited Availability](https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab24-02.pdf) (2024) | AABB | 1 | AI saw it only in search results |
+| [B-Cell Lymphomas, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2026.0042) (2026) | NCCN | 1 | AI read the summary |
+| [BioMarin pulls Roctavian hemophilia A gene therapy from US market](https://www.bleeding.org/news/biomarin-pulls-roctavian-hemophilia-a-gene-therapy-from-us-market) (2026) | NBDF | 1 | AI saw it only in search results |
+| [Canadian Hematology Consensus Group Recommendations for the Management of Relapsed and/or Refractory Follicular Lymphoma](https://doi.org/10.3390/curroncol33080451) (2026) | Canadian Hematology Consensus Group | 1 | AI opened the full text |
+| [Clinical Practice Recommendations on the Role Of Allogeneic Hematopoietic Cell Transplantation and Chimeric Antigen Receptor T-Cell Therapy in Patients With Chronic Lymphocytic Leukemia on Behalf of the American Society for Transplantation and Cellular Therapy](https://doi.org/10.1016/j.jtct.2025.06.002) (2025) | ASTCT | 1 | AI read the summary |
+| [Clonal Hematopoiesis of Indeterminate Potential and Clonal Cytopenias of Undetermined Significance: 2026 Update on Clinical Associations and Management Recommendations](https://doi.org/10.1002/ajh.70205) (2026) | Am J Hematol review | 1 | AI read the summary |
+| [Diagnosis and management of cold agglutinin disease](https://doi.org/10.1182/hematology.2025000718) (2025) | ASH Education Program | 1 | AI read the summary |
+| [Direct Oral Anticoagulants in Primary and Secondary Prevention of Thrombotic Events: 2026 ACC Scientific Statement: A Report of the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.05.033) (2026) | ACC | 1 | AI read the summary |
+| [Erdheim-Chester disease: consensus recommendations for evaluation, diagnosis, and treatment in the molecular era](https://doi.org/10.1182/blood.2019003507) (2020) | Erdheim-Chester Disease Global Alliance | 1 | AI read the summary |
+| [Establishing Absolute Neutrophil Count and White Blood Cell Count Reference Intervals for the Duffy Null Population](https://doi.org/10.1182/bloodadvances.2026020900) (2026) | Multicenter US study | 1 | AI read the summary |
+| [FDA Approves First Drug for Warm Autoimmune Hemolytic Anemia](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-warm-autoimmune-hemolytic-anemia) (2026) | FDA | 1 | AI opened the full text |
+| [FDA Approves First-of-its-Kind Drug for Polycythemia Vera](https://www.aabb.org/news-resources/news/article/2026/08/31/fda-approves-first-of-its-kind-drug-for-polycythemia-vera) (2026) | AABB (FDA news) | 1 | AI saw it only in search results |
+| [FDA Approves Luspatercept-aamt as First-Line Treatment for Adult Patients With Lower-Risk MDS and Anemia Who May Require Transfusions](https://ascopost.com/news/august-2023/fda-approves-luspatercept-aamt-as-first-line-treatment-for-adult-patients-with-lower-risk-mds-and-anemia-who-may-require-transfusions) (2023) | ASCO Post (FDA news) | 1 | AI saw it only in search results |
+| [FDA Approves New Treatment for Essential Thrombocythemia](https://www.aabb.org/news-resources/news/article/2026/09/02/fda-approves-new-treatment-for-essential-thrombocythemia) (2026) | AABB (FDA news) | 1 | AI saw it only in search results |
+| [FDA approves first drug to treat serious complication of stem cell transplant](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-drug-treat-serious-complication-stem-cell-transplant) (2026) | FDA | 1 | AI saw it only in search results |
+| [FDA approves imetelstat for low- to intermediate-1 risk myelodysplastic syndromes with transfusion-dependent anemia](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-imetelstat-low-intermediate-1-risk-myelodysplastic-syndromes-transfusion-dependent) (2024) | FDA | 1 | AI saw it only in search results |
+| [First Line Treatment of Newly Diagnosed Transplant Eligible Multiple Myeloma Recommendations From a Canadian Consensus Guideline Consortium](https://doi.org/10.1016/j.clml.2024.10.012) (2025) | Canadian Consensus Guideline Consortium | 1 | AI read the summary |
+| [Hematopoietic Cell Transplantation in the Management of Myelodysplastic Syndrome: An Evidence-Based Review from the American Society for Transplantation and Cellular Therapy Committee on Practice Guidelines](https://doi.org/10.1016/j.jtct.2022.11.014) (2023) | ASTCT | 1 | AI read the summary |
+| [How do we manage hyperhemolysis syndrome](https://doi.org/10.1111/trf.17995) (2024) | Transfusion (single center) | 1 | AI read the summary |
+| [International Myeloma Working Group Recommendations for the Diagnosis and Management of Solitary Plasmacytomas](https://doi.org/10.1200/jco-26-00410) (2026) | International Myeloma Working Group | 1 | AI opened the full text |
+| [International expert consensus recommendations for the diagnosis and treatment of Langerhans cell histiocytosis in adults](https://doi.org/10.1182/blood.2021014343) (2022) | Histiocyte Society | 1 | AI opened the full text |
+| [Management of iron deficiency in children, adults, and pregnant individuals: evidence-based and expert consensus recommendations](https://doi.org/10.1016/s2352-3026%2825%2900038-9) (2025) | OHSU Iron Consortium | 1 | AI read the summary |
+| [Management of multiple myeloma-related renal impairment: recommendations from the International Myeloma Working Group](https://doi.org/10.1016/s1470-2045%2823%2900223-1) (2023) | IMWG | 1 | AI read the summary |
+| [Molecular-Based Ecosystem to Improve Personalized Medicine in Chronic Myelomonocytic Leukemia](https://doi.org/10.1200/jco-25-02116) (2026) | J Clin Oncol study | 1 | AI read the summary |
+| [NCCN Guidelines® Insights: Acute Myeloid Leukemia, Version 3.2026](https://doi.org/10.6004/jnccn.2026.0028) (2026) | NCCN | 1 | AI read the summary |
+| [NCCN Guidelines® Insights: Systemic Mastocytosis, Version 3.2024](https://doi.org/10.6004/jnccn.2024.0030) (2024) | NCCN | 1 | AI read the summary |
+| [Package Insert and Medication Guide - CARVYKTI](https://www.fda.gov/media/156560/download) (2025) | FDA | 1 | AI saw it only in search results |
+| [Pediatric Acute Lymphoblastic Leukemia, Version 2.2025, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2025.0006) (2025) | NCCN | 1 | AI read the summary |
+| [REVUFORJ (revumenib) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/218944s000lbl.pdf) (2024) | FDA | 1 | AI saw it only in search results |
+| [Red Blood Cell Transfusion: 2023 AABB International Guidelines](https://doi.org/10.1001/jama.2023.12914) (2023) | AABB | 1 | AI read the summary |
+| [The American Venous Forum clinical practice guideline on the care of patients with upper extremity deep venous thrombosis](https://doi.org/10.1016/j.jvsv.2026.102461) (2026) | AVF | 1 | AI opened the full text |
+| [The IPTA Nashville consensus conference on post-transplant lymphoproliferative disorders after solid organ transplantation in children: IV-consensus guidelines for the management of post-transplant lymphoproliferative disorders in children and adolescents](https://doi.org/10.1111/petr.14781) (2024) | International Pediatric Transplant Association | 1 | AI read the summary |
+| [The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia](https://doi.org/10.1213/ane.0000000000005355) (2021) | SOAP | 1 | AI read the summary |
+| [The role of complement in kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2024.05.015) (2024) | KDIGO | 1 | AI read the summary |
+| [The transfusion management of beta thalassemia in the United States](https://pmc.ncbi.nlm.nih.gov/articles/9292563) (2021) | Thalassemia Western Consortium | 1 | AI opened the full text |
+| [Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.1](https://doi.org/10.1200/jco-26-01139) (2026) | ASCO | 1 | AI saw it only in search results |
+| [Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3](https://doi.org/10.1200/jco-26-02399) (2027) | ASCO | 1 | AI saw it only in search results |
+| [Use of direct oral anticoagulants in patients with obesity for treatment and prevention of venous thromboembolism: Updated communication from the ISTH SSC Subcommittee on Control of Anticoagulation](https://doi.org/10.1111/jth.15358) (2021) | ISTH | 1 | AI read the summary |
+| [Use of factor concentrates for the management of perioperative bleeding: guidance from the ISTH SSC Subcommittee on Perioperative and Critical Care Thrombosis and Hemostasis](https://doi.org/10.1016/j.jtha.2026.07.030) (2026) | ISTH | 1 | AI read the summary |
+| [Waldenström Macroglobulinemia/Lymphoplasmacytic Lymphoma, Version 2.2024, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2024.0001) (2024) | NCCN | 1 | AI read the summary |
 
 </details>
 
@@ -770,11 +2831,13 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Delay elective major surgery to treat anemia found at the preoperative visit? ([Anesthesia and pain](anesthesia-and-pain.md))
+- Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain? ([Cardiology](cardiology.md))
 - Activate massive transfusion now, or give red cells guided by tests? ([Critical care](critical-care.md))
 - Reverse a direct oral anticoagulant or stop it and support when bleeding is serious? ([Emergency medicine](emergency-medicine.md))
 - Give a medical inpatient heparin injections to prevent clots? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
+- Give preventive heparin during pregnancy after a past clot or with an inherited clotting disorder? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
 - Test a teenager with heavy periods for a bleeding disorder before starting hormones? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
 - Can this patient with low neutrophils and fever go home on oral antibiotics? ([Oncology](oncology.md))
 - Start a preventive anticoagulant in an outpatient beginning chemotherapy? ([Oncology](oncology.md))
 - Use a direct oral anticoagulant or injected heparin for a new clot in someone with cancer? ([Oncology](oncology.md))
-- Escalate beyond anticoagulation for a normotensive pulmonary embolism with right heart strain? ([Pulmonology and sleep](pulmonology-and-sleep.md))

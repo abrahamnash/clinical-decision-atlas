@@ -1,0 +1,23 @@
+toxicology-and-poisoning: specialist review
+Counts: 247 rows read; 204 accepted as they stand; 43 fixed; 0 dropped; 9 added. check.py review: OK.
+Fix types: 27 guideline id on file not attached; 7 wrong body or Local policy where guidance exists; 3 options or inputs out of date or incomplete (dimercaprol x2, potassium iodide); 2 missing deciding fact (carboxyhemoglobin, olanzapine product); 3 stage or kind; 1 oversight raised to C.
+Added: child lead chelation, worker lead removal, metformin dialysis, cyproheptadine, neuroleptic malignant syndrome against serotonin toxicity, button battery, botulism antitoxin, torsades after overdose, workplace drug test verification.
+
+Facts looked up (9 searches)
+1. Dimercaprol (BAL in Oil): sole maker Akorn closed February 2023; ASHP lists it as no longer available. Rows 107 and 126 rewritten. https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=659 ; https://mnpoison.org/wp-content/uploads/Dimercaprol-Shortage-Guidance.pdf ; https://pubmed.ncbi.nlm.nih.gov/37843802/
+2. Physostigmine: last imported Anticholium lot expired May 2026, no more imports planned. Row 15 already conditions on in-date stock; left. https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=721
+3. ASAM "Clinical Considerations: Medetomidine Intoxication and Withdrawal" released 10 November 2026; confirms the source on rows 118-119 and now row 150. https://psychiatrictimes.com/view/new-national-guidance-for-managing-medetomidine-intoxication-and-withdrawal ; https://www.statnews.com/2026/11/13/medetomidine-withdrawal-asam-new-treatment-guidance/
+4. Subcutaneous monthly olanzapine (Weltruza, Teva) approved October 2026 with no post-injection observation; the pamoate product keeps its three-hour rule. Row 22 inputs changed. https://psychiatrictimes.com/view/olanzapine-lai-weltruza-receives-fda-approval-for-schizophrenia
+5. Intravenous silibinin still not FDA approved; emergency access only. Row 138 already lists access as an input; left. https://consultqd.clevelandclinic.org/treating-amanita-mushroom-toxicity-in-children
+6. Black widow antivenin: Merck sole supplier, low inventory, two doses per order (ASHP, March 2026). Row 211 already has supply as an input; left. https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=61
+7. National Capital Poison Center button battery guideline (honey or sucralfate before removal) is current; basis of the added row. https://www.poison.org/battery/guideline
+8. New approvals search: only another over-the-counter naloxone spray (Rextovy, June 2026); no new antidote or antivenom that changes a row. https://www.healio.com/news/primary-care/20260625/fda-approves-rextovy-a-third-nonprescription-naloxone-nasal-spray-for-opioid-overdoses
+9. Coral snake antivenin: still a single lot on extended expiry; id C16 attached to row 203.
+
+For a human specialist to check first
+- Rows 107 and 126: my chelator options without dimercaprol (edetate calcium plus succimer; unithiol when obtainable) rest on shortage guidance and case reports, not a guideline.
+- Row 204: I cited the ACMT/AACT Choosing Wisely fasciotomy item from memory; guide A31's note lists only phenytoin and metal tests.
+- Added torsades and workplace drug-test rows cite AHA life support and HHS/DOT rules with no document on file; the lead rows cite AAP, CDC, OSHA and ACOEM likewise.
+- Near pairs I kept as distinct: 148 and 153 (naloxone, awake versus breathing), 19 and 29 (bicarbonate by drug class), 109 and 110 (lithium acute versus long-term), 2 and 3 (acetaminophen nomogram).
+- Rows 166 and 244 keep "predict" at maturity 2 (lymphocyte kinetics; paraquat severity index); confirm these count as validated for the question.
+- Row 15: with no physostigmine left in date, consider dropping its third option at the next pass.

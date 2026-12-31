@@ -1,0 +1,25 @@
+z1-01|Needs a fix|Real referral decision and CAR-T remains investigational in lupus, but approved biologic options are missing and the source is not a guideline.|Add option "anifrolumab, belimumab or voclosporin if not yet tried"; change source to ACR-Rheum 2025 lupus and lupus nephritis guidelines.
+z1-02|Right|Real primary care choice; prior steroid use, failed antifungal and extent truly change testing; CDC guidance on resistant tinea is current.|
+z1-03|Right|Diagnostic paracentesis on admission is standard; inputs and antibiotic fallback are realistic; clinician decides is safe.|
+z1-04|Right|Anastomotic stricture after bypass; thiamine before dilation and marginal ulcer are correctly captured; options realistic.|
+z1-05|Needs a fix|Real decision, but TP53 status selects the regimen, not whether to start; the governing criteria are iwCLL active-disease criteria.|Replace TP53 status with "bulky or progressive spleen"; add iwCLL 2018 as source beside NCCN.
+z1-06|Right|Genuine liver pathology dilemma; histology, serology and drug history drive it; reporting both and phoning is realistic.|
+z1-07|Needs a fix|Real vasoplegic amlodipine scenario, but AHA 2023 first-line high-dose insulin and calcium are absent from options.|Add option "high-dose insulin with calcium"; name source as AHA 2023 focused update on poisoning.
+z1-08|Needs a fix|Real MR safety screening decision with sound options, but it is a test-selection decision, not triage.|Change stage from 2 to 3.
+z1-09|Right|Real occupational decision; hives or wheeze versus dry rash changes testing; options realistic. NIOSH alert is old but still posted.|
+z1-10|Right|Matches WMS 2024: clear blisters may be drained, bloody ones left, field setting argues for leaving intact.|
+z1-11|Right|Matches ACR 2022 glucocorticoid osteoporosis guidance for people of childbearing potential; inputs and options sound.|
+z1-12|Right|Raised INR does not protect from clots; platelets, bleeding and varices decide; options and sources are appropriate.|
+z1-13|Right|Real anesthetic choice; listed contraindications are the correct ones; no single guideline governs, so local policy is acceptable.|
+z1-14|Right|Pre-collapse joint preservation is a real choice; inputs correct; ARCO 2026 guideline was adopted by AAOS, so source stands.|
+z1-15|Right|Prognostic disclosure in isolated REM sleep behavior disorder is value-laden; ask-first approach and AASM 2023 source are right.|
+z1-16|Right|Matches alteplase label practice for pulmonary embolism; inputs and options realistic; AHA/ACC 2026 guideline is current.|
+z1-17|Right|Real pediatric hematology decision; age, recurrence and vaccines drive it; transfusion bridge and watchful options are complete.|
+z1-18|Right|Current: sepiapterin approved 2025, pegvaliase extended to age 12 in February 2026; inputs and options sound.|
+z1-19|Right|Real laboratory problem; recent oral Xa inhibitor and lupus anticoagulant explain discordance; ISTH SSC 2025 communication exists.|
+z1-20|Right|Real decision; QT, setting and goals separate methadone from alpha-2 agonists; in-hospital opioid option is lawful and realistic.|
+z1-21|Right|Core endodontic decision; restorability, bone support, cracks and antiresorptive or radiation history change the answer.|
+z1-22|Needs a fix|Real decision with good inputs, but kidney guidance is KDIGO 2024, not NKF, and avacopan as steroid-sparing partner is missing.|Change "NKF: ANCA vasculitis" to "KDIGO 2024: ANCA-associated vasculitis"; add avacopan with rituximab to options.
+z1-23|Right|Least-restrictive-alternative choice is real, jurisdiction-specific and correctly left to clinician and court; options complete.|
+z1-24|Right|Real counseling decision resting on values; options and AHA and ACOG sources are appropriate; clinician decides.|
+z1-25|Right|B6 toxicity neuropathy is real; total dose, duration and competing causes change the plan; options acceptable.|

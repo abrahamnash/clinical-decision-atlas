@@ -1,0 +1,50 @@
+gastroenterology-and-liver: specialist review notes
+
+COUNTS
+309 rows reviewed. Accepted as they stand 228. Fixed 80. Dropped 1. Added 9. check.py review: OK.
+Of the 80 fixes: 64 attach a guideline id already on file to a row that had none or lacked the fitting one;
+16 change content (2 Local policy rows given a real body, 3 wrong or outdated bodies, 4 stage, 2 ai_task,
+2 oversight raised to C, 1 unsafe/narrowed option removed, 1 merged near duplicate, 1 newer guidance cited).
+Dropped: row 157 (same question as 158 and 159; row 159 rewritten to name terlipressin and its label).
+Added: low-risk upper GI bleed discharge (Glasgow-Blatchford), locoregional treatment of liver cancer, recurrent
+C. difficile, hemochromatosis, mild diverticulitis antibiotics, alcohol use disorder drugs in cirrhosis, liver adenoma,
+feeding tube in advanced dementia, Wilson disease testing.
+
+FACTS LOOKED UP (9 searches, no pages fetched)
+1. Bulevirtide (Hepcludex) got FDA accelerated approval 22 May 2026 for chronic hepatitis delta, adults without cirrhosis
+   or with compensated cirrhosis; boxed warning on stopping. Row 150 stands.
+   https://fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection
+   https://www.hcplive.com/view/bulevirtide-historic-first-fda-approval-chronic-hepatitis-delta
+2. Olezarsen (Tryngolza) approved June 2026 to cut triglycerides and acute pancreatitis risk in severe
+   hypertriglyceridemia. Row 29 stands.
+   https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-shown-reduce-risk-acute-pancreatitis-adults-severe-hypertriglyceridemia
+3. NaviCam ProScan: De Novo DEN230027, AI-assisted reading aid for small bowel capsule studies done for suspected
+   small bowel bleeding in adults; not stand-alone. Row 222 maturity 3 stands.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf23/DEN230027.pdf
+4. GI Genius: FDA indication is detection only; FDA states it does not characterize lesions. Row 89 maturity 3 stands;
+   row 93 (remove or leave) correctly stays at 2, not 3.
+   https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-first-device-uses-artificial-intelligence-help-detect-potential-signs-colon
+5. Obefazimod: application submitted to FDA late 2026, not approved. Not added to ulcerative colitis rows.
+   https://www.rttnews.com/3725424/abivax-abvx-submits-fda-application-for-obefazimod-in-ulcerative-colitis.aspx
+   Stelara pediatric Crohn's (15 April 2026) and pediatric colitis approvals confirmed (row 114).
+   https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-stelara-pediatric-ulcerative-colitis
+6. Fatty liver drugs: still only resmetirom and semaglutide approved; FGF21 drugs and survodutide not approved. Row 136 stands.
+   https://www.hcplive.com/view/mash-masld-in-2025-year-in-review
+7. Recurrent C. difficile: bezlotoxumab discontinued 31 Jan 2025; AGA 2026 update advises microbiota products or stool
+   transplant after a second recurrence. Used for the new row (bezlotoxumab left out).
+   https://www.epocrates.com/online/article/aga-updates-c-diff-care-with-focus-on-recurrence-prevention
+   https://www.cambridge.org/core/journals/antimicrobial-stewardship-and-healthcare-epidemiology/article/navigating-recurrent-clostridioides-difficile-infection-without-bezlotoxumab-potential-challenges-ahead/C9F684F7BC172B2F9C8F5D906EC566FD
+8. Eluxadoline: one patient-information page says the brand is no longer marketed; the maker's label is still posted.
+   Unresolved, row 182 left unchanged.
+   https://www.saintlukeskc.org/node/63957   https://www.rxabbvie.com/pdf/viberzi_pi.pdf
+9. AASLD 2024 portal hypertension guidance: search did not confirm a pediatric section (an AASLD teaching page says
+   pediatric primary prophylaxis lacks consensus). Row 303 source changed on my recollection, not on a page read.
+   https://aasld.org/liver-fellow-network/core-series/clinical-pearls/band-or-not-band-esophageal-varices-pediatric
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Row 303 (banding varices in children): confirm the AASLD portal hypertension guidance really covers children; if not, revert to Local policy.
+2. Row 182: confirm eluxadoline is still sold in the US; if not, remove the option.
+3. Row 86: I removed the vasopressin blocker option on the FDA liver warning; AASLD ascites guidance allows cautious short use. Confirm.
+4. Rows 41 and 219: autoimmune pancreatitis now cites ASGE solid pancreatic masses (partial fit); fever after Kasai stays Local policy because I know of no North American guidance.
+5. Rows 58 and 289: Rome Foundation and an FDA label stand in as sources for sphincter of Oddi pain and pediatric acute severe colitis; no North American guideline was on file.
+6. The 64 id-only attachments were matched by title and scope; many guides were opened as abstract only, so the exact recommendation was not verified. New rows on hemochromatosis, diverticulitis, liver adenoma, Wilson disease, C. difficile and feeding tubes have no guideline on file.

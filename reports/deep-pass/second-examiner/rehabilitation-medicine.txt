@@ -1,0 +1,40 @@
+rehabi-071	Alternative nerve procedure missing from options	Reroute the cut nerves during a planned amputation to prevent later nerve pain?
+rehabi-092	Kind wrong: starting training is not a referral	Start supervised strength training after a large burn, in a child or adult?
+rehabi-096	One option answered a different question	Refer for supervised exercise, or advise home exercise, during curative cancer treatment?
+rehabi-104	Second source covers non-walking children only	Constraint therapy or two-handed practice for a young child with one weak hand?
+rehabi-162	Maturity 2 without a validated tool for this question	Follow symptoms or the test grade when a mild nerve study does not fit severe hand numbness?
+rehabi-191	Values decide, so oversight C	Stop therapy when progress stalls, or keep going?
+rehabi-030	Stage wrong: delivery planning is a treatment choice	Plan delivery at a high-risk center for a pregnant woman with a high spinal cord injury?
+rehabi-233	Wrong problem; source was a panel, society guideline exists	Splint or operate on a low-energy leg fracture in a paralyzed patient?
+rehabi-235	Source does not address late missed injuries	Order x-rays when a confused brain injury patient guards or won't use a limb?
+rehabi-132	guideline id	Which test when hip motion drops but the first x-ray is normal after spinal cord injury?
+rehabi-004	guideline id	Give a fast blood pressure drug before the cause of a dysreflexia attack is found?
+rehabi-082	guideline id	What to check next when the catheter drains freely but the blood pressure stays high?
+rehabi-083	guideline id	Which fast-acting drug for a dysreflexia attack that persists after the first checks?
+rehabi-086	guideline id	Remove an infected baclofen pump or try to save it?
+rehabi-055	guideline id	Order MRI and stop running for an athlete with groin or shin pain and normal x-rays?
+rehabi-095	guideline id	Inject botulinum toxin for neck spasm years after head and neck radiation?
+rehabi-102	guideline id	Order a neck MRI when an adult with cerebral palsy loses walking or hand skill?
+rehabi-013	guideline id	Refer clumsy hands and an unsteady walk for spinal cord compression despite little neck pain?
+rehabi-110	guideline id	Order an MRI when concussion symptoms last months and the first CT was normal?
+rehabi-058	guideline id	Clear an athlete to return to contact sport after a concussion?
+rehabi-115	guideline id	Send a child back to school after concussion now, with supports, or keep home longer?
+rehabi-134	guideline id	Which injection or nerve procedure, if any, for knee arthritis pain despite exercise?
+rehabi-021	guideline id	Order an emergency MRI for back pain with new leg weakness or bladder trouble?
+rehabi-140	guideline id	Send a person with back pain and a high risk questionnaire score to psychology-informed therapy?
+rehabi-022	guideline id	Offer an epidural steroid injection for leg pain from a pinched lumbar nerve?
+rehabi-142	guideline id	Refer to an intensive team pain program instead of one more injection or drug?
+rehabi-143	guideline id	Which drug, if any, for chronic back pain when anti-inflammatory tablets fail or are unsafe?
+rehabi-151	guideline id	Place a feeding tube in motor neuron disease before breathing strength falls further?
+rehabi-023	guideline id	Order nerve conduction tests and needle study for hand numbness that looks typical for carpal tunnel?
+rehabi-170	guideline id	Prepare the bowel for colonoscopy at home or in hospital in a person with paralysis?
+rehabi-179	guideline id	Support eating by mouth when a patient accepts the risk of food entering the lungs?
+rehabi-180	guideline id	Take out a tracheostomy tube when swallowing is still unsafe after stroke or brain injury?
+rehabi-187	guideline id	Send a paralyzed patient with a deep pressure wound and fever to hospital tonight?
+rehabi-194	guideline id	Start a clot prevention drug in a rehab patient who cannot walk after a brain bleed?
+rehabi-209	guideline id	Prescribe high-dose folic acid before pregnancy when either partner has spina bifida?
+rehabi-041	guideline id	Order a spine MRI when strength or feeling worsens years after a spinal cord injury?
+rehabi-232	guideline id	Repeat the leg scan after a negative clot test when a paralyzed leg stays swollen?
+rehabi-234	guideline id	Stop or extend the blood thinner after a leg clot in the first year of paralysis?
+rehabi-052	guideline id	Repeat the head CT when a brain injury patient stops progressing in rehab?
+rehabi-238	guideline id	Stop the seizure-prevention drug a week after brain injury when no seizure has occurred?

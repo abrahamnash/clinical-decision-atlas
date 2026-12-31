@@ -1,0 +1,69 @@
+cardio-004	maturity 2 but no validated score for this question	Implant a permanent pacemaker or look for a reversible cause of heart block?
+cardio-006	maturity 2 but no validated score for this question	Add an SGLT2 inhibitor in heart failure with preserved ejection fraction?
+cardio-007	maturity 2 but no validated score for this question	Add hydralazine with a nitrate in reduced ejection fraction?
+cardio-010	maturity 2 but no validated score for this question	Which drug to add when LDL cholesterol stays above goal on the highest tolerated statin?
+cardio-013	maturity 2 but no validated score for this question	Remove the whole device system when a patient with a pacemaker has a bloodstream infection?
+cardio-017	maturity 2 but no validated score for this question	Order cardiac MRI or artery-wall imaging after a heart attack with no blocked artery?
+cardio-018	maturity 2 but no validated score for this question	Is a raised troponin a plaque-rupture heart attack, supply-demand mismatch or other heart injury?
+cardio-020	two options were the same action	Give clot-dissolving drugs or transfer for stenting when the nearest catheter lab is far away?
+cardio-021	maturity 2 but no validated score for this question	Also stent the other narrowed arteries after opening the one causing the heart attack?
+cardio-024	maturity 2 but no validated score for this question	Test small-vessel function and artery spasm when angina persists without a blocked artery?
+cardio-033	stroke versus bleeding trade-off rests on patient values	Start an anticoagulant for atrial fibrillation when bleeding risk is also high?
+cardio-037	maturity 2 but no validated score for this question	Does a long pause found on a heart monitor in a person without symptoms need treatment?
+cardio-040	guideline id	Add heart protection or ask for a different regimen before anthracycline chemotherapy?
+cardio-043	maturity 2 but no validated score for this question	Biopsy the heart when the bone scan is positive but a monoclonal protein is present?
+cardio-044	guideline id	Is this heart condition too risky for pregnancy or for delivery at a local hospital?
+cardio-050	guideline id	Use CT coronary angiography or stress imaging first for stable chest pain without known disease?
+cardio-051	maturity 2 but no validated score for this question	Choose PET, SPECT, stress echocardiogram or stress MRI in known coronary disease?
+cardio-052	guideline id	Is a moderate narrowing on CT coronary angiography limiting blood flow enough for catheterization?
+cardio-054	maturity 2 but no validated score for this question	Use imaging inside the artery to guide this stent, or rely on the angiogram alone?
+cardio-055	maturity 2 but no validated score for this question	Repeat stress testing after a stent or bypass when the patient has no symptoms?
+cardio-056	maturity 2 but no validated score for this question	Stop antiplatelet drugs in stable coronary disease when an anticoagulant is needed for life?
+cardio-059	maturity 2 but no validated score for this question	Close an atrial septal defect found in adulthood?
+cardio-060	cited bodies publish no guidance on infant septal defect closure	Close a ventricular septal defect in an infant now or wait for it to shrink?
+cardio-066	guideline id	Offer a defibrillator above the usual ejection fraction cutoff when a high-risk gene variant is found?
+cardio-067	guideline id	Is a low-flow alarm on an implanted heart pump due to dehydration, right heart failure, clot or bleeding?
+cardio-068	guideline id	Implant a long-term heart pump or wait for a transplant in end-stage heart failure?
+cardio-072	maturity 2 but no validated score for this question	Look for blocked coronary arteries in newly found reduced ejection fraction?
+cardio-076	maturity 2 but no validated score for this question	Switch from an ACE inhibitor to sacubitril-valsartan in reduced ejection fraction?
+cardio-079	maturity 2 but no validated score for this question	Add vericiguat, ivabradine or digoxin when heart failure worsens despite the core drugs?
+cardio-080	maturity 2 but no validated score for this question	Give intravenous iron in reduced ejection fraction with iron deficiency but no anemia?
+cardio-081	maturity 2 but no validated score for this question	Add finerenone, spironolactone or neither when ejection fraction is mildly reduced or preserved?
+cardio-082	maturity 2 but no validated score for this question	Start an incretin weight-loss drug for obesity with preserved ejection fraction heart failure?
+cardio-083	no validated score, and conduction system pacing option missing	Offer resynchronization pacing when the QRS is only moderately wide or not left bundle branch block?
+cardio-086	maturity 2 but no validated score for this question	Hold the ACE inhibitor or spironolactone when creatinine or potassium rises after starting it?
+cardio-087	guideline id	Pause trastuzumab when ejection fraction falls during breast cancer treatment?
+cardio-090	maturity 2 but no validated score for this question	Which treatment next when blood pressure stays high on three drugs?
+cardio-091	maturity 2 but no validated score for this question	Lower systolic pressure further in coronary disease when diastolic pressure is already low?
+cardio-094	maturity 2 but no validated score for this question	Intensify LDL cholesterol lowering because lipoprotein(a) is high?
+cardio-095	maturity 2 but no validated score for this question	Offer genetic testing and heart screening to relatives of someone with hypertrophic cardiomyopathy?
+cardio-107	return to sport is a follow-up decision, stage 9	When can an athlete return to sport after myocarditis?
+cardio-111	guideline id	Advise for or against another pregnancy after peripartum cardiomyopathy?
+cardio-114	maturity 2 but no validated score for this question	Delay noncardiac surgery because of a recent coronary stent?
+cardio-115	maturity 2 but no validated score for this question	Is a rising gradient across a tissue valve from clot, wear, infection or a valve that is too small?
+cardio-127	maturity 2 but no validated score for this question	Offer ablation, daily drugs or self-treatment for recurrent supraventricular tachycardia?
+cardio-134	maturity 2 but no validated score for this question	Which antiarrhythmic drug to use for rhythm control, and must it be started in hospital?
+cardio-135	maturity 2 but no validated score for this question	Which blood thinners to combine, and when to stop aspirin, after a stent in atrial fibrillation?
+cardio-136	maturity 2 but no validated score for this question	Restart the anticoagulant after a major bleed, and when?
+cardio-138	maturity 2 but no validated score for this question	Take a resuscitated cardiac arrest patient without ST elevation straight to angiography?
+cardio-139	guideline id	Send home a chest pain patient after early high-sensitivity troponin tests?
+cardio-163	maturity 2 but no validated score for this question	Does the planning CT show anatomy too risky for a standard transcatheter aortic valve?
+cardio-193	guideline id	Continue, pause or change anthracycline when troponin rises or ejection fraction falls?
+cardio-194	guideline id	Which heart test, if any, for an adult years after chest radiation with no symptoms?
+cardio-199	guideline id	Change heart failure drugs before conception, or once pregnancy is confirmed?
+cardio-216	guideline id	Add an obesity drug to prevent heart events in vascular disease without diabetes?
+cardio-236	guideline id	Start heart drugs in a boy with Duchenne before ejection fraction falls?
+cardio-241	guideline id	Which emergency treatment for a sudden stroke in a patient on a heart pump?
+cardio-242	guideline id	Adjust speed, close or replace a leaking aortic valve on a heart pump?
+cardio-243	guideline id	Give antibiotics alone or operate for an infected heart pump driveline?
+cardio-260	guideline id	Start a home inotrope infusion for comfort when no pump or transplant is planned?
+cardio-268	guideline id	How to treat a moving clot in the right heart with lung clots?
+cardio-297	guideline id	Move the device, monitor closely or go ahead before radiotherapy near it?
+cardio-311	guideline id	Treat a mitral leak that remains or returns after a transcatheter clip?
+cardio-314	guideline id	Intervene for severe mitral stenosis caused by calcium in an older adult?
+cardio-331	guideline id	Add bromocriptine to heart failure drugs in new peripartum cardiomyopathy?
+cardio-332	guideline id	Deliver now or stabilize first when peripartum cardiomyopathy causes shock before birth?
+cardio-333	guideline id	Start an anticoagulant for low ejection fraction around birth when no clot is seen?
+cardio-364	inotrope unsafe unless obstruction excluded	Which support for low blood pressure in takotsubo when the outflow tract may be blocked?
+cardio-368	attached ASCO guideline was missing from source	Replace damaged valves in carcinoid heart disease, and before or after tumor treatment?
+cardio-374	guideline id	Keep or stop amiodarone when the thyroid becomes overactive or underactive?

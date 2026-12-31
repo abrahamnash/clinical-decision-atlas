@@ -4,14 +4,96 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurosurgery-and-spine.md)
 
-**71 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
+**256 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 11 · 🔺 Clinician decides: 60
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 36 · 🔺 Clinician decides: 220
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Benign brain tumors</b> (1)</summary>
+<summary><b>Adult spinal deformity</b> (4)</summary>
+
+**🔺 Offer major corrective surgery for adult spinal deformity, or a smaller option?**
+
+- *When:* Choose treatment
+- *Options:* Nonoperative program / Decompression alone / Short fusion / Long corrective fusion
+- *It depends on:* leg against back pain, forward lean on standing X-ray, frailty, bone density, smoking and nutrition, patient goals and home support
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: alignment planning in adult spinal deformity; AO Spine: osteoporosis in adult spinal deformity
+- *Documents:* [AO Spine Clinical Practice Recommendations: Sagittal Alignment Assessment and Planning in…](https://doi.org/10.1177/21925682261452195) (2026); [AO Spine Clinical Practice Recommendations: Evaluation, Implications and Management of…](https://doi.org/10.1177/21925682251357200) (2026)
+- <sub>`neuros-072`, reviewed by an AI specialist</sub>
+
+**🔺 Add protection at the top of a long spine fusion to prevent collapse above it?**
+
+- *When:* Dose and deliver
+- *Options:* Standard screws only / Ligament straps or tethers / Hooks or cement at the top levels
+- *It depends on:* bone density at the top level, planned correction, top level chosen, age, muscle quality, earlier fusion
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: proximal junctional failure prevention
+- *Documents:* [AO Spine Clinical Practice Recommendations: Proximal Junctional Kyphosis and Failure Prevention](https://doi.org/10.1177/21925682261482063) (2026)
+- <sub>`neuros-073`, reviewed by an AI specialist</sub>
+
+**🔺 Which correction target for forward lean in an older adult having deformity surgery?**
+
+- *When:* Dose and deliver
+- *Options:* Partial correction set for age / Correction matched to pelvic shape / Full correction to young adult values
+- *It depends on:* age and hip motion, pelvic shape, current lean, bone density, levels to fuse, earlier fusion
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: alignment planning in adult spinal deformity; AO Spine: proximal junctional failure prevention
+- *Documents:* [AO Spine Clinical Practice Recommendations: Proximal Junctional Kyphosis and Failure Prevention](https://doi.org/10.1177/21925682261482063) (2026); [AO Spine Clinical Practice Recommendations: Sagittal Alignment Assessment and Planning in…](https://doi.org/10.1177/21925682261452195) (2026)
+- <sub>`neuros-074`, reviewed by an AI specialist</sub>
+
+**🔺 Reoperate when the spine bends or breaks just above a long fusion?**
+
+- *When:* Hand over and follow up
+- *Options:* Watch with standing X-rays / Bone treatment and brace / Urgent extension of the fusion with decompression
+- *It depends on:* leg weakness or gait change, angle trend, screw pull-out or fracture, skin over the implant, pain, bone density and frailty
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-075`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Benign brain tumors</b> (8)</summary>
+
+**🔺 Block a meningioma's blood supply by embolization the day or days before removal?**
+
+- *When:* Choose treatment
+- *Options:* Surgery without embolization / Embolization then surgery / Catheter angiogram first, then decide
+- *It depends on:* tumor size and site, feeding arteries the surgeon can't reach early, shared supply to eye or facial nerve, swelling, kidney function, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* SNIS: head, neck and brain tumor embolization
+- *Documents:* [Meningioma: International Consortium on Meningiomas consensus review on scientific advances…](https://doi.org/10.1093/neuonc/noae082) (2024)
+- <sub>`neuros-076`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a colloid cyst found by chance, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Watch with MRI and a warning plan / Endoscopic removal / Open removal / Shunt both ventricles when removal is unsafe
+- *It depends on:* cyst size, ventricle size, headaches, age, bright or dark on MRI, position in the third ventricle
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- <sub>`neuros-077`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a craniopharyngioma fully, or remove part and add radiation?**
+
+- *When:* Choose treatment
+- *Options:* Partial removal plus radiation / Complete removal / Cyst drainage or catheter first / BRAF and MEK drugs first for the papillary type
+- *It depends on:* contact with the hypothalamus, age, vision, pituitary function, blocked spinal fluid flow, BRAF mutation in the papillary type
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-078`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a meningioma that grows into a venous sinus completely, or leave a remnant?**
+
+- *When:* Choose treatment
+- *Options:* Leave the sinus part and watch / Leave the sinus part and add radiosurgery / Complete removal with sinus repair
+- *It depends on:* sinus open or fully blocked, side veins on venogram, patient age, tumor grade signs, remnant size safe for radiosurgery, symptoms
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- *Documents:* [Meningioma: International Consortium on Meningiomas consensus review on scientific advances…](https://doi.org/10.1093/neuonc/noae082) (2024)
+- <sub>`neuros-079`, reviewed by an AI specialist</sub>
 
 **🔺 Remove, radiate or watch a meningioma found by chance?**
 
@@ -20,72 +102,341 @@
 - *It depends on:* size and growth, swelling around it, symptoms or seizures, location near vessels or optic nerve, age, life expectancy
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: central nervous system cancers
+- *Documents:* [Meningioma: International Consortium on Meningiomas consensus review on scientific advances…](https://doi.org/10.1093/neuonc/noae082) (2024); [EANO guideline on the diagnosis and management of meningiomas](https://doi.org/10.1093/neuonc/noab150) (2021)
 - <sub>`neuros-001`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a meningioma that grows back after surgery or radiation?**
+
+- *When:* Choose treatment
+- *Options:* Watch with MRI / Second operation / Radiosurgery or divided-dose radiation / Trial or drug treatment
+- *It depends on:* grade and gene markers, growth speed, earlier radiation dose, nearness to optic nerve or brainstem, symptoms, age and fitness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- *Documents:* [Meningioma: International Consortium on Meningiomas consensus review on scientific advances…](https://doi.org/10.1093/neuonc/noae082) (2024)
+- <sub>`neuros-080`, reviewed by an AI specialist</sub>
+
+**🟡 Stop a progestin or other hormone in a patient found to have a meningioma?**
+
+- *When:* Monitor
+- *Options:* Stop it and repeat MRI before surgery / Switch to a nonhormonal or low-exposure option / Continue with MRI checks / Stop and operate when sight is at risk
+- *It depends on:* which hormone, years of use, tumor size and growth, threat to sight, reason for the hormone, other birth control or menopause options
+- *AI today:* Early research
+- *Guidance to check:* FDA: medroxyprogesterone label
+- *Documents:* [Recommendations on the management of meningioma and sex hormone therapy: the results of a…](https://orbi.uliege.be/bitstream/2268/327688/1/brain%20and%20spine%202025.pdf) (2025)
+- <sub>`neuros-081`, reviewed by an AI specialist</sub>
+
+**🟡 Stop, space out or continue MRI checks of an untreated meningioma that has stayed the same size?**
+
+- *When:* Hand over and follow up
+- *Options:* Yearly MRI / Longer gaps between scans / Stop scans and return if symptoms appear
+- *It depends on:* age and life expectancy, years of stability, calcium in the tumor, swelling, nearness to a venous sinus or optic nerve, hormone use
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: central nervous system cancers
+- *Documents:* [Meningioma: International Consortium on Meningiomas consensus review on scientific advances…](https://doi.org/10.1093/neuonc/noae082) (2024)
+- <sub>`neuros-082`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Brain aneurysm</b> (3)</summary>
+<summary><b>Brain abscess and empyema</b> (5)</summary>
+
+**🔺 Drain a brain abscess by needle, remove it whole, or give antibiotics alone?**
+
+- *When:* Choose treatment
+- *Options:* Needle drainage plus antibiotics / Open removal plus antibiotics / Antibiotics alone with early repeat MRI
+- *It depends on:* size and number, depth and near a ventricle, alertness, germ already known, fragments or fungus, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and…](https://doi.org/10.1016/j.cmi.2023.08.016) (2024)
+- <sub>`neuros-083`, reviewed by an AI specialist</sub>
+
+**🔺 Open the skull or use burr holes for pus in the subdural space?**
+
+- *When:* Choose treatment
+- *Options:* Emergency craniotomy / Burr holes / Drainage plus sinus or ear surgery in one session
+- *It depends on:* alertness trend, spread along the midline, swelling, sinus or ear source, child or adult, repeat after failed drainage
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-084`, reviewed by an AI specialist</sub>
+
+**🔺 Give dexamethasone for swelling around a brain abscess?**
+
+- *When:* Dose and deliver
+- *Options:* No steroid / Short course for dangerous swelling / Urgent drainage first
+- *It depends on:* drowsiness or herniation signs, swelling and shift on scan, sample already taken, fungal or immune risk, surgery timing, diabetes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and…](https://doi.org/10.1016/j.cmi.2023.08.016) (2024)
+- <sub>`neuros-085`, reviewed by an AI specialist</sub>
+
+**🔺 Hold antibiotics until a brain abscess has been sampled?**
+
+- *When:* Dose and deliver
+- *Options:* Hold and sample soon / Start now and sample soon / Start now when sampling will be delayed
+- *It depends on:* sepsis, falling alertness, hours to surgery, abscess near rupture, immune problem, blood culture results
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and…](https://doi.org/10.1016/j.cmi.2023.08.016) (2024)
+- <sub>`neuros-086`, reviewed by an AI specialist</sub>
+
+**🔺 Remove an infected skull bone flap, or clean the wound and keep it?**
+
+- *When:* Monitor
+- *Options:* Remove the flap and replace later / Wash out and keep the flap / Antibiotics alone for skin infection only
+- *It depends on:* pus under the bone, bone changes on CT, weeks since surgery, past radiation, germ, fever or meningitis
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-087`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Brain aneurysm</b> (10)</summary>
 
 **🟡 Screen close relatives of a patient with a ruptured brain aneurysm using a vessel scan?**
 
 - *When:* Prevent and screen
 - *Options:* No screening / One noninvasive vessel scan / Repeat scans every few years
-- *It depends on:* number of affected relatives, polycystic kidney disease, smoking, blood pressure, age, willingness to have repair
+- *It depends on:* number of affected first-degree relatives, polycystic kidney or connective tissue disease, smoking, blood pressure, age, willingness to have repair
 - *AI today:* Early research
-- *Guidance to check:* AHA/ASA: unruptured intracranial aneurysms
+- *Guidance to check:* SNIS: unruptured cerebral aneurysms; AHA/ASA: unruptured intracranial aneurysms
+- *Documents:* [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines…](https://doi.org/10.1136/jnis-2026-026362) (2026)
 - <sub>`neuros-002`, reviewed by an AI specialist</sub>
 
 **🔺 Does this unruptured aneurysm carry enough rupture risk to repair it?**
 
 - *When:* Judge risk and stage
-- *Options:* Watch with scheduled scans / Refer for repair / Treat blood pressure and smoking then rescan
-- *It depends on:* size, location, shape, growth, age, blood pressure, smoking, earlier bleed from another aneurysm
+- *Options:* Watch with scheduled scans plus blood pressure and smoking control / Repair at a high-volume center / Vessel wall MRI or team review before deciding
+- *It depends on:* size and location, irregular shape or growth, wall enhancement on MRI, age and life expectancy, blood pressure and smoking, earlier bleed from another aneurysm
 - *AI today:* Validated tools
-- *Guidance to check:* AHA/ASA: unruptured intracranial aneurysms
+- *Guidance to check:* SNIS: unruptured cerebral aneurysms; AHA/ASA: unruptured intracranial aneurysms
+- *Documents:* [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines…](https://doi.org/10.1136/jnis-2026-026362) (2026)
 - <sub>`neuros-003`, reviewed by an AI specialist</sub>
+
+**🔺 Choose a flow diverter, coils or a clip for an unruptured wide-neck or giant aneurysm?**
+
+- *When:* Choose treatment
+- *Options:* Flow diverter stent / Coils with stent or balloon / Device inside the sac / Surgical clip or bypass
+- *It depends on:* size, neck and site, branch artery from the sac, safety of two antiplatelet drugs, pressure on nerves, age, center volume
+- *AI today:* Early research
+- *Guidance to check:* SNIS: unruptured cerebral aneurysms; AHA/ASA: unruptured intracranial aneurysms
+- *Documents:* [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines…](https://doi.org/10.1136/jnis-2026-026362) (2026)
+- <sub>`neuros-088`, reviewed by an AI specialist</sub>
+
+**🔺 Close an infected brain aneurysm now, or give antibiotics and rescan?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with repeat vessel scans in days / Coil or glue the artery / Surgical removal or trapping
+- *It depends on:* ruptured or not, size change on antibiotics, planned heart valve surgery, site on a far branch, anticoagulant need, clot with mass effect
+- *AI today:* Early research
+- *Guidance to check:* AHA: infective endocarditis
+- *Documents:* [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
+- <sub>`neuros-089`, reviewed by an AI specialist</sub>
+
+**🔺 Give an anticoagulant to a patient with an untreated brain aneurysm?**
+
+- *When:* Choose treatment
+- *Options:* Give it and control blood pressure / Repair the aneurysm first, then give it / Use an alternative such as appendage closure
+- *It depends on:* strength of the reason for it, aneurysm size and growth, earlier bleed, blood pressure, falls, chance of repairing first
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: unruptured intracranial aneurysms
+- <sub>`neuros-090`, reviewed by an AI specialist</sub>
+
+**🔺 Repair an unruptured aneurysm urgently when it causes a new droopy eye or severe headache?**
+
+- *When:* Choose treatment
+- *Options:* Admit and repair within a day or so / Finish the search for bleeding, then repair on this admission / Transfer tonight to an aneurysm center
+- *It depends on:* time since onset, pupil size, aneurysm site and growth, CT and spinal fluid for blood, blood thinner use, age and fitness
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: unruptured intracranial aneurysms
+- <sub>`neuros-091`, reviewed by an AI specialist</sub>
+
+**🔺 Treat an unruptured aneurysm found during pregnancy, or wait until after delivery?**
+
+- *When:* Choose treatment
+- *Options:* Wait and repair after birth / Repair now for growth or symptoms / Plan the birth jointly and image without contrast
+- *It depends on:* size and growth, new symptoms, weeks of pregnancy, radiation and antiplatelet effects on the baby, blood pressure, planned birth
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: unruptured intracranial aneurysms
+- <sub>`neuros-092`, reviewed by an AI specialist</sub>
+
+**🔺 Treat every aneurysm in one session when one of several has bled?**
+
+- *When:* Choose treatment
+- *Options:* Treat only the one that bled, others later / Treat all in one session if safe / Watch the small ones with yearly scans
+- *It depends on:* which one bled on CT and 3D angiogram, clinical grade, sites reachable by one approach, brain swelling, age, size of the others
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [Multiple intracranial aneurysms: An international consensus statement](https://doi.org/10.1016/j.bas.2026.106091) (2026)
+- <sub>`neuros-093`, reviewed by an AI specialist</sub>
+
+**🟡 Which scan, and how often, for a small brain aneurysm that is being watched?**
+
+- *When:* Monitor
+- *Options:* MR angiogram without contrast on a set schedule / CT angiogram instead / Catheter angiogram for change or doubt / Stop scans when repair would never be offered
+- *It depends on:* size and shape, site, growth on earlier scans, smoking and blood pressure, kidney function and metal implants, age and life expectancy
+- *AI today:* Early research
+- *Guidance to check:* SNIS: unruptured cerebral aneurysms
+- *Documents:* [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines…](https://doi.org/10.1136/jnis-2026-026362) (2026)
+- <sub>`neuros-094`, reviewed by an AI specialist</sub>
 
 **🔺 Retreat a coiled aneurysm that has partly reopened on follow-up imaging?**
 
 - *When:* Hand over and follow up
-- *Options:* Watch with repeat scans / Add coils or a stent / Surgical clip
+- *Options:* Watch with repeat scans / Add coils or a stent / Flow diverter / Surgical clip
 - *It depends on:* remnant size and growth, earlier rupture, aneurysm site and neck, age, antiplatelet tolerance, time since coiling
 - *AI today:* Early research
-- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
-- <sub>`neuros-062`, draft</sub>
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage; SNIS: unruptured cerebral aneurysms
+- *Documents:* [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines…](https://doi.org/10.1136/jnis-2026-026362) (2026); [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-062`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Brain metastases</b> (1)</summary>
+<summary><b>Brain metastases</b> (6)</summary>
+
+**🔺 Remove a cerebellar metastasis first, or drain fluid first, when it blocks fluid flow?**
+
+- *When:* Choose treatment
+- *Options:* Early tumor removal with steroids / Ventricular drain then removal / Endoscopic opening or shunt plus radiosurgery / Comfort-focused care
+- *It depends on:* drowsiness and its trend, ventricle size, tumor size, response to steroids, number of metastases, blood thinner use
+- *AI today:* Early research
+- *Guidance to check:* CNS: metastatic brain tumors
+- <sub>`neuros-095`, reviewed by an AI specialist</sub>
 
 **🔺 Remove a large brain metastasis, or use radiosurgery alone?**
 
 - *When:* Choose treatment
-- *Options:* Surgery then cavity radiosurgery / Radiosurgery before surgery / Radiosurgery alone
-- *It depends on:* size, swelling and symptoms, location, tissue diagnosis needed, number of lesions, body disease control
+- *Options:* Surgery then cavity radiosurgery / Radiosurgery before surgery / Radiosurgery alone, single or divided / Brain-active drug with close MRI
+- *It depends on:* size, swelling and symptoms, location, tissue diagnosis needed, number of lesions, body disease control and driver gene
+- *AI today:* Early research
+- *Guidance to check:* ASCO/SNO/ASTRO: treatment of brain metastases; CNS: metastatic brain tumors
+- *Documents:* [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022); [Radiation Therapy for Brain Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.02.003) (2022)
+- <sub>`neuros-004`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the largest of several brain metastases and radiate the rest?**
+
+- *When:* Choose treatment
+- *Options:* Remove one and give radiosurgery to all / Radiosurgery to all without surgery / Brain-active drug with close MRI / Whole-brain radiation
+- *It depends on:* size and swelling of the largest, symptoms, number and total volume, cancer control elsewhere, brain-active drug available, function
+- *AI today:* Early research
+- *Guidance to check:* ASCO/SNO/ASTRO: treatment of brain metastases; CNS: metastatic brain tumors
+- *Documents:* [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022); [Radiation Therapy for Brain Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.02.003) (2022)
+- <sub>`neuros-096`, reviewed by an AI specialist</sub>
+
+**🔺 Start a full-dose anticoagulant for a new clot when a brain metastasis has bled?**
+
+- *When:* Choose treatment
+- *Options:* Full dose after a stable repeat CT / Reduced dose at first / Temporary vena cava filter and rescan / No anticoagulant, with comfort-focused care
+- *It depends on:* bleed size and age, tumor type prone to bleeding, clot site and danger, platelets, planned surgery or radiosurgery, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ASCO: blood clots in cancer; ASH: cancer-associated blood clots
+- *Documents:* [Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00294) (2023)
+- <sub>`neuros-097`, reviewed by an AI specialist</sub>
+
+**🔺 Which local treatment when a brain metastasis is growing again after radiosurgery?**
+
+- *When:* Choose treatment
+- *Options:* Surgery with or without implanted radiation / Repeat radiosurgery / Laser heat treatment / Steroid or bevacizumab when it is radiation damage / Change the cancer drug and rescan
+- *It depends on:* biopsy or perfusion scan result, size and swelling, months since radiation, site depth, cancer control elsewhere, function
 - *AI today:* Early research
 - *Guidance to check:* CNS: metastatic brain tumors; ASTRO: brain metastases
-- <sub>`neuros-004`, reviewed by an AI specialist</sub>
+- <sub>`neuros-098`, reviewed by an AI specialist</sub>
+
+**🔺 Place a scalp reservoir or a shunt when cancer has spread to the brain lining?**
+
+- *When:* Dose and deliver
+- *Options:* Reservoir for drugs / Shunt for pressure relief / Reservoir with a valve that can switch off / Neither, with comfort-focused care
+- *It depends on:* raised pressure symptoms, planned drugs into spinal fluid, blocked fluid flow, expected survival, platelets and clotting, belly cancer
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- <sub>`neuros-099`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Brain vessel malformation</b> (1)</summary>
+<summary><b>Brain vessel malformation</b> (8)</summary>
+
+**🔺 Close a dural fistula that drains into brain surface veins within days?**
+
+- *When:* Choose treatment
+- *Options:* Urgent embolization / Surgical disconnection / Embolization then surgery / Radiosurgery when neither is possible
+- *It depends on:* recent bleed, new deficit or confusion, drainage pattern on angiogram, route for a catheter, sinus clot, age
+- *AI today:* Validated tools
+- *Guidance to check:* SNIS: intracranial dural arteriovenous shunts
+- <sub>`neuros-100`, reviewed by an AI specialist</sub>
+
+**🔺 Embolize a newborn's vein of Galen malformation now, or treat heart failure first?**
+
+- *When:* Choose treatment
+- *Options:* Heart failure drugs and wait months / Urgent staged embolization / Transfer to an expert center now / Comfort-focused care
+- *It depends on:* heart, lung, liver and kidney function, brain injury on MRI, seizures, weight, response to heart failure drugs, travel to an expert center
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: stroke in infants and children
+- <sub>`neuros-101`, reviewed by an AI specialist</sub>
+
+**🔺 Give aspirin or an anticoagulant to a patient with a cavernous malformation who needs it?**
+
+- *When:* Choose treatment
+- *Options:* Give the indicated drug / Delay until a recent bleed settles and MRI is stable / Choose a non-drug alternative / Remove the lesion first
+- *It depends on:* reason for the drug, recent bleed, number and site of lesions, inherited type, kidney function, other bleeding risks
+- *AI today:* Early research
+- *Guidance to check:* Alliance to Cure Cavernous Malformation: cavernous malformations
+- *Documents:* [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain…](https://doi.org/10.1227/neu.0000000000003459) (2026)
+- <sub>`neuros-102`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a brainstem cavernous malformation after its first bleed, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Watch and repeat MRI / Surgical removal after a disabling or repeat bleed / Radiosurgery when surgery is too risky
+- *It depends on:* number of bleeds, disability and recovery trend, lesion reaches the surface, age, inherited type, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* Alliance to Cure Cavernous Malformation: cavernous malformations
+- *Documents:* [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain…](https://doi.org/10.1227/neu.0000000000003459) (2026)
+- <sub>`neuros-103`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a ruptured arteriovenous malformation now, or wait weeks after the bleed?**
+
+- *When:* Choose treatment
+- *Options:* Remove clot only and return later / Remove clot and lesion together / Wait weeks, repeat angiogram, then treat / Close a weak point by embolization first
+- *It depends on:* clot pressure and alertness, aneurysm in or near the lesion, size and depth, speech or movement area, brain swelling, age
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: brain arteriovenous malformations
+- <sub>`neuros-104`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a low-risk dural fistula that only causes a pulsing noise in the ear?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat vessel scans / Embolization for relief / Self-compression after angiogram check / Radiosurgery
+- *It depends on:* no backflow into brain veins on catheter angiogram, effect on sleep and mood, change in the noise, sinus needed for normal drainage, eye pressure
+- *AI today:* Validated tools
+- *Guidance to check:* SNIS: intracranial dural arteriovenous shunts
+- <sub>`neuros-105`, reviewed by an AI specialist</sub>
 
 **🔺 Treat an arteriovenous malformation that has never bled, or leave it alone?**
 
 - *When:* Choose treatment
-- *Options:* Observe and treat symptoms / Surgical removal / Radiosurgery / Embolization before surgery
-- *It depends on:* age, size and location, deep vein drainage, linked aneurysm, seizures, pregnancy plans
+- *Options:* Observe and treat symptoms / Surgical removal with or without embolization first / Radiosurgery
+- *It depends on:* age and life expectancy, size and location, deep vein drainage, linked aneurysm, seizures, pregnancy plans
 - *AI today:* Validated tools
 - *Guidance to check:* AHA/ASA: brain arteriovenous malformations
+- *Documents:* [Update on the Statement on Brain AVMs: Despite New Data, Questions Still Unanswered](https://professional.heart.org/en/science-news/management-of-brain-arteriovenous-malformations/commentary) (2017)
 - <sub>`neuros-005`, reviewed by an AI specialist</sub>
+
+**🔺 Try seizure drugs first, or remove a cavernous malformation after a first seizure?**
+
+- *When:* Choose treatment
+- *Options:* Seizure drug and follow-up / Surgical removal / Laser ablation / Epilepsy center evaluation first
+- *It depends on:* proof that seizures start there, recent bleed, site and depth, one or many lesions, drug tolerance, wish to stop drugs or drive
+- *AI today:* Early research
+- *Guidance to check:* Alliance to Cure Cavernous Malformation: cavernous malformations
+- *Documents:* [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain…](https://doi.org/10.1227/neu.0000000000003459) (2026)
+- <sub>`neuros-106`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cauda equina syndrome</b> (2)</summary>
+<summary><b>Cauda equina syndrome</b> (5)</summary>
 
 **🔺 Get an emergency spine MRI tonight for back pain with new bladder or saddle symptoms?**
 
@@ -94,8 +445,19 @@
 - *It depends on:* bladder residual volume, saddle numbness, weakness in both legs, anal tone, speed of onset, cancer or infection history
 - *AI today:* Early research
 - *Guidance to check:* ACR: low back pain imaging
+- *Documents:* [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021); [Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified…](https://doi.org/10.1016/j.wneu.2026.125446) (2026)
 - *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
 - <sub>`neuros-006`, reviewed by an AI specialist</sub>
+
+**🔺 Which test when cauda equina syndrome is suspected and MRI is unsafe or not available?**
+
+- *When:* Choose tests
+- *Options:* Transfer now for MRI / CT myelogram / CT without spinal contrast plus surgeon review
+- *It depends on:* bladder residual, saddle feeling, implant type, transfer time, contrast allergy or kidney disease, clotting status
+- *AI today:* Early research
+- *Guidance to check:* ACR: low back pain imaging
+- *Documents:* [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021)
+- <sub>`neuros-107`, reviewed by an AI specialist</sub>
 
 **🔺 Operate tonight for confirmed cauda equina compression, or first thing in the morning?**
 
@@ -104,13 +466,43 @@
 - *It depends on:* bladder control or retention, hours since onset, weakness trend, saddle sensation, team and imaging readiness, anticoagulant use
 - *AI today:* Early research
 - *Guidance to check:* Local policy
+- *Documents:* [Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified…](https://doi.org/10.1016/j.wneu.2026.125446) (2026)
 - *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
 - <sub>`neuros-007`, reviewed by an AI specialist</sub>
+
+**🔺 Operate urgently for cauda equina compression found after days of established bladder retention?**
+
+- *When:* Choose treatment
+- *Options:* Urgent decompression at once / Next daytime list with a spine team / No surgery when loss is long fixed and risk is high
+- *It depends on:* hours or days since retention began, any remaining saddle or anal feeling, leg strength trend, pain, clotting and fitness, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified…](https://doi.org/10.1016/j.wneu.2026.125446) (2026)
+- <sub>`neuros-108`, reviewed by an AI specialist</sub>
+
+**🔺 Get an emergency MRI for urinary retention after lumbar surgery, or place a catheter and wait?**
+
+- *When:* Monitor
+- *Options:* Emergency MRI / Catheter with repeat nerve checks within hours / Reopen without waiting for MRI
+- *It depends on:* saddle and anal feeling, leg strength against before surgery, pain out of proportion, drain output, spinal anesthetic and opioid use, prostate disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-109`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cervical myelopathy</b> (2)</summary>
+<summary><b>Cervical myelopathy</b> (8)</summary>
+
+**🔺 Offer preventive surgery for neck cord compression on MRI without symptoms?**
+
+- *When:* Prevent and screen
+- *Options:* Teach warning signs and recheck / Repeat examination plus electrical tests / Surgery when nerve root signs are present
+- *It depends on:* arm nerve root signs, brisk reflexes or subtle gait change, cord signal change, nerve conduction signs, canal size, fall or sport risk
+- *AI today:* Early research
+- *Guidance to check:* CSRS: degenerative cervical myelopathy
+- *Documents:* [A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical…](https://journals.sagepub.com/doi/10.1177/2192568217701914) (2017)
+- <sub>`neuros-111`, reviewed by an AI specialist</sub>
 
 **🟡 Is neck cord compression on MRI the cause of this patient's walking and hand problems?**
 
@@ -119,22 +511,72 @@
 - *It depends on:* hand clumsiness, reflexes, cord signal change, vitamin deficiency risk, nerve study results, tremor or muscle wasting
 - *AI today:* Early research
 - *Guidance to check:* CSRS: degenerative cervical myelopathy; ACR: myelopathy imaging
+- *Documents:* [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative…](https://doi.org/10.1177/21925682251331050) (2025); [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026)
 - <sub>`neuros-008`, reviewed by an AI specialist</sub>
+
+**🔺 Decompress a narrowed neck spinal canal from the front or from the back?**
+
+- *When:* Choose treatment
+- *Options:* From the front with fusion / From the back with fusion / Laminoplasty that keeps motion
+- *It depends on:* number of levels, neck curve, main site of compression, neck pain, ossified ligament on CT, bone density, swallowing risk
+- *AI today:* Early research
+- *Guidance to check:* CSRS: degenerative cervical myelopathy; AO Spine: degenerative cervical myelopathy
+- *Documents:* [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative…](https://doi.org/10.1177/21925682251331050) (2025)
+- <sub>`neuros-112`, reviewed by an AI specialist</sub>
+
+**🔺 Decompress the neck before hip, knee or other planned surgery in cervical myelopathy?**
+
+- *When:* Choose treatment
+- *Options:* Neck surgery first / Planned surgery first with neck protection and pressure control / Delay both for specialist review
+- *It depends on:* severity and pace of myelopathy, falls, urgency of the other operation, surgical position, airway plan, pain limiting walking
+- *AI today:* Early research
+- *Guidance to check:* CSRS: degenerative cervical myelopathy
+- <sub>`neuros-110`, reviewed by an AI specialist</sub>
+
+**🔺 Offer decompression to a very frail older adult with severe cervical myelopathy?**
+
+- *When:* Choose treatment
+- *Options:* Decompression with planned rehabilitation / Shorter or less invasive decompression / Supportive care, therapy and fall prevention
+- *It depends on:* walking and hand use, pace of decline, frailty score, dementia, lung and heart disease, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* CSRS: degenerative cervical myelopathy; AO Spine: degenerative cervical myelopathy
+- *Documents:* [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative…](https://doi.org/10.1177/21925682251331050) (2025)
+- <sub>`neuros-113`, reviewed by an AI specialist</sub>
 
 **🔺 Operate for mild cervical myelopathy, or follow without surgery?**
 
 - *When:* Choose treatment
 - *Options:* Decompression surgery / Supervised therapy with set recheck / Repeat MRI and examination
-- *It depends on:* function score, change over months, cord signal on MRI, gait, age, fall risk
+- *It depends on:* function score, change over months, neck pain and disability score, cord signal on MRI, gait and falls, age
 - *AI today:* Early research
-- *Guidance to check:* CSRS: degenerative cervical myelopathy
+- *Guidance to check:* CSRS: degenerative cervical myelopathy; AO Spine: mild cervical myelopathy
+- *Documents:* [AO Spine Clinical Practice Recommendations for Mild Degenerative Cervical Myelopathy:…](https://doi.org/10.1177/21925682261492222) (2026); [A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical…](https://journals.sagepub.com/doi/10.1177/2192568217701914) (2017)
 - *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
 - <sub>`neuros-009`, reviewed by an AI specialist</sub>
+
+**🔺 Scan again for new shoulder weakness in the days after neck decompression?**
+
+- *When:* Monitor
+- *Options:* Emergency MRI or CT now / Therapy with close strength checks / Return to surgery for a clot or tight nerve opening
+- *It depends on:* hours or days since surgery, leg strength and hand function, wound pain or swelling, drain output, implant position, starting strength
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-114`, reviewed by an AI specialist</sub>
+
+**🟡 Look for another cause when walking does not improve after neck decompression?**
+
+- *When:* Hand over and follow up
+- *Options:* Repeat neck MRI and X-rays / Nerve studies, blood tests and brain or lower spine MRI / Rehabilitation with a dated recheck
+- *It depends on:* months since surgery, early gain then loss, leftover compression on MRI, muscle wasting or twitching, vitamin B12 and copper, lumbar stenosis
+- *AI today:* Early research
+- *Guidance to check:* CSRS: degenerative cervical myelopathy; ACR: myelopathy imaging
+- *Documents:* [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative…](https://doi.org/10.1177/21925682251331050) (2025); [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026)
+- <sub>`neuros-115`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cervical spine injury</b> (3)</summary>
+<summary><b>Cervical spine injury</b> (9)</summary>
 
 **🔺 Which first scan should a young child with a possible neck injury have?**
 
@@ -143,6 +585,7 @@
 - *It depends on:* age, alertness, nerve deficit, neck pain, crash or diving mechanism, breathing or circulation problems
 - *AI today:* Validated tools
 - *Guidance to check:* ACR: suspected spine trauma in children; CNS: pediatric cervical spine injuries
+- *Documents:* [ACR Appropriateness Criteria® Suspected Spine Trauma-Child](https://doi.org/10.1016/j.jacr.2019.02.003) (2019)
 - <sub>`neuros-010`, reviewed by an AI specialist</sub>
 
 **🔺 Is a neck fracture flagged by software on CT likely enough to call a spine surgeon now?**
@@ -152,7 +595,28 @@
 - *It depends on:* flag location, midline tenderness, nerve deficit, old fractures or arthritis, stiff fused spine, image quality
 - *AI today:* Authorized product, such as CINA-CSpine
 - *Guidance to check:* ACR: suspected spine trauma; ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
 - <sub>`neuros-011`, reviewed by an AI specialist</sub>
+
+**🔺 Fix a lower neck fracture-dislocation from the front, back or both?**
+
+- *When:* Choose treatment
+- *Options:* Front fusion alone / Back fixation alone / Front and back fixation
+- *It depends on:* one or both facets dislocated, back ligament injury, disc fragment, age over 60, bone density, cord deficit
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: subaxial cervical fractures
+- *Documents:* [AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures](https://doi.org/10.1177/21925682261421911) (2026)
+- <sub>`neuros-116`, reviewed by an AI specialist</sub>
+
+**🔺 Fix a one-sided neck facet fracture without nerve damage, or use a collar?**
+
+- *When:* Choose treatment
+- *Options:* Collar with upright X-rays / Front fusion / Back fixation
+- *It depends on:* fragment size, floating lateral mass, slip on upright X-ray, ligament injury on MRI, arm pain or numbness, ability to attend rechecks
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: subaxial cervical fractures
+- *Documents:* [AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures](https://doi.org/10.1177/21925682261421911) (2026)
+- <sub>`neuros-117`, reviewed by an AI specialist</sub>
 
 **🔺 Fix an odontoid fracture in an older adult, or treat in a collar?**
 
@@ -161,12 +625,69 @@
 - *It depends on:* age and frailty, fracture type and displacement, nerve deficit, bone density, swallowing risk, ability to tolerate a collar
 - *AI today:* Early research
 - *Guidance to check:* CNS: acute cervical spine and spinal cord injuries
-- <sub>`neuros-063`, draft</sub>
+- <sub>`neuros-063`, reviewed by an AI specialist</sub>
+
+**🔺 Keep a child in a collar after brief limb weakness when CT and MRI are normal?**
+
+- *When:* Choose treatment
+- *Options:* Collar and no sport for weeks / Bending X-rays when pain settles then release / Release now with activity advice
+- *It depends on:* duration of weakness, neck pain, full motion, MRI timing and quality, sport, repeat symptoms
+- *AI today:* Early research
+- *Guidance to check:* CNS: pediatric cervical spine injuries
+- <sub>`neuros-118`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a neck fracture through a stiff, fused spine when nerves are intact?**
+
+- *When:* Choose treatment
+- *Options:* Long fixation from the back / Fixation from front and back / Collar or halo in former posture / Comfort-focused care
+- *It depends on:* fracture through all columns, displacement, epidural clot on MRI, former neck posture, frailty and lung disease, swallowing
+- *AI today:* Early research
+- *Guidance to check:* ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
+- <sub>`neuros-119`, reviewed by an AI specialist</sub>
+
+**🔺 Realign a dislocated neck joint by awake traction before MRI?**
+
+- *When:* Choose treatment
+- *Options:* Awake traction with X-ray and repeat exams / MRI first then realign / Direct open realignment in surgery
+- *It depends on:* alertness and cooperation, cord deficit and trend, skull or second-level fracture, disc fragment risk, minutes to MRI, traction skill on site
+- *AI today:* Early research
+- *Guidance to check:* CNS: acute cervical spine and spinal cord injuries; ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
+- <sub>`neuros-120`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a broken ring of the first or second neck vertebra?**
+
+- *When:* Choose treatment
+- *Options:* Hard collar / Halo vest / Fusion surgery
+- *It depends on:* fracture pattern and spread, crossing ligament injury, slip or angle, second neck fracture, age and lung disease, ability to tolerate a halo
+- *AI today:* Early research
+- *Guidance to check:* CNS: acute cervical spine and spinal cord injuries
+- <sub>`neuros-121`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chiari malformation</b> (1)</summary>
+<summary><b>Chiari malformation</b> (5)</summary>
+
+**🔺 Look for a spinal fluid leak before operating when low brain tonsils come with upright headache?**
+
+- *When:* Choose tests
+- *Options:* Contrast brain MRI and spine MRI / Treat the leak, then repeat MRI / Decompression when signs of a leak are absent
+- *It depends on:* headache better lying down, brain sagging on MRI, spine fluid collection, recent lumbar puncture, joint laxity, shunt in the lower back
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-122`, reviewed by an AI specialist</sub>
+
+**🟡 Is this adult's headache caused by the Chiari malformation seen on MRI?**
+
+- *When:* Diagnose
+- *Options:* Treat migraine first and recheck / MRI of the spine and fluid flow / Refer for decompression
+- *It depends on:* cough or strain trigger, back-of-head pain, migraine features, cord cavity, crowding of fluid spaces, swallowing or balance signs
+- *AI today:* Early research
+- *Guidance to check:* CNS: Chiari I malformation
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Patients…](https://doi.org/10.1227/neu.0000000000002634) (2023)
+- <sub>`neuros-123`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on a Chiari malformation found in a child with few or no symptoms?**
 
@@ -175,12 +696,60 @@
 - *It depends on:* fluid cavity in the cord, cough headache, sleep apnea, swallowing, scoliosis, tissue descent
 - *AI today:* Early research
 - *Guidance to check:* CNS: Chiari I malformation
+- *Documents:* [Chiari Malformation: Diagnosis, Classifications, Natural History, and Conservative Management.…](https://doi.org/10.1097/brs.0000000000005289) (2025)
 - <sub>`neuros-012`, reviewed by an AI specialist</sub>
+
+**🔺 Open and patch the brain cover when decompressing a child with a Chiari and cord cavity?**
+
+- *When:* Dose and deliver
+- *Options:* Bone removal only / Bone removal with a patch / Patch plus tonsil reduction
+- *It depends on:* cavity width, scoliosis, tonsil descent, repeat surgery risk, fluid leak risk, family view of complication against reoperation
+- *AI today:* Early research
+- *Guidance to check:* CNS: Chiari I malformation
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Patients…](https://doi.org/10.1227/neu.0000000000002635) (2023); [Decompression with or without Duraplasty for Chiari I and Syringomyelia](https://doi.org/10.1056/nejmoa2402821) (2026)
+- <sub>`neuros-124`, reviewed by an AI specialist</sub>
+
+**🔺 Operate again when the cord cavity persists after Chiari decompression, or wait?**
+
+- *When:* Monitor
+- *Options:* Wait and repeat MRI / Redo decompression / Treat hydrocephalus first / Drain the cavity by shunt
+- *It depends on:* months since surgery, new weakness or pain, cavity size trend, flow at the skull base, scoliosis progress, blocked ventricles
+- *AI today:* Early research
+- *Guidance to check:* CNS: Chiari I malformation
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Patients…](https://doi.org/10.1227/neu.0000000000002635) (2023)
+- <sub>`neuros-125`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood brain tumor</b> (2)</summary>
+<summary><b>Childhood brain tumor</b> (5)</summary>
+
+**🔺 Biopsy a child's brainstem tumor when the MRI looks typical?**
+
+- *When:* Choose tests
+- *Options:* Needle biopsy at an expert center / Treat without biopsy / Test spinal fluid for tumor DNA first when safe
+- *It depends on:* typical or unusual MRI pattern, trial or drug needing H3 K27M result, bleeding risk, center experience, symptoms worsening, family wishes
+- *AI today:* Early research
+- *Guidance to check:* NCCN: pediatric central nervous system cancers
+- <sub>`neuros-126`, reviewed by an AI specialist</sub>
+
+**🔺 Is a child's silence days after surgery at the back of the brain mutism syndrome or something urgent?**
+
+- *When:* Diagnose
+- *Options:* Urgent MRI or CT / Brain wave test (EEG) / Infection tests / Start rehabilitation and family teaching once urgent causes are excluded
+- *It depends on:* day speech stopped, alertness, limb tone and irritability, ventricle size, fever, tumor site in the midline
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-127`, reviewed by an AI specialist</sub>
+
+**🔺 Drain spinal fluid before removing a posterior fossa tumor in a child?**
+
+- *When:* Choose treatment
+- *Options:* Steroids and early tumor removal / Temporary ventricular drain / Endoscopic third ventriculostomy
+- *It depends on:* alertness, ventricle size, papilledema, age, tumor type, time to surgery
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- <sub>`neuros-014`, reviewed by an AI specialist</sub>
 
 **🔺 Give dordaviprone to a child whose diffuse midline glioma has grown after radiation?**
 
@@ -191,28 +760,78 @@
 - *Guidance to check:* FDA: dordaviprone label
 - <sub>`neuros-013`, reviewed by an AI specialist</sub>
 
-**🔺 Drain spinal fluid before removing a posterior fossa tumor in a child?**
+**🔺 Operate again for tumor left after medulloblastoma or ependymoma surgery in a child?**
 
 - *When:* Choose treatment
-- *Options:* Steroids and early tumor removal / Temporary ventricular drain / Endoscopic third ventriculostomy
-- *It depends on:* alertness, ventricle size, papilledema, age, tumor type, time to surgery
-- *AI today:* Validated tools
-- *Guidance to check:* CNS: pediatric hydrocephalus
-- <sub>`neuros-014`, reviewed by an AI specialist</sub>
+- *Options:* Second operation soon / Radiation and drugs without more surgery / Short drug treatment, then second operation
+- *It depends on:* size of leftover on early MRI, tumor type and molecular group, brainstem or nerve involvement, spread, deficits after first surgery, age
+- *AI today:* Early research
+- *Guidance to check:* NCCN: pediatric central nervous system cancers
+- <sub>`neuros-128`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Epidural hematoma</b> (2)</summary>
+<summary><b>Craniosynostosis</b> (1)</summary>
 
-**🔺 Operate on an epidural hematoma in an awake patient, or watch with repeat scans?**
+**🔺 Which operation for a baby with one fused skull suture: endoscopic strip or open remodeling?**
 
 - *When:* Choose treatment
-- *Options:* Urgent craniotomy / Close ICU watch with early repeat CT / Transfer now to neurosurgery
-- *It depends on:* clot volume and thickness, midline shift, location, headache or drowsiness, hours since injury, anticoagulant use
+- *Options:* Endoscopic strip removal with a helmet / Open skull remodeling later in the first year / Watch a mild ridge without surgery
+- *It depends on:* age in months, suture involved, head shape severity, signs of raised pressure, family ability to attend helmet visits, blood loss risk
 - *AI today:* Early research
-- *Guidance to check:* BTF: surgical management of traumatic brain injury
-- <sub>`neuros-015`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- *Documents:* [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/)
+- *Also faced in:* [Plastic surgery and burns](plastic-surgery-and-burns.md)
+- <sub>`neuros-129`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Decline after brain surgery</b> (4)</summary>
+
+**🔺 Is fever with a stiff neck after brain surgery bacterial meningitis or irritation from blood?**
+
+- *When:* Diagnose
+- *Options:* Start antibiotics now and stop if cultures stay clear / Continue a full course / Stop antibiotics and give or taper steroids
+- *It depends on:* days since surgery, spinal fluid white cells, glucose and lactate, culture and stain, wound leak, foreign material used
+- *AI today:* Early research
+- *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- <sub>`neuros-130`, reviewed by an AI specialist</sub>
+
+**🔺 Drain, resuture or reopen a craniotomy wound that leaks clear fluid?**
+
+- *When:* Choose treatment
+- *Options:* Extra stitches and pressure dressing / Lumbar drain / Surgical repair / Shunt or ventricular drain for hydrocephalus
+- *It depends on:* days since surgery, fever or stiff neck, ventricle size, earlier radiation or steroids, front or back of skull, swelling under the scalp
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-131`, reviewed by an AI specialist</sub>
+
+**🔺 Scan, treat for seizures or reopen when a patient doesn't wake after a craniotomy?**
+
+- *When:* Choose treatment
+- *Options:* Emergency CT now / Reopen at once for a blown pupil / Reverse drugs and scan if no change within minutes / Urgent EEG after a clear CT
+- *It depends on:* pupils, one-sided weakness, sedatives and time given, drain output, blood pressure, sodium and glucose
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-132`, reviewed by an AI specialist</sub>
+
+**🟡 Start heparin to prevent clots the day after craniotomy, or stay with leg pumps?**
+
+- *When:* Dose and deliver
+- *Options:* Leg pumps alone / Leg pumps plus heparin from the next day / Delay heparin until a stable repeat CT
+- *It depends on:* clean CT after surgery, tumor or bleed surgery, leg weakness, earlier clot, platelets and kidney function, drain still in place
+- *AI today:* Early research
+- *Guidance to check:* ASH: clot prevention in surgical patients; NCS: clot prevention in neurocritical care
+- *Documents:* [American Society of Hematology 2019 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2019000975) (2019)
+- <sub>`neuros-133`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Epidural hematoma</b> (4)</summary>
 
 **🔺 Drain an expanding epidural hematoma locally before transfer when neurosurgery is hours away?**
 
@@ -222,6 +841,36 @@
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`neuros-016`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on an epidural hematoma at the back of the skull before symptoms appear?**
+
+- *When:* Choose treatment
+- *Options:* Urgent removal / ICU watch with early repeat CT / Removal plus ventricular drain
+- *It depends on:* clot volume, fourth ventricle squeezed or shifted, blocked fluid flow, alertness, fracture across a venous sinus, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: surgical management of traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-134`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on an epidural hematoma in an awake patient, or watch with repeat scans?**
+
+- *When:* Choose treatment
+- *Options:* Urgent craniotomy / Close ICU watch with early repeat CT / Transfer now to neurosurgery
+- *It depends on:* clot volume and thickness, midline shift, location, headache or drowsiness, hours since injury, anticoagulant use
+- *AI today:* Early research
+- *Guidance to check:* BTF: surgical management of traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-015`, reviewed by an AI specialist</sub>
+
+**🔺 Leave the bone out after removing a large epidural hematoma with herniation?**
+
+- *When:* Dose and deliver
+- *Options:* Put the bone back / Leave the bone out / Put it back and monitor brain pressure
+- *It depends on:* brain swelling at the end of surgery, pupils and hours since change, other brain injury, midline shift, clotting tests
+- *AI today:* Early research
+- *Guidance to check:* BTF: surgical management of traumatic brain injury
+- *Documents:* [Safety and efficacy of decompressive craniectomy versus standard craniotomy for large acute…](https://doi.org/10.1016/s1474-4422%2826%2900143-2) (2026)
+- <sub>`neuros-135`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -235,30 +884,31 @@
 - *It depends on:* MRI lesion, agreement of video-EEG with seizure pattern, PET or other functional imaging, nearness to speech or movement areas, memory testing, age
 - *AI today:* Early research
 - *Guidance to check:* National Association of Epilepsy Centers: epilepsy center care
-- <sub>`neuros-064`, draft</sub>
+- <sub>`neuros-064`, reviewed by an AI specialist</sub>
 
 **🔺 Which operation for drug-resistant temporal lobe epilepsy with scarring on MRI?**
 
 - *When:* Choose treatment
-- *Options:* Open temporal lobe resection / Laser ablation / Responsive neurostimulation
-- *It depends on:* side and language dominance, memory test scores, MRI scarring, video-EEG agreement, seizure burden, patient priorities
+- *Options:* Open temporal lobe resection, full or selective / Laser ablation / Radiosurgery / Responsive neurostimulation when both sides are involved
+- *It depends on:* side and language dominance, memory test scores, MRI scarring, video-EEG agreement, one or both sides, patient priorities
 - *AI today:* Early research
-- *Guidance to check:* AAN: epilepsy surgery; National Association of Epilepsy Centers: epilepsy center care
-- <sub>`neuros-065`, draft</sub>
+- *Guidance to check:* AES/CNS: epilepsy surgery
+- *Documents:* [American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice…](https://doi.org/10.1177/15357597261465347) (2026)
+- <sub>`neuros-065`, reviewed by an AI specialist</sub>
 
 **🔺 Which stimulation device for drug-resistant epilepsy that resection cannot cure?**
 
 - *When:* Choose treatment
-- *Options:* Vagus nerve stimulator / Responsive neurostimulation / Deep brain stimulation of the thalamus
+- *Options:* Vagus nerve stimulator / Responsive neurostimulation / Deep brain stimulation of the thalamus / No device, with drug or diet changes
 - *It depends on:* number of seizure sources, focal or generalized onset, age, depression or sleep apnea, need for future MRI, access to programming visits
 - *AI today:* Early research
 - *Guidance to check:* AAN: vagus nerve stimulation for epilepsy; National Association of Epilepsy Centers: epilepsy center care
-- <sub>`neuros-066`, draft</sub>
+- <sub>`neuros-066`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Glioma</b> (5)</summary>
+<summary><b>Glioma</b> (12)</summary>
 
 **🔺 Withhold steroids before biopsy when a brain mass might be lymphoma?**
 
@@ -272,20 +922,84 @@
 **🔺 Attempt maximal removal of a likely glioblastoma near speech or movement areas?**
 
 - *When:* Choose treatment
-- *Options:* Awake mapping and maximal removal / Partial removal / Needle biopsy only
-- *It depends on:* age, performance status, tumor site, deficits, swelling, patient priorities
+- *Options:* Maximal removal with awake or asleep mapping / Partial removal / Needle biopsy only / Laser ablation with biopsy
+- *It depends on:* age, performance status, tumor site, deficits, ability to cooperate awake, patient priorities
 - *AI today:* Early research
 - *Guidance to check:* CNS: newly diagnosed glioblastoma; NCCN: central nervous system cancers
 - <sub>`neuros-018`, reviewed by an AI specialist</sub>
 
-**🟡 Start vorasidenib after surgery for a low-grade glioma instead of radiation and chemotherapy?**
+**🔺 Delay brain surgery or a wound repair in a patient who recently had bevacizumab?**
+
+- *When:* Choose treatment
+- *Options:* Operate now because delay is unsafe / Stop the drug and wait some weeks / Wound care or antibiotics without surgery first / Operate with a plastic surgery flap
+- *It depends on:* days since last dose, urgency of the operation, wound leak or infection, earlier radiation to the scalp, steroid dose, platelet count
+- *AI today:* Early research
+- *Guidance to check:* FDA: bevacizumab label
+- <sub>`neuros-136`, reviewed by an AI specialist</sub>
+
+**🔺 Operate again when a glioblastoma returns, or change to another treatment?**
+
+- *When:* Choose treatment
+- *Options:* Second removal then further treatment / Drug or repeat radiation without surgery / Clinical trial / Comfort-focused care
+- *It depends on:* months since first surgery, performance status, tumor site and removable volume, swelling that causes symptoms, DNA repair gene methylation, patient goals
+- *AI today:* Early research
+- *Guidance to check:* CNS: progressive glioblastoma; NCCN: central nervous system cancers
+- <sub>`neuros-137`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a brain tumor found during pregnancy now, or wait until after the birth?**
+
+- *When:* Choose treatment
+- *Options:* Operate now with obstetric team present / Steroids and close MRI until the baby is mature / Deliver first then operate
+- *It depends on:* weeks of pregnancy, drowsiness or vision loss, seizures, likely tumor grade, blocked spinal fluid flow, mother's wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-138`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a likely glioblastoma in a very old or frail adult, or only take a biopsy?**
+
+- *When:* Choose treatment
+- *Options:* Maximal safe removal / Needle biopsy then short treatment / Comfort-focused care without tissue
+- *It depends on:* function before the illness, frailty, tumor site and size, swelling that causes symptoms, response to steroids, patient goals
+- *AI today:* Early research
+- *Guidance to check:* CNS: newly diagnosed glioblastoma; NCCN: central nervous system cancers
+- <sub>`neuros-139`, reviewed by an AI specialist</sub>
+
+**🔺 Remove, biopsy or watch a new brain mass that looks like a low-grade glioma?**
+
+- *When:* Choose treatment
+- *Options:* Early maximal safe removal / Needle biopsy for tissue and gene markers / Short-interval MRI before any surgery
+- *It depends on:* MRI pattern and enhancement, seizures, age, nearness to speech or movement areas, growth on repeat scan, patient priorities
+- *AI today:* Early research
+- *Guidance to check:* CNS: low-grade glioma in adults; NCCN: central nervous system cancers
+- <sub>`neuros-140`, reviewed by an AI specialist</sub>
+
+**🔺 Start vorasidenib after surgery for a low-grade glioma instead of radiation and chemotherapy?**
 
 - *When:* Choose treatment
 - *Options:* Watch with MRI / Vorasidenib / Radiation plus chemotherapy
-- *It depends on:* isocitrate dehydrogenase mutation, tumor grade, residual tumor, age, seizures, liver tests, pregnancy plans
+- *It depends on:* isocitrate dehydrogenase mutation, tumor grade, residual and enhancing tumor, age, liver tests, pregnancy plans
 - *AI today:* Early research
 - *Guidance to check:* FDA: vorasidenib label; NCCN: central nervous system cancers
 - <sub>`neuros-019`, reviewed by an AI specialist</sub>
+
+**🟡 Give a preventive seizure drug around tumor surgery to a person who has never had a seizure?**
+
+- *When:* Dose and deliver
+- *Options:* No seizure drug / Levetiracetam for a short set course / Start only after a seizure or an abnormal EEG
+- *It depends on:* tumor near the brain surface, site above or below the tentorium, planned awake mapping, mood or psychiatric illness, kidney function, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* NCS: seizure prevention in supratentorial neurosurgery
+- *Documents:* [Guidelines for Seizure Prophylaxis in Patients Undergoing Supratentorial Neurosurgery: A…](https://doi.org/10.1007/s12028-026-02522-2) (2026)
+- <sub>`neuros-141`, reviewed by an AI specialist</sub>
+
+**🟡 Line the cavity with chemotherapy wafers or radiation seeds while removing a malignant glioma?**
+
+- *When:* Dose and deliver
+- *Options:* Neither, and give standard treatment later / Carmustine wafers / Implanted radiation seeds or tiles
+- *It depends on:* frozen section result, new or returning tumor, opening into a ventricle, swelling, earlier radiation or wound trouble, trial eligibility
+- *AI today:* Early research
+- *Guidance to check:* FDA: carmustine implant label; CNS: progressive glioblastoma
+- <sub>`neuros-142`, reviewed by an AI specialist</sub>
 
 **🟡 Is new enhancement on MRI after chemoradiation true tumor growth or treatment effect?**
 
@@ -294,7 +1008,9 @@
 - *It depends on:* weeks since radiation ended, DNA repair gene methylation, inside or outside the radiation field, new symptoms, steroid dose, perfusion imaging
 - *AI today:* Early research
 - *Guidance to check:* NCCN: central nervous system cancers
-- <sub>`neuros-067`, draft</sub>
+- *Documents:* [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025)
+- *Also faced in:* [Radiology](radiology.md)
+- <sub>`neuros-067`, reviewed by an AI specialist</sub>
 
 **🔺 Shift to comfort-focused care when glioblastoma returns?**
 
@@ -303,12 +1019,13 @@
 - *It depends on:* performance status, time since last treatment, tumor site, steroid need, patient priorities, capacity
 - *AI today:* Human judgment
 - *Guidance to check:* NCCN: central nervous system cancers; ASCO: palliative care
+- *Documents:* [Palliative Care for Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.24.00542) (2024)
 - <sub>`neuros-020`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hydrocephalus</b> (3)</summary>
+<summary><b>Hydrocephalus</b> (8)</summary>
 
 **🔺 Is a head CT flagged for blocked spinal fluid flow a true emergency?**
 
@@ -326,29 +1043,93 @@
 - *It depends on:* age, cause, earlier shunt, ventricle anatomy, prior bleed or infection, distance from care
 - *AI today:* Validated tools
 - *Guidance to check:* CNS: pediatric hydrocephalus
+- *Documents:* [4. Cerebrospinal fluid shunt or endoscopic third ventriculostomy for the treatment of…](https://www.cns.org/guidelines/pediatric-hydrocephalus/4-cerebrospinal-fluid-shunt-endoscopic-third-ventr) (2020)
 - <sub>`neuros-022`, reviewed by an AI specialist</sub>
 
 **🔺 Drain enlarging ventricles in a preterm baby after a brain bleed?**
 
 - *When:* Choose treatment
-- *Options:* Watch with repeat ultrasound / Reservoir with repeated taps / Temporary shunt under the scalp
+- *Options:* Watch with repeat ultrasound / Reservoir or lumbar taps / Temporary shunt under the scalp or outside drain / Endoscopic washout of the clot in an expert center
 - *It depends on:* ventricle width trend, head growth, fontanelle, breathing pauses, weight, bleed grade
 - *AI today:* Early research
 - *Guidance to check:* CNS: pediatric hydrocephalus
+- *Documents:* [Pediatric Hydrocephalus: Systematic Literature Review and Evidence-based Guidelines](https://www.cns.org/guideline/pediatric-hydrocephalus-guideline/) (2020); [CNS Publishes Update to Guidelines for Pediatric Hydrocephalus](https://www.cns.org/about/press-room-detail/cns-publishes-update-to-guidelines-pediatric-hydro) (2020)
 - <sub>`neuros-023`, reviewed by an AI specialist</sub>
+
+**🟡 Choose an adjustable or a fixed-pressure valve for a child's first shunt?**
+
+- *When:* Dose and deliver
+- *Options:* Fixed-pressure valve / Adjustable valve / Flow-limiting or anti-siphon valve
+- *It depends on:* age and weight, cause and ventricle size, past overdrainage, likely MRI scans, skin thickness, distance from a clinic that can adjust it
+- *AI today:* Early research
+- *Guidance to check:* CNS: pediatric hydrocephalus
+- *Documents:* [5. Effect of valve type on cerebrospinal fluid shunt efficacy](https://2021meeting.cns.org/guidelines/browse-guidelines-detail/5-effect-of-valve-type-on-cerebrospinal-fluid-shun) (2020)
+- <sub>`neuros-143`, reviewed by an AI specialist</sub>
+
+**🔺 Replace the skull bone or place a shunt first when fluid builds up after skull decompression?**
+
+- *When:* Dose and deliver
+- *Options:* Replace the bone first, then reassess / Shunt first / Both in one operation / Temporary spinal fluid drainage, then bone
+- *It depends on:* alertness trend, sunken or bulging scalp, ventricle growth, lumbar tap pressure and response, infection, months since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Consensus-based recommendations for diagnosis and surgical management of cranioplasty and…](https://doi.org/10.1016/j.bas.2024.102761) (2024)
+- <sub>`neuros-144`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the endoscopic opening or place a shunt when a child's first opening fails?**
+
+- *When:* Monitor
+- *Options:* Shunt / Repeat endoscopic opening / Look again by endoscope, then decide in the same operation
+- *It depends on:* months since the opening, flow through it on MRI, age and cause, head growth, scarring seen at surgery, family preference
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-145`, reviewed by an AI specialist</sub>
+
+**🔺 Which step for overdrainage headaches in a person with a shunt and slit ventricles?**
+
+- *When:* Monitor
+- *Options:* Raise the valve setting / Add or change an anti-siphon device / Treat as migraine and recheck / Measure pressure before any surgery
+- *It depends on:* headache worse upright or lying, pressure reading, valve type and setting, subdural fluid, past revisions, migraine history
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-146`, reviewed by an AI specialist</sub>
+
+**🟡 Scan a well child with a shunt at routine visits, or only when symptoms appear?**
+
+- *When:* Hand over and follow up
+- *Options:* Scan only for symptoms / New baseline by rapid MRI after surgery, then none / Regular rapid MRI for past silent failure
+- *It depends on:* age and ability to describe symptoms, past silent failure, ventricle change in past failures, papilledema, radiation total, rapid MRI access
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-147`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Intracerebral hemorrhage</b> (2)</summary>
+<summary><b>Idiopathic intracranial hypertension</b> (1)</summary>
 
-**🔺 Evacuate a large lobar or deep brain bleed by minimally invasive surgery?**
+**🔺 Which procedure for idiopathic intracranial hypertension with failing sight despite drugs?**
 
 - *When:* Choose treatment
-- *Options:* Medical care / Minimally invasive evacuation / Open craniotomy to save life
-- *It depends on:* bleed volume, lobar or deep site, hours from onset, Glasgow Coma Scale, prior disability, clotting status
+- *Options:* Shunt / Venous sinus stent / Optic nerve sheath opening / Temporary lumbar drain as a bridge
+- *It depends on:* speed of sight loss, sinus narrowing and pressure gradient on venogram, sight or headache as the main problem, body weight, earlier shunt failures, safety of two antiplatelet drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: River venous sinus stent approval; Local policy
+- <sub>`neuros-148`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Intracerebral hemorrhage</b> (4)</summary>
+
+**🔺 Evacuate a brain bleed above the tentorium by minimally invasive surgery?**
+
+- *When:* Choose treatment
+- *Options:* Medical care in a stroke or ICU unit / Minimally invasive evacuation for a lobar bleed / Open craniotomy to save life / Skull bone removal without clot removal
+- *It depends on:* lobar or deep site, bleed volume, hours from onset, Glasgow Coma Scale, age and prior disability, clotting status and hidden vessel lesion
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: Top Messages](https://professional.heart.org/en/science-news/-/media/8F84B030E42A48F5A56370793520727F.ashx) (2026)
 - *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
 - <sub>`neuros-024`, reviewed by an AI specialist</sub>
 
@@ -359,12 +1140,33 @@
 - *It depends on:* bleed size, brainstem compression, blocked spinal fluid flow, alertness trend, anticoagulant use, prior wishes
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From…](https://doi.org/10.1161/str.0000000000000541) (2026)
 - <sub>`neuros-025`, reviewed by an AI specialist</sub>
+
+**🔺 Transfer a patient with a lobar brain bleed early for possible minimally invasive removal?**
+
+- *When:* Choose treatment
+- *Options:* Transfer now after blood pressure control and reversal / Remote neurosurgery review first / Stay in local ICU with repeat CT
+- *It depends on:* hours since onset, bleed size, lobar or deep site, alertness, age and prior function, anticoagulant reversed
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: Top Messages](https://professional.heart.org/en/science-news/-/media/8F84B030E42A48F5A56370793520727F.ashx) (2026); [Guidelines in Action: Early Transfer for Hematoma Evacuation in Lobar Intracerebral Hemorrhage](https://doi.org/10.1161/strokeaha.126.057417) (2026)
+- <sub>`neuros-149`, reviewed by an AI specialist</sub>
+
+**🔺 Add a clot-dissolving drug through the drain when blood fills the ventricles?**
+
+- *When:* Dose and deliver
+- *Options:* Ventricular drain alone / Drain plus clot-dissolving drug / Endoscopic or minimally invasive clot removal
+- *It depends on:* bleed size outside the ventricles, blood in the third and fourth ventricles, hidden vessel lesion excluded, stable repeat CT, clotting tests, prior function
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: Top Messages](https://professional.heart.org/en/science-news/-/media/8F84B030E42A48F5A56370793520727F.ashx) (2026)
+- <sub>`neuros-150`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Large stroke swelling</b> (2)</summary>
+<summary><b>Large stroke swelling</b> (3)</summary>
 
 **🔺 Offer skull decompression to a patient over 60 with a swelling hemisphere stroke?**
 
@@ -375,6 +1177,15 @@
 - *Guidance to check:* AHA/ASA: cerebral and cerebellar infarction with swelling
 - <sub>`neuros-026`, reviewed by an AI specialist</sub>
 
+**🔺 Remove skull bone over a swelling cerebellar stroke before the patient turns drowsy?**
+
+- *When:* Choose treatment
+- *Options:* ICU watch with repeat CT / Bone removal with dead tissue removal / Ventricular drain plus bone removal / Comfort-focused care
+- *It depends on:* stroke size, pressure on the fourth ventricle or brainstem, alertness trend, days since onset, brainstem stroke on MRI, prior wishes
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: cerebral and cerebellar infarction with swelling
+- <sub>`neuros-151`, reviewed by an AI specialist</sub>
+
 **🔺 Put the skull bone back early after decompressive craniectomy, or wait?**
 
 - *When:* Hand over and follow up
@@ -382,12 +1193,43 @@
 - *It depends on:* brain swelling, wound healing, infection, fluid build-up under the scalp, blood thinner, slow recovery with sunken scalp
 - *AI today:* Early research
 - *Guidance to check:* Local policy
+- *Documents:* [Consensus-based recommendations for diagnosis and surgical management of cranioplasty and…](https://doi.org/10.1016/j.bas.2024.102761) (2024)
 - <sub>`neuros-027`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Lumbar disc and stenosis</b> (2)</summary>
+<summary><b>Lumbar disc and stenosis</b> (8)</summary>
+
+**🔺 Add fusion to decompression for lumbar stenosis with a slipped vertebra?**
+
+- *When:* Choose treatment
+- *Options:* Decompression alone / Decompression plus fusion / Decompression plus facet joint replacement / Continue without surgery
+- *It depends on:* slip size and motion, back against leg pain, age, bone density, facet joint angle, frailty
+- *AI today:* Early research
+- *Guidance to check:* NASS: degenerative lumbar spondylolisthesis; AO Spine: degenerative lumbar spondylolisthesis
+- *Documents:* [AO Spine Clinical Practice Recommendations for the Surgical Management of Degenerative…](https://doi.org/10.1177/21925682251336755) (2025); [Evidence-Based Guidelines for the Surgical Management of Degenerative Lumbar Spondylolisthesis](https://doi.org/10.1016/j.nec.2025.09.001) (2026); [Premia Spine receives FDA approval of posterior spine replacement system](https://cm.healio.com/news/orthopedics/20230623/premia-spine-receives-fda-approval-of-posterior-spine-replacement-system) (2023)
+- *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
+- <sub>`neuros-029`, reviewed by an AI specialist</sub>
+
+**🔺 Offer surgery for chronic back pain from a worn disc without nerve pain or a slip?**
+
+- *When:* Choose treatment
+- *Options:* Intensive rehabilitation with behavioral therapy / Nerve ablation inside the vertebra / Lumbar fusion / Lumbar disc replacement
+- *It depends on:* months of pain, structured rehabilitation done, number of worn levels, endplate changes on MRI, mood and work factors, smoking and opioid use
+- *AI today:* Early research
+- *Guidance to check:* NASS: low back pain; CNS: lumbar fusion
+- <sub>`neuros-152`, reviewed by an AI specialist</sub>
+
+**🔺 Operate during pregnancy for a disc herniation causing worsening leg weakness?**
+
+- *When:* Choose treatment
+- *Options:* Disc removal now with a fetal plan / Deliver first then operate / Daily strength checks with nonoperative care
+- *It depends on:* strength trend, bladder and saddle signs, gestational age, MRI findings, fetal wellbeing, obstetric and anesthesia support
+- *AI today:* Early research
+- *Guidance to check:* ACOG: nonobstetric surgery during pregnancy
+- *Documents:* [ACOG Committee Opinion No. 775: Nonobstetric Surgery During Pregnancy](https://doi.org/10.1097/aog.0000000000003174) (2019)
+- <sub>`neuros-153`, reviewed by an AI specialist</sub>
 
 **🔺 Operate for leg pain from a herniated lumbar disc after failed early treatment?**
 
@@ -396,23 +1238,53 @@
 - *It depends on:* weeks of symptoms, leg weakness trend, MRI match, pain severity, work needs, opioid use
 - *AI today:* Early research
 - *Guidance to check:* NASS: lumbar disc herniation with radiculopathy
+- *Documents:* [AO Spine Clinical Practice Recommendations: When to Operate in Lumbar Disc Herniation](https://doi.org/10.1177/21925682261492223) (2026)
 - *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
 - <sub>`neuros-028`, reviewed by an AI specialist</sub>
 
-**🔺 Add fusion to decompression for lumbar stenosis with a slipped vertebra?**
+**🔺 Operate for lumbar stenosis without a slip that limits walking, or keep to exercise therapy?**
 
 - *When:* Choose treatment
-- *Options:* Decompression alone / Decompression plus fusion / Continue without surgery
-- *It depends on:* slip size and motion, back against leg pain, age, bone density, facet joint angle, frailty
+- *Options:* Supervised exercise and time / Epidural steroid injection / Decompression without fusion / Spacer or needle-based ligament trimming when surgery is too risky
+- *It depends on:* walking distance, months of symptoms, leg weakness, number of narrowed levels, hip or artery disease as another cause, frailty and patient goals
 - *AI today:* Early research
-- *Guidance to check:* NASS: degenerative lumbar spondylolisthesis; CNS: lumbar fusion
-- *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
-- <sub>`neuros-029`, reviewed by an AI specialist</sub>
+- *Guidance to check:* NASS: degenerative lumbar spinal stenosis
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
+- <sub>`neuros-154`, reviewed by an AI specialist</sub>
+
+**🔺 Operate within days for new foot weakness from a herniated lumbar disc?**
+
+- *When:* Choose treatment
+- *Options:* Disc removal within days / Nonoperative care with repeat strength checks / Nerve studies first when MRI does not match
+- *It depends on:* muscle strength grade and trend, days since weakness began, bladder or saddle symptoms, MRI match with the weak muscle, pain, diabetes or knee-level nerve palsy
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: lumbar disc herniation; NASS: lumbar disc herniation with radiculopathy
+- *Documents:* [AO Spine Clinical Practice Recommendations: When to Operate in Lumbar Disc Herniation](https://doi.org/10.1177/21925682261492223) (2026)
+- <sub>`neuros-155`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat disc removal or add fusion when the same lumbar disc herniates again?**
+
+- *When:* Choose treatment
+- *Options:* Nonoperative care / Repeat disc removal / Disc removal plus fusion
+- *It depends on:* number of earlier herniations, leg against back pain, weakness, motion on standing X-rays, bone removed at first surgery, smoking
+- *AI today:* Early research
+- *Guidance to check:* NASS: lumbar disc herniation with radiculopathy
+- <sub>`neuros-156`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a lumbar facet joint cyst pressing on a nerve?**
+
+- *When:* Choose treatment
+- *Options:* Watch or needle rupture / Cyst removal with decompression alone / Endoscopic cyst removal / Cyst removal plus fusion
+- *It depends on:* slip or motion on standing X-rays, leg against back pain, weakness, cyst size and calcification, age and fitness, surgeon experience with endoscopy
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: lumbar synovial cysts
+- *Documents:* [AO Spine Clinical Practice Recommendations: Evidence-Based Surgical Strategies for Lumbar…](https://doi.org/10.1177/21925682261470785) (2026)
+- <sub>`neuros-157`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Minor head injury</b> (1)</summary>
+<summary><b>Minor head injury</b> (2)</summary>
 
 **🔺 Transfer a small traumatic brain bleed to a neurosurgical center, or watch it locally?**
 
@@ -421,12 +1293,106 @@
 - *It depends on:* Glasgow Coma Scale, bleed size and type, anticoagulant or antiplatelet use, skull fracture, intoxication, local CT access
 - *AI today:* Validated tools
 - *Guidance to check:* ACS: traumatic brain injury best practices
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
 - <sub>`neuros-030`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the head CT on a schedule for a small brain bleed when the exam is unchanged?**
+
+- *When:* Monitor
+- *Options:* Repeat only if the exam changes / One repeat within a day / Repeat before starting clot prevention
+- *It depends on:* blood thinner or antiplatelet use, bleed type and size, exam reliable or clouded, age, first scan timing, plan to start heparin
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-158`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Moyamoya</b> (1)</summary>
+<summary><b>Movement disorder surgery</b> (6)</summary>
+
+**🔺 Remove all of an infected brain stimulator, or only the infected part?**
+
+- *When:* Choose treatment
+- *Options:* Remove battery and wire, keep brain leads / Remove everything / Wash out and keep with antibiotics
+- *It depends on:* site of infection, pus or bacteria type, brain abscess or fever, days since implant, danger of sudden loss of stimulation, skin cover
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-159`, reviewed by an AI specialist</sub>
+
+**🔺 Replace a stimulator battery that has run out urgently, or on the next planned list?**
+
+- *When:* Choose treatment
+- *Options:* Replace within a day or two / Bridge with drugs and replace this week / Planned replacement when symptoms are mild
+- *It depends on:* dystonia or Parkinson disease, years of stimulation, stiffness, fever or swallowing trouble, drug response, skin infection
+- *AI today:* Early research
+- *Guidance to check:* FDA: deep brain stimulator device labels
+- <sub>`neuros-160`, reviewed by an AI specialist</sub>
+
+**🔺 Treat the second side with focused ultrasound in a patient with Parkinson disease?**
+
+- *When:* Choose treatment
+- *Options:* Leave the second side untreated / Staged second-side ultrasound / Deep brain stimulation / Continuous drug infusion
+- *It depends on:* months since the first side, speech, swallowing or balance change, symptoms on the untreated side, memory and thinking, skull density, wish to avoid implants
+- *AI today:* Early research
+- *Guidance to check:* FDA: focused ultrasound for Parkinson disease
+- *Documents:* [FDA Approves Bilateral Focused Ultrasound to Treat Symptoms of Advanced Parkinson's Disease](https://www.nyp.org/advances/article/neurology-neurosurgery/fda-approves-bilateral-focused-ultrasound-to-treat-symptoms-of-advanced-parkinsons-disease); [Premarket approval P150038/S037 (focused ultrasound)](https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037B.pdf) (2025)
+- <sub>`neuros-161`, reviewed by an AI specialist</sub>
+
+**🔺 Which brain target for stimulation in Parkinson disease?**
+
+- *When:* Choose treatment
+- *Options:* Subthalamic nucleus / Globus pallidus / Thalamus when tremor dominates
+- *It depends on:* wish to cut drug doses, troublesome dyskinesia, memory and thinking, depression, tremor, walking and speech
+- *AI today:* Early research
+- *Guidance to check:* CNS: deep brain stimulation for Parkinson disease
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on…](https://doi.org/10.1093/neuros/nyy037) (2018)
+- <sub>`neuros-162`, reviewed by an AI specialist</sub>
+
+**🔺 Which procedure for disabling essential tremor that drugs no longer control?**
+
+- *When:* Choose treatment
+- *Options:* Deep brain stimulation of the thalamus / Focused ultrasound on one side / Staged second-side focused ultrasound / Radiosurgery when neither is possible
+- *It depends on:* one or both hands affected, age and fitness, skull density on CT, speech and balance problems, blood thinner use, wish to avoid implants
+- *AI today:* Early research
+- *Guidance to check:* AAN: essential tremor; FDA: focused ultrasound for essential tremor
+- *Documents:* [Premarket approval P150038/S037 (focused ultrasound)](https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037B.pdf) (2025)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`neuros-163`, reviewed by an AI specialist</sub>
+
+**🔺 Is a poorly placed lead the reason that brain stimulation isn't helping?**
+
+- *When:* Monitor
+- *Options:* Reprogram in an expert clinic / Move or replace the lead / Repair a broken wire or battery / Accept and return to drug treatment
+- *It depends on:* benefit in test programming, side effects at low settings, lead position on CT merged with MRI, wire resistance checks, diagnosis, drug changes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-164`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Moyamoya</b> (5)</summary>
+
+**🔺 Is new weakness or speech trouble after bypass surgery from too little or too much blood flow?**
+
+- *When:* Diagnose
+- *Options:* Raise blood pressure and fluids / Lower blood pressure / Return to surgery for a blocked graft or clot / EEG and seizure treatment
+- *It depends on:* blood pressure, hours since surgery, CT for bleeding, perfusion scan, graft pulse on ultrasound, seizures
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: moyamoya disease and syndrome
+- *Documents:* [Enhanced Recovery After Surgery Consensus Protocol for Cerebral Bypass in Moyamoya Disease](https://doi.org/10.1227/neuprac.0000000000000286) (2026)
+- <sub>`neuros-165`, reviewed by an AI specialist</sub>
+
+**🔺 Add bypass surgery to regular transfusion for moyamoya in a child with sickle cell disease?**
+
+- *When:* Choose treatment
+- *Options:* Transfusion alone with repeat MRI / Indirect bypass plus transfusion / Refer for transplant or gene therapy first
+- *It depends on:* strokes or silent injury despite transfusion, vessel narrowing on MR angiogram, blood flow reserve, sickle percentage, transplant plan, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell cerebrovascular disease
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis,…](https://doi.org/10.1182/bloodadvances.2019001142) (2020)
+- <sub>`neuros-166`, reviewed by an AI specialist</sub>
 
 **🔺 Offer bypass surgery to a child or adult with moyamoya, or treat with drugs alone?**
 
@@ -435,12 +1401,103 @@
 - *It depends on:* stroke or warning spells, prior brain bleed, blood flow reserve on perfusion scan, age, sickle cell disease or other cause, one or both sides
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: moyamoya disease and syndrome
-- <sub>`neuros-068`, draft</sub>
+- *Documents:* [Enhanced Recovery After Surgery Consensus Protocol for Cerebral Bypass in Moyamoya Disease](https://doi.org/10.1227/neuprac.0000000000000286) (2026)
+- <sub>`neuros-068`, reviewed by an AI specialist</sub>
+
+**🔺 Offer bypass to an adult whose moyamoya first showed as a brain bleed?**
+
+- *When:* Choose treatment
+- *Options:* Bypass after recovery / Blood pressure control and watch / Close a small aneurysm first, then bypass
+- *It depends on:* bleed site and fragile back vessels, weeks since the bleed, blood flow reserve, disability, aneurysm on a small vessel, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: moyamoya disease and syndrome
+- <sub>`neuros-167`, reviewed by an AI specialist</sub>
+
+**🟡 Keep aspirin going through bypass surgery for moyamoya, or stop it beforehand?**
+
+- *When:* Dose and deliver
+- *Options:* Continue aspirin throughout / Hold only on the morning of surgery / Stop days before and restart early
+- *It depends on:* recent warning spells, earlier brain bleed, direct or indirect bypass, platelet test, other antiplatelet drugs, surgeon preference
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: moyamoya disease and syndrome
+- *Documents:* [Enhanced Recovery After Surgery Consensus Protocol for Cerebral Bypass in Moyamoya Disease](https://doi.org/10.1227/neuprac.0000000000000286) (2026)
+- <sub>`neuros-168`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Normal pressure hydrocephalus</b> (1)</summary>
+<summary><b>Neck disc and nerve root</b> (6)</summary>
+
+**🔺 Operate for arm pain from a pinched neck nerve, or give more time?**
+
+- *When:* Choose treatment
+- *Options:* Exercise therapy and time / Neck epidural injection by a specialist / Decompression surgery
+- *It depends on:* weeks of symptoms, arm strength trend, signs of cord compression, MRI match, pain and sleep loss, work demands
+- *AI today:* Early research
+- *Guidance to check:* NASS: cervical radiculopathy
+- <sub>`neuros-169`, reviewed by an AI specialist</sub>
+
+**🔺 Operate within days for new arm or hand weakness from a neck disc?**
+
+- *When:* Choose treatment
+- *Options:* Decompression within days / Repeat strength check in a few days / Nerve studies first when MRI does not match
+- *It depends on:* strength grade and trend, days since onset, hand clumsiness or brisk reflexes, MRI match, severe shoulder pain before weakness, diabetes
+- *AI today:* Early research
+- *Guidance to check:* NASS: cervical radiculopathy
+- <sub>`neuros-170`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation for one or two pinched neck nerves: disc replacement, fusion or a back opening?**
+
+- *When:* Choose treatment
+- *Options:* Front disc removal and fusion / Front disc replacement / Opening from the back without fusion
+- *It depends on:* side and soft or bony cause, neck motion and facet arthritis, number of levels, bone density, neck pain, voice or swallowing demands
+- *AI today:* Early research
+- *Guidance to check:* NASS: cervical radiculopathy; FDA: cervical disc prosthesis approvals
+- *Documents:* [Premarket Approval P250042: BAGUERA C Cervical Disc Prosthesis](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250042) (2026)
+- <sub>`neuros-171`, reviewed by an AI specialist</sub>
+
+**🔺 Open the neck wound at the bedside for swelling and noisy breathing after front neck surgery?**
+
+- *When:* Monitor
+- *Options:* Open the wound at the bedside now / Intubate first with a surgical airway ready / Return to the operating room with the airway team
+- *It depends on:* breathing distress and oxygen, neck swelling and tightness, hours since surgery, voice change, blood thinner given, airway team arrival time
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-172`, reviewed by an AI specialist</sub>
+
+**🔺 Scan for a hidden gullet tear when swallowing trouble follows front neck surgery?**
+
+- *When:* Monitor
+- *Options:* CT with swallowed contrast now / Bedside swallow assessment and soft diet / Endoscopy with a throat or chest surgeon
+- *It depends on:* days since surgery, fever or neck crackling, pain on swallowing, wound drainage, implant position on X-ray, breathing or voice change
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-173`, reviewed by an AI specialist</sub>
+
+**🔺 Clear an athlete for contact sport after neck fusion surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Return to full contact / Return to low-impact sport only / Advise retirement from contact sport
+- *It depends on:* number and level of fused segments, healed fusion on CT, remaining cord narrowing, weakness or numbness, sport impact, neck motion
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Return-to-Sport Recommendations in Athletes Requiring Cervical Spine Surgery: A Modified…](https://doi.org/10.1097/brs.0000000000005464) (2026)
+- <sub>`neuros-174`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Normal pressure hydrocephalus</b> (4)</summary>
+
+**🟡 Which drainage test before a shunt: one lumbar tap or several days of drainage?**
+
+- *When:* Choose tests
+- *Options:* One large-volume tap with timed walking / Several days of lumbar drainage / Resistance test by fluid infusion / Shunt without a test when the picture is typical
+- *It depends on:* gait severity, scan pattern, unclear first tap, anticoagulant use, confusion and fall risk, lumbar spine disease
+- *AI today:* Early research
+- *Guidance to check:* AAN: idiopathic normal pressure hydrocephalus
+- *Documents:* [Practice guideline: Idiopathic normal pressure hydrocephalus: Response to shunting and…](https://doi.org/10.1212/wnl.0000000000002193) (2015)
+- <sub>`neuros-175`, reviewed by an AI specialist</sub>
 
 **🔺 Offer a shunt to an older adult with suspected normal pressure hydrocephalus?**
 
@@ -449,40 +1506,110 @@
 - *It depends on:* walking gain after drainage, symptom duration, dementia type, frailty, anticoagulant need, fall risk
 - *AI today:* Early research
 - *Guidance to check:* AAN: idiopathic normal pressure hydrocephalus
+- *Documents:* [Practice guideline: Idiopathic normal pressure hydrocephalus: Response to shunting and…](https://doi.org/10.1212/wnl.0000000000002193) (2015); [A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus](https://doi.org/10.1056/nejmoa2503109) (2025)
 - <sub>`neuros-031`, reviewed by an AI specialist</sub>
 
-</details>
-
-<details>
-<summary><b>Open spina bifida</b> (1)</summary>
-
-**🔺 Offer repair of open spina bifida before birth instead of after delivery?**
+**🔺 Offer a shunt when tests also suggest Alzheimer disease?**
 
 - *When:* Choose treatment
-- *Options:* Repair after birth / Open fetal surgery / Fetoscopic repair in a specialized center
-- *It depends on:* gestational age, defect level, hindbrain position, preterm birth risk, maternal obesity, other anomalies
+- *Options:* Shunt with goals limited to walking / Longer drainage test first / No shunt, treat dementia and gait
+- *It depends on:* walking gain after drainage, main problem gait or memory, Alzheimer markers, dementia stage, interest in amyloid-lowering drugs, frailty and life goals
 - *AI today:* Early research
-- *Guidance to check:* CNS: myelomeningocele; ACOG: maternal-fetal surgery for myelomeningocele
-- <sub>`neuros-032`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- <sub>`neuros-176`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when subdural fluid or blood appears after a shunt for normal pressure hydrocephalus?**
+
+- *When:* Monitor
+- *Options:* Raise the valve setting and rescan / Drain the collection and raise the setting / Tie off the shunt / Watch without change
+- *It depends on:* headache or new deficit, thickness and fresh blood, valve setting and type, anticoagulant, fall, gait gain so far
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-177`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Penetrating brain injury</b> (1)</summary>
+<summary><b>Open spina bifida</b> (3)</summary>
+
+**🔺 Shunt a newborn with spina bifida and large ventricles, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Watch with ultrasound and head measures / Shunt / Endoscopic opening with choroid plexus cautery
+- *It depends on:* head growth, soft spot, breathing pauses or weak cry, wound leak, ventricle trend, repaired before birth
+- *AI today:* Early research
+- *Guidance to check:* CNS: myelomeningocele; Spina Bifida Association: care of people with spina bifida
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for…](https://doi.org/10.1093/neuros/nyz261) (2019)
+- <sub>`neuros-178`, reviewed by an AI specialist</sub>
+
+**🔺 Which first when a baby with spina bifida has noisy breathing or breathing pauses?**
+
+- *When:* Choose treatment
+- *Options:* Secure the airway and check or revise the shunt / Hindbrain decompression / Tracheostomy with airway support
+- *It depends on:* shunt present and working, ventricle size, vocal cord movement, swallowing, speed of decline, hindbrain crowding
+- *AI today:* Early research
+- *Guidance to check:* Spina Bifida Association: care of people with spina bifida
+- <sub>`neuros-179`, reviewed by an AI specialist</sub>
+
+**🔺 Close an open spinal defect in the first two days, or delay?**
+
+- *When:* Dose and deliver
+- *Options:* Close within two days / Delay with antibiotics until stable / Close and place a shunt together
+- *It depends on:* breathing and heart stability, leaking sac, meningitis signs, large ventricles, other fatal anomaly, travel to surgeon
+- *AI today:* Early research
+- *Guidance to check:* CNS: myelomeningocele; Spina Bifida Association: care of people with spina bifida
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Closure of…](https://doi.org/10.1093/neuros/nyz264) (2019)
+- <sub>`neuros-180`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Penetrating brain injury</b> (4)</summary>
+
+**🔺 Order catheter angiography when CT angiography looks normal after a penetrating brain injury?**
+
+- *When:* Choose tests
+- *Options:* No further vessel imaging / Catheter angiography now / Repeat vessel imaging in one to two weeks
+- *It depends on:* bullet path near large vessels, metal blur on CT, delayed or unexplained bleeding, clot in the fluid spaces, days since injury, kidney function
+- *AI today:* Early research
+- *Guidance to check:* BTF: penetrating traumatic brain injury
+- *Documents:* [Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury,…](https://doi.org/10.1227/neu.0000000000003738) (2026)
+- <sub>`neuros-181`, reviewed by an AI specialist</sub>
+
+**🔺 Which vessel imaging before removing an object still stuck in the skull?**
+
+- *When:* Choose tests
+- *Options:* CT angiography, then removal in surgery / Catheter angiography first / Straight to surgery when the patient is worsening
+- *It depends on:* object path near an artery or venous sinus, pupils and alertness, metal blur, hours to surgery, bleeding around it, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* BTF: penetrating traumatic brain injury
+- *Documents:* [Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury,…](https://doi.org/10.1227/neu.0000000000003738) (2026)
+- <sub>`neuros-182`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on a gunshot wound to the brain, or close the wound and support?**
 
 - *When:* Choose treatment
-- *Options:* Clot removal and wound repair / Simple wound closure and ICU care / Comfort-focused care
-- *It depends on:* Glasgow Coma Scale after resuscitation, pupils, bullet path across midline, clot size, clotting tests, family wishes
+- *Options:* Clot removal and wound repair with the bone replaced / Clot removal with the bone left out / Simple wound closure and ICU care / Comfort-focused care
+- *It depends on:* Glasgow Coma Scale after resuscitation, pupils, bullet path across both sides, clot size, clotting tests, known wishes
 - *AI today:* Early research
 - *Guidance to check:* BTF: penetrating traumatic brain injury
+- *Documents:* [Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury,…](https://doi.org/10.1227/neu.0000000000003738) (2026)
 - <sub>`neuros-033`, reviewed by an AI specialist</sub>
+
+**🔺 Remove deep bullet or bone fragments, or leave them in place?**
+
+- *When:* Dose and deliver
+- *Options:* Leave deep fragments and watch / Remove only what is easy to reach / Return to remove when infection or movement appears
+- *It depends on:* depth and speech or movement areas, fragment moving on repeat scan, clot or fluid leak, infection signs, metal type, early or late after injury
+- *AI today:* Early research
+- *Guidance to check:* BTF: penetrating traumatic brain injury
+- *Documents:* [Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury,…](https://doi.org/10.1227/neu.0000000000003738) (2026)
+- <sub>`neuros-183`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Perioperative spine care</b> (2)</summary>
+<summary><b>Perioperative spine care</b> (8)</summary>
 
 **🟡 Postpone elective spinal fusion to treat weak bone first?**
 
@@ -491,35 +1618,48 @@
 - *It depends on:* bone density, prior fragility fracture, age, steroid use, nerve deficit progression, number of levels to fuse
 - *AI today:* Early research
 - *Guidance to check:* CNS: perioperative spine guidelines, osteoporosis
+- *Documents:* [AO Spine Clinical Practice Recommendations: Evaluation, Implications and Management of…](https://doi.org/10.1177/21925682251357200) (2026); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for…](https://doi.org/10.1093/neuros/nyab317) (2021)
 - <sub>`neuros-034`, reviewed by an AI specialist</sub>
+
+**🟡 Postpone elective spine surgery to improve diabetes, smoking or nutrition first?**
+
+- *When:* Prevent and screen
+- *Options:* Operate as planned / Delay for diabetes, smoking and nutrition treatment / Choose surgery without fusion
+- *It depends on:* A1c, nicotine use, albumin and weight loss, weakness or cord signs, fusion planned, earlier wound infection
+- *AI today:* Early research
+- *Guidance to check:* CNS: perioperative spine guidelines, surgical risk
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for…](https://doi.org/10.1093/neuros/nyab316) (2021)
+- <sub>`neuros-184`, reviewed by an AI specialist</sub>
+
+**🟡 Give heparin to prevent clots after spine surgery, or use leg compression alone?**
+
+- *When:* Dose and deliver
+- *Options:* Leg compression and early walking / Heparin started days after surgery / Early heparin with nerve checks
+- *It depends on:* cancer or past clot, cord injury or poor walking, size and route of surgery, wound drainage, spinal canal opened, kidney function
+- *AI today:* Early research
+- *Guidance to check:* NASS: antithrombotic therapies in spine surgery
+- *Documents:* [Antithrombotic Therapies for Adults Undergoing Spine Surgery, 2nd Edition, with Appropriate…](https://www.spine.org/Research/Clinical-Guidelines) (2025); [Management of Anticoagulation/Antiplatelet Medication and Venous Thromboembolism Prophylaxis…](https://vivo.weill.cornell.edu/display/pubid36730667)
+- <sub>`neuros-185`, reviewed by an AI specialist</sub>
 
 **🔺 Which action first when nerve monitoring signals drop during spine surgery?**
 
 - *When:* Dose and deliver
-- *Options:* Raise pressure and check anesthesia and leads / Reverse the last correction or remove a screw / Wake-up test
+- *Options:* Raise pressure and check anesthesia and leads / Reverse the last correction or remove a screw / Wake-up test / Stop and finish at a later stage
 - *It depends on:* step just performed, blood pressure, anesthetic change, blood count, temperature, electrode fault
 - *AI today:* Early research
-- *Guidance to check:* Scoliosis Research Society: neuromonitoring in spinal deformity surgery
+- *Guidance to check:* Praxis Spinal Cord Institute: intraoperative spinal cord injury; Scoliosis Research Society: neuromonitoring in spinal deformity surgery
+- *Documents:* [A Clinical Practice Guideline for Prevention, Diagnosis and Management of Intraoperative…](https://doi.org/10.1177/21925682231202343) (2024); [Neuroanesthetic Emergencies: Critical Event Treatment Guides](https://neuroanesthesia.stanford.edu/sites/g/files/sbiybj26536/files/media/file/neuroanesthetic_emergencies.pdf) (2018)
+- *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
 - <sub>`neuros-035`, reviewed by an AI specialist</sub>
 
-</details>
+**🔺 Repair a spinal fluid leak that shows days after lumbar surgery?**
 
-<details>
-<summary><b>Peripheral nerve injury</b> (1)</summary>
-
-**🔺 Explore a damaged limb nerve that shows no recovery, or keep waiting?**
-
-- *When:* Choose treatment
-- *Options:* Wait with repeat nerve studies / Explore and graft / Nerve transfer / Tendon transfer later
-- *It depends on:* open or closed injury, months since injury, reinnervation on needle study, advancing tingling sign, distance to target muscle, nerve gap on ultrasound or MRI
+- *When:* Monitor
+- *Options:* Bed rest and wound oversewing / Lumbar drain or blood patch / Return to surgery for dural repair
+- *It depends on:* clear wound drainage, headache on standing, fever or meningism, fluid collection on MRI, size of tear at surgery, wound healing
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`neuros-069`, draft</sub>
-
-</details>
-
-<details>
-<summary><b>Postoperative decline</b> (1)</summary>
+- <sub>`neuros-186`, reviewed by an AI specialist</sub>
 
 **🔺 Return to the operating room for new leg weakness hours after spine surgery?**
 
@@ -529,6 +1669,112 @@
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`neuros-036`, reviewed by an AI specialist</sub>
+
+**🔺 Revise a misplaced spine screw seen on a scan after surgery?**
+
+- *When:* Monitor
+- *Options:* Watch with repeat examination / Remove or replace the screw now / Vessel imaging with vascular surgeon before removal
+- *It depends on:* new weakness or nerve pain, breach side and distance, contact with aorta or gullet, monitoring signals, fixation strength, hours since surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-187`, reviewed by an AI specialist</sub>
+
+**🔺 Which emergency step for vision loss on waking from face-down spine surgery?**
+
+- *When:* Monitor
+- *Options:* Bedside eye specialist exam while correcting blood pressure and blood count / Brain and eye MRI / Lower eye pressure at once when tight
+- *It depends on:* one or both eyes, pupils, eye pain or pressure, blood count, blood pressure, surgery length
+- *AI today:* Early research
+- *Guidance to check:* ASA: perioperative visual loss in spine surgery
+- *Documents:* [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated…](https://doi.org/10.1097/aln.0000000000002503) (2019)
+- <sub>`neuros-188`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Peripheral nerve injury</b> (2)</summary>
+
+**🔺 Explore a damaged limb nerve that shows no recovery, or keep waiting?**
+
+- *When:* Choose treatment
+- *Options:* Wait with repeat nerve studies / Explore and graft / Nerve transfer / Tendon transfer later
+- *It depends on:* open or closed injury, months since injury, reinnervation on needle study, advancing tingling sign, distance to target muscle, nerve gap on ultrasound or MRI
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024)
+- <sub>`neuros-069`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a baby's birth injury of the arm nerves when elbow bending has not returned?**
+
+- *When:* Choose treatment
+- *Options:* Therapy and recheck / Nerve graft or nerve transfer / Later tendon transfer or shoulder surgery
+- *It depends on:* age in months, biceps recovery, hand function and droopy eyelid, nerve root torn from the cord on imaging, shoulder position, family access to therapy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-189`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Pituitary tumor surgery</b> (6)</summary>
+
+**🔺 Chase pituitary tumor into the cavernous sinus, or leave it for later radiation?**
+
+- *When:* Choose treatment
+- *Options:* Leave the remnant and watch / Leave the remnant and give radiosurgery / Remove it from the sinus in an expert center
+- *It depends on:* hormone-secreting or silent tumor, how far it wraps the carotid artery, firmness, distance from optic nerves, eye movement nerves, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* CNS: nonfunctioning pituitary adenoma; Pituitary Society: radiotherapy for pituitary adenomas
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline for the…](https://doi.org/10.1227/neu.0000000000001385) (2016); [Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas](https://doi.org/10.1007/s11102-026-01759-6) (2026)
+- <sub>`neuros-190`, reviewed by an AI specialist</sub>
+
+**🔺 Go back to surgery at once for new sight loss hours after pituitary surgery?**
+
+- *When:* Choose treatment
+- *Options:* Reopen at once / Emergency CT or MRI, then reopen for a clot or tight packing / Raise blood pressure and recheck within the hour if the scan is clear
+- *It depends on:* sight before surgery, speed of loss, pupils, drowsiness, headache, blood pressure and time to a scan
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-191`, reviewed by an AI specialist</sub>
+
+**🔺 Offer surgery instead of a long-term dopamine drug for a small prolactinoma?**
+
+- *When:* Choose treatment
+- *Options:* Dopamine drug / Surgery through the nose in an expert center / Switch to another dopamine drug
+- *It depends on:* tumor size and spread into the cavernous sinus, drug tolerance and impulse control effects, pregnancy plans, prolactin response, surgeon volume, patient preference
+- *AI today:* Early research
+- *Guidance to check:* Pituitary Society: prolactinoma; Endocrine Society: hyperprolactinemia
+- *Documents:* [Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society…](https://doi.org/10.1038/s41574-023-00886-5) (2023)
+- <sub>`neuros-192`, reviewed by an AI specialist</sub>
+
+**🔺 Operate within days, or plan ahead, when a pituitary tumor is dimming sight?**
+
+- *When:* Choose treatment
+- *Options:* Surgery within days / Planned surgery within weeks / Dopamine drug first when prolactin is very high
+- *It depends on:* speed of vision loss, visual field and optic nerve scan results, prolactin level, sudden headache, morning cortisol, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* CNS: nonfunctioning pituitary adenoma
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Primary…](https://doi.org/10.1227/neu.0000000000001389) (2016); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on…](https://doi.org/10.1227/neu.0000000000001388) (2016)
+- <sub>`neuros-193`, reviewed by an AI specialist</sub>
+
+**🔺 Return to surgery for a nose fluid leak after pituitary surgery, or try a lumbar drain first?**
+
+- *When:* Choose treatment
+- *Options:* Early surgical repair / Lumbar drain with bed rest / Repair plus lumbar drain / Brief watch while the fluid test runs
+- *It depends on:* fluid test for a spinal fluid marker, days since surgery, air or low pressure in the head, fever or stiff neck, size of the opening, obesity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-194`, reviewed by an AI specialist</sub>
+
+**🟡 Limit fluids for the week after pituitary surgery to prevent low sodium?**
+
+- *When:* Hand over and follow up
+- *Options:* Fluid limit plus a planned sodium test / Planned sodium test without a limit / Drink to thirst when vasopressin is lacking
+- *It depends on:* high urine output from vasopressin lack, sodium at discharge, steroid replacement, age, diuretic use, access to a blood test
+- *AI today:* Early research
+- *Guidance to check:* CNS: functioning pituitary adenoma perioperative care
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for the Role…](https://doi.org/10.1227/neu.0000000000003608) (2025)
+- <sub>`neuros-195`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -541,13 +1787,24 @@
 - *Options:* Stop after the first week / Continue for a longer set course / Continue pending EEG and neurology review
 - *It depends on:* seizure since injury or surgery, days on the drug, cortical bruise or clot, tumor type and site, EEG findings, drug side effects
 - *AI today:* Early research
-- *Guidance to check:* BTF: severe traumatic brain injury
-- <sub>`neuros-070`, draft</sub>
+- *Guidance to check:* NCS: seizure prevention after traumatic brain injury; BTF: severe traumatic brain injury
+- *Documents:* [Guidelines for Seizure Prophylaxis in Adults Hospitalized with Moderate-Severe Traumatic Brain…](https://doi.org/10.1007/s12028-023-01907-x) (2024); [Guidelines for Seizure Prophylaxis in Patients Undergoing Supratentorial Neurosurgery: A…](https://doi.org/10.1007/s12028-026-02522-2) (2026)
+- <sub>`neuros-070`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Severe traumatic brain injury</b> (4)</summary>
+<summary><b>Severe traumatic brain injury</b> (11)</summary>
+
+**🔺 Send a comatose head injury patient straight to a neurosurgical center, or stabilize and scan locally first?**
+
+- *When:* Triage
+- *Options:* Transfer at once with airway secured / Control bleeding locally, then transfer / Local CT only while transport is coming
+- *It depends on:* pupil change, airway and oxygen, blood pressure and other bleeding, travel time, local CT and surgeon, blood thinner
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: prehospital traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024); [Guidelines for Prehospital Management of Traumatic Brain Injury 3rd Edition: Executive Summary](https://doi.org/10.1227/neu.0000000000002672) (2023)
+- <sub>`neuros-196`, reviewed by an AI specialist</sub>
 
 **🔺 Limit life support in the first days after a devastating brain injury?**
 
@@ -556,7 +1813,18 @@
 - *It depends on:* age, Glasgow Coma Scale after resuscitation, pupils, CT findings, sedatives on board, prior wishes
 - *AI today:* Human judgment
 - *Guidance to check:* NCS: devastating brain injury; ACS: traumatic brain injury best practices
+- *Documents:* [Guidelines for Neuroprognostication in Critically Ill Adults with Moderate-Severe Traumatic…](https://doi.org/10.1007/s12028-023-01902-2) (2024)
 - <sub>`neuros-037`, reviewed by an AI specialist</sub>
+
+**🔺 Share a calculated outcome score with the family in the first days after severe brain injury?**
+
+- *When:* Judge risk and stage
+- *Options:* Share it with its wide range of doubt / Describe the outlook without a number / Wait and repeat the exam off sedation
+- *It depends on:* age, coma score after resuscitation, pupils, CT findings, drugs that cloud the exam, wishes for numbers or plain words
+- *AI today:* Validated tools
+- *Guidance to check:* NCS: outcome prediction after traumatic brain injury; ACS: traumatic brain injury best practices
+- *Documents:* [Guidelines for Neuroprognostication in Critically Ill Adults with Moderate-Severe Traumatic…](https://doi.org/10.1007/s12028-023-01902-2) (2024)
+- <sub>`neuros-197`, reviewed by an AI specialist</sub>
 
 **🔺 Remove part of the skull when brain pressure stays high despite full medical treatment?**
 
@@ -565,16 +1833,68 @@
 - *It depends on:* age, pupils, how long and how high pressure has been, CT findings, likely disability, prior wishes
 - *AI today:* Early research
 - *Guidance to check:* BTF: decompressive craniectomy
+- *Documents:* [Guidelines for the Management of Severe Traumatic Brain Injury: 2020 Update of the…](https://doi.org/10.1093/neuros/nyaa278) (2020); [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019)
 - <sub>`neuros-038`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation first when a patient has both belly bleeding and a brain clot?**
+
+- *When:* Choose treatment
+- *Options:* Stop the belly bleeding first / Both operations at the same time / Brain surgery first when blood pressure holds / Head CT on the way to surgery
+- *It depends on:* blood pressure response to blood, pupil change, CT brain done or not, clot size and shift, two teams present, clotting tests
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-198`, reviewed by an AI specialist</sub>
+
+**🔺 Correct a raised INR or low platelets before placing a brain pressure monitor, or place it now?**
+
+- *When:* Dose and deliver
+- *Options:* Correct first, then place / Place a tissue probe now while correcting / Treat by exam and CT until corrected
+- *It depends on:* INR and cause, platelet count, anticoagulant or antiplatelet drug, viscoelastic clotting test, pupil change, monitor type
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-199`, reviewed by an AI specialist</sub>
 
 **🟡 Start clot-prevention heparin soon after a traumatic brain bleed?**
 
 - *When:* Dose and deliver
-- *Options:* Leg compression devices only / Low-molecular-weight heparin / Unfractionated heparin / Vena cava filter
+- *Options:* Leg compression devices only for now / Low-molecular-weight heparin / Unfractionated heparin
 - *It depends on:* bleed stability on repeat CT, pressure monitor in place, recent craniotomy, other injuries, immobility, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* ACS: traumatic brain injury best practices; BTF: severe traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
 - <sub>`neuros-039`, reviewed by an AI specialist</sub>
+
+**🔺 Which brain pressure monitor: a drain in the ventricle or a probe in the brain tissue?**
+
+- *When:* Dose and deliver
+- *Options:* Drain in the ventricle / Probe in the brain tissue / Both together
+- *It depends on:* ventricle size and shift, need to drain fluid, clotting tests, infection risk, expected days of monitoring, surgeon available to place it
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: severe traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-200`, reviewed by an AI specialist</sub>
+
+**🟡 Add a brain oxygen probe to pressure monitoring after severe brain injury?**
+
+- *When:* Monitor
+- *Options:* Pressure monitoring alone / Add a brain oxygen probe / Add blood flow or pressure regulation testing
+- *It depends on:* coma score, brain pressure and perfusion trend, lung injury, hemoglobin, CT injury pattern, team trained to use it
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: severe traumatic brain injury
+- *Documents:* [A management algorithm for adult patients with both brain oxygen and intracranial pressure…](https://doi.org/10.1007/s00134-019-05900-x) (2020); [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-201`, reviewed by an AI specialist</sub>
+
+**🔺 Take out the brain pressure monitor now, or keep it another day?**
+
+- *When:* Monitor
+- *Options:* Remove it / Keep it while sedation is lightened / Repeat CT, then decide
+- *It depends on:* hours of normal pressure without treatment, exam off sedation, latest CT, days in place, surgery still planned, infection signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019)
+- <sub>`neuros-202`, reviewed by an AI specialist</sub>
 
 **🔺 Which treatment next when brain pressure rises despite sedation and head-up position?**
 
@@ -583,12 +1903,24 @@
 - *It depends on:* pressure and perfusion trend, sodium, osmolality, new clot on CT, carbon dioxide level, pupils
 - *AI today:* Early research
 - *Guidance to check:* BTF: severe traumatic brain injury; NCS: cerebral edema
+- *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019); [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020)
+- *Also faced in:* [Critical care](critical-care.md)
 - <sub>`neuros-040`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Shunt and drain infection</b> (2)</summary>
+<summary><b>Shunt and drain infection</b> (5)</summary>
+
+**🟡 Continue antibiotics for as long as an external brain drain stays in?**
+
+- *When:* Prevent and screen
+- *Options:* Dose at insertion only / Continue until removal / Coated catheter without continued antibiotics
+- *It depends on:* expected drain days, coated catheter, leak at the site, recent brain surgery, resistant germ or C. difficile risk, immune problem
+- *AI today:* Early research
+- *Guidance to check:* NCS: external ventricular drains; IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- <sub>`neuros-203`, reviewed by an AI specialist</sub>
 
 **🔺 Is the spinal fluid from a ventricular drain infected or only inflamed?**
 
@@ -597,7 +1929,29 @@
 - *It depends on:* cell count trend, culture and Gram stain, fluid glucose, fever, mental status, blood in fluid, days since placement
 - *AI today:* Early research
 - *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
 - <sub>`neuros-041`, reviewed by an AI specialist</sub>
+
+**🟡 Add antibiotics into the ventricle when a drain or shunt infection is not clearing?**
+
+- *When:* Dose and deliver
+- *Options:* Intravenous drug alone / Add ventricular doses / Change the drain and look for pus first
+- *It depends on:* germ and resistance, days of positive cultures, hardware removed or not, ventricle size, kidney function, seizures
+- *AI today:* Early research
+- *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- *Also faced in:* [Infectious disease](infectious-disease.md)
+- <sub>`neuros-204`, reviewed by an AI specialist</sub>
+
+**🔺 Put a new shunt in now, or wait longer, after a shunt infection?**
+
+- *When:* Monitor
+- *Options:* Replace after a set number of clean days / Wait for a longer course / Test without drainage to see if a shunt is still needed
+- *It depends on:* germ, days of clean cultures, fluid cell count and protein, still needs drainage, belly infection, drain days so far
+- *AI today:* Early research
+- *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- <sub>`neuros-205`, reviewed by an AI specialist</sub>
 
 **🔺 Remove an infected shunt fully, or treat with the shunt in place?**
 
@@ -606,12 +1960,13 @@
 - *It depends on:* germ, fluid culture trend, shunt dependence, abdominal infection, wound state, surgical risk
 - *AI today:* Early research
 - *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis; CNS: pediatric hydrocephalus
+- *Documents:* [Pediatric Hydrocephalus: Systematic Literature Review and Evidence-based Guidelines](https://www.cns.org/guideline/pediatric-hydrocephalus-guideline/) (2020); [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
 - <sub>`neuros-042`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Shunt malfunction</b> (2)</summary>
+<summary><b>Shunt malfunction</b> (6)</summary>
 
 **🔺 Bring in a child with a shunt who has a new headache and vomiting, or watch at home?**
 
@@ -619,22 +1974,112 @@
 - *Options:* Emergency department now / Same-day clinic visit / Watch at home with firm return rules
 - *It depends on:* drowsiness, vomiting pattern, pattern in past shunt failures, recent shunt surgery, fever, distance from hospital
 - *AI today:* Early research
-- *Guidance to check:* CNS: pediatric hydrocephalus
+- *Guidance to check:* Local policy
 - <sub>`neuros-043`, reviewed by an AI specialist</sub>
+
+**🔺 Which first scan for a suspected shunt failure?**
+
+- *When:* Choose tests
+- *Options:* Rapid MRI plus shunt X-rays / Low-dose CT plus shunt X-rays / Head ultrasound in a baby with an open soft spot / Straight to surgery when consciousness is falling
+- *It depends on:* drowsiness, age, minutes to rapid MRI, past radiation, valve that MRI can reset, old scans to compare
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-206`, reviewed by an AI specialist</sub>
+
+**🔺 Is new headache in a pregnant woman with a shunt from preeclampsia or shunt failure?**
+
+- *When:* Diagnose
+- *Options:* Preeclampsia tests and rapid MRI together / Treat severe blood pressure first, then scan / Neurosurgery exam and shunt tap
+- *It depends on:* blood pressure and urine protein, weeks of pregnancy, drowsiness or vomiting, papilledema, old scans, belly pain
+- *AI today:* Early research
+- *Guidance to check:* ACOG: preeclampsia; Local policy
+- *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
+- <sub>`neuros-207`, reviewed by an AI specialist</sub>
 
 **🔺 Is the shunt failing when the ventricles look unchanged on the scan?**
 
 - *When:* Diagnose
-- *Options:* Tap the shunt / Observe with repeat scan / Explore the shunt in surgery
+- *Options:* Tap the shunt / Admit and repeat scan with hourly checks / Explore the shunt in surgery / Measure pressure by monitor
 - *It depends on:* symptom match with past failures, old scans, shunt X-rays, papilledema, valve type, time since last revision
 - *AI today:* Early research
-- *Guidance to check:* CNS: pediatric hydrocephalus
+- *Guidance to check:* Local policy
 - <sub>`neuros-044`, reviewed by an AI specialist</sub>
+
+**🔺 Tap the shunt at the bedside when a shunted patient is losing consciousness before surgery?**
+
+- *When:* Choose treatment
+- *Options:* Emergency tap now / Osmotic drug and straight to surgery / Bedside ventricular drain when the tap is dry
+- *It depends on:* pupils and pulse, minutes to surgeon, reservoir present, blockage above the valve likely, skin over the valve, clotting tests
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-208`, reviewed by an AI specialist</sub>
+
+**🟡 Check the valve setting after every MRI in a person with an adjustable shunt?**
+
+- *When:* Hand over and follow up
+- *Options:* Check after every MRI / No routine check for a lock-type valve unless symptoms / Skull X-ray to read the setting
+- *It depends on:* valve model and MRI lock, setting before the scan, new headache or gait change, scanner strength, clinic access, past resets
+- *AI today:* Early research
+- *Guidance to check:* FDA: magnetic fields and programmable shunt valves
+- <sub>`neuros-209`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Spinal cord injury</b> (2)</summary>
+<summary><b>Skull fracture and fluid leak</b> (5)</summary>
+
+**🟡 Give pneumococcal vaccine to a patient whose skull fracture leaks spinal fluid?**
+
+- *When:* Prevent and screen
+- *Options:* Vaccinate before discharge / Vaccinate at follow-up / No dose when records show it is complete
+- *It depends on:* age, past pneumococcal doses, leak stopped or ongoing, immune problem, surgery planned, days since injury
+- *AI today:* Early research
+- *Guidance to check:* CDC: pneumococcal vaccine recommendations
+- <sub>`neuros-210`, reviewed by an AI specialist</sub>
+
+**🔺 Is a soft lump over a toddler's old skull fracture a growing fracture that needs repair?**
+
+- *When:* Diagnose
+- *Options:* MRI now / Ultrasound, then decide / Surgical repair / Recheck in weeks
+- *It depends on:* age at injury, fracture width at first, weeks since injury, pulsing swelling, seizures or weakness, widening on new image
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-211`, reviewed by an AI specialist</sub>
+
+**🟡 Give antibiotics to prevent meningitis when a skull base fracture leaks spinal fluid?**
+
+- *When:* Choose treatment
+- *Options:* No antibiotics, watch for fever / Antibiotics only around repair / Spinal fluid test and treatment when infection is suspected
+- *It depends on:* days of leak, fever or stiff neck, planned repair, open wound, immune problem, pneumococcal vaccine status
+- *AI today:* Early research
+- *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- <sub>`neuros-212`, reviewed by an AI specialist</sub>
+
+**🔺 Lift a depressed skull fracture in surgery, or treat it without an operation?**
+
+- *When:* Choose treatment
+- *Options:* Wound care without lifting / Early surgery to clean and lift / Leave it when it lies over a venous sinus and watch
+- *It depends on:* depth against bone thickness, open or closed wound, torn brain cover or air inside, site over a venous sinus, visible deformity, brain clot below
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: surgical management of traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-213`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when spinal fluid still drips from the nose or ear days after a skull fracture?**
+
+- *When:* Monitor
+- *Options:* Rest and wait a few more days / Lumbar drain / Repair through the nose / Open skull repair
+- *It depends on:* days of leak, nose or ear source, air inside the skull, bone gap on CT, past meningitis, raised brain pressure or blocked flow
+- *AI today:* Early research
+- *Guidance to check:* IDSA: healthcare-associated ventriculitis and meningitis
+- *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
+- <sub>`neuros-214`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Spinal cord injury</b> (8)</summary>
 
 **🔺 Decompress an acute spinal cord injury within the first day?**
 
@@ -643,21 +2088,114 @@
 - *It depends on:* injury level and completeness, hours since injury, cord compression on MRI, blood pressure stability, other injuries, age
 - *AI today:* Early research
 - *Guidance to check:* Praxis Spinal Cord Institute: acute spinal cord injury; ACS: spine injury best practices
+- *Documents:* [An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal…](https://doi.org/10.1177/21925682231181883) (2024); [Position Statement on the AO Spine/PRAXIS Clinical Practice Guidelines for the Management of…](https://www.aans.org/files/aans-and-cns-position-statement-cervical-spine-guidelines-final-1?view=1) (2024)
 - <sub>`neuros-045`, reviewed by an AI specialist</sub>
+
+**🔺 Operate early for arm-dominant weakness after a fall with a narrow neck canal and no fracture?**
+
+- *When:* Choose treatment
+- *Options:* Decompression within the first day / Observe and operate if recovery stalls / Pressure support and rehabilitation without surgery
+- *It depends on:* leg and hand strength grade, hours since injury, improving or stalled exam, cord signal and compression, age, blood pressure and lung disease
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: acute spinal cord injury; AANS/CNS: acute spinal cord injury position statement
+- *Documents:* [Position Statement on the AO Spine/PRAXIS Clinical Practice Guidelines for the Management of…](https://www.aans.org/files/aans-and-cns-position-statement-cervical-spine-guidelines-final-1?view=1) (2024); [AO Spine Clinical Practice Recommendations for the Surgical Management of Acute Traumatic…](https://doi.org/10.1177/21925682251350941) (2025)
+- <sub>`neuros-215`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a bullet or fragments from the spine, or treat the wound only?**
+
+- *When:* Choose treatment
+- *Options:* Wound care without spine surgery / Bullet removal and decompression / Dural repair or fixation only
+- *It depends on:* complete or partial loss and trend, bullet level, spinal fluid leak, bowel injury on the path, spine stability, lead or movement of the fragment
+- *AI today:* Early research
+- *Guidance to check:* ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
+- <sub>`neuros-216`, reviewed by an AI specialist</sub>
+
+**🔺 Add bone removal from the back when front surgery may leave the injured cord tight?**
+
+- *When:* Dose and deliver
+- *Options:* Front surgery alone / Front surgery plus laminectomy / Laminectomy with ultrasound check of the cord
+- *It depends on:* cord swelling length on MRI, complete or partial loss, canal width, spinal fluid seen around the cord on ultrasound, number of levels, blood loss
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: acute spinal cord injury
+- *Documents:* [AO Spine Clinical Practice Recommendations for the Surgical Management of Acute Traumatic…](https://doi.org/10.1177/21925682251350941) (2025)
+- <sub>`neuros-217`, reviewed by an AI specialist</sub>
+
+**🟡 Give high-dose methylprednisolone in the first hours after spinal cord injury?**
+
+- *When:* Dose and deliver
+- *Options:* No steroid / Time-limited infusion after a documented discussion
+- *It depends on:* hours since injury, complete or partial loss, neck or chest level, brain injury, infection or bleeding, diabetes
+- *AI today:* Early research
+- *Guidance to check:* CNS: acute cervical spine and spinal cord injuries; AO Spine: acute spinal cord injury
+- <sub>`neuros-218`, reviewed by an AI specialist</sub>
+
+**🔺 Place a tracheostomy within days of front neck fixation for a high cord injury, or wait?**
+
+- *When:* Dose and deliver
+- *Options:* Tracheostomy within days / Wait for the neck wound to seal / Trial of extubation with cough support
+- *It depends on:* injury level and completeness, cough strength and vital capacity, wound state, days on ventilator, secretions, extubation attempts
+- *AI today:* Early research
+- *Guidance to check:* ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
+- <sub>`neuros-219`, reviewed by an AI specialist</sub>
 
 **🔺 Raise blood pressure with vasopressors in the first days after spinal cord injury?**
 
 - *When:* Dose and deliver
-- *Options:* Vasopressor to a raised target / Treat low pressure only / Raised target guided by spinal cord pressure
+- *Options:* Vasopressor to a raised target / Treat low pressure only / Target guided by spinal cord pressure in a trial
 - *It depends on:* injury level, completeness, baseline pressure, heart disease, age, days since injury
 - *AI today:* Early research
-- *Guidance to check:* CNS: acute cervical spine and spinal cord injuries; Praxis Spinal Cord Institute: acute spinal cord injury
+- *Guidance to check:* Praxis Spinal Cord Institute: acute spinal cord injury; AO Spine: acute spinal cord injury
+- *Documents:* [AO Spine Clinical Practice Recommendations for Adjunctive Medical Therapies in Acute Traumatic…](https://doi.org/10.1177/21925682261423534) (2026)
 - <sub>`neuros-046`, reviewed by an AI specialist</sub>
+
+**🔺 Is a rising level of numbness or weakness days after cord injury reversible?**
+
+- *When:* Monitor
+- *Options:* Emergency MRI / Raise blood pressure and re-examine / Return to surgery for a clot or lost alignment
+- *It depends on:* change in sensory level, blood pressure, breathing strength, new pain, implant or alignment change, clot prevention dose
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-220`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Spinal infection</b> (1)</summary>
+<summary><b>Spinal cord tumors</b> (3)</summary>
+
+**🔺 Biopsy a suspected chordoma or bone cancer of the spine locally, or refer first?**
+
+- *When:* Choose tests
+- *Options:* Refer to a sarcoma center before biopsy / CT-guided biopsy along the planned path / Urgent decompression with tissue
+- *It depends on:* site and imaging pattern, cord compression, known cancer elsewhere, planned surgical path, tumor center access, pain or instability
+- *AI today:* Early research
+- *Guidance to check:* NCCN: bone cancer
+- *Documents:* [ACR Appropriateness Criteria® Suspected Primary Bone Tumors: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.020) (2025)
+- <sub>`neuros-221`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or watch a small nerve sheath tumor or meningioma found by chance in the spinal canal?**
+
+- *When:* Choose treatment
+- *Options:* Watch with MRI / Surgical removal / Radiosurgery when surgery is unsuitable
+- *It depends on:* growth on repeat MRI, cord displacement, gait or bladder signs, age and fitness, neurofibromatosis, tumor site
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- <sub>`neuros-222`, reviewed by an AI specialist</sub>
+
+**🔺 Try full removal of a tumor inside the spinal cord, or only biopsy it?**
+
+- *When:* Choose treatment
+- *Options:* Full removal with nerve monitoring / Biopsy with room made for the cord / Watch with MRI when stable
+- *It depends on:* border with cord on MRI, ependymoma or astrocytoma pattern, walking and strength, lung cancer or inflammatory disease, speed of decline, frozen section
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- <sub>`neuros-223`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Spinal infection</b> (4)</summary>
 
 **🔺 Drain a spinal epidural abscess, or treat with antibiotics alone?**
 
@@ -666,21 +2204,51 @@
 - *It depends on:* weakness or bladder change, abscess level and length, cord compression, germ found, diabetes, surgical risk
 - *AI today:* Early research
 - *Guidance to check:* IDSA: native vertebral osteomyelitis
+- *Documents:* [2015 Infectious Diseases Society of America (IDSA) Clinical Practice Guidelines for the…](https://doi.org/10.1093/cid/civ482) (2015)
 - <sub>`neuros-047`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for spinal tuberculosis, or treat with drugs alone?**
+
+- *When:* Choose treatment
+- *Options:* Drugs with brace and close checks / Surgery from the back / Surgery from front and back / Drain abscess and continue drugs
+- *It depends on:* weakness and trend, spine angle, abscess size, child still growing, drug resistance, number of vertebrae
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: spinal tuberculosis
+- *Documents:* [AO Spine Clinical Practice Recommendations for the Management of Spinal Tuberculosis](https://doi.org/10.1177/21925682261474130) (2026)
+- <sub>`neuros-224`, reviewed by an AI specialist</sub>
+
+**🔺 Remove spinal implants for infection, or wash out and keep them?**
+
+- *When:* Choose treatment
+- *Options:* Wash out, keep implants and give long antibiotics / Exchange implants / Remove implants once bone has healed
+- *It depends on:* weeks since surgery, bone healed or not, loose screws, germ and biofilm drugs, spine stability, wound and patient fitness
+- *AI today:* Early research
+- *Guidance to check:* IDSA: MRSA infections
+- <sub>`neuros-225`, reviewed by an AI specialist</sub>
+
+**🔺 Stabilize the spine in vertebral infection, or rely on antibiotics and a brace?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with brace and X-rays / Percutaneous fixation / Clean out the bone with fixation
+- *It depends on:* weakness, spine angle and bone loss, pain on standing, response of inflammation markers, bloodstream infection, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* IDSA: native vertebral osteomyelitis
+- *Documents:* [2015 Infectious Diseases Society of America (IDSA) Clinical Practice Guidelines for the…](https://doi.org/10.1093/cid/civ482) (2015)
+- <sub>`neuros-226`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Spinal metastases</b> (3)</summary>
+<summary><b>Spinal metastases</b> (9)</summary>
 
-**🟡 Refer a painful spinal metastasis to a surgeon as unstable before radiation?**
+**🔺 Get tissue first or operate now for cord compression with no known cancer?**
 
-- *When:* Judge risk and stage
-- *Options:* Surgical review before radiation / Radiation first / Cement augmentation then radiation
-- *It depends on:* pain with movement, spine level, bone loss type, vertebral collapse, alignment, involvement of rear elements
-- *AI today:* Validated tools
-- *Guidance to check:* NASS: neoplastic vertebral fractures; ASTRO: spinal bone metastases
-- <sub>`neuros-048`, reviewed by an AI specialist</sub>
+- *When:* Choose tests
+- *Options:* Decompress now and send tissue / Urgent needle biopsy first / Biopsy an easier site and scan the body
+- *It depends on:* walking ability and hours since loss, spine stability, other lesion easier to biopsy, blood protein and tumor marker results, lymphoma or myeloma pattern, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- <sub>`neuros-227`, reviewed by an AI specialist</sub>
 
 **🔺 Is expected survival long enough to justify major spine tumor surgery?**
 
@@ -689,7 +2257,27 @@
 - *It depends on:* tumor type, walking ability, other organ spread, performance status, albumin and blood count, systemic options
 - *AI today:* Validated tools
 - *Guidance to check:* NASS: neoplastic vertebral fractures; NCCN: central nervous system cancers
+- *Documents:* [AO Spine Clinical Practice Recommendations: Current Systemic Oncological Treatments with the…](https://doi.org/10.1177/21925682251324138) (2025)
 - <sub>`neuros-049`, reviewed by an AI specialist</sub>
+
+**🟡 Refer a painful spinal metastasis to a surgeon as unstable before radiation?**
+
+- *When:* Judge risk and stage
+- *Options:* Surgical review before radiation / Radiation first / Cement augmentation then radiation
+- *It depends on:* pain with movement, spine level, bone loss type, vertebral collapse, alignment, involvement of rear elements
+- *AI today:* Validated tools
+- *Guidance to check:* NASS: neoplastic vertebral fractures; ASTRO: spinal bone metastases
+- *Documents:* [Guideline summary review: an evidence-based clinical guideline for the diagnosis and treatment…](https://doi.org/10.1016/j.spinee.2025.03.019) (2025); [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO…](https://doi.org/10.1016/j.prro.2024.04.018) (2024)
+- <sub>`neuros-048`, reviewed by an AI specialist</sub>
+
+**🔺 Block the tumor blood supply before surgery on a kidney or thyroid spine metastasis?**
+
+- *When:* Choose treatment
+- *Options:* Embolization then surgery within days / Surgery without embolization / Smaller surgery then focused radiation
+- *It depends on:* tumor type, enhancement and flow voids, planned bone removal, speed of weakness, artery feeding the cord, kidney function
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-228`, reviewed by an AI specialist</sub>
 
 **🔺 Decompress the spinal cord before radiation when a metastasis presses on it?**
 
@@ -698,13 +2286,107 @@
 - *It depends on:* walking ability and hours since loss, tumor radiation sensitivity, spine stability, expected survival, number of levels, fitness
 - *AI today:* Early research
 - *Guidance to check:* NCCN: central nervous system cancers; ASTRO: spinal bone metastases
+- *Documents:* [AO Spine Clinical Practice Recommendations: Reducing the Surgical Footprint of Surgery for…](https://doi.org/10.1177/21925682251352442) (2026); [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO…](https://doi.org/10.1016/j.prro.2024.04.018) (2024)
 - *Also faced in:* [Oncology](oncology.md)
 - <sub>`neuros-050`, reviewed by an AI specialist</sub>
+
+**🔺 Try for bone fusion when stabilizing a spine metastasis?**
+
+- *When:* Choose treatment
+- *Options:* Fixation without bone graft / Fixation with graft in likely long survivors
+- *It depends on:* expected survival, tumor type and drug options, planned radiation, bone defect size, earlier radiation, spine level
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: fusion in spinal metastases
+- *Documents:* [AO Spine Clinical Practice Recommendations: An Overview of the Current State of Fusion Surgery…](https://doi.org/10.1177/21925682261426936) (2026)
+- <sub>`neuros-229`, reviewed by an AI specialist</sub>
+
+**🔺 Use small-incision screws or open surgery for an unstable spine metastasis?**
+
+- *When:* Choose treatment
+- *Options:* Percutaneous screws with or without cement / Open decompression and fixation / Cement alone
+- *It depends on:* cord compression and weakness, collapse and movement pain, bone quality, expected survival, need for early cancer drugs, earlier radiation
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: surgery for spinal metastases
+- *Documents:* [AO Spine Clinical Practice Recommendations: Reducing the Surgical Footprint of Surgery for…](https://doi.org/10.1177/21925682251352442) (2026)
+- <sub>`neuros-230`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when cord compression returns at a spine level already radiated?**
+
+- *When:* Choose treatment
+- *Options:* Surgery then focused radiation / Repeat radiation alone / Change cancer drugs with close MRI / Comfort-focused care
+- *It depends on:* earlier dose and months since, walking and pace of decline, stability, tumor type, wound and skin state, drug options and survival
+- *AI today:* Early research
+- *Guidance to check:* ASTRO: spinal bone metastases
+- *Documents:* [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO…](https://doi.org/10.1016/j.prro.2024.04.018) (2024)
+- <sub>`neuros-231`, reviewed by an AI specialist</sub>
+
+**🟡 Restart cancer drugs and radiation within weeks of spine tumor surgery, or wait for full healing?**
+
+- *When:* Hand over and follow up
+- *Options:* Start within a few weeks once the wound is sound / Radiation first then drugs / Wait for full healing or plastic surgery review
+- *It depends on:* wound healing, drug effect on healing, earlier radiation, albumin and steroid dose, leftover tumor near the cord, disease elsewhere
+- *AI today:* Early research
+- *Guidance to check:* AO Spine: systemic cancer treatment in spinal metastases
+- *Documents:* [AO Spine Clinical Practice Recommendations: Current Systemic Oncological Treatments with the…](https://doi.org/10.1177/21925682251324138) (2025)
+- <sub>`neuros-232`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Subarachnoid hemorrhage</b> (3)</summary>
+<summary><b>Spinal vascular lesions and bleeding</b> (3)</summary>
+
+**🔺 Close a spinal dural fistula by surgery or by embolization?**
+
+- *When:* Choose treatment
+- *Options:* Surgical disconnection / Embolization in the same session as angiogram / Embolization with early surgery if incomplete
+- *It depends on:* artery supplying the cord at the same level, catheter access, walking and bladder decline, earlier failed embolization, fitness for surgery, contrast risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-233`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a spinal epidural bleed in a patient on a blood thinner, or reverse and watch?**
+
+- *When:* Choose treatment
+- *Options:* Reverse and operate at once / Reverse and watch with hourly strength checks / Transfer now to a spine center
+- *It depends on:* weakness and hours since onset, improving or worsening exam, bleed length and level, drug and last dose, reason for the drug, fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-234`, reviewed by an AI specialist</sub>
+
+**🔺 Raise blood pressure or drain spinal fluid after a spontaneous spinal cord stroke?**
+
+- *When:* Dose and deliver
+- *Options:* Avoid low pressure and give standard stroke care / Raise pressure with drugs / Raise pressure plus lumbar drain
+- *It depends on:* hours since onset, starting blood pressure, aortic disease, heart disease, blood thinner use, degree of weakness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-235`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Subarachnoid hemorrhage</b> (9)</summary>
+
+**🔺 Repeat catheter angiography after a subarachnoid hemorrhage with a normal first angiogram?**
+
+- *When:* Choose tests
+- *Options:* Repeat catheter angiogram in about a week / No repeat for a typical blood pattern around the midbrain / MRI of brain and spine
+- *It depends on:* blood pattern on CT, quality of the first angiogram, vessel spasm or clot hiding a segment, days since the bleed, neck or back pain, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`neuros-236`, reviewed by an AI specialist</sub>
+
+**🔺 Clip and remove the clot together when a ruptured aneurysm causes a large brain clot?**
+
+- *When:* Choose treatment
+- *Options:* Clip and remove the clot at once / Coil first, then remove the clot / Add skull bone removal for swelling / Comfort-focused care
+- *It depends on:* midline shift, pupil change, clot size and site, aneurysm site on CT angiogram, time to the operating room, age and prior function
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-237`, reviewed by an AI specialist</sub>
 
 **🔺 Clip or coil a ruptured brain aneurysm?**
 
@@ -713,6 +2395,7 @@
 - *It depends on:* age, aneurysm neck and site, clinical grade, brain clot needing removal, need for antiplatelet drugs, local skill
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
 - <sub>`neuros-051`, reviewed by an AI specialist</sub>
 
 **🔺 Place a ventricular drain in a drowsy patient with a ruptured aneurysm before it is secured?**
@@ -722,21 +2405,63 @@
 - *It depends on:* alertness and clinical grade, ventricle size, blood in the ventricles, time to aneurysm repair, antiplatelet or anticoagulant use, rebleeding risk
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
 - <sub>`neuros-052`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a ruptured aneurysm tonight, or first thing in the morning?**
+
+- *When:* Choose treatment
+- *Options:* Repair tonight / First case in the morning with tight blood pressure control / Transfer tonight
+- *It depends on:* hours since the bleed, repeat bleeding or falling alertness, blood pressure control, aneurysm size, team on call, transfer time
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-238`, reviewed by an AI specialist</sub>
+
+**🔺 Repair the aneurysm in a deeply comatose or very old patient, or give comfort care?**
+
+- *When:* Choose treatment
+- *Options:* Drain fluid and stabilize, then decide / Early repair / Comfort-focused care
+- *It depends on:* change after ventricular drainage, pupils and brainstem reflexes, age, function before, clot or swelling on CT, prior wishes
+- *AI today:* Human judgment
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-239`, reviewed by an AI specialist</sub>
+
+**🔺 Treat vessel spasm from inside the arteries when raised blood pressure isn't enough?**
+
+- *When:* Choose treatment
+- *Options:* Balloon widening / Drug infusion into the artery / Both together / Continue raised blood pressure and rescan
+- *It depends on:* new weakness or speech loss, hours since onset, site of narrowing, perfusion scan, stroke already on CT, heart strain from vasopressors
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-240`, reviewed by an AI specialist</sub>
+
+**🔺 Clamp the ventricular drain early, wean it slowly, or place a permanent shunt?**
+
+- *When:* Monitor
+- *Options:* Early clamp trial / Stepwise wean / Reopen and retry in days / Permanent shunt
+- *It depends on:* daily drainage, pressure and alertness with the drain clamped, ventricle size, blood in fluid, days in place, infection signs
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage; NCS: external ventricular drains
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-241`, reviewed by an AI specialist</sub>
 
 **🔺 Is new confusion days after an aneurysm bleed due to narrowed brain arteries?**
 
 - *When:* Monitor
-- *Options:* CT angiogram and perfusion scan / Raise blood pressure now / EEG and metabolic tests
+- *Options:* Head CT with CT angiogram and perfusion now / Raise blood pressure at once, then scan / Open or place a ventricular drain / EEG, sodium and infection tests
 - *It depends on:* day after bleed, focal weakness, transcranial Doppler trend, sodium, ventricle size, seizures or fever
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
 - <sub>`neuros-053`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Subdural hematoma</b> (5)</summary>
+<summary><b>Subdural hematoma</b> (13)</summary>
 
 **🔺 Start an abuse workup for an infant with a subdural hematoma?**
 
@@ -756,6 +2481,46 @@
 - *Guidance to check:* BTF: surgical management of traumatic brain injury; ACS: traumatic brain injury best practices
 - <sub>`neuros-055`, reviewed by an AI specialist</sub>
 
+**🔺 Add middle meningeal artery embolization to drainage of a chronic subdural hematoma?**
+
+- *When:* Choose treatment
+- *Options:* Drainage alone / Drainage plus embolization / Embolization later if it recurs
+- *It depends on:* clot thickness, recurrence, blood thinner need, vessel anatomy near the eye artery, kidney function, age
+- *AI today:* Early research
+- *Guidance to check:* FDA: Onyx liquid embolic system approval; FDA: SQUID liquid embolic agent approval
+- *Documents:* [Adjunctive Middle Meningeal Artery Embolization for Subdural Hematoma](https://doi.org/10.1056/nejmoa2313472) (2024); [Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal…](https://doi.org/10.1001/jama.2026.4910) (2026); [Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The…](https://doi.org/10.1001/jama.2025.7583) (2025); [Early middle meningeal artery embolisation plus standard treatment versus standard treatment…](https://doi.org/10.1016/s1474-4422%2826%2900360-1) (2026)
+- *Also faced in:* [Radiology](radiology.md)
+- <sub>`neuros-057`, reviewed by an AI specialist</sub>
+
+**🔺 Drain an infant's subdural collection, or watch head growth and soft spot?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat imaging / Needle tap through the soft spot / Temporary outside drain / Shunt to the belly
+- *It depends on:* seizures or drowsiness, bulging soft spot, head growth curve, fresh blood or old fluid, suspected abuse, anemia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-242`, reviewed by an AI specialist</sub>
+
+**🟡 Give dexamethasone for a chronic subdural hematoma when surgery is refused or too risky?**
+
+- *When:* Choose treatment
+- *Options:* No steroid, watch with repeat CT / Artery embolization / Short steroid course with glucose checks / Bedside drainage under local anesthetic
+- *It depends on:* weakness or confusion, clot thickness, diabetes, infection risk, blood thinner stopped, access to artery embolization
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Trial of Dexamethasone for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2020473) (2020); [Dexamethasone versus Surgery for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2216767) (2023)
+- <sub>`neuros-243`, reviewed by an AI specialist</sub>
+
+**🔺 Operate now on an acute subdural hematoma in an awake patient, or watch closely?**
+
+- *When:* Choose treatment
+- *Options:* Open surgery now / ICU watch with early repeat CT / Watch now and drain later once the clot liquefies
+- *It depends on:* clot thickness, midline shift, alertness trend, blood thinner, brain shrinkage, other brain injury
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: surgical management of traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-244`, reviewed by an AI specialist</sub>
+
 **🔺 Operate on a chronic subdural hematoma in an older adult with mild symptoms?**
 
 - *When:* Choose treatment
@@ -763,17 +2528,58 @@
 - *It depends on:* clot thickness against device label limit, midline shift, weakness or confusion, frailty, blood thinner and reason for it, brain shrinkage
 - *AI today:* Early research
 - *Guidance to check:* FDA: SQUID and Onyx liquid embolic labels; Local policy
+- *Documents:* [Embolization of the Middle Meningeal Artery for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2409845) (2025)
 - <sub>`neuros-056`, reviewed by an AI specialist</sub>
 
-**🟡 Add middle meningeal artery embolization to drainage of a chronic subdural hematoma?**
+**🔺 Operate on a comatose older adult with an acute subdural hematoma and fixed pupils, or focus on comfort?**
 
 - *When:* Choose treatment
-- *Options:* Drainage alone / Drainage plus embolization / Embolization later if it recurs
-- *It depends on:* clot thickness, recurrence, blood thinner need, vessel anatomy near the eye artery, kidney function, age
+- *Options:* Emergency surgery / Surgery as a time-limited trial / Comfort-focused care
+- *It depends on:* minutes since pupils changed, response to osmotic drug, frailty and prior function, blood thinner reversed, known wishes, other injuries
+- *AI today:* Human judgment
+- *Guidance to check:* ACS: traumatic brain injury best practices; NCS: devastating brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
+- <sub>`neuros-245`, reviewed by an AI specialist</sub>
+
+**🟡 Continue or stop low-dose aspirin around drainage of a chronic subdural hematoma?**
+
+- *When:* Dose and deliver
+- *Options:* Stop, then restart after surgery / Continue through surgery / Cardiology advice first for a recent stent
+- *It depends on:* reason for aspirin, months since stent or stroke, planned operation, second blood thinner, clot size, platelet count
 - *AI today:* Early research
-- *Guidance to check:* FDA: Onyx liquid embolic system approval; FDA: SQUID liquid embolic agent approval
-- *Also faced in:* [Radiology](radiology.md)
-- <sub>`neuros-057`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- *Documents:* [Aspirin Continuation or Discontinuation in Surgically Treated Chronic Subdural Hematoma: A…](https://doi.org/10.1001/jamaneurol.2025.0850) (2025)
+- <sub>`neuros-246`, reviewed by an AI specialist</sub>
+
+**🔺 Put the bone back or leave it out after removing an acute subdural hematoma?**
+
+- *When:* Dose and deliver
+- *Options:* Put the bone back / Leave the bone out / Fix the bone loosely so it can lift
+- *It depends on:* brain swelling at the end of surgery, pupils before surgery, other brain bruises, age, wound risk, later skull repair needed
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices; BTF: surgical management of traumatic brain injury
+- *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024); [Decompressive Craniectomy versus Craniotomy for Acute Subdural Hematoma](https://doi.org/10.1056/nejmoa2214172) (2023)
+- <sub>`neuros-247`, reviewed by an AI specialist</sub>
+
+**🔺 Which way to drain a chronic subdural hematoma: burr holes, bedside twist drill or small open flap?**
+
+- *When:* Dose and deliver
+- *Options:* Burr holes / Bedside twist drill / Small craniotomy
+- *It depends on:* clot walls and layers on CT, fitness for general anesthesia, blood thinner, urgency, earlier drainage, clot thickness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Randomized Trial Comparing Burr Hole Craniostomy, Minicraniotomy, and Twist Drill Craniostomy…](https://doi.org/10.1227/neu.0000000000001997) (2022)
+- <sub>`neuros-248`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when a chronic subdural hematoma comes back after drainage?**
+
+- *When:* Monitor
+- *Options:* Repeat drainage / Repeat drainage plus artery embolization / Artery embolization alone / Open surgery to remove clot walls
+- *It depends on:* symptoms, clot thickness and layers, days since surgery, blood thinner restarted, vessel anatomy near the eye artery, frailty
+- *AI today:* Early research
+- *Guidance to check:* FDA: Onyx liquid embolic system approval; Local policy
+- *Documents:* [Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The…](https://doi.org/10.1001/jama.2025.7583) (2025)
+- <sub>`neuros-249`, reviewed by an AI specialist</sub>
 
 **🟡 Restart a blood thinner after a chronic subdural hematoma was drained?**
 
@@ -781,13 +2587,14 @@
 - *Options:* Restart after a clear repeat CT / Restart later / Stop for good / Left atrial appendage closure
 - *It depends on:* reason for drug, stroke risk score, mechanical valve or stent, leftover clot, falls, days since surgery
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* ACC: bleeding on oral anticoagulants; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
 - <sub>`neuros-058`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tethered spinal cord</b> (2)</summary>
+<summary><b>Tethered spinal cord</b> (5)</summary>
 
 **🟡 Image the spine of a newborn with a dimple or skin mark over the lower back?**
 
@@ -796,7 +2603,16 @@
 - *It depends on:* dimple position and depth, hair patch or fatty lump, skin tag or birthmark, leg or foot findings, anal or urinary anomaly, age under 3 months
 - *AI today:* Early research
 - *Guidance to check:* AAP: skin markers of spinal cord malformations; ACR: neonatal spine ultrasound
-- <sub>`neuros-071`, draft</sub>
+- <sub>`neuros-071`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on an adult with a tethered cord when pain is the only symptom?**
+
+- *When:* Choose treatment
+- *Options:* Pain treatment and watch / Release the cord / Shorten the spine by removing bone when repeat release is risky
+- *It depends on:* leg or back pain pattern, bladder testing, strength, fatty lesion type, disc or joint disease as another cause, past surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-250`, reviewed by an AI specialist</sub>
 
 **🔺 Release a low-lying or fatty tethered cord in a child with no symptoms?**
 
@@ -807,14 +2623,61 @@
 - *Guidance to check:* Local policy
 - <sub>`neuros-059`, reviewed by an AI specialist</sub>
 
+**🔺 Release the cord again when a child with repaired spina bifida loses function?**
+
+- *When:* Choose treatment
+- *Options:* Shunt check, then release / Release now / Watch with repeat testing / Remove a cyst found at the repair site
+- *It depends on:* gait and strength trend, bladder testing change, shunt working, cyst or cavity on MRI, scoliosis progress, earlier releases
+- *AI today:* Early research
+- *Guidance to check:* CNS: myelomeningocele; Spina Bifida Association: care of people with spina bifida
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the…](https://doi.org/10.1093/neuros/nyz263) (2019)
+- <sub>`neuros-251`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a skin tract over a baby's spine early, before any infection?**
+
+- *When:* Choose treatment
+- *Options:* Early planned removal / Treat infection, then remove / No surgery for a simple low dimple
+- *It depends on:* tract above the buttock crease, MRI link to the spinal canal, drainage or redness, past meningitis, cyst inside, age
+- *AI today:* Early research
+- *Guidance to check:* AAP: skin markers of spinal cord malformations
+- <sub>`neuros-252`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Thoracolumbar fracture</b> (1)</summary>
+<summary><b>Thoracolumbar fracture</b> (4)</summary>
+
+**🟡 Add MRI to CT for a lower spine fracture without nerve damage?**
+
+- *When:* Choose tests
+- *Options:* CT with upright X-rays only / MRI of the injured levels / Whole-spine MRI
+- *It depends on:* gap or tenderness between spinous processes, vertebral wedging, fracture pattern on CT, reliable exam, choice between brace and surgery, stiff fused spine
+- *AI today:* Early research
+- *Guidance to check:* CNS: thoracolumbar spine trauma
+- <sub>`neuros-253`, reviewed by an AI specialist</sub>
+
+**🔺 Brace or fix a seat-belt type flexion injury of the spine?**
+
+- *When:* Choose treatment
+- *Options:* Brace molded in extension / Percutaneous screws without fusion / Open fixation and fusion
+- *It depends on:* bone or ligament path of injury, age, spine angle, abdominal injury, body size and skin for bracing, nerve deficit
+- *AI today:* Early research
+- *Guidance to check:* CNS: thoracolumbar spine trauma
+- <sub>`neuros-254`, reviewed by an AI specialist</sub>
+
+**🔺 Fix an unstable spine fracture early in a patient with several severe injuries?**
+
+- *When:* Choose treatment
+- *Options:* Full fixation in the first days / Short percutaneous fixation then later completion / Bed rest precautions until stable
+- *It depends on:* cord deficit, lactate and blood pressure, lung injury, brain injury and pressure, clotting, expected surgery length
+- *AI today:* Early research
+- *Guidance to check:* CNS: thoracolumbar spine trauma; ACS: spine injury best practices
+- *Documents:* [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022)
+- <sub>`neuros-255`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on a burst fracture with no nerve damage, or treat without surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Choose treatment
 - *Options:* Early walking without brace / Brace / Screw fixation
 - *It depends on:* fracture shape, ligament injury, canal narrowing, pain on standing, other injuries, bone quality
 - *AI today:* Validated tools
@@ -824,16 +2687,156 @@
 </details>
 
 <details>
-<summary><b>Trigeminal neuralgia</b> (1)</summary>
+<summary><b>Trigeminal neuralgia</b> (3)</summary>
+
+**🟡 Refer trigeminal neuralgia for surgery now, or try another drug first?**
+
+- *When:* Choose treatment
+- *Options:* Refer now while adjusting drugs / Try a second drug before referral / Admit for uncontrolled pain and dehydration
+- *It depends on:* drugs tried and side effects, weight loss or poor eating, artery contact on MRI, multiple sclerosis or tumor, age and fitness, patient wish
+- *AI today:* Early research
+- *Guidance to check:* AAN: trigeminal neuralgia
+- <sub>`neuros-256`, reviewed by an AI specialist</sub>
 
 **🔺 Which procedure for trigeminal neuralgia that drugs no longer control?**
 
 - *When:* Choose treatment
-- *Options:* Microvascular decompression / Radiosurgery / Needle procedure on the nerve
-- *It depends on:* age, fitness for open surgery, artery contact on MRI, multiple sclerosis, pain type, numbness tolerance
+- *Options:* Microvascular decompression / Radiosurgery / Needle procedure on the nerve / No procedure and another drug plan
+- *It depends on:* age, fitness for open surgery, artery contact on MRI, multiple sclerosis or tumor, pain type, numbness tolerance
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* AAN: trigeminal neuralgia
 - <sub>`neuros-061`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when trigeminal pain comes back after a procedure?**
+
+- *When:* Choose treatment
+- *Options:* Restart or change drugs / Repeat decompression / Radiosurgery / Needle procedure
+- *It depends on:* first procedure and months of relief, facial numbness, new MRI for artery contact or slipped padding, multiple sclerosis, age, hearing
+- *AI today:* Early research
+- *Guidance to check:* AAN: trigeminal neuralgia
+- <sub>`neuros-257`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+158 of 256 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 110 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024) | ACS | 14 | AI read the summary |
+| [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000436) (2023) | AHA/ASA | 10 | AI read the summary |
+| [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis](https://doi.org/10.1093/cid/ciw861) (2017) | IDSA | 8 | AI read the summary |
+| [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022) | ACS | 6 | AI saw it only in search results |
+| [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT](https://doi.org/10.1136/jnis-2026-026362) (2026) | SNIS | 5 | AI read the summary |
+| [Meningioma: International Consortium on Meningiomas consensus review on scientific advances and treatment paradigms for clinicians, researchers, and patients](https://doi.org/10.1093/neuonc/noae082) (2024) | International Consortium on Meningiomas | 5 | AI opened the full text |
+| [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy: Evidence Based Decision Making - A Review of Cutting Edge Recent Literature Related to Degenerative Cervical Myelopathy](https://doi.org/10.1177/21925682251331050) (2025) | AO Spine | 4 | AI read the summary |
+| [Brain Trauma Foundation Guidelines for the Management of Penetrating Traumatic Brain Injury, Second Edition](https://doi.org/10.1227/neu.0000000000003738) (2026) | BTF | 4 | AI read the summary |
+| [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: Top Messages](https://professional.heart.org/en/science-news/-/media/8F84B030E42A48F5A56370793520727F.ashx) (2026) | AHA/ASA | 3 | AI saw it only in search results |
+| [A management algorithm for patients with intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC)](https://doi.org/10.1007/s00134-019-05805-9) (2019) | SIBICC | 3 | AI opened the full text |
+| [Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified Delphi Study](https://doi.org/10.1016/j.wneu.2026.125446) (2026) | Spine surgeon panel | 3 | AI read the summary |
+| [Enhanced Recovery After Surgery Consensus Protocol for Cerebral Bypass in Moyamoya Disease](https://doi.org/10.1227/neuprac.0000000000000286) (2026) | Expert group (Neurosurgery Practice) | 3 | AI opened the full text |
+| [European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults](https://doi.org/10.1016/j.cmi.2023.08.016) (2024) | European Society of Clinical Microbiology and Infectious Diseases | 3 | AI read the summary |
+| [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2024.04.018) (2024) | ASTRO | 3 | AI read the summary |
+| [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: Consensus Recommendations Based on a Systematic Literature Review by the Alliance to Cure Cavernous Malformation Clinical Advisory Board Experts Panel](https://doi.org/10.1227/neu.0000000000003459) (2026) | Alliance to Cure Cavernous Malformation | 3 | AI opened the full text |
+| [2015 Infectious Diseases Society of America (IDSA) Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults](https://doi.org/10.1093/cid/civ482) (2015) | IDSA | 2 | AI read the summary |
+| [A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical Myelopathy](https://journals.sagepub.com/doi/10.1177/2192568217701914) (2017) | AOSpine North America and CSRS | 2 | AI saw it only in search results |
+| [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026) | ACR | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures](https://doi.org/10.1177/21925682261421911) (2026) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for the Surgical Management of Acute Traumatic Spinal Cord Injury: Contemporary Concepts](https://doi.org/10.1177/21925682251350941) (2025) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Current Systemic Oncological Treatments with the Largest Impact on Patients with Metastatic Spinal Disease](https://doi.org/10.1177/21925682251324138) (2025) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Evaluation, Implications and Management of Osteoporosis in Adult Spinal Deformity](https://doi.org/10.1177/21925682251357200) (2026) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Proximal Junctional Kyphosis and Failure Prevention](https://doi.org/10.1177/21925682261482063) (2026) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Reducing the Surgical Footprint of Surgery for Spinal Metastases](https://doi.org/10.1177/21925682251352442) (2026) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Sagittal Alignment Assessment and Planning in Adult Spinal Deformity Surgery](https://doi.org/10.1177/21925682261452195) (2026) | AO Spine | 2 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: When to Operate in Lumbar Disc Herniation](https://doi.org/10.1177/21925682261492223) (2026) | AO Spine | 2 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Patients With Chiari Malformation: Surgical Interventions](https://doi.org/10.1227/neu.0000000000002635) (2023) | CNS | 2 | AI read the summary |
+| [Consensus-based recommendations for diagnosis and surgical management of cranioplasty and post-traumatic hydrocephalus from a European panel](https://doi.org/10.1016/j.bas.2024.102761) (2024) | European expert panel | 2 | AI read the summary |
+| [Guidelines for Neuroprognostication in Critically Ill Adults with Moderate-Severe Traumatic Brain Injury](https://doi.org/10.1007/s12028-023-01902-2) (2024) | NCS | 2 | AI read the summary |
+| [Guidelines for Seizure Prophylaxis in Patients Undergoing Supratentorial Neurosurgery: A Statement for Healthcare Professionals from the Neurocritical Care Society](https://doi.org/10.1007/s12028-026-02522-2) (2026) | NCS | 2 | AI read the summary |
+| [Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The EMPROTECT Randomized Clinical Trial](https://doi.org/10.1001/jama.2025.7583) (2025) | Trial (JAMA) | 2 | AI read the summary |
+| [Pediatric Hydrocephalus: Systematic Literature Review and Evidence-based Guidelines](https://www.cns.org/guideline/pediatric-hydrocephalus-guideline/) (2020) | CNS | 2 | AI saw it only in search results |
+| [Position Statement on the AO Spine/PRAXIS Clinical Practice Guidelines for the Management of Acute Spinal Cord Injury](https://www.aans.org/files/aans-and-cns-position-statement-cervical-spine-guidelines-final-1?view=1) (2024) | AANS and CNS | 2 | AI saw it only in search results |
+| [Practice guideline: Idiopathic normal pressure hydrocephalus: Response to shunting and predictors of response: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0000000000002193) (2015) | AAN | 2 | AI read the summary |
+| [Premarket approval P150038/S037 (focused ultrasound)](https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037B.pdf) (2025) | FDA | 2 | AI saw it only in search results |
+| [Radiation Therapy for Brain Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.02.003) (2022) | ASTRO | 2 | AI read the summary |
+| [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022) | ASCO/SNO/ASTRO | 2 | AI read the summary |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
+| [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000541) (2026) | AHA/ASA | 1 | AI read the summary |
+| [4. Cerebrospinal fluid shunt or endoscopic third ventriculostomy for the treatment of hydrocephalus in children](https://www.cns.org/guidelines/pediatric-hydrocephalus/4-cerebrospinal-fluid-shunt-endoscopic-third-ventr) (2020) | CNS | 1 | AI saw it only in search results |
+| [5. Effect of valve type on cerebrospinal fluid shunt efficacy](https://2021meeting.cns.org/guidelines/browse-guidelines-detail/5-effect-of-valve-type-on-cerebrospinal-fluid-shun) (2020) | CNS | 1 | AI saw it only in search results |
+| [A Clinical Practice Guideline for Prevention, Diagnosis and Management of Intraoperative Spinal Cord Injury: Recommendations for Use of Intraoperative Neuromonitoring and for the Use of Preoperative and Intraoperative Protocols for Patients Undergoing Spine Surgery](https://doi.org/10.1177/21925682231202343) (2024) | AO Spine and Praxis | 1 | AI read the summary |
+| [A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus](https://doi.org/10.1056/nejmoa2503109) (2025) | Trial (NEJM) | 1 | AI read the summary |
+| [A management algorithm for adult patients with both brain oxygen and intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC)](https://doi.org/10.1007/s00134-019-05900-x) (2020) | SIBICC | 1 | AI read the summary |
+| [ACOG Committee Opinion No. 775: Nonobstetric Surgery During Pregnancy](https://doi.org/10.1097/aog.0000000000003174) (2019) | ACOG | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Suspected Primary Bone Tumors: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.020) (2025) | ACR (radiology) | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Suspected Spine Trauma-Child](https://doi.org/10.1016/j.jacr.2019.02.003) (2019) | ACR | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for Adjunctive Medical Therapies in Acute Traumatic Spinal Cord Injury: Contemporary Concepts](https://doi.org/10.1177/21925682261423534) (2026) | AO Spine | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for Mild Degenerative Cervical Myelopathy: Contemporary Concepts](https://doi.org/10.1177/21925682261492222) (2026) | AO Spine | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for the Management of Spinal Tuberculosis](https://doi.org/10.1177/21925682261474130) (2026) | AO Spine | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations for the Surgical Management of Degenerative Spondylolisthesis: When to Decompress Alone and When to Fuse](https://doi.org/10.1177/21925682251336755) (2025) | AO Spine | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: An Overview of the Current State of Fusion Surgery for Patients With Spinal Metastasis: Is Fusion Necessary?](https://doi.org/10.1177/21925682261426936) (2026) | AO Spine | 1 | AI read the summary |
+| [AO Spine Clinical Practice Recommendations: Evidence-Based Surgical Strategies for Lumbar Synovial Cysts](https://doi.org/10.1177/21925682261470785) (2026) | AO Spine | 1 | AI read the summary |
+| [Adjunctive Middle Meningeal Artery Embolization for Subdural Hematoma](https://doi.org/10.1056/nejmoa2313472) (2024) | Trial (NEJM) | 1 | AI read the summary |
+| [American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline](https://doi.org/10.1177/15357597261465347) (2026) | AES/CNS (neurosurgeons) | 1 | AI opened the full text |
+| [American Society of Hematology 2019 guidelines for management of venous thromboembolism: prevention of venous thromboembolism in surgical hospitalized patients](https://doi.org/10.1182/bloodadvances.2019000975) (2019) | ASH | 1 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: prevention, diagnosis, and treatment of cerebrovascular disease in children and adults](https://doi.org/10.1182/bloodadvances.2019001142) (2020) | ASH | 1 | AI read the summary |
+| [An Update of a Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Role and Timing of Decompressive Surgery](https://doi.org/10.1177/21925682231181883) (2024) | AO Spine and Praxis | 1 | AI saw it only in search results |
+| [Antithrombotic Therapies for Adults Undergoing Spine Surgery, 2nd Edition, with Appropriate Use Criteria](https://www.spine.org/Research/Clinical-Guidelines) (2025) | NASS | 1 | AI saw it only in search results |
+| [Aspirin Continuation or Discontinuation in Surgically Treated Chronic Subdural Hematoma: A Randomized Clinical Trial](https://doi.org/10.1001/jamaneurol.2025.0850) (2025) | Trial (JAMA Neurology) | 1 | AI read the summary |
+| [CNS Publishes Update to Guidelines for Pediatric Hydrocephalus](https://www.cns.org/about/press-room-detail/cns-publishes-update-to-guidelines-pediatric-hydro) (2020) | CNS | 1 | AI saw it only in search results |
+| [Chiari Malformation: Diagnosis, Classifications, Natural History, and Conservative Management. World Federation of Neurosurgical Societies Spine Committee Recommendations](https://doi.org/10.1097/brs.0000000000005289) (2025) | World Federation of Neurosurgical Societies | 1 | AI read the summary |
+| [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024) | German guideline group | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline for the Management of Patients With Residual or Recurrent Nonfunctioning Pituitary Adenomas](https://doi.org/10.1227/neu.0000000000001385) (2016) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Closure of Myelomeningocele Within 48 Hours to Decrease Infection Risk](https://doi.org/10.1093/neuros/nyz264) (2019) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Pretreatment Ophthalmology Evaluation in Patients With Suspected Nonfunctioning Pituitary Adenomas](https://doi.org/10.1227/neu.0000000000001388) (2016) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Primary Management of Patients With Nonfunctioning Pituitary Adenomas](https://doi.org/10.1227/neu.0000000000001389) (2016) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Subthalamic Nucleus and Globus Pallidus Internus Deep Brain Stimulation for the Treatment of Patients With Parkinson's Disease: Executive Summary](https://doi.org/10.1093/neuros/nyy037) (2018) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Management of Patients With Myelomeningocele: Whether Prenatal or Postnatal Closure Affects Future Ambulatory Status](https://doi.org/10.1093/neuros/nyz263) (2019) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Patients With Chiari Malformation: Symptoms](https://doi.org/10.1227/neu.0000000000002634) (2023) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Pediatric Myelomeningocele: Executive Summary](https://doi.org/10.1093/neuros/nyz261) (2019) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Perioperative Spine: Preoperative Osteoporosis Assessment](https://doi.org/10.1093/neuros/nyab317) (2021) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for Perioperative Spine: Preoperative Surgical Risk Assessment](https://doi.org/10.1093/neuros/nyab316) (2021) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines for the Role of Medical Perioperative Management for Patients With Functioning Pituitary Adenomas](https://doi.org/10.1227/neu.0000000000003608) (2025) | CNS | 1 | AI read the summary |
+| [Decompression with or without Duraplasty for Chiari I and Syringomyelia](https://doi.org/10.1056/nejmoa2402821) (2026) | Trial (NEJM) | 1 | AI read the summary |
+| [Decompressive Craniectomy versus Craniotomy for Acute Subdural Hematoma](https://doi.org/10.1056/nejmoa2214172) (2023) | Trial (NEJM) | 1 | AI read the summary |
+| [Dexamethasone versus Surgery for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2216767) (2023) | Trial (NEJM) | 1 | AI read the summary |
+| [Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement](https://doi.org/10.1038/s41574-023-00886-5) (2023) | Pituitary Society | 1 | AI read the summary |
+| [EANO guideline on the diagnosis and management of meningiomas](https://doi.org/10.1093/neuonc/noab150) (2021) | EANO | 1 | AI saw it only in search results |
+| [Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial](https://doi.org/10.1016/s1474-4422%2826%2900360-1) (2026) | Trial (Lancet Neurology) | 1 | AI read the summary |
+| [Embolization of the Middle Meningeal Artery for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2409845) (2025) | Trial (NEJM) | 1 | AI read the summary |
+| [Evidence-Based Guidelines for the Surgical Management of Degenerative Lumbar Spondylolisthesis](https://doi.org/10.1016/j.nec.2025.09.001) (2026) | Neurosurgery Clinics of North America authors | 1 | AI read the summary |
+| [FDA Approves Bilateral Focused Ultrasound to Treat Symptoms of Advanced Parkinson's Disease](https://www.nyp.org/advances/article/neurology-neurosurgery/fda-approves-bilateral-focused-ultrasound-to-treat-symptoms-of-advanced-parkinsons-disease) | NewYork-Presbyterian (hospital news of FDA action) | 1 | AI saw it only in search results |
+| [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 1 | AI read the summary |
+| [Guideline summary review: an evidence-based clinical guideline for the diagnosis and treatment of adults with neoplastic vertebral fractures](https://doi.org/10.1016/j.spinee.2025.03.019) (2025) | NASS | 1 | AI read the summary |
+| [Guidelines for Prehospital Management of Traumatic Brain Injury 3rd Edition: Executive Summary](https://doi.org/10.1227/neu.0000000000002672) (2023) | BTF | 1 | AI read the summary |
+| [Guidelines for Seizure Prophylaxis in Adults Hospitalized with Moderate-Severe Traumatic Brain Injury: A Clinical Practice Guideline for Health Care Professionals from the Neurocritical Care Society](https://doi.org/10.1007/s12028-023-01907-x) (2024) | NCS | 1 | AI read the summary |
+| [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020) | NCS | 1 | AI opened the full text |
+| [Guidelines for the Management of Severe Traumatic Brain Injury: 2020 Update of the Decompressive Craniectomy Recommendations](https://doi.org/10.1093/neuros/nyaa278) (2020) | BTF | 1 | AI read the summary |
+| [Guidelines in Action: Early Transfer for Hematoma Evacuation in Lobar Intracerebral Hemorrhage](https://doi.org/10.1161/strokeaha.126.057417) (2026) | AHA/ASA | 1 | AI saw it only in search results |
+| [Management of Anticoagulation/Antiplatelet Medication and Venous Thromboembolism Prophylaxis in Elective Spine Surgery: Concise Clinical Recommendations Based on a Modified Delphi Process](https://vivo.weill.cornell.edu/display/pubid36730667) | Expert panel (Delphi) | 1 | AI saw it only in search results |
+| [Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal Artery: The EMMA-Can Randomized Clinical Trial](https://doi.org/10.1001/jama.2026.4910) (2026) | Trial (JAMA) | 1 | AI read the summary |
+| [Multiple intracranial aneurysms: An international consensus statement](https://doi.org/10.1016/j.bas.2026.106091) (2026) | International Delphi panel | 1 | AI opened the full text |
+| [Neuroanesthetic Emergencies: Critical Event Treatment Guides](https://neuroanesthesia.stanford.edu/sites/g/files/sbiybj26536/files/media/file/neuroanesthetic_emergencies.pdf) (2018) | SNACC | 1 | AI saw it only in search results |
+| [Palliative Care for Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.24.00542) (2024) | ASCO | 1 | AI read the summary |
+| [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/) | Multidisciplinary US meeting | 1 | AI saw it only in search results |
+| [Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas](https://doi.org/10.1007/s11102-026-01759-6) (2026) | Pituitary Society | 1 | AI read the summary |
+| [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated Report by the American Society of Anesthesiologists Task Force on Perioperative Visual Loss, the North American Neuro-Ophthalmology Society, and the Society for Neuroscience in Anesthesiology and Critical Care](https://doi.org/10.1097/aln.0000000000002503) (2019) | ASA/NANOS/SNACC | 1 | AI saw it only in search results |
+| [Premarket Approval P250042: BAGUERA C Cervical Disc Prosthesis](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250042) (2026) | FDA | 1 | AI saw it only in search results |
+| [Premia Spine receives FDA approval of posterior spine replacement system](https://cm.healio.com/news/orthopedics/20230623/premia-spine-receives-fda-approval-of-posterior-spine-replacement-system) (2023) | FDA approval, reported by Healio | 1 | AI saw it only in search results |
+| [Randomized Trial Comparing Burr Hole Craniostomy, Minicraniotomy, and Twist Drill Craniostomy for Treatment of Chronic Subdural Hematoma](https://doi.org/10.1227/neu.0000000000001997) (2022) | Trial (Neurosurgery) | 1 | AI read the summary |
+| [Recommendations on the management of meningioma and sex hormone therapy: the results of a collaborative effort between neurosurgical, endocrine and gynecological societies](https://orbi.uliege.be/bitstream/2268/327688/1/brain%20and%20spine%202025.pdf) (2025) | European neurosurgery, endocrine and gynecology societies | 1 | AI saw it only in search results |
+| [Return-to-Sport Recommendations in Athletes Requiring Cervical Spine Surgery: A Modified Delphi Consensus Survey of Expert Opinion](https://doi.org/10.1097/brs.0000000000005464) (2026) | Expert panel, United States and Australia | 1 | AI read the summary |
+| [Safety and efficacy of decompressive craniectomy versus standard craniotomy for large acute epidural haematoma with tentorial herniation in China (PREDICT-AEDH): a nationwide, multicentre, open-label, parallel-group, randomised controlled trial](https://doi.org/10.1016/s1474-4422%2826%2900143-2) (2026) | Trial (Lancet Neurology) | 1 | AI read the summary |
+| [Trial of Dexamethasone for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2020473) (2020) | Trial (NEJM) | 1 | AI read the summary |
+| [Update on the Statement on Brain AVMs: Despite New Data, Questions Still Unanswered](https://professional.heart.org/en/science-news/management-of-brain-arteriovenous-malformations/commentary) (2017) | AHA | 1 | AI saw it only in search results |
+| [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000457) (2016) | AHA | 1 | AI saw it only in search results |
+| [Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00294) (2023) | ASCO | 1 | AI read the summary |
 
 </details>
 
@@ -841,7 +2844,12 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Add deeper therapy or operate when brain pressure stays uncontrolled in a child with head injury? ([Critical care](critical-care.md))
+- Watch, radiate or remove a newly found vestibular schwannoma? ([Ear, nose and throat](ear-nose-and-throat.md))
 - Operate urgently or treat with steroids and observe in pituitary apoplexy? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))
+- Which next step when Cushing disease persists or returns after pituitary surgery? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))
 - Clear the neck by exam alone or order a CT after blunt injury? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Take off the neck collar in an unconscious injured patient when the CT looks normal? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Treat a plexiform tumor with a MEK inhibitor, surgery or observation? ([Genetics and rare disease](genetics-and-rare-disease.md))
+- Give platelets or desmopressin for a brain bleed in a patient on antiplatelet drugs? ([Neurology and stroke](neurology-and-stroke.md))
+- Refer for repair before birth when the fetus has open spina bifida? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))

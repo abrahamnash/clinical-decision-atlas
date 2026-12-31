@@ -1,0 +1,24 @@
+m3-01|Right|STOP-trial Doppler threshold drives chronic transfusion; hydroxyurea fallback and repeat scan are the real alternatives; validated threshold supports maturity 2.|
+m3-02|Right|Real lab decision; ADLM 2026 drugs-of-misuse guidance is current and backs immunoassay, mass spectrometry or no added test.|
+m3-03|Right|Standard staged work-up; listed facts steer testing; no national guideline, so local policy is fair.|
+m3-04|Right|Genuine anesthesia judgment; antibiotics-first neuraxial, general, peripheral block or delay are the options; ASRA 2025 guideline is current.|
+m3-05|Right|Real lab choice among molecular, lateral flow and phenotypic carbapenemase tests; enzyme type changes therapy per IDSA.|
+m3-06|Right|SSC 2026 keeps the suggestion to add dobutamine or use epinephrine alone; options and clinician-decides oversight are sound.|
+m3-07|Right|ACG 2025 supports budesonide induction or monitored diet-based care in low-risk mild disease; risk features correctly trigger advanced therapy.|
+m3-08|Right|Real triage of sedation setting; ASA class, apnea, airway, age and depth are the deciding facts.|
+m3-09|Needs a fix|Venom versus inhalant immunotherapy is the deciding fact and is missing; beta blocker risk-benefit differs sharply between them.|Add "venom or inhalant allergen and prior sting anaphylaxis" to inputs; add source AAAAI/ACAAI: anaphylaxis 2023 practice parameter update (beta blocker and ACE inhibitor section).
+m3-10|Right|Matches ACOG/SMFM stillbirth consensus: induction, second-trimester evacuation, short delay or cesarean in selected scarred uterus.|
+m3-11|Right|Real on-call orthopedic decision; cell count, crystals, sepsis and joint site drive washout versus serial aspiration.|
+m3-12|Needs a fix|Real values-based duty, but the usual first route, the chief or hospital medical staff process, is missing.|Add option "Report to the department chief or medical staff wellness committee"; keep board report for immediate danger or failed referral.
+m3-13|Right|Real cardio-obstetric team decision; stabilize, emergency cesarean or mechanical support first are the realistic paths.|
+m3-14|Right|Red-flag findings versus drug, pelvic or demyelinating causes correctly split emergency MRI from other work-up.|
+m3-15|Right|Consistent with Endocrine Society: confirm then treat, monitor electrolytes if well, or treat crisis; prematurity false positives captured.|
+m3-16|Needs a fix|Decision is real, but maturity 2 is overstated: the consensus scoring system has only preliminary validation and low sensitivity.|Change maturity to 1; change ai_task from predict to recommend.
+m3-17|Needs a fix|Disopyramide and septal reduction referral are missing; "age under 6 weeks" does not belong in an adult drug choice.|Add options "Disopyramide" and "Refer for septal reduction"; replace "age under 6 weeks" with "ejection fraction"; note aficamten approved December 2025 with head-to-head metoprolol data.
+m3-18|Right|Matches AHA 2021: cephalexin, macrolide or doxycycline, clindamycin dropped; reaction type and QT risk decide.|
+m3-19|Right|Real dermatologic surgery choice; site concavity, depth, exposed bone and dressing ability decide among the four closures.|
+m3-20|Right|Real nutrition-support decision; bridle, restraint alternatives, gastrostomy or goals review are complete; consent and expected duration matter.|
+m3-21|Needs a fix|Content matches USPSTF 2022, but this is prevention counselling, not monitoring, and the problem label is wrong.|Change stage from 8 to 1; rename problem to "Vitamin supplements for prevention".
+m3-22|Right|Correct sequence for symptomatic hindbrain crowding: airway and shunt first, then decompression, tracheostomy if needed.|
+m3-23|Right|Real offer decision; OPTN predictive analytics for time to next offer supports maturity 2; clinician decides.|
+m3-24|Right|Real ward escalation decision; effort, apnea, feeding and intensive care access decide; CPS statement remains current.|

@@ -1,0 +1,32 @@
+plasti-002	implant age listed twice in inputs	Remove textured implants that cause no symptoms?
+plasti-070	two choices folded into one question; FDA document fits	Remove implants and capsule for whole-body symptoms blamed on breast implants?
+plasti-074	guideline id	Order a CT angiogram before belly tissue breast reconstruction?
+plasti-081	Choosing Wisely campaign retired; society guideline exists	Continue antibiotics while drains stay in after breast reconstruction?
+plasti-086	cited flap guideline does not address implant tightness after radiation	Which step for a tight, painful implant after chest radiation?
+plasti-006	usual first step for mild redness missing	Save or remove a breast expander with spreading redness?
+plasti-054	breast surgeon society guidance exists for same-day mastectomy	Send a patient home the same day after mastectomy with implant or expander reconstruction?
+plasti-087	Choosing Wisely campaign retired; screening guidelines cover it	Order a mammogram before breast reduction when no screening is due?
+plasti-114	international body cited; ABA white paper covers graft choice	Use a whole sheet or a meshed skin graft after removing a burn?
+plasti-020	wrist fracture guideline does not address acute nerve compression	Release the median nerve tonight when numbness worsens after a wrist fracture?
+plasti-060	rhinoplasty guideline covers body image screening; not local policy	Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?
+plasti-041	ABA escharotomy guideline exists; course cited instead	Do an escharotomy now for a deep burn that wraps around a limb or the chest?
+plasti-003	guideline id	Order an ultrasound or MRI to look for silent rupture of silicone implants?
+plasti-088	guideline id	Move the nipple as a free graft in a very large breast reduction?
+plasti-096	guideline id	Which first antibiotics for a septic burn patient colonized with resistant bacteria?
+plasti-010	guideline id	Refer a burn survivor for trauma-focused therapy at the first clinic visit?
+plasti-102	guideline id	Taper opioids at discharge after a large burn, or continue them?
+plasti-017	guideline id	Report this toddler's scald as possible abuse?
+plasti-121	guideline id	Which pain and sedation plan for a child's burn dressing change?
+plasti-130	guideline id	Choose leg amputation over more attempts to heal a long-standing leg wound?
+plasti-160	guideline id	Give calcium by gel, injection or artery for a hydrofluoric acid burn?
+plasti-028	guideline id	Open the arm compartments early after a high-voltage injury?
+plasti-164	guideline id	Offer upper eyelid surgery for skin that blocks the upper field of vision?
+plasti-033	guideline id	Treat this injured hand or wrist X-ray as a fracture or dislocation?
+plasti-185	guideline id	Splint or repair a torn ligament at the inner base of the thumb?
+plasti-193	guideline id	Scan a firm finger lump before removing it, or go straight to surgery?
+plasti-198	guideline id	Order a scan for suspected fused skull sutures, or refer on the exam alone?
+plasti-208	guideline id	Deliver the baby now, or continue the pregnancy, after a large burn in late pregnancy?
+plasti-048	guideline id	Offer flap surgery for a deep pelvic pressure wound, or keep to dressings?
+plasti-248	guideline id	Give a cyanide antidote or hyperbaric oxygen after smoke exposure in a closed space?
+plasti-053	guideline id	Move a patient with drug-related skin peeling to a burn unit or ICU tonight?
+plasti-251	guideline id	Leave loose skin in place, or remove it and cover the wounds, in toxic epidermal necrolysis?

@@ -1,0 +1,19 @@
+ear-010	source: ACR guideline exists for this question	Take a child with a choking episode but normal X-ray for bronchoscopy?
+ear-102	source: rhinitis practice parameter covers decongestant overuse	Stop an overused decongestant spray at once, or taper it?
+ear-153	missing approved cemiplimab after surgery and radiation	Which first treatment when face or scalp squamous cancer reaches the parotid or neck nodes?
+ear-162	larynx necrosis filed under jaw problem	Save or remove a larynx whose cartilage is dying after radiation?
+ear-001	guideline id	Call a child's eardrum bulging on this ear video and arrange a visit?
+ear-004	guideline id	Drain an orbital abscess from sinusitis in a child now, or try antibiotics first?
+ear-091	guideline id	Which treatment for a hemangioma narrowing a baby's windpipe?
+ear-011	guideline id	Secure the airway in the operating room, at the bedside or by neck incision for upper airway swelling?
+ear-108	guideline id	Implant early or keep testing a child who is deaf after bacterial meningitis?
+ear-014	guideline id	Start valganciclovir for a baby with congenital cytomegalovirus and isolated hearing loss?
+ear-158	guideline id	Start, test or stop acid medicine for hoarseness blamed on reflux?
+ear-171	guideline id	Send for same-day mental health care when a throat cancer survivor voices despair?
+ear-039	guideline id	Biopsy, scan or watch an enlarged neck node in a child?
+ear-175	guideline id	Which workup first for a firm node above the collarbone in an adult?
+ear-194	guideline id	Which test first for a lump in a child's parotid gland?
+ear-217	guideline id	Thicken feeds for a baby who aspirates, and with what?
+ear-243	guideline id	Give a steroid course for new vestibular neuritis?
+ear-057	guideline id	Treat brief positional vertigo with a repositioning maneuver now, or test further?
+ear-216	guideline id	Separate the airway from the food passage for aspiration that nothing else controls?

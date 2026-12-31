@@ -4,14 +4,14 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/heart-chest-and-vascular-surgery.md)
 
-**67 decisions across 27 clinical problems.** Open a problem to see its decisions, in order of care.
+**251 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 13 · 🔺 Clinician decides: 53
+🟦 AI acts, clinician audits: 1 · 🟡 AI suggests, clinician confirms: 24 · 🔺 Clinician decides: 226
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Abdominal aortic aneurysm</b> (8)</summary>
+<summary><b>Abdominal aortic aneurysm</b> (17)</summary>
 
 **🟦 Offer a one-time aortic ultrasound to an older woman, or a man who never smoked?**
 
@@ -20,6 +20,7 @@
 - *It depends on:* sex, age, lifetime smoking, first-degree relative with aneurysm, other vascular disease, fitness for repair
 - *AI today:* Early research
 - *Guidance to check:* USPSTF: abdominal aortic aneurysm screening; SVS: abdominal aortic aneurysm
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-001`, reviewed by an AI specialist</sub>
 
 **🔺 Transfer a suspected ruptured aneurysm at once, or confirm it on CT locally first?**
@@ -29,6 +30,7 @@
 - *It depends on:* blood pressure, consciousness, known aneurysm, bedside ultrasound, transfer time, wishes about surgery
 - *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm; ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-002`, reviewed by an AI specialist</sub>
 
 **🔺 Does this abdominal CT angiogram show an aneurysm the vascular team should review now?**
@@ -38,6 +40,7 @@
 - *It depends on:* aortic diameter, signs of rupture, symptoms, aneurysm shape, prior scans, whether already known
 - *AI today:* Authorized product, such as Viz AAA
 - *Guidance to check:* SVS: abdominal aortic aneurysm; ACC/AHA: aortic disease
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-003`, reviewed by an AI specialist</sub>
 
 **🔺 Repair an aneurysm with no symptoms at this size, or keep scanning?**
@@ -47,16 +50,68 @@
 - *It depends on:* maximum diameter, sex, growth rate, saccular shape, operative risk, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm; ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-004`, reviewed by an AI specialist</sub>
+
+**🔺 Stop aneurysm scans or decline repair in a very frail person?**
+
+- *When:* Judge risk and stage
+- *Options:* Stop scanning / Keep scanning with a clear plan / Stent graft under local anesthesia
+- *It depends on:* life expectancy, frailty and dementia, diameter and growth, anatomy for a stent graft, patient goals, worry from repeated scans
+- *AI today:* Human judgment
+- *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-068`, reviewed by an AI specialist</sub>
 
 **🔺 Choose open or stent graft repair for an infrarenal aneurysm in a fit patient?**
 
 - *When:* Choose treatment
 - *Options:* Stent graft repair / Open repair / Continue surveillance
 - *It depends on:* life expectancy, neck length and angle, iliac access, heart and lung function, willingness for lifelong scans, genetic aortic disease
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm; ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-005`, reviewed by an AI specialist</sub>
+
+**🔺 Choose stent graft or open repair for a ruptured abdominal aneurysm?**
+
+- *When:* Choose treatment
+- *Options:* Stent graft / Open repair / Aortic balloon first then repair / Comfort care
+- *It depends on:* neck and iliac anatomy on CT, blood pressure, consciousness, stent graft team and stock on site, transfer time, known wishes
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: abdominal aortic aneurysm
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-069`, reviewed by an AI specialist</sub>
+
+**🔺 Keep the pelvic artery open when an iliac aneurysm is repaired?**
+
+- *When:* Choose treatment
+- *Options:* Branched iliac stent graft / Coil and cover the artery / Open repair with pelvic artery bypass
+- *It depends on:* iliac artery diameter, one or both sides, walking and sexual function goals, pelvic artery anatomy, past bowel surgery, rupture
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: abdominal aortic aneurysm
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-070`, reviewed by an AI specialist</sub>
+
+**🔺 Offer repair or comfort care for a ruptured aneurysm in a very frail person or after arrest?**
+
+- *When:* Choose treatment
+- *Options:* Emergency repair / Comfort care / CT while talking with family, then decide
+- *It depends on:* cardiac arrest before arrival, consciousness, age and frailty, creatinine and hemoglobin, stent graft feasible, known wishes or past refusal
+- *AI today:* Validated tools
+- *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-071`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a small aneurysm soon when the belly or back hurts but CT shows no rupture?**
+
+- *When:* Choose treatment
+- *Options:* Repair within a day or so / Admit, optimize the heart and lungs, then repair / Treat another cause and keep scanning
+- *It depends on:* tenderness over the aneurysm, diameter and recent growth, warning signs on CT, other causes of pain, heart and lung fitness, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: abdominal aortic aneurysm
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-072`, reviewed by an AI specialist</sub>
 
 **🔺 Which repair suits an aneurysm that involves the kidney or gut arteries?**
 
@@ -65,7 +120,28 @@
 - *It depends on:* aneurysm extent, branch artery anatomy, surgical risk, spinal cord risk, kidney function, center experience
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: aortic disease; FDA: thoracoabdominal branch stent graft label
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [FDA Approves VBX Balloon Expandable Endoprosthesis for Expanded Use in Aortic Repair](https://www.dicardiology.com/node/85559) (2026)
 - <sub>`heart-006`, reviewed by an AI specialist</sub>
+
+**🔺 Allow low blood pressure or transfuse on the way to repair of a ruptured aneurysm?**
+
+- *When:* Dose and deliver
+- *Options:* Allow low pressure while alert / Transfuse blood products to a modest target / Small vasopressor doses as a bridge
+- *It depends on:* alertness, systolic pressure, pulse felt or not, chest pain or ECG change, hemoglobin, minutes to the operating room
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-073`, reviewed by an AI specialist</sub>
+
+**🔺 Look inside the colon now for bloody stool or rising lactate after aortic repair?**
+
+- *When:* Monitor
+- *Options:* Bedside sigmoidoscopy now / Straight to surgery / CT angiogram first / Close checks for a few hours
+- *It depends on:* stool blood or early diarrhea, lactate and white cells, rupture or low pressure during repair, lower gut artery tied or covered, belly signs, vasopressor need
+- *AI today:* Early research
+- *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-074`, reviewed by an AI specialist</sub>
 
 **🟡 Treat a type 2 endoleak found after stent graft repair, or keep watching?**
 
@@ -74,21 +150,87 @@
 - *It depends on:* sac growth, endoleak source, time since repair, seal zones, anticoagulant use, fitness
 - *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-007`, reviewed by an AI specialist</sub>
+
+**🔺 Which repair for a leak at the seal or joint of an aortic stent graft?**
+
+- *When:* Monitor
+- *Options:* Extend or reline the graft / Fenestrated or branched extension / Convert to open repair / No repair, comfort-focused follow-up
+- *It depends on:* leak site, sac growth, pain or rupture, neck length and angle, graft model, fitness and life expectancy
+- *AI today:* Early research
+- *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-075`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a blocked stent graft limb after aneurysm repair?**
+
+- *When:* Monitor
+- *Options:* Clot removal by surgery or catheter plus stent / Bypass from the other groin / Anticoagulant and walking plan if the leg is not threatened
+- *It depends on:* feeling and strength in the leg, days since symptoms, kink or narrowing on CT, flow in the other limb, bleeding risk, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* SVS: abdominal aortic aneurysm; ACC/AHA: peripheral artery disease
+- *Documents:* [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
+- <sub>`heart-076`, reviewed by an AI specialist</sub>
 
 **🟡 Which scan schedule to follow after stent graft repair of an aortic aneurysm?**
 
 - *When:* Hand over and follow up
-- *Options:* Yearly ultrasound / Yearly CT angiogram / Earlier repeat CT / Stop scanning
+- *Options:* Yearly ultrasound plus CT every few years / Yearly CT angiogram / Earlier repeat CT / Stop scanning
 - *It depends on:* first-month CT findings, endoleak, sac size change, seal zone length, kidney function, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal…](https://doi.org/10.1016/j.jvs.2017.10.044) (2018)
 - <sub>`heart-008`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Acute aortic dissection</b> (4)</summary>
+<summary><b>Achalasia and reflux surgery</b> (4)</summary>
+
+**🔺 Remove the esophagus or cut the muscle again in end-stage achalasia?**
+
+- *When:* Choose treatment
+- *Options:* Repeat muscle cut by scope or surgery / Remove the esophagus / Balloon stretch / Feeding tube
+- *It depends on:* width and bends of the esophagus, earlier treatments, aspiration, weight loss, cancer or precancer, fitness
+- *AI today:* Early research
+- *Guidance to check:* ACG: achalasia; SAGES: endoscopic myotomy for achalasia
+- *Documents:* [2024 Update to SAGES guidelines for the use of peroral endoscopic myotomy (POEM) in the…](https://doi.org/10.1007/s00464-025-11789-z) (2025)
+- <sub>`heart-077`, reviewed by an AI specialist</sub>
+
+**🔺 Which first treatment for achalasia: scope muscle cut, keyhole muscle cut or balloon?**
+
+- *When:* Choose treatment
+- *Options:* Muscle cut through the endoscope / Keyhole muscle cut with partial wrap / Balloon stretch / Botulinum toxin if unfit
+- *It depends on:* achalasia type on pressure study, age, earlier treatment, hiatal hernia or reflux, esophagus width and shape, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* SAGES: endoscopic myotomy for achalasia; ACG: achalasia
+- *Documents:* [2024 Update to SAGES guidelines for the use of peroral endoscopic myotomy (POEM) in the…](https://doi.org/10.1007/s00464-025-11789-z) (2025)
+- <sub>`heart-078`, reviewed by an AI specialist</sub>
+
+**🔺 Reinforce a large hiatal hernia repair with mesh?**
+
+- *When:* Dose and deliver
+- *Options:* Stitches alone / Absorbable mesh / Permanent mesh / Release cuts to ease tension
+- *It depends on:* size of the opening, tissue strength, first or repeat repair, tension, shortened esophagus, absorbable or permanent mesh
+- *AI today:* Early research
+- *Guidance to check:* SAGES: hiatal hernia
+- *Documents:* [SAGES guidelines for the surgical treatment of hiatal hernias](https://doi.org/10.1007/s00464-024-11092-3) (2024)
+- <sub>`heart-079`, reviewed by an AI specialist</sub>
+
+**🔺 Go back to surgery at once when the wrap slips into the chest days after repair?**
+
+- *When:* Monitor
+- *Options:* Reoperate now / Stomach tube and repeat imaging / Plan later repair
+- *It depends on:* pain, retching or no swallowing, days since surgery, position on CT, stomach blood supply, oxygen level
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-080`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Acute aortic dissection</b> (13)</summary>
 
 **🔺 Order an immediate CT aortogram for chest or back pain with a normal first troponin?**
 
@@ -97,6 +239,7 @@
 - *It depends on:* pain onset and character, pulse or pressure difference, known aortic disease, new neurologic signs, D-dimer, family history
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: aortic disease; ACEP: thoracic aortic dissection
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-009`, reviewed by an AI specialist</sub>
 
 **🔺 Does this CT show a dissection that needs the aortic surgeon called before the final read?**
@@ -106,7 +249,28 @@
 - *It depends on:* flap visible, ascending aorta involved, motion artifact, blood pressure, organ perfusion, prior aortic repair
 - *AI today:* Authorized product, such as BriefCase-Triage
 - *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-010`, reviewed by an AI specialist</sub>
+
+**🔺 Deliver the baby first or repair the aorta first for type A dissection in pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* Cesarean then aortic repair at once / Aortic repair with the fetus in place and monitored / Transfer now to a center with both teams
+- *It depends on:* weeks of pregnancy, fetal heartbeat, tamponade or shock, organ ischemia, heart surgery and newborn teams on site, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-081`, reviewed by an AI specialist</sub>
+
+**🔺 Operate now or treat with drugs first for a wall hematoma of the ascending aorta?**
+
+- *When:* Choose treatment
+- *Options:* Urgent open repair / Pressure control with early repeat CT, repair if it progresses / Comfort care
+- *It depends on:* ongoing pain, aortic diameter, hematoma thickness, ulcer-like pouch, fluid around the heart, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-082`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on type A dissection despite stroke, coma or very old age?**
 
@@ -115,6 +279,7 @@
 - *It depends on:* time since symptoms, depth of coma, brain imaging, organ malperfusion, age and frailty, family wishes
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: aortic disease; AATS: acute type A dissection
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-011`, reviewed by an AI specialist</sub>
 
 **🔺 Place a stent graft early for an uncomplicated type B dissection?**
@@ -124,20 +289,112 @@
 - *It depends on:* aortic diameter, false lumen size, entry tear size, ongoing pain or hypertension, organ perfusion, landing zone
 - *AI today:* Early research
 - *Guidance to check:* STS/AATS: type B aortic dissection; ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-012`, reviewed by an AI specialist</sub>
+
+**🔺 Repair or watch a penetrating ulcer of the descending aorta?**
+
+- *When:* Choose treatment
+- *Options:* Pressure control with repeat CT / Stent graft / Open repair
+- *It depends on:* pain that persists, ulcer width and depth, wall hematoma or contained rupture, growth between scans, landing zone and access, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-083`, reviewed by an AI specialist</sub>
+
+**🔺 Repair the aorta first or reopen the gut arteries first in type A dissection with bowel ischemia?**
+
+- *When:* Choose treatment
+- *Options:* Immediate aortic repair / Reopen gut arteries then repair the aorta / Both in one hybrid operation / Comfort care
+- *It depends on:* belly pain and lactate trend, gut artery flow on CT, tamponade or rupture, hours since onset, blood pressure, catheter team on site
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; AATS: acute type A dissection
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-084`, reviewed by an AI specialist</sub>
+
+**🔺 Replace only the underside of the arch, or extend the repair, in acute type A dissection?**
+
+- *When:* Choose treatment
+- *Options:* Hemiarch repair / Hemiarch plus uncovered arch stent / Total arch with frozen elephant trunk
+- *It depends on:* tear site, arch diameter, flap into arch branches, organ or limb malperfusion, age and stability, genetic aortic disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; FDA: AMDS Hybrid Prosthesis label
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [AMDS Hybrid Prosthesis, premarket approval P250055](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250055) (2026)
+- <sub>`heart-085`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue for type B dissection when pain persists or an organ or leg loses blood flow?**
+
+- *When:* Choose treatment
+- *Options:* Stent graft, with branch stents if needed / Flap opening by catheter or bypass / Open aortic repair / More drugs with repeat CT within hours
+- *It depends on:* rupture or blood in the chest, gut, kidney or leg ischemia, lactate, pain despite drugs, landing zone and access, genetic aortic disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; STS/AATS: type B aortic dissection
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-086`, reviewed by an AI specialist</sub>
+
+**🔺 Is new chest pain after a thoracic stent graft a tear running back into the ascending aorta?**
+
+- *When:* Monitor
+- *Options:* CT aortogram now / Echocardiogram through the gullet in the operating room / Coronary angiogram first
+- *It depends on:* days since the stent graft, reason for the graft, graft oversizing, new heart murmur or fluid around the heart, pulse difference, ECG and troponin
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: thoracic endovascular repair
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-087`, reviewed by an AI specialist</sub>
+
+**🔺 Let blood pressure rise in dissection when urine output falls, confusion starts or legs weaken?**
+
+- *When:* Monitor
+- *Options:* Raise the pressure goal and repeat CT now / Keep the goal and repeat CT now / Urgent procedure for the blocked branch
+- *It depends on:* systolic pressure in both arms, urine output and lactate, mental state, leg strength, heart rate, branch artery flow on CT
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-088`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a chronically dissected descending aorta that is enlarging, or keep scanning?**
+
+- *When:* Monitor
+- *Options:* Keep scanning with pressure control / Stent graft with false channel closure / Open repair
+- *It depends on:* total diameter, growth rate, flow in the false channel, genetic aortic disease, branches fed by the false channel, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; STS/AATS: type B aortic dissection
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-089`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Acute limb ischemia</b> (2)</summary>
+<summary><b>Acute limb ischemia</b> (7)</summary>
+
+**🟡 Which search for the source after a leg artery clot with no clear cause?**
+
+- *When:* Choose tests
+- *Options:* Heart echo and rhythm monitoring / Add CT of the whole aorta / Add clotting and cancer tests
+- *It depends on:* heart rhythm history, leg artery disease in the other leg, recent heart attack, cancer or clotting history, age, plaque or clot in the aorta on CT
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`heart-090`, reviewed by an AI specialist</sub>
+
+**🔺 Dissolve clot first or bypass at once for a blocked popliteal aneurysm?**
+
+- *When:* Choose treatment
+- *Options:* Clot dissolving then bypass / Immediate vein bypass with clot removal / Stent graft after clot removal / Primary amputation
+- *It depends on:* feeling and strength in the foot, hours since onset, open calf arteries on imaging, usable vein, bleeding risk, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* SVS: popliteal artery aneurysm
+- *Documents:* [The Society for Vascular Surgery clinical practice guidelines on popliteal artery aneurysms](https://doi.org/10.1016/j.jvs.2021.04.040) (2022)
+- <sub>`heart-091`, reviewed by an AI specialist</sub>
 
 **🔺 Open the artery at once, image first, or amputate a cold painless leg?**
 
 - *When:* Choose treatment
-- *Options:* Emergency surgery / CT angiogram then procedure / Catheter clot removal / Primary amputation
-- *It depends on:* motor and sensory loss, hours since onset, Doppler signal, atrial fibrillation or prior graft, muscle rigidity, fitness
+- *Options:* Emergency surgery / CT angiogram then surgery or catheter treatment / Primary amputation / Comfort care
+- *It depends on:* motor and sensory loss, hours since onset, Doppler signal, atrial fibrillation or prior graft, muscle rigidity, fitness and wishes
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
 - <sub>`heart-013`, reviewed by an AI specialist</sub>
 
 **🔺 Open the leg compartments when blood flow is restored to an acutely blocked leg?**
@@ -146,22 +403,154 @@
 - *Options:* Prophylactic fasciotomy at revascularization / Hourly checks / Measure pressures
 - *It depends on:* ischemia hours, calf firmness, pain on stretch, compartment pressure, creatine kinase, ability to report pain
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA and Society for Vascular Surgery: peripheral artery disease; AAOS: acute compartment syndrome
+- *Guidance to check:* ACC/AHA: peripheral artery disease; AAOS: acute compartment syndrome
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
 - <sub>`heart-014`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a cold arm with a blocked artery, or give heparin alone?**
+
+- *When:* Choose treatment
+- *Options:* Clot removal through the elbow / Heparin and close checks / CT angiogram then catheter treatment
+- *It depends on:* hand strength and feeling, hours since onset, Doppler signal, atrial fibrillation, frailty, dominant hand and daily needs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-092`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the line, give heparin or operate when a child's leg turns cold after artery puncture?**
+
+- *When:* Choose treatment
+- *Options:* Remove the catheter and watch briefly / Heparin / Clot-dissolving drug / Surgical repair or clot removal
+- *It depends on:* age and weight, hours since puncture, catheter still in place, Doppler signal and foot movement, bleeding risk, recent surgery or prematurity
+- *AI today:* Early research
+- *Guidance to check:* ACCP: antithrombotic therapy in newborns and children
+- <sub>`heart-093`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen a suddenly blocked leg bypass graft, make a new one or leave it?**
+
+- *When:* Choose treatment
+- *Options:* Catheter clot dissolving or suction / Open clot removal and graft revision / New bypass / Anticoagulant and watch if the limb is not threatened
+- *It depends on:* feeling and strength in the foot, days since blockage, weeks since surgery, vein or synthetic graft, vein left for a new bypass, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`heart-094`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Aortic valve disease</b> (1)</summary>
+<summary><b>Airway narrowing and bleeding</b> (4)</summary>
 
-**🔺 Offer a catheter valve for severe native aortic regurgitation when surgery is high risk?**
+**🔺 Go straight to surgery when a tracheostomy bleeds briskly in its first weeks?**
 
 - *When:* Choose treatment
-- *Options:* Surgical replacement / Dedicated catheter valve / Medical therapy / Palliative care
-- *It depends on:* symptoms, surgical risk, annulus size, root dilation, ventricle size, two or three valve leaflets
+- *Options:* Overinflate cuff or press artery and operate / Bronchoscopy in the operating room / CT angiogram if bleeding stopped / Artery stent
+- *It depends on:* days since tracheostomy, volume, warning bleed, pulsing tube, bleeding stopped by cuff, low tube position
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA: valvular heart disease; FDA: Trilogy valve labeling
-- <sub>`heart-015`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- <sub>`heart-095`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a windpipe-to-esophagus hole now, or wait until the patient is off the ventilator?**
+
+- *When:* Choose treatment
+- *Options:* Tube cuff below hole, feed by bowel and wait / Surgical repair now / Stent airway or esophagus / Comfort care
+- *It depends on:* ventilator settings, hole size and level, cancer or tube injury, repeated aspiration, nutrition, infection
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-096`, reviewed by an AI specialist</sub>
+
+**🔺 Repair or watch a windpipe tear found after intubation?**
+
+- *When:* Choose treatment
+- *Options:* Watch with antibiotics / Tube placed beyond the tear / Surgical repair / Airway stent
+- *It depends on:* length and depth, ventilation still possible, air spreading, infection in the chest, need for ventilator, distance from the fork
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-097`, reviewed by an AI specialist</sub>
+
+**🔺 Resect, dilate or stent a windpipe narrowed after intubation or tracheostomy?**
+
+- *When:* Choose treatment
+- *Options:* Dilate by bronchoscopy / Resect and rejoin / Temporary stent / Tracheostomy or T-tube
+- *It depends on:* length and level of narrowing, active inflammation, ventilator or steroid need, other illness, earlier dilations, breathing at rest
+- *AI today:* Early research
+- *Guidance to check:* ACCP: central airway obstruction
+- *Documents:* [Applying the CHEST Guidelines for Management of Central Airway Obstruction](https://doi.org/10.1016/j.chpulm.2026.100251) (2026)
+- <sub>`heart-098`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Aortic valve disease</b> (7)</summary>
+
+**🔺 Add aortic valve replacement for moderate stenosis when operating for another heart problem?**
+
+- *When:* Choose treatment
+- *Options:* Replace the valve now / Leave it and plan a catheter valve later / Leave it and repeat echo
+- *It depends on:* speed of narrowing on past echoes, valve calcium, age and life expectancy, main operation planned, annulus size for a later catheter valve, added risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
+- <sub>`heart-099`, reviewed by an AI specialist</sub>
+
+**🔺 Choose a mechanical or a tissue valve for an adult having surgical valve replacement?**
+
+- *When:* Choose treatment
+- *Options:* Tissue valve / Mechanical valve / Pulmonary autograft at an experienced center
+- *It depends on:* age, ability and wish to take warfarin, bleeding risk, pregnancy plans, valve position, acceptance of a later repeat procedure
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- *Also faced in:* [Cardiology](cardiology.md)
+- <sub>`heart-100`, reviewed by an AI specialist</sub>
+
+**🔺 Enlarge a small aortic root at valve replacement, or fit a smaller valve?**
+
+- *When:* Choose treatment
+- *Options:* Enlarge the root and fit a larger valve / Replace the root / Fit a high-flow or sutureless valve / Catheter valve instead
+- *It depends on:* annulus size against body size, age and life expectancy, activity level, calcium in root, planned second valve later, added surgical risk
+- *AI today:* Early research
+- *Guidance to check:* AATS/STS: small aortic root and annulus
+- *Documents:* [The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS)…](https://doi.org/10.1016/j.athoracsur.2026.11.001) (2026)
+- <sub>`heart-101`, reviewed by an AI specialist</sub>
+
+**🔺 Keep the patient's own valve when replacing an enlarged aortic root?**
+
+- *When:* Choose treatment
+- *Options:* Valve-sparing root replacement / Root replacement with mechanical valve / Root replacement with tissue valve
+- *It depends on:* leaflet quality and number, leak severity, gene variant or connective tissue disease, age and pregnancy plans, emergency or planned surgery, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1016/j.jacc.2022.08.004) (2022)
+- <sub>`heart-102`, reviewed by an AI specialist</sub>
+
+**🔺 Replace a mildly enlarged ascending aorta during surgery on a bicuspid valve?**
+
+- *When:* Choose treatment
+- *Options:* Valve surgery alone with aortic scans / Replace ascending aorta too / Replace root and ascending aorta
+- *It depends on:* aortic diameter against height, growth rate, family history of dissection, root or tubular shape, age, added surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1016/j.jacc.2022.08.004) (2022)
+- <sub>`heart-103`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation for a young adult needing aortic valve replacement who wants to avoid warfarin?**
+
+- *When:* Choose treatment
+- *Options:* Pulmonary autograft (Ross) / Valve repair / Tissue valve accepting later replacement / Mechanical valve after full discussion
+- *It depends on:* age, pregnancy plans, leaking or narrowed valve, aorta and annulus size, connective tissue disease, surgeon's experience with pulmonary autograft
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
+- <sub>`heart-104`, reviewed by an AI specialist</sub>
+
+**🔺 Open the chest, seal or watch when the aortic annulus tears during catheter valve placement?**
+
+- *When:* Monitor
+- *Options:* Drain, reverse heparin and watch / Second catheter valve to seal / Emergency open repair / Comfort care if surgery was declined
+- *It depends on:* blood pressure, fluid around the heart, contained or free leak, position of valve, wishes about emergency surgery agreed beforehand, frailty
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- <sub>`heart-105`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -171,16 +560,48 @@
 **🔺 Repair a traumatic aortic tear now, later or not at all?**
 
 - *When:* Choose treatment
-- *Options:* Stent graft now / Delayed stent graft / Blood pressure control with repeat CT
-- *It depends on:* injury grade, blood outside the aorta, brain injury, other bleeding, blood pressure control, age
+- *Options:* Stent graft now / Delayed stent graft / Blood pressure control with repeat CT / Open repair when a stent graft will not fit
+- *It depends on:* injury grade, blood outside the aorta, brain injury, other bleeding, blood pressure control, stent graft fit
 - *AI today:* Validated tools
 - *Guidance to check:* SVS: blunt thoracic aortic injury; EAST: blunt aortic injury
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [The Society for Vascular Surgery clinical practice guideline on the management of blunt…](https://doi.org/10.1016/j.jvs.2026.02.013) (2026)
 - <sub>`heart-016`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Carotid artery disease</b> (1)</summary>
+<summary><b>Carotid artery disease</b> (8)</summary>
+
+**🔺 Delay carotid surgery after a large stroke or bleeding into the stroke?**
+
+- *When:* Choose treatment
+- *Options:* Operate within two weeks / Wait for weeks and rescan / Drugs alone
+- *It depends on:* infarct size, disability score, consciousness, bleeding on repeat scan, days since stroke, new or fluctuating symptoms
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-106`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a procedure or drugs alone for a tight carotid narrowing with no symptoms?**
+
+- *When:* Choose treatment
+- *Options:* Intensive drug therapy alone / Stent plus drug therapy / Endarterectomy plus drug therapy
+- *It depends on:* degree of narrowing, age and life expectancy, plaque features and silent brain infarcts, center's procedural stroke rate, neck and arch anatomy, patient preference
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022); [SVS Issues Commentary on CREST-2](https://evtoday.com/news/svs-issues-commentary-on-crest-2?c4src=center) (2025)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`heart-107`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a carotid artery that has narrowed again after surgery or stenting?**
+
+- *When:* Choose treatment
+- *Options:* Drugs and repeat ultrasound / Stent / Repeat open surgery
+- *It depends on:* symptoms, degree of narrowing and progression, months since the first procedure, state of the other carotid, neck scar or radiation, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-108`, reviewed by an AI specialist</sub>
 
 **🔺 Which carotid procedure once intervention is chosen: open surgery, neck-access stent or groin stent?**
 
@@ -189,21 +610,214 @@
 - *It depends on:* recent symptoms, age, arch and neck anatomy, prior neck surgery or radiation, plaque calcification, heart and lung risk
 - *AI today:* Early research
 - *Guidance to check:* SVS: extracranial cerebrovascular disease; CMS: carotid stenting coverage
-- <sub>`heart-058`, draft</sub>
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022); [SVS Issues Commentary on CREST-2](https://evtoday.com/news/svs-issues-commentary-on-crest-2?c4src=center) (2025)
+- <sub>`heart-058`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood-thinning plan around carotid surgery or stenting?**
+
+- *When:* Dose and deliver
+- *Options:* Aspirin alone / Aspirin plus clopidogrel / Anticoagulant plus one antiplatelet / Switch clopidogrel to another drug
+- *It depends on:* surgery or stent, drugs already taken, reason for an anticoagulant, recent stroke size, bleeding risk, poor clopidogrel response
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-109`, reviewed by an AI specialist</sub>
+
+**🔺 Is severe headache or a seizure days after carotid repair brain swelling from restored flow?**
+
+- *When:* Monitor
+- *Options:* Lower pressure in ICU with CT now / CT angiogram for a blocked artery first / Hold blood thinners and call neurosurgery
+- *It depends on:* blood pressure, headache side, seizure or new weakness, CT for bleeding or swelling, artery patency on ultrasound, blood thinners
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-110`, reviewed by an AI specialist</sub>
+
+**🔺 Open the wound at the bedside or intubate first for a swelling neck after carotid surgery?**
+
+- *When:* Monitor
+- *Options:* Open the wound now, then secure the airway / Intubate at once, then explore / Explore in the operating room under local anesthesia / Close watch for a small stable swelling
+- *It depends on:* noisy breathing, oxygen level, speed of swelling, voice or swallowing change, airway expert present, blood thinners given
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-111`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen the artery at once or image first for a new stroke right after carotid surgery?**
+
+- *When:* Monitor
+- *Options:* Reopen the artery now / CT and CT angiogram first / Catheter clot removal in the brain / Drugs and watch
+- *It depends on:* minutes since surgery, stroke severity, artery flow on bedside ultrasound, CT for bleeding, how the artery was closed, catheter team on site
+- *AI today:* Early research
+- *Guidance to check:* SVS: extracranial cerebrovascular disease
+- *Documents:* [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-112`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Complications after heart surgery</b> (4)</summary>
+<summary><b>Chest wall and diaphragm</b> (5)</summary>
+
+**🔺 Biopsy a rib or breastbone mass first, or remove it whole?**
+
+- *When:* Choose tests
+- *Options:* Needle biopsy / Open biopsy placed within later surgery / Remove whole without biopsy / Watch a benign-looking lesion
+- *It depends on:* size and growth, cancer history, blood and urine protein tests, cartilage look on CT, pain, chest wall loss if removed
+- *AI today:* Early research
+- *Guidance to check:* NCCN: bone cancer
+- <sub>`heart-113`, reviewed by an AI specialist</sub>
+
+**🔺 Offer nerve-cutting chest surgery for severe hand sweating?**
+
+- *When:* Choose treatment
+- *Options:* Creams or iontophoresis / Tablets or botulinum toxin / Keyhole nerve cutting
+- *It depends on:* sites affected, treatments already failed, resting heart rate, body weight, acceptance of sweating elsewhere, age
+- *AI today:* Early research
+- *Guidance to check:* STS: hyperhidrosis surgery; International Hyperhidrosis Society: hand sweating
+- <sub>`heart-114`, reviewed by an AI specialist</sub>
+
+**🔺 Remove an infected collarbone-breastbone joint or treat with antibiotics alone?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics alone / Drain and clean / Remove the joint with muscle cover
+- *It depends on:* abscess or bone loss on CT, spread into the chest, bacteremia, injection drug use, days of failed antibiotics, organism
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-115`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a sunken chest in a teenager now, wait or use a non-surgical device?**
+
+- *When:* Choose treatment
+- *Options:* Exercise and support / Suction bell / Bar repair now / Wait for later growth
+- *It depends on:* age and growth left, depth index on CT, heart or lung limits on exercise, chest stiffness, distress about looks, metal allergy
+- *AI today:* Early research
+- *Guidance to check:* Chest Wall International Group: pectus care
+- *Documents:* [The pectus care guidelines: best practice consensus guidelines from the joint specialist…](https://doi.org/10.1093/ejcts/ezae166) (2024)
+- <sub>`heart-116`, reviewed by an AI specialist</sub>
+
+**🔺 Tighten a paralyzed diaphragm surgically, or wait for the nerve to recover?**
+
+- *When:* Choose treatment
+- *Options:* Wait and retest / Surgical tightening / Nerve repair or pacing / Night mask support
+- *It depends on:* breathlessness and lung function, months since onset, one or both sides, cause of nerve injury, body weight, sleep apnea
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [(Thoracic Surgical Management of Unilateral Symptomatic Diaphragmatic Paralysis: Consensus…](https://doi.org/10.1055/a-2738-2839) (2025)
+- <sub>`heart-117`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Complications after heart surgery</b> (13)</summary>
+
+**🟡 Give an amino acid infusion, a kidney care bundle or usual care to protect kidneys at heart surgery?**
+
+- *When:* Prevent and screen
+- *Options:* Usual care / Kidney care bundle for high-risk patients / Amino acid infusion / Bundle plus amino acid infusion
+- *It depends on:* baseline eGFR, urine injury marker result, liver disease, diabetes and planned contrast, bypass length expected, blood pressure drugs stopped or not
+- *AI today:* Early research
+- *Guidance to check:* ERAS Cardiac Society/STS: perioperative care in cardiac surgery
+- *Documents:* [Perioperative Care in Cardiac Surgery: A Joint Consensus Statement by the Enhanced Recovery…](https://doi.org/10.1016/j.athoracsur.2023.12.006) (2024)
+- <sub>`heart-118`, reviewed by an AI specialist</sub>
+
+**🟡 Which prevention for atrial fibrillation around planned heart surgery?**
+
+- *When:* Prevent and screen
+- *Options:* Continue beta blocker alone / Add amiodarone / Open the back of the heart sac at surgery / Amiodarone plus opening the sac
+- *It depends on:* age, past atrial fibrillation, left atrial size, valve or bypass surgery, slow heart rate or long QT, lung or thyroid disease
+- *AI today:* Early research
+- *Guidance to check:* STS: atrial fibrillation after cardiac surgery
+- *Documents:* [The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and…](https://doi.org/10.1016/j.athoracsur.2026.04.002) (2026)
+- <sub>`heart-119`, reviewed by an AI specialist</sub>
+
+**🔺 Look again for hidden clot around the heart when the ordinary echo looks clear?**
+
+- *When:* Choose tests
+- *Options:* Transesophageal echo now / CT chest / Reopen the chest without more imaging / Treat another cause and recheck within the hour
+- *It depends on:* blood pressure and filling pressures, urine output and lactate, drains suddenly dry, anticoagulant use, days since surgery, quality of echo views
+- *AI today:* Early research
+- *Guidance to check:* ASE: transesophageal echo in surgical decisions; STS: resuscitation after cardiac surgery
+- *Documents:* [Guidelines for the Use of Transesophageal Echocardiography to Assist with Surgical…](https://doi.org/10.1016/j.echo.2020.03.002) (2020)
+- <sub>`heart-120`, reviewed by an AI specialist</sub>
+
+**🔺 Order CT angiography or operate for belly pain and rising lactate after heart surgery?**
+
+- *When:* Choose tests
+- *Options:* CT angiogram now / Emergency belly surgery / Raise heart output and recheck within the hour / Comfort care
+- *It depends on:* belly tenderness, vasopressor dose, aortic disease or balloon pump, low output or atrial fibrillation, kidney function, fitness for another operation
+- *AI today:* Early research
+- *Guidance to check:* ACR: imaging of mesenteric ischemia
+- <sub>`heart-121`, reviewed by an AI specialist</sub>
+
+**🔺 Scan the brain now when a patient wakes with weakness, or won't wake, after heart surgery?**
+
+- *When:* Choose tests
+- *Options:* CT and CT angiogram with stroke team now / Stop sedation and re-examine within the hour / EEG plus scan
+- *It depends on:* time last known normal, one-sided signs, sedatives still acting and kidney function, seizure movements, bleeding risk today, aortic surgery or atrial fibrillation
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: acute ischemic stroke
+- *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
+- <sub>`heart-122`, reviewed by an AI specialist</sub>
+
+**🔺 Close with a flap or start vacuum dressing after cleaning out a deep breastbone infection?**
+
+- *When:* Choose treatment
+- *Options:* Vacuum dressing then delayed closure / Rewire with drains / Muscle or fat flap now / Open packing if unstable
+- *It depends on:* bone still alive, pus under the breastbone, sepsis, exposed grafts or heart, diabetes and obesity, chest artery already used
+- *AI today:* Early research
+- *Guidance to check:* AATS: sternal wound infection
+- *Documents:* [A review of the AATS guidelines for the prevention and management of sternal wound infections](https://doi.org/10.1007/s12055-018-0686-3) (2018)
+- <sub>`heart-123`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a permanent pacemaker for heart block after valve surgery, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Wait with temporary wires / Permanent pacemaker this admission / New temporary lead if wires fail / Leadless or surface leads if infection
+- *It depends on:* days since surgery, underlying rhythm with pacing off, beat width and earlier bundle branch block, valve operated on, pacing wire thresholds, active infection
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019); [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1161/cir.0000000000000628) (2019)
+- <sub>`heart-124`, reviewed by an AI specialist</sub>
 
 **🔺 Reopen a red or draining sternal wound, or treat it as a surface infection?**
 
 - *When:* Choose treatment
-- *Options:* Antibiotics and wound care / CT chest / Urgent surgical exploration
+- *Options:* Antibiotics and daily wound review / Vacuum dressing after local cleaning / CT chest then decide / Urgent surgical exploration
 - *It depends on:* sternal click, drainage type, fever, white count, CT findings, blood cultures
 - *AI today:* Early research
-- *Guidance to check:* AATS: sternal wound infection; IDSA: skin and soft tissue infection
+- *Guidance to check:* AATS: sternal wound infection
+- *Documents:* [A review of the AATS guidelines for the prevention and management of sternal wound infections](https://doi.org/10.1007/s12055-018-0686-3) (2018)
 - <sub>`heart-017`, reviewed by an AI specialist</sub>
+
+**🔺 Shock, give amiodarone or slow the rate for new atrial fibrillation after heart surgery?**
+
+- *When:* Choose treatment
+- *Options:* Beta blocker for rate / Amiodarone for rhythm / Electrical cardioversion now / Correct triggers and watch
+- *It depends on:* blood pressure, hours in atrial fibrillation, heart rate and ejection fraction, potassium and magnesium, pacing wires present, anticoagulant safe or not
+- *AI today:* Early research
+- *Guidance to check:* STS: atrial fibrillation after cardiac surgery; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and…](https://doi.org/10.1016/j.athoracsur.2026.04.002) (2026)
+- <sub>`heart-125`, reviewed by an AI specialist</sub>
+
+**🔺 Add drugs or a mechanical pump for low heart output on the night after surgery?**
+
+- *When:* Monitor
+- *Options:* Fix filling, rhythm and drugs / Balloon or catheter pump / Heart-lung support (ECMO) / Reopen or angiogram for a fixable cause
+- *It depends on:* mixed venous oxygen and lactate, echo of both ventricles, tamponade or graft failure excluded, drug doses rising, rhythm and pacing, exit plan if a pump is placed
+- *AI today:* Early research
+- *Guidance to check:* ERAS Cardiac Society: temporary mechanical support; EACTS/STS/AATS: temporary mechanical support
+- *Documents:* [Definitions of Cardiogenic Shock and Indications for Temporary Mechanical Circulatory Support:…](https://doi.org/10.1016/j.athoracsur.2025.01.040) (2025); [EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2025.09.005) (2026)
+- <sub>`heart-126`, reviewed by an AI specialist</sub>
+
+**🔺 Go back to the operating room for heavy chest drain bleeding, or correct clotting first?**
+
+- *When:* Monitor
+- *Options:* Correct clotting and watch / Re-explore now / Do both at once
+- *It depends on:* hourly drain output, clot-based viscoelastic test, platelet count, temperature, hemodynamics, residual heparin
+- *AI today:* Early research
+- *Guidance to check:* STS: patient blood management; SCA: perioperative bleeding
+- *Documents:* [Cardiac Surgical Bleeding, Transfusion, and Quality Metrics: Joint Consensus Statement by the…](https://doi.org/10.1016/j.athoracsur.2024.06.039) (2025)
+- <sub>`heart-019`, reviewed by an AI specialist</sub>
 
 **🔺 Reopen the chest for sudden low blood pressure or arrest soon after heart surgery?**
 
@@ -214,37 +828,87 @@
 - *Guidance to check:* STS: resuscitation after cardiac surgery
 - <sub>`heart-018`, reviewed by an AI specialist</sub>
 
-**🔺 Go back to the operating room for heavy chest drain bleeding, or correct clotting first?**
-
-- *When:* Monitor
-- *Options:* Correct clotting and watch / Re-explore now / Do both at once
-- *It depends on:* hourly drain output, clot-based viscoelastic test, platelet count, temperature, hemodynamics, residual heparin
-- *AI today:* Early research
-- *Guidance to check:* STS: patient blood management; Society of Cardiovascular Anesthesiologists: perioperative bleeding
-- <sub>`heart-019`, reviewed by an AI specialist</sub>
-
 **🟡 Start an anticoagulant for new atrial fibrillation after bypass surgery?**
 
 - *When:* Monitor
-- *Options:* No anticoagulant with rhythm monitoring / Start anticoagulant / Reassess after a day or two
+- *Options:* No anticoagulant with rhythm monitoring / Anticoagulant for a limited course then review / Reassess after a day or two
 - *It depends on:* duration, stroke risk score, drain output, dual antiplatelet use, kidney function, prior atrial fibrillation
-- *AI today:* Validated tools
-- *Guidance to check:* AATS: perioperative atrial fibrillation; ACC/AHA: atrial fibrillation
+- *AI today:* Early research
+- *Guidance to check:* STS: atrial fibrillation after cardiac surgery; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and…](https://doi.org/10.1016/j.athoracsur.2026.04.002) (2026)
 - <sub>`heart-020`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Congenital heart disease</b> (3)</summary>
+<summary><b>Congenital heart disease</b> (13)</summary>
+
+**🔺 Aim for two ventricles or one in a newborn with a small but usable left heart?**
+
+- *When:* Choose treatment
+- *Options:* Two-ventricle repair now / Staged growth of the left ventricle / Single-ventricle pathway / Transplant listing
+- *It depends on:* mitral and aortic valve size, left ventricle volume on MRI, scarred inner lining, aortic flow, lung pressure, parents' goals
+- *AI today:* Early research
+- *Guidance to check:* STS: borderline left heart
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Borderline…](https://doi.org/10.1016/j.athoracsur.2026.09.059) (2026)
+- <sub>`heart-127`, reviewed by an AI specialist</sub>
+
+**🔺 Choose a catheter or surgical pulmonary valve for a child after tetralogy repair?**
+
+- *When:* Choose treatment
+- *Options:* Catheter valve / Surgical valve / Wait with yearly MRI and exercise test
+- *It depends on:* symptoms, body size and vein access, right ventricle volume and function, outflow shape and coronary closeness, other repairs needed, later valve replacements expected
+- *AI today:* Early research
+- *Guidance to check:* STS: pulmonary valve replacement after tetralogy repair; AHA: outflow problems after tetralogy repair
+- *Documents:* [The Society of Thoracic Surgeons/World Society for Pediatric and Congenital Heart…](https://doi.org/10.1016/j.athoracsur.2026.07.010) (2026); [Long-Term Management of Right Ventricular Outflow Tract Dysfunction in Repaired Tetralogy of…](https://doi.org/10.1161/cir.0000000000001291) (2024)
+- <sub>`heart-128`, reviewed by an AI specialist</sub>
+
+**🔺 Do an arterial switch now, or prepare the left ventricle first, in a late-presenting baby?**
+
+- *When:* Choose treatment
+- *Options:* Switch now with life support ready / Band and shunt then switch / Balloon opening of the atrial wall first / Atrial-level repair
+- *It depends on:* age in weeks, left ventricle mass and pressure, open ductus or septal hole, oxygen level, coronary pattern, center's life-support backup
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-129`, reviewed by an AI specialist</sub>
+
+**🔺 Go on to Fontan surgery now, later or not at all in a child with one ventricle?**
+
+- *When:* Choose treatment
+- *Options:* Fontan now / Fix valve or narrowed lung artery first / Wait and restudy / Refer for transplant assessment
+- *It depends on:* oxygen level and exercise limits, lung artery pressure and size, ventricle function, valve leak, rhythm, age and size
+- *AI today:* Early research
+- *Guidance to check:* AHA: Fontan circulation
+- <sub>`heart-130`, reviewed by an AI specialist</sub>
 
 **🔺 Offer staged surgery, transplant or comfort care for a newborn with a tiny left heart?**
 
 - *When:* Choose treatment
-- *Options:* Staged surgery / Two-ventricle repair / Transplant listing / Comfort care
+- *Options:* Staged surgery starting with a shunt or conduit / Hybrid banding and ductal stent first / Transplant listing / Comfort care
 - *It depends on:* chamber and valve sizes, septum status, birth weight, genetic diagnosis, right heart function, parents' values
 - *AI today:* Early research
-- *Guidance to check:* AHA: single ventricle care
+- *Guidance to check:* Local policy
 - <sub>`heart-021`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a newborn's aortic coarctation through the side of the chest or the breastbone?**
+
+- *When:* Choose treatment
+- *Options:* Side-chest repair / Breastbone repair with arch enlargement / Medical care first, then surgery / Balloon or stent as a short bridge
+- *It depends on:* size of the arch, site of narrowing, arch branching pattern, other heart defects, weight and prematurity, heart function
+- *AI today:* Early research
+- *Guidance to check:* STS: coarctation in newborns and infants
+- *Documents:* [The Society of Thoracic Surgeons Clinical Practice Guidelines on the Management of Neonates…](https://doi.org/10.1016/j.athoracsur.2024.04.012) (2024)
+- <sub>`heart-131`, reviewed by an AI specialist</sub>
+
+**🔺 Repair an Ebstein valve in an older child or adult who feels well?**
+
+- *When:* Choose treatment
+- *Options:* Yearly review with exercise test and MRI / Cone repair now / Repair plus rhythm surgery / Repair plus shunt to unload the right heart
+- *It depends on:* exercise test result, oxygen level, right ventricle size on MRI, leak severity, leaflet suited to repair, rhythm problems
+- *AI today:* Early research
+- *Guidance to check:* AATS: Ebstein anomaly in children and adults; ACC/AHA: adult congenital heart disease
+- *Documents:* [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document:…](https://doi.org/10.1016/j.jtcvs.2025.03.014) (2025); [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1016/j.jacc.2025.09.006) (2026)
+- <sub>`heart-132`, reviewed by an AI specialist</sub>
 
 **🔺 Repair tetralogy in a blue infant now, or place a shunt or stent first?**
 
@@ -253,7 +917,27 @@
 - *It depends on:* weight, prematurity, oxygen level, blue spells, lung artery size, coronary anatomy
 - *AI today:* Early research
 - *Guidance to check:* AATS: tetralogy of Fallot
+- *Documents:* [The American Association for Thoracic Surgery (AATS) 2022 Expert Consensus Document:…](https://doi.org/10.1016/j.jtcvs.2022.07.025) (2023)
 - <sub>`heart-022`, reviewed by an AI specialist</sub>
+
+**🔺 When to repair a complete canal defect in a baby with Down syndrome?**
+
+- *When:* Choose treatment
+- *Options:* Full repair in early infancy / Repair now for failing growth / Band the lung artery first / Catheter study if presenting late
+- *It depends on:* age and weight gain, heart failure on drugs, lung vessel pressure, valve leak, balance of the two ventricles, breathing infections
+- *AI today:* Early research
+- *Guidance to check:* AHA: pulmonary hypertension in congenital heart disease
+- <sub>`heart-133`, reviewed by an AI specialist</sub>
+
+**🔺 Which first step for a sick newborn with a badly displaced tricuspid valve (Ebstein)?**
+
+- *When:* Choose treatment
+- *Options:* Let the ductus close with drugs / Tie off the circular flow urgently / Stent or shunt for lung flow / Single-ventricle palliation or comfort care
+- *It depends on:* shock, backward flow through the pulmonary valve and ductus, right ventricle pressure, blocked pulmonary valve, prematurity, heart size on X-ray
+- *AI today:* Early research
+- *Guidance to check:* AATS: Ebstein anomaly in newborns
+- *Documents:* [The American Association for Thoracic Surgery (AATS) 2024 expert consensus document:…](https://doi.org/10.1016/j.jtcvs.2024.04.018) (2024)
+- <sub>`heart-134`, reviewed by an AI specialist</sub>
 
 **🔺 Bring a baby between heart operations to hospital for low oxygen or poor weight gain?**
 
@@ -264,10 +948,28 @@
 - *Guidance to check:* AHA: interstage care of single ventricle; AAP: congenital heart disease
 - <sub>`heart-023`, reviewed by an AI specialist</sub>
 
+**🔺 What first when a baby with a lung artery shunt suddenly turns blue?**
+
+- *When:* Monitor
+- *Options:* Heparin, fluid and raise pressure / Reopen the chest now / Catheter opening or stent / Heart-lung support (ECMO) during resuscitation
+- *It depends on:* shunt murmur present or gone, exhaled carbon dioxide, blood pressure, airway or tube problem, days since surgery, hematocrit and hydration
+- *AI today:* Early research
+- *Guidance to check:* AHA: resuscitation in congenital heart disease
+- <sub>`heart-135`, reviewed by an AI specialist</sub>
+
+**🔺 Which step first for a fast junctional rhythm in an infant just out of heart surgery?**
+
+- *When:* Monitor
+- *Options:* Cool, sedate and reduce inotropes / Pace the atrium faster / Amiodarone or procainamide / Heart-lung support (ECMO)
+- *It depends on:* heart rate and blood pressure, body temperature, inotrope dose, magnesium and potassium, atrial pacing wires, residual defect on echo
+- *AI today:* Early research
+- *Guidance to check:* AHA/AAP: pediatric advanced life support
+- <sub>`heart-136`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Coronary artery surgery</b> (3)</summary>
+<summary><b>Coronary artery surgery</b> (13)</summary>
 
 **🔺 Choose bypass surgery or stents for left main or three-vessel disease?**
 
@@ -276,7 +978,38 @@
 - *It depends on:* coronary complexity score, diabetes, heart pumping function, surgical risk, ability to take two antiplatelets, patient goals
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
 - <sub>`heart-024`, reviewed by an AI specialist</sub>
+
+**🔺 Delay planned bypass surgery to treat iron deficiency or anemia?**
+
+- *When:* Choose treatment
+- *Options:* Intravenous iron then operate on schedule / Iron plus erythropoietin and a short delay / Look for bleeding first / Operate now with blood conservation
+- *It depends on:* hemoglobin, ferritin and transferrin saturation, urgency and symptoms, kidney disease, hidden bleeding, refusal of transfusion
+- *AI today:* Early research
+- *Guidance to check:* AHA: anemia and blood management in cardiac surgery; ERAS Cardiac Society: preoperative anemia
+- *Documents:* [Perioperative Anemia and Patient Blood Management in Cardiac Surgery: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001446) (2026); [Perioperative Quality Initiative and Enhanced Recovery After Surgery-Cardiac Society Consensus…](https://doi.org/10.1213/ane.0000000000006148) (2022)
+- <sub>`heart-137`, reviewed by an AI specialist</sub>
+
+**🔺 Do bypass surgery within days of a heart attack, or wait for the heart to recover?**
+
+- *When:* Choose treatment
+- *Options:* Operate today / Operate later this admission / Discharge and bring back / Stent the culprit and reassess
+- *It depends on:* ongoing pain or shock, size of infarct, artery already opened or not, left main or front artery disease, ejection fraction, recent antiplatelet dose
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`heart-138`, reviewed by an AI specialist</sub>
+
+**🔺 Fix a moderate leak of the mitral valve during bypass surgery, or leave it?**
+
+- *When:* Choose treatment
+- *Options:* Bypass alone and recheck / Bypass plus ring repair / Bypass plus valve replacement / Bypass, then catheter clip if the leak persists
+- *It depends on:* cause of the leak, leak severity before anesthesia, live muscle in the infarct zone, ventricle size, atrial fibrillation, added bypass time and risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AATS: bypass surgery in ischemic cardiomyopathy
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [(Interpretation of the American Association for Thoracic Surgery expert consensus document:…](https://doi.org/10.3760/cma.j.cn112137-20210525-01199) (2021)
+- <sub>`heart-139`, reviewed by an AI specialist</sub>
 
 **🔺 Repair a rupture of the heart wall between the ventricles now, or support and wait?**
 
@@ -285,17 +1018,89 @@
 - *It depends on:* shock severity, days since heart attack, defect site and size, organ function, support devices available, frailty
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: mechanical complications of infarction
+- *Documents:* [Mechanical Complications of Acute Myocardial Infarction: A Scientific Statement From the…](https://doi.org/10.1161/cir.0000000000000985) (2021)
 - <sub>`heart-025`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat bypass or stent when old bypass grafts fail?**
+
+- *When:* Choose treatment
+- *Options:* Stent the native artery / Stent the vein graft with clot protection / Repeat bypass surgery / Drug therapy alone
+- *It depends on:* which grafts are blocked, open chest artery graft at risk on reentry, native vessels that can be stented, symptoms on full drug therapy, ejection fraction, age and frailty
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`heart-140`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a tight carotid artery before, with or after bypass surgery?**
+
+- *When:* Choose treatment
+- *Options:* Bypass alone with best drugs / Carotid surgery first / Both in one operation / Carotid stent then bypass
+- *It depends on:* stroke or transient attack in past six months, narrowing on each side, left main or unstable heart disease, planned aortic clamping, surgical risk, neck anatomy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization; SVS: extracranial cerebrovascular disease
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022); [Society for Vascular Surgery clinical practice guidelines for management of extracranial…](https://doi.org/10.1016/j.jvs.2021.04.073) (2022)
+- <sub>`heart-141`, reviewed by an AI specialist</sub>
+
+**🔺 Use a second artery graft, or a leg vein, for the next most important blocked vessel?**
+
+- *When:* Choose treatment
+- *Options:* Radial artery graft / Second internal chest artery graft / Leg vein graft
+- *It depends on:* how tight the narrowing is and which vessel, age and life expectancy, diabetes and obesity, radial artery size and hand blood flow, kidney failure with dialysis fistula plans, recent wrist catheterization
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization; AATS: bypass surgery in ischemic cardiomyopathy
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022); [(Interpretation of the American Association for Thoracic Surgery expert consensus document:…](https://doi.org/10.3760/cma.j.cn112137-20210525-01199) (2021)
+- <sub>`heart-142`, reviewed by an AI specialist</sub>
+
+**🔺 What to change when the ascending aorta proves heavily calcified at bypass surgery?**
+
+- *When:* Choose treatment
+- *Options:* Off-pump grafting without touching the aorta / Bypass pump with another cannulation site and no clamp / Replace the aorta under cooling / Graft only the front vessel and stent the rest
+- *It depends on:* extent of calcium on CT and direct ultrasound, vessels needing grafts, heart function, valve disease, stroke history, suitability for stents
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`heart-143`, reviewed by an AI specialist</sub>
+
+**🔺 Which rescue when a heart attack causes shock and the arteries do not suit stenting?**
+
+- *When:* Choose treatment
+- *Options:* Open the culprit artery only / Emergency bypass surgery / Temporary heart pump then bypass surgery / Comfort care
+- *It depends on:* culprit artery and whether it can be opened, minutes of shock, lactate and organ function, neurologic state after arrest, mechanical complication on echo, age and prior wishes
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`heart-144`, reviewed by an AI specialist</sub>
 
 **🔺 Operate soon or wait after a recent clopidogrel or ticagrelor dose?**
 
 - *When:* Dose and deliver
-- *Options:* Wait for drug washout / Shorten wait using platelet testing / Operate urgently
-- *It depends on:* last dose time, ongoing ischemia, left main disease, platelet function test, bleeding history, heart function
+- *Options:* Wait for drug washout / Shorten wait using platelet testing / Bridge with a short-acting intravenous antiplatelet / Operate urgently
+- *It depends on:* drug and last dose time, stent placed in recent months, ongoing ischemia or left main disease, platelet function test, bleeding history, heart function
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA: coronary revascularization; STS: antiplatelet drugs and cardiac surgery
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization; ERAS Cardiac Society: cardiac surgical bleeding
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022); [Cardiac Surgical Bleeding, Transfusion, and Quality Metrics: Joint Consensus Statement by the…](https://doi.org/10.1016/j.athoracsur.2024.06.039) (2025)
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
 - <sub>`heart-026`, reviewed by an AI specialist</sub>
+
+**🟡 Add a second antiplatelet drug to aspirin after bypass surgery?**
+
+- *When:* Monitor
+- *Options:* Aspirin alone / Aspirin plus clopidogrel or ticagrelor / Anticoagulant plus one antiplatelet drug
+- *It depends on:* recent heart attack or stent, vein or artery grafts, on-pump or off-pump surgery, bleeding risk and drain output, need for an anticoagulant, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA: secondary prevention after bypass surgery; ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [Secondary Prevention After Coronary Artery Bypass Graft Surgery: 2026 Update: A Scientific…](https://doi.org/10.1161/cir.0000000000001434) (2026)
+- <sub>`heart-145`, reviewed by an AI specialist</sub>
+
+**🔺 Go to angiography or reopen the chest for new ECG changes hours after bypass surgery?**
+
+- *When:* Monitor
+- *Options:* Urgent angiogram and stent / Return to theater and redo the graft / Balloon pump while arranging angiogram / Treat spasm or pericarditis and repeat ECG
+- *It depends on:* blood pressure and rhythm, new wall motion change on echo, troponin rise, drain output and tamponade signs, graft flow measured in theater, support drugs needed
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary revascularization
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`heart-146`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -305,10 +1110,11 @@
 **🔺 Bring back a patient with new breathlessness or weight gain a week after heart surgery?**
 
 - *When:* Triage
-- *Options:* Emergency department now / Same-day clinic with echo and chest X-ray / Phone advice with next-day review
+- *Options:* Emergency department now / Same-day clinic with echo and chest X-ray / Direct readmission to the surgical team
 - *It depends on:* oxygen saturation and breathing rate, chest pain or fainting, heart rhythm and blood pressure, temperature and wound drainage, weight change and days since surgery, anticoagulant use
 - *AI today:* Early research
-- *Guidance to check:* STS and ERAS Cardiac Society: perioperative care in cardiac surgery; Local policy
+- *Guidance to check:* ERAS Cardiac Society/STS: perioperative care in cardiac surgery
+- *Documents:* [Perioperative Care in Cardiac Surgery: A Joint Consensus Statement by the Enhanced Recovery…](https://doi.org/10.1016/j.athoracsur.2023.12.006) (2024)
 - <sub>`heart-027`, reviewed by an AI specialist</sub>
 
 **🟡 Send a patient home on day 4 or 5 after heart surgery, or keep them longer?**
@@ -316,14 +1122,35 @@
 - *When:* Hand over and follow up
 - *Options:* Home with early clinic visit / Stay another day / Discharge to a rehabilitation facility
 - *It depends on:* heart rhythm, oxygen need, walking ability, kidney function trend, wound appearance, help at home
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* STS: perioperative care in cardiac surgery
-- <sub>`heart-059`, draft</sub>
+- *Documents:* [Perioperative Care in Cardiac Surgery: A Joint Consensus Statement by the Enhanced Recovery…](https://doi.org/10.1016/j.athoracsur.2023.12.006) (2024)
+- <sub>`heart-059`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Esophageal cancer</b> (3)</summary>
+<summary><b>Esophageal cancer</b> (9)</summary>
+
+**🔺 Offer larynx-removing surgery or chemoradiation for cancer at the very top of the esophagus?**
+
+- *When:* Choose treatment
+- *Options:* Chemoradiation without planned surgery / Surgery including the larynx / Chemoradiation then planned surgery
+- *It depends on:* distance from the voice box muscle, cell type, airway invasion, node spread, voice and swallowing goals, fitness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: esophageal cancer; ASCO: locally advanced esophageal cancer
+- *Documents:* [Treatment of Locally Advanced Esophageal Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.20.00866) (2020)
+- <sub>`heart-147`, reviewed by an AI specialist</sub>
+
+**🔺 Offer rescue esophagectomy when cancer remains or returns after full-dose chemoradiation?**
+
+- *When:* Choose treatment
+- *Options:* Rescue surgery / Endoscopic removal of a small shallow cancer / Drug treatment / Symptom care
+- *It depends on:* site limited to the esophagus on PET, radiation dose and time since, heart and lung fitness, cell type, airway involvement, patient goals
+- *AI today:* Early research
+- *Guidance to check:* NCCN: esophageal cancer; AATS: esophageal cancer surgery
+- *Documents:* [The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical…](https://profiles.wustl.edu/en/publications/the-2025-american-association-for-thoracic-surgery-aats-expert-co/) (2025)
+- <sub>`heart-148`, reviewed by an AI specialist</sub>
 
 **🔺 Operate or watch closely when esophageal cancer disappears after chemoradiation?**
 
@@ -332,16 +1159,47 @@
 - *It depends on:* biopsy and ultrasound findings, PET result, cell type, fitness for surgery, access to repeat endoscopy, patient preference
 - *AI today:* Early research
 - *Guidance to check:* NCCN: esophageal cancer
+- *Documents:* [The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical…](https://profiles.wustl.edu/en/publications/the-2025-american-association-for-thoracic-surgery-aats-expert-co/) (2025); [Treatment of Locally Advanced Esophageal Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.20.00866) (2020)
 - <sub>`heart-028`, reviewed by an AI specialist</sub>
 
 **🔺 Remove an early esophageal cancer through the endoscope, or by esophagectomy?**
 
 - *When:* Choose treatment
-- *Options:* Endoscopic removal plus ablation / Esophagectomy / Chemoradiation
-- *It depends on:* invasion depth, lymph vessel invasion, tumor grade, lesion size, margin after endoscopic removal, surgical fitness
+- *Options:* Endoscopic removal, plus ablation of any Barrett's lining / Esophagectomy / Chemoradiation
+- *It depends on:* cell type, invasion depth and lymph vessel invasion, tumor grade and size, margin after endoscopic removal, surgical fitness
 - *AI today:* Early research
 - *Guidance to check:* NCCN: esophageal cancer; AGA: Barrett's esophagus with early cancer
-- <sub>`heart-060`, draft</sub>
+- *Documents:* [The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical…](https://profiles.wustl.edu/en/publications/the-2025-american-association-for-thoracic-surgery-aats-expert-co/) (2025); [AGA Clinical Practice Guideline on Endoscopic Eradication Therapy of Barrett's Esophagus and…](https://doi.org/10.1053/j.gastro.2024.03.019) (2024)
+- <sub>`heart-060`, reviewed by an AI specialist</sub>
+
+**🟡 Place a feeding tube before chemoradiation when surgery is planned later?**
+
+- *When:* Dose and deliver
+- *Options:* Food supplements with close dietitian follow-up / Small bowel tube / Nose feeding tube
+- *It depends on:* weight loss, texture of food managed, dehydration, planned stomach pull-up, treatment length, home support
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: nutrition support in cancer
+- <sub>`heart-149`, reviewed by an AI specialist</sub>
+
+**🔺 Use keyhole, combined or fully open surgery to remove the esophagus?**
+
+- *When:* Dose and deliver
+- *Options:* Keyhole or robot throughout / Keyhole belly with open chest / Fully open / Route without opening the chest
+- *It depends on:* tumor level, earlier chest or belly surgery, lung function, prior chemoradiation, stomach or bowel replacement, team volume
+- *AI today:* Early research
+- *Guidance to check:* AATS: esophageal cancer surgery; ERAS: esophagectomy
+- *Documents:* [The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical…](https://profiles.wustl.edu/en/publications/the-2025-american-association-for-thoracic-surgery-aats-expert-co/) (2025); [Guidelines for Perioperative Care in Esophagectomy: Enhanced Recovery After Surgery (ERAS®)…](https://doi.org/10.1007/s00268-018-4786-4) (2019)
+- <sub>`heart-150`, reviewed by an AI specialist</sub>
+
+**🔺 Close the lymph duct early when chyle pours from the drain after esophagectomy?**
+
+- *When:* Monitor
+- *Options:* Diet change and vein feeding / Embolize the duct / Tie off the duct surgically
+- *It depends on:* daily volume and trend, days since surgery, effect of fat-free or vein feeding, nutrition and immunity, leak site on imaging, fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Multidisciplinary management of adult patients with chylothorax: a consensus statement](https://doi.org/10.1183/13993003.00470-2024) (2024)
+- <sub>`heart-151`, reviewed by an AI specialist</sub>
 
 **🔺 Reoperate, stent or drain a leaking join after esophagectomy?**
 
@@ -350,12 +1208,61 @@
 - *It depends on:* sepsis, leak size, conduit blood supply, contained or free leak, days since surgery, neck or chest join
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`heart-061`, draft</sub>
+- <sub>`heart-061`, reviewed by an AI specialist</sub>
+
+**🔺 Take down the pulled-up stomach or give it time when its lining looks dusky on endoscopy?**
+
+- *When:* Monitor
+- *Options:* Take down and divert / Repeat endoscopy within a day / Drain and support without removal
+- *It depends on:* sepsis and lactate, patchy or full-thickness change, leak on CT, blood pressure support, days since surgery, drain fluid
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-152`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Esophageal perforation</b> (1)</summary>
+<summary><b>Esophageal perforation</b> (5)</summary>
+
+**🔺 Order a CT swallow study, a fluoroscopy swallow or endoscopy for a suspected esophageal tear?**
+
+- *When:* Choose tests
+- *Options:* CT with swallowed contrast / Fluoroscopy swallow / Endoscopy in the operating room
+- *It depends on:* vomiting or recent scope, stability, aspiration risk, air or fluid already seen, food stuck, time since onset
+- *AI today:* Early research
+- *Guidance to check:* STS: esophageal perforation
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal…](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027)
+- <sub>`heart-153`, reviewed by an AI specialist</sub>
+
+**🔺 Skip swallow tests in a well young person with air around the heart after coughing or vaping?**
+
+- *When:* Choose tests
+- *Options:* No swallow test, brief watch / CT with swallowed contrast / Admit for observation
+- *It depends on:* forceful vomiting, fever, trouble swallowing, pleural fluid, white count, recent scope or injury
+- *AI today:* Early research
+- *Guidance to check:* STS: esophageal perforation
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal…](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027)
+- <sub>`heart-154`, reviewed by an AI specialist</sub>
+
+**🔺 Divert or remove the esophagus when a vomiting tear is found late with sepsis?**
+
+- *When:* Choose treatment
+- *Options:* Repair over a tissue patch with drainage / Vacuum or stent with chest washout / Divert in the neck and drain / Remove the esophagus
+- *It depends on:* shock, tissue quality, lung infection extent, failed stent or repair, underlying esophageal disease, fitness
+- *AI today:* Early research
+- *Guidance to check:* STS: esophageal perforation
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal…](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027)
+- <sub>`heart-155`, reviewed by an AI specialist</sub>
+
+**🔺 How to treat a perforation when cancer or achalasia lies below it?**
+
+- *When:* Choose treatment
+- *Options:* Repair plus muscle cut on the other side / Stent with drainage / Remove the esophagus / Comfort care
+- *It depends on:* cancer stage and curable intent, blockage below the hole, sepsis, hours since injury, fitness, damaged esophagus beyond saving
+- *AI today:* Early research
+- *Guidance to check:* STS: esophageal perforation; AGA: endoscopic management of perforations
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal…](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027)
+- <sub>`heart-156`, reviewed by an AI specialist</sub>
 
 **🔺 Repair, stent or watch an esophageal perforation?**
 
@@ -363,22 +1270,23 @@
 - *Options:* Emergency surgical repair / Stent plus drainage / Vacuum therapy / Close watch with antibiotics
 - *It depends on:* hours since injury, contained or free leak, sepsis, cancer or stricture, site, CT findings
 - *AI today:* Validated tools
-- *Guidance to check:* AGA: endoscopic management of perforations
+- *Guidance to check:* STS: esophageal perforation; AGA: endoscopic management of perforations
+- *Documents:* [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal…](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027)
 - <sub>`heart-029`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Heart and lung transplant</b> (5)</summary>
+<summary><b>Heart and lung transplant</b> (12)</summary>
 
-**🔺 List this heart failure patient for transplant now?**
+**🔺 Accept donor lungs that are larger or smaller than the recipient's chest?**
 
 - *When:* Choose treatment
-- *Options:* List now / Treat barriers then reassess / Durable pump instead / Do not list, focus on symptom care
-- *It depends on:* exercise capacity, lung vessel resistance, kidney function, cancer history, body weight, adherence and support
+- *Options:* Accept as they are / Accept and trim or use lobes / Decline and wait
+- *It depends on:* predicted lung capacity of donor and recipient, fibrosis or emphysema, single or double transplant, chest size on imaging, urgency, sex and height
 - *AI today:* Validated tools
-- *Guidance to check:* ISHLT: heart transplant candidate selection; OPTN: heart allocation
-- <sub>`heart-030`, reviewed by an AI specialist</sub>
+- *Guidance to check:* OPTN: lung allocation
+- <sub>`heart-157`, reviewed by an AI specialist</sub>
 
 **🔺 Accept this donor heart or decline and wait?**
 
@@ -387,6 +1295,7 @@
 - *It depends on:* donor age, echo function, expected cold time, circulatory or brain death donor, size match, recipient urgency
 - *AI today:* Validated tools
 - *Guidance to check:* ISHLT: donor heart selection; OPTN: heart allocation
+- *Documents:* [The American Association for Thoracic Surgery 2023 Expert Consensus Document: Adult cardiac…](https://doi.org/10.1016/j.jtcvs.2023.03.014) (2023)
 - <sub>`heart-031`, reviewed by an AI specialist</sub>
 
 **🔺 Accept this donor lung, test it on a perfusion machine first, or decline?**
@@ -395,8 +1304,67 @@
 - *Options:* Accept / Assess on machine perfusion / Decline
 - *It depends on:* oxygen level on full oxygen, chest imaging, smoking history, donor age, circulatory death donor, recipient urgency
 - *AI today:* Early research
-- *Guidance to check:* OPTN: lung allocation
+- *Guidance to check:* ISHLT: donor heart and lung procurement; FDA: XPS lung perfusion system label
 - <sub>`heart-032`, reviewed by an AI specialist</sub>
+
+**🔺 List for heart and kidney together, or heart first with kidney later if needed?**
+
+- *When:* Choose treatment
+- *Options:* Heart alone with safety-net kidney listing / Combined heart and kidney / Improve output on a pump then recheck kidneys
+- *It depends on:* eGFR and how long it has been low, dialysis need, kidney size and urine protein, reversible low output, urgency status, age
+- *AI today:* Early research
+- *Guidance to check:* OPTN: heart-kidney allocation; ISHLT: heart transplant candidates
+- *Documents:* [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and…](https://doi.org/10.1016/j.healun.2024.05.010) (2024)
+- <sub>`heart-158`, reviewed by an AI specialist</sub>
+
+**🔺 List this heart failure patient for transplant now?**
+
+- *When:* Choose treatment
+- *Options:* List now / Treat barriers then reassess / Durable pump instead / Do not list, focus on symptom care
+- *It depends on:* exercise capacity, lung vessel resistance, kidney function, cancer history, body weight, adherence and support
+- *AI today:* Validated tools
+- *Guidance to check:* ISHLT: heart transplant candidate selection; OPTN: heart allocation
+- *Documents:* [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and…](https://doi.org/10.1016/j.healun.2024.05.010) (2024)
+- <sub>`heart-030`, reviewed by an AI specialist</sub>
+
+**🔺 Support a pregnancy after heart or lung transplant, or advise against it?**
+
+- *When:* Choose treatment
+- *Options:* Change drugs and plan pregnancy / Delay with safe contraception / Advise surrogacy or adoption
+- *It depends on:* time since transplant, recent rejection and graft function, donor-specific antibodies, mycophenolate use, kidney function and blood pressure, inherited cause of heart disease
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: reproductive health after transplant
+- *Documents:* [Reproductive health after thoracic transplantation: An ISHLT expert consensus statement](https://doi.org/10.1016/j.healun.2022.10.009) (2023)
+- <sub>`heart-159`, reviewed by an AI specialist</sub>
+
+**🔺 Transplant one lung or two?**
+
+- *When:* Choose treatment
+- *Options:* Two lungs / One lung / Heart and lungs together
+- *It depends on:* lung infection or bronchiectasis, lung artery pressure, age and frailty, prior chest surgery on one side, urgency and donor supply, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* OPTN: lung allocation; ISHLT: lung transplant candidates
+- <sub>`heart-160`, reviewed by an AI specialist</sub>
+
+**🔺 Treat high antibody levels before heart transplant, or wait for a matched donor?**
+
+- *When:* Choose treatment
+- *Options:* Wait for a donor with no antibody match / Lower antibodies with drugs and plasma exchange / Accept weak antibodies with treatment at surgery
+- *It depends on:* antibody breadth and strength, complement-binding antibodies, urgency status, pump or pregnancy or transfusion history, infection risk, expected wait
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: heart transplant candidates
+- *Documents:* [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and…](https://doi.org/10.1016/j.healun.2024.05.010) (2024)
+- <sub>`heart-161`, reviewed by an AI specialist</sub>
+
+**🔺 Which support when a newly transplanted heart fails in its first day?**
+
+- *When:* Choose treatment
+- *Options:* Drugs and nitric oxide / Catheter pump for one side / Heart-lung support (ECMO) / Relist for another heart
+- *It depends on:* left, right or both ventricles failing, echo and tamponade check, rising drug doses, donor cold time, bleeding, crossmatch result
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: early graft dysfunction after heart transplant
+- *Documents:* [Summary of the International Society for Heart and Lung Transplantation (ISHLT) Consensus…](https://doi.org/10.1016/j.healun.2025.12.029) (2026)
+- <sub>`heart-162`, reviewed by an AI specialist</sub>
 
 **🔺 Permit restoring blood flow inside the body after circulatory death to recover the heart?**
 
@@ -405,30 +1373,51 @@
 - *It depends on:* state law, hospital policy, family consent, time after death, brain flow exclusion, alternative recovery method
 - *AI today:* Human judgment
 - *Guidance to check:* OPTN: donation after circulatory death; ACP: normothermic regional perfusion
+- *Documents:* [The American Association for Thoracic Surgery 2023 Expert Consensus Document: Adult cardiac…](https://doi.org/10.1016/j.jtcvs.2023.03.014) (2023)
 - <sub>`heart-033`, reviewed by an AI specialist</sub>
 
-**🟡 Does a changed blood test mean rejection that needs biopsy in a stable heart recipient?**
+**🔺 Start or continue heart-lung support (ECMO) as a bridge to lung transplant?**
 
 - *When:* Monitor
-- *Options:* Repeat test / Heart biopsy / Adjust drugs / Treat for rejection now
-- *It depends on:* donor-derived DNA level, gene expression score, time since transplant, echo change, antibodies, drug levels
-- *AI today:* Validated tools
-- *Guidance to check:* ISHLT: care of heart transplant recipients
-- <sub>`heart-034`, reviewed by an AI specialist</sub>
+- *Options:* Awake support with rehabilitation / Support while assessment is finished quickly / Ventilator alone / Stop and give comfort care
+- *It depends on:* age, single organ failure or more, walking and strength, already listed or not, expected wait, patient's wishes
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: life support around lung transplant
+- *Documents:* [ISHLT Consensus Statement on the Perioperative use of ECLS in Lung Transplantation: Part I:…](https://doi.org/10.1016/j.healun.2025.07.033) (2026)
+- <sub>`heart-163`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a narrowed airway join after lung transplant, or watch it?**
+
+- *When:* Monitor
+- *Options:* Repeat bronchoscopy and airway clearance / Balloon dilation / Temporary stent / Repeat surgery
+- *It depends on:* breathlessness and lung function fall, narrowing on bronchoscopy, dead tissue or gap in wall, fungal infection, weeks since surgery, response to past dilation
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: airway complications after lung transplant
+- <sub>`heart-164`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Infective endocarditis</b> (3)</summary>
+<summary><b>Infective endocarditis</b> (8)</summary>
 
-**🔺 Operate now or finish antibiotics first in left-sided endocarditis?**
+**🔺 Use CT or catheter angiography to check coronary arteries before surgery for aortic valve endocarditis?**
+
+- *When:* Choose tests
+- *Options:* CT coronary angiogram / Catheter angiogram avoiding the valve / Go to surgery without coronary imaging
+- *It depends on:* vegetation size and mobility on aortic valve, age and coronary risk, prior bypass grafts, kidney function, heart rate and rhythm, urgency of surgery
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
+- <sub>`heart-165`, reviewed by an AI specialist</sub>
+
+**🔺 Deal with a spleen abscess before, with or after valve surgery for endocarditis?**
 
 - *When:* Choose treatment
-- *Options:* Surgery within days / Finish antibiotics then reassess / Emergency surgery / Antibiotics alone
-- *It depends on:* heart failure, abscess or heart block, organism, vegetation size and mobility, embolic events, prosthetic valve
+- *Options:* Antibiotics and repeat CT / Drain through the skin first / Remove spleen first / Valve surgery first then treat the spleen
+- *It depends on:* abscess or simple infarct on CT, sepsis despite antibiotics, urgency of valve surgery, single or multiple abscesses, bleeding risk on bypass, fitness
 - *AI today:* Early research
-- *Guidance to check:* AATS: surgery for endocarditis; ACC/AHA: valvular heart disease
-- <sub>`heart-035`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AATS: surgery for endocarditis
+- <sub>`heart-166`, reviewed by an AI specialist</sub>
 
 **🔺 Delay valve surgery after an endocarditis stroke?**
 
@@ -437,7 +1426,38 @@
 - *It depends on:* infarct size, bleeding on brain imaging, coma, heart failure severity, aneurysm in brain, recurrent emboli
 - *AI today:* Early research
 - *Guidance to check:* AATS: surgery for endocarditis; AHA: infective endocarditis
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
 - <sub>`heart-036`, reviewed by an AI specialist</sub>
+
+**🔺 Offer another valve operation when infection returns after a person injects drugs again?**
+
+- *When:* Choose treatment
+- *Options:* Repeat operation plus addiction care / Antibiotics plus addiction care / Suction removal if right-sided / Palliative care
+- *It depends on:* heart failure or abscess, addiction treatment offered and accepted, time since last operation, surgical risk, housing and support, patient's own goals
+- *AI today:* Human judgment
+- *Guidance to check:* AHA: endocarditis in people who inject drugs; AATS: surgery for endocarditis
+- *Documents:* [Management of Infective Endocarditis in People Who Inject Drugs: A Scientific Statement From…](https://doi.org/10.1161/cir.0000000000001090) (2022)
+- <sub>`heart-167`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for an infected replacement valve when heart failure and abscess are absent?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with repeat echo within days / Early repeat valve surgery / Heart CT or PET then decide / Lifelong suppressive antibiotics
+- *It depends on:* organism such as staphylococcus, months since valve surgery, leak around valve or loosening, emboli, positive cultures after days of treatment, repeat surgery risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA: infective endocarditis
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`heart-168`, reviewed by an AI specialist</sub>
+
+**🔺 Operate now or finish antibiotics first in left-sided endocarditis?**
+
+- *When:* Choose treatment
+- *Options:* Emergency surgery today / Surgery within days / Finish antibiotics with planned reassessment / Antibiotics and palliative care when surgery is not wanted or possible
+- *It depends on:* heart failure, abscess or heart block, organism, vegetation size and mobility, embolic events, prosthetic valve
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA: infective endocarditis
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`heart-035`, reviewed by an AI specialist</sub>
 
 **🔺 Which procedure for tricuspid endocarditis in a person who injects drugs?**
 
@@ -445,37 +1465,171 @@
 - *Options:* Antibiotics plus addiction care / Suction removal of vegetation / Valve repair / Valve replacement
 - *It depends on:* vegetation size, septic lung emboli, valve leak, right heart failure, addiction treatment engagement, prior valve surgery
 - *AI today:* Early research
-- *Guidance to check:* AATS: endocarditis in people who inject drugs; AHA: endocarditis in people who inject drugs
+- *Guidance to check:* AATS: surgery for endocarditis; AHA: endocarditis in people who inject drugs
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026); [Management of Infective Endocarditis in People Who Inject Drugs: A Scientific Statement From…](https://doi.org/10.1161/cir.0000000000001090) (2022)
 - <sub>`heart-037`, reviewed by an AI specialist</sub>
+
+**🔺 Which reconstruction when endocarditis has formed an abscess in the aortic root?**
+
+- *When:* Choose treatment
+- *Options:* Patch the abscess and replace the valve / Prosthetic root replacement / Donor human root / Transfer to an experienced center
+- *It depends on:* abscess size and tissue lost, natural or prosthetic valve, heart block, organism, age, donor valve available
+- *AI today:* Early research
+- *Guidance to check:* AATS: surgery for endocarditis; ACC/AHA: valvular heart disease
+- <sub>`heart-169`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Leg artery disease</b> (2)</summary>
+<summary><b>Leg artery disease</b> (9)</summary>
+
+**🔺 Amputate below or above the knee when the leg cannot be saved?**
+
+- *When:* Choose treatment
+- *Options:* Below the knee / Through the knee / Above the knee / Emergency open amputation then a second stage
+- *It depends on:* skin and muscle health at the calf, blood flow at the knee, fixed knee bend, chance of walking again, sepsis, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
+- <sub>`heart-170`, reviewed by an AI specialist</sub>
 
 **🔺 Bypass first or balloon first for a limb-threatening foot wound?**
 
 - *When:* Choose treatment
-- *Options:* Vein bypass / Balloon or stent / Hybrid procedure / Primary amputation
+- *Options:* Vein bypass / Balloon, stent or hybrid procedure / Wound care without revascularization / Primary amputation
 - *It depends on:* usable vein, wound and infection grade, artery pattern, surgical risk, life expectancy, kidney failure
 - *AI today:* Validated tools
 - *Guidance to check:* SVS: chronic limb-threatening ischemia; ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019)
 - <sub>`heart-038`, reviewed by an AI specialist</sub>
 
-**🟡 Offer a procedure for leg pain on walking, or continue exercise and drug therapy?**
+**🔺 Offer a procedure for leg pain on walking, or continue exercise and drug therapy?**
 
 - *When:* Choose treatment
 - *Options:* Supervised exercise and drugs / Balloon or stent / Bypass surgery
 - *It depends on:* walking distance, job and lifestyle limits, response to supervised exercise, artery segment involved, smoking, diabetes
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: peripheral artery disease; SVS: claudication
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Society for Vascular Surgery Clinical Practice Guideline on the management of intermittent…](https://doi.org/10.1016/j.jvs.2025.04.041) (2025)
 - *Also faced in:* [Cardiology](cardiology.md)
-- <sub>`heart-062`, draft</sub>
+- <sub>`heart-062`, reviewed by an AI specialist</sub>
+
+**🔺 Offer vein arterialization, wound care or amputation when no leg artery can be reopened?**
+
+- *When:* Choose treatment
+- *Options:* Vein arterialization / Wound care with pneumatic compression / Major amputation / Pain control and palliative care
+- *It depends on:* open vein for turning into an artery, tissue loss and infection, pain, kidney failure, walking ability, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease; FDA: LimFlow system label
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
+- <sub>`heart-171`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen arteries, amputate or give comfort care for foot gangrene in a bedbound or dialysis patient?**
+
+- *When:* Choose treatment
+- *Options:* Reopen the arteries / Primary amputation / Wound and pain care without a procedure
+- *It depends on:* mobility before illness, life expectancy, wound extent and infection, pain, artery pattern, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ACC/AHA: peripheral artery disease; SVS: chronic limb-threatening ischemia
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019)
+- <sub>`heart-172`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a popliteal aneurysm that causes no symptoms, and by which route?**
+
+- *When:* Choose treatment
+- *Options:* Ultrasound follow-up / Vein bypass / Stent graft
+- *It depends on:* diameter, clot in the sac, open calf arteries, usable vein, knee bending job, fitness and life expectancy
+- *AI today:* Early research
+- *Guidance to check:* SVS: popliteal artery aneurysm
+- *Documents:* [The Society for Vascular Surgery clinical practice guidelines on popliteal artery aneurysms](https://doi.org/10.1016/j.jvs.2021.04.040) (2022)
+- <sub>`heart-173`, reviewed by an AI specialist</sub>
+
+**🔺 Which catheter treatment for blocked arteries below the knee in a threatened limb?**
+
+- *When:* Choose treatment
+- *Options:* Plain balloon / Drug-eluting dissolving scaffold / Drug-eluting stent / Vein bypass instead
+- *It depends on:* narrowing length and calcium, vessel size, wound severity, earlier failed balloon, usable vein, kidney failure
+- *AI today:* Early research
+- *Guidance to check:* SVS: chronic limb-threatening ischemia; FDA: Esprit BTK scaffold label
+- *Documents:* [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019)
+- <sub>`heart-174`, reviewed by an AI specialist</sub>
+
+**🔺 Which graft for a leg bypass when the main leg vein is unusable?**
+
+- *When:* Choose treatment
+- *Options:* Arm or spliced vein / Synthetic graft / Cadaver vein graft / Balloon or stent instead
+- *It depends on:* other leg and arm veins on mapping, target artery below the knee, foot infection, earlier failed graft, life expectancy, tolerance of blood thinners
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
+- <sub>`heart-175`, reviewed by an AI specialist</sub>
+
+**🔺 Fix a silent narrowing found in a leg bypass vein, or repeat the ultrasound?**
+
+- *When:* Monitor
+- *Options:* Repeat ultrasound soon / Balloon the narrowing / Open patch or new segment
+- *It depends on:* flow speed at the narrowing, flow through the graft, ankle pressure drop, months since surgery, wound healing, narrowing length
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease; SVS: chronic limb-threatening ischemia
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019)
+- <sub>`heart-176`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Leg vein disease</b> (3)</summary>
+<summary><b>Leg vein disease</b> (7)</summary>
+
+**🟡 Ablate symptomatic varicose veins now, or try compression stockings first?**
+
+- *When:* Choose treatment
+- *Options:* Vein ablation / Compression stockings / Ablation plus removal of branch veins / Foam injection
+- *It depends on:* symptoms, reflux on ultrasound, vein diameter, skin changes, deep vein blockage, patient preference
+- *AI today:* Early research
+- *Guidance to check:* SVS: varicose veins
+- *Documents:* [The 2023 Society for Vascular Surgery, American Venous Forum, and American Vein and Lymphatic…](https://doi.org/10.1016/j.jvsv.2023.08.011) (2024)
+- <sub>`heart-063`, reviewed by an AI specialist</sub>
+
+**🔺 Clear the clot now for a tense, blue, painful leg from a massive vein clot?**
+
+- *When:* Choose treatment
+- *Options:* Catheter clot removal plus heparin / Open clot removal, with muscle release if tight / Heparin and leg elevation with hourly checks
+- *It depends on:* foot pulses, feeling and movement, skin blistering or gangrene, hours since onset, bleeding risk, cancer or platelet fall on heparin
+- *AI today:* Early research
+- *Guidance to check:* ASH: venous thromboembolism treatment; SVS: early clot removal for deep vein thrombosis
+- *Documents:* [Society of Interventional Radiology Position Statement on the Endovascular Management of Acute…](https://doi.org/10.1016/j.jvir.2022.10.038) (2023)
+- *Also faced in:* [Radiology](radiology.md)
+- <sub>`heart-177`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a new pelvic and thigh vein clot by catheter when the leg is not threatened?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulant alone / Catheter clot removal plus anticoagulant / Open surgical clot removal
+- *It depends on:* clot extent, days of symptoms, swelling and pain severity, bleeding risk, age and life expectancy, mobility before the clot
+- *AI today:* Early research
+- *Guidance to check:* ASH: venous thromboembolism treatment; SVS: early clot removal for deep vein thrombosis
+- *Documents:* [American Society of Hematology 2020 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2020001830) (2020); [Society of Interventional Radiology Position Statement on the Endovascular Management of Acute…](https://doi.org/10.1016/j.jvir.2022.10.038) (2023)
+- <sub>`heart-064`, reviewed by an AI specialist</sub>
+
+**🔺 Stent a blocked iliac vein for a swollen or ulcerated leg years after a clot?**
+
+- *When:* Choose treatment
+- *Options:* Compression and exercise / Iliac vein stent / Treat leaking surface veins first / Open vein bypass
+- *It depends on:* ulcer or walking pain, vein narrowing on ultrasound inside the vein, inflow from the thigh, compression already tried, ability to take blood thinners, age
+- *AI today:* Early research
+- *Guidance to check:* American Venous Forum: venous leg ulcers
+- *Documents:* [Society of Interventional Radiology Position Statement on the Management of Chronic…](https://doi.org/10.1016/j.jvir.2023.06.013) (2023)
+- *Also faced in:* [Radiology](radiology.md)
+- <sub>`heart-178`, reviewed by an AI specialist</sub>
+
+**🔺 Stitch, inject or just compress a bleeding varicose vein?**
+
+- *When:* Choose treatment
+- *Options:* Leg elevation and direct pressure / Injection treatment of the vein / Stitch the vein
+- *It depends on:* blood loss and blood pressure, bleeding despite pressure, thin skin or ulcer, blood thinner use, living alone, access to a vein clinic
+- *AI today:* Early research
+- *Guidance to check:* SVS/AVF/AVLS: varicose veins
+- *Documents:* [The 2023 Society for Vascular Surgery, American Venous Forum, and American Vein and Lymphatic…](https://doi.org/10.1016/j.jvsv.2023.08.011) (2024)
+- <sub>`heart-179`, reviewed by an AI specialist</sub>
 
 **🟡 Treat a leaking surface vein early in someone with an open leg ulcer?**
 
@@ -486,28 +1640,20 @@
 - *Guidance to check:* SVS: varicose veins; American Venous Forum: venous leg ulcers
 - <sub>`heart-039`, reviewed by an AI specialist</sub>
 
-**🟡 Ablate symptomatic varicose veins now, or try compression stockings first?**
+**🟡 Give an anticoagulant for clot reaching a deep vein after varicose vein ablation?**
 
-- *When:* Choose treatment
-- *Options:* Vein ablation / Compression stockings / Ablation plus removal of branch veins / Foam injection
-- *It depends on:* symptoms, reflux on ultrasound, vein diameter, skin changes, deep vein blockage, patient preference
+- *When:* Monitor
+- *Options:* Repeat ultrasound without drugs / Oral anticoagulant until clot retracts / Full course as for a deep vein clot
+- *It depends on:* how far clot extends into the deep vein, symptoms, past clot or cancer, bleeding risk, heat or glue method, days since the procedure
 - *AI today:* Early research
-- *Guidance to check:* SVS: varicose veins
-- <sub>`heart-063`, draft</sub>
-
-**🟡 Remove a new pelvic and thigh vein clot by catheter, or give an anticoagulant alone?**
-
-- *When:* Choose treatment
-- *Options:* Anticoagulant alone / Catheter clot removal plus anticoagulant / Open surgical clot removal
-- *It depends on:* clot extent, days of symptoms, threat to the limb, bleeding risk, life expectancy, mobility before the clot
-- *AI today:* Early research
-- *Guidance to check:* ASH: venous thromboembolism treatment; SVS: early clot removal for deep vein thrombosis
-- <sub>`heart-064`, draft</sub>
+- *Guidance to check:* SVS/AVF/AVLS: varicose veins
+- *Documents:* [The 2023 Society for Vascular Surgery, American Venous Forum, and American Vein and Lymphatic…](https://doi.org/10.1016/j.jvsv.2023.08.011) (2024)
+- <sub>`heart-180`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Limb artery injury</b> (1)</summary>
+<summary><b>Limb artery injury</b> (3)</summary>
 
 **🔺 Repair with vein, a synthetic or engineered graft, or a temporary shunt after limb trauma?**
 
@@ -516,13 +1662,34 @@
 - *It depends on:* ischemia time, wound contamination, usable vein, other life threats, nerve and bone damage, artery size
 - *AI today:* Early research
 - *Guidance to check:* EAST: extremity vascular trauma; FDA: Symvess label
+- *Documents:* [Extremity vascular injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004186) (2024)
 - *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
 - <sub>`heart-040`, reviewed by an AI specialist</sub>
+
+**🔺 Tie off or repair an injured limb artery in a patient in shock?**
+
+- *When:* Choose treatment
+- *Options:* Tie off / Temporary shunt then repair / Repair now / Primary amputation
+- *It depends on:* which artery, other life-threatening bleeding, foot or hand blood supply, temperature and acidosis, nerve and muscle damage, hours without flow
+- *AI today:* Early research
+- *Guidance to check:* WTA: extremity vascular injury; EAST: extremity vascular trauma
+- *Documents:* [Extremity vascular injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004186) (2024)
+- <sub>`heart-181`, reviewed by an AI specialist</sub>
+
+**🔺 Treat or watch a small inner tear in a limb artery when pulses are normal?**
+
+- *When:* Choose treatment
+- *Options:* Pulse checks and repeat imaging, with aspirin if safe / Stent / Open repair
+- *It depends on:* tear size and flow on CT, ankle pressure ratio, which artery, bleeding risk of aspirin, ability to recheck, joint surgery planned
+- *AI today:* Early research
+- *Guidance to check:* WTA: extremity vascular injury
+- *Documents:* [Extremity vascular injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004186) (2024)
+- <sub>`heart-182`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Lung cancer surgery</b> (2)</summary>
+<summary><b>Lung cancer surgery</b> (13)</summary>
 
 **🔺 Can this patient with poor lung function survive removal of a lobe?**
 
@@ -531,8 +1698,29 @@
 - *It depends on:* predicted remaining lung function, exercise oxygen uptake, stair climb, heart disease, frailty, tumor site
 - *AI today:* Validated tools
 - *Guidance to check:* ACCP: evaluation before lung resection
+- *Documents:* [European Respiratory Society and European Society of Thoracic Surgeons clinical practice…](https://doi.org/10.1183/13993003.00156-2025) (2025)
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
 - <sub>`heart-041`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead with surgery when central chest nodes still hold cancer after chemoimmunotherapy?**
+
+- *When:* Choose treatment
+- *Options:* Surgery as planned / Chemoradiation instead / Repeat node sampling then decide / Change drug treatment
+- *It depends on:* number and place of positive nodes, shrinkage on scan, lobe or whole lung needed, fitness, gene changes, team agreement
+- *AI today:* Early research
+- *Guidance to check:* AATS: node-positive lung cancer; STS: locally advanced lung cancer
+- *Documents:* [The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and…](https://profiles.wustl.edu/en/publications/the-2026-american-association-for-thoracic-surgery-expert-consens/) (2026); [The Society of Thoracic Surgeons Expert Consensus on the Multidisciplinary Management and…](https://doi.org/10.1016/j.athoracsur.2024.09.041) (2025)
+- <sub>`heart-183`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on the largest of several ground-glass lung nodules, or keep scanning them all?**
+
+- *When:* Choose treatment
+- *Options:* Scan all on a schedule / Remove the dominant nodule and watch the rest / Remove several in one lung / Focused radiation
+- *It depends on:* size of solid part, growth, location and lobes involved, prior lung cancer, lung reserve, age and other illness
+- *AI today:* Early research
+- *Guidance to check:* AATS: subsolid lung nodules
+- *Documents:* [The 2023 American Association for Thoracic Surgery (AATS) Expert Consensus Document:…](https://doi.org/10.1016/j.jtcvs.2024.02.026) (2024)
+- <sub>`heart-184`, reviewed by an AI specialist</sub>
 
 **🔺 Remove a segment or the whole lobe for a small peripheral lung cancer?**
 
@@ -541,21 +1729,183 @@
 - *It depends on:* tumor size, solid part, margin achievable, node status, lung reserve, second cancers
 - *AI today:* Early research
 - *Guidance to check:* NCCN: non-small cell lung cancer; AATS: early-stage lung cancer
+- *Documents:* [Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of…](https://doi.org/10.1016/j.chest.2025.06.023) (2025); [The American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging…](https://doi.org/10.1016/j.jtcvs.2023.04.039) (2023)
 - <sub>`heart-042`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the lung tumor too when its only spread is one brain or adrenal metastasis?**
+
+- *When:* Choose treatment
+- *Options:* Surgery at both sites with drug treatment / Focused radiation at one or both sites with drugs / Drug treatment alone
+- *It depends on:* central node status, metastasis fully treatable, time between the two, response to drugs, gene changes, fitness
+- *AI today:* Early research
+- *Guidance to check:* ASTRO: oligometastatic lung cancer; NCCN: non-small cell lung cancer
+- *Documents:* [Treatment of Oligometastatic Non-Small Cell Lung Cancer: An ASTRO/ESTRO Clinical Practice…](https://doi.org/10.1016/j.prro.2023.04.004) (2023)
+- <sub>`heart-185`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the whole lung, or rebuild the airway to save part of it, for a central tumor?**
+
+- *When:* Choose treatment
+- *Options:* Sleeve resection / Whole lung removal / Chemoradiation without surgery
+- *It depends on:* clear margin possible, artery involvement, predicted lung function, right or left side, prior chemoradiation, heart function
+- *AI today:* Early research
+- *Guidance to check:* NCCN: non-small cell lung cancer; ACCP: evaluation before lung resection
+- <sub>`heart-186`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation for a lung carcinoid tumor?**
+
+- *When:* Choose treatment
+- *Options:* Lobe removal with nodes / Airway-sparing sleeve resection / Segment removal with nodes / Removal through a bronchoscope
+- *It depends on:* central or peripheral site, typical or atypical type, node status, blocked lung behind it, lung reserve, spread elsewhere
+- *AI today:* Early research
+- *Guidance to check:* NANETS: lung neuroendocrine tumors; NCCN: neuroendocrine tumors
+- <sub>`heart-187`, reviewed by an AI specialist</sub>
+
+**🔺 Which plan for a lung cancer growing into the top ribs and arm nerves?**
+
+- *When:* Choose treatment
+- *Options:* Chemoradiation then surgery / Chemoimmunotherapy then surgery / Chemoradiation without surgery / Pain-relieving radiation
+- *It depends on:* central node status, nerve roots involved, spine or artery invasion, arm weakness, fitness, distant spread
+- *AI today:* Early research
+- *Guidance to check:* NCCN: non-small cell lung cancer; ACCP: lung cancer
+- *Documents:* [Management of Stage III Non-Small-Cell Lung Cancer: ASCO Guideline](https://doi.org/10.1200/jco.21.02528) (2022)
+- <sub>`heart-188`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a new cancer in the lung after an earlier lung resection?**
+
+- *When:* Choose treatment
+- *Options:* Small repeat resection / Focused radiation / Heat or freezing ablation / Drug treatment
+- *It depends on:* new primary or return of the first, lung function left, tumor size and site, node status, time since surgery, scarring
+- *AI today:* Early research
+- *Guidance to check:* NCCN: non-small cell lung cancer; ACCP: early-stage lung cancer
+- <sub>`heart-189`, reviewed by an AI specialist</sub>
+
+**🔺 Delay lung cancer surgery for exercise training or stopping smoking in a frail patient?**
+
+- *When:* Dose and deliver
+- *Options:* Operate now and quit smoking today / Short training program then surgery / Focused radiation instead
+- *It depends on:* tumor stage and growth, weeks since last scan, walking and strength tests, current smoking, lung function, access to a program
+- *AI today:* Early research
+- *Guidance to check:* STS: screen-detected lung nodules; ERAS: lung surgery
+- *Documents:* [European Respiratory Society and European Society of Thoracic Surgeons clinical practice…](https://doi.org/10.1183/13993003.00156-2025) (2025); [The Society of Thoracic Surgeons (2025) Expert Consensus Document on Interventions for…](https://research.bidmc.org/oscar/publications/society-thoracic-surgeons-2025-expert-consensus-document-interventions-screen-detected) (2026)
+- <sub>`heart-190`, reviewed by an AI specialist</sub>
+
+**🔺 Finish the resection when frozen section finds unexpected cancer in a central chest node?**
+
+- *When:* Dose and deliver
+- *Options:* Complete lung and node removal / Close and give drug or radiation treatment first
+- *It depends on:* one or several node stations, bulky or tiny deposit, complete removal possible, lobe or whole lung needed, lung reserve
+- *AI today:* Early research
+- *Guidance to check:* AATS: node-positive lung cancer; NCCN: non-small cell lung cancer
+- *Documents:* [The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and…](https://profiles.wustl.edu/en/publications/the-2026-american-association-for-thoracic-surgery-expert-consens/) (2026)
+- <sub>`heart-191`, reviewed by an AI specialist</sub>
+
+**🟡 Which scan schedule after lung cancer removal, and when to stop?**
+
+- *When:* Monitor
+- *Options:* CT every six months then yearly / Yearly low-dose CT / Stop routine scans
+- *It depends on:* stage, years since surgery, extent of resection, smoking, fitness for more treatment, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* ASCO: lung cancer surveillance; NCCN: non-small cell lung cancer
+- <sub>`heart-192`, reviewed by an AI specialist</sub>
+
+**🟡 Continue clot prevention injections at home after lung or esophagus cancer surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop at discharge / Continue for about a month / Continue only if clot risk is high
+- *It depends on:* clot risk score, extent of surgery, prior clot, drain output or bleeding, kidney function, mobility
+- *AI today:* Validated tools
+- *Guidance to check:* AATS: venous thromboembolism prevention in thoracic cancer surgery
+- <sub>`heart-193`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Mechanical heart support</b> (4)</summary>
+<summary><b>Lung metastases</b> (3)</summary>
+
+**🔺 Operate again when new lung metastases appear after an earlier removal?**
+
+- *When:* Choose treatment
+- *Options:* Repeat removal / Ablation or focused radiation / Drug treatment / Watch growth first
+- *It depends on:* months since last operation, number and site, lung function left, tumor type, working drug options, patient goals
+- *AI today:* Early research
+- *Guidance to check:* STS: pulmonary metastases
+- *Documents:* [The Society of Thoracic Surgeons Consensus Statements for the Surgical Treatment of Pulmonary…](https://doi.org/10.1053/j.jvca.2019.02.035) (2019)
+- <sub>`heart-194`, reviewed by an AI specialist</sub>
+
+**🔺 Remove lung metastases from colorectal cancer, or watch or treat them another way?**
+
+- *When:* Choose treatment
+- *Options:* Keyhole removal / Focused radiation / Drug treatment first / Watch with repeat CT
+- *It depends on:* number and both sides, time since first cancer, liver spread, tumor marker level, lung reserve, primary site controlled
+- *AI today:* Early research
+- *Guidance to check:* STS: pulmonary metastases; NCCN: colon cancer
+- *Documents:* [The Society of Thoracic Surgeons Consensus Statements for the Surgical Treatment of Pulmonary…](https://doi.org/10.1053/j.jvca.2019.02.035) (2019)
+- <sub>`heart-195`, reviewed by an AI specialist</sub>
+
+**🔺 Feel both lungs through open surgery, or use keyhole, for a child's bone cancer metastases?**
+
+- *When:* Dose and deliver
+- *Options:* Open surgery with hand search / Keyhole removal of seen nodules / Focused radiation or ablation instead
+- *It depends on:* number of nodules on CT, one or both sides, nodule depth, age and size, response to chemotherapy, lung function
+- *AI today:* Early research
+- *Guidance to check:* COG: osteosarcoma
+- *Documents:* [Osteosarcoma and Undifferentiated Pleomorphic Sarcoma of Bone Treatment (PDQ)-Health…](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq?cid=eb_govdel); [The Society of Thoracic Surgeons Consensus Statements for the Surgical Treatment of Pulmonary…](https://doi.org/10.1053/j.jvca.2019.02.035) (2019)
+- <sub>`heart-196`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Mechanical heart support</b> (8)</summary>
+
+**🔺 Exchange the pump or treat with drugs when clot blocks a long-term heart pump?**
+
+- *When:* Choose treatment
+- *Options:* Heparin or bivalirudin and watch / Clot-dissolving drug / Surgical pump exchange / Urgent transplant listing
+- *It depends on:* shock or stable, pump model, hemolysis markers and power readings, outflow kink on CT, stroke or bleeding risk, transplant eligibility
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
+- <sub>`heart-197`, reviewed by an AI specialist</sub>
+
+**🔺 Plan right heart support when implanting a long-term left heart pump?**
+
+- *When:* Choose treatment
+- *Options:* Left pump with drugs and nitric oxide / Left pump plus planned temporary right pump / Two-sided pump or total artificial heart / List for transplant instead
+- *It depends on:* right heart pressures and pumping on echo, liver and kidney function, tricuspid leak, inotrope need, lung vessel resistance, transplant eligibility
+- *AI today:* Validated tools
+- *Guidance to check:* ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
+- <sub>`heart-198`, reviewed by an AI specialist</sub>
 
 **🔺 Which temporary pump for shock after a heart attack or failure to leave bypass?**
 
 - *When:* Choose treatment
-- *Options:* Microaxial pump / Balloon pump / Veno-arterial life support / Drugs only
+- *Options:* Microaxial left pump, with a right pump if needed / Balloon pump / Heart-lung support (ECMO) / Drugs only
 - *It depends on:* shock stage, left or right failure, oxygen level, leg artery size, aortic regurgitation, brain status
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: acute coronary syndromes; STS: post-cardiotomy life support
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; EACTS/STS/AATS: temporary mechanical support
+- *Documents:* [Definitions of Cardiogenic Shock and Indications for Temporary Mechanical Circulatory Support:…](https://doi.org/10.1016/j.athoracsur.2025.01.040) (2025); [EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2025.09.005) (2026)
 - <sub>`heart-043`, reviewed by an AI specialist</sub>
+
+**🔺 Hold or start an anticoagulant on heart-lung support (ECMO) in the first day after heart surgery?**
+
+- *When:* Dose and deliver
+- *Options:* No anticoagulant until bleeding slows / Low-target heparin / Full heparin / Bivalirudin instead
+- *It depends on:* chest drain output, clot in circuit, aortic valve opening or heart clot, mechanical valve, pump flow, heparin antibodies
+- *AI today:* Early research
+- *Guidance to check:* ELSO: anticoagulation for adults and children
+- *Documents:* [EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2025.09.005) (2026)
+- <sub>`heart-199`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a long-term heart pump when the patient's own heart recovers?**
+
+- *When:* Monitor
+- *Options:* Keep pump and repeat turn-down tests / Surgical removal / Leave pump in place but switch it off with outflow closed
+- *It depends on:* ejection fraction with pump turned down, right heart catheter numbers at low speed, cause of heart failure, months of support, pump infection or clot, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
+- <sub>`heart-200`, reviewed by an AI specialist</sub>
 
 **🔺 Remove temporary heart support, keep going, or move to a long-term solution?**
 
@@ -564,6 +1914,7 @@
 - *It depends on:* pulse pressure, echo at low flow, inotrope dose, organ function, neurologic state, transplant eligibility
 - *AI today:* Early research
 - *Guidance to check:* ELSO: adult cardiac support; ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
 - <sub>`heart-044`, reviewed by an AI specialist</sub>
 
 **🔺 Restart or drop antithrombotic drugs after gut bleeding on a heart pump?**
@@ -573,6 +1924,7 @@
 - *It depends on:* pump model, bleeding source, INR at bleed, prior stroke or pump clot, repeat bleeds, other reason for aspirin
 - *AI today:* Early research
 - *Guidance to check:* ISHLT: mechanical circulatory support; FDA: HeartMate 3 labeling
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
 - <sub>`heart-045`, reviewed by an AI specialist</sub>
 
 **🔺 Turn off the heart pump at the patient's or family's request?**
@@ -582,26 +1934,161 @@
 - *It depends on:* decision capacity, advance directive, prognosis, reversible problems, family views, symptom plan
 - *AI today:* Human judgment
 - *Guidance to check:* ISHLT: mechanical circulatory support; AHA: palliative care in cardiovascular disease
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
 - <sub>`heart-046`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Mediastinal mass</b> (1)</summary>
+<summary><b>Mediastinal mass</b> (5)</summary>
 
-**🟡 Biopsy an anterior chest mass before removing it?**
+**🔺 Biopsy an anterior chest mass before removing it?**
 
 - *When:* Choose tests
 - *Options:* Remove without biopsy / Needle biopsy / Surgical biopsy / Tumor markers first
 - *It depends on:* age, tumor markers, CT invasion, myasthenia symptoms, lymph nodes elsewhere, airway compression lying flat
 - *AI today:* Early research
 - *Guidance to check:* NCCN: thymomas and thymic carcinomas; ACR: mediastinal mass imaging
+- *Documents:* [The Society of Thoracic Surgeons Expert Consensus Document on the Surgical Management of…](https://pure.psu.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
 - <sub>`heart-047`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or watch a small front chest mass found by chance on CT?**
+
+- *When:* Choose tests
+- *Options:* Chest MRI first / Repeat scan later / Remove now
+- *It depends on:* size and shape, fluid or solid on MRI, fat signal of normal thymus, age, myasthenia symptoms or antibodies, growth
+- *AI today:* Early research
+- *Guidance to check:* ACR: mediastinal mass imaging; STS: thymoma surgery
+- *Documents:* [The Society of Thoracic Surgeons Expert Consensus Document on the Surgical Management of…](https://pure.psu.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
+- <sub>`heart-201`, reviewed by an AI specialist</sub>
+
+**🔺 Drain by the neck alone or open the chest when a throat or dental infection spreads down?**
+
+- *When:* Choose treatment
+- *Options:* Neck drainage / Neck plus keyhole chest drainage / Neck plus open chest surgery
+- *It depends on:* lowest level of gas or fluid on CT, sepsis, pleural or heart sac fluid, airway swelling, response to first drainage, frailty
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-202`, reviewed by an AI specialist</sub>
+
+**🔺 Operate first or shrink first when a thymoma appears to invade nearby vessels or lung?**
+
+- *When:* Choose treatment
+- *Options:* Surgery first / Chemotherapy then surgery / Chemoradiation then surgery / No surgery, chemoradiation
+- *It depends on:* vessels involved, chance of complete removal, biopsy type, pleural spread, myasthenia, fitness
+- *AI today:* Early research
+- *Guidance to check:* STS: thymoma surgery; NCCN: thymomas and thymic carcinomas
+- *Documents:* [The Society of Thoracic Surgeons Expert Consensus Document on the Surgical Management of…](https://pure.psu.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
+- <sub>`heart-203`, reviewed by an AI specialist</sub>
+
+**🔺 Remove what is left of a chest germ cell tumor after chemotherapy?**
+
+- *When:* Choose treatment
+- *Options:* Remove the remnant / Watch with scans / More chemotherapy first
+- *It depends on:* nonseminoma or seminoma, marker trend, size and PET result, growth during treatment, lung harm from bleomycin, vessels involved
+- *AI today:* Early research
+- *Guidance to check:* NCCN: testicular cancer
+- <sub>`heart-204`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Mitral valve disease</b> (1)</summary>
+<summary><b>Mesothelioma and pleural tumors</b> (3)</summary>
+
+**🟡 Which biopsy route when mesothelioma is suspected?**
+
+- *When:* Choose tests
+- *Options:* Keyhole surgical biopsy / Medical thoracoscopy / Image-guided needle biopsy / Small open biopsy
+- *It depends on:* fluid or free space around the lung, thick pleura to target, fitness for anesthesia, earlier test results, asbestos exposure, need for pleurodesis
+- *AI today:* Early research
+- *Guidance to check:* ASCO: pleural mesothelioma; NCCN: pleural mesothelioma
+- *Documents:* [Treatment of Pleural Mesothelioma: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02425) (2025)
+- <sub>`heart-205`, reviewed by an AI specialist</sub>
+
+**🔺 Offer surgery to strip the tumor from the lung lining in pleural mesothelioma?**
+
+- *When:* Choose treatment
+- *Options:* Drug treatment without surgery / Lung-sparing stripping within multimodal care / Fluid control and symptom care
+- *It depends on:* cell type, stage and node status, one-sided disease, fitness and lung function, response to drugs, patient priorities
+- *AI today:* Early research
+- *Guidance to check:* ASCO: pleural mesothelioma; NCCN: pleural mesothelioma
+- *Documents:* [Treatment of Pleural Mesothelioma: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02425) (2025)
+- *Also faced in:* [Oncology](oncology.md)
+- <sub>`heart-206`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or watch a solitary fibrous tumor of the pleura?**
+
+- *When:* Choose treatment
+- *Options:* Complete removal / Scan and watch / Shrink its blood supply first then remove
+- *It depends on:* size and growth, symptoms or low sugar, attached to lung or chest wall, biopsy features, age and fitness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: soft tissue sarcoma
+- <sub>`heart-207`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Mitral valve disease</b> (8)</summary>
+
+**🔺 Add ablation and closure of the left atrial appendage during heart surgery?**
+
+- *When:* Choose treatment
+- *Options:* Ablation plus appendage closure / Appendage closure alone / Neither, continue anticoagulant
+- *It depends on:* persistent or occasional atrial fibrillation, left atrial size, main operation and whether the atrium is opened, stroke risk score, added bypass time, emergency or planned
+- *AI today:* Early research
+- *Guidance to check:* STS: surgical treatment of atrial fibrillation
+- *Documents:* [The Society of Thoracic Surgeons 2023 Clinical Practice Guidelines for the Surgical Treatment…](https://doi.org/10.1016/j.athoracsur.2024.01.007) (2024)
+- <sub>`heart-208`, reviewed by an AI specialist</sub>
+
+**🔺 Operate early on a severe primary mitral valve leak with no symptoms, or watch?**
+
+- *When:* Choose treatment
+- *Options:* Early repair at a high-volume center / Echo every six months / Exercise test then decide
+- *It depends on:* ejection fraction, ventricle size at end of contraction, new atrial fibrillation, lung artery pressure, likelihood of durable repair, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
+- <sub>`heart-209`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the calcium or work around it when replacing a heavily calcified mitral valve?**
+
+- *When:* Choose treatment
+- *Options:* Remove calcium and rebuild the annulus / Leave calcium and seat the valve on it / Open placement of a catheter valve / Stop and refer for a catheter procedure
+- *It depends on:* calcium depth and extent on CT, narrowing or leak, age and frailty, outflow blockage risk, circumflex artery closeness, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* AATS: mitral annular calcification; FDA: SAPIEN M3 labeling
+- *Documents:* [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Surgical…](https://doi.org/10.1016/j.jtcvs.2025.04.003) (2025); [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025)
+- <sub>`heart-210`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a leaking tricuspid valve while operating on the left-sided heart valves?**
+
+- *When:* Choose treatment
+- *Options:* Ring repair at the same operation / Leave it and repeat echo / Replace the valve
+- *It depends on:* leak severity, annulus diameter, right ventricle function, lung artery pressure, pacemaker lead across the valve, atrial fibrillation
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC…](https://doi.org/10.1016/j.jacc.2025.07.002) (2026)
+- *Also faced in:* [Cardiology](cardiology.md)
+- <sub>`heart-211`, reviewed by an AI specialist</sub>
+
+**🔺 Repair or replace a badly leaking mitral valve at open surgery?**
+
+- *When:* Choose treatment
+- *Options:* Repair here / Refer to a high-volume repair center / Replacement keeping the chords / Catheter treatment instead
+- *It depends on:* degenerative, ischemic or rheumatic cause, leaflet and chord damage, annulus calcium, ventricle size, surgeon's repair rate, pregnancy or anticoagulant concerns
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
+- <sub>`heart-212`, reviewed by an AI specialist</sub>
+
+**🔺 Use a small side incision or open the breastbone for mitral valve surgery?**
+
+- *When:* Choose treatment
+- *Options:* Small right chest incision or robot / Full breastbone incision / Partial breastbone incision
+- *It depends on:* leaflet complexity, leg artery and aortic disease on CT, annulus calcium, prior chest surgery or radiation, other heart surgery needed, team experience
+- *AI today:* Early research
+- *Guidance to check:* ISMICS: minimally invasive mitral valve surgery
+- <sub>`heart-213`, reviewed by an AI specialist</sub>
 
 **🔺 Which mitral procedure fits severe leakage in a patient too frail for surgery?**
 
@@ -610,12 +2097,43 @@
 - *It depends on:* primary or secondary cause, leaflet anatomy, symptoms on best drugs, ventricle size, valve area, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; FDA: SAPIEN M3 labeling
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025)
 - <sub>`heart-048`, reviewed by an AI specialist</sub>
+
+**🔺 Go back on bypass when a repaired mitral valve blocks blood leaving the heart?**
+
+- *When:* Monitor
+- *Options:* Stop inotropes, give fluid and slow the rate / Go back and revise the repair / Go back and replace the valve
+- *It depends on:* gradient and leak on echo, heart rate and filling, inotrope in use, septum thickness, leaflet height, response to first steps
+- *AI today:* Early research
+- *Guidance to check:* ASE: transesophageal echo in surgical decisions
+- *Documents:* [Guidelines for the Use of Transesophageal Echocardiography to Assist with Surgical…](https://doi.org/10.1016/j.echo.2020.03.002) (2020)
+- <sub>`heart-214`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Myasthenia gravis</b> (2)</summary>
+<summary><b>Myasthenia gravis</b> (6)</summary>
+
+**🔺 Remove the thymus by scope or robot, or through the breastbone?**
+
+- *When:* Choose treatment
+- *Options:* Scope or robot route / Breastbone split / Neck route
+- *It depends on:* thymoma present and size, invasion on CT, breathing strength, earlier chest surgery, surgeon experience, scar preference
+- *AI today:* Early research
+- *Guidance to check:* MGFA: myasthenia gravis management; STS: thymoma surgery
+- *Documents:* [International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update](https://doi.org/10.1212/wnl.0000000000011124) (2021); [The Society of Thoracic Surgeons Expert Consensus Document on the Surgical Management of…](https://pure.psu.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
+- <sub>`heart-215`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the thymus early in a child with generalized myasthenia, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Wait on drug treatment / Thymectomy now / Recheck antibodies then decide
+- *It depends on:* age and puberty, antibody type, chance of natural remission, steroid needs and growth, swallowing or breathing weakness, family view
+- *AI today:* Early research
+- *Guidance to check:* MGFA: myasthenia gravis management
+- *Documents:* [International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update](https://doi.org/10.1212/wnl.0000000000011124) (2021)
+- <sub>`heart-216`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the thymus in myasthenia gravis when no thymoma is seen?**
 
@@ -623,8 +2141,9 @@
 - *Options:* Thymectomy plus drugs / Drugs alone / Reassess after a drug trial
 - *It depends on:* antibody type, age, generalized or eye-only weakness, years since onset, steroid dose, fitness for surgery
 - *AI today:* Early research
-- *Guidance to check:* AAN: thymectomy for myasthenia gravis; Myasthenia Gravis Foundation of America: myasthenia gravis management
-- <sub>`heart-065`, draft</sub>
+- *Guidance to check:* AAN: thymectomy for myasthenia gravis; MGFA: myasthenia gravis management
+- *Documents:* [International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update](https://doi.org/10.1212/wnl.0000000000011124) (2021)
+- <sub>`heart-065`, reviewed by an AI specialist</sub>
 
 **🔺 Go ahead with thymectomy now, or first treat swallowing or breathing weakness?**
 
@@ -632,13 +2151,31 @@
 - *Options:* Operate as planned / Immune globulin or plasma exchange first / Postpone until weakness is controlled
 - *It depends on:* swallowing and speech weakness, vital capacity, steroid dose, recent crisis, thymoma present, urgency of surgery
 - *AI today:* Early research
-- *Guidance to check:* Myasthenia Gravis Foundation of America: myasthenia gravis management
-- <sub>`heart-066`, draft</sub>
+- *Guidance to check:* MGFA: myasthenia gravis management
+- <sub>`heart-066`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the breathing tube in the operating room after thymectomy, or keep it in?**
+
+- *When:* Dose and deliver
+- *Options:* Remove at end of surgery / Keep ventilated and wean in ICU / Remove to mask pressure support
+- *It depends on:* vital capacity before surgery, swallowing weakness, recent crisis, muscle relaxant fully reversed, open or scope route, pain control
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-217`, reviewed by an AI specialist</sub>
+
+**🔺 Which step first when breathing weakens in the days after thymectomy?**
+
+- *When:* Monitor
+- *Options:* ICU transfer with immune globulin or plasma exchange / Intubate now / Look for lung or nerve cause first / Adjust pyridostigmine
+- *It depends on:* vital capacity trend, secretions, pneumonia or nerve injury, pyridostigmine dose and gut cramps, steroid changes, trigger drugs
+- *AI today:* Early research
+- *Guidance to check:* MGFA: myasthenia gravis management
+- <sub>`heart-218`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pediatric heart transplant</b> (2)</summary>
+<summary><b>Pediatric heart transplant</b> (5)</summary>
 
 **🔺 Implant a heart pump in a child failing drug infusions while waiting for a transplant?**
 
@@ -649,6 +2186,26 @@
 - *Guidance to check:* ISHLT: pediatric heart failure; FDA: Berlin Heart EXCOR labeling
 - <sub>`heart-049`, reviewed by an AI specialist</sub>
 
+**🔺 Keep, change or stop life support for a child who may never reach transplant?**
+
+- *When:* Choose treatment
+- *Options:* Continue with an agreed review date / Move to a longer-term pump / Stop support with comfort care / Ethics and palliative review first
+- *It depends on:* days of support, brain injury on imaging, other organ failure, still on the waiting list or not, change to longer-term pump possible, parents' and child's values
+- *AI today:* Human judgment
+- *Guidance to check:* AHA: palliative care in cardiovascular disease; ERAS Cardiac Society: ethics of ECMO
+- *Documents:* [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery…](https://doi.org/10.1097/mat.0000000000002707) (2026)
+- <sub>`heart-219`, reviewed by an AI specialist</sub>
+
+**🔺 List a child with a failing Fontan circulation, or treat a fixable cause first?**
+
+- *When:* Choose treatment
+- *Options:* Open narrowed pathway or fix valve / List for transplant / Heart pump as a bridge / List for heart and liver
+- *It depends on:* low pumping or good pumping with high pressure, protein-losing gut disease or casts, liver scarring, narrowed pathway on catheter study, antibody level, lung vessel resistance
+- *AI today:* Early research
+- *Guidance to check:* AHA: Fontan circulation; AHA: heart failure in children with congenital heart disease
+- *Documents:* [Evaluation and Management of Chronic Heart Failure in Children and Adolescents With Congenital…](https://doi.org/10.1161/cir.0000000000001245) (2024)
+- <sub>`heart-220`, reviewed by an AI specialist</sub>
+
 **🔺 List an infant for donor hearts of an incompatible blood group as well as compatible ones?**
 
 - *When:* Choose treatment
@@ -656,35 +2213,152 @@
 - *It depends on:* age, blood group antibody level, urgency status, expected wait, body size, mechanical support in place
 - *AI today:* Early research
 - *Guidance to check:* OPTN: pediatric heart allocation; ISHLT: pediatric heart transplantation
-- <sub>`heart-067`, draft</sub>
+- <sub>`heart-067`, reviewed by an AI specialist</sub>
+
+**🔺 Lower antibodies before listing a sensitized child, or list and accept only matched donors?**
+
+- *When:* Choose treatment
+- *Options:* List and avoid matching antigens / Lower antibodies first / Accept a mismatch with treatment at transplant
+- *It depends on:* antibody breadth and strength, past donor-tissue patches or transfusions, urgency and pump in place, expected wait, infection risk, repeat testing results
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: pediatric heart transplantation
+- <sub>`heart-221`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pleural infection</b> (1)</summary>
+<summary><b>Pleural infection</b> (5)</summary>
 
 **🔺 Operate on a loculated pleural infection or try a tube with clot-dissolving drugs?**
 
 - *When:* Choose treatment
 - *Options:* Tube plus enzyme therapy / Keyhole surgery / Open peel / Second tube
 - *It depends on:* days of illness, loculation, pleural thickening, sepsis, fitness for surgery, child or adult
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AATS: empyema
+- *Documents:* [The American Association for Thoracic Surgery consensus guidelines for the management of…](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017)
 - <sub>`heart-050`, reviewed by an AI specialist</sub>
+
+**🔺 Peel a chronically trapped lung after infection, or accept long-term drainage?**
+
+- *When:* Choose treatment
+- *Options:* Lung peel surgery / Long-term tube drainage / Open window / Watch if no infection or symptoms
+- *It depends on:* weeks since onset, lung healthy enough to expand, breathlessness, ongoing sepsis, fitness and frailty, nutrition
+- *AI today:* Early research
+- *Guidance to check:* AATS: empyema
+- *Documents:* [The American Association for Thoracic Surgery consensus guidelines for the management of…](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017)
+- <sub>`heart-222`, reviewed by an AI specialist</sub>
+
+**🔺 Which way to manage an infected empty space after lung removal?**
+
+- *When:* Choose treatment
+- *Options:* Open window with packing / Muscle or fat flap to fill the space / Clean and close with antibiotic fluid / Long-term drain
+- *It depends on:* airway leak open or closed, sepsis, nutrition, muscle available for a flap, fitness, cancer outlook
+- *AI today:* Early research
+- *Guidance to check:* AATS: empyema
+- *Documents:* [The American Association for Thoracic Surgery consensus guidelines for the management of…](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017)
+- <sub>`heart-223`, reviewed by an AI specialist</sub>
+
+**🟡 Stop antibiotics or go on after surgery has cleared an empyema?**
+
+- *When:* Dose and deliver
+- *Options:* Stop after a short set course / Continue several weeks / Continue until markers and scan settle
+- *It depends on:* lung expansion, fever and inflammation markers, organism and resistance, infected space left, airway leak, immune suppression
+- *AI today:* Early research
+- *Guidance to check:* AATS: empyema
+- *Documents:* [The American Association for Thoracic Surgery consensus guidelines for the management of…](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017)
+- <sub>`heart-224`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen the chest or drain first when the airway stump leaks after a lung is removed?**
+
+- *When:* Monitor
+- *Options:* Drain, position good side up and secure airway / Drain then early stump repair with tissue cover / Scope sealing of a small hole
+- *It depends on:* days since surgery, coughing up fluid, falling fluid level on X-ray, sepsis, hole size, ventilator need
+- *AI today:* Early research
+- *Guidance to check:* AATS: empyema
+- *Documents:* [The American Association for Thoracic Surgery consensus guidelines for the management of…](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017)
+- <sub>`heart-225`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pneumothorax and air leak</b> (2)</summary>
+<summary><b>Pneumothorax and air leak</b> (9)</summary>
 
 **🔺 Offer surgery after a first or second collapsed lung?**
 
 - *When:* Choose treatment
-- *Options:* Observe / Drain only / Keyhole surgery with pleurodesis
-- *It depends on:* episode number, underlying lung disease, air leak days, blebs on CT, side, job such as pilot or diver
+- *Options:* Observe or drain without surgery / Keyhole surgery with pleurodesis / Chemical pleurodesis through the drain if unfit
+- *It depends on:* episode number, wish to avoid another collapse, underlying lung disease, ongoing air leak, blebs on CT, job such as pilot or diver
 - *AI today:* Early research
 - *Guidance to check:* ACCP: spontaneous pneumothorax
+- *Documents:* [Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax](https://doi.org/10.1183/13993003.00797-2023) (2024)
 - <sub>`heart-051`, reviewed by an AI specialist</sub>
+
+**🔺 Seal the pleura after a collapsed lung in cystic fibrosis?**
+
+- *When:* Choose treatment
+- *Options:* Drain only / Surgical pleurodesis / Chemical pleurodesis / Transplant team advice first
+- *It depends on:* first or repeat collapse, size, lung function, transplant plans, ongoing leak, infection flare
+- *AI today:* Early research
+- *Guidance to check:* Cystic Fibrosis Foundation: pneumothorax
+- *Documents:* [Pneumothorax and Hemoptysis Clinical Care Guidelines (listed on Clinical Care Guidelines page)](https://www.cff.org/medical-professionals/clinical-care-guidelines)
+- <sub>`heart-226`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when a leak persists after drainage of a collapsed lung in severe emphysema?**
+
+- *When:* Choose treatment
+- *Options:* Keep draining / Blood patch / Keyhole surgery / Bronchial valves or chemical pleurodesis
+- *It depends on:* days of leak, fitness for surgery, lung expansion, steroid use, oxygen need, transplant candidacy
+- *AI today:* Early research
+- *Guidance to check:* ACCP: spontaneous pneumothorax
+- *Documents:* [Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax](https://doi.org/10.1183/13993003.00797-2023) (2024)
+- <sub>`heart-227`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a lung collapse during pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* Watch closely / Needle or small drain / Keyhole surgery during pregnancy / Drain now and surgery after birth
+- *It depends on:* size, symptoms and oxygen level, weeks of pregnancy, earlier collapse, ongoing leak, birth plan
+- *AI today:* Early research
+- *Guidance to check:* ACCP: spontaneous pneumothorax
+- <sub>`heart-228`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for an air leak still present five days after lung resection?**
+
+- *When:* Choose treatment
+- *Options:* Wait with drain on water seal / Blood patch or chemical pleurodesis / Bronchial valves / Reoperate
+- *It depends on:* leak size, lung fully expanded, days since surgery, infection, oxygen need, tolerance of suction off
+- *AI today:* Early research
+- *Guidance to check:* STS: pleural drains after lobectomy; FDA: Spiration Valve humanitarian device label
+- *Documents:* [The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains…](https://experts.umn.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
+- <sub>`heart-229`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when a woman's lung keeps collapsing around her periods?**
+
+- *When:* Choose treatment
+- *Options:* Keyhole surgery plus hormones / Keyhole surgery alone / Hormones alone
+- *It depends on:* link in time with periods, side, pelvic endometriosis, what earlier surgery found, pregnancy plans, safety of hormones
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-230`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when air under the skin spreads to the neck and face after lung surgery?**
+
+- *When:* Monitor
+- *Options:* Unblock or replace the drain / Add suction or a second drain / Secure the airway / Watch closely
+- *It depends on:* voice change or breathing trouble, drain blocked or displaced, lung collapse on X-ray, leak size, speed of spread, ventilator use
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-231`, reviewed by an AI specialist</sub>
+
+**🔺 Clear a person to scuba dive again after a collapsed lung?**
+
+- *When:* Hand over and follow up
+- *Options:* Advise permanent stop / Specialist review with CT after surgery on both sides / Clear after a healed injury and normal tests
+- *It depends on:* spontaneous or injury cause, surgery on one or both sides, blebs on CT, lung function, job diver or leisure
+- *AI today:* Early research
+- *Guidance to check:* UHMS: diving medical fitness
+- <sub>`heart-232`, reviewed by an AI specialist</sub>
 
 **🟡 Discharge with a chest drain in place for an air leak after lung surgery?**
 
@@ -692,13 +2366,28 @@
 - *Options:* Home with portable drain valve / Stay with the drain / Pleurodesis or valve treatment before discharge
 - *It depends on:* leak size, lung expansion off suction, days since surgery, oxygen need, home support, distance from hospital
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* STS: pleural drains after lobectomy
+- *Documents:* [The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains…](https://experts.umn.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024)
 - <sub>`heart-052`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thoracic aortic aneurysm</b> (4)</summary>
+<summary><b>Pulmonary embolism surgery</b> (1)</summary>
+
+**🔺 Offer surgery, balloon treatment or drugs for lung hypertension from old clots?**
+
+- *When:* Choose treatment
+- *Options:* Surgical clot removal / Balloon opening of lung arteries / Drug treatment / Staged combination
+- *It depends on:* clot location on imaging, lung vessel resistance, right heart function, other illness and fitness, expert center review, symptoms
+- *AI today:* Early research
+- *Guidance to check:* CTS: chronic thromboembolic pulmonary hypertension
+- <sub>`heart-233`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Thoracic aortic aneurysm</b> (9)</summary>
 
 **🟡 Order gene testing and scan relatives after finding a thoracic aortic aneurysm?**
 
@@ -707,6 +2396,7 @@
 - *It depends on:* age at diagnosis, family aneurysm or sudden death, features of a syndrome, dissection history, valve type, relatives willing to test
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-053`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on this ascending aneurysm now or keep scanning?**
@@ -716,8 +2406,59 @@
 - *It depends on:* diameter indexed to body size, growth rate, gene variant, family dissection, bicuspid valve, other planned heart surgery
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - *Also faced in:* [Cardiology](cardiology.md)
 - <sub>`heart-054`, reviewed by an AI specialist</sub>
+
+**🔺 Stent, repair openly or keep watching an aneurysm of the descending thoracic aorta?**
+
+- *When:* Choose treatment
+- *Options:* Keep scanning / Stent graft / Open repair
+- *It depends on:* diameter and growth, saccular shape, sex and body size, genetic aortic disease, landing zones and access, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: thoracic endovascular repair
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Society for Vascular Surgery clinical practice guidelines of thoracic endovascular aortic…](https://doi.org/10.1016/j.jvs.2020.05.076) (2021)
+- <sub>`heart-234`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood pressure drug for a thoracic aortic aneurysm being watched?**
+
+- *When:* Choose treatment
+- *Options:* Beta-blocker / Angiotensin receptor blocker / Both together / No drug if pressure is normal
+- *It depends on:* average blood pressure, cause of the aneurysm, asthma or slow heart rate, eGFR and potassium, pregnancy plans, current drugs
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-235`, reviewed by an AI specialist</sub>
+
+**🔺 Which repair for an aortic arch aneurysm: open, hybrid or branched stent graft?**
+
+- *When:* Choose treatment
+- *Options:* Open arch replacement / Neck artery bypass plus stent graft / Branched arch stent graft / Keep scanning
+- *It depends on:* arch diameter, symptoms, surgical risk, past dissection repair, landing zones, stroke risk from arch plaque
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; FDA: NEXUS Aortic Arch Stent Graft label
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [NEXUS Aortic Arch Stent Graft System, premarket approval P250033](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250033) (2026)
+- <sub>`heart-236`, reviewed by an AI specialist</sub>
+
+**🔺 Bypass the left arm artery before a thoracic stent graft covers it?**
+
+- *When:* Dose and deliver
+- *Options:* Bypass or move the artery first / Cover it and bypass later if needed / Stent graft with a branch for the artery
+- *It depends on:* elective or emergency case, heart bypass graft from the left chest artery, dominant left vertebral artery, length of aorta covered, past aortic repair, left arm dialysis fistula
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; SVS: thoracic endovascular repair
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Society for Vascular Surgery clinical practice guidelines of thoracic endovascular aortic…](https://doi.org/10.1016/j.jvs.2020.05.076) (2021)
+- <sub>`heart-237`, reviewed by an AI specialist</sub>
+
+**🔺 Place a spinal fluid drain before extensive aortic repair, or only if the legs weaken?**
+
+- *When:* Dose and deliver
+- *Options:* Drain before repair / Drain only for new weakness / Repair in stages, with or without a drain
+- *It depends on:* length of aorta covered, open or stent graft repair, past abdominal aortic repair, pelvic and left subclavian artery flow, clotting and blood thinners, emergency case
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`heart-238`, reviewed by an AI specialist</sub>
 
 **🔺 Place a spinal fluid drain for new leg weakness after aortic repair?**
 
@@ -726,6 +2467,7 @@
 - *It depends on:* onset time, blood pressure, length of aorta covered, clotting status, hemoglobin, spinal bleeding on scan
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: aortic disease; SVS: thoracic endovascular repair
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-055`, reviewed by an AI specialist</sub>
 
 **🟡 Allow heavy lifting, sport or manual work after aortic repair or dissection?**
@@ -735,21 +2477,300 @@
 - *It depends on:* remaining aortic diameter, residual dissection, blood pressure with exercise, genetic diagnosis, time since surgery, job demands
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: aortic disease; AHA/ACC: sports participation
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
 - <sub>`heart-056`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Vascular graft infection</b> (1)</summary>
+<summary><b>Thoracic outlet syndrome</b> (4)</summary>
+
+**🔺 Dissolve an effort clot in the arm and remove the rib, or give an anticoagulant alone?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulant alone / Clot removal then first rib removal / Anticoagulant then planned first rib removal
+- *It depends on:* days since swelling began, symptom severity, vein pinched with arm raised, bleeding risk, arm use at work or sport, other clot causes
+- *AI today:* Early research
+- *Guidance to check:* American Venous Forum: upper extremity deep vein thrombosis
+- *Documents:* [The American Venous Forum clinical practice guideline on the care of patients with upper…](https://doi.org/10.1016/j.jvsv.2026.102461) (2026)
+- <sub>`heart-239`, reviewed by an AI specialist</sub>
+
+**🔺 Keep or remove pacemaker wires that have clotted the arm vein?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulant and keep the wires / Remove wires, then balloon or stent / Move to a system without vein wires
+- *It depends on:* arm or face swelling, wire infection, pacing dependence, number and age of wires, response to anticoagulant, need for more wires or dialysis access
+- *AI today:* Early research
+- *Guidance to check:* American Venous Forum: upper extremity deep vein thrombosis; HRS: lead management and extraction
+- *Documents:* [The American Venous Forum clinical practice guideline on the care of patients with upper…](https://doi.org/10.1016/j.jvsv.2026.102461) (2026)
+- <sub>`heart-240`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for a damaged arm artery squeezed at the collarbone when fingers turn blue?**
+
+- *When:* Choose treatment
+- *Options:* Clot removal, then rib removal and artery repair / Rib removal and artery repair without clot removal / Anticoagulant and watch
+- *It depends on:* clots in the hand, artery widening on CT, extra neck rib, hand strength and feeling, days since onset, throwing or overhead work
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`heart-241`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for nerve-type thoracic outlet syndrome, or continue therapy?**
+
+- *When:* Choose treatment
+- *Options:* Physical therapy longer / Rib and muscle removal / Muscle block with botulinum toxin / Look for another cause
+- *It depends on:* hand weakness or wasting, months of therapy, response to test injection, neck spine disease ruled out, extra rib on X-ray, work demands
+- *AI today:* Early research
+- *Guidance to check:* SVS: thoracic outlet syndrome
+- *Documents:* [Consensus Recommendations for Neurogenic Thoracic Outlet Syndrome from the INTOS Workgroup](https://doi.org/10.1097/gox.0000000000006107) (2024)
+- <sub>`heart-242`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Vascular graft infection</b> (5)</summary>
 
 **🔺 Remove an infected aortic graft or try to save it?**
 
 - *When:* Choose treatment
-- *Options:* Remove and rebuild with infection-resistant graft / Drain and keep graft on long antibiotics / Stent graft as a bridge
+- *Options:* Remove and rebuild with infection-resistant graft / Remove with bypass through clean tissue / Drain and keep graft on long antibiotics / Stent graft as a bridge
 - *It depends on:* bleeding or gut connection, sepsis, organism, graft location, PET and CT findings, surgical fitness
 - *AI today:* Early research
 - *Guidance to check:* AHA: vascular graft infections
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
 - <sub>`heart-057`, reviewed by an AI specialist</sub>
+
+**🔺 Save or remove an infected leg bypass graft in the groin?**
+
+- *When:* Choose treatment
+- *Options:* Clean out, muscle flap and keep the graft / Remove and replace with vein / Remove and bypass through clean tissue / Remove without new bypass
+- *It depends on:* bleeding, infection at the join, synthetic or vein graft, organism, sepsis, leg blood supply without the graft
+- *AI today:* Early research
+- *Guidance to check:* AHA: vascular graft infections
+- *Documents:* [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
+- <sub>`heart-243`, reviewed by an AI specialist</sub>
+
+**🔺 Stent the leak or go straight to open surgery for gut bleeding from an aortic graft?**
+
+- *When:* Choose treatment
+- *Options:* Stent graft as a bridge, then graft removal / Open graft removal and bowel repair now / Stent graft with long antibiotics / Comfort care
+- *It depends on:* shock, earlier small bleed, gas or fluid by the graft on CT, sepsis, fitness for major surgery, extent of old graft
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; AHA: vascular graft infections
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
+- <sub>`heart-244`, reviewed by an AI specialist</sub>
+
+**🔺 Which repair for an infected aortic aneurysm with no earlier graft?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics then open repair / Emergency repair by the fastest route / Stent graft plus long antibiotics / Antibiotics alone
+- *It depends on:* rupture or contained leak, sepsis control, organism, aortic segment, tissue destruction, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; AHA: vascular graft infections
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
+- <sub>`heart-245`, reviewed by an AI specialist</sub>
+
+**🟡 Stop antibiotics after the planned course or continue long term after aortic graft infection?**
+
+- *When:* Monitor
+- *Options:* Stop after the planned course and watch / Months of tablets then stop / Lifelong tablets
+- *It depends on:* whether all graft was removed, organism and susceptibility, stent graft left in place, C-reactive protein trend, repeat imaging, drug side effects
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; AHA: vascular graft infections
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022); [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific…](https://doi.org/10.1161/cir.0000000000000457) (2016)
+- <sub>`heart-246`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Vessel malformation and dialysis steal</b> (4)</summary>
+
+**🔺 Inject, embolize, operate or use a drug for a painful vascular malformation?**
+
+- *When:* Choose treatment
+- *Options:* Compression and watch / Injection or embolization / Surgical removal / Targeted drug such as alpelisib or sirolimus
+- *It depends on:* slow or fast flow, extent on MRI, bleeding or heart strain, clotting tests, gene result, child or adult
+- *AI today:* Early research
+- *Guidance to check:* FDA: alpelisib for PIK3CA overgrowth label
+- *Documents:* [A standard of care for individuals with PIK3CA-related disorders: An international expert…](https://doi.org/10.1111/cge.14027) (2022)
+- *Also faced in:* [Dermatology](dermatology.md)
+- <sub>`heart-247`, reviewed by an AI specialist</sub>
+
+**🔺 Revise, stent or tie off a bulging dialysis fistula with thin or scabbed skin?**
+
+- *When:* Choose treatment
+- *Options:* Emergency tie-off or repair / Planned open revision / Stent graft across the bulge / Rest the site and move needles
+- *It depends on:* skin ulcer or non-healing scab, recent bleeding, infection, outflow narrowing, needle sites left, other access options
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: vascular access
+- *Documents:* [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020)
+- <sub>`heart-248`, reviewed by an AI specialist</sub>
+
+**🔺 Which fix for a painful, cold or ulcerated hand caused by a dialysis fistula?**
+
+- *When:* Choose treatment
+- *Options:* Warmth and close follow-up / Narrow the fistula or move its inflow / Bypass with artery tie-off / Close the fistula
+- *It depends on:* rest pain or tissue loss, fistula flow rate, finger pressure with the fistula pressed shut, inflow artery narrowing, other access options, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: vascular access
+- *Documents:* [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020)
+- <sub>`heart-249`, reviewed by an AI specialist</sub>
+
+**🔺 Close a new dialysis fistula tonight for sudden hand weakness and numbness?**
+
+- *When:* Monitor
+- *Options:* Close the fistula now / Improve hand flow and keep the fistula / Recheck when the nerve block wears off
+- *It depends on:* hours since surgery, finger movement and feeling, hand warmth and pulse, diabetes, upper arm site, nerve block still working
+- *AI today:* Early research
+- *Guidance to check:* KDOQI: vascular access
+- *Documents:* [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020)
+- <sub>`heart-250`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Visceral and kidney artery disease</b> (3)</summary>
+
+**🔺 Open surgery or catheter treatment for a blocked gut artery found on CT?**
+
+- *When:* Choose treatment
+- *Options:* Open surgery with bowel inspection / Catheter clot removal or stent, with bowel check if needed / Stent through an open abdomen / Comfort care
+- *It depends on:* belly wall rigidity, hours since onset, clot from the heart or plaque, dead bowel signs on CT, lactate, fitness and wishes
+- *AI today:* Early research
+- *Guidance to check:* ACR: management of mesenteric ischemia
+- *Documents:* [ACR Appropriateness Criteria® Radiologic Management of Mesenteric Ischemia: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.006) (2022)
+- *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
+- <sub>`heart-251`, reviewed by an AI specialist</sub>
+
+**🔺 Repair or watch an aneurysm of a kidney, liver or gut artery?**
+
+- *When:* Choose treatment
+- *Options:* Watch with scans / Coil or stent / Open repair or bypass / Remove the organ
+- *It depends on:* which artery, diameter and growth, true or false aneurysm, pain or bleeding, sex and pregnancy plans, high blood pressure or single kidney
+- *AI today:* Early research
+- *Guidance to check:* SVS: visceral artery aneurysm
+- *Documents:* [The Society for Vascular Surgery clinical practice guidelines on the management of visceral…](https://doi.org/10.1016/j.jvs.2020.01.039) (2020)
+- <sub>`heart-252`, reviewed by an AI specialist</sub>
+
+**🔺 Stent or bypass narrowed gut arteries causing pain after meals and weight loss?**
+
+- *When:* Choose treatment
+- *Options:* Covered stent / Open bypass / Nutrition support and watch if symptoms are doubtful
+- *It depends on:* weight loss and fear of eating, number of arteries narrowed, lesion length and calcium, nutrition, surgical risk, earlier failed stent
+- *AI today:* Early research
+- *Guidance to check:* SVS: chronic mesenteric ischemia
+- *Documents:* [Chronic mesenteric ischemia: Clinical practice guidelines from the Society for Vascular Surgery](https://doi.org/10.1016/j.jvs.2020.10.029) (2021)
+- *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md)
+- <sub>`heart-253`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+201 of 251 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 98 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 37 | AI opened the full text |
+| [The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal aortic aneurysm](https://doi.org/10.1016/j.jvs.2017.10.044) (2018) | SVS | 12 | AI read the summary |
+| [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive Summary: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000000932) (2021) | ACC/AHA | 11 | AI saw it only in search results |
+| [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001251) (2024) | ACC/AHA | 11 | AI opened the full text |
+| [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2021.09.006) (2022) | ACC/AHA/SCAI | 9 | AI read the summary |
+| [Society for Vascular Surgery clinical practice guidelines for management of extracranial cerebrovascular disease](https://doi.org/10.1016/j.jvs.2021.04.073) (2022) | SVS | 9 | AI read the summary |
+| [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical Circulatory Support: A 10- Year Update](https://doi.org/10.1016/j.healun.2022.12.004) (2023) | ISHLT | 6 | AI saw it only in search results |
+| [The American Association for Thoracic Surgery consensus guidelines for the management of empyema](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017) | AATS | 5 | AI saw it only in search results |
+| [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal Perforation](https://doi.org/10.1016/j.athoracsur.2026.08.015) (2027) | STS | 5 | AI read the summary |
+| [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000457) (2016) | AHA | 5 | AI saw it only in search results |
+| [Global vascular guidelines on the management of chronic limb-threatening ischemia](https://doi.org/10.1016/j.jvs.2019.02.016) (2019) | Global Vascular Guidelines (SVS and partners) | 4 | AI read the summary |
+| [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001466) (2026) | AHA | 4 | AI read the summary |
+| [The 2025 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical management of esophageal and gastroesophageal junction cancer](https://profiles.wustl.edu/en/publications/the-2025-american-association-for-thoracic-surgery-aats-expert-co/) (2025) | AATS | 4 | AI saw it only in search results |
+| [The Society of Thoracic Surgeons Expert Consensus Document on the Surgical Management of Thymomas](https://pure.psu.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024) | STS | 4 | AI saw it only in search results |
+| [EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2025.09.005) (2026) | EACTS/STS/AATS | 3 | AI saw it only in search results |
+| [Extremity vascular injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004186) (2024) | WTA | 3 | AI saw it only in search results |
+| [International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update](https://doi.org/10.1212/wnl.0000000000011124) (2021) | MGFA task force | 3 | AI opened the full text |
+| [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and Care of Cardiac Transplant Candidates-2024](https://doi.org/10.1016/j.healun.2024.05.010) (2024) | ISHLT | 3 | AI read the summary |
+| [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020) | NKF | 3 | AI read the summary |
+| [Perioperative Care in Cardiac Surgery: A Joint Consensus Statement by the Enhanced Recovery After Surgery (ERAS) Cardiac Society, ERAS International Society, and The Society of Thoracic Surgeons (STS)](https://doi.org/10.1016/j.athoracsur.2023.12.006) (2024) | ERAS Cardiac Society/ERAS International/STS | 3 | AI read the summary |
+| [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common Presentations and Emergencies: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001479) (2026) | AHA | 3 | AI opened the full text |
+| [The 2023 Society for Vascular Surgery, American Venous Forum, and American Vein and Lymphatic Society clinical practice guidelines for the management of varicose veins of the lower extremities. Part II: Endorsed by the Society of Interventional Radiology and the Society for Vascular Medicine](https://doi.org/10.1016/j.jvsv.2023.08.011) (2024) | SVS/AVF/AVLS | 3 | AI opened the full text |
+| [The Society of Thoracic Surgeons 2026 Clinical Practice Guidelines for the Prevention and Treatment of New-Onset Postoperative Atrial Fibrillation After Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2026.04.002) (2026) | STS | 3 | AI read the summary |
+| [The Society of Thoracic Surgeons Consensus Statements for the Surgical Treatment of Pulmonary Metastases](https://doi.org/10.1053/j.jvca.2019.02.035) (2019) | STS | 3 | AI saw it only in search results |
+| [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021) | ACC/AHA | 2 | AI opened the full text |
+| [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2022.08.004) (2022) | ACC/AHA | 2 | AI read the summary |
+| [2024 Update to SAGES guidelines for the use of peroral endoscopic myotomy (POEM) in the treatment of achalasia](https://doi.org/10.1007/s00464-025-11789-z) (2025) | SAGES | 2 | AI read the summary |
+| [A review of the AATS guidelines for the prevention and management of sternal wound infections](https://doi.org/10.1007/s12055-018-0686-3) (2018) | Journal review of AATS guideline | 2 | AI read the summary |
+| [Cardiac Surgical Bleeding, Transfusion, and Quality Metrics: Joint Consensus Statement by the Enhanced Recovery After Surgery Cardiac Society and Society for the Advancement of Patient Blood Management](https://doi.org/10.1016/j.athoracsur.2024.06.039) (2025) | ERAS Cardiac Society/SABM | 2 | AI read the summary |
+| [Definitions of Cardiogenic Shock and Indications for Temporary Mechanical Circulatory Support: Joint Consensus Report of the PeriOperative Quality Initiative and the Enhanced Recovery After Surgery Cardiac Society](https://doi.org/10.1016/j.athoracsur.2025.01.040) (2025) | POQI/ERAS Cardiac Society | 2 | AI read the summary |
+| [European Respiratory Society and European Society of Thoracic Surgeons clinical practice guideline on fitness for curative intent treatment of lung cancer](https://doi.org/10.1183/13993003.00156-2025) (2025) | ERS and ESTS | 2 | AI read the summary |
+| [Guidelines for the Use of Transesophageal Echocardiography to Assist with Surgical Decision-Making in the Operating Room: A Surgery-Based Approach: From the American Society of Echocardiography in Collaboration with the Society of Cardiovascular Anesthesiologists and the Society of Thoracic Surgeons](https://doi.org/10.1016/j.echo.2020.03.002) (2020) | ASE/SCA/STS | 2 | AI read the summary |
+| [Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax](https://doi.org/10.1183/13993003.00797-2023) (2024) | ERS, EACTS and ESTS | 2 | AI read the summary |
+| [Management of Infective Endocarditis in People Who Inject Drugs: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001090) (2022) | AHA | 2 | AI read the summary |
+| [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025) | FDA | 2 | AI saw it only in search results |
+| [SVS Issues Commentary on CREST-2](https://evtoday.com/news/svs-issues-commentary-on-crest-2?c4src=center) (2025) | SVS | 2 | AI saw it only in search results |
+| [Society for Vascular Surgery clinical practice guidelines of thoracic endovascular aortic repair for descending thoracic aortic aneurysms](https://doi.org/10.1016/j.jvs.2020.05.076) (2021) | SVS | 2 | AI read the summary |
+| [Society of Interventional Radiology Position Statement on the Endovascular Management of Acute Iliofemoral Deep Vein Thrombosis](https://doi.org/10.1016/j.jvir.2022.10.038) (2023) | SIR | 2 | AI read the summary |
+| [The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and management of N2+ non–small cell lung cancer](https://profiles.wustl.edu/en/publications/the-2026-american-association-for-thoracic-surgery-expert-consens/) (2026) | AATS | 2 | AI saw it only in search results |
+| [The American Association for Thoracic Surgery 2023 Expert Consensus Document: Adult cardiac transplantation utilizing donors after circulatory death](https://doi.org/10.1016/j.jtcvs.2023.03.014) (2023) | AATS | 2 | AI saw it only in search results |
+| [The American Venous Forum clinical practice guideline on the care of patients with upper extremity deep venous thrombosis](https://doi.org/10.1016/j.jvsv.2026.102461) (2026) | AVF | 2 | AI opened the full text |
+| [The Society for Vascular Surgery clinical practice guidelines on popliteal artery aneurysms](https://doi.org/10.1016/j.jvs.2021.04.040) (2022) | SVS | 2 | AI read the summary |
+| [The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains After Pulmonary Lobectomy: Expert Consensus Document](https://experts.umn.edu/en/publications/the-society-of-thoracic-surgeons-expert-consensus-document-on-the/) (2024) | STS | 2 | AI saw it only in search results |
+| [Treatment of Locally Advanced Esophageal Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.20.00866) (2020) | ASCO | 2 | AI read the summary |
+| [Treatment of Pleural Mesothelioma: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02425) (2025) | ASCO | 2 | AI read the summary |
+| [(Interpretation of the American Association for Thoracic Surgery expert consensus document: coronary artery bypass grafting in patients with ischemic cardiomyopathy and heart failure in 2021)](https://doi.org/10.3760/cma.j.cn112137-20210525-01199) (2021) | AATS (summary in Chinese journal) | 2 | AI read the summary |
+| [10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.07.002) (2026) | ACC | 1 | AI saw it only in search results |
+| [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2018.10.044) (2019) | ACC/AHA/HRS | 1 | AI saw it only in search results |
+| [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000628) (2019) | ACC/AHA/HRS | 1 | AI saw it only in search results |
+| [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2025.09.006) (2026) | ACC/AHA and partners | 1 | AI read the summary |
+| [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 1 | AI read the summary |
+| [A standard of care for individuals with PIK3CA-related disorders: An international expert consensus statement](https://doi.org/10.1111/cge.14027) (2022) | International expert panel | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Radiologic Management of Mesenteric Ischemia: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.006) (2022) | ACR | 1 | AI read the summary |
+| [AGA Clinical Practice Guideline on Endoscopic Eradication Therapy of Barrett's Esophagus and Related Neoplasia](https://doi.org/10.1053/j.gastro.2024.03.019) (2024) | AGA | 1 | AI opened the full text |
+| [AMDS Hybrid Prosthesis, premarket approval P250055](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250055) (2026) | FDA | 1 | AI saw it only in search results |
+| [American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism](https://doi.org/10.1182/bloodadvances.2020001830) (2020) | ASH | 1 | AI read the summary |
+| [Applying the CHEST Guidelines for Management of Central Airway Obstruction](https://doi.org/10.1016/j.chpulm.2026.100251) (2026) | CHEST authors | 1 | AI read the summary |
+| [Chronic mesenteric ischemia: Clinical practice guidelines from the Society for Vascular Surgery](https://doi.org/10.1016/j.jvs.2020.10.029) (2021) | SVS | 1 | AI read the summary |
+| [Consensus Recommendations for Neurogenic Thoracic Outlet Syndrome from the INTOS Workgroup](https://doi.org/10.1097/gox.0000000000006107) (2024) | INTOS Workgroup | 1 | AI read the summary |
+| [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery Cardiac Society Consensus on Key Issues and Practical Recommendations](https://doi.org/10.1097/mat.0000000000002707) (2026) | ERAS Cardiac Society | 1 | AI read the summary |
+| [Evaluation and Management of Chronic Heart Failure in Children and Adolescents With Congenital Heart Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001245) (2024) | AHA | 1 | AI read the summary |
+| [FDA Approves VBX Balloon Expandable Endoprosthesis for Expanded Use in Aortic Repair](https://www.dicardiology.com/node/85559) (2026) | Diagnostic and Interventional Cardiology (news of FDA approval) | 1 | AI saw it only in search results |
+| [Guidelines for Perioperative Care in Esophagectomy: Enhanced Recovery After Surgery (ERAS®) Society Recommendations](https://doi.org/10.1007/s00268-018-4786-4) (2019) | ERAS Society | 1 | AI read the summary |
+| [ISHLT Consensus Statement on the Perioperative use of ECLS in Lung Transplantation: Part I: Preoperative Considerations](https://doi.org/10.1016/j.healun.2025.07.033) (2026) | ISHLT | 1 | AI read the summary |
+| [Long-Term Management of Right Ventricular Outflow Tract Dysfunction in Repaired Tetralogy of Fallot: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001291) (2024) | AHA | 1 | AI read the summary |
+| [Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2025.06.023) (2025) | CHEST | 1 | AI read the summary |
+| [Management of Stage III Non-Small-Cell Lung Cancer: ASCO Guideline](https://doi.org/10.1200/jco.21.02528) (2022) | ASCO | 1 | AI read the summary |
+| [Mechanical Complications of Acute Myocardial Infarction: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000985) (2021) | AHA | 1 | AI read the summary |
+| [Multidisciplinary management of adult patients with chylothorax: a consensus statement](https://doi.org/10.1183/13993003.00470-2024) (2024) | International expert panel | 1 | AI read the summary |
+| [NEXUS Aortic Arch Stent Graft System, premarket approval P250033](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250033) (2026) | FDA | 1 | AI saw it only in search results |
+| [Osteosarcoma and Undifferentiated Pleomorphic Sarcoma of Bone Treatment (PDQ)-Health Professional Version](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq?cid=eb_govdel) | NCI | 1 | AI saw it only in search results |
+| [Perioperative Anemia and Patient Blood Management in Cardiac Surgery: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001446) (2026) | AHA | 1 | AI read the summary |
+| [Perioperative Quality Initiative and Enhanced Recovery After Surgery-Cardiac Society Consensus Statement on the Management of Preoperative Anemia and Iron Deficiency in Adult Cardiac Surgery Patients](https://doi.org/10.1213/ane.0000000000006148) (2022) | POQI/ERAS Cardiac Society | 1 | AI read the summary |
+| [Pneumothorax and Hemoptysis Clinical Care Guidelines (listed on Clinical Care Guidelines page)](https://www.cff.org/medical-professionals/clinical-care-guidelines) | Cystic Fibrosis Foundation | 1 | AI saw it only in search results |
+| [Reproductive health after thoracic transplantation: An ISHLT expert consensus statement](https://doi.org/10.1016/j.healun.2022.10.009) (2023) | ISHLT | 1 | AI read the summary |
+| [SAGES guidelines for the surgical treatment of hiatal hernias](https://doi.org/10.1007/s00464-024-11092-3) (2024) | SAGES | 1 | AI read the summary |
+| [Secondary Prevention After Coronary Artery Bypass Graft Surgery: 2026 Update: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001434) (2026) | AHA | 1 | AI read the summary |
+| [Society for Vascular Surgery Clinical Practice Guideline on the management of intermittent claudication: Focused update](https://doi.org/10.1016/j.jvs.2025.04.041) (2025) | SVS | 1 | AI read the summary |
+| [Society of Interventional Radiology Position Statement on the Management of Chronic Iliofemoral Venous Obstruction with Endovascular Placement of Metallic Stents](https://doi.org/10.1016/j.jvir.2023.06.013) (2023) | SIR | 1 | AI read the summary |
+| [Summary of the International Society for Heart and Lung Transplantation (ISHLT) Consensus Conference on Graft Dysfunction within the First 72 hours after Heart Transplantation: A 10-year Update](https://doi.org/10.1016/j.healun.2025.12.029) (2026) | ISHLT | 1 | AI read the summary |
+| [The 2023 American Association for Thoracic Surgery (AATS) Expert Consensus Document: Management of subsolid lung nodules](https://doi.org/10.1016/j.jtcvs.2024.02.026) (2024) | AATS | 1 | AI read the summary |
+| [The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus](https://doi.org/10.1016/j.athoracsur.2026.11.001) (2026) | AATS/STS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2022 Expert Consensus Document: Management of infants and neonates with tetralogy of Fallot](https://doi.org/10.1016/j.jtcvs.2022.07.025) (2023) | AATS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer](https://doi.org/10.1016/j.jtcvs.2023.04.039) (2023) | AATS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2024 expert consensus document: Management of neonates and infants with Ebstein anomaly](https://doi.org/10.1016/j.jtcvs.2024.04.018) (2024) | AATS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Management of Ebstein anomaly in children and adults](https://doi.org/10.1016/j.jtcvs.2025.03.014) (2025) | AATS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Surgical management of mitral annular calcification](https://doi.org/10.1016/j.jtcvs.2025.04.003) (2025) | AATS | 1 | AI read the summary |
+| [The Society for Vascular Surgery clinical practice guideline on the management of blunt thoracic aortic injury: Focused update](https://doi.org/10.1016/j.jvs.2026.02.013) (2026) | SVS | 1 | AI read the summary |
+| [The Society for Vascular Surgery clinical practice guidelines on the management of visceral aneurysms](https://doi.org/10.1016/j.jvs.2020.01.039) (2020) | SVS | 1 | AI read the summary |
+| [The Society of Thoracic Surgeons (2025) Expert Consensus Document on Interventions for Screen-Detected Lung Nodules.](https://research.bidmc.org/oscar/publications/society-thoracic-surgeons-2025-expert-consensus-document-interventions-screen-detected) (2026) | STS | 1 | AI saw it only in search results |
+| [The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Borderline Left Heart Excluding Unbalanced Atrioventricular Septal Defect and Strategies for Biventricular Conversion](https://doi.org/10.1016/j.athoracsur.2026.09.059) (2026) | STS | 1 | AI read the summary |
+| [The Society of Thoracic Surgeons 2023 Clinical Practice Guidelines for the Surgical Treatment of Atrial Fibrillation](https://doi.org/10.1016/j.athoracsur.2024.01.007) (2024) | STS | 1 | AI read the summary |
+| [The Society of Thoracic Surgeons Clinical Practice Guidelines on the Management of Neonates and Infants With Coarctation](https://doi.org/10.1016/j.athoracsur.2024.04.012) (2024) | STS | 1 | AI read the summary |
+| [The Society of Thoracic Surgeons Expert Consensus on the Multidisciplinary Management and Resectability of Locally Advanced Non-small Cell Lung Cancer](https://doi.org/10.1016/j.athoracsur.2024.09.041) (2025) | STS | 1 | AI read the summary |
+| [The Society of Thoracic Surgeons/World Society for Pediatric and Congenital Heart Surgery/European Congenital Heart Surgeons Association 2026 Expert Consensus Document on Timing, Indications, and Options for Pulmonary Valve Replacement in Children With Repaired Tetralogy of Fallot](https://doi.org/10.1016/j.athoracsur.2026.07.010) (2026) | STS and partners | 1 | AI read the summary |
+| [The pectus care guidelines: best practice consensus guidelines from the joint specialist societies SCTS/MF/CWIG/BOA/BAPS for the treatment of patients with pectus abnormalities](https://doi.org/10.1093/ejcts/ezae166) (2024) | SCTS, CWIG and partners | 1 | AI read the summary |
+| [Treatment of Oligometastatic Non-Small Cell Lung Cancer: An ASTRO/ESTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2023.04.004) (2023) | ASTRO/ESTRO | 1 | AI read the summary |
+| [(Thoracic Surgical Management of Unilateral Symptomatic Diaphragmatic Paralysis: Consensus Statement of an Expert Group Based on the Modified Delphi Method)](https://doi.org/10.1055/a-2738-2839) (2025) | German Society for Thoracic Surgery | 1 | AI read the summary |
 
 </details>
 
@@ -757,11 +2778,18 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
-- Choose a mechanical or tissue valve in a middle-aged adult needing valve replacement? ([Cardiology](cardiology.md))
 - Choose transcatheter or surgical valve replacement for severe aortic stenosis? ([Cardiology](cardiology.md))
 - Implant a long-term heart pump or wait for a transplant in end-stage heart failure? ([Cardiology](cardiology.md))
 - Intervene early in severe aortic stenosis with no symptoms? ([Cardiology](cardiology.md))
+- Offer a transcatheter valve for severe symptomatic aortic regurgitation when surgery is high risk? ([Cardiology](cardiology.md))
 - When to replace a leaking pulmonary valve after childhood repair of tetralogy of Fallot? ([Cardiology](cardiology.md))
+- Fix broken ribs surgically or continue pain control and breathing support? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Repair or watch a paraesophageal hernia with few or no symptoms? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Advise against pregnancy, or for surgery first, in a woman with Marfan or Loeys-Dietz syndrome? ([Genetics and rare disease](genetics-and-rare-disease.md))
+- Create a fistula, graft or tunneled catheter for planned hemodialysis? ([Nephrology](nephrology.md))
+- Give chemotherapy around surgery or chemoradiation first for cancer at the esophagus-stomach junction? ([Oncology](oncology.md))
 - Give immunotherapy with chemotherapy before resection of stage II or III lung cancer? ([Oncology](oncology.md))
 - Start prostaglandin before an echo in a blue or shocked newborn? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- Go straight to airway control and embolization in a patient coughing up large amounts of blood? ([Pulmonology and sleep](pulmonology-and-sleep.md))
+- Open a windpipe or main airway blocked by tumor before cancer treatment starts? ([Pulmonology and sleep](pulmonology-and-sleep.md))
+- Refer severe emphysema for endobronchial valves or lung volume reduction surgery? ([Pulmonology and sleep](pulmonology-and-sleep.md))

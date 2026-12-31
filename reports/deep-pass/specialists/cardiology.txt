@@ -1,0 +1,29 @@
+CARDIOLOGY REVIEW NOTES
+
+Counts (382 rows read): accepted as they stand 218; fixed 164; dropped 0; added 12. check.py: OK.
+Of the 164 fixes, 148 only attach a guideline id already on file (source text unchanged); 16 change content:
+- 12 rows said "predict" with no validated probability model (7, 28, 33, 39, 140, 142, 213, 265, 300, 315, 355, 381) -> recommend
+- 212 trastuzumab row moved from Heart failure to Cancer therapy heart effects, predict -> recommend
+- 120 chest pain discharge after troponin: oversight B -> C
+- 210 source body corrected to ACC/AHA/HFSA; 168 question reworded into a choice
+No duplicates strong enough to drop; nearest pairs kept on purpose: 56/160, 81/298, 318/320, 50/252.
+Added 12: aortic dissection imaging, aneurysm repair referral, pulmonary embolism reperfusion, fainting disposition, patent foramen ovale closure, stage 1 blood pressure treatment, inpatient high reading without symptoms, aldosteronism testing, calcium scan for statin decision, atrial fibrillation after surgery or acute illness, transcatheter valve for aortic regurgitation, catheter lab activation on ECG without classic ST elevation.
+
+Facts looked up (9 searches, search results only, no page fetched)
+1. Trilogy transcatheter valve (JenaValve) PMA P250024 approved 17 Mar 2026: symptomatic severe native aortic regurgitation, high or greater surgical risk. New row added. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P250024
+2. Powerful Medical "Queen of Hearts" AI ECG model: FDA De Novo, Sept 2026, flags ECG findings of urgent acute coronary syndrome incl. ST elevation equivalents. New row at readiness 3. https://tctmd.com/news/fda-clears-first-ai-ecg-model-acute-mi-detection
+3. RapidAI Rapid Aortic: 510(k) cleared 18 Nov 2025, automated aortic measurements and change tracking. Row 364 stands. https://www.businesswire.com/news/home/20251118787982/en
+4. Bunkerhill iCAC Device K230223 (2023), non-gated non-contrast chest CT; contrast versions cleared 2026. Row 231 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf23/K230223.pdf
+5. Baxdrostat (Baxfendy) approved 18 May 2026 as add-on for uncontrolled hypertension. Rows 226, 227 stand. https://www.acc.org/Latest-in-Cardiology/Articles/2026/05/19/15/49/FDA-Update-Agency-Approves-Baxdrostat-to-Treat-Adults-With-HTN
+6. Ultromics EchoGo Amyloidosis K240860 cleared 15 Nov 2024. Row 87 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240860.pdf
+7. Pelacarsen: Lp(a) HORIZON neutral for events (AHA, Nov 2026). No lipoprotein(a)-lowering option added to row 236. https://www.acc.org/latest-in-cardiology/articles/2026/11/06/14/37/sat-10am-lpa-aha-2026
+8. Tirzepatide for preserved ejection fraction heart failure: search found trial and submission news only, no FDA indication confirmed. Row 198 left; its "FDA labeling" source rests on the obesity labels.
+9. Obicetrapib: UK approval and EU positive opinion (July 2026) found; no US approval found. Not added to rows 235, 237. https://www.ema.europa.eu/en/documents/smop-initial/chmp-summary-positive-opinion-ubeslo_en.pdf
+
+For a human specialist to check first
+1. Rows 308 and 310 still say "Local policy" (cancer-related effusion; anticoagulant with pericarditis or effusion). I found no North American guidance on file that clearly covers them; the ACC pericarditis guidance (A28/D7) was not opened in full.
+2. Hypertrophic cardiomyopathy rows cite the 2024 guideline (C2). The 2026 guideline (C1) carries an expression of concern; confirm which stands before relying on rows 245-257.
+3. Many attached ids point to documents logged as title-only or abstract-only (B9, B10, B17, B28, C10, C11, C13, C14, C18, C19). The fit is by topic, not by reading the text.
+4. New rows marked readiness 2 rest on scores I named from memory, not lookup: aortic dissection risk score, Canadian Syncope Risk Score, PREVENT, RoPE/PASCAL. Patent foramen ovale row has no guideline id on file.
+5. Row 198: confirm whether any incretin drug now has an FDA heart failure indication. Row 120 oversight raised to C; reverse if the Atlas treats validated rule-out pathways as B.
+6. Hypertension and pulmonary embolism remain thin for cardiology (hypertensive emergency, pulmonary embolism discharge, MRI with a non-conditional device not covered).

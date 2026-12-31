@@ -1,0 +1,24 @@
+allergy-and-immunology: specialist review
+Counts: 250 rows read; 174 accepted as they stand; 74 fixed (F); 2 dropped (D: 205 same as 213/215, 237 same as 235); 2 added (A). check.py review: OK (9 abbreviation NOTEs on existing wording: ACE, KIT, G6PD, PDGFRA, BCG, CD4/CD8, RSV, MAO; left).
+Commonest fault: a guideline on file matched the source named in the row but its id was not attached (about 60 of 74 fixes). Others: 6 rows still citing the replaced 2015 immunodeficiency parameter; 1 "Local policy" row where guidance exists (167); GINA cited as a source (233); 1 unsafe option (248, "no vaccines"); 1 out-of-date licensing fact (87); 1 oversight raised to C (182); 1 readiness lowered to 0 (49).
+
+Facts looked up (11 searches, no pages opened)
+1. Anaphylm (sublingual epinephrine film): FDA complete response letter 30 Jan 2026; resubmitted Sept 2026; decision date 16 March 2027. Not approved, so rows 40 and 45 rightly omit it. https://www.contemporarypediatrics.com/view/fda-sets-new-pdufa-date-for-anaphylm-for-type-i-allergic-reactions
+2. Bezuclastinib for nonadvanced systemic mastocytosis: not approved; FDA wants a liver-safety REMS and the 30 Dec 2026 date is expected to slip. Row 219 options stand. https://www.onclive.com/view/fda-will-require-rems-for-bezuclastinib-in-nonadvanced-systemic-mastocytosis
+3. Pemgarda (pemivibart): emergency authorization still in force; notice of termination effective 29 June 2027. Row 249 stands for now. https://www.biospace.com/press-releases/invivyd-announces-receipt-of-twelve-months-advanced-notice-of-emergency-use-authorization-eua-termination-for-pemgarda-and-provides-an-update-on-next-steps-with-the-u-s-fda
+4. Viaskin peanut patch: application accepted 30 Nov 2026, decision due 29 Sept 2027; not approved. Licensed peanut powder discontinued 31 July 2026. Rows 132 and 134 stand. https://www.hcplive.com/view/fda-accepts-bla-viaskin-peanut-patch-children-aged-4-7-years
+5. Leniolisib: approved Sept 2026 for ages 4 to 11 weighing at least 27 kg; lower-weight filing due 30 Jan 2027. Row 177 inputs correct. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-children-aged-4-11-years-apds-rare-genetic-disorder-immune-system
+6. Kresladi (marnetegragene autotemcel): accelerated approval 26 March 2026 for severe LAD-I without a matched sibling donor. Row 190 stands. https://fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-severe-leukocyte-adhesion-deficiency-type-i
+7. Dupilumab: approved 22 April 2026 for chronic spontaneous urticaria in ages 2 to 11. Row 87 fixed (options and source). https://www.hcplive.com/view/fda-expands-dupilumab-to-children-aged-2-to-11-years-with-uncontrolled-csu
+8. Stinging insect parameter: 2016 version still current; a 2026 update was described as under review, none found published. A16 attached to venom rows. https://pmc.ncbi.nlm.nih.gov/articles/PMC12419974
+9. AAP clinical report "Health Supervision for Children With 22q11.2 Deletion Syndrome" exists (Pediatrics, Aug 2025). Row 108 source stands. https://www.healthychildren.org/English/news/Pages/22q11-2-deletion-syndrome-identifying-caring-for-children-with-the-condition.aspx
+10. Sebetralstat: still licensed from age 12 only; study in ages 2 to 11 ongoing. Rows 156 and 161 stand. https://www.hcplive.com/view/pediatric-hae-guideline-recommends-sebetralstat-first-line-therapy
+11. Barzolvolimab: phase 3 positive Sept 2026, filing planned 2027; not approved. Rows 81, 83, 88 rightly omit it. https://www.dermatologytimes.com/view/barzolvolimab-achieves-all-phase-3-end-points-in-chronic-spontaneous-urticaria
+
+A human specialist should check first
+1. Ids were attached from titles and coverage notes; A5, A16 and A15 (first part only) were never opened in full, so confirm each addresses its rows.
+2. Row 233 (stopping a biologic): GINA replaced by the CHEST guideline on file; confirm that document covers stepping down, else "Local policy".
+3. Row 170 (blood thinner in high eosinophils) stays "Local policy"; rows 1, 4, 6 cite the old AAAAI/ACAAI angioedema parameter with no id on file.
+4. Dated facts that will move in 2027: Anaphylm, bezuclastinib, peanut patch, Pemgarda ending, leniolisib under 27 kg (rows 40, 219, 134, 249, 177).
+5. The two added rows (infant blood-streaked stools; home biologic injection) and the two drops; Food allergy now has 20 rows.
+6. Near pairs kept on purpose: 9/207 (heart drugs with shots vs venom), 110/125 (penicillin challenge vs inpatient delabeling), 5/152 (normal C1 inhibitor swelling), 54/58 (low IgG vs subclass).

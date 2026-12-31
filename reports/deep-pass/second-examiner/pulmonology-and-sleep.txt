@@ -1,0 +1,32 @@
+pulmon-004	guideline id	Start daily controller therapy in a preschool child with recurrent viral wheeze?
+pulmon-073	guideline id	Which step up for a child aged 5 to 11 not controlled on a daily inhaled steroid?
+pulmon-074	guideline id	Raise the inhaled steroid when exhaled nitric oxide stays high in treated asthma?
+pulmon-076	guideline id	What should the home action plan add when asthma starts to worsen?
+pulmon-075	guideline id	Test the adrenal glands before stopping daily oral steroids once an asthma biologic works?
+pulmon-111	guideline id	Start a heart-selective beta blocker for heart disease in severe COPD?
+pulmon-017	guideline id	Start palliative care and advance care planning in very severe COPD?
+pulmon-129	guideline id	Start high-dose steroids before antibody results in severe lung bleeding?
+pulmon-132	guideline id	Hold, reverse or continue an anticoagulant when a patient coughs up blood?
+pulmon-138	guideline id	Taper, switch or continue a zolpidem-type drug taken nightly for years?
+pulmon-154	guideline id	Sample chest lymph nodes by ultrasound bronchoscopy before surgery when PET shows none involved?
+pulmon-156	guideline id	Trust a negative PET scan when a lung nodule still looks like cancer?
+pulmon-182	guideline id	Order a sleep study in a young child with Down syndrome whose parents report no snoring?
+pulmon-184	guideline id	Test for sleep apnea in a pregnant woman who snores and has high blood pressure?
+pulmon-196	guideline id	Start tuberculosis drugs for a lymphocyte-rich effusion before cultures return?
+pulmon-200	guideline id	Tap an effusion now, or first stop the blood thinner or correct clotting tests?
+pulmon-045	guideline id	Act on a possible pneumothorax flagged on a portable chest X-ray before the formal read?
+pulmon-211	guideline id	Which step when a collapsed lung still leaks air after days of chest tube drainage?
+pulmon-047	guideline id	Which scan first when pulmonary embolism is suspected in pregnancy?
+pulmon-214	guideline id	Dissolve, remove by catheter or support a pregnant patient with shock from a lung clot?
+pulmon-219	guideline id	Use a direct oral anticoagulant for lung clot in a person with very high body weight?
+pulmon-222	guideline id	Continue a pregnancy in a patient with pulmonary arterial hypertension?
+pulmon-224	guideline id	List for liver transplant now or first treat raised lung artery pressure in cirrhosis?
+pulmon-026	guideline id	Start an antifibrotic, an immunosuppressant or both in progressive lung fibrosis?
+pulmon-029	Shared decision rests on values, so clinician decides; ids added	Offer yearly low-dose CT screening to a person who smokes or used to smoke?
+pulmon-028	No validated referral score; output is an action, not probability	Refer for lung transplant evaluation now in advancing pulmonary fibrosis?
+pulmon-212	No validated score for occult cancer search; output is an action	Search widely for hidden cancer after a lung clot with no clear trigger?
+pulmon-053	Oral or inhaled prostacyclin-pathway drug class was missing	Add sotatercept or an infused prostacyclin when pulmonary arterial hypertension is not at low risk?
+pulmon-162	Cited ISHLT reflux statement not found; joint rejection guideline covers it	Refer a lung recipient with reflux for antireflux surgery, or treat with drugs?
+pulmon-178	ATS guideline does not address ward versus ICU for acute failure	Start mask ventilation on the ward or in intensive care for obesity with acute high carbon dioxide?
+pulmon-198	Local policy cited although ACR chylothorax criteria exist	Which step for milky chest fluid when diet and drainage do not stop the leak?
+pulmon-109	Admission after blood gas is risk judgment, stage 5	Admit a person with a COPD flare-up, or treat at home?

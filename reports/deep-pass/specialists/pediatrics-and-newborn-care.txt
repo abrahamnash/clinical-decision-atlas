@@ -1,0 +1,44 @@
+pediatrics-and-newborn-care: specialist review of the deep pass
+
+COUNTS
+299 rows read. 227 accepted as they stand. 58 fixed, 1 dropped, 13 added. New total 311.
+Of the 58 fixes: 50 only attach a guideline id already on file (or remove a wrong one); 3 replace "Local policy"
+with a real body (rows 39, 128, 188); 3 correct "predict" used without a validated score (77, 188, 265);
+2 correct options (195 cooling at 33-35 weeks, 242 second seizure drug). Dropped 64 (same decision as 36).
+Added: retinopathy screening, HIV-exposed newborn medicines, breastfeeding with HIV, hepatitis B exposed newborn,
+first febrile seizure, croup disposition, hip ultrasound, high-flow oxygen in bronchiolitis, congenital hypothyroidism,
+tongue-tie, faltering weight (2026 AAP guideline was on file, B6, with no row), teen suicide-risk screen (D18 had no row),
+donor milk for preterm babies.
+
+FACTS LOOKED UP (7 lookups)
+1. Ceribell Clarity algorithm cleared by FDA for preterm and term newborns, 24 Nov 2025 (K252070); row 241 readiness 3 stands.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252070.pdf
+   https://www.medtechdive.com/news/ceribell-clearance-seizure-detection-neonates/806376/
+2. Hepatitis B birth dose: CDC adopted individual decision-making for babies of negative mothers 16 Dec 2025; babies of
+   positive or untested mothers still get vaccine within 12 hours; AAP keeps universal birth dose. Row 103 stands; row added for exposed babies.
+   https://www.cdc.gov/media/releases/2025/fact-sheet-hepatitis-b-immunization.html
+   https://www.aap.org/en/patient-care/hepatitis-b/hepatitis-b-vaccine-frequently-asked-questions/
+3. RSV: palivizumab left the US market at the end of 2025; clesrovimab is first-season only; nirsevimab alone for the second season. Rows 162-164 are current.
+   https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html
+   https://www.aafp.org/afp/afp-community-blog/rsv-season-is-here-monoclonal-antibodies-for-prophylaxis-in-infants
+4. 2026 pediatric FDA approvals: centanafadine (Simtriyo) for ADHD from age 6, 27 Jul 2026, a new nonstimulant; dolutegravir dispersible tablets from birth, Aug 2026. No row needed a change; ADHD rows say "nonstimulant" generically.
+   https://www.contemporarypediatrics.com/view/the-10-fda-approvals-that-defined-pediatric-care-in-2026
+   https://www.contemporarypediatrics.com/view/fda-news-in-pediatrics-august-2026
+5. Gender care: CMS final rule (11 Aug 2026, effective 13 Oct 2026) ends federal Medicaid and CHIP money for blockers, hormones and surgery in minors, with a taper period for hormones only; the hospital participation rule was shelved in July 2026. Rows 153-155 match.
+   https://www.ajmc.com/view/cms-final-rule-ends-federal-medicaid-chip-funding-for-youth-gender-affirming-care
+   https://www.npr.org/2026/07/13/nx-s1-5888586/transgender-gender-affirming-care-hhs
+6. AAP policy list 2026 searched for replaced guidelines: faltering weight guideline (March 2026) and iron deficiency report found; no new bronchiolitis, ear infection or ADHD guideline seen.
+   https://www.aap.org/en/policy/
+7. Cooling at 33-35 weeks: the trial on file (A3) reports no benefit and possible harm; the 2026 AAP report (A2) starts at 36 weeks. Row 195 option narrowed to research only. (From guides file; no new fetch.)
+
+NOT VERIFIED BY LOOKUP (from my own knowledge; please confirm)
+Sources named in the 13 added rows (AAP retinopathy screening, AAP febrile seizures, CPS croup, AAP hip dysplasia, AAP congenital hypothyroidism,
+AAP ankyloglossia, AAP donor milk, NIH perinatal HIV, CDC perinatal hepatitis B) and "APSA: necrotizing enterocolitis" on row 188 have no id on file.
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Row 195: confirm no centre should cool 33-35 week babies outside research after the 2025 trial.
+2. Rows 153-155 and 103: law and federal advice move month to month; recheck before any use.
+3. Rows 126, 218-220, 249-250, 266, 268 stay "Local policy" (newborn salts, shock, late sepsis, air leak, ventilation); confirm no North American guidance exists.
+4. The 13 added rows, above all HIV medicines for the newborn and breastfeeding with HIV; their sources carry no guideline id.
+5. Rows with readiness 2 on thin grounds: 248 (antifungal before cultures), 175 (Kawasaki high-risk score), 264 (surfactant threshold).
+6. Overlap pairs I kept: 192/193 (mild versus any brain injury cooling), 252/253 (stopping newborn antibiotics), 126/200 (high sodium).

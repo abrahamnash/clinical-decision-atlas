@@ -1,0 +1,27 @@
+Infectious disease: specialist review notes
+
+COUNTS
+301 rows read. Accepted as they stand: 193. Fixed: 107 (85 only attach a guideline id already on file; 22 change content). Dropped: 1 (row 294, same as 174). Added: 12.
+Content fixes: source body wrong or outdated 10 (rows 65, 82, 131, 248, 249, 250, 252, 255, 256 and 169 second source); missing newest option 4 (75, 169, 216, 222); near duplicates narrowed 2 (205 against 17; 283 against 195); non-action option 1 (26); readiness 2 without a score 1 (115); stage and kind 1 (251); problem name 2 (172, 175).
+Added: cryptococcal meningitis first drug plan; brain abscess antibiotics before aspiration; fever of unknown origin next test; rifampin with a kept joint replacement; Lyme heart block admission; COVID-19 preventive antiviral after exposure; bird flu test and treat; linezolid toxicity in resistant tuberculosis; shingles with weak immunity; chickenpox exposure protection; antibiotics into the ventricle; syphilis when penicillin cannot be used.
+
+FACTS LOOKED UP (11 searches, search results only, no pages opened)
+1. Doravirine/islatravir (Idvynso) FDA approved April 2026 for suppressed adults with no past failure or doravirine resistance. Row 108 option stands. https://www.merck.com/news/fda-approves-mercks-once-daily-idvynso-doravirine-islatravir/
+2. Bictegravir/lenacapavir (Bixlenvo) FDA approved 27 August 2026 for suppressed adults, including complex regimens. Row 109 option stands. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221104Orig1s000lbl.pdf
+3. Cefepime-zidebactam (Zaynich) FDA approved about 1 June 2026 for complicated urinary infection in adults. Added to row 222. https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220787Orig1s000ltr.pdf
+4. Tebipenem pivoxil (Utebzi), first oral carbapenem, FDA approved June 2026 for complicated urinary infection with limited oral alternatives. Added to row 216. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-oral-carbapenem-therapy-complicated-urinary-tract-infections
+5. Ensitrelvir (Xocova) FDA approved about 1 June 2026 for COVID-19 post-exposure prophylaxis from age 12, start within 72 hours. New row added. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=526acf60-abc3-2cc2-e063-6294a90affa6
+6. Tecovirimat for mpox: CDC page (updated March 2026) describes access through the CDC expanded-access protocol for eligible patients; no open trial route mentioned. Row 75 reworded. A CDC health advisory of 21 December 2026 reports rising clade I cases in the United States. https://www.cdc.gov/mpox/hcp/clinical-care/tecovirimat.html and https://www.cdc.gov/han/php/notices/han00535.html
+7. IDSA/ESCMID 2026 guidance on Staph aureus bacteremia (part 1, September 2026: risk stratification, diagnostic evaluation, duration) replaces the complicated/uncomplicated split. Six rows re-sourced; it is NOT in the guides file, so no id attached. https://www.guidelinecentral.com/insights/jul-2026-idsaescmid-sab-guideline-spotlight/
+8. ACR Appropriateness Criteria for sepsis imaging (2024) exist. Row 82 re-sourced from Local policy. https://acsearch.acr.org/docs/3188086/Narrative/
+9. CDC interim recommendations on avian influenza A(H5N1) cover testing, isolation and empiric antiviral treatment of exposed ill people. New row added. https://www.cdc.gov/bird-flu/prevention/hpai-interim-recommendations.html
+10. IDSA histoplasmosis update part 2 (September 2026) adds a statement on severe disease and children; rows 287 and 288 left as they are. https://www.contemporarypediatrics.com/view/faq-what-s-new-in-idsa-s-histoplasmosis-treatment-guidance-
+11. No new IDSA guideline surfaced for neutropenic fever, candidiasis, bacterial meningitis, skin infection, joint replacement infection or brain abscess; the old ones stay as sources.
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Staph aureus bloodstream rows 248 to 256: read the 2026 IDSA/ESCMID statements in full and confirm the 2-week question (252), PET imaging (249) and drug rows (253, 254) match; add the document to the guides file.
+2. Local policy rows left on purpose because no North American guidance was found: brain abscess (27, 29 and the new row), repeat cultures in gram-negative infection (208), call-back for a positive culture (212), Staph aureus in urine (251), fever of unknown origin (new). Confirm or name a body.
+3. Row 114 lists cabotegravir plus lenacapavir injections, an unlabeled pairing; confirm current HHS and IAS-USA wording supports it as an option.
+4. Row 169: I added one-month isoniazid plus rifapentine and merged the three-month isoniazid plus rifampin option; confirm against current CDC and HHS text.
+5. New 2026 drugs (tebipenem, cefepime-zidebactam, ensitrelvir, both new HIV pills) were confirmed from search results only; check each label for limits before any tool relies on them. Syphilis penicillin supply status in the new row was not looked up.
+6. 85 id attachments were made by matching title and coverage, not by reading each document; several documents on file are old (meningitis 2004, encephalitis 2008, line infection 2009, neutropenic fever 2010) or were never opened (C34, C35, D8, D20).

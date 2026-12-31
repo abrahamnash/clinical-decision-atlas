@@ -1,0 +1,25 @@
+Dermatology review: 242 rows read. Accepted as they stand 201, fixed 41, dropped 0, added 7.
+Fix types: guideline id on file not attached 17 (plus 5 rows with an id and another fault); oversight raised to C 5; inputs over six or duplicated 7; option missing or mislabeled 3; Local policy or mixed source replaced 5; readiness, task or kind corrected 4.
+Added: imaging for segmental hemangioma, isotretinoin blood tests, late antiviral for shingles, biopsy in adult vulvar lichen sclerosus, skin-predominant dermatomyositis, calciphylaxis before biopsy, linear or facial morphea.
+Not added because another specialty owns them in all.txt: chronic hives, patch testing, filler occlusion, neoadjuvant melanoma, propranolol for hemangioma, cancer search in dermatomyositis.
+
+Facts looked up (11 lookups):
+1. Upadacitinib is NOT FDA approved for hidradenitis; phase 3 Step-Up HS topline 14 Dec 2026, filing data expected 2027. Row 83 reworded. https://www.dermatologytimes.com/view/upadacitinib-hidradenitis-suppurativa-step-up-hs-phase-3-results
+2. Povorcitinib: EU approval Nov 2026 for hidradenitis, US decision expected early 2027; approved US biologics remain adalimumab, secukinumab, bimekizumab. https://www.managedhealthcareexecutive.com/view/povorcitinib-hidradenitis-suppurativa-approval
+3. Remibrutinib (Rhapsido) approved 30 Sep 2025 for adult chronic spontaneous urticaria; symptomatic dermographism added 7 Oct 2026. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218436Orig1s000Approv.pdf ; https://www.ajmc.com/view/fda-approves-first-symptomatic-dermographism-treatment
+4. No drug is FDA approved specifically for cutaneous lupus; litifilimab has breakthrough designation only (Jan 2026), phase 3 ongoing. Row 59 stands. https://www.dermatologytimes.com/view/fda-grants-breakthrough-therapy-designation-to-litifilimab-for-cutaneous-lupus-erythematosus
+5. Icotrokinra (Icotyde) approved 18 Mar 2026 for adults and age 12 and over weighing at least 40 kg. Rows 127 and 129 stand. https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220149Orig1s000ltr.pdf
+6. Nevisense PMA P150046 (2017): for lesions with features of melanoma when a dermatologist wants more information when considering biopsy; not acral, genital or mucosal sites. Row 225 readiness 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150046B.pdf
+7. Lacutamab not approved; confirmatory phase 3 only starting 2026. Row 209 stands. https://www.cancernetwork.com/view/fda-clears-phase-3-lacutamab-protocol-in-cutaneous-t-cell-lymphomas
+8. Difamilast 1% ointment (Adquey) approved 12 Feb 2026 for mild to moderate atopic dermatitis from age 2. Added to row 21. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=46c95e41-fa29-4e11-9d94-0fd4f0291c34
+9. Brepocitinib (Lisraya) approved 27 Aug 2026 for adult dermatomyositis, with JAK boxed warning. Used in new row. https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults
+10. Dupilumab for chronic spontaneous urticaria extended to ages 2 to 11 in Apr 2026; secukinumab reported approved for adolescent hidradenitis (headline only, not opened). https://www.ajmc.com/view/fda-approves-dupilumab-for-young-children-with-uncontrolled-csu ; https://www.dermatologytimes.com/view/pediatric-pipeline-update-key-approvals-and-label-expansions-you-may-have-missed-in-2026
+11. Q3 2026 review page opened: lists approvals by indication only (melanoma, dermatomyositis, superficial basal cell cancer, adolescent alopecia areata), no drug detail. https://www.dermatologytimes.com/view/dermatology-fda-and-pipeline-review-q3-2026-approvals-and-readouts
+
+A human specialist should check first:
+1. Row 91: is "Canadian Urological Association: male lichen sclerosus" a real guideline? I could not confirm it; row 33 cites an eye body (AAO conjunctivitis) for mucous membrane pemphigoid for want of a North American one.
+2. Rows 62, 63, 220: sources changed from Local policy to international or society guidance; 63 (DEBRA squamous cancer guideline) and the brepocitinib and immune globulin labels in the new dermatomyositis row are from my knowledge and one news lookup, not opened documents.
+3. Guideline ids I attached (22 rows) rest on the coverage notes and abstracts on file, not on full text; B23 is the 2018 Merkel version.
+4. Row 219: no North American body recommends a specific immune drug for toxic epidermal necrolysis; left as Local policy with immune globulin added.
+5. Skin basal and squamous cancer has 20 rows, melanoma 18, psoriasis 17: over the 14-per-problem cap used for writers; no pair was close enough to drop, but a human may wish to split or trim.
+6. Rows 49, 52, 53, 87 keep Local policy while pointing to European documents (A27, C25); new calciphylaxis row is also Local policy.

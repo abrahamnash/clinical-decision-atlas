@@ -1,0 +1,20 @@
+anesthesia-and-pain: specialist review
+Counts: 246 rows read; 186 accepted as they stand; 59 fixed (F); 1 dropped (D, row 212 same as row 90); 14 added (A). check.py review: OK (6 abbreviation NOTEs on existing wording: EEG, ACE, GLP-1; left).
+Commonest fault: a guideline on file fits the row but its id was not attached, or the attached id did not match the body named in source (48 of 59 fixes). Others: 2 "Local policy" rows where guidance exists (rows 4, 63), older source where a newer one is on file (65, 132), wrong stage/task (94), one duplicate.
+
+Facts looked up (7 searches, no pages opened)
+1. Andexxa (andexanet alfa): FDA safety communication 18 Dec 2025; US sales ended 22 Dec 2025, licence withdrawal requested. Rows 73 and 232 rightly omit it. https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa
+2. FDA alert on neurologic harm after sevoflurane in patients of maternal Venezuelan ancestry (MT-ND4 variant; concern for all volatile agents; July 2026), plus ASA/SPA communication 27 Jan 2026 and Canadian society advisory March 2026. Row 62 stands. https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerts-health-care-providers-cases-neurologic-complications-general-anesthesia-linked-genetic ; https://pedsanesthesia.org/?p=11318
+3. 2026 AHA/ACC perioperative guideline is a reaffirmation of the 2024 text, recommendations identical (Sept 2026). A2 attached to 14 rows. https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/09/29/12/22/Joint-Guideline
+4. Suzetrigine (Journavx): still acute pain only; a 2026 supplement revised the indication wording to include postoperative pain; no chronic or neuropathic indication. Row 157 stands. https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219209Orig1s009ltr.pdf
+5. Pain-procedure antithrombotic guidance: ASRA multisociety second edition (2018) still the ASRA document; ASIPP issued its own in 2024. New row cites ASRA with no id (not on file). https://rapm.bmj.com/content/rapm/43/3/225 ; https://pubmed.ncbi.nlm.nih.gov/39133736/
+6. ASA/APSF statement on elective surgery after COVID-19, last updated June 2023. Basis for a new row (not on file). https://www.apsf.org/news-updates/asa-and-apsf-joint-statement-on-elective-surgery-and-anesthesia-for-patients-after-covid-19-infection/
+7. ScanNav Anatomy Peripheral Nerve Block: De Novo DEN220024 (Oct 2022), 510(k) K232787 (2023); use is labelling anatomy before needle insertion. Row 137 maturity 3 stands. Nerveblox also cleared (K250818), same use. https://fda.innolitics.com/device/DEN220024 ; https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250818.pdf
+
+A human specialist should check first
+1. Row 62 (Venezuelan ancestry): evidence is moving; propofol also inhibits complex I, so "intravenous anesthesia" as the safe option needs review against the latest ASA/SPA text.
+2. Rows 105 and 106 (maturity 3, Acumen products): product names were not re-verified in this pass; confirm current FDA status and that "predict" matches the stated intended use.
+3. The 14 added rows, above all the two with no guideline on file (COVID timing; blood thinner before pain procedures) and the long-term opioid rows, which may overlap primary care or addiction files.
+4. Remaining "Local policy" rows (5, 27, 35, 57, 66, 70, 110-112, 114, 126, 131, 134, 154, 165, 173, 226, 229, 230, 243, 244): I found no North American guideline; row 27 keeps maturity 2 on the COLDS score with no society source.
+5. Guideline ids were attached from titles and coverage notes; several documents were opened as abstract or not at all (A3, A6, A22, C1, C17), so confirm each really addresses the row.
+6. Near pairs kept on purpose: 152/153 (defibrillator vs pacemaker), 18/211 (failed spinal, cesarean vs general), 195/196 (not waking vs focal deficit), 161/203 (spinal morphine in sleep apnea).

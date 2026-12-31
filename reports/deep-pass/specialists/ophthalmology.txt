@@ -1,0 +1,22 @@
+ophthalmology review notes
+
+COUNTS: 253 rows read. Accepted unchanged 134. Fixed 119 (16 substantive, 103 only to attach a guideline id already on file). Dropped 0. Added 11.
+Substantive fixes: rows 21, 37, 38, 46, 47, 103, 122, 126, 141, 185, 186, 190, 194, 224, 228, 243.
+Added: first treatment of idiopathic intracranial hypertension; biopsy or ultrasound for giant cell arteritis; drain or watch an abscess beside the orbit; trapped-muscle orbital floor fracture; failed preschool vision screen; eye exam interval in juvenile arthritis; eye syphilis and spinal tap; sickle cell new vessels; driving and reporting; routine tests before cataract surgery; eye exam in suspected abusive head injury.
+
+LOOKED UP (7 of 12 lookups used)
+- Low-dose atropine for child myopia is still NOT approved: complete response Oct 2025, advisory panel 30 Oct 2026, no approval. Rows 41-42 "compounded" stay correct. https://www.healio.com/news/optometry/20261030/fda-committee-considers-syd101-for-pediatric-myopia ; https://www.fda.gov/media/195929/download
+- Hydroxychloroquine 2025 revision: scan plus wide autofluorescence are primary tests, fields and electrical tests confirm; yearly tests may be deferred five years only without kidney disease, tamoxifen or older age at start. Rows 137-138 agree. https://retinatoday.com/articles/2026-oct/an-update-on-hydroxychloroquine-retinopathy-screening
+- Satralizumab (Enspryng) approved Oct 2026 for thyroid eye disease, injected at home; veligrotug (Lumvoa) approved mid-2026. Rows 224 and 228 updated. https://www.ophthalmologytimes.com/view/fourth-quarter-2026-fda-actions-in-eye-care-a-recap
+- 2026 approvals list: on-label eye bevacizumab (Lytenava) for wet macular degeneration; carbachol-brimonidine (Yuvezzi) and phentolamine (Ryzumvi) for near vision; no new geographic atrophy drug; no eye-disease AI authorization beyond those already cited. Rows 190 and 243 updated. https://glance.eyesoneyecare.com/stories/2026-12-17/your-rundown-2026-fda-approvals/
+- No FDA authorization found for an AI reader of retinopathy of prematurity (breakthrough status only), so row 211 stays at maturity 2. https://www.nei.nih.gov/about/news-and-events/news/tech-detects-cause-preemie-blindness-gets-federal-nod
+- Third-quarter 2026 recap page gave no product names (read in part only). https://www.ophthalmologytimes.com/view/fda-highlights-in-ophthalmology-third-quarter-2026
+Not looked up, from memory: the Academy reports cited in the new sources for rows 21 and 37, and the pediatric academy report on eye exams in child abuse.
+
+A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Rows 224 and 228: place of satralizumab against teprotumumab and veligrotug; label wording was seen only in news reports.
+2. Row 194: hyperbaric oxygen added as an option for central retinal artery occlusion; evidence is weak and access varies.
+3. "ACR" in sources means radiology in some rows and rheumatology in others (for example 89 and 192); the Atlas should spell one out.
+4. New sources on rows 21 and 37 and three added rows cite society reports from memory; confirm titles.
+5. The 103 id-only fixes link rows to practice patterns whose full text nobody opened (site terms); the link is by topic, not by checked content.
+6. Rows 128 and 129 (eyelid lump) and 43 and 45 (small choroidal tumor) overlap in part; kept as different decision points.

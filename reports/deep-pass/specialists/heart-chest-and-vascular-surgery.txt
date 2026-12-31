@@ -1,0 +1,23 @@
+heart-chest-and-vascular-surgery: specialist review
+Rows read: 246. Accepted as they stand: 155. Fixed: 91. Dropped: 0. Added: 15.
+Of the 91 fixes, 85 only attach a guideline id already on file (C2, C5, C6, C18, A1, A2, A12, A13, A26, B1, B3, B16 were the most often missed); 3 lower maturity (rows 6, 107, 148: no validated score for that question); 2 correct the source (36, 78); 1 moves a row to the right problem (65).
+16 "Local policy" rows were checked; none has a North American guideline on file that fits, so all were left (20, 38, 42, 43, 45, 63, 64, 82, 114, 115, 116, 189, 203, 217, 221, 234).
+Added rows fill gaps a surgeon would notice: surgical or catheter valve for aortic stenosis, mechanical or tissue valve, tricuspid repair at left-sided surgery, early repair of silent mitral leak, silent carotid narrowing, drugs before lung cancer surgery, chronic gut artery narrowing, emphysema volume reduction, lung hypertension from old clots, rib fixation, first treatment of achalasia, silent hiatal hernia, chemotherapy or chemoradiation for esophageal adenocarcinoma, first dialysis access, massive coughing of blood.
+
+Lookups (8 web searches, no pages opened)
+1. Viz AAA: FDA 510(k) K223443, triage of abdominal CT angiograms for suspected aneurysm. Row 3 maturity 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223443.pdf
+2. BriefCase-Triage for aortic dissection: K222329, renewed K251406 (May 2025). Row 22 maturity 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251406.pdf
+3. Trilogy valve: PMA P250024 approved 17 March 2026, native three-leaflet aortic regurgitation at high surgical risk. Row 46 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250024B.pdf
+4. CREST-2 (NEJM, Nov 2025): stenting plus drugs beat drugs alone at 4 years (2.8% v 6.0%); endarterectomy did not reach significance (3.7% v 5.3%). New carotid row added. https://pubmed.ncbi.nlm.nih.gov/41269206/
+5. SAPIEN 3 approved for severe aortic stenosis without symptoms, May 2025 (not given its own row; cardiology decides it). https://www.acc.org/latest-in-cardiology/articles/2025/05/01/16/09/fda-update-agency-approves-tavr-for-asymptomatic-severe-as
+6. AMDS Hybrid Prosthesis: full PMA P250055 on 26 June 2026 (was a humanitarian exemption since Dec 2024); label limited to malperfusion. Row 26 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250055B.pdf
+7. ESOPEC: chemotherapy around surgery gave longer survival than chemoradiation before it in adenocarcinoma (median 66 v 37 months). New esophageal row added; ASCO guideline on file (2020) predates it. https://pubmed.ncbi.nlm.nih.gov/40632972/
+8. Nivolumab, pembrolizumab and durvalumab all carry FDA indications before or around surgery for resectable lung cancer. New lung row added. https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-neoadjuvantadjuvant-nivolumab-resectable-non-small-cell-lung-cancer
+
+For a human specialist to check first
+- New rows cite bodies from memory, not lookup: Canadian Thoracic Society (clot lung hypertension), EAST and Chest Wall Injury Society (rib fixation), ACR (hemoptysis), CMS and FDA Zephyr label (emphysema), ASCO stage III lung cancer.
+- Carotid rows: the SVS guideline on file (2022) predates CREST-2; option order in the new silent-narrowing row and row 54 may need to change when SVS updates.
+- The 16 Local policy rows, above all 114 to 116 (leak, conduit ischemia, chyle leak after esophagectomy) and 38 (cold arm): confirm no society document applies.
+- Ids attached without opening the documents: A1 for endocarditis timing (134, 135, 139), C2 for rows 15 and 16, A26 for the heart pump rows, B16 for 211 to 214.
+- Overlap by design: new mechanical-or-tissue row against row 48 (Ross for a young adult); rows 79 and 177 (pump after heart surgery).
+- Row 84 starts with "When" (format rule) and cites a lung-pressure statement for canal defect timing; row 235 (pacemaker wires) sits under thoracic outlet. Both left unchanged.

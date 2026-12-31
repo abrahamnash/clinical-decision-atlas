@@ -1,0 +1,26 @@
+oncolo-073	no validated score exists for this choice	Use a gene-matched drug now or finish standard treatment first for a rare gene change?
+oncolo-072	Choosing Wisely campaign closed in 2023	Give more chemotherapy to someone who now spends over half the day in bed?
+oncolo-075	guideline id	Which first drugs for metastatic or recurrent cervical cancer?
+oncolo-076	option contradicted question; supportive care option was missing	Which second drug when cervical cancer grows after chemotherapy and immunotherapy?
+oncolo-006	ACR brain tumor imaging criteria cover this; id attached	Is a growing spot in a previously radiated brain area tumor regrowth or radiation damage?
+oncolo-007	no validated model picks the modality; not a probability	Use focused radiation, whole-brain radiation, or a brain-active drug for new brain metastases?
+oncolo-009	alternative when MRI is impossible missing; ACR ids attached	Add yearly breast MRI to screening mammography?
+oncolo-054	guideline id	Is the risk of distant spread low enough to leave out chemotherapy in hormone-positive early breast cancer?
+oncolo-104	Ontario in-situ guideline missing; preference-sensitive omission needs oversight C	Give or leave out radiation after lumpectomy for in-situ duct cancer?
+oncolo-115	guideline id	Continue, lower or stop the anticoagulant six months after a cancer clot?
+oncolo-137	FDA methylene blue serotonin warning missing from source	Stop ifosfamide and give methylene blue when a patient becomes confused during the infusion?
+oncolo-138	guideline id	Which next step when vomiting breaks through despite full prevention after chemotherapy?
+oncolo-142	NCI late effects summary covers this; id attached	Start growth hormone in a short child who has survived a brain tumor or brain radiation?
+oncolo-152	guideline id	Offer surgery to clear colorectal cancer that has spread to the abdominal lining?
+oncolo-021	treatment choice belongs to stage 6	Give chemotherapy after surgery for stage II colon cancer?
+oncolo-159	SGO guideline covers recurrence drugs; id attached	Which drug when endometrial cancer grows after platinum chemotherapy?
+oncolo-189	guideline id	Biopsy the kidney before steroids when creatinine climbs on a checkpoint inhibitor?
+oncolo-191	guideline id	Give high-dose steroids with antivirals for new confusion on a checkpoint inhibitor?
+oncolo-195	guideline id	Admit tonight for drooping eyelids, weak neck or breathlessness on a checkpoint inhibitor?
+oncolo-220	guideline id	Start a brain-active HER2 drug first or radiate small brain metastases that cause no symptoms?
+oncolo-044	guideline id	Does localized prostate cancer carry enough spread risk to justify adding hormone therapy to radiation?
+oncolo-047	guideline id	Do a sentinel node biopsy for a thin melanoma?
+oncolo-261	guideline id	Is a person with treatment-resistant melanoma fit enough for tumor-infiltrating cell therapy?
+oncolo-270	lurbinectedin, a standard second-line drug, was missing	Which drug when small cell lung cancer returns after chemotherapy and immunotherapy?
+oncolo-276	thoracic surgery consensus on lung metastases exists; id attached	Remove lung metastases from a bone or soft tissue sarcoma?
+oncolo-290	Canadian germ cell guideline covers this; id attached	Which first chemotherapy for metastatic germ cell cancer?

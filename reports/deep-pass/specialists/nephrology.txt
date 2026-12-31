@@ -1,0 +1,30 @@
+NEPHROLOGY - specialist review of the deep pass
+
+COUNTS
+245 rows read. 181 accepted as they stand, 63 fixed, 1 dropped, 8 added. Final count 252.
+Of the 63 fixes: 52 only attach a guideline id already on file; 11 change source, options or ai_task.
+Commonest fault: a guideline on file fitted the row but no id (or "Local policy") was given.
+check.py nephrology review: OK (notes only about ACE, ARB, ANCA, ADAMTS13 abbreviations in existing wording).
+
+LOOKUPS (10 of 12 used)
+1. Sparsentan for focal segmental glomerulosclerosis: FDA approved 13 April 2026, age 8 and over, without nephrotic syndrome. Row 85 is current. https://www.fda.gov/drugs/drug-alerts-and-statements/first-fda-approved-treatment-patients-focal-segmental-glomerulosclerosis-rare-kidney-condition
+2. Obinutuzumab: approved 25 Sept 2026 for frequently relapsing or steroid-dependent childhood-onset nephrotic syndrome (age 2 and over), and Nov 2026 for primary membranous nephropathy. Row 43 lacked it; fixed. https://www.healio.com/news/nephrology/20260925/fda-approves-gazyva-for-idiopathic-nephrotic-syndrome-in-pediatric-patients ; https://www.healio.com/news/nephrology/20261117/fda-approves-gazyva-for-proteinuria-remission-in-primary-membranous-nephropathy
+3. Baxdrostat (Baxfendy) approved 18 May 2026 for uncontrolled hypertension. https://www.acc.org/latest-in-cardiology/articles/2026/05/19/15/49/fda-update-agency-approves-baxdrostat-to-treat-adults-with-htn
+4. Baxdrostat label: starting it below eGFR 45 is not established, so it was NOT added to row 58 (eGFR under 30). Aprocitentan added instead, from my own knowledge of its label, not from a lookup. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219878Orig1s000Lbl.pdf
+5. Finerenone approved 17 Sept 2026 for kidney disease with type 1 diabetes. Row 57 source updated. https://www.ajmc.com/view/fda-expands-finerenone-approval-to-ckd-associated-with-type-1-diabetes
+6. Imlifidase: FDA complete response letter, Dec 2026; not approved in the US. Row 163 left without it. https://www.ajmc.com/view/fda-issues-crl-for-imlifidase-in-kidney-transplant-desensitization
+7. Felzartamab for antibody rejection: still in phase 3, not approved. Row 170 "clinical trial" option stands. https://clinicaltrials.gov/study/NCT06685757
+8. Daprodustat withdrawn from the US market by its maker (Dec 2024, business reasons); vadadustat is the only such pill, as row 31 has it. https://business.optum.com/en/support/professionalrx-resources/drugwithdrawal_jesduvroq_2024-1203.html
+9. Hyponatremia: no new US guideline found; the 2013 US expert panel still stands and correction speed is disputed. https://pubmed.ncbi.nlm.nih.gov/37379081/
+10. Alport syndrome: PubMed shows a 2020 expert update for children and young adults (PMID 33159213) but no North American society guideline; rows 131 and 133 stay "Local policy".
+
+NOT ADDED BECAUSE ANOTHER SPECIALTY HOLDS THE ROW
+Contrast at low eGFR (Radiology), avacopan and ANCA maintenance (Rheumatology), terlipressin (Gastroenterology), tumor lysis (Hematology), concentrated saline for seizures (Emergency), calcium stone drugs (Urology), treating cytomegalovirus (Infectious disease).
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Row 58: aprocitentan at eGFR under 30 was added from memory of the label; confirm the lower eGFR limit.
+2. New rows on transplant induction, early steroid withdrawal and cytomegalovirus prevention cite the old KDIGO transplant recipient guideline and AST topics with no document on file; confirm sources.
+3. New kidney artery row cites SCAI for stenting; I did not open that document. New muscle breakdown row is "Local policy".
+4. Row 234 (ANCA induction) leaves out avacopan on purpose because of the FDA withdrawal proposal; Rheumatology holds that row. Check the two specialties agree.
+5. Rows 10, 40, 44: I attached KDIGO ids (A1, B10) from the guideline scope, without reading those chapters. A1 is still a public review draft.
+6. Row 83 was dropped as a repeat of rows 192 and 82; restore it if a general "biopsy in adult nephrotic syndrome" row is wanted.

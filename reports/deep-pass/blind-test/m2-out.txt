@@ -1,0 +1,24 @@
+m2-01|Right|Real IR decision; biliary-enteric history, gas and pain trend separate postembolization syndrome from abscess; options and clinician-decides oversight sound.|
+m2-02|Right|NaviCam ProScan De Novo (DEN230027, Jan 2024) is exactly this use; full-video review kept; B oversight matches labeling.|
+m2-03|Right|Real post-lung-transplant airway decision; ISHLT consensus exists; inputs drive dilation versus stent versus surgery.|
+m2-04|Right|Real admission safety decision; drug identity, sedation, heat, MRI and withdrawal risk all change the answer.|
+m2-05|Right|Matches FDA safety communication and SIR guidance; indication resolved, anticoagulation and dwell time drive retrieval.|
+m2-06|Right|Standard treat-and-extend interval decision; fluid, hemorrhage, recurrence interval and only-eye status are the true drivers.|
+m2-07|Right|Real oncology decision at ECOG 3; reversible cause, chemosensitive tumor and goals properly listed; clinician decides.|
+m2-08|Needs a fix|Decision and options are sound pediatric orthopedics, but it is filed under the wrong problem (clubfoot).|Change problem to "Leg length discrepancy in a child"; keep options and inputs.
+m2-09|Right|Hypothenar hammer syndrome; options match practice; no society guideline exists so local policy is acceptable.|
+m2-10|Right|Real primary care triage; red flags listed are the correct ones; options complete; clinician decides.|
+m2-11|Right|Adenoma management per ACG focal liver lesion guidance; size, sex, subtype and hormones drive the choice.|
+m2-12|Right|Real decision; injection-to-arthroplasty interval and rapidly destructive disease correctly included; guidelines current.|
+m2-13|Needs a fix|Real decision with sound options, but the cited practice parameter does not address boost versus retransplant.|Replace source with PIDTC and EBMT/ESID Inborn Errors Working Party guidance (plus PBMTC late-effects consensus for SCID).
+m2-14|Right|Real candidacy decision; BMI limits, frailty, wait time and living donor change the answer; options include GLP-1 and referral.|
+m2-15|Right|AHA/ASA 2022 supports intraventricular thrombolysis with a drain as reasonable; stability and vascular lesion exclusion correctly required.|
+m2-16|Right|ABA burn shock guideline recommends selective intraocular pressure monitoring; canthotomy option present; inputs appropriate.|
+m2-17|Needs a fix|Real decision, but options omit classes the cited guideline lists, and the 2018 guideline is dated.|Add IL-12/23 inhibitor (ustekinumab), abatacept and apremilast to options; add GRAPPA 2021 and EULAR 2023 as sources; set stage 6.
+m2-18|Right|Matches CDC outbreak control: 21-day exclusion or readmission after prompt vaccination, subject to state law.|
+m2-19|Right|AUA-consistent: alpha-blocker then trial without catheter; precipitants, drained volume and prior retention predict success.|
+m2-20|Right|Real test-choice decision; STS expert consensus on esophageal perforation now exists; options are the three real modalities.|
+m2-21|Right|RPA shared decision-making guidance covers AKI; time-limited trial and conservative paths included; values-based, clinician decides.|
+m2-22|Right|Real special-care dentistry decision; consent, urgency and anesthetic risk drive it; options span the realistic range.|
+m2-23|Right|Matches AAP: reassess at 48-72 hours, amoxicillin-clavulanate, ceftriaxone, tympanocentesis; still the current guideline.|
+m2-24|Right|HRS consensus supports magnet inhibition pending reprogramming; consent, device magnet response and device-team access are key.|

@@ -1,0 +1,50 @@
+psychi-072	guideline id	Get an ECG or cardiology review before starting a stimulant?
+psychi-003	guideline id	Choose a standard stimulant or another drug for ADHD?
+psychi-074	guideline id	Continue the stimulant when tics appear or worsen in a child?
+psychi-075	guideline id	Keep prescribing a stimulant when misuse or sharing is suspected?
+psychi-077	guideline id	Which next drug when the first stimulant fails or is not tolerated?
+psychi-079	guideline id	Give an injected benzodiazepine soon after an olanzapine injection when agitation continues?
+psychi-082	guideline id	Admit a pregnant patient who drinks daily and wants to stop?
+psychi-007	guideline id	Treat alcohol withdrawal at home rather than in hospital?
+psychi-009	guideline id	Add phenobarbital or move to ICU when withdrawal worsens despite benzodiazepines?
+psychi-086	guideline id	Change treatment when heavy drinking returns on naltrexone tablets?
+psychi-089	guideline id	Treat new restlessness as akathisia, or as worsening psychosis?
+psychi-092	guideline id	Stop benztropine that was started with an antipsychotic?
+psychi-097	guideline id	Search for illness before treating sudden behavior change in a non-speaking autistic person?
+psychi-012	guideline id	Start an antipsychotic for severe aggression in an autistic child?
+psychi-101	guideline id	Stop the antidepressant alone or also start a mood drug when mania appears on treatment?
+psychi-105	guideline id	Stop lithium after years without a mood episode?
+psychi-019	guideline id	Admit a patient with borderline personality disorder after repeated self-harm?
+psychi-128	guideline id	Add a serotonin drug for selective mutism in a young child when therapy stalls?
+psychi-010	guideline id	Treat a child's anxiety disorder with therapy, medicine or both?
+psychi-130	guideline id	Which next step when a child stays anxious on a serotonin drug?
+psychi-034	guideline id	Screen a child or teenager without symptoms for depression at a routine visit?
+psychi-159	guideline id	Stop the antidepressant after a teenager has recovered from depression?
+psychi-036	guideline id	Stop the antidepressant when a teenager becomes restless or agitated soon after starting?
+psychi-160	guideline id	Which next step when the first antidepressant fails in a depressed teenager?
+psychi-037	guideline id	Admit a patient with anorexia to a medical ward?
+psychi-188	guideline id	Test for infection or brain inflammation when obsessions start overnight in a child?
+psychi-192	guideline id	Diagnose opioid use disorder, or only physical dependence, in a patient on long-term prescribed opioids?
+psychi-067	guideline id	Choose buprenorphine or methadone for a pregnant patient using fentanyl?
+psychi-194	guideline id	Which opioid treatment should start before release from jail or prison?
+psychi-199	guideline id	Split or raise the methadone dose when withdrawal returns late in pregnancy?
+psychi-200	guideline id	Switch from methadone to buprenorphine by low-dose overlap, or taper methadone first?
+psychi-201	guideline id	Lower methadone or switch to buprenorphine when the QT interval lengthens?
+psychi-044	guideline id	Which medicine should be started for opioid use disorder?
+psychi-229	guideline id	Bring a violent, out-of-control child to the emergency department tonight?
+psychi-060	guideline id	Let a suicidal teenager go home with family rather than admit?
+psychi-062	guideline id	Refer a teenager who uses cannabis often to specialist treatment?
+psychi-070	guideline id	Which stop-smoking medicine for a smoker with serious mental illness?
+psychi-251	guideline id	Change the plan when a patient still smokes after several weeks of varenicline?
+psychi-071	guideline id	Lower the clozapine or olanzapine dose when a patient stops smoking?
+psychi-050	guideline id	Refer a teenager with mild or brief psychotic symptoms to an early psychosis program?
+psychi-138	guideline id	Prescribe a stimulant, benzodiazepine or buprenorphine by video without an in-person visit?
+psychi-008	approved drug disulfiram missing from options	Which medicine should be started to reduce or stop drinking?
+psychi-090	no validated score for this question; guideline id	Start an antipsychotic when the baseline QT interval is already long?
+psychi-096	switch to a serotonin-norepinephrine drug missing	Which next step when generalized anxiety persists after two serotonin drugs?
+psychi-043	clomipramine missing from options	Which next step when obsessive-compulsive symptoms persist on a serotonin antidepressant?
+psychi-055	two choices in one question; setting is row 223; stage	Taper a long-term benzodiazepine, or continue it with regular risk review?
+psychi-215	treatment choice, so stage 6 not 4	Start an antipsychotic in a child under 13 who reports hallucinations?
+psychi-236	AAN functional seizures guideline exists; not local policy	Which treatment for functional seizures once video EEG has confirmed the diagnosis?
+psychi-249	no validated score for teenage level of care; guideline id	Send a teenager with a substance use disorder to residential care or treat at home?
+psychi-119	source was not a body; nothing national exists	Ask for a firearm removal order for a patient in crisis?

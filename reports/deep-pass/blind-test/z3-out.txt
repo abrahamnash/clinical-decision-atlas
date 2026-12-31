@@ -1,0 +1,25 @@
+z3-01|Needs a fix|Real refractive-surprise decision with sound inputs and options, but it is a treatment choice, not monitoring.|Change stage from 8 to 6 (choose treatment).
+z3-02|Right|Follow-up skeletal survey at about two weeks is a real ACR/AAP decision; inputs and alternatives are realistic.|
+z3-03|Right|B and C findings and KIT allele burden properly drive hematology referral in systemic mastocytosis; NCCN is the right body.|
+z3-04|Right|Norwood, hybrid, transplant and comfort care are the true options for hypoplastic left heart; clinician and parents decide.|
+z3-05|Right|Real screening decision; Fetal EchoScan (BrightHeart) holds FDA 510(k) clearances as a concurrent reading aid for second-trimester exams.|
+z3-06|Right|Values-laden rehab admission decision; survival, tolerance and goals drive it; options and CMS coverage source fit.|
+z3-07|Right|Drug classes and deciding facts are sound; centanafadine (Simtriyo) was FDA-approved July 2026 for age 6 and older.|
+z3-08|Right|Refractory status epilepticus choice is real; convulsive versus nonconvulsive and hemodynamics drive it; options realistic.|
+z3-09|Right|ASH 2020 guideline addresses exchange versus simple transfusion for acute chest syndrome; inputs and options are correct.|
+z3-10|Right|Real end-of-life urology decision resting on values; options complete; clinician decides with patient.|
+z3-11|Right|Steroid-induced hypogonadism management is real; LH, fertility wish and mood drive it; options match practice.|
+z3-12|Right|Prolonged rhythm monitoring after cryptogenic stroke is guideline-backed; validated AF-prediction scores exist; options realistic.|
+z3-13|Right|EAST 2022 guideline exists and conditionally advises against routine vaccination after embolization; options and inputs fit.|
+z3-14|Right|Liver transplant for propionic acidemia cardiomyopathy is a real, rare decision; inputs and options are appropriate.|
+z3-15|Right|Osgood-Schlatter versus avulsion, tumor, infection or hip disease; red flags listed correctly determine imaging.|
+z3-16|Needs a fix|Real decision, but the 2023 ACR/AAHKS guideline turns on modifiable risks that are absent from the inputs and options.|Add inputs BMI, diabetes control, nicotine use; add options "Delay to optimise a risk factor" and "Partial knee replacement".
+z3-17|Right|Outpatient dialysis for AKI needing dialysis is real; recovery signs listed drive schedule; CMS and KDIGO are relevant.|
+z3-18|Right|Regimens for PD-L1 negative or low disease are correct and current; ivonescimab is still not FDA-approved.|
+z3-19|Right|Common primary care dilemma; options are honest and complete; clinician decides; AI limited to extraction.|
+z3-20|Right|ACR Appropriateness Criteria cover this; abscess suspicion, eGFR and hardware properly drive contrast use.|
+z3-21|Right|Matches AAD guidance and Mohs appropriate-use factors; site, size, histology and immune status drive choice.|
+z3-22|Needs a fix|Real airway decision, but it omits medical treatment with close observation, which is often correct for angioedema or epiglottitis.|Add option "Medical treatment with monitored observation in intensive care, airway equipment at bedside"; add input "likely cause".
+z3-23|Needs a fix|Real dialysis decision with good options, but a drug label is not the guidance for anticoagulation strategy.|Replace source with KDIGO: acute kidney injury (anticoagulation for dialysis) and European Best Practice hemodialysis guidance; keep heparin label as secondary.
+z3-24|Right|Heat-induced thrombosis after ablation is covered by the 2023 SVS/AVF/AVLS guideline; extent-based options are appropriate.|
+z3-25|Right|Second look versus non-echo-planar diffusion MRI is the real follow-up choice; inputs and options correct.|

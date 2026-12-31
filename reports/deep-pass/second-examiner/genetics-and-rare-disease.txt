@@ -1,0 +1,60 @@
+geneti-155	no SMFM cystic hygroma statement found; ACOG bulletin attached	Offer fetal diagnosis for increased neck fluid when the fetal DNA screen is normal?
+geneti-017	predict and maturity 2 without a score for procedure choice	Confirm a high-risk fetal DNA blood screen with placental sampling, amniocentesis or testing after birth?
+geneti-158	cited ACMG mosaicism statement does not exist	Go on to amniocentesis when placental sampling shows a mix of normal and abnormal cells?
+geneti-167	no validated model for transplant choice in adults	Offer donor transplant to a man with a new brain lesion from adrenoleukodystrophy?
+geneti-170	guideline id	Bring in a child with fever days after enzyme was given through a brain device?
+geneti-173	guideline id	Choose placental sampling, amniocentesis or testing after birth in a fragile X premutation carrier?
+geneti-138	guideline id	Bring in a newborn with a high 17-hydroxyprogesterone screen today, or repeat the sample?
+geneti-177	guideline id	Order full clinical BRCA testing after a negative consumer DNA test in a person with family cancer?
+geneti-178	guideline id	Limit intensive care when a rapid genome result predicts early death or severe disability?
+geneti-027	maturity 2 without a validated score for this question	Order exome or genome sequencing first, or a chromosome microarray and fragile X test?
+geneti-141	guideline id	Test DPYD before fluorouracil or capecitabine, and reduce the dose if a variant is found?
+geneti-190	guideline id	Which heart check for a woman who carries a Duchenne gene change and feels well?
+geneti-191	guideline id	Treat sudden breathlessness or confusion after a fall as fat embolism in a boy with Duchenne?
+geneti-028	guideline id	Order gene sequencing or a muscle biopsy when the deletion test is negative in suspected Duchenne?
+geneti-029	guideline id	Start steroids now in a young boy with Duchenne, and which steroid?
+geneti-192	guideline id	Give stress-dose steroids at home, or in hospital, to a vomiting boy on daily steroids for Duchenne?
+geneti-142	lipid society consensus is the direct source, now attached	Order gene testing and family screening for very high LDL cholesterol?
+geneti-035	maturity 2 without a validated score for this question	Order a polyposis gene panel based on the number of bowel adenomas found so far?
+geneti-210	guideline id	Choose a fast test or wait for a fuller one when a legal time limit on ending the pregnancy is near?
+geneti-211	guideline id	Send a fetal bone gene panel when long bones are very short, or look for placental growth failure first?
+geneti-004	maturity 2 without a validated score for this question	Stop breast milk before confirmation when a newborn screen suggests galactosemia?
+geneti-215	maturity 2 without a validated score for this question	Restrict milk for an infant with the Duarte form of galactosemia?
+geneti-043	maturity 2 without a validated score for this question	Accept the diagnosis when blood spot enzyme is low but gene testing finds only one clear variant?
+geneti-007	AAOS publishes no femoral head osteonecrosis guideline	Choose core decompression, hip replacement or no surgery for femoral head osteonecrosis?
+geneti-221	guideline id	Remove a growing liver adenoma in type I disease, or keep scanning?
+geneti-144	guideline id	Give targeted hereditary angioedema treatment for swelling with no hives?
+geneti-078	guideline id	Offer BRCA gene testing to a person without cancer because of family history?
+geneti-224	guideline id	Keep breast screening going in a gene carrier who is pregnant or breastfeeding?
+geneti-233	guideline id	Start a blood thinner for atrial fibrillation or a clot despite frequent nosebleeds?
+geneti-236	ACMG has no tyrosinemia type I guideline	List for liver transplant when a nodule or rising AFP appears in tyrosinemia type 1 on nitisinone?
+geneti-081	guideline id	Advise against pregnancy, or for surgery first, in a woman with Marfan or Loeys-Dietz syndrome?
+geneti-082	guideline id	Scan parents, siblings and children of a person with aortic disease when the gene test finds nothing?
+geneti-083	guideline id	Order an aortopathy gene panel for a wide aorta, or make a clinical diagnosis without it?
+geneti-084	segment is the wrong task; no validated model	Offer preventive aortic root surgery now, or keep imaging, in Marfan or Loeys-Dietz syndrome?
+geneti-238	guideline id	Which drug to slow aortic widening in a child or adult with Marfan or Loeys-Dietz syndrome?
+geneti-085	guideline id	Plan vaginal birth or cesarean in a pregnant woman with an enlarged aorta?
+geneti-244	guideline id	Test young children now when a parent carries a TP53 variant?
+geneti-087	maturity 2 without a validated score for this question	Go straight to inherited gene testing when a bowel tumor lacks MLH1 protein, or test the tumor further?
+geneti-267	guideline id	Place a pacemaker early for mild heart block in Kearns-Sayre syndrome?
+geneti-090	maturity 2 without a validated score for this question	Start with blood gene testing or go to muscle biopsy when mitochondrial disease is suspected?
+geneti-257	surveillance of a well carrier is stage 1	Which scan plan for a well carrier of an SDHB, SDHD or related gene variant?
+geneti-098	maturity 2 without a validated score for this question	Reanalyze a negative exome, or move to a test that finds repeats, deletions or RNA effects?
+geneti-099	maturity 2 without a validated score for this question	Repeat hereditary cancer testing in a person whose older or narrower test was negative?
+geneti-280	maturity 2 without a validated score for this question	Send an NF1 gene test or wait and watch in a child with only cafe-au-lait spots?
+geneti-282	radiosurgery option missing; guideline attached	Try bevacizumab, surgery or watching when hearing fades from both-side ear nerve tumors?
+geneti-107	guideline id	Investigate brittle bone disease alongside a child protection report in an infant with several fractures?
+geneti-293	guideline id	Watch or remove kidney tumors in Birt-Hogg-Dube or inherited papillary kidney cancer?
+geneti-111	guideline id	Start night breathing support in Pompe disease before daytime breathing failure appears?
+geneti-116	classify and maturity 2 without a validated score	Offer an exon-skipping drug to a boy with Duchenne muscular dystrophy?
+geneti-150	options ignored the vaccine and breast milk question	Isolate the baby and stop live vaccine and breast milk after an abnormal newborn immune screen?
+geneti-119	guideline id	Send a genetic sample after a sudden unexplained death in a young person?
+geneti-151	guideline id	Start a gene silencer or a stabilizer in a carrier of a TTR variant with early nerve or heart signs?
+geneti-152	guideline id	Offer heart surgery and intensive care, or comfort-focused care, to a newborn with trisomy 18 or 13?
+geneti-123	maturity 2 without a validated score for this question	Send a blood test for an inherited variant when tumor sequencing finds a cancer gene change?
+geneti-126	guideline id	Send an ammonia level now in an adult newly confused after childbirth, steroids or fasting?
+geneti-015	guideline id	Refer a child with a urea cycle disorder for early liver transplant, or continue diet and drugs?
+geneti-327	guideline id	Continue or stop intensive care for a newborn in long deep coma from very high ammonia?
+geneti-205	pre-test decision, not follow-up stage	Advise a healthy person to settle life or disability insurance before predictive gene testing?
+geneti-038	pre-test decision, not follow-up stage	Test a healthy child for an adult-onset condition because a parent asks?
+geneti-277	choosing fetal tests is stage 3	Which pregnancy plan for a woman with myotonic dystrophy whose fetus may be affected?

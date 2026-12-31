@@ -1,0 +1,37 @@
+neurol-002	oversight B though delay in acute stroke can maim	Add perfusion CT or MRI to select treatment when a stroke is found on waking or late?
+neurol-070	guideline id	Attempt clot removal when the blocked brain artery is medium-sized or distal?
+neurol-009	guideline id	Get an emergency spine MRI tonight for new leg weakness when back pain is absent?
+neurol-082	Local policy though ACR covers vascular cord imaging	Is a slowly worsening swollen cord a dural fistula rather than myelitis?
+neurol-083	maturity 2 without a validated score; proposed criteria only	Is sudden leg weakness with a normal first spine MRI a spinal cord stroke?
+neurol-087	guideline id	Accept a normal early MRI as ruling out stroke in constant dizziness?
+neurol-089	guideline id	Plan for tracheostomy ventilation, or for comfort care, before breathing fails?
+neurol-011	stage 9 wrong; choosing a feeding tube is treatment choice	Plan a feeding tube before breathing weakness makes the procedure unsafe?
+neurol-107	guideline id	Which drugs to stop when MRI shows posterior reversible brain swelling?
+neurol-012	guideline id	Refer for carotid surgery or stenting within days of a stroke or transient attack?
+neurol-109	guideline id	Give thrombolysis for acute stroke when an earlier MRI showed many microbleeds or surface iron?
+neurol-016	maturity 2 without a validated score for test choice	Order Alzheimer biomarkers in mild cognitive impairment, and which kind first?
+neurol-127	guideline id	Which tests to add when dementia starts before age 65?
+neurol-138	source omitted the AAN guideline on this exact choice	Choose botulinum toxin or an oral drug for neck dystonia?
+neurol-150	guideline id	Which contraception for a woman taking lamotrigine or an enzyme-inducing antiseizure drug?
+neurol-153	source is a patient page that does not address this	Which way to give seizure drugs when a patient with epilepsy cannot swallow or is fasting?
+neurol-166	maturity 2 without a score for recurrence after late seizure	Start long-term antiseizure treatment after one late seizure following a stroke?
+neurol-167	guideline id	Give more sedatives for a long shaking spell that looks functional, or hold back?
+neurol-029	guideline id	Send a new headache for emergency brain imaging, or manage without a scan?
+neurol-177	named foundation publishes no guidance; none exists in North America	Do an untargeted blood patch, or search for the leak first, in spontaneous spinal fluid leak?
+neurol-178	named foundation publishes no guidance; none exists in North America	Drain a subdural collection or treat the spinal fluid leak first when both are present?
+neurol-184	guideline id	Treat chorea in Huntington disease, or leave it alone?
+neurol-186	guideline id	Stop the transporter-blocking drug when mood drops during chorea treatment?
+neurol-030	source omitted the real AAN and Child Neurology Society guideline	Use hormone therapy or vigabatrin first for infantile spasms?
+neurol-192	source omitted the real AAN and Child Neurology Society guideline	Which treatment next when spasms or the EEG pattern persist after two weeks of the first drug?
+neurol-199	guideline id	Which antiplatelet plan after a stroke from severe narrowing of a brain artery?
+neurol-216	stage 8 wrong; starting prevention is a treatment choice	Start long-term prevention after a first attack, or only if a relapse follows?
+neurol-046	guideline id	Close a patent foramen ovale after a stroke with no other cause?
+neurol-258	guideline id	Get an emergency MRI with vessel imaging in a child with sudden one-sided weakness?
+neurol-048	guideline id	Use an implanted heart monitor after a stroke with no cause found?
+neurol-273	guideline id	Give an anticoagulant for a stroke of unknown source when the left atrium looks diseased?
+neurol-276	guideline id	Change the antiplatelet plan when a stroke happens on daily aspirin?
+neurol-050	guideline id	Is a patient who stays confused after a convulsion still seizing on EEG?
+neurol-290	cited body does not address immune treatment of new refractory status	Start immune treatment before results return in new refractory status with no cause found?
+neurol-303	guideline id	Get an MRI soon after a transient attack when the first CT is normal?
+neurol-306	guideline id	Stop the second antiplatelet drug after about three weeks, or continue longer?
+neurol-307	AAN guideline missing from source; question folded two choices	Which first drug for trigeminal neuralgia?

@@ -1,0 +1,41 @@
+neuros-089	guideline id	Close an infected brain aneurysm now, or give antibiotics and rescan?
+neuros-004	guideline id	Remove a large brain metastasis, or use radiosurgery alone?
+neuros-096	guideline id	Remove the largest of several brain metastases and radiate the rest?
+neuros-097	guideline id	Start a full-dose anticoagulant for a new clot when a brain metastasis has bled?
+neuros-006	guideline id	Get an emergency spine MRI tonight for back pain with new bladder or saddle symptoms?
+neuros-107	guideline id	Which test when cauda equina syndrome is suspected and MRI is unsafe or not available?
+neuros-008	guideline id	Is neck cord compression on MRI the cause of this patient's walking and hand problems?
+neuros-115	guideline id	Look for another cause when walking does not improve after neck decompression?
+neuros-010	guideline id	Which first scan should a young child with a possible neck injury have?
+neuros-133	guideline id	Start heparin to prevent clots the day after craniotomy, or stay with leg pumps?
+neuros-020	guideline id	Shift to comfort-focused care when glioblastoma returns?
+neuros-153	guideline id	Operate during pregnancy for a disc herniation causing worsening leg weakness?
+neuros-165	guideline id	Is new weakness or speech trouble after bypass surgery from too little or too much blood flow?
+neuros-166	guideline id	Add bypass surgery to regular transfusion for moyamoya in a child with sickle cell disease?
+neuros-188	guideline id	Which emergency step for vision loss on waking from face-down spine surgery?
+neuros-192	guideline id	Offer surgery instead of a long-term dopamine drug for a small prolactinoma?
+neuros-042	guideline id	Remove an infected shunt fully, or treat with the shunt in place?
+neuros-207	guideline id	Is new headache in a pregnant woman with a shunt from preeclampsia or shunt failure?
+neuros-221	guideline id	Biopsy a suspected chordoma or bone cancer of the spine locally, or refer first?
+neuros-047	guideline id	Drain a spinal epidural abscess, or treat with antibiotics alone?
+neuros-226	guideline id	Stabilize the spine in vertebral infection, or rely on antibiotics and a brace?
+neuros-048	guideline id	Refer a painful spinal metastasis to a surgeon as unstable before radiation?
+neuros-050	guideline id	Decompress the spinal cord before radiation when a metastasis presses on it?
+neuros-231	guideline id	Which treatment when cord compression returns at a spine level already radiated?
+neuros-237	guideline id	Clip and remove the clot together when a ruptured aneurysm causes a large brain clot?
+neuros-051	guideline id	Clip or coil a ruptured brain aneurysm?
+neuros-052	guideline id	Place a ventricular drain in a drowsy patient with a ruptured aneurysm before it is secured?
+neuros-238	guideline id	Repair a ruptured aneurysm tonight, or first thing in the morning?
+neuros-239	guideline id	Repair the aneurysm in a deeply comatose or very old patient, or give comfort care?
+neuros-240	guideline id	Treat vessel spasm from inside the arteries when raised blood pressure isn't enough?
+neuros-241	guideline id	Clamp the ventricular drain early, wean it slowly, or place a permanent shunt?
+neuros-053	guideline id	Is new confusion days after an aneurysm bleed due to narrowed brain arteries?
+neuros-062	guideline id	Retreat a coiled aneurysm that has partly reopened on follow-up imaging?
+neuros-058	guideline id	Restart a blood thinner after a chronic subdural hematoma was drained?
+neuros-069	guideline id	Explore a damaged limb nerve that shows no recovery, or keep waiting?
+neuros-098	steroid or bevacizumab for radiation damage option missing	Which local treatment when a brain metastasis is growing again after radiosurgery?
+neuros-110	stage: sequencing two operations is a treatment choice, not prevention	Decompress the neck before hip, knee or other planned surgery in cervical myelopathy?
+neuros-087	IDSA ventriculitis guideline does not address bone flap infection	Remove an infected skull bone flap, or clean the wound and keep it?
+neuros-036	filed under a one-row problem; belongs with perioperative spine care	Return to the operating room for new leg weakness hours after spine surgery?
+neuros-154	epidural steroid injection, a usual step before surgery, was missing	Operate for lumbar stenosis without a slip that limits walking, or keep to exercise therapy?
+neuros-206	shunt X-rays, part of the usual first workup, were missing	Which first scan for a suspected shunt failure?

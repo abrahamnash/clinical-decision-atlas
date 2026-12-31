@@ -1,0 +1,33 @@
+toxico-003	guideline id	Refer a patient with acetaminophen liver failure to a transplant center tonight?
+toxico-087	guideline id	Send for an emergency X-ray, with honey on the way, a child who may have swallowed a button battery?
+toxico-021	chronic digoxin row filed under wrong problem	Give digoxin antibody fragments to an older adult with long-term digoxin toxicity?
+toxico-144	AHA poisoning guidance has no inhalant section	Avoid epinephrine and use a beta blocker for a dangerous rhythm after sniffing solvent?
+toxico-108	question gives a drug: kind drug, stage 6	Give naloxone to a responder who feels faint after touching suspected fentanyl?
+toxico-217	antivenom index is a registry, not guidance	Which way to get antivenom for a bite from a captive foreign snake?
+toxico-095	bedside glucose splits the workup of a sleepy toddler	Scan the head of a very sleepy toddler, or test the urine for cannabis first?
+toxico-130	guideline id	Which treatment for a long QT with runs of torsades after a drug overdose?
+toxico-133	guideline id	Admit, or stop the product and retest, for liver injury from a supplement?
+toxico-156	guideline id	Use smaller epinephrine doses in cardiac arrest caused by a local anesthetic?
+toxico-157	guideline id	Discharge from the clinic once local anesthetic toxicity symptoms have settled?
+toxico-062	guideline id	Act on a raised total urine arsenic, or order speciation after a seafood-free period?
+toxico-031	guideline id	Admit a patient whose vomiting began many hours after eating wild mushrooms?
+toxico-170	guideline id	Add silibinin, penicillin or acetylcysteine for suspected death cap poisoning?
+toxico-035	guideline id	Start buprenorphine before discharge after an opioid overdose?
+toxico-036	guideline id	Start buprenorphine at standard, high or gradual low doses in a fentanyl user?
+toxico-185	guideline id	Which opioid plan for a ward patient with acute pain and fentanyl withdrawal?
+toxico-186	guideline id	Which treatment for a patient in withdrawal who refuses buprenorphine?
+toxico-188	guideline id	Remove the breathing tube once organophosphate secretions settle, or wait?
+toxico-197	guideline id	Which reversal for a patient bleeding from long-acting rat poison?
+toxico-198	guideline id	Stop high-dose oral vitamin K weeks or months after rat poison, or continue?
+toxico-218	guideline id	Discharge a person with a pit viper bite and no swelling, or watch longer?
+toxico-049	guideline id	Perform fasciotomy for a tense swollen limb after snakebite, or give more antivenom first?
+toxico-220	guideline id	Schedule more antivenom after control of a pit viper bite, or give only if swelling returns?
+toxico-221	guideline id	Give more antivenom when clotting tests worsen days later without bleeding?
+toxico-222	guideline id	Restart antivenom after an allergic reaction during the infusion?
+toxico-223	guideline id	Repeat clotting tests after discharge from a treated rattlesnake bite?
+toxico-230	guideline id	Treat palpitations and agitation days after a thyroid hormone overdose, or watch?
+toxico-240	guideline id	Which next drug for repeated seizures after eating water hemlock?
+toxico-053	guideline id	Give an antidote now or wait for test results when the poison is unknown?
+toxico-246	guideline id	Add charcoal blood filtering or immune suppression early after paraquat?
+toxico-247	guideline id	Add dialysis or lipid emulsion for shock after glyphosate weedkiller?
+toxico-248	guideline id	Alkalinize the urine or dialyze for 2,4-D weedkiller poisoning?

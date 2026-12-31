@@ -1,0 +1,30 @@
+pathol-002	ASH diagnosis guideline missing from source; ids attached	Send amyloid tissue for mass spectrometry, or accept stain-based typing?
+pathol-011	guideline id	Which follow-up test should a positive HPV screen trigger?
+pathol-061	guideline id	Send the antibody test for heparin-induced low platelets, or is the clinical score low enough to skip?
+pathol-085	ASH has no such guideline; ISTH publishes it	Phone broken red cells on a smear as a possible clotting emergency?
+pathol-093	guideline id	Which tests come first when pancreatic cyst fluid is scarce?
+pathol-095	guideline id	Report cancer in this chest or belly fluid, or call the cells reactive or uncertain?
+pathol-103	guideline id	Advise removal or imaging follow-up for a papilloma or radial scar without atypia on needle biopsy?
+pathol-104	guideline id	Add an HPV-specific test to p16 for squamous cancer in a neck node with no known primary?
+pathol-109	guideline id	Cancel an inherited clotting-risk panel ordered during a new clot?
+pathol-110	guideline id	Send von Willebrand tests, an inhibitor test or both for a newly low factor VIII?
+pathol-117	guideline id	Rush a cytomegalovirus stain tonight on biopsies from severe steroid-resistant colitis?
+pathol-120	guideline id	Report dysplasia in a colitis patient's biopsy now, or get a second pathologist first?
+pathol-127	guideline id	How far to match red cells beyond ABO and D in sickle cell disease?
+pathol-131	guideline id	Keep repeating antibody strength tests in this pregnancy, or refer for fetal monitoring now?
+pathol-139	guideline id	Which check for a tacrolimus or cyclosporine level that does not fit the patient?
+pathol-140	newer Pituitary Society consensus missing from source	Test for large inactive prolactin before reporting a raised prolactin?
+pathol-141	guideline id	Dilute and rerun a surprisingly normal prolactin or tumor marker when the tumor is large?
+pathol-153	Canadian recontact advisory missing from source	Contact past patients when the meaning of their gene variant changes?
+pathol-155	guideline id	Add a p57 stain or genotyping when miscarriage tissue might be a molar pregnancy?
+pathol-157	guideline id	Which tumor tests, and in what order, for a new endometrial cancer biopsy?
+pathol-167	guideline id	Confirm a newborn's abnormal hemoglobin screen by repeat analysis or a gene test?
+pathol-176	guideline id	Which testosterone test for a woman, a child or a man near the lower limit?
+pathol-186	guideline id	Is a trace of blasts in a child's spinal fluid leukemia, or blood from the needle?
+pathol-189	guideline id	Call this well-formed liver cell tumor benign or cancer, or add tests first?
+pathol-031	usual first step, early tretinoin advice, was missing	Phone suspected promyelocytic leukemia tonight, before gene tests confirm it?
+pathol-043	guideline id	Is the 10-year risk of spread high enough to intensify treatment of this localized prostate cancer?
+pathol-239	guideline id	Add calcitonin testing when thyroid needle cells hint at medullary cancer?
+pathol-240	guideline id	Rush a BRAF test tonight when a thyroid sample looks like anaplastic cancer?
+pathol-244	guideline id	Report this death to FDA as possibly caused by transfusion?
+pathol-251	guideline id	Which newborn sample to test for drug exposure before birth, or none at all?

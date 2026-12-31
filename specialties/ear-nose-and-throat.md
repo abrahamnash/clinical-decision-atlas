@@ -4,14 +4,23 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ear-nose-and-throat.md)
 
-**71 decisions across 29 clinical problems.** Open a problem to see its decisions, in order of care.
+**251 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 31 · 🔺 Clinician decides: 40
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 119 · 🔺 Clinician decides: 132
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute middle ear infection</b> (2)</summary>
+<summary><b>Acute middle ear infection</b> (4)</summary>
+
+**🔺 Admit a patient with an ear infection who becomes dizzy or suddenly loses hearing?**
+
+- *When:* Triage
+- *Options:* Admit for intravenous antibiotics, scan and ear drainage / Same-day specialist hearing test and drainage / Spinal tap and meningitis treatment now
+- *It depends on:* headache or stiff neck, inner ear loss on tuning fork or test, jerking eye movements, swelling behind ear, suspected cholesteatoma, weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-072`, reviewed by an AI specialist</sub>
 
 **🟡 Call a child's eardrum bulging on this ear video and arrange a visit?**
 
@@ -20,7 +29,17 @@
 - *It depends on:* child at least 6 months old, bulging visible on video, ear tubes or past ear surgery, suspected foreign body, fever and ear pain, image quality
 - *AI today:* Authorized product, such as Tyto Insights for Eardrum Bulging Detection
 - *Guidance to check:* AAP: acute otitis media
+- *Documents:* [The diagnosis and management of acute otitis media](https://doi.org/10.1542/peds.2012-3488) (2013)
 - <sub>`ear-001`, reviewed by an AI specialist</sub>
+
+**🔺 Give a blood thinner for a brain vein clot caused by a child's mastoiditis?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics and drainage alone / Add heparin before or soon after surgery / Delay heparin and repeat the scan
+- *It depends on:* clot size and spread, bleeding on scan, surgery planned within a day, drowsiness or vision loss, platelet count, clotting disorder
+- *AI today:* Early research
+- *Guidance to check:* ASH: pediatric venous thromboembolism
+- <sub>`ear-073`, reviewed by an AI specialist</sub>
 
 **🔺 Operate now for acute mastoiditis, or give intravenous antibiotics with ear drainage first?**
 
@@ -34,7 +53,7 @@
 </details>
 
 <details>
-<summary><b>Acute sinusitis</b> (2)</summary>
+<summary><b>Acute sinusitis</b> (5)</summary>
 
 **🔺 Explore the nose now for invasive fungal sinusitis in a patient with weak immunity?**
 
@@ -45,6 +64,25 @@
 - *Guidance to check:* IDSA: aspergillosis; NCCN: prevention and treatment of cancer-related infections
 - <sub>`ear-003`, reviewed by an AI specialist</sub>
 
+**🟡 Look for a tooth cause of a one-sided cheek sinus infection?**
+
+- *When:* Choose tests
+- *Options:* Dental exam with cone-beam CT / Nasal scope and sinus CT first / Dental and sinus care planned together / Treat the sinus alone
+- *It depends on:* foul one-sided drainage, recent upper dental work or implant, tooth pain, cheek sinus only on CT, failed antibiotics
+- *AI today:* Early research
+- *Guidance to check:* AAE: maxillary sinusitis of endodontic origin
+- <sub>`ear-074`, reviewed by an AI specialist</sub>
+
+**🟡 Test immunity or allergy in an adult with four or more sinus infections a year?**
+
+- *When:* Choose tests
+- *Options:* Scope or CT during the next attack / Antibody levels with vaccine response / Allergy testing / Allergy and antibody tests together
+- *It depends on:* symptom-free gaps between attacks, attack proven by scope or CT, pneumonia or ear infections too, asthma or allergy, immune-lowering drugs, migraine features
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult sinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025)
+- <sub>`ear-075`, reviewed by an AI specialist</sub>
+
 **🔺 Drain an orbital abscess from sinusitis in a child now, or try antibiotics first?**
 
 - *When:* Choose treatment
@@ -52,12 +90,31 @@
 - *It depends on:* vision and pupil, eye movement and bulging, abscess size and site on CT, age, brain symptoms, change over 24 to 48 hours
 - *AI today:* Early research
 - *Guidance to check:* AAP: acute bacterial sinusitis in children; ACR: sinusitis imaging in children
+- *Documents:* [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in…](https://doi.org/10.1542/peds.2013-1071) (2013)
 - <sub>`ear-004`, reviewed by an AI specialist</sub>
+
+**🔺 Drain the sinuses the same day when infection has spread to the brain or forehead bone?**
+
+- *When:* Choose treatment
+- *Options:* Sinus and brain drainage together / Brain drainage first / Sinus drainage with antibiotics alone / Antibiotics with early repeat MRI
+- *It depends on:* drowsiness or seizure, collection size on MRI, forehead swelling, clot in a brain vein, sinus involved, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-076`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Adult hearing loss</b> (3)</summary>
+<summary><b>Adult hearing loss</b> (12)</summary>
+
+**🔺 Watch, patch or operate on an eardrum torn by a blow, blast or cotton swab?**
+
+- *When:* Triage
+- *Options:* Keep dry and recheck in weeks / Patch in clinic / CT and urgent ear surgery review / Antibiotic drops for a dirty wound
+- *It depends on:* vertigo or jerking eye movements, inner ear loss on hearing test, facial weakness, clear fluid leak, hole size, dirty water exposure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-077`, reviewed by an AI specialist</sub>
 
 **🟡 Order an MRI for hearing loss that is worse in one ear?**
 
@@ -65,17 +122,29 @@
 - *Options:* MRI of inner ear canals / Repeat hearing test in 6 months / Brainstem response test when MRI is unsafe
 - *It depends on:* size of difference between ears, word score, one-sided tinnitus, noise history, balance or facial symptoms, MRI-unsafe implant
 - *AI today:* Early research
-- *Guidance to check:* ACR: hearing loss and vertigo imaging; AAO-HNS: age-related hearing loss
+- *Guidance to check:* CNS: vestibular schwannoma screening; ACR: hearing loss and vertigo imaging
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003426) (2026); [ACR Appropriateness Criteria® Hearing Loss and/or Vertigo](https://doi.org/10.1016/j.jacr.2018.09.020) (2018); [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024)
 - <sub>`ear-005`, reviewed by an AI specialist</sub>
 
-**🟡 Suggest over-the-counter hearing aids, prescription aids or neither?**
+**🔺 Choose a cochlear implant, cross-over aid or bone conduction device for one-sided deafness in an adult?**
 
 - *When:* Choose treatment
-- *Options:* Over-the-counter aids / Prescription aids fitted by audiologist / Medical exam first / Assistive listening device
-- *It depends on:* adult age, perceived severity, one-sided loss, ear drainage or vertigo, sudden change, dexterity and cost
+- *Options:* Cochlear implant / Cross-over hearing aid / Bone conduction device / No device with communication strategies
+- *It depends on:* years of deafness, hearing in the better ear, hearing nerve present on MRI, bothersome tinnitus, word score in the poor ear, commitment to training
 - *AI today:* Early research
-- *Guidance to check:* FDA: over-the-counter hearing aids; AAO-HNS: age-related hearing loss
-- <sub>`ear-006`, reviewed by an AI specialist</sub>
+- *Guidance to check:* American Cochlear Implant Alliance: single-sided deafness; FDA: cochlear implant labeling
+- *Documents:* [American Cochlear Implant Alliance Task Force Guidelines for Clinical Assessment and…](https://doi.org/10.1097/aud.0000000000001260) (2022); [Premarket approval letter P960058/S167, HiResolution Bionic Ear System](https://www.accessdata.fda.gov/cdrh_docs/pdf/P960058S167A.pdf) (2026)
+- <sub>`ear-078`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead with a cochlear implant in an adult over 80, or stay with hearing aids?**
+
+- *When:* Choose treatment
+- *Options:* Implant under general anesthesia / Implant under local anesthesia with light sedation / Refit aids and add a remote microphone
+- *It depends on:* word score in each ear with fitted aids, anesthesia risk, memory test result, balance and falls, support for training, personal goals
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: age-related hearing loss; American Cochlear Implant Alliance: adult candidacy
+- *Documents:* [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024); [American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear…](https://doi.org/10.1002/lary.30879) (2024)
+- <sub>`ear-079`, reviewed by an AI specialist</sub>
 
 **🟡 Refer an adult who struggles with hearing aids for cochlear implant evaluation?**
 
@@ -84,12 +153,79 @@
 - *It depends on:* word score in better ear, average tone threshold, aids well fitted, years of deafness, one-sided deafness, cognition and goals
 - *AI today:* Validated tools
 - *Guidance to check:* AAO-HNS: age-related hearing loss; CMS: cochlear implantation
+- *Documents:* [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024); [American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear…](https://doi.org/10.1002/lary.30879) (2024)
 - <sub>`ear-007`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a dry, long-standing hole in the eardrum, or leave it?**
+
+- *When:* Choose treatment
+- *Options:* Keep dry and watch / Eardrum repair surgery / Patch in clinic for a small hole / Hearing aid
+- *It depends on:* hearing level in each ear, infections per year, wish to swim, hole size and edge, skin growing in, only hearing ear
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-080`, reviewed by an AI specialist</sub>
+
+**🟡 Suggest over-the-counter hearing aids, prescription aids or neither?**
+
+- *When:* Choose treatment
+- *Options:* Over-the-counter aids or hearing aid software on earbuds / Prescription aids fitted by audiologist / Medical exam first / Assistive listening device
+- *It depends on:* adult age, perceived severity, one-sided loss, ear drainage or vertigo, sudden change, dexterity and cost
+- *AI today:* Early research
+- *Guidance to check:* FDA: over-the-counter hearing aids; AAO-HNS: age-related hearing loss
+- *Documents:* [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024)
+- <sub>`ear-006`, reviewed by an AI specialist</sub>
+
+**🔺 Treat hearing loss from otosclerosis with stapes surgery, a hearing aid or watching?**
+
+- *When:* Choose treatment
+- *Options:* Stapes surgery / Hearing aid / Repeat hearing tests without treatment / Cochlear implant evaluation when word scores are poor
+- *It depends on:* air-bone gap on hearing test, inner ear hearing level, only hearing ear, Meniere disease or canal opening on CT, job needing balance or diving, fitness and preference
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-081`, reviewed by an AI specialist</sub>
+
+**🟡 Which wax removal method for a blocked ear canal, or leave the wax alone?**
+
+- *When:* Choose treatment
+- *Options:* Softening drops with or without irrigation / Manual removal with instruments / Refer for microscope cleaning / Leave harmless wax alone
+- *It depends on:* symptoms or eardrum hidden, eardrum hole or past ear surgery, blood thinner use, diabetes or weak immunity, narrow canal, able to report symptoms
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: earwax
+- *Documents:* [Clinical Practice Guideline (Update): Earwax (Cerumen Impaction)](https://doi.org/10.1177/0194599816671491) (2017)
+- <sub>`ear-082`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat the MRI when one-sided hearing loss worsens after a normal scan?**
+
+- *When:* Monitor
+- *Options:* Repeat MRI of inner ear canals / Repeat hearing test on a set date / Blood tests for autoimmune disease or syphilis / Treat as Meniere disease
+- *It depends on:* contrast and quality of first scan, months since that scan, speed of change, new facial or balance symptoms, attacks that come and go, exam for other causes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-083`, reviewed by an AI specialist</sub>
+
+**🟡 Which hearing checks for an adult on cisplatin or a long aminoglycoside course?**
+
+- *When:* Monitor
+- *Options:* High-pitch hearing test before each cycle or weekly / Test at start and end only / Bedside ear emission and balance checks / Test only if symptoms appear
+- *It depends on:* baseline hearing test done, planned total dose, kidney function, other ear-toxic drugs, new ringing or unsteadiness, too ill for a booth test
+- *AI today:* Early research
+- *Guidance to check:* ASHA: ototoxicity monitoring; AAA: ototoxicity monitoring
+- *Documents:* [Audiological ototoxicity monitoring guidelines: a review of current evidence and appraisal of…](https://doi.org/10.1080/14992027.2023.2278018) (2024)
+- <sub>`ear-084`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when a cochlear implant user's hearing suddenly drops?**
+
+- *When:* Monitor
+- *Options:* Swap outside parts and reprogram / Device integrity test plus CT / Same-day care for device infection / Revision surgery
+- *It depends on:* outside parts swapped, device integrity test, skin redness or swelling over implant, fever, recent head injury, facial twitching or pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-085`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Airway obstruction</b> (5)</summary>
+<summary><b>Airway obstruction</b> (11)</summary>
 
 **🔺 Remove an object from a child's nose or ear now, or refer for removal under anesthesia?**
 
@@ -98,7 +234,17 @@
 - *It depends on:* button battery or magnet, sharp or soft object, time in place, failed attempts, eardrum injury, cooperation
 - *AI today:* Early research
 - *Guidance to check:* National Capital Poison Center: button battery ingestion and injury
+- *Documents:* [Battery Ingestion Triage and Treatment Guideline](https://www.poison.org:443/battery/guideline) (2018)
 - <sub>`ear-008`, reviewed by an AI specialist</sub>
+
+**🟡 Scope during exercise, or treat as asthma, in an athlete with noisy breathing?**
+
+- *When:* Choose tests
+- *Options:* Scope during exercise / Speech and breathing therapy trial / Exercise asthma test first / Both tests before more inhalers
+- *It depends on:* noise on breathing in, peaks at full effort, relief within minutes of stopping, inhaler response, lung function result, throat tightness
+- *AI today:* Early research
+- *Guidance to check:* CHEST: inducible laryngeal obstruction
+- <sub>`ear-086`, reviewed by an AI specialist</sub>
 
 **🔺 Scope the airway of an infant with noisy breathing, or watch growth at home?**
 
@@ -106,7 +252,7 @@
 - *Options:* Awake office scope / Operating room airway endoscopy / Watch with weight checks / Reflux treatment trial
 - *It depends on:* age at onset, feeding and weight gain, blue or apnea spells, prior intubation, worse lying flat, skin hemangioma
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* International Pediatric Otolaryngology Group: laryngomalacia
 - <sub>`ear-009`, reviewed by an AI specialist</sub>
 
 **🔺 Take a child with a choking episode but normal X-ray for bronchoscopy?**
@@ -115,7 +261,8 @@
 - *Options:* Rigid bronchoscopy now / Low-dose chest CT first / Observe and re-examine
 - *It depends on:* witnessed choking, one-sided wheeze or quiet breath sounds, food type, persistent cough, age, oxygen level
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* ACR: ingested or aspirated foreign body in children
+- *Documents:* [ACR Appropriateness Criteria® Ingested or Aspirated Foreign Body-Child](https://doi.org/10.1016/j.jacr.2025.12.013) (2026)
 - *Also faced in:* [Emergency medicine](emergency-medicine.md)
 - <sub>`ear-010`, reviewed by an AI specialist</sub>
 
@@ -126,21 +273,68 @@
 - *It depends on:* degree and length of narrowing, distance from vocal cords, cause such as intubation or vasculitis, months since last dilation, breathing limit, fitness
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ear-060`, draft</sub>
+- <sub>`ear-060`, reviewed by an AI specialist</sub>
+
+**🔺 Intubate an adult with epiglottitis now, or watch closely in intensive care?**
+
+- *When:* Choose treatment
+- *Options:* Intensive care with antibiotics and repeat scope / Awake intubation in the operating room / Awake tracheostomy
+- *It depends on:* noisy breathing or distress, drooling and sitting upright, swelling and abscess on scope, speed of onset, diabetes, oxygen level
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-087`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a baby's floppy larynx, or keep watching?**
+
+- *When:* Choose treatment
+- *Options:* Feeding changes with weight checks / Add reflux drug trial / Trim the floppy tissue / Tracheostomy or breathing support
+- *It depends on:* weight gain, blue or apnea spells, chest pulling in, oxygen level, nerve or heart disease, second airway problem on scope
+- *AI today:* Early research
+- *Guidance to check:* International Pediatric Otolaryngology Group: laryngomalacia
+- <sub>`ear-088`, reviewed by an AI specialist</sub>
+
+**🔺 Which airway plan for an adult with both vocal folds paralyzed?**
+
+- *When:* Choose treatment
+- *Options:* Watch with rescue plan / Tracheostomy / Laser widening of the gap / Stitch one fold aside for now
+- *It depends on:* noisy breathing at rest, cause and chance of recovery, weeks since thyroid surgery, aspiration, voice needs, fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-089`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step for a baby who keeps failing removal of the breathing tube?**
+
+- *When:* Choose treatment
+- *Options:* Steroid and another attempt / Balloon dilation or cricoid split / Tracheostomy / Early windpipe reconstruction
+- *It depends on:* scope findings, weight, oxygen and pressure needs, number of failed attempts, nerve or heart disease, small jaw
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-090`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a hemangioma narrowing a baby's windpipe?**
+
+- *When:* Choose treatment
+- *Options:* Propranolol with monitoring / Propranolol plus steroid / Scope removal or steroid injection / Tracheostomy
+- *It depends on:* degree of narrowing, noisy breathing at rest, beard-area skin marks, heart or brain artery defects, low blood sugar or wheeze risk, response in 48 hours
+- *AI today:* Early research
+- *Guidance to check:* AAP: infantile hemangiomas
+- *Documents:* [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019)
+- <sub>`ear-091`, reviewed by an AI specialist</sub>
 
 **🔺 Secure the airway in the operating room, at the bedside or by neck incision for upper airway swelling?**
 
 - *When:* Dose and deliver
-- *Options:* Awake scope intubation in operating room / Bedside intubation with surgeon ready / Awake tracheostomy / Emergency cricothyrotomy
-- *It depends on:* stridor and drooling, voice change, oxygen level, floor of mouth or tongue swelling, scope findings, speed of worsening
+- *Options:* Medical treatment with close watch in intensive care / Awake scope intubation in operating room / Bedside intubation with surgeon ready / Awake tracheostomy / Emergency cricothyrotomy
+- *It depends on:* likely cause, stridor and drooling, voice change, oxygen level, floor of mouth or tongue swelling, scope findings, speed of worsening
 - *AI today:* Early research
 - *Guidance to check:* ASA: difficult airway management
+- *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022); [Canadian Airway Focus Group updated consensus-based recommendations for management of the…](https://doi.org/10.1007/s12630-021-02008-z) (2021)
 - <sub>`ear-011`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Balance rehabilitation</b> (3)</summary>
+<summary><b>Balance rehabilitation</b> (6)</summary>
 
 **🟡 Which balance function tests, if any, for dizziness with a normal bedside exam?**
 
@@ -149,7 +343,16 @@
 - *It depends on:* episodic or constant symptoms, hearing difference between ears, positional test result, bouncing vision when walking, ototoxic drug exposure, planned ear surgery or injection
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ear-061`, draft</sub>
+- <sub>`ear-061`, reviewed by an AI specialist</sub>
+
+**🟡 Which tests for a child with repeated dizzy spells?**
+
+- *When:* Choose tests
+- *Options:* Hearing test plus symptom diary / Vestibular function tests / ECG first / Brain MRI
+- *It depends on:* spell length, headache or family migraine, fainting with effort, hearing loss or implant, unsteady walk or odd eye movements, late walking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-092`, reviewed by an AI specialist</sub>
 
 **🟡 Name long-lasting dizziness as postural-perceptual dizziness, vestibular migraine or uncompensated loss?**
 
@@ -158,7 +361,7 @@
 - *It depends on:* 3 months of symptoms, worse upright or with visual motion, migraine features, vestibular test results, anxiety, triggering event
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ear-062`, draft</sub>
+- <sub>`ear-062`, reviewed by an AI specialist</sub>
 
 **🟡 Refer for vestibular therapy after inner ear balance loss, or wait for natural recovery?**
 
@@ -167,12 +370,138 @@
 - *It depends on:* weeks since onset, one or both sides affected, falls, ongoing use of vertigo-suppressing drugs, vision or foot sensation loss, daily activity limits
 - *AI today:* Early research
 - *Guidance to check:* APTA: vestibular rehabilitation for peripheral vestibular hypofunction
-- <sub>`ear-063`, draft</sub>
+- *Documents:* [Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: An Updated Clinical Practice…](https://doi.org/10.1097/npt.0000000000000382) (2022)
+- <sub>`ear-063`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a lasting rocking feeling after a cruise or flight, or wait for it to settle?**
+
+- *When:* Choose treatment
+- *Options:* Reassure and recheck in weeks / Visual-motion retraining at a specialist center / Migraine-type or antidepressant drug / Short low-dose sedative trial
+- *It depends on:* days since travel, relief while riding in a car, migraine, anxiety or depression, age and falls, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-093`, reviewed by an AI specialist</sub>
+
+**🟡 Which plan for lasting loss of balance function in both ears?**
+
+- *When:* Choose treatment
+- *Options:* Supervised gaze and balance therapy with home safety plan / Gene, immune and brain tests for the cause / Refer to a vestibular implant trial
+- *It depends on:* cause such as gentamicin, bouncing vision when walking, falls, hearing level, numb feet or poor sight, clumsy limbs on exam
+- *AI today:* Early research
+- *Guidance to check:* APTA: vestibular rehabilitation for peripheral vestibular hypofunction
+- *Documents:* [Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: An Updated Clinical Practice…](https://doi.org/10.1097/npt.0000000000000382) (2022)
+- <sub>`ear-094`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood hearing loss</b> (5)</summary>
+<summary><b>Bleeding neck and airway crisis</b> (4)</summary>
+
+**🔺 Admit for artery imaging tonight after a small bleed that stopped in a radiated neck?**
+
+- *When:* Triage
+- *Options:* Admit with CT angiography now / Straight to catheter angiography / Hospice or home plan with crisis medicines
+- *It depends on:* bleed amount, open wound or fistula, weeks since surgery or radiation, blood thinner use, tumor at the carotid on last scan, goals of care
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-095`, reviewed by an AI specialist</sub>
+
+**🔺 Block, stent or not treat a carotid artery bleeding from a head and neck cancer?**
+
+- *When:* Choose treatment
+- *Options:* Press, secure airway and block the artery / Covered stent / Open tie-off when no catheter team / Comfort medicines and dark towels
+- *It depends on:* bleeding now or stopped, patient's goals, blood pressure, flow from the other side of the brain, infected or exposed artery, cancer curable
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-096`, reviewed by an AI specialist</sub>
+
+**🔺 Shrink the tumor by laser or place a tracheostomy when throat cancer narrows the airway?**
+
+- *When:* Choose treatment
+- *Options:* Remove tumor bulk by scope / Awake tracheostomy / Early larynx removal / Steroid and close watch while treatment starts
+- *It depends on:* stridor at rest, opening seen on scope, tumor site above or below cords, larynx removal planned, time until treatment starts, goals of care
+- *AI today:* Early research
+- *Guidance to check:* ASA: difficult airway management; NCCN: head and neck cancers
+- *Documents:* [Urgent and emergency tracheostomy in head and neck cancer: practical guide from the Brazilian…](https://doi.org/10.1016/j.bjorl.2026.101865) (2026)
+- <sub>`ear-097`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a milky lymph leak after neck surgery by diet and drain, or go back to surgery?**
+
+- *When:* Monitor
+- *Options:* Low-fat diet with pressure and drain / Stop oral food and add octreotide / Block the lymph duct by catheter / Reopen the neck and tie the duct
+- *It depends on:* drain volume each day, days since surgery, fluid fat level, weight and salts, chest fluid, past radiation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-098`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Blocked nose</b> (5)</summary>
+
+**🟡 Close a hole in the nasal septum, fit a button, or moisturize only?**
+
+- *When:* Choose treatment
+- *Options:* Moisture and rinses / Silicone button / Surgical repair / Biopsy the edge first
+- *It depends on:* size and position, cause found and quiet, current cocaine or decongestant use, vasculitis tests, crusting and bleeding, past nose surgery
+- *AI today:* Early research
+- *Guidance to check:* International consensus: nasal septal perforation
+- *Documents:* [International consensus statement on nasal septal perforation](https://doi.org/10.4193/rhin26.027) (2026)
+- <sub>`ear-099`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a collapsing nasal valve, use a dilator, or treat the lining first?**
+
+- *When:* Choose treatment
+- *Options:* Nasal dilator or strip / Valve repair surgery / Valve repair plus septum surgery / Steroid spray when rhinitis is present
+- *It depends on:* side wall sucks in on breathing, relief when the cheek is pulled, past nose surgery, allergy or rhinitis, severity, sleep mask fit
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nasal valve compromise
+- *Documents:* [Clinical consensus statement: Diagnosis and management of nasal valve compromise](https://doi.org/10.1016/j.otohns.2010.04.019) (2010)
+- <sub>`ear-100`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a newborn's blocked back-of-nose passage now, or support breathing first?**
+
+- *When:* Choose treatment
+- *Options:* Mouth airway and tube feeds then early scope repair / Repair in the first days / Delay repair past 6 months when one-sided / Tracheostomy
+- *It depends on:* one or both sides, blue spells relieved by crying, heart or other birth defects, weight, bone or membrane on CT, feeding
+- *AI today:* Early research
+- *Guidance to check:* International Pediatric Otolaryngology Group: choanal atresia
+- *Documents:* [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Diagnosis,…](https://doi.org/10.1016/j.ijporl.2019.05.010) (2019)
+- <sub>`ear-101`, reviewed by an AI specialist</sub>
+
+**🟡 Stop an overused decongestant spray at once, or taper it?**
+
+- *When:* Choose treatment
+- *Options:* Stop at once with a steroid spray / Taper one nostril at a time / Short steroid tablet course / Look for a blockage to fix
+- *It depends on:* months and times a day used, blood pressure, pregnancy, glaucoma or heart disease, septum or polyp blockage, sleep loss
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: rhinitis
+- *Documents:* [Rhinitis 2020: A practice parameter update](https://doi.org/10.1016/j.jaci.2020.07.007) (2020)
+- *Also faced in:* [Allergy and immunology](allergy-and-immunology.md)
+- <sub>`ear-102`, reviewed by an AI specialist</sub>
+
+**🟡 Straighten a bent septum, or keep trying nasal sprays?**
+
+- *When:* Choose treatment
+- *Options:* Steroid spray trial / Septum surgery / Septum plus turbinate surgery / No treatment
+- *It depends on:* bend matches the blocked side, weeks of steroid spray used, allergy, swollen turbinates or valve collapse, symptom score, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: septoplasty
+- <sub>`ear-103`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Childhood hearing loss</b> (12)</summary>
+
+**🟡 Advise a child with an enlarged inner ear channel to avoid contact sports?**
+
+- *When:* Prevent and screen
+- *Options:* Avoid collision sports / Allow sport with helmet and urgent hearing test after any drop / No limits with regular hearing tests
+- *It depends on:* hearing left in each ear, past drops after head knocks, type of sport, implant in place, helmet use, child's and family's wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-104`, reviewed by an AI specialist</sub>
 
 **🟡 Rescreen a newborn who failed the hearing screen, or go straight to diagnostic testing?**
 
@@ -183,32 +512,43 @@
 - *Guidance to check:* Joint Committee on Infant Hearing: early hearing detection; CDC: early hearing detection and intervention
 - <sub>`ear-012`, reviewed by an AI specialist</sub>
 
+**🔺 Send a child with a cochlear implant and fever or an ear infection to hospital?**
+
+- *When:* Triage
+- *Options:* Emergency care with intravenous antibiotics and spinal tap / Same-day ear exam with fluid culture and antibiotic / Oral antibiotic with next-day review
+- *It depends on:* headache or stiff neck, weeks since surgery, swelling over the implant, malformed inner ear or fluid leak, vaccine record, response to treatment
+- *AI today:* Early research
+- *Guidance to check:* AAP: cochlear implants and infection prevention
+- <sub>`ear-105`, reviewed by an AI specialist</sub>
+
 **🟡 Which cause-finding tests for a child with newly confirmed sensorineural hearing loss?**
 
 - *When:* Choose tests
-- *Options:* Gene panel first / Cytomegalovirus testing first / MRI or CT of the inner ear / Gene panel plus imaging
-- *It depends on:* one or both ears, severity, newborn blood spot available, syndrome features, family history, progression
+- *Options:* Gene panel first / Cytomegalovirus testing first / MRI or CT of the inner ear / Gene panel plus ECG and eye exam
+- *It depends on:* one or both ears, severity, newborn blood spot available, syndrome features, fainting or family sudden death, progression
 - *AI today:* Early research
 - *Guidance to check:* ACMG: genetic evaluation of hearing loss; Joint Committee on Infant Hearing: early hearing detection
+- *Documents:* [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Hearing loss in…](https://doi.org/10.1016/j.ijporl.2016.09.016) (2016)
 - <sub>`ear-013`, reviewed by an AI specialist</sub>
 
-**🟡 Start valganciclovir for a baby with congenital cytomegalovirus and isolated hearing loss?**
+**🟡 Delay a child's cochlear implant to complete pneumococcal vaccines?**
 
 - *When:* Choose treatment
-- *Options:* Start antiviral with blood monitoring / Hearing monitoring only / Refer to infectious disease first
-- *It depends on:* age under 13 weeks, confirmed by 21 days, other organ or brain disease, neutrophil count, one or both ears, parents' view of uncertain benefit
+- *Options:* Vaccinate and keep a surgery date at least 2 weeks later / Operate now and vaccinate at once / No delay when records are complete
+- *It depends on:* age, vaccine product and doses so far, bone forming after meningitis, malformed inner ear, immune problem, surgery date
 - *AI today:* Early research
-- *Guidance to check:* AAP: congenital cytomegalovirus infection; CDC: congenital cytomegalovirus and hearing loss
-- <sub>`ear-014`, reviewed by an AI specialist</sub>
+- *Guidance to check:* CDC: pneumococcal vaccination with cochlear implants; AAP: pneumococcal vaccination
+- *Documents:* [Pneumococcal vaccine recommendations: cochlear implants](https://cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html)
+- <sub>`ear-106`, reviewed by an AI specialist</sub>
 
-**🔺 Offer cochlear implants to a deaf infant now, or continue the hearing aid trial?**
+**🟡 Fit a hearing aid, or watch, for mild or one-sided hearing loss in a young child?**
 
 - *When:* Choose treatment
-- *Options:* Implant both ears now / Implant one ear / Continue hearing aids with set review / Sign language without implant
-- *It depends on:* age, hearing thresholds in each ear, progress with aids, inner ear and nerve anatomy, other disabilities, family language choice
+- *Options:* Hearing aid now / Watch with hearing and speech tests every few months / Remote microphone at home or school
+- *It depends on:* thresholds in each ear, speech and language progress, risk of worsening such as cytomegalovirus, hearing nerve on MRI, classroom listening, family preference
 - *AI today:* Early research
-- *Guidance to check:* FDA: cochlear implant labeling; Joint Committee on Infant Hearing: early hearing detection
-- <sub>`ear-015`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AAA: pediatric amplification; Joint Committee on Infant Hearing: early hearing detection
+- <sub>`ear-107`, reviewed by an AI specialist</sub>
 
 **🔺 Give otoferlin gene therapy instead of a cochlear implant?**
 
@@ -217,12 +557,72 @@
 - *It depends on:* two confirmed disease-causing otoferlin variants, hearing threshold, outer hair cell function, no implant in that ear, age, family view of new treatment
 - *AI today:* Early research
 - *Guidance to check:* FDA: Otarmeni label
+- *Documents:* [FDA Approves First-Ever Gene Therapy for Treatment of Genetic Hearing Loss](https://fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher)
 - <sub>`ear-016`, reviewed by an AI specialist</sub>
+
+**🔺 Implant early or keep testing a child who is deaf after bacterial meningitis?**
+
+- *When:* Choose treatment
+- *Options:* Implant both ears within weeks / Repeat hearing test and MRI every few weeks / Implant one ear now / Hearing aids when useful hearing returns
+- *It depends on:* thresholds in both ears, scar or new bone in cochlea on MRI or CT, weeks since infection, trend on repeat tests, other brain injury, family goals
+- *AI today:* Early research
+- *Guidance to check:* FDA: cochlear implant labeling; American Cochlear Implant Alliance: pediatric candidacy
+- *Documents:* [Premarket approval P000025/S134, MED-EL Cochlear Implant System](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P000025S134) (2025); [Premarket approval letter P960058/S167, HiResolution Bionic Ear System](https://www.accessdata.fda.gov/cdrh_docs/pdf/P960058S167A.pdf) (2026); [American Cochlear Implant Alliance Task Force Guidelines for Determining Cochlear Implant…](https://doi.org/10.1097/aud.0000000000001087) (2022)
+- <sub>`ear-108`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a cochlear implant to a child who is deaf in one ear?**
+
+- *When:* Choose treatment
+- *Options:* Cochlear implant / Cross-over or bone conduction device / Watch with classroom support
+- *It depends on:* hearing nerve on MRI, age and years of deafness, cause such as cytomegalovirus, device label age limit, language and school progress, family commitment
+- *AI today:* Early research
+- *Guidance to check:* American Cochlear Implant Alliance: children with single-sided deafness; FDA: cochlear implant labeling
+- *Documents:* [American Cochlear Implant Alliance Task Force Guidelines for Clinical Assessment and…](https://doi.org/10.1097/aud.0000000000001204) (2022); [Premarket approval letter P960058/S167, HiResolution Bionic Ear System](https://www.accessdata.fda.gov/cdrh_docs/pdf/P960058S167A.pdf) (2026)
+- <sub>`ear-109`, reviewed by an AI specialist</sub>
+
+**🔺 Offer cochlear implants to a deaf infant now, or continue the hearing aid trial?**
+
+- *When:* Choose treatment
+- *Options:* Implant both ears now / Implant one ear / Continue hearing aids with set review / Sign language without implant
+- *It depends on:* age against each device's label, hearing thresholds in each ear, progress with aids, inner ear and nerve anatomy, otoferlin gene result, family language choice
+- *AI today:* Early research
+- *Guidance to check:* FDA: cochlear implant labeling; American Cochlear Implant Alliance: pediatric candidacy
+- *Documents:* [American Cochlear Implant Alliance Task Force Guidelines for Determining Cochlear Implant…](https://doi.org/10.1097/aud.0000000000001087) (2022); [Premarket approval P000025/S134, MED-EL Cochlear Implant System](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P000025S134) (2025)
+- <sub>`ear-015`, reviewed by an AI specialist</sub>
+
+**🟡 Start valganciclovir for a baby with congenital cytomegalovirus and isolated hearing loss?**
+
+- *When:* Choose treatment
+- *Options:* Start antiviral with blood monitoring / Hearing monitoring only / Refer to infectious disease first
+- *It depends on:* age under 13 weeks, confirmed by 21 days, other organ or brain disease, neutrophil count, one or both ears, parents' view of uncertain benefit
+- *AI today:* Early research
+- *Guidance to check:* AAP: congenital cytomegalovirus infection; CDC: congenital cytomegalovirus and hearing loss
+- *Documents:* [Care of the Infant With Congenital Cytomegalovirus Infection: Clinical Report](https://doi.org/10.1542/peds.2026-078595) (2026)
+- <sub>`ear-014`, reviewed by an AI specialist</sub>
+
+**🔺 Try hearing aids, wait or implant in a child with auditory neuropathy?**
+
+- *When:* Choose treatment
+- *Options:* Hearing aid trial / Wait with repeat tests and language support / Cochlear implant / Gene therapy evaluation for otoferlin variants
+- *It depends on:* behavioral hearing thresholds, speech progress, premature birth or severe jaundice, otoferlin gene result, hearing nerve on MRI, age
+- *AI today:* Early research
+- *Guidance to check:* Joint Committee on Infant Hearing: early hearing detection; FDA: Otarmeni label
+- *Documents:* [FDA Approves First-Ever Gene Therapy for Treatment of Genetic Hearing Loss](https://fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher); [American Cochlear Implant Alliance Task Force Guidelines for Determining Cochlear Implant…](https://doi.org/10.1097/aud.0000000000001087) (2022)
+- <sub>`ear-110`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cholesteatoma</b> (1)</summary>
+<summary><b>Cholesteatoma</b> (5)</summary>
+
+**🔺 Keep or remove the ear canal wall in cholesteatoma surgery?**
+
+- *When:* Choose treatment
+- *Options:* Keep the canal wall / Remove the canal wall / Remove the wall then rebuild or fill the cavity / Endoscope through the canal
+- *It depends on:* spread on CT and at surgery, only hearing ear, small or large mastoid, reliable follow-up, past recurrence, child or adult
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-111`, reviewed by an AI specialist</sub>
 
 **🔺 Operate for suspected cholesteatoma, or keep cleaning and watching the ear?**
 
@@ -231,21 +631,41 @@
 - *It depends on:* deep pocket or skin debris in eardrum, discharge despite treatment, bone loss on CT, hearing level, facial weakness or vertigo, only hearing ear
 - *AI today:* Early research
 - *Guidance to check:* ACR: hearing loss and vertigo imaging
+- *Documents:* [ACR Appropriateness Criteria® Hearing Loss and/or Vertigo](https://doi.org/10.1016/j.jacr.2018.09.020) (2018); [ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European…](https://doi.org/10.1007/s00330-024-11021-x) (2025)
 - <sub>`ear-017`, reviewed by an AI specialist</sub>
+
+**🔺 Operate within days when cholesteatoma causes facial weakness, spinning or sudden deafness?**
+
+- *When:* Choose treatment
+- *Options:* Surgery within a day or two / Intravenous antibiotics then early surgery / Brain scan and neurosurgical care first
+- *It depends on:* hours or days since onset, balance canal or facial nerve opening on CT, headache or fever, active infection, hearing in the other ear, fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-112`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a white pearl behind a young child's intact eardrum now, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Remove through the ear canal / Remove with mastoid surgery / CT and short recheck before deciding
+- *It depends on:* growth between visits, position and size, hearing level, bone loss on CT, age, past ear infections
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-113`, reviewed by an AI specialist</sub>
+
+**🟡 Plan a second-look operation or a special MRI after cholesteatoma surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Diffusion MRI at set intervals / Planned second operation / Clinic exam alone after canal wall removal
+- *It depends on:* disease possibly left behind, canal wall kept, months since surgery, MRI-unsafe implant, child, hearing rebuild still needed
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European…](https://doi.org/10.1007/s00330-024-11021-x) (2025)
+- <sub>`ear-114`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chronic sinusitis</b> (4)</summary>
-
-**🟡 Confirm chronic sinusitis with endoscopy or CT before treating long-lasting sinus symptoms?**
-
-- *When:* Choose tests
-- *Options:* Nasal endoscopy now / CT now / Trial of rinses and steroid spray / Treat as migraine or rhinitis
-- *It depends on:* 12 weeks of symptoms, discolored drainage, blockage, facial pain, smell loss, migraine or allergy features
-- *AI today:* Early research
-- *Guidance to check:* AAO-HNS: adult sinusitis
-- <sub>`ear-018`, reviewed by an AI specialist</sub>
+<summary><b>Chronic sinusitis</b> (14)</summary>
 
 **🔺 Biopsy a one-sided nasal mass in clinic, or image it first?**
 
@@ -256,14 +676,93 @@
 - *Guidance to check:* ACR: sinonasal disease; NCCN: head and neck cancers
 - <sub>`ear-019`, reviewed by an AI specialist</sub>
 
+**🟡 Confirm chronic sinusitis with endoscopy or CT before treating long-lasting sinus symptoms?**
+
+- *When:* Choose tests
+- *Options:* Nasal endoscopy now / CT now / Trial of rinses and steroid spray / Treat as migraine or rhinitis
+- *It depends on:* 12 weeks of symptoms, discolored drainage, blockage, facial pain, smell loss, migraine or allergy features
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult sinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025)
+- <sub>`ear-018`, reviewed by an AI specialist</sub>
+
+**🔺 Test for vasculitis when sinusitis comes with crusts, bleeding or a collapsing nose?**
+
+- *When:* Choose tests
+- *Options:* ANCA blood test plus urine and chest scan / Add a nasal biopsy / Urine drug screen plus ANCA test / Rinses with a set recheck
+- *It depends on:* blood or protein in urine, cough or lung shadows, ear or eye inflammation, cocaine use, septal hole, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ACR (rheumatology): ANCA vasculitis
+- <sub>`ear-115`, reviewed by an AI specialist</sub>
+
+**🟡 Give antibiotics for chronic sinusitis, and as a short or long course?**
+
+- *When:* Choose treatment
+- *Options:* No antibiotic / Short course guided by culture / Long low-dose macrolide course / Antibiotic rinse
+- *It depends on:* pus seen on scope, culture result, polyps, QT interval and drug interactions, past surgery, IgE level
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult sinusitis; AAO-HNS: surgical management of chronic rhinosinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025); [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025)
+- <sub>`ear-116`, reviewed by an AI specialist</sub>
+
 **🔺 Offer sinus surgery or more medical treatment for chronic sinusitis?**
 
 - *When:* Choose treatment
-- *Options:* Endoscopic sinus surgery / Continue rinses and steroids / Culture-guided antibiotic course / Look for another diagnosis
-- *It depends on:* symptom score, CT and endoscopy findings, polyps or fungal disease, asthma, past treatment, patient goals
-- *AI today:* Validated tools
-- *Guidance to check:* AAO-HNS: surgical management of chronic rhinosinusitis
+- *Options:* Endoscopic sinus surgery / Continue rinses and steroids / Culture-guided antibiotic when pus is seen / Look for another diagnosis
+- *It depends on:* symptom score, CT and scope findings, pus seen on exam, polyps or fungal disease, treatment already tried, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: surgical management of chronic rhinosinusitis; AAO-HNS: adult sinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025); [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025)
 - <sub>`ear-020`, reviewed by an AI specialist</sub>
+
+**🔺 Open the eyelid corner at the bedside for a tense eye after sinus surgery, or scan first?**
+
+- *When:* Choose treatment
+- *Options:* Open the eyelid corner now / Remove packs and give pressure-lowering drugs while the surgeon comes / Return to the operating room / CT first if vision is normal
+- *It depends on:* vision and pupil, eye pressure and hardness, minutes since onset, nasal pack in place, blood thinner use, surgeon distance
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-117`, reviewed by an AI specialist</sub>
+
+**🟡 Operate for a fungus ball found in one sinus, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Scope surgery to clear the sinus / Watch with a repeat scan / MRI or biopsy first to exclude tumor or invasion
+- *It depends on:* symptoms, planned chemotherapy or transplant, bone loss on CT, nerve or eye signs, age and fitness, one-sided mass not yet excluded
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: surgical management of chronic rhinosinusitis
+- *Documents:* [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025)
+- <sub>`ear-118`, reviewed by an AI specialist</sub>
+
+**🟡 Prescribe a steroid tablet course for a flare of nasal polyps?**
+
+- *When:* Choose treatment
+- *Options:* Steroid rinse or high-delivery spray only / Short steroid tablet course / Go to surgery or a biologic
+- *It depends on:* polyps seen on scope, steroid courses in the past year, diabetes, glaucoma, bone loss or mood illness, surgery date
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult sinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025)
+- <sub>`ear-119`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the adenoids first, or operate on the sinuses, in a child with chronic sinusitis?**
+
+- *When:* Choose treatment
+- *Options:* More rinses and drug treatment / Adenoid removal / Adenoid removal plus sinus washout / Scope sinus surgery
+- *It depends on:* age, adenoid size, cystic fibrosis or cilia disease, polyps, treatment already tried, asthma
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: chronic sinusitis in children
+- *Documents:* [Clinical consensus statement: pediatric chronic rhinosinusitis](https://doi.org/10.1177/0194599814549302) (2014)
+- <sub>`ear-120`, reviewed by an AI specialist</sub>
+
+**🟡 Scan, train or treat with steroids when smell loss lasts after a virus?**
+
+- *When:* Choose treatment
+- *Options:* Smell training / Smell training plus steroid rinse / MRI of the head / Safety advice on gas and food with recheck
+- *It depends on:* months since onset, onset with infection or head injury, polyps or blockage on scope, one-sided loss or nerve signs, tremor or memory change
+- *AI today:* Early research
+- *Guidance to check:* Clinical Olfactory Working Group: postinfectious smell loss
+- *Documents:* [Ask the Experts: An International Consensus on Managing Post-Infectious Olfactory Dysfunction…](https://doi.org/10.1007/s40136-022-00435-0) (2022)
+- <sub>`ear-121`, reviewed by an AI specialist</sub>
 
 **🟡 Start a biologic for nasal polyps, or operate first?**
 
@@ -272,12 +771,65 @@
 - *It depends on:* past sinus surgery, smell loss, asthma or aspirin sensitivity, oral steroid courses, blood eosinophils, allergic fungal sinusitis
 - *AI today:* Early research
 - *Guidance to check:* AAAAI: chronic rhinosinusitis with nasal polyps; AAO-HNS: surgical management of chronic rhinosinusitis
+- *Documents:* [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025); [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025); [The Joint Task Force on Practice Parameters GRADE guidelines for the medical management of…](https://doi.org/10.1016/j.jaci.2022.10.026) (2023)
 - <sub>`ear-021`, reviewed by an AI specialist</sub>
+
+**🟡 Which biologic for nasal polyps that stay uncontrolled?**
+
+- *When:* Choose treatment
+- *Options:* Dupilumab / Tezepelumab / Mepolizumab / Omalizumab
+- *It depends on:* asthma or aspirin sensitivity, eczema, blood eosinophil count, IgE and weight, age 12 to 17, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AAAAI: chronic rhinosinusitis with nasal polyps; FDA: Tezspire label
+- *Documents:* [The Joint Task Force on Practice Parameters GRADE guidelines for the medical management of…](https://doi.org/10.1016/j.jaci.2022.10.026) (2023); [FDA Approves Tezspire for Chronic Rhinosinusitis With Nasal Polyps](https://www.amgen.com/newsroom/press-releases/2025/10/fda-approves-tezspire-for-chronic-rhinosinusitis-with-nasal-polyps) (2025)
+- <sub>`ear-122`, reviewed by an AI specialist</sub>
+
+**🟡 Continue, switch or stop a biologic when nasal polyps are only partly better?**
+
+- *When:* Monitor
+- *Options:* Continue to a full trial / Switch biologic / Add revision surgery / Stop
+- *It depends on:* months on the drug, change in smell and polyp size, steroid courses since, asthma control, side effects or high eosinophils, missed doses
+- *AI today:* Early research
+- *Guidance to check:* AAAAI: chronic rhinosinusitis with nasal polyps
+- *Documents:* [The Joint Task Force on Practice Parameters GRADE guidelines for the medical management of…](https://doi.org/10.1016/j.jaci.2022.10.026) (2023)
+- <sub>`ear-123`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug after surgery for allergic fungal sinusitis to stop it coming back?**
+
+- *When:* Monitor
+- *Options:* Steroid rinse alone / Short steroid tablet course / Dupilumab / Antifungal tablets
+- *It depends on:* early regrowth on scope, skull base or eye socket bone loss, asthma, IgE trend, diabetes or liver disease, age
+- *AI today:* Early research
+- *Guidance to check:* FDA: Dupixent label
+- <sub>`ear-124`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Deep neck infection</b> (1)</summary>
+<summary><b>Chronic throat symptoms</b> (1)</summary>
+
+**🟡 Scope the throat for a lump feeling, or reassure?**
+
+- *When:* Choose tests
+- *Options:* Office throat scope / Swallow X-ray or gullet scope / Reassure with recheck / Time-limited acid drug trial
+- *It depends on:* one-sided pain, weight loss, food sticking, smoking and alcohol, neck lump or hoarseness, age and symptom length
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-125`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Deep neck infection</b> (4)</summary>
+
+**🔺 Scope, scan or secure the airway first in an adult with fever, stiff neck and painful swallowing?**
+
+- *When:* Choose tests
+- *Options:* Throat scope at bedside then contrast CT / Contrast CT first when breathing is easy / Secure the airway in the operating room before CT
+- *It depends on:* drooling or stridor, can lie flat, voice change, diabetes or injected drugs, fish bone or recent throat procedure, trismus
+- *AI today:* Early research
+- *Guidance to check:* ASA: difficult airway management; ACR: neck mass and adenopathy
+- <sub>`ear-126`, reviewed by an AI specialist</sub>
 
 **🔺 Drain a child's deep neck infection now, or give intravenous antibiotics for a day or two?**
 
@@ -288,10 +840,28 @@
 - *Guidance to check:* Local policy
 - <sub>`ear-022`, reviewed by an AI specialist</sub>
 
+**🟡 Give a blood thinner for a clotted neck vein after throat infection?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics alone with repeat scan / Antibiotics plus anticoagulant / Start anticoagulant only if the clot grows
+- *It depends on:* clot reaching the brain or chest veins, lung abscesses, fever after days of antibiotics, platelet count, drainage planned, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-127`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the CT or return to surgery when a deep neck infection is no better at 48 hours?**
+
+- *When:* Monitor
+- *Options:* Repeat CT of neck and chest / Return to surgery now / Change antibiotics to match cultures and recheck
+- *It depends on:* fever and white cell trend, drain output, breathing or swallowing change, chest pain, culture result, first drainage done or not
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-128`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Facial weakness</b> (2)</summary>
+<summary><b>Facial weakness</b> (8)</summary>
 
 **🟡 Image the facial nerve when weakness is slow, partial, recurrent or not recovering?**
 
@@ -300,7 +870,18 @@
 - *It depends on:* gradual onset, no return at 3 months, single branch affected, parotid lump, past skin cancer, other nerve signs
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: Bell's palsy; ACR: cranial neuropathy
+- *Documents:* [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013); [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022)
 - <sub>`ear-023`, reviewed by an AI specialist</sub>
+
+**🔺 Send complete Bell's palsy for nerve testing and possible decompression surgery?**
+
+- *When:* Judge risk and stage
+- *Options:* Steroid and watch without testing / Nerve testing within 2 weeks / Decompression after severe nerve loss on testing
+- *It depends on:* days since onset, no movement at all, percent nerve loss on testing, hearing in that ear, steroid already given, fitness for skull surgery
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Bell's palsy
+- *Documents:* [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013)
+- <sub>`ear-129`, reviewed by an AI specialist</sub>
 
 **🟡 Add an antiviral to steroids for new one-sided facial weakness?**
 
@@ -309,12 +890,88 @@
 - *It depends on:* hours since onset, complete or partial, ear blisters or hearing loss, forehead spared, Lyme exposure, pregnancy or diabetes
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: Bell's palsy; AAN: Bell's palsy
+- *Documents:* [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013); [Evidence-based guideline update: steroids and antivirals for Bell palsy: report of the…](https://doi.org/10.1212/wnl.0b013e318275978c) (2012)
 - <sub>`ear-024`, reviewed by an AI specialist</sub>
+
+**🔺 Explore the facial nerve after a temporal bone fracture, or give steroids and watch?**
+
+- *When:* Choose treatment
+- *Options:* Steroid and watch / Serial nerve testing then decide / Surgical exploration when fit
+- *It depends on:* onset at once or delayed, complete or partial, bone fragment at the nerve on CT, nerve test from day 3, hearing level, other injuries
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-130`, reviewed by an AI specialist</sub>
+
+**🟡 Give steroids to a child with new Bell's palsy?**
+
+- *When:* Choose treatment
+- *Options:* Eye care and review without steroid / Short steroid course / Lyme test or treatment first / Blood count before any steroid
+- *It depends on:* age, hours since onset, complete or partial, tick exposure, ear infection or blisters, bruising, pallor or high blood pressure
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Bell's palsy; AAN: Bell's palsy
+- *Documents:* [Efficacy of Prednisolone for Bell Palsy in Children: A Randomized, Double-Blind,…](https://doi.org/10.1212/wnl.0000000000201164) (2022); [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013)
+- <sub>`ear-131`, reviewed by an AI specialist</sub>
+
+**🔺 Move a nerve or muscle for a face that has not recovered, or wait longer?**
+
+- *When:* Choose treatment
+- *Options:* Wait with repeat nerve tests / Nerve transfer or graft before muscles waste / Muscle transfer / Static sling
+- *It depends on:* months since injury, nerve cut or intact, muscle activity on testing, age and cancer outlook, planned radiation, eye safety
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-132`, reviewed by an AI specialist</sub>
+
+**🔺 Go back to surgery when the face is weak on waking from ear surgery?**
+
+- *When:* Monitor
+- *Options:* Wait a few hours for local anesthetic to wear off / Loosen packing and give steroid / Return for nerve exploration with a second surgeon
+- *It depends on:* hours since surgery, local anesthetic near the nerve, complete or partial, nerve seen intact, tight packing, surgeon's certainty
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-133`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for facial tightness and unwanted movement months after facial palsy?**
+
+- *When:* Hand over and follow up
+- *Options:* Facial retraining therapy / Botulinum toxin plus retraining / Selective nerve or muscle surgery
+- *It depends on:* months since onset, still improving, which movements are linked, eye closing with smile, pain or tightness, past botulinum response
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-134`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Fluid behind the eardrum</b> (1)</summary>
+<summary><b>Fluid behind the eardrum</b> (7)</summary>
+
+**🟡 Look behind the nose with a scope when an adult has lasting fluid in one ear?**
+
+- *When:* Choose tests
+- *Options:* Nasal scope at this visit / Recheck in weeks after a cold / Scope plus MRI and biopsy
+- *It depends on:* weeks present, recent cold or flight, East Asian, Southeast Asian or North African ancestry, family nasopharynx cancer, neck lump, nosebleed or nerve signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-135`, reviewed by an AI specialist</sub>
+
+**🟡 Add adenoid removal when a child needs ear tubes?**
+
+- *When:* Choose treatment
+- *Options:* Tubes alone / Tubes plus adenoid removal / Adenoid removal with ear drainage and no tube
+- *It depends on:* age under or over 4, first or repeat tubes, blocked nose or infected adenoid, open or hidden cleft palate, bleeding disorder, sleep apnea signs
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tympanostomy tubes in children; AAO-HNS: otitis media with effusion
+- *Documents:* [Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)](https://doi.org/10.1177/01945998211065662) (2022); [Clinical Practice Guideline: Otitis Media with Effusion (Update)](https://doi.org/10.1177/0194599815623467) (2016)
+- <sub>`ear-136`, reviewed by an AI specialist</sub>
+
+**🟡 Offer balloon widening of the eustachian tube to an adult with blocked ears?**
+
+- *When:* Choose treatment
+- *Options:* Treat nose and jaw causes and watch / Balloon widening / Ear tube / Balloon plus ear tube
+- *It depends on:* 3 months or more of symptoms, flat pressure test, hearing own breathing, nasal allergy or reflux treated, jaw joint pain, relief from past tubes
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: balloon dilation of the eustachian tube
+- *Documents:* [Clinical Consensus Statement: Balloon Dilation of the Eustachian Tube](https://doi.org/10.1177/0194599819848423) (2019)
+- <sub>`ear-137`, reviewed by an AI specialist</sub>
 
 **🟡 Place ear tubes or keep watching a child with persistent ear fluid or repeated ear infections?**
 
@@ -323,21 +980,53 @@
 - *It depends on:* months of fluid in both ears, infections in the past 6 and 12 months, fluid present today, hearing test result, at-risk condition such as Down syndrome, speech or balance problems
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: tympanostomy tubes in children; AAO-HNS: otitis media with effusion
+- *Documents:* [Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)](https://doi.org/10.1177/01945998211065662) (2022); [Clinical Practice Guideline: Otitis Media with Effusion (Update)](https://doi.org/10.1177/0194599815623467) (2016)
 - <sub>`ear-025`, reviewed by an AI specialist</sub>
+
+**🟡 Place tubes early in a child with Down syndrome or cleft palate and ear fluid?**
+
+- *When:* Choose treatment
+- *Options:* Tubes now or with palate repair / Watch with hearing tests every 3 months / Hearing aid or bone conduction band
+- *It depends on:* months of fluid, hearing test result, ear canal size, palate repair date, neck instability or heart disease, speech progress
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tympanostomy tubes in children; AAO-HNS: otitis media with effusion
+- *Documents:* [Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)](https://doi.org/10.1177/01945998211065662) (2022); [Clinical Practice Guideline: Otitis Media with Effusion (Update)](https://doi.org/10.1177/0194599815623467) (2016)
+- <sub>`ear-138`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a draining ear tube in a child with ear drops, oral antibiotics or both?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotic ear drops alone / Drops plus oral antibiotic / Suction, culture and change drops when drainage persists / Remove the tube
+- *It depends on:* fever or child looks ill, skin infection around the ear, days of drainage, granulation at the tube, drops already tried, weak immunity
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tympanostomy tubes in children
+- *Documents:* [Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)](https://doi.org/10.1177/01945998211065662) (2022)
+- *Also faced in:* [Pediatrics and newborn care](pediatrics-and-newborn-care.md)
+- <sub>`ear-139`, reviewed by an AI specialist</sub>
+
+**🟡 Remove an ear tube that is still in place after 2 to 3 years, or keep waiting?**
+
+- *When:* Hand over and follow up
+- *Options:* Recheck every 6 months / Remove in clinic / Remove under anesthesia with eardrum patch
+- *It depends on:* years in place, drainage or granulation, short- or long-term tube type, fluid in the other ear, cleft palate or Down syndrome, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-140`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Head and neck cancer</b> (8)</summary>
+<summary><b>Head and neck cancer</b> (19)</summary>
 
-**🔺 Operate on a clinically clear neck in early mouth cancer, or watch it?**
+**🔺 Add chemotherapy, with or without immunotherapy, to radiation after cancer surgery?**
 
-- *When:* Judge risk and stage
-- *Options:* Neck dissection / Sentinel node biopsy / Close ultrasound follow-up
-- *It depends on:* depth of invasion, tumor stage, ultrasound or CT nodes, tumor grade, reliable follow-up, fitness
+- *When:* Choose treatment
+- *Options:* Radiation alone / Radiation plus cisplatin / Either one plus pembrolizumab already started before surgery / Observe
+- *It depends on:* spread outside nodes, positive margin, pembrolizumab before surgery, kidney function and hearing, age and fitness, PD-L1 score
 - *AI today:* Early research
-- *Guidance to check:* ASCO: management of the neck in oral cavity cancer; NCCN: head and neck cancers
-- <sub>`ear-026`, reviewed by an AI specialist</sub>
+- *Guidance to check:* FDA: Keytruda label; NCCN: head and neck cancers
+- *Documents:* [FDA Approves Perioperative Pembrolizumab for Resectable, Locally Advanced HNSCC](https://www.onclive.com/view/fda-approves-perioperative-pembrolizumab-for-resectable-locally-advanced-hnscc) (2025)
+- <sub>`ear-031`, reviewed by an AI specialist</sub>
 
 **🔺 Choose surgery or radiation-based treatment for HPV-related throat cancer?**
 
@@ -346,44 +1035,75 @@
 - *It depends on:* tumor and node stage, spread outside nodes on imaging, smoking history, robotic access, swallowing, fitness for cisplatin
 - *AI today:* Early research
 - *Guidance to check:* ASTRO: HPV-positive oropharyngeal cancer; NCCN: head and neck cancers
+- *Documents:* [Radiation Therapy for HPV-Positive Oropharyngeal Squamous Cell Carcinoma: An ASTRO Clinical…](https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines) (2024); [Transoral Robotic Surgery in the Multidisciplinary Care of Patients With Oropharyngeal…](https://doi.org/10.1200/op-25-00249) (2025); [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO…](https://doi.org/10.1200/jco.18.01921) (2019)
 - <sub>`ear-027`, reviewed by an AI specialist</sub>
-
-**🔺 Remove the larynx, or try to preserve it, in advanced larynx cancer?**
-
-- *When:* Choose treatment
-- *Options:* Laryngectomy then radiation / Chemotherapy with radiation / Induction chemotherapy then decide / Partial laryngectomy
-- *It depends on:* cartilage or tongue base invasion, current voice and swallowing, aspiration, kidney function and hearing, fitness, patient priorities
-- *AI today:* Early research
-- *Guidance to check:* ASCO: larynx preservation
-- *Also faced in:* [Oncology](oncology.md)
-- <sub>`ear-028`, reviewed by an AI specialist</sub>
 
 **🔺 Give pembrolizumab before and after surgery for operable advanced head and neck cancer?**
 
 - *When:* Choose treatment
-- *Options:* Pembrolizumab before and after surgery / Surgery first with standard adjuvant treatment / Clinical trial
+- *Options:* Pembrolizumab before and after surgery / Surgery first with standard adjuvant treatment / Chemoradiation without surgery / Clinical trial
 - *It depends on:* PD-L1 score, resectable stage, HPV status and site, autoimmune disease or transplant, urgency of surgery, fitness
 - *AI today:* Early research
 - *Guidance to check:* FDA: Keytruda label; NCCN: head and neck cancers
+- *Documents:* [FDA Approves Perioperative Pembrolizumab for Resectable, Locally Advanced HNSCC](https://www.onclive.com/view/fda-approves-perioperative-pembrolizumab-for-resectable-locally-advanced-hnscc) (2025)
 - <sub>`ear-029`, reviewed by an AI specialist</sub>
 
-**🔺 Which drug when metastatic head and neck cancer grows after platinum and immunotherapy?**
+**🔺 Offer full treatment, short radiation or comfort care to a frail older adult with throat cancer?**
 
 - *When:* Choose treatment
-- *Options:* Amivantamab injection / Cetuximab with or without taxane / Single chemotherapy drug / Comfort-focused care
-- *It depends on:* HPV-related throat cancer or not, past cetuximab, fitness, skin and infusion reaction risk, symptoms, patient goals
+- *Options:* Full-course radiation with or without drug / Short-course radiation for symptoms / Surgery alone when limited / Comfort-focused care
+- *It depends on:* geriatric screen result, daily function before the cancer, pain or bleeding, cancer stage, help at home, what matters most to the patient
 - *AI today:* Early research
-- *Guidance to check:* FDA: Rybrevant Faspro label; NCCN: head and neck cancers
-- <sub>`ear-030`, reviewed by an AI specialist</sub>
+- *Guidance to check:* ASCO: geriatric assessment in older adults with cancer; NCCN: head and neck cancers
+- <sub>`ear-141`, reviewed by an AI specialist</sub>
 
-**🔺 Add chemotherapy, with or without immunotherapy, to radiation after cancer surgery?**
+**🔺 Operate again for a close or positive edge after mouth cancer removal?**
 
 - *When:* Choose treatment
-- *Options:* Radiation alone / Radiation plus cisplatin / Radiation plus cisplatin and checkpoint drug / Observe
-- *It depends on:* spread outside nodes, positive margin, pembrolizumab before surgery, kidney function and hearing, age and fitness, PD-L1 score
+- *Options:* Remove more tissue then decide on radiation / Radiation with cisplatin / Radiation alone / Close follow-up for a near but clear edge
+- *It depends on:* distance to edge in millimeters, edge taken from specimen or wound bed, site can be found again, flap in place, other reasons for radiation, tumor depth
 - *AI today:* Early research
-- *Guidance to check:* FDA: Keytruda label; NCCN: head and neck cancers
-- <sub>`ear-031`, reviewed by an AI specialist</sub>
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-142`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a clinically clear neck in early mouth cancer, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Neck dissection / Sentinel node biopsy / Close ultrasound follow-up / Neck radiation when surgery is not possible
+- *It depends on:* depth of invasion, tumor stage, ultrasound or CT nodes, tumor grade, reliable follow-up, fitness
+- *AI today:* Early research
+- *Guidance to check:* ASCO: management of the neck in oral cavity cancer; NCCN: head and neck cancers
+- *Documents:* [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO…](https://doi.org/10.1200/jco.18.01921) (2019)
+- <sub>`ear-026`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the larynx, or try to preserve it, in advanced larynx cancer?**
+
+- *When:* Choose treatment
+- *Options:* Laryngectomy then radiation / Radiation with or without chemotherapy / Induction chemotherapy then decide / Partial laryngectomy
+- *It depends on:* cartilage or tongue base invasion, current voice and swallowing, aspiration, kidney function and hearing, fitness, patient priorities
+- *AI today:* Early research
+- *Guidance to check:* ASCO: larynx preservation
+- *Documents:* [Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: American Society…](https://doi.org/10.1200/jco.2017.75.7385) (2018)
+- *Also faced in:* [Oncology](oncology.md)
+- <sub>`ear-028`, reviewed by an AI specialist</sub>
+
+**🔺 Shave the jaw or remove a full segment when mouth cancer touches the bone?**
+
+- *When:* Choose treatment
+- *Options:* Remove the rim of the jaw only / Remove a full segment with bone flap / Remove a full segment with plate and soft tissue flap / Strip the bone lining when bone is clear
+- *It depends on:* depth of bone invasion on CT or MRI, height of jaw and teeth left, past radiation, fitness for a long operation, leg vessels for a bone flap
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-143`, reviewed by an AI specialist</sub>
+
+**🔺 Spare or remove the eye when sinus or nasal cancer reaches the orbit?**
+
+- *When:* Choose treatment
+- *Options:* Remove the orbit wall and spare the eye / Remove the eye with the tumor / Chemotherapy first then reassess / Radiation-based treatment
+- *It depends on:* bone, lining or eye muscle invaded, vision in each eye, tumor cell type, response to first chemotherapy, chance of clear edges, patient's wishes
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-144`, reviewed by an AI specialist</sub>
 
 **🔺 Treat early vocal cord cancer with laser surgery or radiation?**
 
@@ -392,7 +1112,86 @@
 - *It depends on:* front of cords involved, cord movement, depth of tumor, voice demands, view at laryngoscopy, prior neck radiation
 - *AI today:* Early research
 - *Guidance to check:* NCCN: head and neck cancers; ASCO: larynx preservation
-- <sub>`ear-064`, draft</sub>
+- *Documents:* [Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: American Society…](https://doi.org/10.1200/jco.2017.75.7385) (2018)
+- <sub>`ear-064`, reviewed by an AI specialist</sub>
+
+**🔺 Treat one side of the neck or both in tonsil or tongue cancer?**
+
+- *When:* Choose treatment
+- *Options:* Same side only / Both sides / Same side treatment with sentinel node biopsy of the other side
+- *It depends on:* distance of tumor from midline, soft palate or tongue base involved, number of nodes on the same side, tumor size, HPV status, swallowing
+- *AI today:* Early research
+- *Guidance to check:* ASTRO: HPV-positive oropharyngeal cancer; NCCN: head and neck cancers
+- *Documents:* [Radiation Therapy for HPV-Positive Oropharyngeal Squamous Cell Carcinoma: An ASTRO Clinical…](https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines) (2024); [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO…](https://doi.org/10.1200/jco.18.01921) (2019)
+- <sub>`ear-145`, reviewed by an AI specialist</sub>
+
+**🔺 Use less than standard treatment for low-risk HPV throat cancer to spare swallowing?**
+
+- *When:* Choose treatment
+- *Options:* Full standard treatment / Clinical trial of reduced treatment / Lower-dose radiation after surgery when pathology is low risk
+- *It depends on:* smoking history, tumor and node stage, spread outside nodes, trial open nearby, treated by surgery first or not, patient's priorities
+- *AI today:* Early research
+- *Guidance to check:* ASTRO: HPV-positive oropharyngeal cancer; NCCN: head and neck cancers
+- *Documents:* [Radiation Therapy for HPV-Positive Oropharyngeal Squamous Cell Carcinoma: An ASTRO Clinical…](https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines) (2024)
+- <sub>`ear-146`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug when metastatic head and neck cancer grows after platinum and immunotherapy?**
+
+- *When:* Choose treatment
+- *Options:* Amivantamab injection / Cetuximab with or without taxane / Single chemotherapy drug / Comfort-focused care
+- *It depends on:* HPV-related throat cancer or not, past cetuximab, fitness, skin and infusion reaction risk, symptoms, patient goals
+- *AI today:* Early research
+- *Guidance to check:* FDA: Rybrevant Faspro label; NCCN: head and neck cancers
+- *Documents:* [FDA grants accelerated approval to amivantamab and hyaluronidase-lpuj for recurrent or…](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and) (2026)
+- <sub>`ear-030`, reviewed by an AI specialist</sub>
+
+**🔺 Start radiation on time after head and neck cancer surgery when the wound has not healed?**
+
+- *When:* Dose and deliver
+- *Options:* Start on schedule with wound care / Delay briefly for healing / Close with a flap first then start
+- *It depends on:* weeks since surgery, size and site of open wound, exposed bone or carotid artery, spread outside nodes or positive edge, flap health, nutrition
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-147`, reviewed by an AI specialist</sub>
+
+**🔺 Remove neck nodes still visible 12 weeks after chemoradiation, or scan again?**
+
+- *When:* Monitor
+- *Options:* Neck surgery now / Repeat PET-CT in 4 to 8 weeks / Needle sample first / Usual follow-up when PET is clear
+- *It depends on:* PET uptake compared with background, node size and shrinkage, HPV status, weeks since treatment, needle sample result, throat clear on scope
+- *AI today:* Early research
+- *Guidance to check:* ASCO: management of the neck in oral cavity and oropharynx cancer; ASCO: larynx preservation
+- *Documents:* [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO…](https://doi.org/10.1200/jco.18.01921) (2019); [Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: American Society…](https://doi.org/10.1200/jco.2017.75.7385) (2018)
+- <sub>`ear-148`, reviewed by an AI specialist</sub>
+
+**🔺 Reoperate for a throat-to-skin leak after larynx removal, or keep packing the wound?**
+
+- *When:* Monitor
+- *Options:* Packing with tube feeding / Drain and vacuum dressing away from vessels / Flap repair / Urgent vessel cover when the carotid is exposed
+- *It depends on:* days since surgery, wound close to carotid artery, past radiation, size of leak, infection or bleeding, nutrition
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Pharyngocutaneous Fistula After Total Laryngectomy: IFOS Consensus on Prevention, Diagnosis,…](https://doi.org/10.1002/hed.70436) (2026)
+- <sub>`ear-149`, reviewed by an AI specialist</sub>
+
+**🟡 Act on a rising HPV DNA blood test when throat cancer follow-up looks clear?**
+
+- *When:* Hand over and follow up
+- *Options:* Repeat the blood test in weeks / PET-CT plus throat scope now / Usual follow-up without acting on the test
+- *It depends on:* two rising results or one, test level at diagnosis, months since treatment, last scan date, new symptoms, other HPV disease
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-150`, reviewed by an AI specialist</sub>
+
+**🟡 Order routine scans after head and neck cancer when there are no symptoms?**
+
+- *When:* Hand over and follow up
+- *Options:* Exam and scope only / Neck and chest imaging at set times / Yearly low-dose chest CT when smoking history qualifies
+- *It depends on:* months since treatment, first scan after treatment clear or not, site hard to see on scope, smoking history, HPV status, distress about scans
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers; American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-151`, reviewed by an AI specialist</sub>
 
 **🟡 Scan, scope or biopsy for new pain or swelling after head and neck radiation?**
 
@@ -401,12 +1200,46 @@
 - *It depends on:* months since radiation, 3-month PET result, exposed bone or ulcer, HPV DNA blood test, smoking, airway or swallowing change
 - *AI today:* Early research
 - *Guidance to check:* NCCN: head and neck cancers; American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
 - <sub>`ear-032`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hoarse voice</b> (3)</summary>
+<summary><b>Head and scalp skin cancer</b> (2)</summary>
+
+**🔺 How much ear and bone to remove when skin cancer grows into the ear canal?**
+
+- *When:* Choose treatment
+- *Options:* Remove canal skin and cartilage only / Remove the outer temporal bone with parotid gland / Radiation-based treatment / Drug treatment or comfort care when too advanced
+- *It depends on:* bone or middle ear invaded on CT and MRI, facial nerve weakness, parotid or neck nodes, hearing in other ear, fitness, past radiation
+- *AI today:* Early research
+- *Guidance to check:* NCCN: squamous cell skin cancer
+- <sub>`ear-152`, reviewed by an AI specialist</sub>
+
+**🔺 Which first treatment when face or scalp squamous cancer reaches the parotid or neck nodes?**
+
+- *When:* Choose treatment
+- *Options:* Parotid and neck surgery then radiation, with or without cemiplimab after / Cemiplimab first then surgery / Radiation alone when unfit / Cemiplimab alone when not removable
+- *It depends on:* facial nerve working, number and size of nodes, skull base or skin involved, transplant or autoimmune disease, age and fitness, tumor removable
+- *AI today:* Early research
+- *Guidance to check:* NCCN: squamous cell skin cancer; FDA: cemiplimab label
+- *Documents:* [Nonsurgical skin cancer care: new approvals, news report](https://www.hcplive.com/view/nonsurgical-skin-cancer-care-new-approvals-todd-schlesinger-md) (2026)
+- <sub>`ear-153`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hoarse voice</b> (8)</summary>
+
+**🟡 Biopsy, laser or watch a white patch on the vocal fold?**
+
+- *When:* Choose tests
+- *Options:* Biopsy with full removal in the operating room / Office biopsy plus laser / Recheck by scope in weeks / Treat irritation first then rescope
+- *It depends on:* smoking and alcohol, red or ulcerated area, vibration on strobe exam, past dysplasia, growth, voice needs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-154`, reviewed by an AI specialist</sub>
 
 **🔺 Look at the vocal folds now, or wait for hoarseness to settle?**
 
@@ -415,7 +1248,28 @@
 - *It depends on:* weeks of hoarseness, smoking and alcohol, neck mass, recent surgery or intubation, breathing trouble, singer or teacher
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: hoarseness
+- *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018)
 - <sub>`ear-033`, reviewed by an AI specialist</sub>
+
+**🔺 Add bevacizumab to surgery for a child with fast-growing airway papillomas?**
+
+- *When:* Choose treatment
+- *Options:* Surgery alone plus HPV vaccine / Bevacizumab infusion plus surgery when needed / Bevacizumab injected at surgery / Tracheostomy as last resort
+- *It depends on:* surgeries a year, spread to windpipe or lungs, HPV type, airway emergencies, urine protein and blood pressure, growth
+- *AI today:* Early research
+- *Guidance to check:* RRP Foundation: bevacizumab for respiratory papillomatosis
+- *Documents:* [A Clinical Consensus Statement on Pulmonary Recurrent Respiratory Papillomatosis](https://doi.org/10.1002/lary.32463) (2025); [A Consensus Statement on the Administration of Systemic Bevacizumab in Patients with Recurrent…](https://doi.org/10.1002/lary.31670) (2024)
+- <sub>`ear-155`, reviewed by an AI specialist</sub>
+
+**🟡 Add zopapogene immunotherapy to surgery for recurrent respiratory papillomatosis in an adult?**
+
+- *When:* Choose treatment
+- *Options:* Zopapogene plus surgery when needed / Surgery when needed with or without local drug injection / Bevacizumab infusion
+- *It depends on:* surgeries per year, airway narrowing, lung spread, HPV type, pregnancy or immune suppression, past bevacizumab
+- *AI today:* Early research
+- *Guidance to check:* FDA: Papzimeos label; RRP Foundation: adults with respiratory papillomatosis
+- *Documents:* [Recurrent Respiratory Papillomatosis Foundation Position Statement on the Management of Adults…](https://doi.org/10.1002/lary.70379) (2026); [A Consensus Statement on the Administration of Systemic Bevacizumab in Patients with Recurrent…](https://doi.org/10.1002/lary.31670) (2024)
+- <sub>`ear-035`, reviewed by an AI specialist</sub>
 
 **🟡 Inject a paralyzed vocal fold early, or wait for recovery?**
 
@@ -424,21 +1278,61 @@
 - *It depends on:* cause and nerve intact, aspiration or weak cough, voice demands, months since onset, nerve test, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: hoarseness
+- *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018)
 - <sub>`ear-034`, reviewed by an AI specialist</sub>
 
-**🟡 Add zopapogene immunotherapy to surgery for recurrent respiratory papillomatosis in an adult?**
+**🟡 Inject botulinum toxin for a spasming voice box, or try voice therapy first?**
 
 - *When:* Choose treatment
-- *Options:* Surgery alone at intervals / Surgery plus zopapogene / Bevacizumab infusion
-- *It depends on:* surgeries per year, airway narrowing, lung spread, HPV type, pregnancy or immune suppression, past bevacizumab
+- *Options:* Botulinum toxin injection / Voice therapy trial / Botulinum toxin plus voice therapy / Neurology review first
+- *It depends on:* breaks or breathy type, tremor or other dystonia, response to therapy, swallowing trouble, voice demands, pregnancy
 - *AI today:* Early research
-- *Guidance to check:* FDA: Papzimeos label
-- <sub>`ear-035`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AAO-HNS: hoarseness
+- *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018)
+- <sub>`ear-156`, reviewed by an AI specialist</sub>
+
+**🟡 Operate on a vocal fold nodule, polyp or cyst, or try voice therapy first?**
+
+- *When:* Choose treatment
+- *Options:* Voice therapy / Surgery followed by therapy / Office steroid injection / Watch
+- *It depends on:* lesion type on scope, voice demands, therapy completed, smoking, child or adult, one-sided or changing lesion
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: hoarseness
+- *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018)
+- <sub>`ear-157`, reviewed by an AI specialist</sub>
+
+**🟡 Start, test or stop acid medicine for hoarseness blamed on reflux?**
+
+- *When:* Choose treatment
+- *Options:* No acid medicine until the larynx is seen / Time-limited trial / Reflux testing off medicine / Stop and start voice therapy
+- *It depends on:* larynx already seen, heartburn, response so far, voice misuse or smoking, long-term drug risks
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: hoarseness; AGA: extraesophageal reflux
+- *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018); [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538) (2022)
+- <sub>`ear-158`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>HPV throat cancer prevention</b> (1)</summary>
+<summary><b>HPV throat cancer prevention</b> (3)</summary>
+
+**🟡 Offer the HPV vaccine to someone already treated for HPV throat cancer?**
+
+- *When:* Prevent and screen
+- *Options:* Vaccinate within the licensed ages / Do not vaccinate / Finish an incomplete series
+- *It depends on:* age, doses already given, new partners likely, weak immunity, treatment finished, patient knows it does not treat cancer
+- *AI today:* Early research
+- *Guidance to check:* CDC: HPV vaccination
+- <sub>`ear-159`, reviewed by an AI specialist</sub>
+
+**🟡 Test the partner of someone with HPV throat cancer, or reassure and offer usual checks?**
+
+- *When:* Prevent and screen
+- *Options:* Reassure and keep usual cervical screening / Offer vaccine within the licensed ages / Throat and neck exam for symptoms
+- *It depends on:* partner's symptoms or neck lump, cervical screening due, vaccine history and age, weak immunity, smoking, worry about the relationship
+- *AI today:* Early research
+- *Guidance to check:* CDC: HPV and oropharyngeal cancer
+- <sub>`ear-160`, reviewed by an AI specialist</sub>
 
 **🟡 Which HPV vaccine schedule for this person, including unvaccinated adults up to 45?**
 
@@ -452,7 +1346,17 @@
 </details>
 
 <details>
-<summary><b>Jaw radiation injury</b> (1)</summary>
+<summary><b>Jaw radiation injury</b> (2)</summary>
+
+**🟡 Add hyperbaric oxygen when treating dead jaw bone after radiation?**
+
+- *When:* Choose treatment
+- *Options:* Drugs and surgery without hyperbaric oxygen / Add hyperbaric oxygen around surgery / Clinical trial
+- *It depends on:* stage of bone loss, planned jaw surgery, past response to drugs, lung disease or ear problems, cancer return excluded, travel to a chamber
+- *AI today:* Early research
+- *Guidance to check:* ASCO: osteoradionecrosis of the jaw
+- *Documents:* [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated…](https://doi.org/10.1200/jco.23.02750) (2024)
+- <sub>`ear-161`, reviewed by an AI specialist</sub>
 
 **🔺 Treat exposed dead jaw bone after radiation with drugs, limited surgery or resection?**
 
@@ -461,12 +1365,119 @@
 - *It depends on:* area of exposed bone, fracture or skin fistula, pain and infection, cancer recurrence excluded, radiation dose to jaw, smoking
 - *AI today:* Early research
 - *Guidance to check:* ASCO: osteoradionecrosis of the jaw
-- <sub>`ear-065`, draft</sub>
+- *Documents:* [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated…](https://doi.org/10.1200/jco.23.02750) (2024)
+- <sub>`ear-065`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Nasal injury</b> (1)</summary>
+<summary><b>Laryngeal and neck trauma</b> (1)</summary>
+
+**🔺 Scope, scan or take the airway first when a blow to the throat leaves a hoarse voice?**
+
+- *When:* Choose tests
+- *Options:* Flexible scope then CT of the larynx / Awake tracheostomy in the operating room / Admit for humid air and repeat scope
+- *It depends on:* stridor or worsening breathing, air under the skin, loss of Adam's apple outline, blood in spit, neck spine cleared, hours since injury
+- *AI today:* Early research
+- *Guidance to check:* ACS: trauma care; ASA: difficult airway management
+- <sub>`ear-163`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Life after throat cancer</b> (9)</summary>
+
+**🔺 Which first step when the voice valve falls out after larynx removal?**
+
+- *When:* Triage
+- *Options:* Put a soft catheter in the hole to hold it open / Chest X-ray and airway scope for a missing valve / Fit a new valve now
+- *It depends on:* valve found or missing, cough or breathing trouble, hours since it fell out, hole still open, skill of staff on site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-164`, reviewed by an AI specialist</sub>
+
+**🔺 Save or remove a larynx whose cartilage is dying after radiation?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics and steroid with close airway watch / Tracheostomy and feeding tube to rest the larynx / Add hyperbaric oxygen / Remove the larynx
+- *It depends on:* cancer return excluded by deep biopsy, stridor, aspiration pneumonia, fistula or exposed cartilage, voice left, response to antibiotics
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-162`, reviewed by an AI specialist</sub>
+
+**🟡 Which next step for a jaw that will not open after head and neck cancer treatment?**
+
+- *When:* Choose treatment
+- *Options:* Guided stretching exercises / Jaw-stretching device / Add a nerve pain drug or botulinum toxin for spasm / Surgical release
+- *It depends on:* opening between teeth in millimeters, cancer return excluded, exposed jaw bone, months since treatment, pain or muscle spasm, eating and dental care
+- *AI today:* Early research
+- *Guidance to check:* American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-165`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for face, neck or throat swelling after head and neck cancer treatment?**
+
+- *When:* Choose treatment
+- *Options:* Massage and compression with a trained therapist / Home pump garment / Therapy for throat swelling with scope follow-up / Specialist surgery for lasting swelling
+- *It depends on:* cancer return excluded, new clot excluded, outside or inside the throat, airway or swallowing effect, wound healed, hand skill
+- *AI today:* Early research
+- *Guidance to check:* American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-166`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for lasting dry mouth after head and neck radiation?**
+
+- *When:* Choose treatment
+- *Options:* Saliva substitute, gum or lozenges / Pilocarpine or cevimeline / Acupuncture or skin nerve stimulation
+- *It depends on:* any saliva left on chewing, asthma or glaucoma or heart rhythm disease, other drying medicines, tooth decay, night symptoms, months since radiation
+- *AI today:* Early research
+- *Guidance to check:* ASCO/MASCC: dry mouth from cancer treatment
+- *Documents:* [Salivary Gland Hypofunction and/or Xerostomia Induced by Nonsurgical Cancer Therapies:…](https://doi.org/10.1200/jco.21.01208) (2021)
+- <sub>`ear-167`, reviewed by an AI specialist</sub>
+
+**🟡 Change the voice valve again or fix the hole when drinks leak after larynx removal?**
+
+- *When:* Monitor
+- *Options:* New valve of the right length / Treat yeast and reflux with a resistant valve / Valve with wider rim / Remove the valve and let the hole shrink or repair it
+- *It depends on:* leak through or around the valve, weeks since last change, yeast on the valve, pneumonia, cancer return excluded, past radiation
+- *AI today:* Early research
+- *Guidance to check:* ASHA: head and neck cancer
+- <sub>`ear-168`, reviewed by an AI specialist</sub>
+
+**🟡 Start levothyroxine for a raised TSH after neck radiation, or repeat the test?**
+
+- *When:* Monitor
+- *Options:* Start levothyroxine / Repeat tests in 6 to 12 weeks / Keep routine yearly testing
+- *It depends on:* TSH level, free thyroxine, tiredness or poor wound healing, age and heart disease, months since radiation, half of thyroid removed
+- *AI today:* Early research
+- *Guidance to check:* American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-169`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when swallowing worsens years after throat radiation?**
+
+- *When:* Monitor
+- *Options:* Swallow study with therapy / Stretch a narrowing under anesthesia / Feeding tube with oral tastes / Larynx removal for repeated severe pneumonia
+- *It depends on:* weight loss, pneumonia in the past year, narrowing on X-ray study, tongue or voice cord weakness, cancer return excluded, will to keep eating
+- *AI today:* Early research
+- *Guidance to check:* American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-170`, reviewed by an AI specialist</sub>
+
+**🔺 Send for same-day mental health care when a throat cancer survivor voices despair?**
+
+- *When:* Hand over and follow up
+- *Options:* Same-day assessment and safety plan / Mental health visit within days with treatment started / Treat pain and thyroid lack with early recheck
+- *It depends on:* suicidal thoughts or plan, access to guns or medicines, alcohol use, pain control, living alone, loss of speech or eating
+- *AI today:* Early research
+- *Guidance to check:* ASCO: anxiety and depression in adults with cancer; VA/DoD: suicide risk
+- *Documents:* [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023)
+- <sub>`ear-171`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Nasal injury</b> (2)</summary>
 
 **🔺 Drain a swollen septum after nasal injury now, or recheck later?**
 
@@ -477,10 +1488,19 @@
 - *Guidance to check:* Local policy
 - <sub>`ear-037`, reviewed by an AI specialist</sub>
 
+**🟡 Set a broken nose now, in the next two weeks, or later as full surgery?**
+
+- *When:* Choose treatment
+- *Options:* No treatment / Recheck in 3 to 5 days then set / Set now / Full nose surgery months later
+- *It depends on:* days since injury, swelling hiding the shape, new deformity, blocked breathing, open wound, child still growing
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-172`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Neck mass</b> (2)</summary>
+<summary><b>Neck mass</b> (10)</summary>
 
 **🟡 Send an adult's new neck lump for urgent cancer workup, or treat as infection?**
 
@@ -489,6 +1509,7 @@
 - *It depends on:* present 2 weeks or more, over 1.5 cm, firm or fixed, tobacco and alcohol, throat or voice symptoms, recent infection
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: adult neck mass
+- *Documents:* [Neck Mass in Adults: Guideline for Evaluation Provides Framework for Timely Diagnosis (press…](https://www.entnet.org/resource/aao-hnsf-updated-cpg-neck-mass-press-release-fact-sheet/) (2017)
 - <sub>`ear-038`, reviewed by an AI specialist</sub>
 
 **🟡 Biopsy, scan or watch an enlarged neck node in a child?**
@@ -498,26 +1519,194 @@
 - *It depends on:* size and weeks present, above collarbone, fever or weight loss, tenderness, cat or tuberculosis exposure, chest X-ray
 - *AI today:* Early research
 - *Guidance to check:* ACR: neck mass and adenopathy
+- *Documents:* [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019)
 - <sub>`ear-039`, reviewed by an AI specialist</sub>
+
+**🔺 How far to search the throat when a neck node holds squamous cancer but scope and CT are clear?**
+
+- *When:* Choose tests
+- *Options:* PET-CT before any biopsy / Exam under anesthesia with biopsies and same-side tonsil removal / Add robotic tongue base removal / Treat without further search
+- *It depends on:* PET-CT result, HPV or Epstein-Barr virus result, side and level of node, tonsils still present, fitness for anesthesia, robotic surgery within reach
+- *AI today:* Early research
+- *Guidance to check:* ASCO: unknown primary cancer of the head and neck; NCCN: head and neck cancers
+- *Documents:* [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck:…](https://doi.org/10.1200/jco.20.00275) (2020)
+- <sub>`ear-173`, reviewed by an AI specialist</sub>
+
+**🟡 Sample a suspicious adult neck lump by fine needle, core needle or removing the whole node?**
+
+- *When:* Choose tests
+- *Options:* Fine needle under ultrasound / Core needle under ultrasound / Remove the whole node after unclear needle samples / Open biopsy with neck surgery ready if cancer is found
+- *It depends on:* squamous cancer or lymphoma suspected, pulsating or vascular lump, solid or cystic on ultrasound, result of first needle sample, closeness to major vessels, blood thinner use
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult neck mass; ASCO: unknown primary cancer of the head and neck
+- *Documents:* [Neck Mass in Adults: Guideline for Evaluation Provides Framework for Timely Diagnosis (press…](https://www.entnet.org/resource/aao-hnsf-updated-cpg-neck-mass-press-release-fact-sheet/) (2017); [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck:…](https://doi.org/10.1200/jco.20.00275) (2020)
+- <sub>`ear-174`, reviewed by an AI specialist</sub>
+
+**🟡 Which workup first for a firm node above the collarbone in an adult?**
+
+- *When:* Choose tests
+- *Options:* CT of neck, chest, abdomen and pelvis plus needle or core sample / Core or whole-node biopsy first for suspected lymphoma / PET-CT before choosing a biopsy site
+- *It depends on:* left or right side, weight loss or night sweats, smoking, abdominal or breast or pelvic symptoms, past cancer, ultrasound features
+- *AI today:* Early research
+- *Guidance to check:* ACR: neck mass and adenopathy; NCCN: occult primary
+- *Documents:* [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019)
+- <sub>`ear-175`, reviewed by an AI specialist</sub>
+
+**🟡 Trust a benign needle result from a cystic neck lump in an adult, or keep looking for cancer?**
+
+- *When:* Diagnose
+- *Options:* Repeat needle sample of the solid wall with HPV test / PET-CT and throat scope / Remove the cyst whole and examine it during surgery / Accept as a benign cyst with set recheck
+- *It depends on:* age over 40, smoking and alcohol, wall thickness or solid part, neck level, throat symptoms, HPV test on the fluid
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: adult neck mass
+- *Documents:* [Neck Mass in Adults: Guideline for Evaluation Provides Framework for Timely Diagnosis (press…](https://www.entnet.org/resource/aao-hnsf-updated-cpg-neck-mass-press-release-fact-sheet/) (2017)
+- <sub>`ear-176`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on, radiate or watch a carotid body tumor or other neck paraganglioma?**
+
+- *When:* Choose treatment
+- *Options:* Watch with yearly then spaced MRI / Surgery with vascular backup / Radiation
+- *It depends on:* size and growth, age and fitness, swallowing and voice nerves working on each side, tumors on both sides, gene test result, hormone release in blood or urine
+- *AI today:* Early research
+- *Guidance to check:* NCCN: neuroendocrine and adrenal tumors
+- <sub>`ear-177`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a thyroglossal duct cyst now, after infection settles, or not at all?**
+
+- *When:* Choose treatment
+- *Options:* Remove the cyst with the middle of the hyoid bone / Antibiotics with or without needle drainage and operate later / Needle sample of a solid part first / Watch a small quiet cyst
+- *It depends on:* infected today, airway or tongue base swelling, normal thyroid gland seen on ultrasound, solid part or calcium in the cyst, age, number of infections
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-178`, reviewed by an AI specialist</sub>
+
+**🟡 Remove, treat with drugs or watch a child's neck node from nontuberculous mycobacteria?**
+
+- *When:* Choose treatment
+- *Options:* Remove the whole node / Watch with rechecks / Macrolide-based drug combination / Scrape out the node when the nerve is at risk
+- *It depends on:* tuberculosis excluded, thinning or purple skin, closeness to facial nerve branches, weeks present, culture result, family view of scar and time to heal
+- *AI today:* Early research
+- *Guidance to check:* AAP: nontuberculous mycobacteria
+- <sub>`ear-179`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a neck node cancer with no source found by neck surgery, radiation or both?**
+
+- *When:* Choose treatment
+- *Options:* Neck surgery then decide on radiation / Radiation alone / Chemoradiation
+- *It depends on:* number and size of nodes, spread outside a node, one or both sides, virus test result, fitness for cisplatin, swallowing
+- *AI today:* Early research
+- *Guidance to check:* ASCO: unknown primary cancer of the head and neck; NCCN: head and neck cancers
+- *Documents:* [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck:…](https://doi.org/10.1200/jco.20.00275) (2020)
+- <sub>`ear-180`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Nosebleed</b> (1)</summary>
+<summary><b>Nosebleed</b> (8)</summary>
+
+**🟡 Test for hereditary telangiectasia in someone with repeated nosebleeds from both sides?**
+
+- *When:* Choose tests
+- *Options:* Gene test plus lung vessel screening / Refer to a specialist center first / Careful nose and mouth exam then recheck
+- *It depends on:* relatives with nosebleeds, red spots on lips or tongue or fingers, age at onset, low iron, past stroke or brain abscess, known family gene change
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed; Cure HHT: hereditary hemorrhagic telangiectasia
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020); [Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic…](https://doi.org/10.7326/m20-1443) (2020)
+- <sub>`ear-181`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, hold or reverse a blood thinner during a hard-to-stop nosebleed?**
+
+- *When:* Choose treatment
+- *Options:* Continue and control locally / Hold the next doses with a restart date / Reverse now
+- *It depends on:* life-threatening bleeding or not, drug and last dose, reason such as new stent or mechanical valve, INR or kidney function, response to pressure and packing
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`ear-182`, reviewed by an AI specialist</sub>
+
+**🟡 Give preventive antibiotics while a nasal pack is in place?**
+
+- *When:* Choose treatment
+- *Options:* No antibiotic / Short course until the pack is out / Take the pack out early instead
+- *It depends on:* pack dissolvable or not, hours it will stay, weak immunity, artificial heart valve, antibiotic allergy, fever or rash
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`ear-183`, reviewed by an AI specialist</sub>
 
 **🔺 Pack, cauterize or observe a nosebleed that continues after firm pressure?**
 
 - *When:* Choose treatment
-- *Options:* Cautery of visible site / Dissolvable packing / Nondissolvable packing / Operating room for artery ligation or embolization
-- *It depends on:* bleeding site seen, amount and airway risk, anticoagulant use, blood pressure and heart rate, bleeding disorder or vascular malformation, prior packing
+- *Options:* Decongestant or tranexamic acid on cotton with more pressure / Cautery of visible site / Dissolvable packing / Nondissolvable packing
+- *It depends on:* bleeding site seen, amount and airway risk, blood thinner use, blood pressure and heart rate, bleeding disorder or telangiectasia, prior packing
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
 - <sub>`ear-040`, reviewed by an AI specialist</sub>
+
+**🔺 Tie off the artery or embolize when packing fails to stop a nosebleed?**
+
+- *When:* Choose treatment
+- *Options:* Scope surgery to close the artery / Embolization / Repack in a monitored bed as a bridge
+- *It depends on:* bleeding despite packing, blood loss and blood pressure, fitness for anesthesia, carotid or stroke disease, bleeding from the upper front artery, surgeon or radiologist available tonight
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`ear-184`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a child's repeated front-of-nose bleeds with ointment, cautery or neither?**
+
+- *When:* Choose treatment
+- *Options:* Moisturizing ointment and humidity / Silver nitrate cautery of the vessel / Clotting tests first / Watch with first-aid teaching
+- *It depends on:* visible vessel, how often and how long, bleeding in the family or elsewhere, nose picking or allergy, age and cooperation
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`ear-185`, reviewed by an AI specialist</sub>
+
+**🟡 Which next step when hereditary telangiectasia nosebleeds persist despite nasal moisture?**
+
+- *When:* Choose treatment
+- *Options:* Tranexamic acid tablets / Laser or injection treatment in the nose / Bevacizumab infusion or pomalidomide / Surgical closure of the nostril
+- *It depends on:* bleeding score, iron infusion or transfusion need, past clot, high-output heart failure from liver vessels, pregnancy plans, high blood pressure or urine protein
+- *AI today:* Early research
+- *Guidance to check:* Cure HHT: hereditary hemorrhagic telangiectasia
+- *Documents:* [Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic…](https://doi.org/10.7326/m20-1443) (2020); [Consensus on Sclerotherapy for Patients With Hereditary Hemorrhagic Telangiectasia-Related…](https://doi.org/10.1001/jamaoto.2025.2296) (2025)
+- <sub>`ear-186`, reviewed by an AI specialist</sub>
+
+**🔺 Admit a patient who has a pack for a back-of-nose bleed, or send them home?**
+
+- *When:* Hand over and follow up
+- *Options:* Monitored hospital bed / Ordinary ward bed / Artery treatment now instead of a long stay / Home with next-day recheck
+- *It depends on:* pack type and side, oxygen level, sleep apnea or lung disease, heart disease, blood count, help at home
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: nosebleed
+- *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
+- <sub>`ear-187`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Outer ear infection</b> (1)</summary>
+<summary><b>Outer ear infection</b> (7)</summary>
+
+**🔺 Drain a blood swelling of the outer ear here now, or refer?**
+
+- *When:* Triage
+- *Options:* Needle drainage with pressure dressing / Cut and drain with stitched bolster / Specialist drainage within a day / Observe a tiny bruise
+- *It depends on:* hours or days since injury, size and firmness, infection signs, blood thinner use, return to contact sport, unexplained injury in a child
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-188`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a red, swollen ear after cartilage piercing at home, or admit and drain?**
+
+- *When:* Triage
+- *Options:* Oral antibiotic covering Pseudomonas with next-day check / Drain, culture and intravenous antibiotics / Treat as skin infection when the lobe is involved
+- *It depends on:* fluid pocket, earlobe spared, fever, earring still in, diabetes or weak immunity, age and pregnancy for drug choice
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Surgery as a Last Resort for Persistent Auricular Perichondritis](https://doi.org/10.1177/01455613211038343) (2024)
+- <sub>`ear-189`, reviewed by an AI specialist</sub>
 
 **🔺 Investigate persistent outer ear infection as skull base infection?**
 
@@ -526,12 +1715,53 @@
 - *It depends on:* diabetes or immune suppression, older age, severe night pain, granulation tissue, facial weakness, inflammatory markers
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: acute otitis externa
+- *Documents:* [Clinical practice guideline: acute otitis externa](https://doi.org/10.1177/0194599813517083) (2014)
 - <sub>`ear-041`, reviewed by an AI specialist</sub>
+
+**🟡 Add an oral antibiotic to ear drops for an outer ear infection?**
+
+- *When:* Choose treatment
+- *Options:* Drops alone / Drops plus oral antibiotic / Hospital care for suspected deep infection
+- *It depends on:* diabetes or weak immunity, past radiation to the area, redness beyond the canal, fever, severe night pain, drops able to enter
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: acute otitis externa
+- *Documents:* [Clinical practice guideline: acute otitis externa](https://doi.org/10.1177/0194599813517083) (2014)
+- <sub>`ear-190`, reviewed by an AI specialist</sub>
+
+**🟡 Treat an itchy ear that failed antibiotic drops as fungus, eczema or allergy to the drops?**
+
+- *When:* Choose treatment
+- *Options:* Clean the ear and use antifungal treatment / Stop drops and use steroid treatment / Culture and recheck / Biopsy when it does not heal
+- *It depends on:* black or white debris, weeks of antibiotic drops, rash on outer ear, hearing aid or earbud use, eardrum hole, diabetes
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: acute otitis externa
+- *Documents:* [Clinical practice guideline: acute otitis externa](https://doi.org/10.1177/0194599813517083) (2014)
+- <sub>`ear-191`, reviewed by an AI specialist</sub>
+
+**🟡 Which drops for an outer ear infection when the eardrum may have a hole?**
+
+- *When:* Choose treatment
+- *Options:* Quinolone drops safe for the middle ear / Acid or aminoglycoside drops when drum is intact / Clean the ear and place a wick, then drops
+- *It depends on:* ear tube or hole seen or suspected, canal too swollen to see, past drop allergy, fungal debris, pain level, cost
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: acute otitis externa
+- *Documents:* [Clinical practice guideline: acute otitis externa](https://doi.org/10.1177/0194599813517083) (2014)
+- <sub>`ear-192`, reviewed by an AI specialist</sub>
+
+**🔺 Stop antibiotics for skull base ear infection, or continue?**
+
+- *When:* Monitor
+- *Options:* Stop with planned rechecks / Continue the same drug / New biopsy and change drug / Surgery to remove dead tissue
+- *It depends on:* weeks of treatment, night pain gone, inflammatory markers, PET or gallium scan result, facial or other nerve signs, diabetes control
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Optimizing Necrotizing Otitis Externa Management: The Role of PET-CT in Antibiotic Stewardship](https://doi.org/10.1097/mao.0000000000004777) (2026)
+- <sub>`ear-193`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Salivary gland disease</b> (3)</summary>
+<summary><b>Salivary gland disease</b> (12)</summary>
 
 **🟡 Biopsy, scan or go straight to surgery for a lump in the parotid gland?**
 
@@ -540,7 +1770,55 @@
 - *It depends on:* facial weakness, pain or fixed mass, size and growth rate, past skin cancer of face or scalp, ultrasound features, child or adult
 - *AI today:* Early research
 - *Guidance to check:* ASCO: salivary gland cancer; NCCN: head and neck cancers
-- <sub>`ear-066`, draft</sub>
+- *Documents:* [Management of Salivary Gland Malignancy: ASCO Guideline](https://doi.org/10.1200/jco.21.00449) (2021)
+- <sub>`ear-066`, reviewed by an AI specialist</sub>
+
+**🟡 Which test first for a lump in a child's parotid gland?**
+
+- *When:* Choose tests
+- *Options:* Ultrasound first / MRI after ultrasound / Needle or core sample / Treat as infantile hemangioma without biopsy
+- *It depends on:* age under 1 year, reddish skin or soft lump, growth rate, pain or fever, firm fixed mass or facial weakness, cat or tuberculosis exposure
+- *AI today:* Early research
+- *Guidance to check:* ACR: neck mass and adenopathy
+- *Documents:* [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019)
+- <sub>`ear-194`, reviewed by an AI specialist</sub>
+
+**🟡 Drain a floor-of-mouth cyst, remove its gland or inject it?**
+
+- *When:* Choose treatment
+- *Options:* Watch a small cyst / Open and pack the cyst / Remove the sublingual gland / Sclerosing injection
+- *It depends on:* limited to mouth or reaching the neck, first or repeat cyst, airway or feeding trouble, age of child, vascular malformation excluded by MRI
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-195`, reviewed by an AI specialist</sub>
+
+**🔺 Drain an acutely infected parotid gland, or continue antibiotics and fluids?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics, fluids, massage and sour sweets / Needle drainage under ultrasound / Open drainage along the nerve / Remove a duct stone
+- *It depends on:* pus collection on ultrasound or CT, response at 48 hours, sepsis, age and dehydration, stone or tumor blocking the duct, facial weakness or airway swelling
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-196`, reviewed by an AI specialist</sub>
+
+**🔺 Give radiation after surgery for a salivary gland cancer?**
+
+- *When:* Choose treatment
+- *Options:* No radiation with follow-up / Radiation to the tumor bed / Radiation to tumor bed and neck / Radiation with chemotherapy in a trial
+- *It depends on:* tumor grade and cell type, edges clear or not, nerve invasion, positive nodes, tumor stage, past radiation
+- *AI today:* Early research
+- *Guidance to check:* ASCO: salivary gland malignancy; NCCN: head and neck cancers
+- *Documents:* [Management of Salivary Gland Malignancy: ASCO Guideline](https://doi.org/10.1200/jco.21.00449) (2021)
+- <sub>`ear-197`, reviewed by an AI specialist</sub>
+
+**🔺 How much of the parotid gland to remove for a benign mixed tumor?**
+
+- *When:* Choose treatment
+- *Options:* Remove tumor with a cuff of normal gland / Remove the surface lobe / Remove deep and surface lobes / Watch with imaging when unfit
+- *It depends on:* surface or deep lobe, size, needle sample certainty, first operation or recurrence, closeness to facial nerve, age and fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-198`, reviewed by an AI specialist</sub>
 
 **🟡 Remove a salivary stone by scope, by open duct surgery or by taking out the gland?**
 
@@ -549,7 +1827,26 @@
 - *It depends on:* stone size, stone in duct or deep in gland, which gland, stone felt in the mouth, repeated infections, number of stones
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ear-067`, draft</sub>
+- <sub>`ear-067`, reviewed by an AI specialist</sub>
+
+**🟡 Remove or watch a Warthin tumor of the parotid gland?**
+
+- *When:* Choose treatment
+- *Options:* Watch with yearly exam or ultrasound / Remove with nerve monitoring / Repeat needle sample when doubtful / Heat ablation
+- *It depends on:* needle sample certainty, growth or pain, cosmetic concern, both sides, smoking, fitness for anesthesia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-199`, reviewed by an AI specialist</sub>
+
+**🔺 Save or cut the facial nerve when a parotid cancer is stuck to it?**
+
+- *When:* Choose treatment
+- *Options:* Peel tumor off a working nerve then radiate / Remove the involved branch and graft it / Remove the main nerve with graft and eye protection
+- *It depends on:* face movement before surgery, nerve wrapped or only touched, tumor grade and type, radiation planned, nerve graft possible, patient's wishes
+- *AI today:* Early research
+- *Guidance to check:* ASCO: salivary gland malignancy
+- *Documents:* [Management of Salivary Gland Malignancy: ASCO Guideline](https://doi.org/10.1200/jco.21.00449) (2021)
+- <sub>`ear-200`, reviewed by an AI specialist</sub>
 
 **🟡 Treat troublesome drooling in neurologic disease with tablets, gland injections or surgery?**
 
@@ -558,12 +1855,30 @@
 - *It depends on:* saliva aspiration or pneumonia, severity and skin breakdown, side effects of drying drugs, age, thick secretions, prior treatments
 - *AI today:* Early research
 - *Guidance to check:* FDA: Xeomin label; AACPDM: sialorrhea
-- <sub>`ear-068`, draft</sub>
+- <sub>`ear-068`, reviewed by an AI specialist</sub>
+
+**🟡 Which plan for a child whose parotid gland swells again and again?**
+
+- *When:* Choose treatment
+- *Options:* Massage, fluids and warm packs / Duct scope with washout / Tests for Sjogren disease and weak immunity / Antibiotics only for pus or fever
+- *It depends on:* episodes per year, one or both sides, dry eyes or joint pain, vaccine and HIV status, immune test results, school missed
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-201`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for facial sweating while eating after parotid surgery?**
+
+- *When:* Choose treatment
+- *Options:* Reassure without treatment / Antiperspirant on the skin / Botulinum toxin injection / Anticholinergic cream
+- *It depends on:* area and bother, skin irritation, glaucoma or trouble passing urine, earlier response, months since surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-202`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Sleep apnea surgery</b> (3)</summary>
+<summary><b>Sleep apnea surgery</b> (7)</summary>
 
 **🟡 Order a sleep study before tonsillectomy for a child who snores?**
 
@@ -571,17 +1886,49 @@
 - *Options:* Sleep study first / Proceed without sleep study / Overnight oximetry when no study available
 - *It depends on:* age under 2, obesity, Down syndrome or facial difference, neuromuscular or sickle cell disease, tonsil size, symptoms and exam disagree
 - *AI today:* Early research
-- *Guidance to check:* AAO-HNS: polysomnography before tonsillectomy in children; AAP: childhood obstructive sleep apnea
+- *Guidance to check:* AAO-HNS: tonsillectomy in children; AAP: childhood obstructive sleep apnea
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
 - <sub>`ear-042`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a tongue nerve stimulator to a teenager with Down syndrome?**
+
+- *When:* Choose treatment
+- *Options:* CPAP with more desensitizing / Nerve stimulator / Tongue-base surgery / Tracheostomy for severe untreated disease
+- *It depends on:* age 13 to 18, apnea severity, tonsils already removed, mask failure despite support, collapse pattern on sleep scope, consent and device care at home
+- *AI today:* Early research
+- *Guidance to check:* FDA: hypoglossal nerve stimulator labeling
+- *Documents:* [Inspire Upper Airway Stimulation System, PMA supplement P130008/S090 summary](https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130008S090B.pdf)
+- <sub>`ear-203`, reviewed by an AI specialist</sub>
+
+**🟡 Offer tonsil and adenoid removal or watchful waiting to a child with mild sleep apnea?**
+
+- *When:* Choose treatment
+- *Options:* Tonsil and adenoid removal / Watchful waiting with recheck in 6 months / Steroid nose spray trial / Weight management first
+- *It depends on:* sleep study severity, daytime behavior or attention problems, tonsil size, obesity, poor growth or bedwetting, family preference
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tonsillectomy in children; AAP: childhood obstructive sleep apnea
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
+- <sub>`ear-204`, reviewed by an AI specialist</sub>
 
 **🔺 Which operation, if any, for an adult with sleep apnea who cannot use CPAP?**
 
 - *When:* Choose treatment
-- *Options:* Tongue nerve stimulator / Palate or tonsil surgery / Jaw advancement / Weight-loss drug before surgery
+- *Options:* Tongue nerve stimulator / Palate or tonsil surgery / Jaw advancement / Oral device or weight-loss drug instead
 - *It depends on:* apnea severity, body mass index, collapse pattern on sedated endoscopy, tonsil size, jaw structure, MRI needs
 - *AI today:* Early research
 - *Guidance to check:* AASM: surgical referral for obstructive sleep apnea; FDA: hypoglossal nerve stimulator labeling
+- *Documents:* [International Surgical Sleep Society Position Statement: Hypoglossal Nerve Stimulation for…](https://doi.org/10.1002/ohn.70517) (2026); [Inspire Upper Airway Stimulation System, PMA supplement P130008/S090 summary](https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130008S090B.pdf); [Genio System 2.1 premarket approval P240024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240024) (2025); [aura6000 system premarket approval P250013](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250013) (2026)
 - <sub>`ear-043`, reviewed by an AI specialist</sub>
+
+**🔺 Which tongue nerve stimulator for an adult who qualifies: one-sided or two-sided?**
+
+- *When:* Choose treatment
+- *Options:* One-sided stimulator / Two-sided stimulator with outside activator / Other treatment when no device label fits
+- *It depends on:* apnea severity, body mass index, full circular collapse on sleep scope, central apneas, future MRI needs, willing to wear an outside part each night
+- *AI today:* Early research
+- *Guidance to check:* FDA: hypoglossal nerve stimulator labeling; International Surgical Sleep Society: nerve stimulation
+- *Documents:* [International Surgical Sleep Society Position Statement: Hypoglossal Nerve Stimulation for…](https://doi.org/10.1002/ohn.70517) (2026); [Inspire Upper Airway Stimulation System, PMA supplement P130008/S090 summary](https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130008S090B.pdf); [Genio System 2.1 premarket approval P240024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240024) (2025); [aura6000 system premarket approval P250013](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250013) (2026)
+- <sub>`ear-205`, reviewed by an AI specialist</sub>
 
 **🔺 Keep a child in hospital overnight after tonsillectomy for sleep apnea?**
 
@@ -590,13 +1937,57 @@
 - *It depends on:* age under 3, apnea severity, lowest oxygen level, obesity or other disease, recovery room breathing events, distance from hospital
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: tonsillectomy in children; ASA: perioperative care in obstructive sleep apnea
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
 - <sub>`ear-044`, reviewed by an AI specialist</sub>
+
+**🔺 Send an adult home the same day after airway surgery for sleep apnea?**
+
+- *When:* Hand over and follow up
+- *Options:* Home the same day / Overnight monitored bed / Intensive care bed
+- *It depends on:* apnea severity, oxygen dips in recovery, opioid need, nasal packing, CPAP usable tonight, heart or lung disease
+- *AI today:* Early research
+- *Guidance to check:* ASA: perioperative care in obstructive sleep apnea
+- <sub>`ear-206`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Sudden hearing loss</b> (2)</summary>
+<summary><b>Spinal fluid leak from nose</b> (3)</summary>
+
+**🔺 Give a vaccine or preventive antibiotics while spinal fluid leaks from the nose?**
+
+- *When:* Prevent and screen
+- *Options:* Pneumococcal vaccine without antibiotics / Vaccine plus short antibiotic cover around repair / Admit and treat as meningitis
+- *It depends on:* past pneumococcal vaccines, cause and days of leak, fever or stiff neck, antibiotic allergy, repair date, age
+- *AI today:* Early research
+- *Guidance to check:* CDC: pneumococcal vaccination
+- <sub>`ear-207`, reviewed by an AI specialist</sub>
+
+**🟡 Confirm a suspected spinal fluid leak with a drip test, a scan or both?**
+
+- *When:* Choose tests
+- *Options:* Beta-2 transferrin test of the fluid / Fluid test plus thin-slice CT / Add MRI for a brain bulge or raised pressure / CT with dye in the spinal fluid
+- *It depends on:* one-sided clear drip on bending, recent sinus surgery or head injury, enough fluid to collect, past meningitis, headache or vision change
+- *AI today:* Early research
+- *Guidance to check:* ACR: sinonasal disease; International consensus: spontaneous spinal fluid leak
+- *Documents:* [International Consensus Statement: Spontaneous Cerebrospinal Fluid Rhinorrhea](https://doi.org/10.1002/alr.22704) (2021)
+- <sub>`ear-208`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a spinal fluid leak from the nose now, or wait for it to seal?**
+
+- *When:* Choose treatment
+- *Options:* Rest with head raised and watch / Scope repair / Spinal drain with watching / Open skull repair
+- *It depends on:* cause known or spontaneous, days since it began, meningitis, air or brain bulge in the skull, signs of raised brain pressure, fitness
+- *AI today:* Early research
+- *Guidance to check:* International consensus: spontaneous spinal fluid leak
+- *Documents:* [International Consensus Statement: Spontaneous Cerebrospinal Fluid Rhinorrhea](https://doi.org/10.1002/alr.22704) (2021)
+- <sub>`ear-209`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Sudden hearing loss</b> (6)</summary>
 
 **🔺 Arrange a same-day hearing test for sudden one-sided hearing loss blamed on wax or a cold?**
 
@@ -605,7 +1996,28 @@
 - *It depends on:* hours or days since onset, tuning fork result, ear canal and eardrum exam, vertigo, neurologic signs, trauma
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: sudden hearing loss
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019)
 - <sub>`ear-045`, reviewed by an AI specialist</sub>
+
+**🟡 Order an MRI, a brainstem response test or CT to find the cause of sudden inner ear hearing loss?**
+
+- *When:* Choose tests
+- *Options:* MRI of inner ear canals / Brainstem response test when MRI is not possible / Contrast CT of temporal bones when MRI is not possible
+- *It depends on:* MRI-unsafe implant, nerve or brain signs, kidney function for contrast, hearing level high enough for a response test, claustrophobia, past brain imaging
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: sudden hearing loss; CNS: vestibular schwannoma screening
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003426) (2026)
+- <sub>`ear-210`, reviewed by an AI specialist</sub>
+
+**🟡 Add hyperbaric oxygen to steroids for sudden hearing loss?**
+
+- *When:* Choose treatment
+- *Options:* Steroids alone / Oxygen with steroids within 2 weeks of onset / Oxygen with steroids as rescue within a month
+- *It depends on:* days since onset, severity of loss, lung disease or collapsed lung, ear pressure problems, claustrophobia, travel and cost
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: sudden hearing loss; UHMS: hyperbaric oxygen indications
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019)
+- <sub>`ear-211`, reviewed by an AI specialist</sub>
 
 **🟡 Give steroids by mouth, by ear injection or not at all for sudden hearing loss?**
 
@@ -614,12 +2026,32 @@
 - *It depends on:* days since onset, severity, diabetes or psychosis, only hearing ear, vertigo, other cause found
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: sudden hearing loss
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019); [Intratympanic corticosteroids for sudden sensorineural hearing loss](https://doi.org/10.1002/14651858.cd008080.pub2) (2022)
 - <sub>`ear-046`, reviewed by an AI specialist</sub>
+
+**🔺 Start steroids at once for fast hearing loss in both ears, before autoimmune and infection tests return?**
+
+- *When:* Choose treatment
+- *Options:* Steroid now with same-day blood tests and MRI / Tests and spinal tap first / Treat proven syphilis or meningitis / Ear injections when steroid tablets are unsafe
+- *It depends on:* days or weeks of decline, headache or stiff neck, red painful eyes, lupus or vasculitis signs, syphilis risk, known cancer or diabetes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-212`, reviewed by an AI specialist</sub>
+
+**🟡 Offer rescue steroid ear injections when sudden hearing loss has not recovered after 2 to 6 weeks?**
+
+- *When:* Monitor
+- *Options:* Steroid ear injections / Injections plus hyperbaric oxygen within a month of onset / No more drugs and start hearing rehabilitation
+- *It depends on:* weeks since onset, change on repeat hearing test, first treatment given, eardrum hole or infection, hearing in the other ear, patient's goals
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: sudden hearing loss
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019); [Intratympanic corticosteroids for sudden sensorineural hearing loss](https://doi.org/10.1002/14651858.cd008080.pub2) (2022)
+- <sub>`ear-213`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Swallowing problems</b> (4)</summary>
+<summary><b>Swallowing problems</b> (8)</summary>
 
 **🟡 Choose a scope swallow test or an X-ray swallow study for suspected aspiration?**
 
@@ -628,7 +2060,26 @@
 - *It depends on:* silent aspiration suspected, able to travel and sit upright, suspected esophageal or sphincter cause, voice or vocal fold weakness, tracheostomy or ventilator, radiation exposure concern
 - *AI today:* Early research
 - *Guidance to check:* ASHA: adult dysphagia
-- <sub>`ear-069`, draft</sub>
+- <sub>`ear-069`, reviewed by an AI specialist</sub>
+
+**🟡 Look for a cleft in the larynx when a child coughs on thin liquids?**
+
+- *When:* Choose tests
+- *Options:* Feeding therapy with recheck / Airway exam with probing under anesthesia / Exam plus injection at the same time / Repeat swallow study first
+- *It depends on:* aspiration on swallow study, repeated pneumonia, noisy breathing, nerve or muscle disease, past windpipe or gullet repair, response to thickening
+- *AI today:* Early research
+- *Guidance to check:* International Pediatric Otolaryngology Group: aspiration in children
+- *Documents:* [International pediatric otolaryngology group (IPOG) consensus on approach to aspiration](https://doi.org/10.1016/j.ijporl.2023.111810) (2024)
+- <sub>`ear-214`, reviewed by an AI specialist</sub>
+
+**🔺 Dilate, inject or cut a tight upper swallowing muscle when there is no pouch?**
+
+- *When:* Choose treatment
+- *Options:* Swallowing therapy / Balloon dilation / Botulinum toxin injection / Cutting the muscle by scope or open surgery
+- *It depends on:* X-ray or pressure test findings, cause such as stroke or radiation, weak throat squeeze, reflux, fitness, effect of a past dilation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-215`, reviewed by an AI specialist</sub>
 
 **🔺 Keep eating by mouth despite proven aspiration, or switch to tube feeding?**
 
@@ -637,16 +2088,35 @@
 - *It depends on:* patient's stated wishes, expected course of the disease, pneumonia episodes, swallow study findings, cough strength and mouth care, capacity
 - *AI today:* Human judgment
 - *Guidance to check:* ASHA: adult dysphagia
-- <sub>`ear-070`, draft</sub>
+- <sub>`ear-070`, reviewed by an AI specialist</sub>
 
-**🔺 Treat a throat pouch or tight upper swallowing muscle by scope, open surgery or not at all?**
+**🔺 Separate the airway from the food passage for aspiration that nothing else controls?**
+
+- *When:* Choose treatment
+- *Options:* Best mouth care and tube feeding / Salivary gland surgery or injection / Laryngeal separation / Removal of the larynx
+- *It depends on:* pneumonia admissions, voice still useful, chance of recovery, tracheostomy already present, expected survival, patient or family wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-216`, reviewed by an AI specialist</sub>
+
+**🟡 Thicken feeds for a baby who aspirates, and with what?**
+
+- *When:* Choose treatment
+- *Options:* Slower nipple and side-lying position / Cereal thickener / Gum thickener if old enough / Tube feeding for now
+- *It depends on:* born early and current age, past bowel infection, swallow study result, weight gain, breast milk or formula, constipation
+- *AI today:* Early research
+- *Guidance to check:* FDA: gum thickener safety warning in infants
+- *Documents:* [International pediatric otolaryngology group (IPOG) consensus on approach to aspiration](https://doi.org/10.1016/j.ijporl.2023.111810) (2024)
+- <sub>`ear-217`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a throat pouch by scope, open surgery or not at all?**
 
 - *When:* Choose treatment
 - *Options:* Rigid scope division / Flexible scope division / Open pouch removal with muscle cut / Observe with diet change
 - *It depends on:* pouch size on swallow study, weight loss, aspiration pneumonia, neck extension and jaw opening, fitness for anesthesia, prior repair
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ear-071`, draft</sub>
+- <sub>`ear-071`, reviewed by an AI specialist</sub>
 
 **🔺 Place a feeding tube before head and neck radiation, or only if needed?**
 
@@ -655,26 +2125,153 @@
 - *It depends on:* weight loss so far, tube or aspiration already present, planned dose to throat muscles, chemotherapy, tumor site and stage, home support
 - *AI today:* Early research
 - *Guidance to check:* NCCN: head and neck cancers; American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
 - <sub>`ear-047`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thyroid surgery</b> (1)</summary>
+<summary><b>Thyroid surgery</b> (11)</summary>
+
+**🔺 Which first step for noisy breathing without neck swelling just after thyroid surgery?**
+
+- *When:* Triage
+- *Options:* Bedside throat scope with airway team ready / Put the breathing tube back / Calcium by vein when levels are low / Open the wound if any swelling appears
+- *It depends on:* oxygen level and effort, both nerve signals at end of surgery, calcium level, neck soft or tight, hard intubation, time since tube removed
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery; ASA: difficult airway management
+- <sub>`ear-218`, reviewed by an AI specialist</sub>
+
+**🟡 Look at the voice cords before thyroid surgery in everyone or only some patients?**
+
+- *When:* Choose tests
+- *Options:* Clinic scope / Ultrasound of the cords with scope if unclear / No scope when voice is normal and risk is low
+- *It depends on:* hoarse voice, past neck or chest surgery, cancer near the nerve, spread outside the thyroid, large goiter, second operation
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: voice outcomes after thyroid surgery; AAES: thyroid surgery
+- <sub>`ear-219`, reviewed by an AI specialist</sub>
+
+**🔺 Leave a thin layer of cancer on the only working voice nerve, or remove the nerve?**
+
+- *When:* Choose treatment
+- *Options:* Shave and leave a thin layer then treat with iodine or radiation / Remove the nerve with planned tracheostomy / Targeted drug first
+- *It depends on:* other cord already paralyzed, nerve wrapped or only touched, tumor type and iodine uptake, distant spread, view on tracheostomy
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery; ATA: differentiated thyroid cancer
+- *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
+- <sub>`ear-220`, reviewed by an AI specialist</sub>
+
+**🔺 Remove central neck nodes at first surgery for papillary thyroid cancer when none look involved?**
+
+- *When:* Choose treatment
+- *Options:* Leave the nodes alone / Remove same-side central nodes / Remove both sides / Sample a node during surgery then decide
+- *It depends on:* tumor size, spread outside the thyroid, nodes at the side of the neck, age, voice cord movement, surgeon's complication rate
+- *AI today:* Early research
+- *Guidance to check:* ATA: differentiated thyroid cancer; AAES: thyroid surgery
+- *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
+- <sub>`ear-221`, reviewed by an AI specialist</sub>
 
 **🔺 Remove half or all of the thyroid for a low-risk cancer up to 4 cm?**
 
 - *When:* Choose treatment
 - *Options:* Lobectomy / Total thyroidectomy / Active surveillance or ablation for very small tumors
 - *It depends on:* tumor size, spread outside thyroid or to nodes, nodules in other lobe, vocal fold movement, radiation history, view on lifelong tablets
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ATA: differentiated thyroid cancer
+- *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025); [Executive Summary of the 2025 American Thyroid Association Management Guidelines for Adult…](https://doi.org/10.1177/10507256251390877) (2025)
 - <sub>`ear-048`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the rest of the thyroid when pathology after half removal shows cancer?**
+
+- *When:* Choose treatment
+- *Options:* Follow with ultrasound and blood tests / Remove the other lobe / Radioiodine to the remaining lobe when surgery is unsafe
+- *It depends on:* tumor size and subtype, blood vessel invasion, nodes positive, nodules in other lobe, voice cord movement on the first side, radioiodine wanted
+- *AI today:* Early research
+- *Guidance to check:* ATA: differentiated thyroid cancer
+- *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
+- <sub>`ear-222`, reviewed by an AI specialist</sub>
+
+**🔺 Shave or cut out part of the windpipe when thyroid cancer grows into it?**
+
+- *When:* Choose treatment
+- *Options:* Shave tumor off the surface / Remove a window or sleeve of windpipe / Targeted drug first then surgery / Radiation or stent when unfit
+- *It depends on:* depth of invasion on scope and CT, length and ring share involved, coughing blood, tumor type, distant spread, targeted drug option
+- *AI today:* Early research
+- *Guidance to check:* ATA: differentiated thyroid cancer; NCCN: thyroid carcinoma
+- *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
+- <sub>`ear-223`, reviewed by an AI specialist</sub>
+
+**🟡 Leave or reimplant a parathyroid gland that looks dark during thyroid surgery?**
+
+- *When:* Dose and deliver
+- *Options:* Leave in place and recheck / Nick the capsule to relieve pressure / Confirm by frozen section and reimplant in muscle
+- *It depends on:* blood supply on dye or cut test, number of glands seen working, cancer near the gland, gland removed by accident, planned central node removal
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery
+- <sub>`ear-224`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a goiter behind the breastbone through the neck, or plan to open the chest?**
+
+- *When:* Dose and deliver
+- *Options:* Neck approach with chest surgeon ready / Planned breastbone split / Video-assisted chest approach / Watch when unfit and symptom-free
+- *It depends on:* depth below the aortic arch on CT, front or back of chest, cancer suspected, second operation, windpipe narrowing, link to neck gland
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery
+- <sub>`ear-225`, reviewed by an AI specialist</sub>
+
+**🔺 Stop after the first side when the voice nerve signal is lost during thyroid removal?**
+
+- *When:* Dose and deliver
+- *Options:* Stop and return after the cord recovers / Go on when the signal returns / Go on for urgent cancer with airway plan
+- *It depends on:* signal checked on vagus nerve, signal back after 20 minutes, benign disease or cancer, airway pressing now, other cord working before surgery
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery; AAO-HNS: voice outcomes after thyroid surgery
+- <sub>`ear-226`, reviewed by an AI specialist</sub>
+
+**🔺 Send a patient home the same day after thyroid surgery, or keep overnight?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after hours of observation / Overnight stay / Longer stay for low calcium or airway worry
+- *It depends on:* half or whole gland removed, blood thinner use, calcium and parathyroid hormone after surgery, distance from hospital, adult at home, hard dissection or drain
+- *AI today:* Early research
+- *Guidance to check:* ATA: ambulatory thyroid surgery
+- *Documents:* [The American Thyroid Association Multidisciplinary Consensus Statement on Ambulatory Thyroid…](https://doi.org/10.1177/10507256261442596) (2026)
+- <sub>`ear-227`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tinnitus</b> (1)</summary>
+<summary><b>Tinnitus</b> (5)</summary>
+
+**🔺 Arrange same-day mental health care for a person distressed by tinnitus?**
+
+- *When:* Triage
+- *Options:* Emergency mental health review now / Safety plan and therapy referral within days / Tinnitus education and routine follow-up
+- *It depends on:* suicidal thoughts or plan, access to means, nights without sleep, depression or past attempts, sudden onset or worsening, support at home
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tinnitus
+- *Documents:* [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026)
+- <sub>`ear-228`, reviewed by an AI specialist</sub>
+
+**🟡 Order an MRI for steady ringing in only one ear?**
+
+- *When:* Choose tests
+- *Options:* MRI of inner ear canals / Hearing test alone with set repeat / Brainstem response test when MRI is unsafe
+- *It depends on:* hearing difference between ears, nerve or balance signs, months present, pulsing sound, MRI-unsafe implant, earlier scan
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tinnitus; ACR: tinnitus
+- *Documents:* [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026); [ACR Appropriateness Criteria® Tinnitus: 2023 Update](https://doi.org/10.1016/j.jacr.2023.08.017) (2023); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003426) (2026)
+- <sub>`ear-229`, reviewed by an AI specialist</sub>
+
+**🟡 Which scan for tinnitus that pulses with the heartbeat?**
+
+- *When:* Choose tests
+- *Options:* CT angiography of head and neck / MRI with artery and vein imaging / Temporal bone CT for a mass behind the eardrum / Catheter angiography for a suspected fistula
+- *It depends on:* sound stops with neck pressure, mass seen behind the eardrum, headache or vision change with obesity, bruit heard by the examiner, one-sided, hearing test result
+- *AI today:* Early research
+- *Guidance to check:* ACR: tinnitus; AAO-HNS: tinnitus
+- *Documents:* [ACR Appropriateness Criteria® Tinnitus: 2023 Update](https://doi.org/10.1016/j.jacr.2023.08.017) (2023); [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026)
+- <sub>`ear-230`, reviewed by an AI specialist</sub>
 
 **🟡 Which treatment for tinnitus that has been bothersome for 6 months or more?**
 
@@ -683,30 +2280,50 @@
 - *It depends on:* hearing loss, distress or self-harm risk, sleep, pulsing or one-sided sound, jaw or neck trigger, past treatments
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: tinnitus
+- *Documents:* [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026)
 - <sub>`ear-049`, reviewed by an AI specialist</sub>
+
+**🟡 Stop a sedative, antidepressant or supplement being taken only for tinnitus?**
+
+- *When:* Monitor
+- *Options:* Stop a supplement now / Slow taper with behavioral therapy / Continue for a separate proven condition
+- *It depends on:* benefit the patient notices, length of use, withdrawal risk, separate anxiety, depression or sleep disorder, age and falls, other sedating drugs
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tinnitus
+- *Documents:* [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026)
+- <sub>`ear-231`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tonsil disease</b> (4)</summary>
+<summary><b>Tonsil disease</b> (10)</summary>
 
 **🔺 Return to surgery or observe a patient who bleeds days after tonsillectomy?**
 
 - *When:* Triage
-- *Options:* Operating room now / Admit and observe / Clot removal and local control in emergency department
+- *Options:* Operating room now / Admit and observe / Tranexamic acid and local control as a bridge / Transfer to a hospital with a surgeon
 - *It depends on:* active bleeding or clot, blood volume lost, days since surgery, child's size, low blood pressure, bleeding disorder
 - *AI today:* Early research
-- *Guidance to check:* AAO-HNS: tonsillectomy in children
+- *Guidance to check:* Local policy
 - <sub>`ear-050`, reviewed by an AI specialist</sub>
 
-**🟡 Offer tonsillectomy to a child with repeated throat infections, or watch?**
+**🟡 Order clotting tests before a child's tonsil removal?**
+
+- *When:* Choose tests
+- *Options:* No tests when the history is clear / Clotting and von Willebrand tests / Blood specialist review first
+- *It depends on:* easy bruising or long bleeds, bleeding after teeth or circumcision, family bleeding history, heavy periods, medicines, planned opioid-free pain drugs
+- *AI today:* Early research
+- *Guidance to check:* American Society of Pediatric Hematology/Oncology: Choosing Wisely
+- <sub>`ear-232`, reviewed by an AI specialist</sub>
+
+**🟡 Choose partial or full tonsil removal for a child?**
 
 - *When:* Choose treatment
-- *Options:* Watchful waiting / Tonsillectomy / Reassess after further documented episodes
-- *It depends on:* documented episodes per year, fever and strep results, years affected, antibiotic allergies, prior neck abscess, bleeding disorder
-- *AI today:* Validated tools
-- *Guidance to check:* AAO-HNS: tonsillectomy in children
-- <sub>`ear-051`, reviewed by an AI specialist</sub>
+- *Options:* Partial removal / Full removal / Partial removal plus adenoids / Full removal plus adenoids
+- *It depends on:* sleep apnea or infections as the reason, age, obesity or Down syndrome, bleeding risk, family view on regrowth
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-233`, reviewed by an AI specialist</sub>
 
 **🔺 Drain a suspected peritonsillar abscess, or treat with antibiotics and recheck?**
 
@@ -718,6 +2335,53 @@
 - *Also faced in:* [Emergency medicine](emergency-medicine.md)
 - <sub>`ear-052`, reviewed by an AI specialist</sub>
 
+**🔺 Give a steroid, or secure the airway, when mono makes the tonsils block breathing?**
+
+- *When:* Choose treatment
+- *Options:* Steroid in a monitored bed / Nose airway plus steroid / Intubation in the operating room / Fluids and close watch without a steroid
+- *It depends on:* noisy breathing at rest, oxygen level, drooling, able to lie flat, abscess on exam or CT, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-234`, reviewed by an AI specialist</sub>
+
+**🟡 Offer tonsil removal to an adult with repeated tonsillitis?**
+
+- *When:* Choose treatment
+- *Options:* Watch and treat each attack / Tonsil removal / Record attacks for 6 months then decide
+- *It depends on:* documented attacks a year, days off work, strep test results, past abscess, bleeding risk drugs, fitness for two weeks of recovery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-235`, reviewed by an AI specialist</sub>
+
+**🟡 Offer tonsillectomy to a child with repeated throat infections, or watch?**
+
+- *When:* Choose treatment
+- *Options:* Watchful waiting / Tonsillectomy / Reassess after further documented episodes
+- *It depends on:* documented episodes per year, fever and strep results, years affected, antibiotic allergies, prior neck abscess, bleeding disorder
+- *AI today:* Validated tools
+- *Guidance to check:* AAO-HNS: tonsillectomy in children
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
+- <sub>`ear-051`, reviewed by an AI specialist</sub>
+
+**🟡 Remove one enlarged tonsil to look for cancer, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Recheck in 4 to 6 weeks / Tonsil removal for full biopsy / Office biopsy of a visible lesion / Neck scan first
+- *It depends on:* adult or child, ulcer or firm feel, neck lump, growth over weeks, night sweats or weight loss, smoking or weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-236`, reviewed by an AI specialist</sub>
+
+**🟡 Remove the tonsils after a peritonsillar abscess: now, later or not at all?**
+
+- *When:* Choose treatment
+- *Options:* No tonsil removal / Planned removal weeks later / Removal in the same admission
+- *It depends on:* number of past abscesses, repeated tonsillitis, failed drainage, age, snoring or sleep apnea, bleeding disorder
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tonsillectomy in children
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
+- <sub>`ear-237`, reviewed by an AI specialist</sub>
+
 **🟡 Which pain plan after tonsillectomy for a child?**
 
 - *When:* Dose and deliver
@@ -725,12 +2389,23 @@
 - *It depends on:* age under 12, sleep apnea, obesity, kidney disease, bleeding history, swallowing fluids
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: opioid prescribing after common operations; FDA: codeine and tramadol labels
+- *Documents:* [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019)
 - <sub>`ear-053`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tracheostomy</b> (3)</summary>
+<summary><b>Tracheostomy</b> (7)</summary>
+
+**🟡 Fit a speaking valve on a tracheostomy now, or later?**
+
+- *When:* Choose treatment
+- *Options:* Valve trial with cuff down / Smaller tube first / Scope the upper airway first / Other speech aid for now
+- *It depends on:* cuff can be fully deflated, air passes above the tube, secretions, alertness, ventilator settings, vocal fold movement
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
+- <sub>`ear-238`, reviewed by an AI specialist</sub>
 
 **🔺 Place a tracheostomy for a blocked airway in incurable throat cancer, or focus on comfort?**
 
@@ -738,8 +2413,29 @@
 - *Options:* Tracheostomy / Tumor debulking or radiation / Comfort care with symptom drugs / Time-limited trial
 - *It depends on:* patient's stated wishes, expected survival, breathing distress, remaining treatment options, care available at home, capacity
 - *AI today:* Human judgment
-- *Guidance to check:* ASCO: palliative care; AAO-HNS: tracheostomy care
+- *Guidance to check:* ASCO: palliative care
 - <sub>`ear-054`, reviewed by an AI specialist</sub>
+
+**🔺 Change the first tracheostomy tube at the bedside today, or wait?**
+
+- *When:* Dose and deliver
+- *Options:* Change at the bedside with a backup plan / Wait for the tract to mature / Change in the operating room or over a scope
+- *It depends on:* days since placement, surgical or puncture opening, ventilator pressures, neck size, bleeding risk, child with stay stitches
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
+- <sub>`ear-239`, reviewed by an AI specialist</sub>
+
+**🔺 Put back a tracheostomy tube that fell out, or intubate through the mouth?**
+
+- *When:* Dose and deliver
+- *Options:* Oxygen to face and neck then oral intubation / Replace the tube over a guide or scope / Smaller tube through the stoma
+- *It depends on:* days since placement, oxygen level, larynx still present and passable, stay stitches or puncture technique, child, neck size
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
+- *Also faced in:* [Emergency medicine](emergency-medicine.md)
+- <sub>`ear-240`, reviewed by an AI specialist</sub>
 
 **🔺 Go to the operating room for a small bleed from a tracheostomy, or observe?**
 
@@ -748,6 +2444,7 @@
 - *It depends on:* days since placement, bleed volume, pulsing tube, low tube position, cuff pressure, blood thinner use
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
 - <sub>`ear-055`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the tracheostomy tube now, or wait?**
@@ -757,21 +2454,60 @@
 - *It depends on:* reason for tube resolved, cough strength, secretions, capping tolerance, vocal fold movement on scope, need for ventilator
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: tracheostomy care; ATS: care of the child with a chronic tracheostomy
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013); [International Pediatric Otolaryngology Group (IPOG) management recommendations: Pediatric…](https://doi.org/10.1016/j.ijporl.2020.110565) (2021)
 - <sub>`ear-056`, reviewed by an AI specialist</sub>
+
+**🔺 Send a child home with a new tracheostomy, or wait until more support is ready?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with nursing and equipment / Stay for more training / Step-down or rehabilitation hospital
+- *It depends on:* two trained caregivers, night nursing in place, spare tubes and suction and monitor, ventilator need, stable tube changes, distance to hospital
+- *AI today:* Early research
+- *Guidance to check:* ATS: care of the child with a chronic tracheostomy; AAO-HNS: tracheostomy care
+- *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
+- <sub>`ear-241`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Vertigo</b> (2)</summary>
+<summary><b>Vertigo</b> (8)</summary>
 
-**🟡 Treat brief positional vertigo with a repositioning maneuver now, or test further?**
+**🔺 Explore the ear now for a suspected inner ear fluid leak after injury, diving or straining?**
+
+- *When:* Triage
+- *Options:* Bed rest with head raised and frequent hearing tests / Ear exploration and patch now / Temporal bone CT first / Steroid with close review
+- *It depends on:* event and hours since, hearing falling on repeat tests, vertigo with pressure or straining, air in the inner ear on CT, past stapes surgery, only hearing ear
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-242`, reviewed by an AI specialist</sub>
+
+**🟡 Give a steroid course for new vestibular neuritis?**
 
 - *When:* Choose treatment
-- *Options:* Repositioning maneuver now / Repeat positional testing another day / Vestibular therapy / Brain imaging
-- *It depends on:* positional test result, which canal, neck or spine limits, atypical nystagmus, falls risk, failed maneuvers
+- *Options:* Short steroid course within 3 days / Early balance exercises without steroid / Vomiting and vertigo drugs for a few days only
+- *It depends on:* hours since onset, stroke excluded by trained exam or MRI, ability to walk, diabetes, infection or stomach ulcer, hearing loss
 - *AI today:* Early research
-- *Guidance to check:* AAO-HNS: benign paroxysmal positional vertigo; SAEM: acute dizziness and vertigo in the emergency department
-- <sub>`ear-057`, reviewed by an AI specialist</sub>
+- *Guidance to check:* SAEM: acute dizziness and vertigo in the emergency department
+- *Documents:* [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute…](https://doi.org/10.1111/acem.14728) (2023)
+- <sub>`ear-243`, reviewed by an AI specialist</sub>
+
+**🔺 Offer canal plugging surgery for proven positional vertigo that maneuvers never control?**
+
+- *When:* Choose treatment
+- *Options:* More maneuvers with a home program / Canal plugging surgery / Vestibular therapy and watch
+- *It depends on:* same canal shown on repeat tests, number of maneuvers, normal brain MRI, hearing in each ear, injury or falls, effect on work
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-244`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for a symptomatic opening over the superior balance canal, or manage without surgery?**
+
+- *When:* Choose treatment
+- *Options:* Avoid triggers and watch / Canal plugging or resurfacing / Ear tube for pressure-triggered symptoms / Treat overlapping migraine first
+- *It depends on:* canal gap on thin-slice CT, evoked muscle potential result, sound- or pressure-triggered vertigo, hearing own voice or eye movements, other ear affected, only hearing ear
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-245`, reviewed by an AI specialist</sub>
 
 **🔺 Step up treatment for Meniere disease when attacks continue despite diet and tablets?**
 
@@ -780,12 +2516,63 @@
 - *It depends on:* attack frequency, usable hearing, both ears affected, drop attacks, migraine overlap, balance in other ear
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: Meniere's disease
+- *Documents:* [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020); [Intratympanic methylprednisolone versus gentamicin in patients with unilateral Ménière's…](https://doi.org/10.1016/s0140-6736%2816%2931461-1) (2016)
 - <sub>`ear-058`, reviewed by an AI specialist</sub>
+
+**🟡 Treat brief positional vertigo with a repositioning maneuver now, or test further?**
+
+- *When:* Choose treatment
+- *Options:* Repositioning maneuver now / Watch with review within a month / Vestibular therapy / Brain imaging for atypical signs
+- *It depends on:* positional test result, which canal, neck or spine limits, atypical nystagmus, falls risk, hearing or nerve signs
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: benign paroxysmal positional vertigo; SAEM: acute dizziness and vertigo in the emergency department
+- *Documents:* [Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)](https://doi.org/10.1177/0194599816689667) (2017); [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute…](https://doi.org/10.1111/acem.14728) (2023)
+- <sub>`ear-057`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for Meniere disease in the only hearing ear or in both ears?**
+
+- *When:* Choose treatment
+- *Options:* Diet and tablets with attack-only relief drugs / Steroid ear injections / Sac surgery / Migraine prevention trial
+- *It depends on:* hearing in each ear, attack frequency and drop attacks, balance function in each ear, migraine features, past gentamicin, implant candidacy
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Meniere's disease
+- *Documents:* [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020)
+- <sub>`ear-246`, reviewed by an AI specialist</sub>
+
+**🟡 Which next step when positional vertigo persists after repeated maneuvers?**
+
+- *When:* Monitor
+- *Options:* Repeat the same maneuver / Different maneuver for side or top canal / Brain MRI / Balance tests plus vestibular therapy
+- *It depends on:* eye movement direction on repeat test, canal treated so far, pure downward or non-tiring eye movements, neck limits, hearing change, recent head injury
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: benign paroxysmal positional vertigo
+- *Documents:* [Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)](https://doi.org/10.1177/0194599816689667) (2017)
+- <sub>`ear-247`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Vestibular schwannoma</b> (1)</summary>
+<summary><b>Vestibular schwannoma</b> (5)</summary>
+
+**🔺 Remove a large vestibular schwannoma fully, or leave part and radiate it?**
+
+- *When:* Choose treatment
+- *Options:* Full removal / Planned partial removal then radiosurgery / Partial removal then MRI watch / Drain brain fluid first
+- *It depends on:* brainstem pressure, fluid build-up in the brain, tumor stuck to the facial nerve, useful hearing, age and fitness, cystic tumor
+- *AI today:* Early research
+- *Guidance to check:* CNS: vestibular schwannoma surgery; ISRS: large vestibular schwannoma
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical…](https://doi.org/10.1227/neu.0000000000003473) (2026); [Large vestibular schwannoma treated using a cranial nerve sparing approach with planned…](https://doi.org/10.1007/s11060-025-04990-6) (2025)
+- <sub>`ear-248`, reviewed by an AI specialist</sub>
+
+**🔺 Try brigatinib when tumors of NF2-related schwannomatosis keep growing?**
+
+- *When:* Choose treatment
+- *Options:* Brigatinib off label or in a trial / Bevacizumab / Surgery on the threatening tumor / Watch with MRI and hearing tests
+- *It depends on:* which tumors grow (meningioma, hearing nerve or other), past bevacizumab, age 12 or over, lung disease and blood pressure, pregnancy plans, trial access
+- *AI today:* Early research
+- *Guidance to check:* CNS: vestibular schwannoma drug therapy
+- *Documents:* [Brigatinib in NF2-Related Schwannomatosis with Progressive Tumors](https://doi.org/10.1056/nejmoa2400985) (2024); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines on Emerging…](https://doi.org/10.1093/neuros/nyx516) (2018)
+- <sub>`ear-249`, reviewed by an AI specialist</sub>
 
 **🔺 Watch, radiate or remove a newly found vestibular schwannoma?**
 
@@ -794,7 +2581,138 @@
 - *It depends on:* tumor size, growth on repeat MRI, useful hearing, brainstem compression, age, inherited schwannoma syndrome
 - *AI today:* Early research
 - *Guidance to check:* CNS: vestibular schwannoma
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing…](https://doi.org/10.1227/neu.0000000000003551) (2026); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical…](https://doi.org/10.1227/neu.0000000000003473) (2026); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Role…](https://doi.org/10.1227/neu.0000000000003416) (2026)
+- *Also faced in:* [Neurosurgery and spine](neurosurgery-and-spine.md)
 - <sub>`ear-059`, reviewed by an AI specialist</sub>
+
+**🔺 Treat again or wait when a vestibular schwannoma looks bigger after radiosurgery?**
+
+- *When:* Monitor
+- *Options:* Repeat MRI in months / Surgery / Second radiosurgery / Steroid for swelling
+- *It depends on:* months since radiation, amount of growth on repeat MRI, brainstem pressure, new facial or face-numbness signs, brain fluid build-up, fitness
+- *AI today:* Early research
+- *Guidance to check:* CNS: vestibular schwannoma surgery; CNS: vestibular schwannoma radiosurgery
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical…](https://doi.org/10.1227/neu.0000000000003473) (2026); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Role…](https://doi.org/10.1227/neu.0000000000003416) (2026)
+- <sub>`ear-250`, reviewed by an AI specialist</sub>
+
+**🟡 Which MRI interval for a watched vestibular schwannoma, and when can scans stop?**
+
+- *When:* Monitor
+- *Options:* MRI at 6 months then yearly / Longer gaps after years without growth / Stop scans in later life
+- *It depends on:* years stable, tumor size and place, cystic part, growth so far, age and life expectancy, inherited schwannoma syndrome
+- *AI today:* Early research
+- *Guidance to check:* CNS: vestibular schwannoma imaging
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003419) (2026); [British Skull Base Society Consensus on Vestibular Schwannoma Surveillance](https://doi.org/10.1055/s-0044-1792035) (2025)
+- <sub>`ear-251`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+150 of 251 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 97 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016) | American Cancer Society | 7 | AI saw it only in search results |
+| [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020) | American Academy of Otolaryngology-Head and Neck Surgery | 7 | AI read the summary |
+| [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
+| [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
+| [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
+| [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251363120) (2025) | ATA | 5 | AI read the summary |
+| [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018) | American Academy of Otolaryngology-Head and Neck Surgery | 5 | AI read the summary |
+| [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019) | AAO-HNS | 5 | AI read the summary |
+| [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026) | AAO-HNS | 5 | AI read the summary |
+| [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024) | AAO-HNS | 4 | AI read the summary |
+| [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 4 | AI read the summary |
+| [Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)](https://doi.org/10.1177/01945998211065662) (2022) | AAO-HNS | 4 | AI read the summary |
+| [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013) | AAO-HNS | 4 | AI read the summary |
+| [Clinical practice guideline: acute otitis externa](https://doi.org/10.1177/0194599813517083) (2014) | AAO-HNS | 4 | AI read the summary |
+| [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.18.01921) (2019) | ASCO | 4 | AI read the summary |
+| [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019) | ACR | 3 | AI read the summary |
+| [American Cochlear Implant Alliance Task Force Guidelines for Determining Cochlear Implant Candidacy in Children](https://doi.org/10.1097/aud.0000000000001087) (2022) | American Cochlear Implant Alliance | 3 | AI read the summary |
+| [Clinical Practice Guideline: Otitis Media with Effusion (Update)](https://doi.org/10.1177/0194599815623467) (2016) | AAO-HNS | 3 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical Resection for the Treatment of Patients With Vestibular Schwannomas: Update](https://doi.org/10.1227/neu.0000000000003473) (2026) | CNS | 3 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for the Role of Audiologic Screening in the Diagnosis and Management of Patients With Vestibular Schwannomas](https://doi.org/10.1227/neu.0000000000003426) (2026) | CNS | 3 | AI read the summary |
+| [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck: ASCO Guideline](https://doi.org/10.1200/jco.20.00275) (2020) | ASCO | 3 | AI read the summary |
+| [Inspire Upper Airway Stimulation System, PMA supplement P130008/S090 summary](https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130008S090B.pdf) | FDA | 3 | AI saw it only in search results |
+| [Management of Salivary Gland Malignancy: ASCO Guideline](https://doi.org/10.1200/jco.21.00449) (2021) | ASCO | 3 | AI read the summary |
+| [Neck Mass in Adults: Guideline for Evaluation Provides Framework for Timely Diagnosis (press release and fact sheet)](https://www.entnet.org/resource/aao-hnsf-updated-cpg-neck-mass-press-release-fact-sheet/) (2017) | AAO-HNS | 3 | AI saw it only in search results |
+| [Premarket approval letter P960058/S167, HiResolution Bionic Ear System](https://www.accessdata.fda.gov/cdrh_docs/pdf/P960058S167A.pdf) (2026) | FDA | 3 | AI saw it only in search results |
+| [Radiation Therapy for HPV-Positive Oropharyngeal Squamous Cell Carcinoma: An ASTRO Clinical Practice Guideline](https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines) (2024) | ASTRO | 3 | AI saw it only in search results |
+| [The Joint Task Force on Practice Parameters GRADE guidelines for the medical management of chronic rhinosinusitis with nasal polyposis](https://doi.org/10.1016/j.jaci.2022.10.026) (2023) | Allergy-Immunology Joint Task Force on Practice Parameters | 3 | AI read the summary |
+| [Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update](https://doi.org/10.1200/jco.2017.75.7385) (2018) | ASCO | 3 | AI read the summary |
+| [A Consensus Statement on the Administration of Systemic Bevacizumab in Patients with Recurrent Respiratory Papillomatosis](https://doi.org/10.1002/lary.31670) (2024) | RRP Foundation bevacizumab working group | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Hearing Loss and/or Vertigo](https://doi.org/10.1016/j.jacr.2018.09.020) (2018) | ACR | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Tinnitus: 2023 Update](https://doi.org/10.1016/j.jacr.2023.08.017) (2023) | ACR | 2 | AI read the summary |
+| [American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear Implant Candidacy in Adults](https://doi.org/10.1002/lary.30879) (2024) | American Cochlear Implant Alliance | 2 | AI read the summary |
+| [Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)](https://doi.org/10.1177/0194599816689667) (2017) | AAO-HNS | 2 | AI read the summary |
+| [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020) | AAO-HNS | 2 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Role of Radiosurgery (Stereotactic Radiosurgery) and Radiation Therapy in the Management of Patients With Vestibular Schwannomas: Updates](https://doi.org/10.1227/neu.0000000000003416) (2026) | CNS | 2 | AI read the summary |
+| [ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology](https://doi.org/10.1007/s00330-024-11021-x) (2025) | European Society of Head and Neck Radiology | 2 | AI read the summary |
+| [FDA Approves First-Ever Gene Therapy for Treatment of Genetic Hearing Loss](https://fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher) | FDA | 2 | AI saw it only in search results |
+| [FDA Approves Perioperative Pembrolizumab for Resectable, Locally Advanced HNSCC](https://www.onclive.com/view/fda-approves-perioperative-pembrolizumab-for-resectable-locally-advanced-hnscc) (2025) | OncLive news | 2 | AI saw it only in search results |
+| [Genio System 2.1 premarket approval P240024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240024) (2025) | FDA | 2 | AI saw it only in search results |
+| [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department](https://doi.org/10.1111/acem.14728) (2023) | SAEM | 2 | AI read the summary |
+| [International Consensus Statement: Spontaneous Cerebrospinal Fluid Rhinorrhea](https://doi.org/10.1002/alr.22704) (2021) | International consensus group | 2 | AI read the summary |
+| [International Surgical Sleep Society Position Statement: Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea in Adults](https://doi.org/10.1002/ohn.70517) (2026) | International Surgical Sleep Society | 2 | AI read the summary |
+| [International pediatric otolaryngology group (IPOG) consensus on approach to aspiration](https://doi.org/10.1016/j.ijporl.2023.111810) (2024) | International Pediatric Otolaryngology Group | 2 | AI read the summary |
+| [Intratympanic corticosteroids for sudden sensorineural hearing loss](https://doi.org/10.1002/14651858.cd008080.pub2) (2022) | Cochrane | 2 | AI read the summary |
+| [Premarket approval P000025/S134, MED-EL Cochlear Implant System](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P000025S134) (2025) | FDA | 2 | AI saw it only in search results |
+| [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](https://doi.org/10.1200/jco.23.02750) (2024) | ISOO-MASCC-ASCO | 2 | AI read the summary |
+| [Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia](https://doi.org/10.7326/m20-1443) (2020) | International HHT Guidelines panel | 2 | AI read the summary |
+| [Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: An Updated Clinical Practice Guideline From the Academy of Neurologic Physical Therapy of the American Physical Therapy Association](https://doi.org/10.1097/npt.0000000000000382) (2022) | APTA | 2 | AI read the summary |
+| [aura6000 system premarket approval P250013](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250013) (2026) | FDA | 2 | AI saw it only in search results |
+| [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 1 | AI read the summary |
+| [A Clinical Consensus Statement on Pulmonary Recurrent Respiratory Papillomatosis](https://doi.org/10.1002/lary.32463) (2025) | National expert group with RRP Foundation | 1 | AI read the summary |
+| [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538) (2022) | ACG | 1 | AI opened the full text |
+| [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022) | ACR | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Ingested or Aspirated Foreign Body-Child](https://doi.org/10.1016/j.jacr.2025.12.013) (2026) | ACR | 1 | AI read the summary |
+| [American Cochlear Implant Alliance Task Force Guidelines for Clinical Assessment and Management of Adult Cochlear Implantation for Single-Sided Deafness](https://doi.org/10.1097/aud.0000000000001260) (2022) | American Cochlear Implant Alliance | 1 | AI read the summary |
+| [American Cochlear Implant Alliance Task Force Guidelines for Clinical Assessment and Management of Cochlear Implantation in Children With Single-Sided Deafness](https://doi.org/10.1097/aud.0000000000001204) (2022) | American Cochlear Implant Alliance | 1 | AI read the summary |
+| [Ask the Experts: An International Consensus on Managing Post-Infectious Olfactory Dysfunction Including COVID-19](https://doi.org/10.1007/s40136-022-00435-0) (2022) | International expert panel | 1 | AI read the summary |
+| [Audiological ototoxicity monitoring guidelines: a review of current evidence and appraisal of quality using the AGREE II tool](https://doi.org/10.1080/14992027.2023.2278018) (2024) | Review of ASHA and AAA guidelines | 1 | AI read the summary |
+| [Battery Ingestion Triage and Treatment Guideline](https://www.poison.org:443/battery/guideline) (2018) | National Capital Poison Center | 1 | AI saw it only in search results |
+| [Brigatinib in NF2-Related Schwannomatosis with Progressive Tumors](https://doi.org/10.1056/nejmoa2400985) (2024) | Trial (N Engl J Med) | 1 | AI read the summary |
+| [British Skull Base Society Consensus on Vestibular Schwannoma Surveillance](https://doi.org/10.1055/s-0044-1792035) (2025) | British Skull Base Society | 1 | AI read the summary |
+| [Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway: part 2. Planning and implementing safe management of the patient with an anticipated difficult airway](https://doi.org/10.1007/s12630-021-02008-z) (2021) | Canadian Airway Focus Group | 1 | AI opened the full text |
+| [Care of the Infant With Congenital Cytomegalovirus Infection: Clinical Report](https://doi.org/10.1542/peds.2026-078595) (2026) | AAP | 1 | AI read the summary |
+| [Clinical Consensus Statement: Balloon Dilation of the Eustachian Tube](https://doi.org/10.1177/0194599819848423) (2019) | AAO-HNS | 1 | AI read the summary |
+| [Clinical Practice Guideline (Update): Earwax (Cerumen Impaction)](https://doi.org/10.1177/0194599816671491) (2017) | AAO-HNS | 1 | AI read the summary |
+| [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019) | AAP | 1 | AI read the summary |
+| [Clinical consensus statement: Diagnosis and management of nasal valve compromise](https://doi.org/10.1016/j.otohns.2010.04.019) (2010) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
+| [Clinical consensus statement: pediatric chronic rhinosinusitis](https://doi.org/10.1177/0194599814549302) (2014) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
+| [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years](https://doi.org/10.1542/peds.2013-1071) (2013) | AAP | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update](https://doi.org/10.1227/neu.0000000000003551) (2026) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for the Role of Imaging in the Management of Patients With Vestibular Schwannomas](https://doi.org/10.1227/neu.0000000000003419) (2026) | CNS | 1 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines on Emerging Therapies for the Treatment of Patients With Vestibular Schwannomas](https://doi.org/10.1093/neuros/nyx516) (2018) | CNS | 1 | AI read the summary |
+| [Consensus on Sclerotherapy for Patients With Hereditary Hemorrhagic Telangiectasia-Related Epistaxis](https://doi.org/10.1001/jamaoto.2025.2296) (2025) | US, Italian and Spanish expert panel | 1 | AI read the summary |
+| [Efficacy of Prednisolone for Bell Palsy in Children: A Randomized, Double-Blind, Placebo-Controlled, Multicenter Trial](https://doi.org/10.1212/wnl.0000000000201164) (2022) | Randomized trial (Neurology) | 1 | AI read the summary |
+| [Evidence-based guideline update: steroids and antivirals for Bell palsy: report of the Guideline Development Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0b013e318275978c) (2012) | AAN | 1 | AI read the summary |
+| [Executive Summary of the 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251390877) (2025) | ATA | 1 | AI read the summary |
+| [FDA Approves Tezspire for Chronic Rhinosinusitis With Nasal Polyps](https://www.amgen.com/newsroom/press-releases/2025/10/fda-approves-tezspire-for-chronic-rhinosinusitis-with-nasal-polyps) (2025) | Amgen press release on FDA approval | 1 | AI saw it only in search results |
+| [FDA grants accelerated approval to amivantamab and hyaluronidase-lpuj for recurrent or metastatic head and neck squamous cell carcinoma](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and) (2026) | FDA | 1 | AI saw it only in search results |
+| [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Diagnosis, pre-operative, operative and post-operative pediatric choanal atresia care](https://doi.org/10.1016/j.ijporl.2019.05.010) (2019) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
+| [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Hearing loss in the pediatric patient](https://doi.org/10.1016/j.ijporl.2016.09.016) (2016) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
+| [International Pediatric Otolaryngology Group (IPOG) management recommendations: Pediatric tracheostomy decannulation](https://doi.org/10.1016/j.ijporl.2020.110565) (2021) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
+| [International consensus statement on nasal septal perforation](https://doi.org/10.4193/rhin26.027) (2026) | International expert panel | 1 | AI read the summary |
+| [Intratympanic methylprednisolone versus gentamicin in patients with unilateral Ménière's disease: a randomised, double-blind, comparative effectiveness trial](https://doi.org/10.1016/s0140-6736%2816%2931461-1) (2016) | Randomized trial (Lancet) | 1 | AI read the summary |
+| [Large vestibular schwannoma treated using a cranial nerve sparing approach with planned subtotal microsurgical resection and stereotactic radiosurgery: meta-analysis and International Stereotactic Radiosurgery Society (ISRS) practice guidelines](https://doi.org/10.1007/s11060-025-04990-6) (2025) | ISRS | 1 | AI read the summary |
+| [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023) | ASCO | 1 | AI read the summary |
+| [Nonsurgical skin cancer care: new approvals, news report](https://www.hcplive.com/view/nonsurgical-skin-cancer-care-new-approvals-todd-schlesinger-md) (2026) | FDA | 1 | AI saw it only in search results |
+| [Optimizing Necrotizing Otitis Externa Management: The Role of PET-CT in Antibiotic Stewardship](https://doi.org/10.1097/mao.0000000000004777) (2026) | Cohort (Otol Neurotol) | 1 | AI read the summary |
+| [Pharyngocutaneous Fistula After Total Laryngectomy: IFOS Consensus on Prevention, Diagnosis, and Management](https://doi.org/10.1002/hed.70436) (2026) | IFOS | 1 | AI read the summary |
+| [Pneumococcal vaccine recommendations: cochlear implants](https://cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html) | CDC | 1 | AI saw it only in search results |
+| [Recurrent Respiratory Papillomatosis Foundation Position Statement on the Management of Adults With RRP](https://doi.org/10.1002/lary.70379) (2026) | Recurrent Respiratory Papillomatosis Foundation | 1 | AI read the summary |
+| [Rhinitis 2020: A practice parameter update](https://doi.org/10.1016/j.jaci.2020.07.007) (2020) | AAAAI/ACAAI | 1 | AI read the summary |
+| [Salivary Gland Hypofunction and/or Xerostomia Induced by Nonsurgical Cancer Therapies: ISOO/MASCC/ASCO Guideline](https://doi.org/10.1200/jco.21.01208) (2021) | ISOO/MASCC/ASCO | 1 | AI read the summary |
+| [Surgery as a Last Resort for Persistent Auricular Perichondritis](https://doi.org/10.1177/01455613211038343) (2024) | Article (Ear Nose Throat J) | 1 | AI read the summary |
+| [The American Thyroid Association Multidisciplinary Consensus Statement on Ambulatory Thyroid Surgery](https://doi.org/10.1177/10507256261442596) (2026) | ATA | 1 | AI read the summary |
+| [The diagnosis and management of acute otitis media](https://doi.org/10.1542/peds.2012-3488) (2013) | AAP | 1 | AI read the summary |
+| [Transoral Robotic Surgery in the Multidisciplinary Care of Patients With Oropharyngeal Squamous Cell Carcinoma: ASCO Guideline Clinical Insights](https://doi.org/10.1200/op-25-00249) (2025) | ASCO | 1 | AI saw it only in search results |
+| [Urgent and emergency tracheostomy in head and neck cancer: practical guide from the Brazilian Society of Surgical Oncology (SBCO)](https://doi.org/10.1016/j.bjorl.2026.101865) (2026) | Brazilian Society of Surgical Oncology | 1 | AI read the summary |
 
 </details>
 
@@ -803,6 +2721,8 @@
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
 - Biopsy a mouth lesion now or recheck after removing the cause? ([Dental and oral health](dental-and-oral-health.md))
+- Give oxygen by neck, face or both when a breathless patient has a neck opening and no history? ([Emergency medicine](emergency-medicine.md))
 - Is continuous vertigo from the inner ear or a brainstem stroke? ([Emergency medicine](emergency-medicine.md))
 - Open the neck wound at the bedside for swelling after thyroid surgery? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Take a free flap back to surgery when its color or signal changes? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
+- Which next treatment for a child whose sleep apnea persists after tonsil removal? ([Pulmonology and sleep](pulmonology-and-sleep.md))

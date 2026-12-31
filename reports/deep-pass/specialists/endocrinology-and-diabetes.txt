@@ -1,0 +1,57 @@
+endocrinology-and-diabetes: specialist review notes
+
+COUNTS
+243 rows reviewed. Accepted as they stand 167. Fixed 75. Dropped 1. Added 10. check.py review: OK.
+Of the 75 fixes: 64 only attach a guideline id already on file; 11 change content (2 Local policy rows given a real body,
+1 wrong body, 3 stage, 1 ai_task predict->recommend, 1 oversight raised to C, 1 missing newest drug, 1 missing
+sight-saving option, 1 merged near duplicate).
+Dropped: row 228 (cortisol testing in uncontrolled type 2 diabetes; same decision and options as row 34, whose inputs
+now carry that trigger).
+Added: metastatic pheochromocytoma/paraganglioma treatment, subclinical hyperthyroidism, Graves vs gestational
+thyrotoxicosis, drug treatment of low bone mass by fracture-risk score, levothyroxine starting dose, thyroid tests in
+acute illness, insulin cut after delivery, glucose sensor in type 2 diabetes not on insulin, puberty suppression in
+adolescent gender incongruence, tumor workup for rapid virilization.
+
+FACTS LOOKED UP (12 searches, no pages fetched)
+1. Insulin efsitora alfa (Onswik) FDA approved 24 Sep 2026, adults with type 2 diabetes. Row 230 stands.
+   https://investor.lilly.com/news-releases/news-release-details/us-food-and-drug-administration-fda-approves-lillys-onswiktm
+2. Insulin icodec (Awiqli): adults with type 2 diabetes March 2026; age 10 and over 23 Oct 2026. Rows 55, 230 stand.
+   https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-once-weekly-insulin-type-2-diabetes-mellitus-pediatric-patients
+3. Encaleret NOT approved; NDA accepted, target date 8 May 2027. Row 24 (trial or early access) stands.
+   https://www.hcplive.com/view/fda-accepts-nda-encaleret-autosomal-dominant-hypocalcemia-type-1
+4. Veligrotug (Lumvoa) approved 26 Jun 2026 for thyroid eye disease regardless of activity or duration. Row 199 kept,
+   decompression option added.  https://www.drugs.com/history/lumvoa.html
+5. Teplizumab: stage 2 from age 1 (Apr 2026); accelerated approval for new stage 3, ages 8 to 17 (12 Jun 2026);
+   a secondary source gives "within the last 8 weeks". Rows 214, 215 stand.
+   https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761183Orig1s010.pdf   https://www.drugs.com/teplizumab.html
+6. Baxdrostat (Baxfendy) approved 18 May 2026 as add-on for uncontrolled hypertension (not specifically primary
+   aldosteronism). Added to row 164 as an alternative.
+   https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219878Orig1s000ltr.pdf
+7. Relacorilant NOT approved for Cushing syndrome (rejected Dec 2025, resubmitted, target date 17 Mar 2027; approved
+   only for ovarian cancer). Correctly absent from row 38.
+   https://hcplive.com/view/fda-extends-relacorilant-review-for-hypercortisolism-to-march-2027
+8. Inhaled insulin (Afrezza) approved 29 May 2026 for age 6 and over. Row 218 stands.
+   https://www.healio.com/news/endocrinology/20260709/fda-approves-afrezza-for-children-and-adolescents-with-diabetes
+9. ATA 2026 pregnancy guideline: antibody status no longer needed to decide; confirm by repeat test; consider
+   levothyroxine only before or in the first trimester. Row 106 inputs already fit.
+   https://www.epocrates.com/online/article/new-guidance-reshapes-thyroid-care-before-during-and-after-pregnancy
+10. Zimislecel: no evidence of FDA approval found; donislecel remains the only approved islet product. Row 219 stands.
+   https://www.managedhealthcareexecutive.com/view/phase-3-trial-of-vertex-s-islet-cell-therapy-for-type-1-diabetes-in-under-way
+11. ADA Standards 2027 (14 Dec 2026): glucose sensor from diabetes onset; wider automated insulin delivery in type 2
+   and pregnancy. Supports rows 46, 233 and the added sensor row. Search did not confirm an ADA recommendation on
+   cortisol screening (old row 228).
+   https://www.healio.com/news/endocrinology/20261221/rapid-evolution-in-diabetes-technology-a-focus-of-2027-ada-standards-of-care
+12. Tzield label search (dosing courses, stage 3 window) as in 5.
+   https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761183s010lbls014lbl.pdf
+Not looked up (accepted from memory): FDA status of Nanox.AI HealthOST (row 133), Koios DS (row 200), DreaMed
+Advisor Pro (row 220).
+
+A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Row 164: baxdrostat as an alternative in primary aldosteronism is within its hypertension label but not a
+   disease-specific indication; confirm wording, and potassium risk if combined with an aldosterone blocker.
+2. Rows 133, 200, 220 (maturity 3): confirm each FDA clearance and intended use against the FDA database.
+3. Rows 42, 43: "Pediatric Endocrine Society: delayed puberty" may not exist as formal guidance (id C25 is European).
+4. Added adolescent puberty-suppression row: legally restricted in many states; decide if the Atlas should carry it.
+5. Row 215: confirm the weeks-since-diagnosis limit in the Tzield label itself (trial enrolled within 6 weeks).
+6. Rows 17 and 156 now cite the 2016 Endocrine Society hypopituitarism guideline (id C13, not opened); copeptin
+   testing postdates it, and no North American apoplexy guideline exists.

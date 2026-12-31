@@ -4,14 +4,39 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/urology.md)
 
-**73 decisions across 39 clinical problems.** Open a problem to see its decisions, in order of care.
+**256 decisions across 50 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 35 · 🔺 Clinician decides: 38
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 100 · 🔺 Clinician decides: 156
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Advanced prostate cancer</b> (4)</summary>
+<summary><b>Acute scrotal pain in adults</b> (2)</summary>
+
+**🔺 Explore sudden testis pain in an adult now, or treat it as infection?**
+
+- *When:* Triage
+- *Options:* Explore now / Ultrasound at once with urology called / Antibiotics with early recheck
+- *It depends on:* hours of pain, sudden start, high or sideways testis, blood flow on ultrasound, urine white cells or discharge, nausea
+- *AI today:* Early research
+- *Guidance to check:* CDC: sexually transmitted infections, epididymitis; ACR: acute scrotal pain imaging
+- *Documents:* [Epididymitis, STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm) (2021)
+- <sub>`urolog-074`, reviewed by an AI specialist</sub>
+
+**🟡 Which antibiotics for sudden epididymis infection, chosen by age and sexual contact?**
+
+- *When:* Choose treatment
+- *Options:* Cover chlamydia and gonorrhea / Cover chlamydia, gonorrhea and gut bacteria / Cover gut bacteria only
+- *It depends on:* age, new partner or urethral discharge, insertive anal sex, recent catheter or prostate procedure, urine culture, fluoroquinolone risk or allergy
+- *AI today:* Early research
+- *Guidance to check:* CDC: sexually transmitted infections, epididymitis; PHAC: epididymitis
+- *Documents:* [Epididymitis, STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm) (2021); [STI-associated syndromes guide: Epididymitis](https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/sti-associated-syndromes/epididymitis.html)
+- <sub>`urolog-075`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Advanced prostate cancer</b> (8)</summary>
 
 **🔺 Send a man with prostate cancer and new back pain or leg weakness for emergency spine MRI?**
 
@@ -19,8 +44,9 @@
 - *Options:* Emergency whole-spine MRI and steroid / Urgent MRI within a day / Clinic review
 - *It depends on:* leg weakness, level of numbness, bladder or bowel change, known bone metastases, pain worse lying down, hours since onset
 - *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`urolog-060`, draft</sub>
+- *Guidance to check:* ACR: low back pain imaging; NCCN: prostate cancer
+- *Documents:* [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021)
+- <sub>`urolog-060`, reviewed by an AI specialist</sub>
 
 **🟡 Order inherited and tumor gene testing for a man with metastatic or high-risk prostate cancer?**
 
@@ -29,30 +55,80 @@
 - *It depends on:* metastatic or node-positive disease, grade group, family history of related cancers, Ashkenazi ancestry, tumor tissue available
 - *AI today:* Early research
 - *Guidance to check:* NCCN: prostate cancer; CUA: genetic testing in prostate cancer
+- *Documents:* [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part I: Evaluation and Treatment…](https://doi.org/10.1097/ju.0000000000005220) (2026); [2023 Canadian Urological Association guideline: Genetic testing in prostate cancer](https://doi.org/10.5489/cuaj.8588) (2023); [Germline and Somatic Genomic Testing for Metastatic Prostate Cancer: ASCO Guideline](https://doi.org/10.1200/jco-24-02608) (2025)
 - <sub>`urolog-001`, reviewed by an AI specialist</sub>
 
-**🟡 Add a drug when PSA rises on hormone therapy but scans show no metastases?**
+**🔺 How to relieve bladder blockage from a large advanced prostate cancer?**
 
 - *When:* Choose treatment
-- *Options:* Add androgen receptor blocker / Continue hormone therapy and watch PSA / Prostate-specific PET then treat visible sites
-- *It depends on:* PSA doubling time, testosterone at castrate level, prostate-specific PET findings, fall and seizure risk, heart disease, drug interactions
+- *Options:* Catheter and start hormone therapy / Limited resection to open a channel / Radiation to the prostate / Long-term suprapubic catheter
+- *It depends on:* retained urine and kidney function, bleeding, hormones already started, spread, anesthesia risk, expected survival
 - *AI today:* Early research
-- *Guidance to check:* NCCN: prostate cancer; AUA/SUO: advanced prostate cancer
-- <sub>`urolog-061`, draft</sub>
+- *Guidance to check:* NCCN: prostate cancer
+- <sub>`urolog-077`, reviewed by an AI specialist</sub>
+
+**🔺 Start hormone treatment for a PSA rise after surgery and radiation when scans show no spread?**
+
+- *When:* Choose treatment
+- *Options:* Watch PSA and delay treatment / Enzalutamide with or without hormone injections / Intermittent hormone therapy / Prostate-specific PET then focused treatment of visible spots
+- *It depends on:* PSA doubling time, PSA level, grade group, years since local treatment, prostate-specific PET result, bone and heart health
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: advanced prostate cancer; FDA: enzalutamide label
+- *Documents:* [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part I: Evaluation and Treatment…](https://doi.org/10.1097/ju.0000000000005220) (2026); [Initial Management of Noncastrate Advanced, Recurrent, or Metastatic Prostate Cancer: ASCO…](https://doi.org/10.1200/jco.20.03256) (2021)
+- *Also faced in:* [Oncology](oncology.md)
+- <sub>`urolog-078`, reviewed by an AI specialist</sub>
+
+**🔺 Which fast hormone treatment for untreated prostate cancer threatening the spine or kidneys tonight?**
+
+- *When:* Choose treatment
+- *Options:* Hormone blocker that avoids a testosterone surge / Emergency testis removal / Receptor blocker first then hormone injection
+- *It depends on:* leg weakness, creatinine and blocked kidneys, very high PSA with bone spread, tissue proof or not, operating room access, clotting problems
+- *AI today:* Early research
+- *Guidance to check:* NCCN: prostate cancer; FDA: degarelix label
+- <sub>`urolog-076`, reviewed by an AI specialist</sub>
 
 **🔺 Which treatment next when metastatic prostate cancer grows despite an androgen pathway blocker?**
 
 - *When:* Choose treatment
-- *Options:* Docetaxel / Lutetium therapy / DNA repair-targeted drug / Switch androgen pathway blocker
-- *It depends on:* prior docetaxel, prostate-specific PET uptake, DNA repair gene variant, bone-only or organ spread, blood counts, kidney function
+- *Options:* Docetaxel, or cabazitaxel if already given / Lutetium therapy / DNA repair-targeted drug / Radium for painful bone-only spread
+- *It depends on:* prior docetaxel, prostate-specific PET uptake, DNA repair gene variant, bone-only or organ spread, blood counts, performance status
 - *AI today:* Early research
 - *Guidance to check:* NCCN: prostate cancer; FDA: lutetium Lu 177 vipivotide tetraxetan label
-- <sub>`urolog-062`, draft</sub>
+- *Documents:* [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part II: Evaluation and…](https://doi.org/10.1097/ju.0000000000005219) (2026)
+- <sub>`urolog-062`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for bothersome hot flashes from prostate cancer hormone therapy?**
+
+- *When:* Monitor
+- *Options:* Cooling and behavior measures / Antidepressant or gabapentin / Progestin / Pause hormone therapy if safe
+- *It depends on:* flash frequency and sleep loss, clot history, depression, other drugs, falls or memory problems, planned hormone duration
+- *AI today:* Early research
+- *Guidance to check:* CUA: androgen deprivation therapy adverse events
+- *Documents:* [Canadian Urological Association guideline on androgen deprivation therapy: Adverse events and…](https://doi.org/10.5489/cuaj.7355) (2021)
+- <sub>`urolog-079`, reviewed by an AI specialist</sub>
+
+**🔺 Stop cancer drugs and hormone injections when a man with resistant prostate cancer nears death?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop all cancer drugs and give comfort care / Keep hormone injections only / Continue current drugs with early review
+- *It depends on:* expected survival, symptom control, pill burden, hospice enrollment, spine at risk, patient and family wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ASCO: palliative care for patients with cancer
+- <sub>`urolog-080`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Bedwetting</b> (1)</summary>
+<summary><b>Bedwetting</b> (3)</summary>
+
+**🟡 Which next step when bedwetting returns after the alarm or desmopressin is stopped?**
+
+- *When:* Choose treatment
+- *Options:* Repeat the alarm / Restart desmopressin and taper slowly / Alarm plus desmopressin / Add a bladder-relaxing drug
+- *It depends on:* which treatment worked before, constipation, new daytime wetting, small bladder volume, snoring, stress at home
+- *AI today:* Early research
+- *Guidance to check:* CPS: enuresis
+- <sub>`urolog-081`, reviewed by an AI specialist</sub>
 
 **🟡 Which treatment for a child aged 6 or older who still wets the bed most nights?**
 
@@ -61,7 +137,16 @@
 - *It depends on:* daytime wetting or urgency, constipation, snoring, family motivation, wet nights per week, need for quick dryness
 - *AI today:* Early research
 - *Guidance to check:* CPS: nocturnal enuresis
-- <sub>`urolog-063`, draft</sub>
+- <sub>`urolog-063`, reviewed by an AI specialist</sub>
+
+**🔺 Hold desmopressin in a child with vomiting, fever or a sports day with heavy drinking?**
+
+- *When:* Monitor
+- *Options:* Hold until well and drinking normally / Hold and check sodium today / Skip only tonight after heavy drinking when otherwise well
+- *It depends on:* fluid intake, vomiting or diarrhea, headache or drowsiness, tablet or nasal form, kidney function, other drugs that lower sodium
+- *AI today:* Early research
+- *Guidance to check:* FDA: desmopressin label
+- <sub>`urolog-082`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -75,26 +160,192 @@
 - *It depends on:* leak inside or outside the abdominal lining on CT, bone fragment in bladder, bladder neck or rectal injury, pelvic fixation planned, clots blocking the catheter, penetrating injury
 - *AI today:* Early research
 - *Guidance to check:* AUA: urotrauma
-- <sub>`urolog-064`, draft</sub>
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-064`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Child urinary reflux</b> (1)</summary>
+<summary><b>Catheter problems</b> (4)</summary>
 
-**🟡 Treat a child's urinary reflux with observation, daily antibiotics or surgery?**
+**🔺 Flush, change or remove a blocked long-term catheter tonight?**
+
+- *When:* Triage
+- *Options:* Change the catheter / Flush once then change if still blocked / Call urology before removing after recent surgery / Irrigate clots with a larger catheter
+- *It depends on:* bladder full on scan, spinal cord injury with high blood pressure, blood clots or crust, fever, recent prostate or bladder surgery, past hard insertions
+- *AI today:* Early research
+- *Guidance to check:* CUA: catheter use
+- <sub>`urolog-083`, reviewed by an AI specialist</sub>
+
+**🔺 Replace a fallen-out suprapubic tube at the bedside, or call urology first?**
+
+- *When:* Triage
+- *Options:* Replace through the healed track now / Urethral catheter and urology in the morning / Scope or image-guided replacement
+- *It depends on:* weeks since first placement, hours since it fell out, bladder full on scan, able to use the urethra, past bowel injury, blood thinner use
+- *AI today:* Early research
+- *Guidance to check:* CUA: catheter use
+- <sub>`urolog-084`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a positive urine culture in a patient with a long-term catheter and no symptoms?**
+
+- *When:* Diagnose
+- *Options:* No antibiotic / Change the catheter and reculture only if symptoms appear / Treat before a procedure that breaks the lining
+- *It depends on:* fever or new confusion, flank or pelvic pain, planned urology procedure, pregnancy, new spasm or sweating after spinal cord injury, catheter age
+- *AI today:* Early research
+- *Guidance to check:* IDSA: asymptomatic bacteriuria; SHEA/IDSA/APIC: catheter-associated urinary tract infection prevention
+- *Documents:* [Strategies to prevent catheter-associated urinary tract infections in acute-care hospitals:…](https://doi.org/10.1017/ice.2023.137) (2023); [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the…](https://doi.org/10.1093/cid/ciy1121) (2019)
+- <sub>`urolog-085`, reviewed by an AI specialist</sub>
+
+**🟡 Which fix for urine leaking around a long-term catheter?**
+
+- *When:* Monitor
+- *Options:* Clear blockage and treat constipation / Bladder-relaxing drug / Smaller catheter or balloon / Suprapubic tube or bladder neck closure
+- *It depends on:* blocked or kinked tube, constipation, bladder spasm, catheter and balloon size, urethra worn open, bladder stone
+- *AI today:* Early research
+- *Guidance to check:* CUA: catheter use
+- <sub>`urolog-086`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Child daytime wetting</b> (2)</summary>
+
+**🟡 Look for a misplaced ureter in a girl who dribbles all day between normal voids?**
+
+- *When:* Choose tests
+- *Options:* MRI of the urinary tract / Careful exam and repeat ultrasound / Treat as habit wetting and recheck / Spine MRI when leg or back signs exist
+- *It depends on:* never fully dry since birth, normal voiding pattern, double kidney on ultrasound, small hidden kidney, wetness seen near the vagina, spine signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-087`, reviewed by an AI specialist</sub>
+
+**🟡 Add a bladder drug for a child with urgency and daytime wetting after bladder training?**
+
+- *When:* Choose treatment
+- *Options:* Continue timed voiding and bowel treatment / Add an anticholinergic / Add a beta-3 agonist / Nerve stimulation through the skin
+- *It depends on:* constipation treated, voiding diary, leftover urine, urine infections, attention disorder, side effects or cost
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-088`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Child urinary reflux</b> (4)</summary>
+
+**🟡 Order a bladder X-ray after a young child's first urinary infection with fever?**
+
+- *When:* Choose tests
+- *Options:* Kidney ultrasound first and bladder X-ray only if abnormal / Wait and image after a second infection with fever / Bladder X-ray or contrast ultrasound now
+- *It depends on:* kidney ultrasound result, age, unusual germ, slow response to antibiotics, earlier fevers without a cause, constipation or wetting
+- *AI today:* Early research
+- *Guidance to check:* AAP: urinary tract infection in young children
+- *Documents:* [Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in…](https://doi.org/10.1542/peds.2026-078565) (2026)
+- <sub>`urolog-089`, reviewed by an AI specialist</sub>
+
+**🔺 Operate after a fever infection breaks through a child's daily antibiotic for reflux?**
+
+- *When:* Choose treatment
+- *Options:* Change the antibiotic and treat bladder and bowel habits / Endoscopic injection / Ureter reimplantation
+- *It depends on:* reflux grade, new kidney scars, missed doses, resistant germ, constipation or wetting, age and chance of outgrowing it
+- *AI today:* Early research
+- *Guidance to check:* AUA: vesicoureteral reflux in children
+- *Documents:* [Summary of the AUA Guideline on Management of Primary Vesicoureteral Reflux in Children](https://doi.org/10.1016/j.juro.2010.05.065) (2010)
+- <sub>`urolog-090`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a child's urinary reflux with observation, daily antibiotics or surgery?**
 
 - *When:* Choose treatment
 - *Options:* Observe and treat constipation / Daily preventive antibiotic / Endoscopic injection / Ureter reimplantation
 - *It depends on:* reflux grade, breakthrough febrile infections, kidney scars, age, bladder and bowel problems, family preference
 - *AI today:* Early research
 - *Guidance to check:* AUA: vesicoureteral reflux in children
+- *Documents:* [Summary of the AUA Guideline on Management of Primary Vesicoureteral Reflux in Children](https://doi.org/10.1016/j.juro.2010.05.065) (2010)
 - <sub>`urolog-002`, reviewed by an AI specialist</sub>
+
+**🟡 Stop the daily antibiotic in a child with urinary reflux who has stayed free of infection?**
+
+- *When:* Monitor
+- *Options:* Stop and watch for fevers / Continue until toilet trained / Repeat the bladder X-ray then decide
+- *It depends on:* reflux grade, months since last fever infection, toilet trained, constipation or wetting, kidney scars, family preference
+- *AI today:* Early research
+- *Guidance to check:* AUA: vesicoureteral reflux in children; AAP: urinary tract infection in young children
+- *Documents:* [Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in…](https://doi.org/10.1542/peds.2026-078565) (2026); [Summary of the AUA Guideline on Management of Primary Vesicoureteral Reflux in Children](https://doi.org/10.1016/j.juro.2010.05.065) (2010)
+- <sub>`urolog-091`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Early bladder cancer</b> (5)</summary>
+<summary><b>Complicated urinary infection</b> (1)</summary>
+
+**🔺 Which first antibiotic for a kidney or complicated urinary infection needing hospital care?**
+
+- *When:* Choose treatment
+- *Options:* Third-generation cephalosporin or similar narrow drug / Piperacillin-tazobactam or a fluoroquinolone by local resistance / Carbapenem for shock or past resistance / Newer drug for carbapenem-resistant bacteria
+- *It depends on:* sepsis or shock, earlier resistant bacteria on culture, recent antibiotic or hospital stay, blockage or catheter, kidney function, drug allergy
+- *AI today:* Early research
+- *Guidance to check:* IDSA: complicated urinary tract infections
+- *Documents:* [2025 IDSA Guideline for Management of Complicated Urinary Tract Infections (cUTI) - Guideline…](https://www.guidelinecentral.com/guideline/4736978/) (2025); [Management of Complicated UTI: Guidelines From the IDSA](https://www.aafp.org/afp/2026/1200/practice-guidelines-complicated-uti) (2026)
+- <sub>`urolog-092`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Differences of sex development</b> (2)</summary>
+
+**🔺 Operate on a child's genitals now, or wait until the child can share the decision?**
+
+- *When:* Choose treatment
+- *Options:* Wait and give family and peer support / Operate only for a blocked or unsafe passage / Early surgery after full team counseling
+- *It depends on:* exact diagnosis, blocked urine or menstrual flow, infections, degree of genital difference, parents' values, state or local law
+- *AI today:* Human judgment
+- *Guidance to check:* AUA/SPU: differences of sex development; Endocrine Society: congenital adrenal hyperplasia
+- *Documents:* [AUA Statements page: Circumcision (revised 2026) and Differences of Sex Development (2019)](https://www.auanet.org/about-us/aua-statements) (2026)
+- <sub>`urolog-093`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or watch the internal gonads of a child with a difference of sex development?**
+
+- *When:* Choose treatment
+- *Options:* Remove early / Watch with imaging until after puberty / Biopsy or move the gonad where it can be checked / Keep lifelong with informed follow-up
+- *It depends on:* exact diagnosis, Y chromosome material, androgen insensitivity or poorly formed gonads, gonad position, puberty finished, fertility and patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA/SPU: differences of sex development
+- *Documents:* [Tumor risk in patients with differences in sex development (DSD) statements and…](https://doi.org/10.1016/j.jpurol.2026.106267) (2026)
+- <sub>`urolog-094`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Early bladder cancer</b> (13)</summary>
+
+**🔺 Is fever after a BCG bladder treatment a passing reaction or body-wide infection to treat tonight?**
+
+- *When:* Triage
+- *Options:* Observe and hold the next dose / Culture and treat as an ordinary urine infection / Admit and start tuberculosis drugs / Add steroids for severe illness
+- *It depends on:* temperature and hours lasting, low blood pressure, traumatic catheter, cough or liver tests, urine culture, immune suppression
+- *AI today:* Early research
+- *Guidance to check:* FDA: BCG live intravesical label
+- <sub>`urolog-095`, reviewed by an AI specialist</sub>
+
+**🟡 Add blue light to cystoscopy when removing or checking bladder tumors?**
+
+- *When:* Choose tests
+- *Options:* White light alone / Blue light / Narrow-band light
+- *It depends on:* first resection or follow-up, positive urine cells, past carcinoma in situ, multiple tumors, recent BCG, porphyria or dye allergy
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-096`, reviewed by an AI specialist</sub>
+
+**🟡 What next when urine shows cancer cells but cystoscopy looks clear?**
+
+- *When:* Diagnose
+- *Options:* CT urography plus bladder and prostate urethra biopsies / Blue light cystoscopy with biopsies / Upper tract washings and ureteroscopy / Repeat urine cells in weeks
+- *It depends on:* high-grade or only atypical cells, past bladder or upper tract cancer, recent BCG, CT urography result, stone or infection, prostate urethra seen
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-097`, reviewed by an AI specialist</sub>
 
 **🟡 Repeat the resection within weeks for high-grade bladder cancer that has not reached muscle?**
 
@@ -103,6 +354,7 @@
 - *It depends on:* tumor stage, high grade, muscle present in specimen, completeness of first resection, tumor number and size, variant cell type
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
 - <sub>`urolog-003`, reviewed by an AI specialist</sub>
 
 **🔺 Add durvalumab to BCG for new high-risk bladder cancer that has not reached muscle?**
@@ -112,25 +364,78 @@
 - *It depends on:* carcinoma in situ, tumor stage and grade, multiple or large tumors, autoimmune disease, transplant, BCG supply
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; FDA: durvalumab label
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027); [FDA approves durvalumab in combination with Bacillus Calmette-Guerin for high-risk non-muscle…](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-durvalumab-combination-bacillus-calmette-guerin-high-risk-non-muscle-invasive-bladder) (2026)
 - <sub>`urolog-004`, reviewed by an AI specialist</sub>
 
-**🟡 Which treatment for low-grade, intermediate-risk bladder tumors that keep coming back?**
+**🔺 Remove the bladder early when a high-risk tumor has a variant cell type or invades deeply?**
 
 - *When:* Choose treatment
-- *Options:* Resection plus chemotherapy instillation / Mitomycin gel instead of resection / Office burning of small tumors / BCG
-- *It depends on:* number of recurrences, tumor size and number, time since last tumor, surgical risk, bladder capacity, drug allergy
+- *Options:* Early bladder removal / BCG with or without durvalumab / Drug treatment then bladder removal / Radiation with chemotherapy
+- *It depends on:* cell type on expert review, depth of invasion, vessel invasion, repeat resection result, carcinoma in situ, fitness for surgery
 - *AI today:* Early research
-- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; FDA: mitomycin intravesical label
-- <sub>`urolog-005`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-098`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the bladder or try another bladder-sparing drug when BCG has failed?**
 
 - *When:* Choose treatment
-- *Options:* Bladder removal / Bladder-instilled drug or gene therapy / Intravenous immunotherapy / Clinical trial
+- *Options:* Bladder removal / Drug, gene therapy or drug-releasing device in the bladder / Intravenous immunotherapy / Clinical trial
 - *It depends on:* carcinoma in situ or papillary tumor, tumor stage, adequate prior BCG, fitness for surgery, autoimmune disease, patient preference
 - *AI today:* Early research
-- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; FDA: nogapendekin alfa inbakicept label
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; FDA: gemcitabine intravesical system label
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027); [FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer) (2025)
 - <sub>`urolog-006`, reviewed by an AI specialist</sub>
+
+**🟡 Which bladder treatment when BCG is in short supply?**
+
+- *When:* Choose treatment
+- *Options:* Keep BCG for high-risk first courses / Split-dose BCG / Gemcitabine then docetaxel in the bladder / Early bladder removal
+- *It depends on:* risk group, carcinoma in situ, first course or maintenance, vials that can be shared, fitness for surgery, chemotherapy access
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-099`, reviewed by an AI specialist</sub>
+
+**🔺 Which bladder-sparing drug after BCG fails when bladder removal is declined or unsafe?**
+
+- *When:* Choose treatment
+- *Options:* Gemcitabine-releasing bladder device / Nadofaragene gene therapy / Nogapendekin alfa plus BCG / Bladder chemotherapy or intravenous pembrolizumab
+- *It depends on:* carcinoma in situ or papillary only, BCG doses received, bladder capacity, immune suppression, autoimmune disease, visit burden
+- *AI today:* Early research
+- *Guidance to check:* FDA: gemcitabine intravesical system label; AUA/SUO: non-muscle-invasive bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027); [FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer) (2025)
+- <sub>`urolog-100`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for low-grade, intermediate-risk bladder tumors that keep coming back?**
+
+- *When:* Choose treatment
+- *Options:* Resection plus chemotherapy instillation / Mitomycin gel instead of resection / Office burning or watching of small tumors / BCG
+- *It depends on:* number of recurrences, tumor size and number, time since last tumor, proven low grade, surgical risk, drug allergy
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; FDA: mitomycin intravesical label
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027); [FDA approves mitomycin intravesical solution for recurrent low-grade intermediate-risk…](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-mitomycin-intravesical-solution-recurrent-low-grade-intermediate-risk-non-muscle) (2025)
+- <sub>`urolog-005`, reviewed by an AI specialist</sub>
+
+**🟡 Put chemotherapy into the bladder within hours of removing a tumor?**
+
+- *When:* Dose and deliver
+- *Options:* Give one chemotherapy dose / Continuous saline irrigation instead / Give nothing
+- *It depends on:* low-grade look, tumor number and size, suspected bladder wall hole, deep or wide resection, active bleeding, drug allergy
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-101`, reviewed by an AI specialist</sub>
+
+**🟡 How long to continue BCG maintenance after a clear first cystoscopy?**
+
+- *When:* Monitor
+- *Options:* Stop after the first course / Maintain for one year / Maintain for three years
+- *It depends on:* risk group, carcinoma in situ, bladder symptoms, doses completed, BCG supply, frailty
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
+- <sub>`urolog-102`, reviewed by an AI specialist</sub>
 
 **🟡 How soon should the next cystoscopy be after treatment of early bladder cancer?**
 
@@ -139,12 +444,23 @@
 - *It depends on:* risk group, first follow-up cystoscopy result, tumor stage and grade, past recurrences, urine cytology, frailty
 - *AI today:* Validated tools
 - *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
 - <sub>`urolog-007`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Enlarged prostate</b> (2)</summary>
+<summary><b>Enlarged prostate</b> (8)</summary>
+
+**🟡 Which tests before a procedure for prostate symptoms?**
+
+- *When:* Choose tests
+- *Options:* Prostate size imaging with flow and leftover urine tests / Add cystoscopy / Add a pressure-flow bladder study
+- *It depends on:* leftover urine volume, urine flow rate, nerve disease or diabetes, age, blood in urine, past prostate or urethral surgery
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005097) (2026)
+- <sub>`urolog-103`, reviewed by an AI specialist</sub>
 
 **🟡 Add a second drug when an alpha-blocker does not control urinary symptoms?**
 
@@ -153,26 +469,105 @@
 - *It depends on:* prostate size, PSA, storage or emptying symptoms, leftover urine volume, sexual side effects, low standing blood pressure
 - *AI today:* Early research
 - *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005098) (2026)
 - <sub>`urolog-008`, reviewed by an AI specialist</sub>
 
-**🟡 Which procedure for bothersome urinary symptoms from an enlarged prostate?**
+**🟡 Delay starting an alpha-blocker until after planned cataract surgery?**
 
 - *When:* Choose treatment
-- *Options:* Transurethral resection / Laser enucleation / Office-based minimally invasive procedure / Prostate artery embolization
+- *Options:* Start after eye surgery / Choose a different type of drug / Start now and tell the eye surgeon
+- *It depends on:* cataract surgery date, symptom severity, retention risk, prostate size, erection problems, past alpha-blocker use
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia; FDA: tamsulosin label
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005098) (2026)
+- <sub>`urolog-105`, reviewed by an AI specialist</sub>
+
+**🟡 Start a drug for prostate symptoms, or watch with lifestyle changes?**
+
+- *When:* Choose treatment
+- *Options:* Lifestyle changes and watching / Alpha-blocker / Daily tadalafil / Alpha-blocker plus prostate-shrinking drug
+- *It depends on:* symptom score and bother, prostate size, leftover urine volume, low standing blood pressure, erection problems, nitrate use
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005098) (2026)
+- <sub>`urolog-106`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation for a very large prostate?**
+
+- *When:* Choose treatment
+- *Options:* Laser enucleation / Robotic or open removal of the inner prostate / Water-jet removal / Artery embolization
+- *It depends on:* prostate volume, bladder stones or pouches, blood thinner use, fitness for anesthesia, wish to keep ejaculation, local surgical skill
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005099) (2026)
+- <sub>`urolog-107`, reviewed by an AI specialist</sub>
+
+**🔺 Which option for a frail man who cannot pass urine and is a poor candidate for surgery?**
+
+- *When:* Choose treatment
+- *Options:* Long-term catheter / Self-catheterization / Office procedure or prostate stent under local anesthesia / Artery embolization
+- *It depends on:* life expectancy, anesthesia risk, hand function and memory, carer support, bladder muscle strength, blood thinner use, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005099) (2026)
+- <sub>`urolog-108`, reviewed by an AI specialist</sub>
+
+**🔺 Which procedure for bothersome urinary symptoms from an enlarged prostate?**
+
+- *When:* Choose treatment
+- *Options:* Transurethral resection or water-jet removal / Laser enucleation / Office-based minimally invasive procedure / Prostate artery embolization
 - *It depends on:* prostate size, middle lobe, repeated retention, anticoagulant use, wish to keep ejaculation, anesthesia risk
 - *AI today:* Early research
 - *Guidance to check:* AUA: benign prostatic hyperplasia; CUA: male lower urinary tract symptoms
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005099) (2026); [Society of Interventional Radiology (SIR) 2026 Practice Guidance Document for Prostatic Artery…](https://www.urotoday.com/recent-abstracts/endourology-urolithiasis/minimally-invasive-procedures/169553-society-of-interventional-radiology-sir-2026-practice-guidance-document-for-prostatic-artery-embolization.html?acm=_15514) (2026)
+- *Also faced in:* [Radiology](radiology.md)
 - <sub>`urolog-009`, reviewed by an AI specialist</sub>
+
+**🔺 Return to the operating room for heavy bleeding after prostate surgery, or keep irrigating?**
+
+- *When:* Monitor
+- *Options:* Wash out clots and irrigate continuously / Add catheter traction and reverse the blood thinner / Return to the operating room / Artery embolization
+- *It depends on:* clots blocking the catheter, blood pressure, hemoglobin drop, blood thinner restarted, days since surgery, response to washout
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-109`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Erectile dysfunction</b> (1)</summary>
+<summary><b>Erectile dysfunction</b> (4)</summary>
 
-**🟡 Which next step when pills fail for erectile dysfunction?**
+**🔺 Give nitroglycerin for chest pain in a man who recently took an erection pill?**
+
+- *When:* Triage
+- *Options:* Withhold nitrates and use other chest pain treatment / Give nitrate only after the safe interval with monitoring / Transfer for urgent angiography without nitrates
+- *It depends on:* which pill and hours since taken, blood pressure, ECG change, right heart strain or infarct, recreational nitrite use, kidney or liver disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; FDA: sildenafil label
+- <sub>`urolog-110`, reviewed by an AI specialist</sub>
+
+**🔺 Start an erection pill now, or check the heart first?**
+
+- *When:* Judge risk and stage
+- *Options:* Start the pill / Exercise test or cardiology visit first / Vacuum device or other non-pill treatment / Delay sex until the heart is stable
+- *It depends on:* chest pain on exertion, able to climb stairs, recent heart attack or stroke, nitrate or riociguat use, blood pressure, alpha-blocker use
+- *AI today:* Early research
+- *Guidance to check:* AUA: erectile dysfunction; AHA: sexual activity and heart disease
+- <sub>`urolog-111`, reviewed by an AI specialist</sub>
+
+**🔺 Remove an infected penile implant and replace it now, later or not at all?**
 
 - *When:* Choose treatment
-- *Options:* Retry with teaching / Penile injection / Vacuum device / Penile implant
+- *Options:* Remove, wash out and replace in one operation / Remove now and replace later / Remove without replacement / Antibiotics and close watch if only the skin is inflamed
+- *It depends on:* sepsis or tissue death, implant visible through skin, diabetes control, organism, weeks since surgery, wish for future implant
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-112`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when pills fail for erectile dysfunction?**
+
+- *When:* Choose treatment
+- *Options:* Retry with teaching or a different pill / Penile injection or urethral alprostadil / Vacuum device / Add testosterone if low / Penile implant
 - *It depends on:* correct pill use, nitrate use, heart disease, low testosterone, prior prostate surgery, penile curvature
 - *AI today:* Early research
 - *Guidance to check:* AUA: erectile dysfunction
@@ -186,16 +581,77 @@
 **🔺 Admit a man with fever after a prostate biopsy, or treat and send home?**
 
 - *When:* Triage
-- *Options:* Admit for intravenous antibiotics / Observe after a first intravenous dose / Escalate to ICU care
+- *Options:* Admit for intravenous antibiotics / Observe after a first intravenous dose then home if well / Escalate to ICU care
 - *It depends on:* low blood pressure or fast heart rate, lactate, days since biopsy, biopsy route, resistant bacteria history, unable to urinate
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* AUA: prostate biopsy complications; SCCM: sepsis
 - <sub>`urolog-011`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Fournier gangrene</b> (1)</summary>
+<summary><b>Foreskin and child scrotal problems</b> (6)</summary>
+
+**🔺 Circumcise a healthy newborn boy now, later or not at all?**
+
+- *When:* Prevent and screen
+- *Options:* Leave the foreskin and teach care / Newborn circumcision with pain relief / Delay and see a urologist
+- *It depends on:* parents' values and faith, bleeding disorder in family, hypospadias or curved penis, buried penis, prematurity, kidney swelling or reflux
+- *AI today:* Human judgment
+- *Guidance to check:* AUA: circumcision; CUA: foreskin care and newborn circumcision
+- *Documents:* [Canadian Urological Association guideline on the care of the normal foreskin and neonatal…](https://doi.org/10.5489/cuaj.5033) (2018); [AUA Statements page: Circumcision (revised 2026) and Differences of Sex Development (2019)](https://www.auanet.org/about-us/aua-statements) (2026)
+- <sub>`urolog-113`, reviewed by an AI specialist</sub>
+
+**🔺 Cut the foreskin tonight when a stuck, swollen foreskin will not slide back by hand?**
+
+- *When:* Triage
+- *Options:* Repeat hand reduction with a nerve block or sedation / Needle punctures to let out swelling / Emergency slit of the foreskin
+- *It depends on:* hours stuck, color of the tip, pain control tried, swelling after squeezing or sugar dressing, able to urinate, catheter present
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-114`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a hydrocele in a young boy, or wait for it to close?**
+
+- *When:* Choose treatment
+- *Options:* Wait and recheck after the first year or two / Planned repair through the groin / Ultrasound when the testis cannot be felt
+- *It depends on:* age, size changes through the day, hernia felt, tense or painful, testis can be felt, groin swelling
+- *AI today:* Early research
+- *Guidance to check:* AAP: inguinal hernia and hydrocele in children
+- <sub>`urolog-115`, reviewed by an AI specialist</sub>
+
+**🟡 Repair a teenager's varicocele, or follow testis growth?**
+
+- *When:* Choose treatment
+- *Options:* Yearly exam or ultrasound of testis size / Surgical repair / Vein embolization / Abdominal imaging for a right-sided or fixed swelling
+- *It depends on:* testis size difference over time, pain, semen test in an older teen, both sides affected, right side only or fixed when lying down, teen's wishes
+- *AI today:* Early research
+- *Guidance to check:* ASRM: varicocele and infertility
+- <sub>`urolog-116`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a boy's tight foreskin with steroid cream, surgery or time alone?**
+
+- *When:* Choose treatment
+- *Options:* Reassure and wait / Steroid cream with gentle stretching / Circumcision / Foreskin-sparing surgery
+- *It depends on:* age, white scarred ring, urine infections, painful ballooning, past cream course, family preference
+- *AI today:* Early research
+- *Guidance to check:* CUA: foreskin care and newborn circumcision
+- *Documents:* [Canadian Urological Association guideline on the care of the normal foreskin and neonatal…](https://doi.org/10.5489/cuaj.5033) (2018)
+- <sub>`urolog-117`, reviewed by an AI specialist</sub>
+
+**🟡 Open a narrowed urine hole after circumcision, or try treatment without surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Watch if the stream is good / Steroid cream / Office cut of the opening / Surgical repair under anesthesia
+- *It depends on:* upward or thin stream, pain or straining, white scarring, urine infections, leftover urine, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-118`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Fournier gangrene</b> (3)</summary>
 
 **🔺 Take a patient with scrotal or perineal pain and skin change to surgery now?**
 
@@ -204,21 +660,52 @@
 - *It depends on:* pain out of proportion, skin crackling, sepsis signs, diabetes or gliflozin drug use, spread over hours, gas on CT
 - *AI today:* Early research
 - *Guidance to check:* IDSA: skin and soft tissue infections; FDA: canagliflozin label
+- *Documents:* [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014…](https://doi.org/10.1093/cid/ciu444) (2014); [Evidence-based, cost-effective management of necrotizing soft tissue infection: An algorithm…](https://doi.org/10.1097/ta.0000000000004943) (2026)
 - <sub>`urolog-012`, reviewed by an AI specialist</sub>
+
+**🔺 Divert urine or stool after surgery for Fournier gangrene?**
+
+- *When:* Choose treatment
+- *Options:* Urethral catheter alone / Suprapubic tube / Rectal stool tube / Colostomy
+- *It depends on:* urethra or anus involved, stool soiling the wound, sphincter damage, liquid stool, urethral catheter working, bowel surgeon available
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-119`, reviewed by an AI specialist</sub>
+
+**🔺 Go back to surgery within a day after the first removal of dead tissue?**
+
+- *When:* Monitor
+- *Options:* Planned second look within a day / Return only if worse / Bedside dressing checks when clearly improving
+- *It depends on:* vasopressor need, lactate trend, spreading redness or skin crackling, dark wound edges, white cell count, organ failure
+- *AI today:* Early research
+- *Guidance to check:* IDSA: skin and soft tissue infections
+- *Documents:* [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014…](https://doi.org/10.1093/cid/ciu444) (2014); [Evidence-based, cost-effective management of necrotizing soft tissue infection: An algorithm…](https://doi.org/10.1097/ta.0000000000004943) (2026)
+- <sub>`urolog-120`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Genital and urethral injury</b> (2)</summary>
+<summary><b>Genital and urethral injury</b> (6)</summary>
 
 **🔺 Explore a suspected penile fracture tonight, or image first?**
 
 - *When:* Triage
-- *Options:* Explore and repair now / Ultrasound or MRI first / Look inside the urethra during repair
+- *Options:* Explore and repair now, checking the urethra when it may be torn / Ultrasound or MRI first when signs are unclear / Watch when imaging shows no tear
 - *It depends on:* popping sound, sudden loss of erection, swelling and bruising, blood at the opening, unable to urinate, hours since injury
 - *AI today:* Early research
 - *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
 - <sub>`urolog-013`, reviewed by an AI specialist</sub>
+
+**🔺 Explore the scrotum tonight after a blow or wound, or rely on ultrasound?**
+
+- *When:* Triage
+- *Options:* Explore and repair or remove tonight / Ultrasound first / Rest, support and early recheck
+- *It depends on:* penetrating or blunt, testis outline broken on ultrasound, size of blood collection, testis not seen, hours since injury, pain
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-121`, reviewed by an AI specialist</sub>
 
 **🔺 Pass a urethral catheter or image the urethra first after a pelvic fracture?**
 
@@ -227,12 +714,43 @@
 - *It depends on:* blood at the opening, unable to urinate, perineal bruising, fracture pattern, unstable blood pressure, full bladder
 - *AI today:* Early research
 - *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
 - <sub>`urolog-014`, reviewed by an AI specialist</sub>
+
+**🔺 Realign a urethra torn by a pelvic fracture early, or drain above and repair later?**
+
+- *When:* Choose treatment
+- *Options:* Suprapubic tube and delayed repair / Early scope realignment over a catheter / Immediate repair for bladder neck or rectal injury
+- *It depends on:* partial or complete tear, stable for the operating room, bladder neck or rectal injury, pelvic plate planned, child or adult, urologist available
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-122`, reviewed by an AI specialist</sub>
+
+**🔺 Reattach an amputated penis here, or transfer for microsurgery?**
+
+- *When:* Choose treatment
+- *Options:* Transfer with the part cooled / Microsurgical repair here / Reattach without vessel repair / Close the stump when the part is lost
+- *It depends on:* hours since injury, cooled and kept part, bleeding controlled, microsurgeon on site, active psychosis or self-harm, transfer time
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-123`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a ureter injured during another operation now, or drain it and repair later?**
+
+- *When:* Choose treatment
+- *Options:* Repair now over a stent / Stent alone / Nephrostomy tube and later repair / Tie off and drain in an unstable patient
+- *It depends on:* found during or after surgery, days since injury, patient stable, injury level and length, infection or urine collection, past radiation
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-124`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hematuria</b> (2)</summary>
+<summary><b>Hematuria</b> (4)</summary>
 
 **🔺 Admit a patient passing blood clots in the urine, or irrigate and send home?**
 
@@ -247,58 +765,187 @@
 
 - *When:* Choose tests
 - *Options:* Repeat urinalysis / Cystoscopy and ultrasound / Cystoscopy and CT urography / Urine marker to guide cystoscopy
-- *It depends on:* red cells per field, age, smoking pack-years, past visible blood, family history of urothelial cancer, chemical exposure
+- *It depends on:* red cells per field, age, sex, smoking pack-years, past visible blood, family history of urothelial cancer, chemical exposure
 - *AI today:* Validated tools
 - *Guidance to check:* AUA/SUFU: microhematuria
+- *Documents:* [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025)
 - <sub>`urolog-016`, reviewed by an AI specialist</sub>
+
+**🟡 Which tests for visible blood in the urine with no clear cause?**
+
+- *When:* Choose tests
+- *Options:* Cystoscopy plus CT urography / Cystoscopy plus MRI or ultrasound when CT is unsuitable / Treat a proven infection and recheck the urine
+- *It depends on:* age, smoking, proven infection or stone, pregnancy, kidney function and dye allergy, blood thinner use
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: microhematuria; ACR: hematuria imaging
+- *Documents:* [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025)
+- <sub>`urolog-125`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for bladder bleeding that starts years after pelvic radiation?**
+
+- *When:* Choose treatment
+- *Options:* Scope, clear clots and burn bleeding spots / Hyperbaric oxygen / Medicine placed in the bladder / Embolization or urine diversion
+- *It depends on:* bleeding rate and clots, hemoglobin, blood thinner use, new bladder tumor excluded, earlier treatments tried, hyperbaric access
+- *AI today:* Early research
+- *Guidance to check:* CUA: radiation-induced hemorrhagic cystitis; UHMS: delayed radiation injury
+- <sub>`urolog-199`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hypospadias</b> (1)</summary>
+<summary><b>Hypospadias</b> (3)</summary>
+
+**🟡 Order chromosome and hormone tests for a baby with hypospadias?**
+
+- *When:* Choose tests
+- *Options:* No tests for mild hypospadias with both testes down / Chromosome and hormone tests with pelvic ultrasound / Add gene testing
+- *It depends on:* testes felt or not, opening position, very small penis, split scrotum, salt levels, family history
+- *AI today:* Early research
+- *Guidance to check:* AUA: cryptorchidism; Endocrine Society: congenital adrenal hyperplasia
+- *Documents:* [Cryptorchidism guideline (2014, validity confirmed 2018 and 2025), listed on the AUA help page](https://helpdesk.auanet.org/hc/en-us/articles/40948838469143-Guidelines) (2025)
+- <sub>`urolog-126`, reviewed by an AI specialist</sub>
 
 **🔺 Repair hypospadias in an infant, and by which approach?**
 
 - *When:* Choose treatment
-- *Options:* Single-stage repair in infancy / Testosterone then repair / Staged repair / No surgery for a mild form
+- *Options:* Single-stage repair in infancy / Staged repair, with or without testosterone first / No surgery for a mild form / Wait until the child can share the decision
 - *It depends on:* position of the opening, penile curvature, foreskin still intact, undescended testis, anesthesia risk, family preference
 - *AI today:* Early research
-- *Guidance to check:* AAP: timing of genital surgery in boys
-- <sub>`urolog-065`, draft</sub>
+- *Guidance to check:* Local policy
+- <sub>`urolog-065`, reviewed by an AI specialist</sub>
+
+**🔺 Reoperate for a leak or narrowing after hypospadias repair, or wait?**
+
+- *When:* Hand over and follow up
+- *Options:* Wait at least several months then repair / Stretch or scope now / Staged repair with a graft / Bladder drainage first when urine is blocked
+- *It depends on:* months since surgery, weak stream or retention, leak size, remaining curvature, white scarring, number of past repairs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-127`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Infected obstructed kidney</b> (1)</summary>
+<summary><b>Infected obstructed kidney</b> (5)</summary>
+
+**🔺 Drain a kidney abscess, or treat with antibiotics alone first?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with early repeat scan / Needle or tube drainage with antibiotics / Open drainage or kidney removal
+- *It depends on:* abscess size, response after 2 to 3 days, sepsis signs, diabetes or weak immunity, spread outside the kidney, blockage or stone
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-128`, reviewed by an AI specialist</sub>
 
 **🔺 Drain an infected, blocked kidney tonight by stent or nephrostomy tube?**
 
-- *When:* Triage
+- *When:* Choose treatment
 - *Options:* Ureteral stent tonight / Nephrostomy tube tonight / Transfer tonight for drainage
 - *It depends on:* fever, low blood pressure, lactate, single kidney, bleeding risk, anesthesia risk
 - *AI today:* Early research
 - *Guidance to check:* AUA: surgical management of kidney and ureteral stones; SCCM: sepsis source control
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026); [ACR Appropriateness Criteria® Radiologic Management of Urinary Tract Obstruction](https://doi.org/10.1016/j.jacr.2020.01.039) (2020); [ACR-SIR-SPR Practice Parameter for the Performance of Percutaneous Nephrostomy](https://gravitas.acr.org/PPTS/GetDocumentView?docId=182) (2026)
 - *Also faced in:* [Radiology](radiology.md)
 - <sub>`urolog-017`, reviewed by an AI specialist</sub>
+
+**🔺 Drain or remove a kidney with gas in its tissue from severe infection?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with drainage tubes / Antibiotics alone if gas is only in the urine passages / Kidney removal
+- *It depends on:* extent of gas on CT, shock, low platelets, creatinine, confusion, blockage, single kidney
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-129`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when fever persists days after an infected, blocked kidney was drained?**
+
+- *When:* Monitor
+- *Options:* Repeat CT for a blocked tube or abscess / Change the antibiotic by culture and keep watching / Replace or add a drain now
+- *It depends on:* hours since drainage, tube output, blood pressure and lactate, culture result, diabetes or weak immunity, other fever source
+- *AI today:* Early research
+- *Guidance to check:* ACR: acute pyelonephritis imaging
+- *Documents:* [ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.017) (2022)
+- <sub>`urolog-130`, reviewed by an AI specialist</sub>
+
+**🟡 When should the stone be removed after an infected, blocked kidney was drained?**
+
+- *When:* Hand over and follow up
+- *Options:* After the antibiotic course, as a planned visit / Early once fever and blood tests settle / Leave the tube and avoid surgery if too frail
+- *It depends on:* days without fever, culture and antibiotic course, stone size and place, stent symptoms, frailty, tube that keeps blocking
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-131`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Kidney injury from trauma</b> (1)</summary>
+<summary><b>Kidney injury from trauma</b> (5)</summary>
+
+**🔺 Order a kidney CT for a child with blood in the urine after a blow or fall?**
+
+- *When:* Choose tests
+- *Options:* CT with contrast and delayed images / Ultrasound with repeat exam and urine test / Watch and recheck the urine
+- *It depends on:* visible blood, red cell count, force of injury, flank bruise or tenderness, blood pressure and pulse, other injuries
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-132`, reviewed by an AI specialist</sub>
+
+**🔺 Explore a stab or gunshot wound of the kidney when blood pressure is stable?**
+
+- *When:* Choose treatment
+- *Options:* Watch closely with repeat counts / Selective embolization / Surgical exploration
+- *It depends on:* gunshot or stab, contrast leak on CT, expanding blood collection, belly organ injury, main vessel injury, two working kidneys
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma; EAST: penetrating abdominal trauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-133`, reviewed by an AI specialist</sub>
 
 **🔺 Observe, embolize or operate on a bleeding kidney after blunt trauma?**
 
 - *When:* Choose treatment
-- *Options:* Observe with bed rest and repeat blood counts / Embolization / Surgery
+- *Options:* Observe with close monitoring and repeat blood counts / Embolization / Surgery
 - *It depends on:* blood pressure response, injury grade, contrast leak on CT, hematoma size, transfusion need, other injuries
 - *AI today:* Validated tools
 - *Guidance to check:* AUA: urotrauma; AAST: kidney injury
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
 - <sub>`urolog-018`, reviewed by an AI specialist</sub>
+
+**🔺 Drain a urine leak after a kidney injury, or let it seal by itself?**
+
+- *When:* Monitor
+- *Options:* Watch and repeat CT / Ureteral stent / Stent plus drain through the skin / Surgical repair of a torn ureter
+- *It depends on:* leak growing on repeat CT, fever, pain, bowel slowing, torn ureter or renal pelvis, clots blocking the ureter
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-134`, reviewed by an AI specialist</sub>
+
+**🔺 Embolize the kidney for fresh bleeding days after an injury?**
+
+- *When:* Monitor
+- *Options:* CT angiography then selective embolization / Embolization at once / Watch in hospital / Surgery when unstable
+- *It depends on:* blood pressure and pulse, hemoglobin drop, penetrating wound or high-grade injury, vessel bulge on CT, clot retention, blood thinner use
+- *AI today:* Early research
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
+- <sub>`urolog-135`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Kidney mass</b> (3)</summary>
+<summary><b>Kidney mass</b> (12)</summary>
+
+**🟡 What next when a treated kidney tumor still takes up dye after ablation?**
+
+- *When:* Diagnose
+- *Options:* Early repeat scan / Biopsy the area / Ablate again / Remove part or all of the kidney
+- *It depends on:* months since ablation, growth or new nodule, first tumor size, biopsy result, kidney function, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* AUA: renal mass and localized renal cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021)
+- <sub>`urolog-137`, reviewed by an AI specialist</sub>
 
 **🟡 Operate on or monitor a complex kidney cyst found on a scan?**
 
@@ -307,7 +954,37 @@
 - *It depends on:* wall thickness, enhancing nodules, cyst category, growth, age and frailty, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* AUA: renal mass and localized renal cancer; ACR: incidental renal mass
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021); [2023 UPDATE - Canadian Urological Association guideline: Management of cystic renal lesions…](https://doi.org/10.5489/cuaj.8389) (2023)
 - <sub>`urolog-019`, reviewed by an AI specialist</sub>
+
+**🔺 How to stop sudden bleeding from a kidney tumor tonight?**
+
+- *When:* Choose treatment
+- *Options:* Embolization now / Transfuse and watch in ICU / Emergency kidney surgery / Transfer to an embolization center
+- *It depends on:* blood pressure response, active leak on CT, fatty tumor or cancer, pregnancy, blood thinner use, single kidney
+- *AI today:* Early research
+- *Guidance to check:* TSC Alliance: tuberous sclerosis surveillance and management
+- *Documents:* [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and…](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021)
+- <sub>`urolog-136`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a kidney cancer with tumor clot in the main vein?**
+
+- *When:* Choose treatment
+- *Options:* Remove kidney and clot soon / Drug treatment first / Focused radiation to the clot / Comfort-focused care
+- *It depends on:* height of the clot, spread elsewhere, lung clot or leg swelling, heart function, fitness for surgery, cell type
+- *AI today:* Early research
+- *Guidance to check:* NCCN: kidney cancer
+- <sub>`urolog-138`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the kidney in metastatic kidney cancer before drugs, after drugs or not at all?**
+
+- *When:* Choose treatment
+- *Options:* Drug treatment first then surgery if responding / Kidney removal first / Drug treatment without surgery
+- *It depends on:* risk group, amount of cancer outside the kidney, symptoms from the kidney tumor, response to drug treatment, performance status, cell type
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO: metastatic clear cell renal cell carcinoma; NCCN: kidney cancer
+- *Documents:* [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022)
+- <sub>`urolog-139`, reviewed by an AI specialist</sub>
 
 **🔺 Remove, ablate or watch a solid kidney mass under 4 cm?**
 
@@ -316,6 +993,8 @@
 - *It depends on:* mass size and location, growth rate, kidney function, single kidney, frailty, hereditary syndrome
 - *AI today:* Early research
 - *Guidance to check:* AUA: renal mass and localized renal cancer; NCCN: kidney cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001911) (2021); [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021)
+- *Also faced in:* [Radiology](radiology.md)
 - <sub>`urolog-020`, reviewed by an AI specialist</sub>
 
 **🔺 Start immunotherapy after surgery for higher-risk clear cell kidney cancer?**
@@ -325,12 +1004,62 @@
 - *It depends on:* tumor stage and grade, node status, removed metastases, autoimmune disease, anemia or low oxygen, pregnancy potential
 - *AI today:* Validated tools
 - *Guidance to check:* NCCN: kidney cancer; FDA: belzutifan label
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001911) (2021); [Adjuvant therapy for renal cell carcinoma: 2023 Canadian Kidney Cancer Forum consensus…](https://doi.org/10.5489/cuaj.8381) (2023)
 - <sub>`urolog-021`, reviewed by an AI specialist</sub>
+
+**🔺 Take out part or all of the kidney for a kidney cancer larger than 4 cm?**
+
+- *When:* Choose treatment
+- *Options:* Partial kidney removal / Whole kidney removal / Active surveillance if life expectancy is short
+- *It depends on:* size and complexity score, vein or fat invasion on scan, other kidney normal, kidney function and urine protein, bleeding risk, inherited syndrome
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: renal mass and localized renal cancer; NCCN: kidney cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001911) (2021)
+- <sub>`urolog-140`, reviewed by an AI specialist</sub>
+
+**🔺 Treat or watch a fatty benign kidney tumor that has not bled?**
+
+- *When:* Choose treatment
+- *Options:* Watch with yearly imaging / Planned embolization / Everolimus in tuberous sclerosis / Partial kidney removal
+- *It depends on:* size and growth, blood vessel bulge size, tuberous sclerosis, pregnancy planned or current, blood thinner use, kidney function
+- *AI today:* Early research
+- *Guidance to check:* TSC Alliance: tuberous sclerosis surveillance and management; FDA: everolimus label
+- *Documents:* [Clinical practice recommendations for kidney involvement in tuberous sclerosis complex: a…](https://doi.org/10.1038/s41581-024-00818-0) (2024); [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and…](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021)
+- <sub>`urolog-141`, reviewed by an AI specialist</sub>
+
+**🔺 Use focused radiation for a kidney cancer in someone unfit for surgery?**
+
+- *When:* Choose treatment
+- *Options:* Focused radiation / Heat or cold ablation / Active surveillance / Watch for symptoms only
+- *It depends on:* tumor size and place, bowel close by, kidney function, blood thinner use, growth on scans, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* NCCN: kidney cancer
+- <sub>`urolog-142`, reviewed by an AI specialist</sub>
+
+**🔺 Switch from watching a small kidney mass to treating it?**
+
+- *When:* Monitor
+- *Options:* Keep watching / Biopsy now / Ablate / Operate
+- *It depends on:* growth rate, current size, new invasion or spread on scan, biopsy result, health change, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA: renal mass and localized renal cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021)
+- <sub>`urolog-143`, reviewed by an AI specialist</sub>
+
+**🟡 How often to scan after kidney cancer is removed, and when to stop?**
+
+- *When:* Hand over and follow up
+- *Options:* Chest and abdomen scans twice a year / Yearly scans / Stop routine scans
+- *It depends on:* stage and grade, cell type, margin, kidney function, years without cancer, life expectancy
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: renal mass and localized renal cancer; ACR: renal cell carcinoma follow-up
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021)
+- <sub>`urolog-144`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Kidney stone</b> (5)</summary>
+<summary><b>Kidney stone</b> (17)</summary>
 
 **🔺 Admit a patient with kidney stone pain, or send home with pain relief?**
 
@@ -339,7 +1068,78 @@
 - *It depends on:* fever, single or transplanted kidney, creatinine, uncontrolled pain, vomiting, pregnancy
 - *AI today:* Early research
 - *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
 - <sub>`urolog-022`, reviewed by an AI specialist</sub>
+
+**🟡 Order genetic testing in a patient with early, frequent or two-sided kidney stones?**
+
+- *When:* Choose tests
+- *Options:* Repeat urine tests and stone analysis first / Gene panel now / Gene panel plus kidney specialist referral
+- *It depends on:* age at first stone, urine oxalate level, cystine crystals, calcium deposits in the kidney, falling eGFR, relatives with stones, bowel disease
+- *AI today:* Early research
+- *Guidance to check:* AUA: medical management of kidney stones
+- *Documents:* [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With…](https://doi.org/10.1097/ju.0000000000005227) (2026)
+- <sub>`urolog-146`, reviewed by an AI specialist</sub>
+
+**🟡 Dissolve a likely uric acid stone with alkali tablets, or remove it?**
+
+- *When:* Choose treatment
+- *Options:* Alkali tablets with repeat scan / Ureteroscopy or shock wave lithotripsy / Stent plus alkali tablets
+- *It depends on:* stone density on CT, urine pH, blockage or infection, stone size, potassium and kidney function, ability to test urine at home
+- *AI today:* Early research
+- *Guidance to check:* AUA: medical management of kidney stones; CUA: kidney stone evaluation and medical management
+- *Documents:* [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With…](https://doi.org/10.1097/ju.0000000000005227) (2026); [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of…](https://doi.org/10.1097/ju.0000000000005228) (2026)
+- <sub>`urolog-147`, reviewed by an AI specialist</sub>
+
+**🔺 Drain tonight or remove the stone first when a stone blocks an only kidney without fever?**
+
+- *When:* Choose treatment
+- *Options:* Ureteral stent tonight / Nephrostomy tube tonight / Urgent ureteroscopy with stone removal if stable and not infected
+- *It depends on:* urine output, potassium, creatinine rise, hidden infection signs, stone size and place, anesthesia and bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-145`, reviewed by an AI specialist</sub>
+
+**🟡 Go back for stone fragments left after surgery, or watch them?**
+
+- *When:* Choose treatment
+- *Options:* Watch with scans and stone prevention / Repeat ureteroscopy / Shock wave lithotripsy
+- *It depends on:* fragment size and place, infection stone, pain or blockage, single kidney, metabolic stone disease, patient preference
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-148`, reviewed by an AI specialist</sub>
+
+**🔺 Pull out a ureteral stent left in for many months, or stage its removal?**
+
+- *When:* Choose treatment
+- *Options:* Simple removal by cystoscopy / CT then combined crust removal and stent removal / Nephrostomy tube first, then staged removal
+- *It depends on:* months in place, crust on CT, stone at the kidney or bladder end, urine infection, kidney function, stent break
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-149`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a large branched infection stone in a frail patient, or manage it without surgery?**
+
+- *When:* Choose treatment
+- *Options:* Staged keyhole removal through the back / Removal of a barely working kidney / Long-term antibiotic and monitoring without surgery
+- *It depends on:* sepsis episodes, kidney function on each side, frailty and anesthesia risk, spinal deformity, spread of stone, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-150`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a kidney stone that causes no symptoms, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Watch with regular scans / Shock wave lithotripsy or ureteroscopy / Remove it during surgery for another stone
+- *It depends on:* stone size and growth, past infection, single kidney, job such as pilot, planned pregnancy or remote travel, another stone already being treated
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-151`, reviewed by an AI specialist</sub>
 
 **🟡 Wait for a ureteral stone to pass, or remove it?**
 
@@ -348,16 +1148,8 @@
 - *It depends on:* stone size, stone location, infection, single kidney, kidney function, weeks of symptoms
 - *AI today:* Early research
 - *Guidance to check:* AUA: surgical management of kidney and ureteral stones; CUA: ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026)
 - <sub>`urolog-023`, reviewed by an AI specialist</sub>
-
-**🟡 Which procedure for a kidney stone that needs removal?**
-
-- *When:* Choose treatment
-- *Options:* Ureteroscopy / Shock wave lithotripsy / Keyhole removal through the back
-- *It depends on:* total stone size, lower pole location, stone density on CT, kidney anatomy, bleeding risk, body size
-- *AI today:* Early research
-- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
-- <sub>`urolog-024`, reviewed by an AI specialist</sub>
 
 **🔺 Watch, stent or remove a ureteral stone during pregnancy?**
 
@@ -366,7 +1158,68 @@
 - *It depends on:* fever, pain control, single kidney, gestational age, stone size, uterine contractions
 - *AI today:* Early research
 - *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
 - <sub>`urolog-025`, reviewed by an AI specialist</sub>
+
+**🟡 Which procedure for a kidney stone that needs removal?**
+
+- *When:* Choose treatment
+- *Options:* Ureteroscopy / Shock wave lithotripsy / Keyhole removal through the back
+- *It depends on:* total stone size, lower pole location, stone density on CT, kidney anatomy, bleeding risk, body size
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026)
+- <sub>`urolog-024`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a child's kidney or ureteral stone?**
+
+- *When:* Choose treatment
+- *Options:* Watch with pain relief, with or without an alpha-blocker / Shock wave lithotripsy / Ureteroscopy / Keyhole removal through the back
+- *It depends on:* stone size and place, age and size of child, kidney anatomy, infection, single kidney, cystine or other inherited disease
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-152`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead, treat first or postpone stone surgery when the urine culture is positive?**
+
+- *When:* Dose and deliver
+- *Options:* Culture-guided antibiotic course then surgery / Short antibiotic lead-in and surgery as booked / Drain first if ill and postpone stone removal
+- *It depends on:* fever or symptoms, organism and resistance, stent or nephrostomy tube in place, suspected infection stone, planned procedure, stone blocking the kidney
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-153`, reviewed by an AI specialist</sub>
+
+**🟡 Leave a stent after ureteroscopy for a stone, or finish without one?**
+
+- *When:* Dose and deliver
+- *Options:* No stent / Short-term stent on a string removed at home / Stent removed later by cystoscopy
+- *It depends on:* ureter injury or swelling, single kidney, stone left behind, second procedure planned, infection, stent placed before surgery
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-154`, reviewed by an AI specialist</sub>
+
+**🔺 Pause the blood thinner for stone surgery, or operate while it continues?**
+
+- *When:* Dose and deliver
+- *Options:* Ureteroscopy with the blood thinner continued / Pause it for the planned procedure / Stent now and operate when pausing is safe
+- *It depends on:* reason for blood thinner, recent heart stent or clot, stone size, planned procedure, kidney function, infection or blockage
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-155`, reviewed by an AI specialist</sub>
+
+**🟡 Which relief for pain and urgency from a new ureteral stent?**
+
+- *When:* Monitor
+- *Options:* Alpha-blocker / Add a bladder-relaxing drug / Remove or change the stent early / Test for infection or a moved stent first
+- *It depends on:* fever, urine culture, stent position, leftover urine volume, days until planned removal, low blood pressure or memory problems
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- *Documents:* [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and…](https://doi.org/10.1097/ju.0000000000004842) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation…](https://doi.org/10.1097/ju.0000000000004843) (2026); [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment…](https://doi.org/10.1097/ju.0000000000004844) (2026)
+- <sub>`urolog-156`, reviewed by an AI specialist</sub>
 
 **🟡 Start a drug to prevent recurrent calcium stones, or continue diet changes alone?**
 
@@ -375,12 +1228,23 @@
 - *It depends on:* 24-hour urine calcium, urine citrate, urine uric acid, blood potassium, recurrence rate, gout
 - *AI today:* Early research
 - *Guidance to check:* AUA: medical management of kidney stones
+- *Documents:* [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of…](https://doi.org/10.1097/ju.0000000000005228) (2026)
 - <sub>`urolog-026`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Low testosterone</b> (1)</summary>
+<summary><b>Low testosterone</b> (2)</summary>
+
+**🔺 Start testosterone in a man with past prostate cancer and low testosterone?**
+
+- *When:* Choose treatment
+- *Options:* Do not start and treat symptoms another way / Start with close PSA checks after oncology agrees / Wait for more cancer-free time
+- *It depends on:* cancer treatment type, grade group, PSA trend, years since treatment, active surveillance, symptom burden, heart and clot history
+- *AI today:* Early research
+- *Guidance to check:* AUA: testosterone deficiency; FDA: testosterone label
+- *Documents:* [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018)
+- <sub>`urolog-157`, reviewed by an AI specialist</sub>
 
 **🟡 Continue, reduce or stop testosterone when red blood cell levels or PSA rise?**
 
@@ -389,26 +1253,68 @@
 - *It depends on:* hematocrit, PSA change, blood pressure, clot history, sleep apnea, symptom benefit
 - *AI today:* Early research
 - *Guidance to check:* AUA: testosterone deficiency; FDA: testosterone label
+- *Documents:* [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018)
 - <sub>`urolog-027`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Male infertility</b> (1)</summary>
+<summary><b>Male infertility</b> (5)</summary>
+
+**🟡 Order hormone and gene tests after a low sperm count, or repeat the semen test first?**
+
+- *When:* Choose tests
+- *Options:* Repeat semen test first / Hormone tests only / Hormone tests plus chromosome and Y chromosome tests / Cystic fibrosis gene test
+- *It depends on:* sperm concentration, testis size, follicle-stimulating hormone, absent vas deferens, repeated miscarriage, testosterone use, partner age
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASRM: male infertility
+- *Documents:* [Updates to Male Infertility: AUA/ASRM Guideline (2024)](https://doi.org/10.1097/ju.0000000000004180) (2024)
+- <sub>`urolog-158`, reviewed by an AI specialist</sub>
 
 **🔺 Repair a varicocele, or go straight to assisted reproduction?**
 
 - *When:* Choose treatment
-- *Options:* Repair varicocele / Insemination or in vitro fertilization / Repair then assisted reproduction
+- *Options:* Repair varicocele / Insemination or in vitro fertilization / Repair then assisted reproduction / Keep trying and repeat the semen test
 - *It depends on:* varicocele felt on exam, semen quality, partner age and ovarian reserve, years of trying, cost
 - *AI today:* Early research
 - *Guidance to check:* AUA/ASRM: male infertility
+- *Documents:* [Updates to Male Infertility: AUA/ASRM Guideline (2024)](https://doi.org/10.1097/ju.0000000000004180) (2024)
 - <sub>`urolog-028`, reviewed by an AI specialist</sub>
+
+**🔺 Reverse a vasectomy, or retrieve sperm for in vitro fertilization?**
+
+- *When:* Choose treatment
+- *Options:* Vasectomy reversal / Sperm retrieval with in vitro fertilization / Reversal plus sperm freezing / Donor sperm
+- *It depends on:* years since vasectomy, partner age and ovarian reserve, past pregnancies together, number of children wanted, cost, prior failed reversal
+- *AI today:* Early research
+- *Guidance to check:* AUA: vasectomy
+- *Documents:* [Fertility Restoration After Vasectomy: AUA Guideline (2026) Part II](https://doi.org/10.1097/ju.0000000000004862) (2026)
+- <sub>`urolog-159`, reviewed by an AI specialist</sub>
+
+**🟡 Which plan for a man on testosterone or anabolic steroids who wants a child?**
+
+- *When:* Choose treatment
+- *Options:* Stop and recheck semen over months / Stop and add a testis-stimulating drug / Freeze any sperm or retrieve sperm early
+- *It depends on:* sperm count, months or years of use, partner age, testis size, low mood or fatigue on stopping, other cause of low sperm
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASRM: male infertility; AUA: testosterone deficiency
+- *Documents:* [Updates to Male Infertility: AUA/ASRM Guideline (2024)](https://doi.org/10.1097/ju.0000000000004180) (2024)
+- <sub>`urolog-160`, reviewed by an AI specialist</sub>
+
+**🔺 Which way to have a child when the semen contains no sperm?**
+
+- *When:* Choose treatment
+- *Options:* Repair the blockage / Needle sperm retrieval with in vitro fertilization / Microsurgical sperm search in the testis / Donor sperm or adoption
+- *It depends on:* blocked or non-blocked cause, testis size and hormones, Y chromosome deletion type, partner age, cost, views on donor sperm
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASRM: male infertility; CUA: azoospermia
+- *Documents:* [2023 Canadian Urological Association guideline: Evaluation and management of azoospermia](https://doi.org/10.5489/cuaj.8445) (2023)
+- <sub>`urolog-161`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Malignant ureteral obstruction</b> (1)</summary>
+<summary><b>Malignant ureteral obstruction</b> (3)</summary>
 
 **🔺 Drain kidneys blocked by advanced pelvic cancer, or focus on comfort?**
 
@@ -416,13 +1322,43 @@
 - *Options:* Nephrostomy tube / Ureteral stent / No drainage with comfort care
 - *It depends on:* expected survival, further cancer treatment available, potassium and creatinine, symptoms of kidney failure, patient goals, burden of tubes
 - *AI today:* Human judgment
-- *Guidance to check:* Local policy
-- <sub>`urolog-066`, draft</sub>
+- *Guidance to check:* ACR: radiologic management of urinary tract obstruction; ASCO: palliative care for patients with cancer
+- *Documents:* [ACR Appropriateness Criteria® Radiologic Management of Urinary Tract Obstruction](https://doi.org/10.1016/j.jacr.2020.01.039) (2020)
+- <sub>`urolog-066`, reviewed by an AI specialist</sub>
+
+**🔺 Which next drainage when a ureteral stent fails in advanced cancer?**
+
+- *When:* Choose treatment
+- *Options:* Nephrostomy tube / Tougher metal or paired stents / Same stent changed sooner / No more drainage
+- *It depends on:* fever, creatinine and urine output, one or both kidneys, bladder invaded by tumor, bleeding risk, expected survival
+- *AI today:* Early research
+- *Guidance to check:* ACR: radiologic management of urinary tract obstruction
+- *Documents:* [ACR Appropriateness Criteria® Radiologic Management of Urinary Tract Obstruction](https://doi.org/10.1016/j.jacr.2020.01.039) (2020)
+- <sub>`urolog-162`, reviewed by an AI specialist</sub>
+
+**🔺 Stop routine stent or kidney tube changes near the end of life?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop changes and give comfort care / Change only for symptoms / Keep the regular schedule
+- *It depends on:* expected survival, infections and pain from tubes, travel for changes, kidney failure if stopped, further cancer treatment planned, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ASCO: palliative care for patients with cancer
+- <sub>`urolog-163`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Muscle-invasive bladder cancer</b> (4)</summary>
+<summary><b>Muscle-invasive bladder cancer</b> (10)</summary>
+
+**🔺 Keep the bladder after drug treatment clears all visible muscle-invasive cancer?**
+
+- *When:* Choose treatment
+- *Options:* Remove the bladder as planned / Radiation with chemotherapy / Close surveillance in a trial
+- *It depends on:* repeat resection result, MRI or CT, urine and blood tumor DNA, first tumor stage, carcinoma in situ, drugs given, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASCO/SUO: muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-164`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the bladder, or spare it with chemoradiation, for muscle-invasive cancer?**
 
@@ -430,27 +1366,49 @@
 - *Options:* Bladder removal with drug treatment / Maximal resection plus chemoradiation / Palliative radiation
 - *It depends on:* single or multiple tumors, hydronephrosis, carcinoma in situ, bladder function, fitness for surgery, patient preference
 - *AI today:* Early research
-- *Guidance to check:* AUA/ASCO/ASTRO/SUO: muscle-invasive bladder cancer; NCCN: bladder cancer
+- *Guidance to check:* AUA/ASCO/SUO: muscle-invasive bladder cancer; ASTRO: radiation therapy for bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024); [Executive Summary of the American Radium Society Appropriate Use Criteria for Radiation…](https://doi.org/10.1016/j.ijrobp.2020.10.031) (2021); [Radiation Therapy for Bladder Cancer: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2026.09.001) (2026)
 - *Also faced in:* [Oncology](oncology.md)
 - <sub>`urolog-029`, reviewed by an AI specialist</sub>
+
+**🔺 Send a frail older adult for fitness training before bladder removal, or change the plan?**
+
+- *When:* Choose treatment
+- *Options:* Operate on schedule / Fitness and nutrition program during drug treatment / Bladder-sparing radiation instead / Comfort-focused treatment
+- *It depends on:* frailty score, walking speed, weight loss and albumin, memory, support at home, weeks since diagnosis
+- *AI today:* Early research
+- *Guidance to check:* ASCO: geriatric oncology; AUA/ASCO/SUO: muscle-invasive bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-165`, reviewed by an AI specialist</sub>
+
+**🔺 Start immunotherapy after bladder removal when tumor DNA is found in the blood?**
+
+- *When:* Choose treatment
+- *Options:* Start atezolizumab / Start nivolumab by stage / Repeat the tumor DNA test and watch / Imaging surveillance only
+- *It depends on:* tumor DNA result, pathologic stage, node status, drugs given before surgery, autoimmune disease, time since surgery
+- *AI today:* Early research
+- *Guidance to check:* NCCN: bladder cancer; FDA: atezolizumab label
+- *Documents:* [10 bladder cancer advances of 2026 patients should know](https://curetoday.com/view/10-bladder-cancer-advances-of-2026-patients-should-know) (2026)
+- <sub>`urolog-031`, reviewed by an AI specialist</sub>
 
 **🔺 Which drug treatment before bladder removal for muscle-invasive cancer?**
 
 - *When:* Choose treatment
-- *Options:* Enfortumab vedotin plus pembrolizumab / Cisplatin chemotherapy plus durvalumab / Cisplatin chemotherapy alone / Surgery without drugs first
-- *It depends on:* kidney function, hearing loss, nerve damage, heart failure, autoimmune disease, diabetes control
+- *Options:* Enfortumab vedotin plus pembrolizumab or durvalumab / Cisplatin chemotherapy plus durvalumab / Cisplatin chemotherapy alone / Surgery without drugs first
+- *It depends on:* kidney function and cisplatin eligibility, hearing loss, nerve damage, heart failure, autoimmune disease, diabetes control
 - *AI today:* Early research
 - *Guidance to check:* NCCN: bladder cancer; FDA: enfortumab vedotin label
+- *Documents:* [FDA approves durvalumab with enfortumab vedotin-ejfv for muscle invasive bladder cancer](https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer) (2026); [New bladder cancer treatment](https://www.labiotech.eu/in-depth/new-bladder-cancer-treatment/) (2026)
 - <sub>`urolog-030`, reviewed by an AI specialist</sub>
 
-**🟡 Start immunotherapy after bladder removal when tumor DNA is found in the blood?**
+**🔺 Which treatment when bladder cancer returns only in the pelvis after bladder removal?**
 
 - *When:* Choose treatment
-- *Options:* Start immunotherapy / Repeat the tumor DNA test and watch / Imaging surveillance only
-- *It depends on:* tumor DNA result, pathologic stage, node status, drugs given before surgery, autoimmune disease, time since surgery
+- *Options:* Whole-body drug treatment / Radiation with or without chemotherapy / Surgery in a selected patient / Comfort care
+- *It depends on:* proof by biopsy, whole-body scan, drugs already given, past pelvic radiation, kidney function, pain or leg swelling
 - *AI today:* Early research
-- *Guidance to check:* NCCN: bladder cancer; FDA: atezolizumab label
-- <sub>`urolog-031`, reviewed by an AI specialist</sub>
+- *Guidance to check:* NCCN: bladder cancer
+- <sub>`urolog-166`, reviewed by an AI specialist</sub>
 
 **🔺 Which urinary diversion at bladder removal: conduit, new bladder or catheterized pouch?**
 
@@ -458,13 +1416,93 @@
 - *Options:* Ileal conduit / New bladder joined to the urethra / Catheterized pouch
 - *It depends on:* kidney function, cancer at the urethral margin, hand function, bowel disease or radiation, liver function, patient preference
 - *AI today:* Early research
-- *Guidance to check:* AUA/ASCO/ASTRO/SUO: muscle-invasive bladder cancer
-- <sub>`urolog-067`, draft</sub>
+- *Guidance to check:* AUA/ASCO/SUO: muscle-invasive bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-067`, reviewed by an AI specialist</sub>
+
+**🔺 How widely to remove pelvic lymph nodes with the bladder?**
+
+- *When:* Dose and deliver
+- *Options:* Standard both-sided removal / Extended removal up to the aorta / Limited removal in a frail patient
+- *It depends on:* nodes on scan, tumor stage, drugs before surgery, past pelvic radiation, clot risk, frailty
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASCO/SUO: muscle-invasive bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-167`, reviewed by an AI specialist</sub>
+
+**🟡 Treat low bicarbonate after a new bladder or pouch is made from bowel?**
+
+- *When:* Monitor
+- *Options:* Drain the pouch more often / Start oral bicarbonate / Admit for fluids and catheter drainage / Recheck without treatment
+- *It depends on:* bicarbonate and chloride, kidney function, urine left behind, fatigue or weight loss, type of diversion, bone density
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASCO/SUO: muscle-invasive bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-168`, reviewed by an AI specialist</sub>
+
+**🔺 How to treat a narrowed ureter where it joins the bowel after bladder removal?**
+
+- *When:* Hand over and follow up
+- *Options:* Nephrostomy drainage first / Balloon stretch or stent / Open or robotic repair / Watch a mild stable swelling
+- *It depends on:* fever, creatinine and split function, months since surgery, length and side, cancer return excluded, past radiation
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-169`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Neurogenic bladder</b> (1)</summary>
+<summary><b>Neurogenic bladder</b> (6)</summary>
+
+**🔺 Operate tonight for belly pain in a person whose bladder was enlarged with bowel?**
+
+- *When:* Triage
+- *Options:* Bladder CT with contrast now / Surgical exploration now / Catheter drainage and antibiotics with hourly review
+- *It depends on:* missed catheterizations, fever or shock, belly tenderness (may be dull with nerve injury), free fluid on scan, leak on bladder CT, shunt in the belly
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-170`, reviewed by an AI specialist</sub>
+
+**🔺 Enlarge the bladder with bowel when drugs and botulinum toxin fail to lower its pressure?**
+
+- *When:* Choose treatment
+- *Options:* Bladder enlargement with or without a belly catheter channel / Repeat or change drug and toxin treatment / Urinary conduit / Permanent catheter
+- *It depends on:* kidney function trend, bladder pressure and capacity, able and willing to catheterize for life, bowel disease, hand function, latex allergy or shunt
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: adult neurogenic lower urinary tract dysfunction; CUA/PUC: pediatric neurogenic lower urinary tract dysfunction
+- *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021)
+- <sub>`urolog-171`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on an enlarged prostate in a man with Parkinson disease and urinary symptoms?**
+
+- *When:* Choose treatment
+- *Options:* Bladder pressure test before deciding / Prostate procedure / Drug treatment without surgery / Catheter-based drainage
+- *It depends on:* signs of multiple system atrophy, blockage on bladder pressure test, urgency or poor emptying, leftover urine, thinking and mobility, blood pressure drops on standing
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: adult neurogenic lower urinary tract dysfunction
+- *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021); [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and…](https://doi.org/10.1097/ju.0000000000002235) (2021)
+- <sub>`urolog-172`, reviewed by an AI specialist</sub>
+
+**🔺 Start catheters and a bladder drug soon after birth in spina bifida, or watch closely?**
+
+- *When:* Choose treatment
+- *Options:* Watch with early ultrasound and pressure testing / Start intermittent catheters / Catheters plus a bladder-relaxing drug
+- *It depends on:* bladder pressure test, leftover urine volume, kidney swelling, reflux, fever infections, family able to catheterize
+- *AI today:* Early research
+- *Guidance to check:* CUA/PUC: pediatric neurogenic lower urinary tract dysfunction; Spina Bifida Association: urologic care
+- *Documents:* [2023 Canadian Urological Association/Pediatric Urologists of Canada guideline: Pediatric…](https://doi.org/10.5489/cuaj.8390) (2023); [Urologic guidelines for the care and management of people with spina bifida](https://doi.org/10.3233/prm-200712) (2020)
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
+- <sub>`urolog-173`, reviewed by an AI specialist</sub>
+
+**🔺 Which bladder plan for an adult with spinal cord injury or multiple sclerosis who leaks or retains?**
+
+- *When:* Choose treatment
+- *Options:* Intermittent catheters with a bladder-relaxing drug / Botulinum toxin injection / Suprapubic catheter / Sphincter cut or urinary diversion
+- *It depends on:* bladder pressure test result, leftover urine volume, hand function and carer help, kidney swelling or function, urine infections, autonomic dysreflexia
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: adult neurogenic lower urinary tract dysfunction
+- *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021)
+- <sub>`urolog-174`, reviewed by an AI specialist</sub>
 
 **🟡 Order bladder pressure testing for a patient with spinal cord injury or spina bifida?**
 
@@ -472,14 +1510,35 @@
 - *Options:* Bladder pressure testing now / Kidney ultrasound and creatinine only / Continue routine yearly review
 - *It depends on:* level of nerve injury, new kidney swelling, creatinine change, repeated febrile infections, new leakage, last test date
 - *AI today:* Early research
-- *Guidance to check:* AUA/SUFU: adult neurogenic lower urinary tract dysfunction; CUA: neurogenic lower urinary tract dysfunction
+- *Guidance to check:* AUA/SUFU: adult neurogenic lower urinary tract dysfunction; CUA/PUC: pediatric neurogenic lower urinary tract dysfunction
+- *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021); [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and…](https://doi.org/10.1097/ju.0000000000002235) (2021)
 - *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`urolog-032`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Overactive bladder</b> (2)</summary>
+<summary><b>Overactive bladder</b> (6)</summary>
+
+**🟡 Do a cystoscopy for new urgency when the urine culture is negative?**
+
+- *When:* Choose tests
+- *Options:* Treat as overactive bladder first / Cystoscopy with urine cell test / Pelvic exam and leftover urine test, then decide
+- *It depends on:* blood in urine, smoking history, age, pelvic radiation, bladder pain, past pelvic mesh surgery, nerve disease
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: overactive bladder
+- *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
+- <sub>`urolog-175`, reviewed by an AI specialist</sub>
+
+**🟡 Start with bladder training, a drug or an office procedure for overactive bladder?**
+
+- *When:* Choose treatment
+- *Options:* Bladder and pelvic floor training / Training plus a drug / Nerve stimulation or botulinum toxin without trying drugs
+- *It depends on:* bother, constipation, fluid and caffeine intake, memory problems, leftover urine volume, other drugs, patient preference
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: overactive bladder
+- *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
+- <sub>`urolog-176`, reviewed by an AI specialist</sub>
 
 **🟡 Which drug, if any, for overactive bladder in an older adult?**
 
@@ -488,6 +1547,7 @@
 - *It depends on:* dementia or memory loss, leftover urine volume, uncontrolled high blood pressure, glaucoma, constipation, other anticholinergic drugs
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUFU: overactive bladder; AGS: Beers Criteria
+- *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
 - <sub>`urolog-033`, reviewed by an AI specialist</sub>
 
 **🟡 Which next treatment when bladder training and drugs fail for overactive bladder?**
@@ -497,12 +1557,67 @@
 - *It depends on:* leftover urine volume, ability to self-catheterize, repeated infections, need for future MRI, dexterity, visit burden
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUFU: overactive bladder
+- *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
 - <sub>`urolog-034`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for an adult who wakes many times at night to pass urine?**
+
+- *When:* Choose treatment
+- *Options:* Treat the cause such as sleep apnea or fluid timing / Bladder or prostate drug / Desmopressin tablets off label with sodium checks
+- *It depends on:* night share of urine on a bladder diary, blood sodium, age over 65, heart failure or leg swelling, snoring, evening diuretic or alcohol
+- *AI today:* Early research
+- *Guidance to check:* CUA: male lower urinary tract symptoms; AGS: Beers Criteria
+- <sub>`urolog-177`, reviewed by an AI specialist</sub>
+
+**🟡 Add a second drug or change course when one bladder drug only partly helps?**
+
+- *When:* Monitor
+- *Options:* Combine a beta-3 agonist and an anticholinergic / Switch to the other drug type / Move to botulinum toxin or nerve stimulation
+- *It depends on:* weeks of use, side effects, leftover urine volume, memory problems, blood pressure, constipation
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: overactive bladder
+- *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
+- <sub>`urolog-178`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Penile cancer</b> (2)</summary>
+<summary><b>Painful bladder syndrome</b> (3)</summary>
+
+**🟡 Do a cystoscopy before treating suspected painful bladder syndrome?**
+
+- *When:* Choose tests
+- *Options:* Start treatment without cystoscopy / Office cystoscopy to look for ulcers / Cystoscopy with biopsy under anesthesia
+- *It depends on:* age over 50, blood in urine, smoking, small voided volumes, negative cultures, pelvic floor tenderness, failed first treatment
+- *AI today:* Early research
+- *Guidance to check:* AUA: interstitial cystitis and bladder pain syndrome
+- *Documents:* [(The interpretation of the updated American Urological Association guideline of interstitial…](https://doi.org/10.3760/cma.j.cn112139-20230713-00006) (2024)
+- <sub>`urolog-179`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for painful bladder syndrome after diet and stress measures?**
+
+- *When:* Choose treatment
+- *Options:* Pelvic floor physical therapy / Amitriptyline or another tablet / Drug instilled into the bladder / Burn or inject bladder ulcers
+- *It depends on:* bladder ulcers seen, pelvic floor tenderness, other pain conditions, memory problems, able to self-catheterize, past treatments
+- *AI today:* Early research
+- *Guidance to check:* AUA: interstitial cystitis and bladder pain syndrome; CUA: interstitial cystitis and bladder pain syndrome
+- *Documents:* [(The interpretation of the updated American Urological Association guideline of interstitial…](https://doi.org/10.3760/cma.j.cn112139-20230713-00006) (2024); [2025 Canadian Urological Association Guideline: Selected treatment recommendations for…](https://doi.org/10.5489/cuaj.9182) (2025)
+- <sub>`urolog-180`, reviewed by an AI specialist</sub>
+
+**🟡 Continue, stop or avoid pentosan given the risk of retinal damage?**
+
+- *When:* Monitor
+- *Options:* Do not start or stop now / Continue with baseline and regular retinal exams / Switch to another treatment
+- *It depends on:* years of use and total dose, retinal disease, eye exam result, reading or night vision trouble, benefit so far, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* AUA: interstitial cystitis and bladder pain syndrome; FDA: pentosan label
+- *Documents:* [(The interpretation of the updated American Urological Association guideline of interstitial…](https://doi.org/10.3760/cma.j.cn112139-20230713-00006) (2024)
+- <sub>`urolog-181`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Penile cancer</b> (6)</summary>
 
 **🟡 Biopsy a penile sore or plaque that has not healed, or treat as inflammation first?**
 
@@ -511,7 +1626,8 @@
 - *It depends on:* weeks present, firm or ulcerated lesion, tight foreskin, groin nodes, HIV or genital wart history, response to cream
 - *AI today:* Early research
 - *Guidance to check:* NCCN: penile cancer
-- <sub>`urolog-068`, draft</sub>
+- *Documents:* [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024)
+- <sub>`urolog-068`, reviewed by an AI specialist</sub>
 
 **🔺 Stage the groin nodes surgically in penile cancer when no nodes can be felt?**
 
@@ -520,26 +1636,133 @@
 - *It depends on:* tumor stage, grade, vessel or nerve invasion, body size limiting exam, imaging findings, ability to attend follow-up
 - *AI today:* Early research
 - *Guidance to check:* NCCN: penile cancer
-- <sub>`urolog-069`, draft</sub>
+- *Documents:* [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024)
+- <sub>`urolog-069`, reviewed by an AI specialist</sub>
+
+**🔺 Try more treatment or focus on comfort when penile cancer returns in the groin?**
+
+- *When:* Choose treatment
+- *Options:* Whole-body drugs or a trial / Radiation for local control / Repeat surgery with wound cover / Comfort and wound care
+- *It depends on:* site and spread, earlier chemotherapy or radiation, wound, smell or bleeding, vessel at risk, performance status, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* NCCN: penile cancer; ASCO: palliative care for patients with cancer
+- <sub>`urolog-182`, reviewed by an AI specialist</sub>
+
+**🔺 Which first step for swollen groin nodes in penile cancer?**
+
+- *When:* Choose treatment
+- *Options:* Needle biopsy first / Remove groin nodes on both sides / Chemotherapy then surgery / Radiation with chemotherapy
+- *It depends on:* node size, fixed or movable, one or both sides, pelvic nodes on scan, tumor grade and stage, fitness for chemotherapy
+- *AI today:* Early research
+- *Guidance to check:* NCCN: penile cancer
+- *Documents:* [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024)
+- <sub>`urolog-183`, reviewed by an AI specialist</sub>
+
+**🔺 Which penis-sparing or partial removal for a penile cancer?**
+
+- *When:* Choose treatment
+- *Options:* Local or laser removal with circumcision / Glans removal with graft / Partial penis removal / Radiation or implanted seeds
+- *It depends on:* depth of invasion, grade, site and size, erection and standing to urinate priorities, ability to attend follow-up, past radiation
+- *AI today:* Early research
+- *Guidance to check:* NCCN: penile cancer
+- *Documents:* [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024)
+- <sub>`urolog-184`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for precancer of the penis?**
+
+- *When:* Choose treatment
+- *Options:* Circumcision or local removal / Fluorouracil or imiquimod cream / Laser / Resurface the glans
+- *It depends on:* biopsy shows no invasion, size and site, foreskin involved, immune suppression, earlier cream failure, ability to attend follow-up
+- *AI today:* Early research
+- *Guidance to check:* NCCN: penile cancer
+- *Documents:* [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024)
+- <sub>`urolog-185`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
 <summary><b>Peyronie's disease</b> (1)</summary>
 
-**🟡 Which treatment for penile curvature that prevents intercourse?**
+**🔺 Which treatment for penile curvature that prevents intercourse?**
 
 - *When:* Choose treatment
 - *Options:* Observe until stable / Collagenase injections / Plication or grafting surgery / Penile implant
 - *It depends on:* months since onset, pain or changing curve, degree of curvature, erectile function, plaque calcification, hourglass narrowing
 - *AI today:* Early research
 - *Guidance to check:* AUA: Peyronie's disease
-- <sub>`urolog-070`, draft</sub>
+- <sub>`urolog-070`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Priapism</b> (1)</summary>
+<summary><b>Posterior urethral valves</b> (4)</summary>
+
+**🔺 Drain the bladder of a newborn boy with a thick bladder wall before any imaging?**
+
+- *When:* Triage
+- *Options:* Bladder catheter now then bladder X-ray / Same-day ultrasound first / Catheter and transfer to a children's center
+- *It depends on:* urine output and stream, breathing trouble, potassium and creatinine trend, signs of sepsis, both kidneys swollen, pediatric urologist on site
+- *AI today:* Early research
+- *Guidance to check:* CUA/PUC: antenatal hydronephrosis
+- *Documents:* [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
+- <sub>`urolog-186`, reviewed by an AI specialist</sub>
+
+**🔺 Cut the urethral valves first, or open the bladder to the skin, in a newborn?**
+
+- *When:* Choose treatment
+- *Options:* Valve ablation by scope / Temporary bladder opening on the skin / Keep the catheter until the baby grows
+- *It depends on:* birth weight, urethra wide enough for the scope, creatinine after catheter drainage, infection, swelling after drainage, surgical skill on site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-187`, reviewed by an AI specialist</sub>
+
+**🔺 Offer treatment before birth for a boy with a suspected blocked bladder outlet?**
+
+- *When:* Choose treatment
+- *Options:* Watch and plan birth at a children's center / Bladder shunt before birth / Fetal cystoscopy / Comfort-focused care or ending the pregnancy where legal
+- *It depends on:* amniotic fluid volume, weeks of pregnancy, fetal kidney appearance, fetal urine results, other anomalies, parents' goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-188`, reviewed by an AI specialist</sub>
+
+**🔺 Which bladder treatment when a boy still empties poorly years after valve surgery?**
+
+- *When:* Monitor
+- *Options:* Timed and double voiding / Bladder-relaxing drug or alpha-blocker / Daytime self-catheterization / Overnight catheter drainage
+- *It depends on:* leftover urine volume, bladder pressure test, kidney function, urine volume at night, remaining valve tissue, able to self-catheterize
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-189`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Premature ejaculation and low desire</b> (2)</summary>
+
+**🟡 Which first treatment for premature ejaculation?**
+
+- *When:* Choose treatment
+- *Options:* Behavioral or sex therapy / Numbing cream or spray / Daily or on-demand serotonin drug / Erection pill, alone or added
+- *It depends on:* lifelong or new, erection problems, antidepressant or tramadol use, bipolar disorder, partner numbness concern, wish for on-demand use
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: disorders of ejaculation
+- *Documents:* [Disorders of Ejaculation: AUA/SMSNA Guideline (2027)](https://doi.org/10.1097/ju.0000000000005378) (2026)
+- <sub>`urolog-190`, reviewed by an AI specialist</sub>
+
+**🟡 Which step for a man who can no longer ejaculate or takes far too long?**
+
+- *When:* Choose treatment
+- *Options:* Change or lower the causing drug with its prescriber / Sex therapy / Test and treat low testosterone / Sperm retrieval if a child is wanted
+- *It depends on:* new drug such as an antidepressant, low testosterone, nerve disease or diabetes, pelvic surgery, wish for a child, relationship distress
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: disorders of ejaculation
+- *Documents:* [Disorders of Ejaculation: AUA/SMSNA Guideline (2027)](https://doi.org/10.1097/ju.0000000000005378) (2026)
+- <sub>`urolog-191`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Priapism</b> (5)</summary>
 
 **🔺 Is an erection lasting over 4 hours blocking blood flow and in need of drainage now?**
 
@@ -548,12 +1771,63 @@
 - *It depends on:* hours of erection, pain and rigidity, penile blood gas, sickle cell disease, injected or oral drugs, trauma
 - *AI today:* Early research
 - *Guidance to check:* AUA/SMSNA: priapism
+- *Documents:* [Acute Ischemic Priapism: An AUA/SMSNA Guideline](https://doi.org/10.1097/ju.0000000000002236) (2021)
 - <sub>`urolog-035`, reviewed by an AI specialist</sub>
+
+**🟡 Embolize or watch a painless, partly rigid erection after a groin injury?**
+
+- *When:* Choose treatment
+- *Options:* Watch with follow-up / Embolization of the leaking artery / Surgical tying of the artery if embolization fails
+- *It depends on:* penile blood gas, artery leak on ultrasound, weeks since injury, bother, erectile function, child or adult
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: non-ischemic priapism
+- *Documents:* [The Diagnosis and Management of Recurrent Ischemic Priapism, Priapism in Sickle Cell Patients,…](https://doi.org/10.1097/ju.0000000000002767) (2022)
+- <sub>`urolog-192`, reviewed by an AI specialist</sub>
+
+**🟡 Which prevention for painful erections that keep coming back?**
+
+- *When:* Choose treatment
+- *Options:* Treat sickle cell disease and triggers / Daily low-dose tadalafil or sildenafil / Hormone-blocking drug / Home injection plan for attacks
+- *It depends on:* sickle cell disease, attacks per week, growth finished, wish for children, blood pressure, current hydroxyurea use
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: recurrent ischemic priapism
+- *Documents:* [The Diagnosis and Management of Recurrent Ischemic Priapism, Priapism in Sickle Cell Patients,…](https://doi.org/10.1097/ju.0000000000002767) (2022)
+- <sub>`urolog-193`, reviewed by an AI specialist</sub>
+
+**🔺 Add a transfusion to penile drainage for priapism in sickle cell disease?**
+
+- *When:* Dose and deliver
+- *Options:* Drain now with fluids and pain relief / Drain and add exchange transfusion / Simple transfusion for severe anemia before surgery
+- *It depends on:* hours of erection, hemoglobin, response to drainage, chest or brain symptoms, antibodies from past transfusion, surgery planned
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: priapism in sickle cell disease; NHLBI: sickle cell disease
+- *Documents:* [The Diagnosis and Management of Recurrent Ischemic Priapism, Priapism in Sickle Cell Patients,…](https://doi.org/10.1097/ju.0000000000002767) (2022)
+- <sub>`urolog-194`, reviewed by an AI specialist</sub>
+
+**🔺 Shunt now or keep injecting when a painful erection does not settle after drainage?**
+
+- *When:* Monitor
+- *Options:* More drainage and injection / Shunt at the tip with or without tunneling / Early penile implant after a very long erection
+- *It depends on:* hours of erection, phenylephrine doses given, repeat penile blood gas or flow, blood pressure and heart disease, sickle cell disease, wish for future erections
+- *AI today:* Early research
+- *Guidance to check:* AUA/SMSNA: acute ischemic priapism
+- *Documents:* [Acute Ischemic Priapism: An AUA/SMSNA Guideline](https://doi.org/10.1097/ju.0000000000002236) (2021)
+- <sub>`urolog-195`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Prostate cancer</b> (4)</summary>
+<summary><b>Prostate cancer</b> (14)</summary>
+
+**🔺 Watch, test further or treat when cancer is found in tissue removed for an enlarged prostate?**
+
+- *When:* Diagnose
+- *Options:* PSA follow-up / MRI and biopsy of the remaining prostate / Surgery or radiation
+- *It depends on:* grade group, share of tissue with cancer, PSA after surgery, life expectancy, inherited cancer gene, urine leakage risk
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022); [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-104`, reviewed by an AI specialist</sub>
 
 **🔺 Is this localized prostate cancer likely to spread or kill within 10 years, judged from the biopsy slide?**
 
@@ -562,6 +1836,7 @@
 - *It depends on:* grade group, PSA, tumor stage, digital biopsy slide pattern, percent positive cores, age
 - *AI today:* Authorized product, such as ArteraAI Prostate
 - *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026)
 - <sub>`urolog-036`, reviewed by an AI specialist</sub>
 
 **🟡 Order a prostate-specific PET scan or CT and bone scan to stage new higher-risk prostate cancer?**
@@ -571,8 +1846,29 @@
 - *It depends on:* grade group, PSA, tumor stage, MRI lymph node findings, bone pain, scan access
 - *AI today:* Early research
 - *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026)
 - *Also faced in:* [Oncology](oncology.md), [Radiology](radiology.md)
 - <sub>`urolog-037`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat the biopsy early to confirm low-risk prostate cancer before settling on surveillance?**
+
+- *When:* Judge risk and stage
+- *Options:* MRI and targeted biopsy within months / Full repeat biopsy within a year / Start scheduled follow-up without early biopsy
+- *It depends on:* MRI before first biopsy, PSA density, number and length of positive cores, inherited variant, Black ancestry, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-196`, reviewed by an AI specialist</sub>
+
+**🔺 Choose surgery or radiation with hormone therapy for high-risk localized prostate cancer?**
+
+- *When:* Choose treatment
+- *Options:* Prostate removal, with later radiation if needed / Radiation with long hormone therapy / Radiation, hormones and abiraterone for very high risk / Watchful waiting if frail
+- *It depends on:* grade group, PSA, tumor and node stage, life expectancy, urinary symptoms, bowel disease
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022)
+- <sub>`urolog-039`, reviewed by an AI specialist</sub>
 
 **🔺 Choose surveillance or treatment for favorable intermediate-risk prostate cancer?**
 
@@ -581,22 +1877,103 @@
 - *It depends on:* grade group, PSA density, percent positive cores, MRI findings, life expectancy, urinary and sexual priorities
 - *AI today:* Validated tools
 - *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022)
 - *Also faced in:* [Oncology](oncology.md)
 - <sub>`urolog-038`, reviewed by an AI specialist</sub>
 
-**🔺 Choose surgery or radiation with hormone therapy for high-risk localized prostate cancer?**
+**🔺 Hold treatment until symptoms in a man over 75 or frail with localized prostate cancer?**
 
 - *When:* Choose treatment
-- *Options:* Prostate removal / Radiation with hormone therapy / Hormone therapy alone if frail
-- *It depends on:* grade group, PSA, tumor stage, life expectancy, urinary symptoms, bowel disease
+- *Options:* Watch and treat only symptoms / Surveillance with planned biopsies / Short radiation course / Hormones plus radiation for high-risk disease
+- *It depends on:* life expectancy, frailty and other illness, grade group, PSA level, urinary symptoms, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; ASCO: geriatric oncology
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022)
+- <sub>`urolog-197`, reviewed by an AI specialist</sub>
+
+**🔺 Which local treatment when prostate cancer comes back only in the prostate after radiation?**
+
+- *When:* Choose treatment
+- *Options:* Prostate removal / Freezing or focused ultrasound / Repeat focused radiation or seeds / Watch or later hormones
+- *It depends on:* proven by biopsy, prostate-specific PET result, PSA doubling time, time since radiation, urinary and bowel function, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO/SUO: salvage therapy for prostate cancer; NCCN: prostate cancer
+- *Documents:* [Salvage Therapy for Prostate Cancer: AUA/ASTRO/SUO Guideline Part III: Salvage Therapy After…](https://doi.org/10.1097/ju.0000000000003890) (2024)
+- <sub>`urolog-198`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment when only prostate-specific PET shows spread outside the prostate?**
+
+- *When:* Choose treatment
+- *Options:* Biopsy a doubtful spot first / Curative treatment of prostate and nodes with hormones / Drugs plus focused radiation to each spot / Drugs alone
+- *It depends on:* number and site of spots, CT and bone scan findings, doubtful rib or nerve uptake, grade group, life expectancy, bowel and urinary function
+- *AI today:* Early research
+- *Guidance to check:* NCCN: prostate cancer; AUA/ASTRO: clinically localized prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026)
+- <sub>`urolog-200`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the pelvic lymph nodes during prostate removal?**
+
+- *When:* Dose and deliver
+- *Options:* Leave the nodes / Remove a wide set of nodes / Remove a limited set of nodes
+- *It depends on:* predicted chance of node spread, grade group, PSA, prostate-specific PET result, clot history, leg swelling risk
+- *AI today:* Validated tools
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022); [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-201`, reviewed by an AI specialist</sub>
+
+**🔺 Spare the erection nerves on both sides, one side or neither during prostate removal?**
+
+- *When:* Dose and deliver
+- *Options:* Spare both sides / Spare one side / Partly spare with margin check in surgery / Remove both sides
+- *It depends on:* cancer side and contact with the capsule on MRI, grade group on each side, erections before surgery, age, patient priorities, margin check available
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-202`, reviewed by an AI specialist</sub>
+
+**🟡 Which radiation plan for prostate cancer that has not spread?**
+
+- *When:* Dose and deliver
+- *Options:* Five-visit focused radiation / Four-week or longer external radiation / Seed implant alone / External radiation plus implant boost
+- *It depends on:* risk group, prostate size, urinary symptoms, past prostate resection, inflammatory bowel disease, travel distance
 - *AI today:* Early research
 - *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
-- <sub>`urolog-039`, reviewed by an AI specialist</sub>
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026)
+- <sub>`urolog-203`, reviewed by an AI specialist</sub>
+
+**🔺 Move from surveillance to treatment when PSA, MRI or a repeat biopsy changes?**
+
+- *When:* Monitor
+- *Options:* Continue surveillance / Early targeted biopsy first / Treat now / Step down to watching for symptoms
+- *It depends on:* grade group on repeat biopsy, amount of higher-grade cancer, PSA density, MRI growth, life expectancy, patient anxiety or wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-204`, reviewed by an AI specialist</sub>
+
+**🟡 Start erection recovery treatment early after prostate removal, or wait?**
+
+- *When:* Hand over and follow up
+- *Options:* Daily or as-needed pill / Vacuum device or penile injection / Wait for natural recovery / Discuss an implant later
+- *It depends on:* erections before surgery, nerves spared, nitrate use and heart disease, weeks since surgery, partner and patient goals, pelvic radiation
+- *AI today:* Early research
+- *Guidance to check:* AUA: erectile dysfunction
+- <sub>`urolog-205`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Prostate cancer screening</b> (2)</summary>
+<summary><b>Prostate cancer screening</b> (4)</summary>
+
+**🟡 How long to wait before the next PSA test when the last result was low or normal?**
+
+- *When:* Prevent and screen
+- *Options:* Repeat each year / Repeat every 2 to 4 years / Use a longer gap for a very low PSA / Stop testing
+- *It depends on:* last PSA level, age, Black ancestry, family history, inherited variant, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer; ACS: prostate cancer early detection
+- *Documents:* [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023); [American Cancer Society guideline for the early detection of prostate cancer, 2026](https://doi.org/10.3322/caac.70112) (2026)
+- <sub>`urolog-206`, reviewed by an AI specialist</sub>
 
 **🟡 Offer a PSA blood test to a man aged 55 to 69 at average risk and without symptoms?**
 
@@ -605,6 +1982,7 @@
 - *It depends on:* family history, Black ancestry, BRCA variant, life expectancy, earlier PSA results, patient values
 - *AI today:* Early research
 - *Guidance to check:* USPSTF: prostate cancer screening; AUA/SUO: early detection of prostate cancer
+- *Documents:* [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023); [American Cancer Society guideline for the early detection of prostate cancer, 2026](https://doi.org/10.3322/caac.70112) (2026)
 - <sub>`urolog-040`, reviewed by an AI specialist</sub>
 
 **🟡 Start PSA testing before age 55 in a man at higher risk of prostate cancer?**
@@ -614,12 +1992,76 @@
 - *It depends on:* Black ancestry, BRCA or other inherited variant, relatives with prostate cancer, age, life expectancy, patient values
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: early detection of prostate cancer; NCCN: prostate cancer early detection
+- *Documents:* [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023)
 - <sub>`urolog-041`, reviewed by an AI specialist</sub>
+
+**🔺 Stop PSA testing in a man over 70 or with serious other illness?**
+
+- *When:* Prevent and screen
+- *Options:* Stop testing / Lengthen the gap between tests / Keep testing in a very healthy man
+- *It depends on:* life expectancy, last PSA level, general health, past biopsy results, inherited variant, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: prostate cancer screening; AUA/SUO: early detection of prostate cancer
+- *Documents:* [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023); [American Cancer Society guideline for the early detection of prostate cancer, 2026](https://doi.org/10.3322/caac.70112) (2026)
+- <sub>`urolog-207`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Raised PSA</b> (3)</summary>
+<summary><b>Prostatitis and pelvic pain</b> (4)</summary>
+
+**🔺 Admit a man with fever and a tender prostate, or treat at home?**
+
+- *When:* Triage
+- *Options:* Home on tablets with early review / Admit for intravenous antibiotics / Admit and drain the bladder
+- *It depends on:* sepsis signs, unable to pass urine, vomiting, recent biopsy or catheter, resistant bacteria history, diabetes or weak immunity
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-208`, reviewed by an AI specialist</sub>
+
+**🔺 Drain a prostate abscess, or continue antibiotics alone?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics with repeat scan / Needle drainage by ultrasound / Drainage through the urethra
+- *It depends on:* abscess size on CT or MRI, fever after 2 to 3 days of antibiotics, sepsis, retention, weak immunity, spread beyond the prostate
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-209`, reviewed by an AI specialist</sub>
+
+**🟡 Give another antibiotic course for long-term pelvic pain when cultures are negative?**
+
+- *When:* Choose treatment
+- *Options:* Pelvic floor physical therapy and pain care, no antibiotic / Alpha-blocker for urinary symptoms / One antibiotic course if never tried
+- *It depends on:* urine cultures, past antibiotic response, pelvic floor tenderness, urinary symptoms, low mood or widespread pain, sexual pain
+- *AI today:* Early research
+- *Guidance to check:* AUA: male chronic pelvic pain
+- *Documents:* [Male Chronic Pelvic Pain: AUA Guideline: Part II Treatment of Chronic Prostatitis/Chronic…](https://doi.org/10.1097/ju.0000000000004565) (2025)
+- <sub>`urolog-210`, reviewed by an AI specialist</sub>
+
+**🔺 Which next treatment for scrotal pain lasting over 3 months with a normal ultrasound?**
+
+- *When:* Choose treatment
+- *Options:* Drug and physical therapy without surgery / Spermatic cord nerve block / Cutting the cord nerves by microsurgery / Epididymis removal
+- *It depends on:* tender spot on exam, relief from a cord nerve block, past vasectomy or hernia repair, back or hip pain, pelvic floor tenderness, mood
+- *AI today:* Early research
+- *Guidance to check:* AUA: male chronic pelvic pain
+- *Documents:* [Male Chronic Pelvic Pain: AUA Guideline: Part III Treatment of Chronic Scrotal Content Pain](https://doi.org/10.1097/ju.0000000000004566) (2025)
+- <sub>`urolog-211`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Raised PSA</b> (8)</summary>
+
+**🟡 Add random samples when MRI already shows a target for prostate biopsy?**
+
+- *When:* Choose tests
+- *Options:* Target plus samples from the whole prostate / Target plus samples around it / Target only
+- *It depends on:* MRI suspicion score, PSA density, prior biopsy, target size and side, surveillance already planned, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
+- <sub>`urolog-212`, reviewed by an AI specialist</sub>
 
 **🟡 Biopsy the prostate when PSA stays raised but MRI shows no clear target?**
 
@@ -628,16 +2070,38 @@
 - *It depends on:* PSA density, family history, Black ancestry, inherited variant, prior negative biopsy, rectal exam finding
 - *AI today:* Validated tools
 - *Guidance to check:* AUA/SUO: early detection of prostate cancer; NCCN: prostate cancer early detection
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
 - <sub>`urolog-042`, reviewed by an AI specialist</sub>
 
-**🟡 Is this spot on a prostate MRI suspicious enough to report as a biopsy target?**
+**🟡 Order prostate MRI or a blood or urine marker first when PSA stays high on repeat?**
 
-- *When:* Diagnose
-- *Options:* Report as a biopsy target / Report as no target / Repeat the scan for poor quality
-- *It depends on:* diffusion signal, lesion size, prostate zone, contrast uptake, image quality, PSA density
-- *AI today:* Authorized product, such as ProstatID
-- *Guidance to check:* ACR: prostate MRI reporting
-- <sub>`urolog-043`, reviewed by an AI specialist</sub>
+- *When:* Choose tests
+- *Options:* Prostate MRI first / Blood or urine marker first / Biopsy without MRI / Watch PSA without more tests
+- *It depends on:* repeat PSA, prostate size, rectal exam, age and family history, MRI access or metal implant, prior biopsy
+- *AI today:* Validated tools
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer; ACR: prostate cancer pretreatment detection
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
+- <sub>`urolog-213`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat the prostate biopsy when the first was negative but concern remains?**
+
+- *When:* Choose tests
+- *Options:* MRI then repeat targeted biopsy / Tissue, blood or urine marker to decide / PSA and exam follow-up without biopsy
+- *It depends on:* PSA trend and density, MRI target missed or new, number of cores taken, tissue or urine marker result, inherited variant, life expectancy
+- *AI today:* Validated tools
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
+- <sub>`urolog-214`, reviewed by an AI specialist</sub>
+
+**🟡 Take the prostate biopsy through the skin or through the rectum?**
+
+- *When:* Choose tests
+- *Options:* Through the skin without routine antibiotic / Through the skin with one antibiotic dose / Through the rectum with swab-guided antibiotic / Through the rectum with combined antibiotics
+- *It depends on:* earlier infection after biopsy, resistant bacteria on rectal swab, target location, anesthesia access, immune suppression, past rectal surgery
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
+- <sub>`urolog-215`, reviewed by an AI specialist</sub>
 
 **🟡 Does this prostate biopsy slide have a spot that needs another look before sign-out as benign?**
 
@@ -648,47 +2112,149 @@
 - *Guidance to check:* CAP: prostate biopsy reporting
 - <sub>`urolog-044`, reviewed by an AI specialist</sub>
 
+**🟡 Is this spot on a prostate MRI suspicious enough to report as a biopsy target?**
+
+- *When:* Diagnose
+- *Options:* Report as a biopsy target / Report as no target / Repeat the scan for poor quality
+- *It depends on:* diffusion signal, lesion size, prostate zone, contrast uptake, image quality, PSA density
+- *AI today:* Authorized product, such as ProstatID
+- *Guidance to check:* ACR: prostate MRI reporting
+- <sub>`urolog-043`, reviewed by an AI specialist</sub>
+
+**🟡 What follow-up when a prostate biopsy shows atypical small glands or high-grade precancer?**
+
+- *When:* Hand over and follow up
+- *Options:* Expert slide review / MRI then targeted repeat biopsy / PSA follow-up without early biopsy
+- *It depends on:* atypical glands or precancer, number of cores involved, MRI before biopsy, PSA density, expert pathology review, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: early detection of prostate cancer
+- *Documents:* [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026)
+- <sub>`urolog-216`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Recurrent urinary infection</b> (1)</summary>
+<summary><b>Recurrent urinary infection</b> (5)</summary>
+
+**🟡 Treat now, wait for culture or give no antibiotic when bladder symptoms return?**
+
+- *When:* Diagnose
+- *Options:* Send culture and start treatment / Pain relief while waiting for culture / No antibiotic if urinalysis is negative
+- *It depends on:* white cells on urinalysis, fever or flank pain, symptoms unlike past infections, pregnancy, past resistant bacteria, vaginal symptoms
+- *AI today:* Early research
+- *Guidance to check:* AUA/CUA/SUFU: recurrent urinary tract infections in women
+- *Documents:* [Updates to Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline…](https://doi.org/10.1097/ju.0000000000004723) (2026)
+- <sub>`urolog-217`, reviewed by an AI specialist</sub>
+
+**🔺 Give vaginal estrogen to a breast cancer survivor with repeated bladder infections?**
+
+- *When:* Choose treatment
+- *Options:* Non-hormonal prevention first / Low-dose vaginal estrogen after talking with oncology / Daily or after-sex antibiotic
+- *It depends on:* tumor hormone receptor status, aromatase inhibitor use, years since cancer, infection rate, vaginal dryness, failed other prevention
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU/AUGS: genitourinary syndrome of menopause; ACOG: vaginal symptoms after breast cancer
+- *Documents:* [Executive Summary: The AUA/SUFU/AUGS Guideline on Genitourinary Syndrome of Menopause](https://doi.org/10.1097/spv.0000000000001753) (2025); [Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline (full text)](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf) (2025)
+- *Also faced in:* [Primary care and prevention](primary-care-and-prevention.md)
+- <sub>`urolog-218`, reviewed by an AI specialist</sub>
 
 **🟡 Which prevention for a woman with repeated culture-proven bladder infections?**
 
 - *When:* Choose treatment
-- *Options:* Vaginal estrogen / Methenamine / Daily or after-sex antibiotic / Self-start treatment
+- *Options:* Vaginal estrogen / Methenamine / Cranberry or more fluids / Daily, after-sex or self-start antibiotic
 - *It depends on:* menopause, link to sex, culture results, antibiotic allergies, kidney function, pregnancy plans
 - *AI today:* Early research
 - *Guidance to check:* AUA/CUA/SUFU: recurrent urinary tract infections in women
+- *Documents:* [Updates to Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline…](https://doi.org/10.1097/ju.0000000000004723) (2026)
 - <sub>`urolog-045`, reviewed by an AI specialist</sub>
+
+**🟡 Which tablet for a resistant bacterial infection when older tablets will not work?**
+
+- *When:* Choose treatment
+- *Options:* Fosfomycin or nitrofurantoin if still active / Newer bladder infection tablet / Oral tebipenem if infection is beyond the bladder / Intravenous drug
+- *It depends on:* infection limited to the bladder or beyond, resistance pattern, age and sex, drug allergy, kidney function, heart rhythm risk, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* IDSA: antimicrobial-resistant gram-negative infections; FDA: tebipenem pivoxil label
+- *Documents:* [FDA Approves First Oral Carbapenem Antibiotic for Complicated UTIs](https://www.ajmc.com/view/fda-approves-first-oral-carbapenem-antibiotic-for-complicated-utis) (2026); [Gepotidacin (Blujepa) - A New Antibiotic for Uncomplicated UTI](https://secure.medicalletter.org/TML-issue-1745) (2026)
+- <sub>`urolog-219`, reviewed by an AI specialist</sub>
+
+**🟡 Treat bacteria in the urine, or give no antibiotic, before a urology office procedure?**
+
+- *When:* Dose and deliver
+- *Options:* No testing and no antibiotic / Single preventive dose / Culture then treat before the procedure / Postpone if symptoms are present
+- *It depends on:* procedure breaks the bladder lining, catheter or stent in place, urinalysis and culture result, weak immunity, poor bladder emptying, past sepsis
+- *AI today:* Early research
+- *Guidance to check:* SUFU/AUA: antibiotic prevention for office procedures; IDSA: asymptomatic bacteriuria
+- *Documents:* [The SUFU/AUA Guideline on Antibiotic Prophylaxis for Office-Based Urogynecology and…](https://doi.org/10.1002/nau.70546) (2026); [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the…](https://doi.org/10.1093/cid/ciy1121) (2019)
+- <sub>`urolog-220`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Stress incontinence</b> (2)</summary>
+<summary><b>Stress incontinence</b> (6)</summary>
 
-**🔺 Choose pelvic floor therapy, a sling or a bulking injection for a woman with stress incontinence?**
+**🔺 How to drain the bladder of a man with an artificial urinary sphincter in an emergency?**
 
-- *When:* Choose treatment
-- *Options:* Pelvic floor therapy / Pessary / Mid-urethral sling / Bulking injection
-- *It depends on:* symptom burden, plans for pregnancy, prior pelvic surgery or radiation, leftover urine volume, mesh concerns, prolapse
+- *When:* Triage
+- *Options:* Switch off the cuff then pass a small catheter briefly / Ultrasound-guided suprapubic catheter / Wait for urology with no urethral attempt
+- *It depends on:* device known to be switched off, retention or need for urine monitoring, years since implant, blood or pain at the opening, sepsis, pelvic radiation
 - *AI today:* Early research
-- *Guidance to check:* AUA/SUFU: stress urinary incontinence; ACOG: urinary incontinence in women
-- <sub>`urolog-046`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- <sub>`urolog-221`, reviewed by an AI specialist</sub>
 
-**🟡 When and how to treat urine leakage that persists after prostate surgery?**
+**🟡 Order bladder pressure testing before surgery for a woman's stress leakage?**
+
+- *When:* Choose tests
+- *Options:* Cough test and leftover urine check only / Bladder pressure testing / Treat urgency first and reassess
+- *It depends on:* leak seen on cough test, urgency leakage, past leakage surgery, leftover urine volume, nerve disease, severe prolapse
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: stress urinary incontinence; CUA: female stress urinary incontinence
+- *Documents:* [2024 Canadian Urological Association guideline: Female stress urinary incontinence](https://doi.org/10.5489/cuaj.8751) (2024)
+- <sub>`urolog-222`, reviewed by an AI specialist</sub>
+
+**🔺 Choose a mesh sling or a repair without mesh for a woman having stress leakage surgery?**
 
 - *When:* Choose treatment
-- *Options:* Continue pelvic floor therapy / Male sling / Artificial urinary sphincter
+- *Options:* Synthetic mid-urethral sling / Sling from her own tissue / Stitch suspension of the bladder neck / Bulking injection
+- *It depends on:* past mesh problem, urethral injury or fistula repair, pelvic radiation, past failed sling, plans for pregnancy, concern about mesh
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: stress urinary incontinence; CUA: female stress urinary incontinence
+- *Documents:* [2024 Canadian Urological Association guideline: Female stress urinary incontinence](https://doi.org/10.5489/cuaj.8751) (2024)
+- <sub>`urolog-223`, reviewed by an AI specialist</sub>
+
+**🔺 When and how to treat urine leakage that persists after prostate surgery?**
+
+- *When:* Choose treatment
+- *Options:* Continue pelvic floor therapy / Male sling / Artificial urinary sphincter / Adjustable balloon device
 - *It depends on:* months since surgery, pad use, pelvic radiation, urethral narrowing, hand function, bother
 - *AI today:* Early research
 - *Guidance to check:* AUA/GURS/SUFU: incontinence after prostate treatment
+- *Documents:* [Updates to Incontinence After Prostate Treatment: AUA/GURS/SUFU Guideline (2024)](https://doi.org/10.1097/ju.0000000000004088) (2024)
 - <sub>`urolog-047`, reviewed by an AI specialist</sub>
+
+**🟡 Loosen the sling now or wait when a woman cannot empty her bladder after sling surgery?**
+
+- *When:* Monitor
+- *Options:* Catheter and recheck within days / Loosen the sling early / Cut the sling later
+- *It depends on:* days since surgery, leftover urine volume, able to self-catheterize, pain or bladder injury, sling type, new urgency
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: stress urinary incontinence; CUA: female stress urinary incontinence
+- *Documents:* [2024 Canadian Urological Association guideline: Female stress urinary incontinence](https://doi.org/10.5489/cuaj.8751) (2024)
+- <sub>`urolog-224`, reviewed by an AI specialist</sub>
+
+**🔺 Remove, revise or watch an artificial urinary sphincter when leakage or pain returns?**
+
+- *When:* Monitor
+- *Options:* Remove the whole device now / Cystoscopy and scan first / Replace the failed part
+- *It depends on:* scrotal redness or pus, cuff seen inside the urethra, fluid loss from the system, years since implant, recent catheter, pelvic radiation
+- *AI today:* Early research
+- *Guidance to check:* AUA/GURS/SUFU: incontinence after prostate treatment
+- *Documents:* [Updates to Incontinence After Prostate Treatment: AUA/GURS/SUFU Guideline (2024)](https://doi.org/10.1097/ju.0000000000004088) (2024)
+- <sub>`urolog-225`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Swollen kidney before birth</b> (2)</summary>
+<summary><b>Swollen kidney before birth</b> (5)</summary>
 
 **🔺 Which scans does a newborn need when kidney swelling was seen before birth?**
 
@@ -696,8 +2262,19 @@
 - *Options:* Ultrasound in the first 2 days / Ultrasound after the first week / Bladder dye X-ray plus ultrasound
 - *It depends on:* both kidneys affected, dilated ureter, thick bladder wall, single kidney, boy with poor stream, severity on late ultrasound
 - *AI today:* Validated tools
-- *Guidance to check:* CUA: antenatal hydronephrosis
+- *Guidance to check:* AAP: perinatal urinary tract dilation; CUA: antenatal hydronephrosis
+- *Documents:* [Perinatal Urinary Tract Dilation: Recommendations on Pre-/Postnatal Imaging, Prophylactic…](https://doi.org/10.1542/peds.2025-071814) (2025); [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
 - <sub>`urolog-048`, reviewed by an AI specialist</sub>
+
+**🟡 Give a daily antibiotic to a newborn whose kidney swelling was seen before birth?**
+
+- *When:* Choose treatment
+- *Options:* No antibiotic with fever advice / Daily antibiotic until imaging is done / Daily antibiotic through the first year
+- *It depends on:* severity of swelling after birth, dilated ureter, sex, circumcised or not, bladder wall thickness, reflux found
+- *AI today:* Early research
+- *Guidance to check:* AAP: perinatal urinary tract dilation; CUA: antenatal hydronephrosis
+- *Documents:* [Perinatal Urinary Tract Dilation: Recommendations on Pre-/Postnatal Imaging, Prophylactic…](https://doi.org/10.1542/peds.2025-071814) (2025); [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
+- <sub>`urolog-226`, reviewed by an AI specialist</sub>
 
 **🔺 Operate or keep watching a baby with a blockage where the kidney meets the ureter?**
 
@@ -706,12 +2283,32 @@
 - *It depends on:* split kidney function, worsening swelling, fever with infection, single kidney, drainage on nuclear scan, pain
 - *AI today:* Early research
 - *Guidance to check:* CUA: antenatal hydronephrosis
+- *Documents:* [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
 - <sub>`urolog-049`, reviewed by an AI specialist</sub>
+
+**🔺 Puncture a ureterocele in a baby with a double kidney, or choose another plan?**
+
+- *When:* Choose treatment
+- *Options:* Endoscopic puncture / Watch with or without daily antibiotic / Remove the upper part of the kidney / Join or reimplant the ureters
+- *It depends on:* fever infection now, bladder outlet blocked, function of the upper part, reflux into the lower part, position of the ureterocele, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-227`, reviewed by an AI specialist</sub>
+
+**🟡 Stop ultrasound follow-up when kidney swelling seen before birth has improved?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop scans with advice on pain and fever / Repeat ultrasound in months / Order a kidney drainage scan
+- *It depends on:* severity on last two scans, dilated ureter, age, fever infections, split kidney function, single kidney
+- *AI today:* Early research
+- *Guidance to check:* AAP: perinatal urinary tract dilation; CUA: antenatal hydronephrosis
+- *Documents:* [Perinatal Urinary Tract Dilation: Recommendations on Pre-/Postnatal Imaging, Prophylactic…](https://doi.org/10.1542/peds.2025-071814) (2025); [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
+- <sub>`urolog-228`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Testicular cancer</b> (3)</summary>
+<summary><b>Testicular cancer</b> (10)</summary>
 
 **🟡 Refer a firm testicular lump for urgent surgery planning, or repeat the ultrasound?**
 
@@ -720,16 +2317,18 @@
 - *It depends on:* solid lump on ultrasound, tumor markers, lump size, single testis, prior undescended testis, infection signs
 - *AI today:* Early research
 - *Guidance to check:* AUA: early-stage testicular cancer; NCCN: testicular cancer
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
 - <sub>`urolog-050`, reviewed by an AI specialist</sub>
 
-**🔺 Watch or treat stage 1 testicular cancer after the testis is removed?**
+**🔺 What next when tumor markers stay high after testis removal but scans are clear?**
 
-- *When:* Choose treatment
-- *Options:* Surveillance / One or two cycles of chemotherapy / Lymph node surgery
-- *It depends on:* seminoma or nonseminoma, vessel invasion, tumor markers after surgery, ability to attend follow-up, fertility plans
+- *When:* Diagnose
+- *Options:* Repeat markers in weeks / Rule out false causes first / Start chemotherapy
+- *It depends on:* marker type and rate of fall, expected clearing time, low testosterone, liver disease or cannabis use, lab interference, first pathology
 - *AI today:* Early research
 - *Guidance to check:* AUA: early-stage testicular cancer; NCCN: testicular cancer
-- <sub>`urolog-051`, reviewed by an AI specialist</sub>
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
+- <sub>`urolog-229`, reviewed by an AI specialist</sub>
 
 **🔺 Bank sperm before surgery, chemotherapy or radiation for testicular cancer?**
 
@@ -738,12 +2337,91 @@
 - *It depends on:* treatment planned, urgency of treatment, single testis, semen result, wish for children, age or puberty stage
 - *AI today:* Human judgment
 - *Guidance to check:* AUA: early-stage testicular cancer; ASCO: fertility preservation
+- *Documents:* [Fertility Preservation in People With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02782) (2025)
 - <sub>`urolog-052`, reviewed by an AI specialist</sub>
+
+**🔺 Node surgery or chemotherapy for nonseminoma with small abdominal nodes?**
+
+- *When:* Choose treatment
+- *Options:* Lymph node surgery / Chemotherapy / Repeat scan in weeks for doubtful nodes
+- *It depends on:* tumor markers after testis removal, node size and number, teratoma in the testis, kidney or lung disease, fertility and ejaculation wishes, expert surgeon access
+- *AI today:* Early research
+- *Guidance to check:* AUA: early-stage testicular cancer; NCCN: testicular cancer
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
+- <sub>`urolog-230`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on, scan or watch a mass left in the abdomen after chemotherapy for testicular cancer?**
+
+- *When:* Choose treatment
+- *Options:* Remove the remaining nodes / PET scan then watch or biopsy / Watch with scans / More chemotherapy when markers rise
+- *It depends on:* seminoma or nonseminoma, mass size, tumor markers, PET result in seminoma, teratoma in the first tumor, expert surgeon access
+- *AI today:* Early research
+- *Guidance to check:* CUA: testicular germ cell cancer; NCCN: testicular cancer
+- *Documents:* [Canadian Urological Association consensus guideline: Management of testicular germ cell cancer](https://doi.org/10.5489/cuaj.7945) (2022)
+- *Also faced in:* [Oncology](oncology.md)
+- <sub>`urolog-231`, reviewed by an AI specialist</sub>
+
+**🔺 Operate or give chemotherapy when testicular cancer returns more than two years later?**
+
+- *When:* Choose treatment
+- *Options:* Remove all disease by surgery / Chemotherapy then surgery / Biopsy first then decide
+- *It depends on:* single or several sites, tumor markers, biopsy result, teratoma or cancerous change in teratoma, earlier chemotherapy, expert surgeon access
+- *AI today:* Early research
+- *Guidance to check:* NCCN: testicular cancer
+- <sub>`urolog-232`, reviewed by an AI specialist</sub>
+
+**🔺 Watch or treat stage 1 testicular cancer after the testis is removed?**
+
+- *When:* Choose treatment
+- *Options:* Surveillance / One or two cycles of chemotherapy / Lymph node surgery for nonseminoma / Radiation for seminoma
+- *It depends on:* seminoma or nonseminoma, vessel invasion, tumor markers after surgery, ability to attend follow-up, earlier radiation or bowel disease, fertility plans
+- *AI today:* Early research
+- *Guidance to check:* AUA: early-stage testicular cancer; NCCN: testicular cancer
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
+- <sub>`urolog-051`, reviewed by an AI specialist</sub>
+
+**🔺 Watch, sample or remove a small testis mass seen on ultrasound but not felt?**
+
+- *When:* Choose treatment
+- *Options:* Repeat ultrasound within weeks / Explore and spare the testis with quick pathology / Remove the testis
+- *It depends on:* mass size and blood flow, tumor markers, other testis, infertility, growth on repeat scan, wish for children
+- *AI today:* Early research
+- *Guidance to check:* AUA: early-stage testicular cancer
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
+- <sub>`urolog-233`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a testis with only a scar when germ cell cancer is found in the abdomen?**
+
+- *When:* Dose and deliver
+- *Options:* Remove it before chemotherapy / Remove it after chemotherapy / Leave it and follow with ultrasound
+- *It depends on:* ultrasound scar or calcium, side of nodes, tumor markers, urgency of chemotherapy, other testis, wish for children
+- *AI today:* Early research
+- *Guidance to check:* NCCN: testicular cancer
+- <sub>`urolog-234`, reviewed by an AI specialist</sub>
+
+**🟡 Start testosterone in a man with low levels after testicular cancer treatment?**
+
+- *When:* Hand over and follow up
+- *Options:* Start testosterone / Recheck levels later / Fertility-sparing hormone treatment instead
+- *It depends on:* two morning testosterone levels, pituitary hormones, symptoms, wish for children soon, hematocrit, heart risk and bone density
+- *AI today:* Early research
+- *Guidance to check:* AUA: testosterone deficiency; Endocrine Society: testosterone therapy
+- *Documents:* [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018)
+- <sub>`urolog-235`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Testicular torsion</b> (2)</summary>
+<summary><b>Testicular torsion</b> (7)</summary>
+
+**🔺 Explore a hard, discolored scrotum in a newborn today, or plan surgery later?**
+
+- *When:* Triage
+- *Options:* Explore today and fix the other side / Fix the other side in the coming weeks / Watch without surgery
+- *It depends on:* normal exam at birth then change, both sides affected, hours since noticed, anesthesia risk, prematurity, blood flow on ultrasound
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-236`, reviewed by an AI specialist</sub>
 
 **🔺 Take a boy with sudden testicular pain straight to surgery without ultrasound?**
 
@@ -764,10 +2442,47 @@
 - *Guidance to check:* Local policy
 - <sub>`urolog-054`, reviewed by an AI specialist</sub>
 
+**🔺 Fix both testes in a boy whose sudden testis pain keeps coming and going by itself?**
+
+- *When:* Choose treatment
+- *Options:* Planned fixing of both sides soon / Watch with return-at-once advice / Explore now if pain is present
+- *It depends on:* number and length of attacks, sideways testis on exam, nausea, exam between attacks, ultrasound result, activity or sleep trigger
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-237`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a teenager with suspected torsion when no parent can be reached?**
+
+- *When:* Choose treatment
+- *Options:* Operate under the emergency exception / Take telephone consent from a parent / Operate on the teen's own consent where law allows
+- *It depends on:* hours of pain, age, state or provincial consent law, teen's understanding and agreement, calls to parents documented, second doctor available
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: consent for emergency care of children and adolescents
+- *Documents:* [Informed Consent in Decision-Making in Pediatric Practice](https://doi.org/10.1542/peds.2016-1485) (2016)
+- <sub>`urolog-238`, reviewed by an AI specialist</sub>
+
+**🔺 Operate tonight or next day when untwisting by hand has relieved a twisted testis?**
+
+- *When:* Choose treatment
+- *Options:* Fix both testes tonight / Admit and fix both within a day / Explore at once if pain or poor flow remains
+- *It depends on:* pain fully gone, normal blood flow on repeat ultrasound, hours of pain, surgeon and room available, able to stay in hospital
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-239`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or keep a testis that stays dark after it is untwisted?**
+
+- *When:* Choose treatment
+- *Options:* Remove it and fix the other side / Keep it and fix both sides / Open the tight covering, cover with a flap and fix both sides
+- *It depends on:* hours of pain, color after warm packs, bleeding from a small cut, age, opposite testis, consent given
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-240`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Undescended testis</b> (1)</summary>
+<summary><b>Undescended testis</b> (4)</summary>
 
 **🔺 When should an infant with an undescended testis be seen by a surgeon?**
 
@@ -776,12 +2491,72 @@
 - *It depends on:* both testes not felt, hypospadias, age corrected for prematurity, testis felt or not, moves down on exam, hernia
 - *AI today:* Early research
 - *Guidance to check:* AUA: cryptorchidism; CUA: cryptorchidism
+- *Documents:* [Cryptorchidism guideline (2014, validity confirmed 2018 and 2025), listed on the AUA help page](https://helpdesk.auanet.org/hc/en-us/articles/40948838469143-Guidelines) (2025)
 - <sub>`urolog-055`, reviewed by an AI specialist</sub>
+
+**🟡 Order an ultrasound when a boy's testis cannot be felt, or refer for surgery without one?**
+
+- *When:* Choose tests
+- *Options:* Refer with no ultrasound for exam under anesthesia and camera surgery / Hormone and chromosome tests when both are absent / Ultrasound only if a uterus or a difference of sex development is in question
+- *It depends on:* one or both testes not felt, hypospadias, body size limiting exam, opposite testis enlarged, age, exam repeated when relaxed
+- *AI today:* Early research
+- *Guidance to check:* AUA: cryptorchidism; CUA: cryptorchidism
+- *Documents:* [Cryptorchidism guideline (2014, validity confirmed 2018 and 2025), listed on the AUA help page](https://helpdesk.auanet.org/hc/en-us/articles/40948838469143-Guidelines) (2025)
+- <sub>`urolog-242`, reviewed by an AI specialist</sub>
+
+**🔺 Test for adrenal hyperplasia today when no testis is felt in a newborn who looks male?**
+
+- *When:* Choose tests
+- *Options:* Same-day salts, hormone and chromosome tests / Wait for the newborn screen / Recheck the exam in weeks if one testis is felt
+- *It depends on:* sodium and potassium, vomiting or poor feeding, weight loss, hypospadias, newborn screen result, family history of infant death
+- *AI today:* Early research
+- *Guidance to check:* AUA: cryptorchidism; Endocrine Society: congenital adrenal hyperplasia
+- *Documents:* [Cryptorchidism guideline (2014, validity confirmed 2018 and 2025), listed on the AUA help page](https://helpdesk.auanet.org/hc/en-us/articles/40948838469143-Guidelines) (2025)
+- <sub>`urolog-241`, reviewed by an AI specialist</sub>
+
+**🔺 Bring down, remove or leave an undescended testis found after puberty?**
+
+- *When:* Choose treatment
+- *Options:* Bring it down, with or without biopsy / Remove it / Leave it and teach self-exam
+- *It depends on:* age, opposite testis normal, wish for children, testis size and position, abnormal cells on biopsy, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* CUA: cryptorchidism
+- <sub>`urolog-243`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Upper tract urothelial cancer</b> (1)</summary>
+<summary><b>Upper tract urothelial cancer</b> (6)</summary>
+
+**🟡 Biopsy with a ureteroscope before treating a likely ureter or kidney-lining cancer?**
+
+- *When:* Choose tests
+- *Options:* Ureteroscopy with biopsy / Treat on CT and urine cells alone / Needle biopsy of a solid mass / Urine cells and repeat scan first
+- *It depends on:* CT urography findings, urine cancer cells, kidney-sparing option possible, past bladder cancer, bleeding risk, drugs before surgery planned
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
+- <sub>`urolog-244`, reviewed by an AI specialist</sub>
+
+**🟡 Test for Lynch syndrome in a person with ureter or kidney-lining cancer?**
+
+- *When:* Choose tests
+- *Options:* Stain the tumor for missing repair proteins / Inherited gene test at once / Family history review only
+- *It depends on:* age at diagnosis, own bowel or womb cancer, family history, tumor protein stain result, tissue available, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* NCCN: genetic and familial high-risk colorectal; AUA/SUO: upper tract urothelial carcinoma
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
+- <sub>`urolog-245`, reviewed by an AI specialist</sub>
+
+**🔺 Give chemotherapy before or after removing the kidney and ureter?**
+
+- *When:* Choose treatment
+- *Options:* Chemotherapy before surgery / Surgery first then chemotherapy by stage / Surgery first then immunotherapy / Surgery alone
+- *It depends on:* biopsy grade, invasion on CT, kidney function now and expected after surgery, hearing or nerve damage, final stage and nodes, fitness
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma; NCCN: bladder cancer
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
+- <sub>`urolog-246`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the whole kidney and ureter, or treat the tumor and keep the kidney?**
 
@@ -790,12 +2565,43 @@
 - *It depends on:* biopsy grade, tumor size and number, invasion on CT, kidney function, single kidney, Lynch syndrome
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma; NCCN: bladder cancer
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
 - <sub>`urolog-056`, reviewed by an AI specialist</sub>
+
+**🟡 Give one dose of bladder chemotherapy around kidney and ureter removal?**
+
+- *When:* Dose and deliver
+- *Options:* Dose during surgery before opening the bladder / Dose before the catheter comes out / No dose
+- *It depends on:* bladder closed watertight, dye leak test, past bladder cancer, kidney function, drug allergy, timing of catheter removal
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
+- <sub>`urolog-247`, reviewed by an AI specialist</sub>
+
+**🟡 How to check a kidney that was spared after treatment of upper tract cancer?**
+
+- *When:* Monitor
+- *Options:* Repeat ureteroscopy with bladder check / CT or MRI urography with bladder check / Remove the kidney if high-grade cancer returns / Stop checks in a frail patient
+- *It depends on:* tumor grade, time since treatment, last ureteroscopy result, kidney function and dye risk, single kidney, frailty
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma
+- *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023); [Challenges in Follow-up After Kidney-sparing Surgery for Upper Tract Urothelial Carcinoma:…](https://doi.org/10.1016/j.euo.2025.07.003) (2025)
+- <sub>`urolog-248`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Urethral stricture</b> (1)</summary>
+<summary><b>Urethral stricture</b> (4)</summary>
+
+**🟡 Repair a narrowed urethra in a woman with tissue, or stretch it?**
+
+- *When:* Choose treatment
+- *Options:* Single dilation / Repair with a mouth-lining graft or vaginal flap / Self-dilation
+- *It depends on:* stricture confirmed on imaging or scope, number of past dilations, length and position, leakage, scarring skin disease, able to self-catheterize
+- *AI today:* Early research
+- *Guidance to check:* AUA: urethral stricture disease
+- *Documents:* [Urethral Stricture Disease Guideline Amendment (2023)](https://doi.org/10.1097/ju.0000000000003482) (2023)
+- <sub>`urolog-249`, reviewed by an AI specialist</sub>
 
 **🟡 Stretch or cut a urethral stricture again, or refer for open repair?**
 
@@ -804,12 +2610,57 @@
 - *It depends on:* stricture length, location, number of prior dilations, cause, retention, patient preference
 - *AI today:* Early research
 - *Guidance to check:* AUA: male urethral stricture
+- *Documents:* [Urethral Stricture Disease Guideline Amendment (2023)](https://doi.org/10.1097/ju.0000000000003482) (2023); [Canadian Urological Association guideline on male urethral stricture](https://doi.org/10.5489/cuaj.6792) (2020); [Optilume drug-coated balloon for anterior urethral stricture: 2-year results of the ROBUST III…](https://doi.org/10.1002/bco2.312) (2024)
 - <sub>`urolog-057`, reviewed by an AI specialist</sub>
+
+**🟡 Take a biopsy and treat lichen sclerosus before repairing the stricture it caused?**
+
+- *When:* Choose treatment
+- *Options:* Biopsy and strong steroid cream first / Repair with a mouth-lining graft / Open the urethra behind the scrotum / Relieve retention first
+- *It depends on:* white scarred skin, length of urethra involved, sore or lump that could be cancer, past skin-flap repair, retention, steroid cream response
+- *AI today:* Early research
+- *Guidance to check:* AUA: urethral stricture disease
+- *Documents:* [Urethral Stricture Disease Guideline Amendment (2023)](https://doi.org/10.1097/ju.0000000000003482) (2023)
+- <sub>`urolog-250`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for scar at the bladder neck after prostate cancer surgery or radiation?**
+
+- *When:* Choose treatment
+- *Options:* Stretch or cut by scope / Open or robotic repair / Self-catheterization / Suprapubic tube or urinary diversion
+- *It depends on:* radiation given, number of past cuts, urine leakage now, full blockage, cancer recurrence, plan for an artificial sphincter
+- *AI today:* Early research
+- *Guidance to check:* AUA: urethral stricture disease
+- *Documents:* [Urethral Stricture Disease Guideline Amendment (2023)](https://doi.org/10.1097/ju.0000000000003482) (2023)
+- <sub>`urolog-251`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Urinary retention</b> (2)</summary>
+<summary><b>Urinary fistula</b> (2)</summary>
+
+**🔺 Repair a hole between bladder and vagina early, or try catheter drainage first?**
+
+- *When:* Choose treatment
+- *Options:* Catheter drainage for weeks / Early repair through the vagina / Delayed repair / Abdominal or robotic repair
+- *It depends on:* weeks since surgery or birth, hole size and position, infected or healthy tissue, ureter injury ruled out, past radiation, repair route available
+- *AI today:* Early research
+- *Guidance to check:* AUGS: urogenital fistula after hysterectomy
+- *Documents:* [Perioperative Strategies to Prevent Urogenital Fistula After Hysterectomy for Benign…](https://doi.org/10.1097/spv.0000000000001957) (2027)
+- <sub>`urolog-252`, reviewed by an AI specialist</sub>
+
+**🔺 Repair a urinary fistula in radiated tissue, or divert the urine for good?**
+
+- *When:* Choose treatment
+- *Options:* Repair with a healthy tissue flap / Permanent urinary diversion / Nephrostomy tubes for comfort / Catheter drainage and pads
+- *It depends on:* cancer recurrence on biopsy, bladder capacity, tissue blood supply, rectum involved, frailty and survival, patient goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-253`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Urinary retention</b> (6)</summary>
 
 **🔺 Which way to drain the bladder when a urethral catheter will not pass?**
 
@@ -817,8 +2668,28 @@
 - *Options:* Curved-tip catheter / Scope-guided catheter by urology / Suprapubic catheter
 - *It depends on:* recent prostate or urethral surgery, known stricture, trauma, bladder size on ultrasound, anticoagulation, lower abdominal scars
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* CUA: catheter use
 - <sub>`urolog-058`, reviewed by an AI specialist</sub>
+
+**🔺 Order an emergency spine MRI for a woman or young adult with new urinary retention?**
+
+- *When:* Choose tests
+- *Options:* Emergency spine MRI / Pelvic exam and ultrasound with drug review first / Brain and spine MRI with neurology review
+- *It depends on:* leg weakness or numb saddle area, back pain, bowel change, new opioid or anticholinergic drug, genital sores, pelvic mass or pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ACR: low back pain imaging
+- *Documents:* [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021)
+- <sub>`urolog-254`, reviewed by an AI specialist</sub>
+
+**🔺 Which long-term way to drain a bladder that no longer empties?**
+
+- *When:* Choose treatment
+- *Options:* Self-catheterization / Suprapubic catheter / Urethral catheter / No catheter with leftover urine and kidney checks
+- *It depends on:* hand function and eyesight, memory, carer support, urethral scar or damage, sexual activity, blood thinner use, body size
+- *AI today:* Early research
+- *Guidance to check:* CUA: catheter use; AUA/SUFU: adult neurogenic lower urinary tract dysfunction
+- *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021)
+- <sub>`urolog-255`, reviewed by an AI specialist</sub>
 
 **🟡 Try removing the catheter within days after sudden urinary retention in an older man?**
 
@@ -827,12 +2698,42 @@
 - *It depends on:* volume drained, prior retention, prostate size, constipation, new anticholinergic or opioid drugs, kidney function
 - *AI today:* Early research
 - *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005098) (2026)
 - <sub>`urolog-059`, reviewed by an AI specialist</sub>
+
+**🔺 Try without a catheter, or keep it until surgery, when retention has damaged the kidneys?**
+
+- *When:* Monitor
+- *Options:* Keep the catheter until a prostate procedure / Teach self-catheterization / Trial without the catheter with close kidney checks
+- *It depends on:* creatinine before and after drainage, swelling of both kidneys, volume drained, night-time leakage, prostate size, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005099) (2026)
+- <sub>`urolog-256`, reviewed by an AI specialist</sub>
+
+**🔺 Admit after draining a very full bladder, or send home with a catheter?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with a catheter and next-day blood tests / Observe for several hours / Admit for fluid and salt replacement
+- *It depends on:* urine output per hour, creatinine, sodium and potassium, low standing blood pressure, confusion, help at home
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-257`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Vasectomy</b> (1)</summary>
+<summary><b>Vasectomy</b> (3)</summary>
+
+**🔺 Go ahead with vasectomy, or pause, for a man who may want children later?**
+
+- *When:* Prevent and screen
+- *Options:* Go ahead after counseling / Take time to decide / Go ahead with sperm freezing / Choose reversible contraception
+- *It depends on:* age, number of children, relationship change, understanding that it is permanent, pressure from others, partner's contraception options
+- *AI today:* Human judgment
+- *Guidance to check:* AUA: vasectomy
+- *Documents:* [Vasectomy: AUA Guideline (2026) Part I](https://doi.org/10.1097/ju.0000000000004861) (2026)
+- <sub>`urolog-258`, reviewed by an AI specialist</sub>
 
 **🟡 Clear a man to stop other contraception after his post-vasectomy semen test?**
 
@@ -841,12 +2742,23 @@
 - *It depends on:* sperm seen, moving sperm, sperm concentration, weeks and ejaculations since vasectomy, fresh or mailed sample, earlier test results
 - *AI today:* Early research
 - *Guidance to check:* AUA: vasectomy
-- <sub>`urolog-071`, draft</sub>
+- *Documents:* [Vasectomy: AUA Guideline (2026) Part I](https://doi.org/10.1097/ju.0000000000004861) (2026)
+- <sub>`urolog-071`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on, scan or watch a scrotum that is swelling after vasectomy?**
+
+- *When:* Hand over and follow up
+- *Options:* Support, ice and next-day recheck / Same-day ultrasound / Surgical exploration tonight / Antibiotics if infected
+- *It depends on:* speed of swelling, hours since surgery, severe pain, fever or pus, blood thinner use, low blood pressure
+- *AI today:* Early research
+- *Guidance to check:* AUA: vasectomy
+- *Documents:* [Vasectomy: AUA Guideline (2026) Part I](https://doi.org/10.1097/ju.0000000000004861) (2026)
+- <sub>`urolog-259`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Wilms tumor</b> (2)</summary>
+<summary><b>Wilms tumor</b> (1)</summary>
 
 **🟡 Start kidney ultrasound screening in a child with a syndrome that raises Wilms tumor risk?**
 
@@ -854,17 +2766,117 @@
 - *Options:* Regular kidney ultrasound through early childhood / Ultrasound plus liver tumor blood test / No screening
 - *It depends on:* syndrome or gene variant, estimated tumor risk, age, one-sided body overgrowth, absent iris, family history
 - *AI today:* Early research
-- *Guidance to check:* American Association for Cancer Research: childhood cancer predisposition surveillance
-- <sub>`urolog-072`, draft</sub>
+- *Guidance to check:* AACR: childhood cancer predisposition surveillance
+- <sub>`urolog-072`, reviewed by an AI specialist</sub>
 
-**🔺 Remove the kidney first or give chemotherapy first in a child with a kidney tumor?**
+</details>
 
-- *When:* Choose treatment
-- *Options:* Kidney removal first / Chemotherapy first then surgery / Biopsy then chemotherapy
-- *It depends on:* both kidneys involved, single kidney, tumor clot in the main vein, predisposition syndrome, rupture risk on imaging, age
-- *AI today:* Early research
-- *Guidance to check:* COG: Wilms tumor; NCCN: Wilms tumor
-- <sub>`urolog-073`, draft</sub>
+## Documents behind this page
+
+195 of 256 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 97 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and Treatment of Patients With Kidney and/or Ureteral Stones](https://doi.org/10.1097/ju.0000000000004842) (2026) | AUA | 16 | AI read the summary |
+| [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation and Treatment of Patients With Kidney and/or Ureteral Stones](https://doi.org/10.1097/ju.0000000000004843) (2026) | AUA | 15 | AI read the summary |
+| [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment of Patients With Kidney and/or Ureteral Stones and Future Directions](https://doi.org/10.1097/ju.0000000000004844) (2026) | AUA | 14 | AI read the summary |
+| [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000005280) (2027) | AUA/SUO | 12 | AI read the summary |
+| [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021) | AUA | 12 | AI read the summary |
+| [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023) | AUA/SUO | 6 | AI read the summary |
+| [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017; Amended 2020, 2024)](https://doi.org/10.1097/ju.0000000000003981) (2024) | AUA/ASCO/SUO | 6 | AI read the summary |
+| [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026) | AUA/SUO | 6 | AI read the summary |
+| [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation and management of antenatally detected hydronephrosis](https://doi.org/10.5489/cuaj.5094) (2018) | CUA/PUC | 5 | AI saw it only in search results |
+| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management](https://doi.org/10.1097/ju.0000000000002757) (2022) | AUA/ASTRO | 5 | AI read the summary |
+| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active Surveillance, Principles of Surgery, and Follow-Up](https://doi.org/10.1097/ju.0000000000002758) (2022) | AUA/ASTRO | 5 | AI read the summary |
+| [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024) | AUA | 5 | AI read the summary |
+| [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024) | ESMO-EURACAN | 5 | AI read the summary |
+| [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline: Part II](https://doi.org/10.1097/ju.0000000000001912) (2021) | AUA | 5 | AI read the summary |
+| [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and Follow-up](https://doi.org/10.1097/ju.0000000000002239) (2021) | AUA/SUFU | 5 | AI read the summary |
+| [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024) | AUA/SUFU | 5 | AI read the summary |
+| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026) | AUA/ASTRO | 4 | AI read the summary |
+| [Cryptorchidism guideline (2014, validity confirmed 2018 and 2025), listed on the AUA help page](https://helpdesk.auanet.org/hc/en-us/articles/40948838469143-Guidelines) (2025) | AUA | 4 | AI saw it only in search results |
+| [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023) | AUA/SUO | 4 | AI opened the full text |
+| [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part II: Medical Management](https://doi.org/10.1097/ju.0000000000005098) (2026) | AUA | 4 | AI read the summary |
+| [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part III: Procedural/Surgical Management](https://doi.org/10.1097/ju.0000000000005099) (2026) | AUA | 4 | AI read the summary |
+| [Urethral Stricture Disease Guideline Amendment (2023)](https://doi.org/10.1097/ju.0000000000003482) (2023) | AUA | 4 | AI read the summary |
+| [2024 Canadian Urological Association guideline: Female stress urinary incontinence](https://doi.org/10.5489/cuaj.8751) (2024) | CUA | 3 | AI saw it only in search results |
+| [ACR Appropriateness Criteria® Radiologic Management of Urinary Tract Obstruction](https://doi.org/10.1016/j.jacr.2020.01.039) (2020) | ACR | 3 | AI read the summary |
+| [American Cancer Society guideline for the early detection of prostate cancer, 2026](https://doi.org/10.3322/caac.70112) (2026) | ACS | 3 | AI read the summary |
+| [Perinatal Urinary Tract Dilation: Recommendations on Pre-/Postnatal Imaging, Prophylactic Antibiotics, and Follow-up: Clinical Report](https://doi.org/10.1542/peds.2025-071814) (2025) | AAP | 3 | AI read the summary |
+| [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline: Part I](https://doi.org/10.1097/ju.0000000000001911) (2021) | AUA | 3 | AI read the summary |
+| [Summary of the AUA Guideline on Management of Primary Vesicoureteral Reflux in Children](https://doi.org/10.1016/j.juro.2010.05.065) (2010) | AUA | 3 | AI read the summary |
+| [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018) | Endocrine Society | 3 | AI saw it only in search results |
+| [The Diagnosis and Management of Recurrent Ischemic Priapism, Priapism in Sickle Cell Patients, and Non-Ischemic Priapism: An AUA/SMSNA Guideline](https://doi.org/10.1097/ju.0000000000002767) (2022) | AUA/SMSNA | 3 | AI read the summary |
+| [Updates to Male Infertility: AUA/ASRM Guideline (2024)](https://doi.org/10.1097/ju.0000000000004180) (2024) | AUA/ASRM | 3 | AI read the summary |
+| [Vasectomy: AUA Guideline (2026) Part I](https://doi.org/10.1097/ju.0000000000004861) (2026) | AUA | 3 | AI read the summary |
+| [(The interpretation of the updated American Urological Association guideline of interstitial cystitis/bladder pain syndrome in 2022)](https://doi.org/10.3760/cma.j.cn112139-20230713-00006) (2024) | Chinese authors on AUA guideline | 3 | AI read the summary |
+| [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 2 | AI read the summary |
+| [AUA Statements page: Circumcision (revised 2026) and Differences of Sex Development (2019)](https://www.auanet.org/about-us/aua-statements) (2026) | AUA | 2 | AI saw it only in search results |
+| [Acute Ischemic Priapism: An AUA/SMSNA Guideline](https://doi.org/10.1097/ju.0000000000002236) (2021) | AUA/SMSNA | 2 | AI read the summary |
+| [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part I: Evaluation and Treatment of Biochemically Recurrent (Following Exhaustion of Local Therapy) and Metastatic Hormone-Sensitive Prostate Cancer](https://doi.org/10.1097/ju.0000000000005220) (2026) | AUA/SUO | 2 | AI read the summary |
+| [Canadian Urological Association guideline on the care of the normal foreskin and neonatal circumcision in Canadian infants (full version)](https://doi.org/10.5489/cuaj.5033) (2018) | CUA | 2 | AI saw it only in search results |
+| [Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in Children From 8 Days to 5 Years of Age](https://doi.org/10.1542/peds.2026-078565) (2026) | AAP | 2 | AI read the summary |
+| [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciy1121) (2019) | IDSA | 2 | AI read the summary |
+| [Disorders of Ejaculation: AUA/SMSNA Guideline (2027)](https://doi.org/10.1097/ju.0000000000005378) (2026) | AUA/SMSNA | 2 | AI read the summary |
+| [Epididymitis, STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm) (2021) | CDC | 2 | AI saw it only in search results |
+| [Evidence-based, cost-effective management of necrotizing soft tissue infection: An algorithm of the Journal of Trauma and Acute Care Surgery emergency general surgery algorithms work group](https://doi.org/10.1097/ta.0000000000004943) (2026) | Journal of Trauma and Acute Care Surgery | 2 | AI saw it only in search results |
+| [FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer) (2025) | FDA | 2 | AI read the summary |
+| [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With Kidney Stones and Dietary Management of Patients With Calcium Stones](https://doi.org/10.1097/ju.0000000000005227) (2026) | AUA | 2 | AI read the summary |
+| [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of Kidney Stones](https://doi.org/10.1097/ju.0000000000005228) (2026) | AUA | 2 | AI read the summary |
+| [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciu444) (2014) | IDSA | 2 | AI read the summary |
+| [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and Evaluation](https://doi.org/10.1097/ju.0000000000002235) (2021) | AUA/SUFU | 2 | AI read the summary |
+| [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and Management Recommendations](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021) | International TSC Consensus Group | 2 | AI read the summary |
+| [Updates to Incontinence After Prostate Treatment: AUA/GURS/SUFU Guideline (2024)](https://doi.org/10.1097/ju.0000000000004088) (2024) | AUA/GURS/SUFU | 2 | AI read the summary |
+| [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025) | AUA/SUFU | 2 | AI read the summary |
+| [Updates to Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004723) (2026) | AUA/CUA/SUFU | 2 | AI read the summary |
+| [10 bladder cancer advances of 2026 patients should know](https://curetoday.com/view/10-bladder-cancer-advances-of-2026-patients-should-know) (2026) | CURE, reporting FDA | 1 | AI read the summary |
+| [2023 Canadian Urological Association guideline: Evaluation and management of azoospermia](https://doi.org/10.5489/cuaj.8445) (2023) | CUA | 1 | AI saw it only in search results |
+| [2023 Canadian Urological Association guideline: Genetic testing in prostate cancer](https://doi.org/10.5489/cuaj.8588) (2023) | CUA | 1 | AI saw it only in search results |
+| [2023 Canadian Urological Association/Pediatric Urologists of Canada guideline: Pediatric patients with neurogenic lower urinary tract dysfunction Full-text version](https://doi.org/10.5489/cuaj.8390) (2023) | CUA/PUC | 1 | AI saw it only in search results |
+| [2023 UPDATE - Canadian Urological Association guideline: Management of cystic renal lesions Prior to original publication (March 2017), this guideline underwent review by the CUA Guidelines Committee, CUA members at large, and the CUA Executive Board. The 2023 updates were app roved by the CUA Guidelines Committee and CUA Executive Board](https://doi.org/10.5489/cuaj.8389) (2023) | CUA | 1 | AI saw it only in search results |
+| [2025 Canadian Urological Association Guideline: Selected treatment recommendations for interstitial cystitis/bladder pain syndrome](https://doi.org/10.5489/cuaj.9182) (2025) | CUA | 1 | AI saw it only in search results |
+| [2025 IDSA Guideline for Management of Complicated Urinary Tract Infections (cUTI) - Guideline Summary](https://www.guidelinecentral.com/guideline/4736978/) (2025) | IDSA | 1 | AI saw it only in search results |
+| [ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.017) (2022) | ACR | 1 | AI read the summary |
+| [ACR-SIR-SPR Practice Parameter for the Performance of Percutaneous Nephrostomy](https://gravitas.acr.org/PPTS/GetDocumentView?docId=182) (2026) | ACR/SIR/SPR | 1 | AI saw it only in search results |
+| [Adjuvant therapy for renal cell carcinoma: 2023 Canadian Kidney Cancer Forum consensus statement](https://doi.org/10.5489/cuaj.8381) (2023) | Canadian Kidney Cancer Forum | 1 | AI read the summary |
+| [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part II: Evaluation and Management of Metastatic Castration-Resistant Prostate Cancer](https://doi.org/10.1097/ju.0000000000005219) (2026) | AUA/SUO | 1 | AI read the summary |
+| [Canadian Urological Association consensus guideline: Management of testicular germ cell cancer](https://doi.org/10.5489/cuaj.7945) (2022) | CUA | 1 | AI saw it only in search results |
+| [Canadian Urological Association guideline on androgen deprivation therapy: Adverse events and management strategies](https://doi.org/10.5489/cuaj.7355) (2021) | CUA | 1 | AI saw it only in search results |
+| [Canadian Urological Association guideline on male urethral stricture](https://doi.org/10.5489/cuaj.6792) (2020) | CUA | 1 | AI read the summary |
+| [Challenges in Follow-up After Kidney-sparing Surgery for Upper Tract Urothelial Carcinoma: Insights from a Delphi Consensus](https://doi.org/10.1016/j.euo.2025.07.003) (2025) | Delphi panel | 1 | AI read the summary |
+| [Clinical practice recommendations for kidney involvement in tuberous sclerosis complex: a consensus statement by the ERKNet Working Group for Autosomal Dominant Structural Kidney Disorders and the ERA Genes &amp; Kidney Working Group](https://doi.org/10.1038/s41581-024-00818-0) (2024) | ERKNet/ERA | 1 | AI read the summary |
+| [Executive Summary of the American Radium Society Appropriate Use Criteria for Radiation Treatment of Node-Negative Muscle Invasive Bladder Cancer](https://doi.org/10.1016/j.ijrobp.2020.10.031) (2021) | American Radium Society | 1 | AI read the summary |
+| [Executive Summary: The AUA/SUFU/AUGS Guideline on Genitourinary Syndrome of Menopause](https://doi.org/10.1097/spv.0000000000001753) (2025) | AUA/SUFU/AUGS | 1 | AI read the summary |
+| [FDA Approves First Oral Carbapenem Antibiotic for Complicated UTIs](https://www.ajmc.com/view/fda-approves-first-oral-carbapenem-antibiotic-for-complicated-utis) (2026) | AJMC (news of FDA action) | 1 | AI saw it only in search results |
+| [FDA approves durvalumab in combination with Bacillus Calmette-Guerin for high-risk non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-durvalumab-combination-bacillus-calmette-guerin-high-risk-non-muscle-invasive-bladder) (2026) | FDA | 1 | AI read the summary |
+| [FDA approves durvalumab with enfortumab vedotin-ejfv for muscle invasive bladder cancer](https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer) (2026) | ONS, reporting FDA | 1 | AI read the summary |
+| [FDA approves mitomycin intravesical solution for recurrent low-grade intermediate-risk non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-mitomycin-intravesical-solution-recurrent-low-grade-intermediate-risk-non-muscle) (2025) | FDA | 1 | AI read the summary |
+| [Fertility Preservation in People With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02782) (2025) | ASCO | 1 | AI read the summary |
+| [Fertility Restoration After Vasectomy: AUA Guideline (2026) Part II](https://doi.org/10.1097/ju.0000000000004862) (2026) | AUA | 1 | AI read the summary |
+| [Gepotidacin (Blujepa) - A New Antibiotic for Uncomplicated UTI](https://secure.medicalletter.org/TML-issue-1745) (2026) | Medical Letter | 1 | AI saw it only in search results |
+| [Germline and Somatic Genomic Testing for Metastatic Prostate Cancer: ASCO Guideline](https://doi.org/10.1200/jco-24-02608) (2025) | ASCO | 1 | AI read the summary |
+| [Informed Consent in Decision-Making in Pediatric Practice](https://doi.org/10.1542/peds.2016-1485) (2016) | AAP | 1 | AI read the summary |
+| [Initial Management of Noncastrate Advanced, Recurrent, or Metastatic Prostate Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.20.03256) (2021) | ASCO | 1 | AI read the summary |
+| [Male Chronic Pelvic Pain: AUA Guideline: Part II Treatment of Chronic Prostatitis/Chronic Pelvic Pain Syndrome](https://doi.org/10.1097/ju.0000000000004565) (2025) | AUA | 1 | AI read the summary |
+| [Male Chronic Pelvic Pain: AUA Guideline: Part III Treatment of Chronic Scrotal Content Pain](https://doi.org/10.1097/ju.0000000000004566) (2025) | AUA | 1 | AI read the summary |
+| [Management of Complicated UTI: Guidelines From the IDSA](https://www.aafp.org/afp/2026/1200/practice-guidelines-complicated-uti) (2026) | AAFP | 1 | AI saw it only in search results |
+| [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part I: Presentation and Evaluation](https://doi.org/10.1097/ju.0000000000005097) (2026) | AUA | 1 | AI read the summary |
+| [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022) | ASCO | 1 | AI read the summary |
+| [New bladder cancer treatment](https://www.labiotech.eu/in-depth/new-bladder-cancer-treatment/) (2026) | Labiotech, reporting FDA | 1 | AI read the summary |
+| [Optilume drug-coated balloon for anterior urethral stricture: 2-year results of the ROBUST III trial](https://doi.org/10.1002/bco2.312) (2024) | ROBUST III trial (US and Canada) | 1 | AI read the summary |
+| [Perioperative Strategies to Prevent Urogenital Fistula After Hysterectomy for Benign Indications](https://doi.org/10.1097/spv.0000000000001957) (2027) | AUGS | 1 | AI read the summary |
+| [Radiation Therapy for Bladder Cancer: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2026.09.001) (2026) | ASTRO | 1 | AI read the summary |
+| [Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline (full text)](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf) (2025) | AUA/CUA/SUFU | 1 | AI saw it only in search results |
+| [STI-associated syndromes guide: Epididymitis](https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/sti-associated-syndromes/epididymitis.html) | Public Health Agency of Canada | 1 | AI saw it only in search results |
+| [Salvage Therapy for Prostate Cancer: AUA/ASTRO/SUO Guideline Part III: Salvage Therapy After Radiotherapy or Focal Therapy, Pelvic Nodal Recurrence and Oligometastasis, and Future Directions](https://doi.org/10.1097/ju.0000000000003890) (2024) | AUA/ASTRO/SUO | 1 | AI read the summary |
+| [Society of Interventional Radiology (SIR) 2026 Practice Guidance Document for Prostatic Artery Embolization](https://www.urotoday.com/recent-abstracts/endourology-urolithiasis/minimally-invasive-procedures/169553-society-of-interventional-radiology-sir-2026-practice-guidance-document-for-prostatic-artery-embolization.html?acm=_15514) (2026) | SIR | 1 | AI read the summary |
+| [Strategies to prevent catheter-associated urinary tract infections in acute-care hospitals: 2022 Update](https://doi.org/10.1017/ice.2023.137) (2023) | SHEA/IDSA/APIC | 1 | AI read the summary |
+| [The SUFU/AUA Guideline on Antibiotic Prophylaxis for Office-Based Urogynecology and Reconstructive Pelvic Surgery (URPS) Procedures](https://doi.org/10.1002/nau.70546) (2026) | SUFU/AUA | 1 | AI read the summary |
+| [Tumor risk in patients with differences in sex development (DSD) statements and recommendations from the first update of the German guideline for DSD](https://doi.org/10.1016/j.jpurol.2026.106267) (2026) | German DSD guideline group (not North American) | 1 | AI read the summary |
+| [Urologic guidelines for the care and management of people with spina bifida](https://doi.org/10.3233/prm-200712) (2020) | Spina Bifida Association | 1 | AI read the summary |
 
 </details>
 
@@ -872,5 +2884,13 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Use ultrasound rather than CT for suspected kidney stone pain? ([Emergency medicine](emergency-medicine.md))
+- Start testosterone in a man with symptoms and a low result? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))
+- Which hormone tests or repeat imaging does an adrenal mass found by chance need? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))
+- Order metabolic tests after a first kidney stone, or give diet advice only? ([Nephrology](nephrology.md))
+- Which treatment for bothersome urine leakage with coughing or exercise? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Add an androgen pathway drug when PSA rises on hormone therapy but scans show no spread? ([Oncology](oncology.md))
 - Give salvage radiation for a rising PSA after prostatectomy, and add hormone therapy? ([Oncology](oncology.md))
+- Remove the kidney first or give chemotherapy first for a child with a kidney tumor? ([Oncology](oncology.md))
+- Start a bone-strengthening drug in a man on long-term hormone therapy? ([Oncology](oncology.md))
 - Which treatment to add to hormone therapy plus an androgen pathway drug in new metastatic prostate cancer? ([Oncology](oncology.md))

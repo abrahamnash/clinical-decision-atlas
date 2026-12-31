@@ -1,0 +1,37 @@
+nephro-080	EAST rhabdomyolysis guideline exists; was Local policy	How hard to push fluids, and add bicarbonate, for muscle breakdown with rising creatinine?
+nephro-075	choosing a test is stage 3	Biopsy the kidney when acute kidney injury stays unexplained after urine tests and ultrasound?
+nephro-024	choosing a test is stage 3	Biopsy a transplanted kidney after a creatinine rise or adjust drugs first?
+nephro-013	choosing access type is stage 6, not delivery	Create a fistula, graft or tunneled catheter for planned hemodialysis?
+nephro-156	risk tool not validated to guide this treatment choice	Add a disease-targeted drug when IgA nephropathy leaks under 1 g of protein a day?
+nephro-190	no validated score for this choice	Which path when a willing living donor is not a match by blood group or antibodies?
+nephro-111	values decide; oversight C	Cut back kidney-protecting drugs in a frail older adult with falls and stable kidney disease?
+nephro-174	contraceptive choice rests on patient values; oversight C	Which contraceptive for a woman with advanced kidney disease, nephrotic syndrome or a transplant?
+nephro-027	screening rests on patient preference; oversight C	Screen an adult with polycystic kidney disease for brain aneurysm with MRI angiography?
+nephro-017	ACOG does not address this; KDIGO conference does	Advise a woman with advanced kidney disease to conceive now or wait until after transplant?
+nephro-022	OPTN allocation does not address referral; KDIGO does	Refer a patient with advanced kidney disease for transplant evaluation before dialysis?
+nephro-251	hypertension guideline does not address complement blockade	Lower blood pressure alone, or also block complement, when severe hypertension brings clotting damage?
+nephro-045	usual add-on SGLT2 inhibitor option missing	Start sparsentan for focal segmental glomerulosclerosis without nephrotic syndrome?
+nephro-041	guideline id	Intensify blood pressure drugs to a systolic target under 120 in an adult with kidney disease?
+nephro-108	guideline id	Which next drug for resistant high blood pressure when eGFR is under 30?
+nephro-010	guideline id	Is this adult with type 2 diabetes and early kidney disease at high risk of progressive kidney decline?
+nephro-042	guideline id	Start apixaban, warfarin or no anticoagulant for atrial fibrillation in a patient on dialysis?
+nephro-131	guideline id	Which first treatment for adult minimal change disease when high-dose steroids are risky?
+nephro-172	guideline id	Aim for a lower-than-usual blood pressure in a child with chronic kidney disease?
+nephro-053	guideline id	Switch the ACE inhibitor before conception in a woman with proteinuric kidney disease?
+nephro-018	guideline id	Is new hypertension with proteinuria in a pregnant patient with kidney disease preeclampsia?
+nephro-176	guideline id	Raise dialysis to near-daily sessions as soon as pregnancy is confirmed on dialysis?
+nephro-195	guideline id	Start plasma exchange when heavy urine protein returns soon after transplant for focal sclerosis?
+nephro-105	guideline id	Advise a lower-protein diet in advanced kidney disease?
+nephro-151	guideline id	Give desmopressin from the start with concentrated saline, or only if urine output surges?
+nephro-181	guideline id	Start with two hemodialysis sessions a week, or the usual three?
+nephro-158	guideline id	Give cyclophosphamide with steroids when IgA nephropathy shows many crescents and eGFR is falling?
+nephro-160	guideline id	Treat IgA nephropathy with sudden nephrotic syndrome as minimal change disease?
+nephro-089	guideline id	Transfuse a patient waiting for a kidney transplant, or raise hemoglobin another way?
+nephro-091	guideline id	Stop the stimulating agent after a new stroke, clot or cancer diagnosis?
+nephro-209	guideline id	Start steroid pulses for suspected lupus nephritis before the kidney biopsy?
+nephro-058	guideline id	Which drug to add to mycophenolate and steroids for active lupus nephritis?
+nephro-210	guideline id	Which first drug with steroids for lupus nephritis with crescents and fast-falling eGFR?
+nephro-031	guideline id	Start plasma exchange for anti-glomerular basement membrane disease already needing dialysis?
+nephro-246	guideline id	Start plasma exchange for suspected anti-basement membrane disease before the antibody result?
+nephro-078	guideline id	Add plasma exchange or high-cutoff dialysis to myeloma drugs for light chain kidney failure?
+nephro-067	guideline id	Which cause of thrombotic microangiopathy with kidney injury should be treated first?

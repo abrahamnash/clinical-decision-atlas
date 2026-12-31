@@ -1,0 +1,38 @@
+obstet-088	vulvar pain filed under adenomyosis problem	Which treatment for burning pain at the vaginal opening when tests find no infection?
+obstet-123	vasa previa filed under cord prolapse and rupture	Admit a patient whose fetal vessels cross the cervix, or keep her at home until planned cesarean?
+obstet-125	vasa previa filed under cord prolapse and rupture	Deliver at once or test the blood when bleeding starts as the waters break and the heart rate falls?
+obstet-138	first-line chemotherapy with immunotherapy option missing	Which treatment when endometrial cancer returns?
+obstet-163	planning place of birth is risk stage, not follow-up	Plan birth at a heart center when the fetus has a heart defect?
+obstet-193	choosing tests after exposure is stage 3	Start serial scans for fetal anemia after parvovirus contact?
+obstet-172	no validated model for this choice	Offer cesarean for a suspected large baby when the mother has diabetes?
+obstet-212	no validated model for this choice	Offer cesarean, induction or waiting when a very large baby is suspected without diabetes?
+obstet-039	no validated score for torsion with preserved flow	Go to surgery for suspected ovarian torsion when Doppler still shows blood flow?
+obstet-176	injectable progestin option missing	Which way to stop periods in a teenager with disability or before cancer treatment?
+obstet-181	penicillin allergy decides the antibiotic but was not an input	Give labor antibiotics when the group B strep result is unknown?
+obstet-227	COG is a trials group, not a guideline body	How much to remove when a teenager or young adult has a germ cell or borderline ovarian tumor?
+obstet-275	no SOGC recurrent loss guideline; ACOG addresses progesterone	Give progesterone in early pregnancy after repeated unexplained losses?
+obstet-243	two choices in one; third option answered neither	Which blood sugar test to use in polycystic ovary syndrome?
+obstet-038	values-driven palliative drug choice needs clinician decision	Which drug next when ovarian cancer returns within six months of platinum?
+obstet-135	guideline id	Offer hormone treatment instead of hysterectomy to a patient with early endometrial cancer who wants a child?
+obstet-185	guideline id	Do a cesarean for genital herpes near birth?
+obstet-023	guideline id	Move a pregnant patient with heart disease to a hospital with a cardiac team?
+obstet-191	guideline id	Treat bacteria in the urine in pregnancy when there are no symptoms?
+obstet-002	guideline id	Sample the uterine lining in a patient under 45 with irregular bleeding?
+obstet-090	guideline id	Operate on an ovarian mass in pregnancy or wait until after birth?
+obstet-092	guideline id	Follow, stop following or remove a simple ovarian cyst found after menopause?
+obstet-012	guideline id	Keep using the contraceptive injection despite bone loss or meningioma concerns?
+obstet-119	guideline id	Which contraceptive for a patient who has had breast cancer?
+obstet-192	guideline id	Treat for syphilis today on a first positive test in pregnancy?
+obstet-027	guideline id	When should a BRCA carrier have the tubes and ovaries removed?
+obstet-205	guideline id	Start hormone replacement after preventive removal of the ovaries in a gene carrier?
+obstet-230	guideline id	Drain a pelvic abscess now, or give intravenous antibiotics first?
+obstet-040	guideline id	Start antibiotics for mild pelvic tenderness before infection tests return?
+obstet-231	guideline id	Add an anti-leak sling at prolapse surgery for someone who doesn't leak now?
+obstet-252	guideline id	Remove the placenta by hand now, or wait, when it has not come out?
+obstet-046	guideline id	Which drug next when oxytocin has not stopped bleeding after birth?
+obstet-254	guideline id	Give fibrinogen early by clotting tests, or follow a fixed blood product ratio?
+obstet-263	guideline id	Which treatment first for severe premenstrual mood symptoms?
+obstet-282	guideline id	Treat a low thyroid-stimulating hormone found during severe pregnancy vomiting?
+obstet-289	guideline id	How long to monitor after a car crash or fall in the second half of pregnancy?
+obstet-304	guideline id	Treat fever, rash and low blood pressure during a period as toxic shock?
+obstet-307	guideline id	Which plan for yeast infections that keep coming back?

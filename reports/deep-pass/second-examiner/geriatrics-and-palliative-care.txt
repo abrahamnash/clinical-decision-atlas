@@ -1,0 +1,46 @@
+geriat-072	guideline id	Which bowel plan for daily stool leakage in a person with dementia?
+geriat-076	ATS statement gives no drug choice; ASCO dyspnea guideline does	Which first step for sudden severe breathlessness in the last days of life?
+geriat-080	stage: choosing a care plan, not dosing	Plan for a sudden fatal bleed at home, move to a hospice unit, or treat the vessel first?
+geriat-084	guideline id	Tell a teenager that the illness is terminal when parents object?
+geriat-090	guideline id	Write a no-CPR order over a family's objection when CPR would almost surely fail?
+geriat-095	guideline id	Let an older adult with doubtful capacity go home to an unsafe house?
+geriat-008	guideline id	Add brain imaging or a lumbar puncture when first tests do not explain delirium?
+geriat-104	guideline id	Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?
+geriat-016	guideline id	Stop dementia drugs in someone with advanced dementia?
+geriat-114	maturity 2 without a validated model for this treatment choice	Give an antidepressant for low mood in a person with dementia?
+geriat-116	guideline id	Switch or add when a first antidepressant fails in an older adult?
+geriat-118	guideline id	Stop an antidepressant once an older adult has recovered from depression?
+geriat-030	guideline id	Order a head CT after a ground-level fall in an older adult who looks well?
+geriat-132	maturity 2 without a validated model for choosing the help	Which help for an older adult who stopped going out from fear of falling?
+geriat-133	guideline id	Stop the anticoagulant after repeated falls in someone with atrial fibrillation?
+geriat-135	guideline id	Try a short steroid course or a stimulant for disabling fatigue in advanced cancer?
+geriat-035	guideline id	Send an older adult for geriatric assessment before elective major surgery?
+geriat-142	APA has no prolonged grief guidance; cited statement does not exist	Start an antidepressant or offer grief therapy when depression follows a death?
+geriat-037	APA has no prolonged grief guidance; cited statement does not exist	Refer a bereaved relative for grief therapy, or offer support and follow-up?
+geriat-144	APA has no such guidance; national suicide-loss guidelines exist	Which support after a death by overdose or suicide?
+geriat-038	guideline id	Refer for cataract surgery an older adult with poor vision who keeps falling?
+geriat-066	guideline id	Which hearing help for an older adult with hearing loss and early cognitive decline?
+geriat-148	guideline id	Offer inpatient rehabilitation after hip fracture to someone with dementia?
+geriat-156	guideline id	Is it time for hospice in end-stage liver disease with no transplant option?
+geriat-159	guideline id	Add pilocarpine for severe dry mouth in advanced cancer, or cut drugs and use mouth care?
+geriat-170	guideline id	Use a survival score before deciding on screening and long-term prevention drugs?
+geriat-180	guideline id	Screen an older adult with no complaints for memory problems at a yearly visit?
+geriat-184	label does not cover mild cognitive impairment; AAN guideline does	Try a cholinesterase inhibitor for mild cognitive impairment?
+geriat-186	ai_task: a keep-or-stop drug choice is recommend, not detect	Keep a bladder anticholinergic in someone who also takes a cholinesterase inhibitor?
+geriat-187	ai_task: a restart-or-wait choice is recommend, not classify	Restart a stopped drug when symptoms come back, or wait them out?
+geriat-069	guideline id	Stop statins and other preventive drugs when life expectancy is under a year?
+geriat-195	ACEP has no geriatric falls policy; its head injury policy exists	Send a resident to hospital after a fall with a possible head knock?
+geriat-201	guideline id	Lower a stable resident's antidepressant or anxiety drug at the required review?
+geriat-204	guideline id	Add an anti-inflammatory drug or a steroid for bone metastasis pain while awaiting radiation?
+geriat-208	guideline id	Which opioid for cancer pain when the liver is failing?
+geriat-059	guideline id	Test for bone infection under a deep pressure injury that will not heal?
+geriat-063	guideline id	Recommend against CPR for someone with advanced illness?
+geriat-062	guideline id	Refer to specialist palliative care, or manage symptoms and goals in the current team?
+geriat-232	cited drug-alternatives paper does not address itch work-up	Which cause to look for first when an older adult itches all over without a clear rash?
+geriat-233	maturity 2 without a validated classifier for this three-way call	Treat broken buttock skin as moisture damage, a pressure injury or a yeast rash?
+geriat-238	guideline id	Which plan for a person with dementia who is awake and walking all night?
+geriat-245	guideline id	Move guns out of the home of a bereaved older man with illness and low mood?
+geriat-247	guideline id	Is an ill older adult's wish for death a crisis, depression or a settled view?
+geriat-249	guideline id	Which first test for a slowly worsening unsteady walk of unknown cause in an older adult?
+geriat-251	guideline id	Scan the bladder for leftover urine before treating an older adult's leakage?
+geriat-252	ai_task: choosing what to do first is recommend, not detect	Fix reversible causes first, or start bladder treatment, for new leakage in an older adult?

@@ -1,0 +1,22 @@
+dental-and-oral-health: specialist review notes
+
+COUNTS
+252 rows read. Accepted as they stand 202. Fixed 47 (15 content or format, 32 guideline id only). Dropped 3 (rows 73, 187, 209, each a duplicate). Added 4.
+Commonest fault: a guideline on file fitted the row but no id was attached; next, near duplicates and "Local policy" where a US body covers the topic.
+
+LOOKUPS (6 web searches)
+1. Pearl Second Opinion BLE: FDA 510(k) K243230, cleared 9 May 2025, bone level measurement on bitewing and periapical X-rays. Row 137 confirmed. https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243230.pdf
+2. Diagnocat: FDA 510(k) K252934, aid to detect periapical radiolucency on permanent teeth in cone-beam CT. Row 234 confirmed. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252934.pdf
+3. Videa Dental AI: FDA 510(k) K251002, cleared 19 Sep 2025, bitewing, periapical and panoramic X-rays, age 3 and older. Row 212 confirmed. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251002.pdf
+4. DentalMonitoring: FDA De Novo DEN230035 (May 2024), remote monitoring of orthodontic treatment including aligner seating, over age 6, permanent teeth. Row 18 confirmed. https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN230035.pdf
+5. ISOO-MASCC-ASCO 2024 osteoradionecrosis guideline: hyperbaric oxygen largely unjustified; pentoxifylline plus tocopherol around extraction for higher-dose sites. Rows 70 and 73 merged on this basis. https://ace.asco.org/guidelines/197175 and https://society.asco.org/sites/new-www.asco.org/files/content-files/practice-and-guidelines/documents/2024-ORN-Summary-Table.pdf
+6. FDA 31 Oct 2025: swallowed fluoride not for children under 3 or those not at high risk; ADA and AAPD disagree on the under-3 limit. Row 47 option changed. https://www.fda.gov/news-events/public-health-focus/ingestible-fluoride-drug-products ; https://www.ada.org/about/press-releases/fluoride-supplements-for-children-3-and-younger
+Not looked up (from memory): ADA 2015 nonsurgical periodontitis guideline favoring low-dose doxycycline (row 139); ACP coverage of fixed restorations (rows 28, 29, 219); AASM/AADSM and Sjogren sources on the new rows.
+
+FOR A HUMAN SPECIALIST TO CHECK FIRST
+1. Row 47 (fluoride drops under age 3): FDA and ADA/AAPD conflict; confirm which position the Atlas should show.
+2. Rows 28, 29, 219: confirm the American College of Prosthodontists is an acceptable source, or revert to Local policy.
+3. Rows 160 and 162 both offer a BRAF-blocking drug for ameloblastoma; decide whether to keep both.
+4. Row 70 now carries the hyperbaric oxygen option from dropped row 73; check the wording against the 2024 guideline.
+5. Four new rows have maturity 1 and two cite bodies not in the guides folder (sleep apnea device, Sjogren testing).
+6. Row 45 (child tooth grinding) sits under "Childhood tooth decay"; rows 86, 174, 207, 79 remain "Local policy".

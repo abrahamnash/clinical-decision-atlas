@@ -1,0 +1,24 @@
+geriatrics-and-palliative-care: specialist review
+Rows 251. Accepted as they stand 214. Fixed 36 (31 guideline ids attached or corrected, 5 content). Dropped 1 (106, same as 155). Added 12. check.py review: OK.
+
+Content fixes: 157 (sedation was shown as a free substitute for aid in dying), 44 (lecanemab now has under-skin dosing), 58 (FDA label does not cover apathy; now Local policy), 62 and 68 (maturity 2 without a validated score; now 1).
+Added: amyloid confirmation test, antibody MRI swelling or bleeding, benzodiazepine taper, stopping cancer screening, hip fracture surgery timing, dialysis versus conservative care, osteoarthritis pain drug, cutting insulin or sulfonylurea, electroconvulsive therapy referral, memory screening, cannabis in advanced cancer, discharge home versus nursing facility.
+
+Lookups (9 searches)
+- Dextromethorphan-bupropion approved 30 Apr 2026 for agitation in Alzheimer dementia; row 52 is current. https://fda.gov/news-events/press-announcements/fda-approves-first-non-antipsychotic-drug-treat-agitation-associated-dementia
+- Ceribell Delirium Monitor System, 510(k) K251936, 8 Dec 2025: aid to screening and monitoring delirium in adults in critical care; row 35 maturity 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251936.pdf
+- APA delirium guideline 2025: dexmedetomidine suggested in surgery and ventilated ICU patients; melatonin and ramelteon suggested against; row 31 consistent. https://www.psychiatry.org/News-room/News-Releases/APA-Published-Updated-Guideline-for-Delirium
+- Four FDA-cleared Alzheimer blood tests by Aug 2026 (Lumipulse ratio May 2025, Elecsys pTau181 Oct 2025, PrecivityAD2 and Elecsys pTau217 Aug 2026); new row added. https://www.fda.gov/news-events/press-announcements/fda-clears-first-blood-test-used-diagnosing-alzheimers-disease ; https://www.alz.org/news/2026/fda-clearance-elecsys-ptau217-blood-test-alzheimers
+- Lecanemab: under-skin starter dose approved July 2026; FDA requires an extra MRI before the third infusion. https://www.alz.org/alzheimers-dementia/treatments/lecanemab-leqembi ; https://www.fda.gov/media/188468/download
+- Ponsegromab still not FDA approved for cancer cachexia; row 94 unchanged. https://oncodaily.com/drugs/ponsegromab-cachexia-2026
+- No 2026 Beers Criteria found; 2023 edition with 2025 alternatives list still current. https://pubmed.ncbi.nlm.nih.gov/37139824/
+- Joint benzodiazepine tapering guideline (ASAM with AGS and others, 2025): consider tapering in most adults 65 and over. https://pmc.ncbi.nlm.nih.gov/articles/PMC12463801/
+- CMS GUIDE dementia model still running (year three of eight); memory care residents no longer eligible. https://www.cms.gov/sites/default/files/2026-07/mln7172818-guiding-improved-dementia-experience-model.pdf
+
+For a human specialist to check first
+1. Rows 95, 96, 132, 175, 216, 217 and now 58 stay "Local policy"; I know of no North American guideline, but confirm.
+2. Row 157: Canadian waiver of final consent and US self-administration routes vary by province and state; legal review needed.
+3. New antibody rows and row 44: labels changed twice in 2025-2026; recheck MRI schedule and dosing routes against current labels.
+4. Row 41 (BrainSee) and row 35 (Ceribell): confirm intended-use wording against FDA summaries before any tool planning.
+5. Vaccines for older adults (RSV, shingles, pneumococcal) have no row here; confirm another specialty file covers them.
+6. Guides B10, B13, B15, B16, C11-C16 were never opened in full; ids on rows 114-116, 139 and 250 rest on titles and search extracts.

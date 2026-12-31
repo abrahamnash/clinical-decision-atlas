@@ -1,0 +1,31 @@
+urolog-060	guideline id	Send a man with prostate cancer and new back pain or leg weakness for emergency spine MRI?
+urolog-076	Treatment choice after tests; stage 6 not 2	Which fast hormone treatment for untreated prostate cancer threatening the spine or kidneys tonight?
+urolog-085	guideline id	Treat a positive urine culture in a patient with a long-term catheter and no symptoms?
+urolog-092	Drainage option did not answer drug question; drug classes missing	Which first antibiotic for a kidney or complicated urinary infection needing hospital care?
+urolog-104	Filed under enlarged prostate; the decision is cancer management	Watch, test further or treat when cancer is found in tissue removed for an enlarged prostate?
+urolog-010	Missing urethral alprostadil, pill switch and testosterone for a listed input	Which next step when pills fail for erectile dysfunction?
+urolog-012	guideline id	Take a patient with scrotal or perineal pain and skin change to surgery now?
+urolog-120	guideline id	Go back to surgery within a day after the first removal of dead tissue?
+urolog-016	Sex sets the guideline risk group; missing from inputs	Which tests for microscopic blood in the urine: repeat urinalysis, or cystoscopy with imaging?
+urolog-017	Treatment choice after tests; stage 6 not 2	Drain an infected, blocked kidney tonight by stent or nephrostomy tube?
+urolog-130	guideline id	Which next step when fever persists days after an infected, blocked kidney was drained?
+urolog-132	Choosing a test is stage 3	Order a kidney CT for a child with blood in the urine after a blow or fall?
+urolog-136	Treatment choice after CT; stage 6 not 2	How to stop sudden bleeding from a kidney tumor tonight?
+urolog-139	guideline id	Remove the kidney in metastatic kidney cancer before drugs, after drugs or not at all?
+urolog-141	guideline id	Treat or watch a fatty benign kidney tumor that has not bled?
+urolog-145	Treatment choice after tests; stage 6 not 2	Drain tonight or remove the stone first when a stone blocks an only kidney without fever?
+urolog-157	guideline id	Start testosterone in a man with past prostate cancer and low testosterone?
+urolog-027	guideline id	Continue, reduce or stop testosterone when red blood cell levels or PSA rise?
+urolog-066	guideline id	Drain kidneys blocked by advanced pelvic cancer, or focus on comfort?
+urolog-162	guideline id	Which next drainage when a ureteral stent fails in advanced cancer?
+urolog-031	Adjuvant immunotherapy rests on values; oversight C like sister rows	Start immunotherapy after bladder removal when tumor DNA is found in the blood?
+urolog-068	guideline id	Biopsy a penile sore or plaque that has not healed, or treat as inflammation first?
+urolog-185	guideline id	Which treatment for precancer of the penis?
+urolog-197	No validated model for this choice; maturity 1	Hold treatment until symptoms in a man over 75 or frail with localized prostate cancer?
+urolog-199	Wrong problem; CUA report on radiation cystitis bleeding exists	Which treatment for bladder bleeding that starts years after pelvic radiation?
+urolog-220	guideline id	Treat bacteria in the urine, or give no antibiotic, before a urology office procedure?
+urolog-235	guideline id	Start testosterone in a man with low levels after testicular cancer treatment?
+urolog-238	guideline id	Operate on a teenager with suspected torsion when no parent can be reached?
+urolog-241	Choosing a test is stage 3	Test for adrenal hyperplasia today when no testis is felt in a newborn who looks male?
+urolog-252	A society statement covers this; not Local policy	Repair a hole between bladder and vagina early, or try catheter drainage first?
+urolog-254	Choosing a test is stage 3	Order an emergency spine MRI for a woman or young adult with new urinary retention?

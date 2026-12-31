@@ -1,0 +1,34 @@
+genera-001	missing ordinary local route: administrator or ethics service	Go ahead with emergency surgery when the patient cannot consent and no family is found?
+genera-069	real guideline exists; SAGES covers bedside laparoscopy in ICU	Look inside the belly at the bedside when an ICU patient is too unstable for CT?
+genera-070	guideline id	Observe, close by scope or operate for free air after endoscopy or colonoscopy?
+genera-005	guideline id	Scan, observe or discharge an adult with possible appendicitis based on a risk score?
+genera-007	guideline id	Use MRI or go straight to laparoscopy for suspected appendicitis in pregnancy?
+genera-006	guideline id	Which next test when ultrasound is unclear for appendicitis in a child?
+genera-083	guideline id	Remove or leave an appendix that looks normal at surgery for suspected appendicitis?
+genera-088	guideline id	Order breast MRI or remove the duct for bloody nipple discharge with normal imaging?
+genera-100	guideline id	Stop the massive transfusion protocol now, or keep fixed-ratio blood packs coming?
+genera-021	guideline id	Get an urgent contrast study or go straight to surgery for green vomiting in a newborn?
+genera-024	source topic misnamed; ASMBS document is on internal hernia	Go to diagnostic laparoscopy when CT is unclear for belly pain after gastric bypass?
+genera-113	no WTA small bowel obstruction algorithm exists	Explore or try tube drainage first for small bowel blockage with no past surgery or hernia?
+genera-115	no WTA small bowel obstruction algorithm exists; AAST covers it	Keep waiting or operate when an adhesive blockage has not opened after several days?
+genera-227	wrong problem: pseudo-obstruction is not a bowel surgery complication	Give neostigmine, decompress by scope or operate for a ballooned colon without blockage?
+genera-148	source covered only sickle cell; SAGES addresses silent gallstones	Remove a gallbladder with silent stones because of another risk?
+genera-152	guideline id	Operate, drain or avoid surgery for acute cholecystitis in a patient with cirrhosis?
+genera-034	guideline id	Remove the gallbladder this admission or weeks later after gallstone pancreatitis?
+genera-161	guideline id	Add preventive mesh when making a permanent colostomy?
+genera-167	guideline id	Support, repair, move or close when a hernia forms beside a stoma?
+genera-040	guideline id	Repair a belly wall hernia now or improve weight, smoking and diabetes first?
+genera-165	guideline id	Repair an umbilical hernia in cirrhosis with ascites now, or control the fluid first?
+genera-185	guideline id	Resect bowel when heavy lower gut bleeding continues after scope and embolization?
+genera-186	guideline id	Screen an injured patient for risky alcohol use and counsel before discharge?
+genera-044	guideline id	Order whole-body CT or only selected scans for a stable adult after a high-energy crash?
+genera-194	guideline id	Return for a second look within a day, or wait for signs of spread, after first debridement?
+genera-195	guideline id	Stop toxin-blocking and broad antibiotics after debridement of necrotizing infection, or continue?
+genera-213	real guideline exists: EAST addresses repeat pelvic angiography	Repeat angiography when a pelvic fracture keeps bleeding after embolization or packing?
+genera-216	real guideline exists: EAST covers back and flank stab wounds	Scan, observe or operate for a stab wound to the flank or back?
+genera-237	guideline id	Treat or watch a splenic artery aneurysm in someone who may become pregnant?
+genera-238	guideline id	Give spleen-removal vaccines before surgery, before discharge or at a later visit?
+genera-056	guideline id	Open this surgical wound or recheck it tomorrow?
+genera-243	guideline id	Do a camera look inside the belly before treating stomach cancer that seems removable?
+genera-247	guideline id	Remove part or all of the stomach, and how many nodes, for curable stomach cancer?
+genera-239	options were combinable, not rivals; no watch option	Scan for a portal vein clot when pain or fever follows spleen removal?

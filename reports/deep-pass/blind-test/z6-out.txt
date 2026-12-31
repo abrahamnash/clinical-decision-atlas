@@ -1,0 +1,23 @@
+z6-01|Right|Real prenatal genetics decision; anomaly pattern, trio samples and turnaround change yield; options complete; ACMG 2020 and ACOG sources current.|
+z6-02|Needs a fix|Real lab decision, but differential omits congenital mild hemophilia A and lupus anticoagulant; NBDF has no acquired hemophilia diagnostic guideline.|Add inputs/options: lupus anticoagulant screen, VWF:FVIII binding (type 2N) assay and F8 genotyping; replace NBDF source with International recommendations on acquired hemophilia A (Tiede 2020).
+z6-03|Right|Persistent fever after source control prompts re-imaging and source reassessment; inputs and options realistic; SIS 2017 and IDSA 2024 current.|
+z6-04|Needs a fix|Pseudocholinesterase deficiency is real, but plasma is discouraged and neostigmine can prolong block; supportive ventilation is near-universal.|Reword reversal option to "neostigmine only for confirmed phase II block with fade, after expert advice"; mark plasma as rarely justified; add "send cholinesterase activity and dibucaine number, counsel family"; stage 6.
+z6-05|Right|Matches ACOG/SMFM stillbirth guidance: 39 weeks default, early term after counseling for anxiety; inputs and options appropriate.|
+z6-06|Right|Ischemic evaluation of new HFrEF is guideline-based; inputs change modality; options adequate though stress imaging could be named.|
+z6-07|Needs a fix|Current: oveporexton approved August 2026, launched November 2026; but key label facts missing and AASM 2021 predates the drug.|Add inputs: strong CYP3A inhibitor use (contraindicated), age 18 or over, confirmed type 1 narcolepsy, urinary symptoms; note AASM guideline predates orexin agonists; split pitolisant (treats cataplexy) from solriamfetol (does not).
+z6-08|Right|Stage I small cell: resection, SBRT or chemoradiation are the real options; node staging and fitness decide; sources current.|
+z6-09|Needs a fix|Question asks about adding systemic therapy, yet no option offers it; IMWG has no plasmacytoma treatment guideline.|Add option "radiation plus adjuvant systemic therapy or trial for high-risk features (clonal marrow cells, abnormal light chain ratio)"; cite European expert panel (Caers 2018) with NCCN; oversight C.
+z6-10|Right|Thoracotomy for ongoing chest tube bleeding is core trauma decision; output thresholds and physiology decide; WTA hemothorax algorithm exists.|
+z6-11|Right|EXTRIP lithium advises serial levels after dialysis for rebound; inputs and options match toxicology practice.|
+z6-12|Right|Route of benign hysterectomy is a real, guideline-covered choice; inputs and options complete, including non-surgical alternative.|
+z6-13|Right|Canadian guideline advises referral by one month if recovery incomplete; Horner sign and hand function correctly drive urgency.|
+z6-14|Right|Adjuvant analgesic choice for cancer neuropathic pain is real; organ function, falls and tamoxifen interaction change choice; NCCN current.|
+z6-15|Right|Rupture risk versus repair risk is the key decision; PHASES and UIATS support maturity 2; AHA/ASA 2015 remains current, SNIS-endorsed.|
+z6-16|Right|Cumulative adenoma count thresholds drive polyposis panel testing under NCCN and ACG; inputs and options appropriate.|
+z6-17|Right|Options reflect 2024 multisociety guidance replacing 2023 ASA hold advice; escalation phase, symptoms and dose correctly drive risk.|
+z6-18|Right|Guideline permits IPF diagnosis without biopsy on UIP pattern; Fibresolve De Novo authorized 2024 as adjunct before invasive testing.|
+z6-19|Right|Seizure versus syncope is a real diagnostic fork; listed history items and ECG discriminate; validated scores exist; clinician decides.|
+z6-20|Right|Hypogonadism after testicular cancer is common; fertility wishes, hematocrit and confirmed levels properly drive treatment; sources current.|
+z6-21|Right|Empiric antibiotics in febrile transplant recipients is a real emergency decision; time since transplant and immunosuppression intensity matter.|
+z6-22|Right|Dialysis in severe chronic hyponatremia risks overcorrection; listed strategies are those actually used; no society guideline, so local policy acceptable.|
+z6-23|Right|Matches APA 2023: therapy with fluoxetine initially or if minimal response by six weeks; inputs and options appropriate.|

@@ -1,0 +1,34 @@
+Emergency medicine: specialist review of the deep pass
+
+Counts: 376 rows read. 310 accepted as they stand, 56 fixed, 1 dropped, 8 added. Check: OK.
+
+What the fixes were
+- 20 rows used 'predict' with no validated probability model behind them; set to 'recommend'.
+- 5 rows used 'detect' where the question asks which action to take; set to 'recommend'.
+- 13 questions began with How, What, Why, Where or In; reworded to start with a verb or Which.
+- 8 rows had seven inputs; cut to six.
+- 6 rows claimed maturity 2 with no score or model for that question; set to 1.
+- Atrial fibrillation cardioversion: added hours since onset and stroke risk score as inputs.
+- Bacterial meningitis: added steroid with the first antibiotic dose to the option.
+- Two stop-resuscitation rows changed from kind proc to goal; one shoulder row moved to the shared problem name.
+- Dropped row 376 (child needing stitches), same question as row 267.
+- Added: bedside eyelid tendon release for orbital pressure, vasopressor by arm vein, tranexamic acid in trauma, pelvic binder, abnormal vital signs at discharge, late culture or imaging call-back, high glucose without crisis, after-hours suspected leg clot.
+
+Facts looked up
+1. Andexanet (Andexxa) left the US market on 22 Dec 2025 after the FDA judged risks to outweigh benefits; row 63 rightly omits it. https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa
+2. Queen of Hearts (Powerful Medical) holds an FDA De Novo, DEN250044, for ECG findings of acute coronary syndrome including STEMI equivalents, with cardiology review required; row 84 maturity 3 stands. https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250044.pdf
+3. AHA 2025 adult advanced life support: pad vector change and double sequential shocks after three failed shocks are class 2b (usefulness not established); row 71 keeps them as options behind standard care. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support
+4. American Headache Society 2025 emergency migraine update: intravenous prochlorperazine and greater occipital nerve block are "must offer"; hydromorphone "must not offer"; rows 307 to 309 agree. https://americanheadachesociety.org/research/library/2025-er-migraine-guidelines-provide-clear-direction-for-clinicians
+5. AHA 2025 special circumstances: benefit of intravenous calcium in arrest from suspected high potassium is "not well established" (2b); rows 74 and 177 kept as open decisions. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation
+6. AHA 2025 basic life support: adults and children who are choking get back blows first, then abdominal thrusts; rows 202 and 355 are worded correctly. https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival
+7. ACC/AHA 2023 atrial fibrillation guideline: for onset under 48 hours, imaging before cardioversion may be considered at stroke score 2 or more; benefit uncertain under 12 hours with score 0 to 1. Drove the fix to row 56. https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842/table/T68
+8. AHA/ACC 2026 acute pulmonary embolism guideline introduces clinical categories A to E; A and most of B go home; row 276 already uses "clinical severity category". https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know
+9. NAEMSP/ACEP/ACS-COT 2025 joint statement on tranexamic acid in trauma exists and supports the new row. https://pmc.ncbi.nlm.nih.gov/articles/PMC12363306/
+
+What a human specialist should check first
+1. Head injury CT and discharge rows (243, 244, 247, 248, 253) sit at oversight B; decide whether anticoagulated patients belong at C.
+2. Maturity 3 rows 262 (GE Critical Care Suite) and 293 (Sepsis ImmunoScore) were not re-opened in this pass; confirm intended use against the question wording.
+3. Rows whose source is "Local policy" (about 30, including four of the new rows): find a North American body or accept the gap.
+4. Four older-adult discharge rows (20, 28, 159, 350) overlap in practice; consider merging to two.
+5. Row 308 lists valproate as a second-line migraine option; confirm its level in the 2025 Headache Society update.
+6. Poisoning, burns, stroke treatment and first seizure are owned by other specialties; confirm emergency medicine needs no cross-reference rows.

@@ -1,0 +1,35 @@
+medication-safety-and-care-transitions: review notes
+
+COUNTS
+245 rows read. Accepted as they stand 168. Fixed 76. Dropped 1. Added 9. check.py review: OK (2 abbreviation notes on pre-existing wording: SGLT2, GLP-1).
+Of the 76 fixes, 69 only attach a guideline id already on file; 7 change content:
+ 4 biologics removed (overlapped row 26); 88 source to AHA statin interaction statement (B14); 136 oversight B to C (spinal cord option);
+ 148 limited to chemotherapy (read the same as row 117); 156 id corrected to A18 plus C7; 212 and 229 missing ids attached.
+Dropped 86 (alert tuning for all users: a system policy, no patient facts).
+Added: heparin-induced low platelets; own insulin pump and sensor in hospital; starting buprenorphine or methadone in hospital;
+ timing of anticoagulant restart after a gut bleed; warfarin major-bleed reversal; stopping a hospital-started acid blocker at discharge;
+ linezolid with serotonin drugs; stopping medicines at comfort care; digoxin antibody.
+
+FACTS LOOKED UP (5 searches, no pages fetched)
+1. Andexxa (andexanet alfa): FDA safety communication 18 Dec 2025; US sales ended 22 Dec 2025; licence withdrawal requested. Row 28 (prothrombin complex, no andexanet option) is current.
+   https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa
+   https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication
+2. eCARTv5 Clinical Deterioration Suite: 510(k) K233253, decision 21 Jun 2024; adult ward patients; aids in identifying patients likely to deteriorate. Row 233 maturity 3 stands.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?id=K233253
+3. Bayesian Health Sepsis Flagging Device: 510(k) K250680, decision 30 Apr 2026, product code SAK. Row 234 maturity 3 stands.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K250680
+4. Molnupiravir (Lagevrio) is still only under emergency authorization; HHS announced 30 Jun 2026 that the COVID-19 drug declarations end in one year. Rows 89 and 229 left as they are; the molnupiravir option in 229 will expire about mid-2027 unless approved.
+   https://www.healio.com/news/primary-care/20260630/hhs-terminates-covid19-emergency-use-authorization-declarations
+5. AGS Beers Criteria: 2023 remains the current edition; the 2025 alternatives list (B4) is the latest companion. No change.
+   https://pubmed.ncbi.nlm.nih.gov/37139824/
+
+NOT VERIFIED
+Guides A10 (ACC 2026 oral anticoagulant statement), A30 (CHEST 2026 bleeding guideline) and A13 (ADA 2027) were taken from the writers' files; I did not open them. New-row sources with no id on file (ASH heparin-induced thrombocytopenia, ASAM opioid use disorder, AGA acid blocker de-prescribing, ACG bleeding on antithrombotics) are from my own knowledge, not looked up.
+
+A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. The seven "Local policy" rows (6, 21, 56, 58, 124, 140, 159): I found no North American guidance on file that fits; row 21 (heparin test after apixaban or rivaroxaban) is the likeliest to have one.
+2. Rows 187 and 235 (family worried / nurse worried, score normal) share options; kept as two because the actor differs. Merge if one tool would serve both.
+3. Row 229 molnupiravir option and row 89 "another antiviral" against the 2027 end of emergency authorization.
+4. Row 180: offering buprenorphine to a patient who may have methadone on board; safe only with the withdrawal and last-dose facts listed.
+5. Maturity 2 on rows 47 (newborn gentamicin), 103 (head CT after ward fall) and 139 (skipping night vital signs): the named scores were not validated in exactly these settings.
+6. Opioid safety now has 14 rows and Discharge planning 12; trim if a per-problem cap applies.

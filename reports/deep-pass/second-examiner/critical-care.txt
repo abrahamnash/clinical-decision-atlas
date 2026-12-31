@@ -1,0 +1,43 @@
+critic-001	guideline id	Start dialysis now without an emergency trigger, or watch and wait?
+critic-002	guideline id	Continuous or intermittent dialysis for this unstable patient?
+critic-076	guideline id	Continue full organ support in acute-on-chronic liver failure when transplant is not an option?
+critic-093	guideline id	Intubate a child with severe croup, or give more nebulized epinephrine?
+critic-016	guideline id	Is new fever with a central line in place a line infection that needs line removal?
+critic-114	guideline id	Place a long arm line, a midline or a small neck line when kidney disease is advanced?
+critic-017	guideline id	Give blood thinner injections to prevent clots, or use compression devices for now?
+critic-139	guideline id	Activate massive transfusion for a bleeding child, or give weight-based blood step by step?
+critic-056	guideline id	Control rate, restore rhythm or only treat the trigger for new atrial fibrillation in sepsis?
+critic-143	guideline id	Start full anticoagulation for atrial fibrillation that first appeared during sepsis?
+critic-144	guideline id	Which drug to slow fast atrial fibrillation in a patient on a vasopressor?
+critic-021	guideline id	Move a deteriorating ward patient to ICU now, or treat on the ward with early review?
+critic-146	guideline id	Which step when a rapid response call finds dementia, organ failure and no treatment limits on file?
+critic-151	guideline id	Take a simple tube sample or a bronchoscopy sample for suspected ventilator pneumonia?
+critic-026	guideline id	Does new fever with a changed chest X-ray mean ventilator-associated pneumonia?
+critic-153	guideline id	Treat thick secretions and fever in a ventilated patient when the chest X-ray is clear?
+critic-154	guideline id	Treat yeast grown from a breathing tube sample?
+critic-028	guideline id	Stop or narrow antibiotics now that cultures and procalcitonin are back?
+critic-030	guideline id	Set a no-resuscitation or no-intubation order for this admission?
+critic-170	guideline id	Plan donation after circulatory death when death within the time limit is uncertain?
+critic-173	guideline id	Order urgent brain imaging when a patient stays drowsy or weak after an eclamptic seizure?
+critic-178	guideline id	Accept high carbon dioxide or lower oxygen in a ventilated pregnant patient?
+critic-041	guideline id	Go for source control within hours, or keep stabilizing first?
+critic-202	guideline id	Keep giving fluid or vasopressor when lactate stays high but skin refill has recovered?
+critic-237	guideline id	Place an arterial line, or manage a low-dose vasopressor with a cuff?
+critic-206	guideline id	Dialyze for life-threatening high calcium, or rely on fluids and drugs?
+critic-208	guideline id	Replace low phosphate by vein, or by tube, when it may be weakening breathing?
+critic-063	guideline id	Use phenobarbital or escalating benzodiazepines for severe alcohol withdrawal in ICU?
+critic-065	guideline id	Place a brain pressure monitor in a comatose patient with severe head injury?
+critic-044	guideline id	Does the bedside EEG show ongoing silent seizures needing treatment escalation?
+critic-068	guideline id	Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first?
+critic-089	cited guideline does not address stopping a prone session early	Turn a prone patient back early when a complication develops?
+critic-009	stage: intubation is a treatment choice, not triage	Intubate now, or continue high-flow oxygen or mask ventilation a little longer?
+critic-022	no validated model for this choice; options are actions	Offer ICU to a very frail older adult with a reversible acute illness?
+critic-018	stage: ordering a test is stage 3	Order head CT or EEG for an ICU patient who stays confused or fails to wake?
+critic-150	input was not a patient or unit fact	Give preventive mouth, gut or inhaled antibiotics to ventilated patients?
+critic-027	predict without a validated score; guideline id added	Cover resistant staph and Pseudomonas empirically in this new ICU infection?
+critic-162	prone compressions sit in the basic life support part	Start compressions face down or turn the patient first when a proned patient arrests?
+critic-059	stage: treatment choice, not triage; guideline id added	Intubate electively in Guillain-Barré or myasthenic crisis as breathing capacity falls?
+critic-220	stage: decision made while monitoring mask treatment	Intubate when mask ventilation has not lowered carbon dioxide in a COPD flare?
+critic-226	IDSA/PIDS guideline sets ICU criteria; CPS alone does not	Move a child with severe pneumonia to ICU or a children's hospital?
+critic-232	stage: ongoing treatment review, not discharge or follow-up	Continue or limit treatment after weeks of seizures that resist anesthetics?
+critic-238	stage: treatment choice, not first-contact triage	Replace the tube after a patient pulls it out, or watch without it?

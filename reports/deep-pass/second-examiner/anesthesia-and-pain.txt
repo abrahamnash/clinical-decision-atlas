@@ -1,0 +1,36 @@
+anesth-071	guideline id	Use sedation or general anesthesia for stroke clot removal?
+anesth-077	guideline id	Add cement or tumor ablation to radiation for a painful spine metastasis without cord pressure?
+anesth-086	guideline id	Do a young child's tonsil surgery at a surgery center or in a hospital?
+anesth-087	guideline id	Send a child with heart disease to a heart center for a non-heart operation?
+anesth-089	guideline id	Go ahead when an older child refuses anesthesia but the parents agree?
+anesth-098	guideline id	Add a geriatric team or a structured prevention program for an older surgical patient?
+anesth-059	guideline id	Give an antipsychotic to an agitated, confused older adult in the recovery room?
+anesth-111	guideline id	Which anesthetic plan for an adult with myotonic dystrophy or another inherited muscle disease?
+anesth-017	guideline id	Which induction drug suits a patient in shock who needs emergency surgery?
+anesth-118	guideline id	Start with a multidisciplinary program or nerve blocks for chronic pelvic pain?
+anesth-061	guideline id	Add drugs or a mechanical pump when the heart fails to come off bypass?
+anesth-122	guideline id	Which step first when lung artery pressure surges and the right heart fails under anesthesia?
+anesth-125	guideline id	Return to bypass for a valve leak or new wall motion problem on echo before the chest closes?
+anesth-133	guideline id	Go to emergency cesarean when the baby's heart slows soon after a spinal or epidural dose?
+anesth-167	guideline id	Which block for knee replacement when the patient must walk the same day?
+anesth-064	guideline id	Which first drug for painful diabetic nerve damage in the feet?
+anesth-173	guideline id	Which pain plan for emergency surgery while naltrexone still blocks opioids?
+anesth-174	guideline id	Give methadone once daily, split into smaller doses or by vein around major surgery?
+anesth-183	guideline id	Give an anti-inflammatory drug for pain after bowel resection?
+anesth-036	guideline id	Use suzetrigine instead of an opioid for moderate to severe acute pain?
+anesth-192	guideline id	Keep an insulin pump running during surgery, or switch to an insulin infusion?
+anesth-193	guideline id	Lower the long-acting insulin dose the night before fasting surgery?
+anesth-194	guideline id	Stop a blood thinner before elective surgery, and bridge with heparin or not?
+anesth-039	guideline id	Treat a silent troponin rise after surgery as heart injury, or search for another cause?
+anesth-214	guideline id	Call the stroke team for new one-sided weakness or speech trouble in recovery?
+anesth-045	guideline id	Order an urgent head scan when a patient does not wake after anesthesia?
+anesth-057	guideline id	Transfuse red cells now during surgery, or hold off?
+anesth-246	guideline id	Use local or general anesthesia to repair a ruptured abdominal aortic aneurysm?
+anesth-215	guideline id	Give a blood pressure drug for very high pressure in recovery, or treat the trigger first?
+anesth-070	stage and kind wrong: this chooses a procedure	Split a long face-down spine operation into stages to lower the risk of blindness?
+anesth-121	valve guideline is silent on anesthesia type	Use light sedation or general anesthesia for a transcatheter aortic valve?
+anesth-119	specific antidote option was missing	Go ahead with urgent heart surgery soon after a direct oral anticoagulant dose?
+anesth-205	no validated model for bed choice	Book an ICU, step-down or ward bed after major surgery?
+anesth-044	no validated score for this question	Act on a flattening carbon dioxide trace when oxygen level is still normal?
+anesth-140	cited guideline does not address arterial line placement	Place an arterial line before induction, after it, or rely on the arm cuff?
+anesth-206	current ACG cirrhosis surgery guideline not cited	Go ahead with planned nonliver surgery in a patient with cirrhosis?

@@ -3,11 +3,30 @@ Allergy and immunology,Give an oral penicillin challenge without skin testing fi
 Allergy and immunology,Give an oral penicillin challenge without skin testing first?,Medication safety and care transitions,Drug allergy
 Allergy and immunology,Give cefazolin before surgery to a patient who reports a severe penicillin allergy?,Anesthesia and pain,Allergy during anesthesia
 Allergy and immunology,Give cefazolin before surgery to a patient who reports a severe penicillin allergy?,General surgery and trauma,Wound infection
+Allergy and immunology,Slow the drip or stop it when vancomycin or an opioid causes flushing and itch?,Medication safety and care transitions,Drug allergy
+Allergy and immunology,Test an infant with severe eczema before peanut is first eaten?,Nutrition and obesity medicine,Infant feeding problems
+Allergy and immunology,Which pain reliever is safe after hives or swelling from an anti-inflammatory tablet?,Medication safety and care transitions,Drug allergy
 Anesthesia and pain,Continue buprenorphine at full dose through major surgery?,Medication safety and care transitions,Medicines around surgery
+Anesthesia and pain,Continue or taper an opioid and a benzodiazepine that a patient takes together?,Psychiatry and addiction,Sedative dependence
+Anesthesia and pain,Delay elective major surgery to treat anemia found at the preoperative visit?,Hematology and transfusion,Iron deficiency anemia
+Anesthesia and pain,Delay elective major surgery to treat anemia found at the preoperative visit?,Orthopedics and sports medicine,Planning joint replacement
+Anesthesia and pain,Delay elective major surgery to treat anemia found at the preoperative visit?,Primary care and prevention,Before-surgery visit
+Anesthesia and pain,Give extra steroid cover for surgery to a patient on long-term prednisone?,Medication safety and care transitions,Medicines around surgery
 Anesthesia and pain,Give lipid emulsion for a seizure or odd heart rhythm after a nerve block?,Toxicology and poisoning,Local anesthetic toxicity
+Anesthesia and pain,"Give tranexamic acid before major surgery to a patient with a past clot, stent or seizures?",Orthopedics and sports medicine,After joint replacement
+Anesthesia and pain,"How many opioid tablets, if any, to send home with an opioid-naive adult after surgery?",Medication safety and care transitions,Opioid safety
 Anesthesia and pain,Offer a nerve block or implanted spinal pump when cancer pain defies opioids?,Geriatrics and palliative care,Pain in serious illness
+Anesthesia and pain,Postpone elective surgery or stop antiplatelet drugs soon after a coronary stent?,Medication safety and care transitions,Medicines around surgery
+Anesthesia and pain,Postpone elective surgery to improve a high A1c found weeks before the operation?,Primary care and prevention,Before-surgery visit
 Anesthesia and pain,Postpone elective surgery when an SGLT2 inhibitor was not stopped in time?,Medication safety and care transitions,Medicines around surgery
-Cardiology,Choose a mechanical or tissue valve in a middle-aged adult needing valve replacement?,"Heart, chest and vascular surgery",Aortic valve disease
+Anesthesia and pain,Stop a blood thinner before a spine injection or stimulator trial?,Rehabilitation medicine,Low back pain
+Anesthesia and pain,"Treat a swollen, painful limb after injury as complex regional pain syndrome?",Rehabilitation medicine,Complex regional pain
+Anesthesia and pain,Use succinylcholine or rocuronium for rapid intubation?,Critical care,Acute respiratory failure
+Anesthesia and pain,Which pain drug for a child going home after tonsil surgery?,Medication safety and care transitions,Children's medicines
+Cardiology,Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?,Critical care,Pulmonary embolism
+Cardiology,Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?,Hematology and transfusion,Venous thromboembolism
+Cardiology,Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?,Pulmonology and sleep,Pulmonary embolism
+Cardiology,Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?,Radiology,Pulmonary embolism
 Cardiology,Choose transcatheter or surgical valve replacement for severe aortic stenosis?,"Heart, chest and vascular surgery",Aortic valve disease
 Cardiology,"Continue, change or stop a QT-prolonging drug when the corrected QT interval lengthens?",Medication safety and care transitions,QT prolongation
 Cardiology,Delay noncardiac surgery because of a recent coronary stent?,Anesthesia and pain,Preoperative risk
@@ -15,37 +34,61 @@ Cardiology,Go on to right heart catheterization when an echocardiogram suggests 
 Cardiology,Implant a long-term heart pump or wait for a transplant in end-stage heart failure?,"Heart, chest and vascular surgery",Mechanical heart support
 Cardiology,Intervene early in severe aortic stenosis with no symptoms?,"Heart, chest and vascular surgery",Aortic valve disease
 Cardiology,Is a moderate narrowing on CT coronary angiography limiting blood flow enough for catheterization?,Radiology,Coronary narrowing on CT
+Cardiology,Offer a transcatheter valve for severe symptomatic aortic regurgitation when surgery is high risk?,"Heart, chest and vascular surgery",Aortic valve disease
 Cardiology,Order a stress test before major noncardiac surgery?,Anesthesia and pain,Preoperative risk
 Cardiology,Refer for early valve surgery during antibiotic treatment of endocarditis?,Infectious disease,Infective endocarditis
+Cardiology,Refer to center-based or home-based cardiac rehabilitation after a heart attack or stent?,Rehabilitation medicine,Cardiac and lung rehab
 Cardiology,Remove the whole device system when a patient with a pacemaker has a bloodstream infection?,Infectious disease,Cardiac device infection
+Cardiology,"Replace damaged valves in carcinoid heart disease, and before or after tumor treatment?",Oncology,Neuroendocrine tumor
 Cardiology,Take a resuscitated cardiac arrest patient without ST elevation straight to angiography?,Critical care,Cardiac arrest aftercare
 Cardiology,Take a resuscitated cardiac arrest patient without ST elevation straight to angiography?,Emergency medicine,Cardiac arrest
 Cardiology,Turn off defibrillator shocks near the end of life?,Geriatrics and palliative care,Last days of life
 Cardiology,When to replace a leaking pulmonary valve after childhood repair of tetralogy of Fallot?,"Heart, chest and vascular surgery",Congenital heart disease
+Cardiology,"Which drug first for cardiogenic shock: vasopressor, inotrope or both?",Critical care,Cardiogenic shock
+Cardiology,"Which drug to add when postural tachycardia persists despite fluids, salt and reclined exercise?",Neurology and stroke,Autonomic failure and standing intolerance
+Cardiology,Which step first for fasting triglycerides over 500 without pancreatitis?,Nutrition and obesity medicine,Diabetes and triglyceride diet
+Cardiology,"Which temporary pump, if any, should support cardiogenic shock not responding to drugs?",Critical care,Cardiogenic shock
 Critical care,"Activate massive transfusion now, or give red cells guided by tests?",Emergency medicine,Trauma bleeding
 Critical care,"Activate massive transfusion now, or give red cells guided by tests?",Hematology and transfusion,Massive bleeding
+Critical care,Add deeper therapy or operate when brain pressure stays uncontrolled in a child with head injury?,Neurosurgery and spine,Severe traumatic brain injury
+Critical care,"Feed at full calories, or deliberately less, in the first ICU week?",Nutrition and obesity medicine,ICU nutrition
+Critical care,Give calcium by a fixed schedule or by measured level during massive transfusion?,Anesthesia and pain,Surgical bleeding
 Critical care,Give corticosteroids for severe community-acquired pneumonia needing ICU?,Pulmonology and sleep,Pneumonia
 Critical care,Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure?,Emergency medicine,Pulmonary embolism
 Critical care,Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure?,Pulmonology and sleep,Pulmonary embolism
+Critical care,Give sodium bicarbonate for severe metabolic acidosis with kidney injury?,Nephrology,Acid-base disorders
 Critical care,"Intubate now, or continue high-flow oxygen or mask ventilation a little longer?",Emergency medicine,Respiratory failure
+Critical care,Order a scope or X-ray swallow test before eating after long intubation?,Rehabilitation medicine,Post-intensive-care weakness
 Critical care,"Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first?",Emergency medicine,Status epilepticus
-Critical care,Start high-dose insulin or ECMO for shock from calcium channel or beta blocker overdose?,Toxicology and poisoning,Heart drug poisoning
+Critical care,Start tube feeding while the patient is still on vasopressors?,Nutrition and obesity medicine,ICU nutrition
 Critical care,Treat suspected brain swelling in a child with diabetic ketoacidosis before any imaging?,Emergency medicine,Diabetic ketoacidosis
 Critical care,Treat suspected brain swelling in a child with diabetic ketoacidosis before any imaging?,Endocrinology and diabetes,Diabetic ketoacidosis
+Critical care,What to add when anaphylactic shock persists on an epinephrine infusion?,Anesthesia and pain,Allergy during anesthesia
 Dental and oral health,Biopsy a mouth lesion now or recheck after removing the cause?,"Ear, nose and throat",Mouth lesion
 Dental and oral health,Give an antibiotic before dental work because of a hip or knee replacement?,Orthopedics and sports medicine,After joint replacement
 Dental and oral health,Plate a broken lower jaw or use wiring or a soft diet?,Plastic surgery and burns,Facial injury
+Dermatology,Add an immune drug to supportive care for toxic epidermal necrolysis?,Plastic surgery and burns,Toxic epidermal necrolysis
 Dermatology,"Admit a patient with rash, fever and facial swelling weeks after starting a new drug?",Allergy and immunology,Drug allergy
 Dermatology,Choose an oral JAK inhibitor over an injected biologic for severe adult eczema?,Allergy and immunology,Atopic dermatitis
 Dermatology,Is a fast-growing painful ulcer pyoderma gangrenosum rather than infection?,Plastic surgery and burns,Chronic leg wound
 Dermatology,Start systemic treatment for a child whose eczema stays bad on creams?,Pediatrics and newborn care,Childhood eczema
 "Ear, nose and throat","Drain a suspected peritonsillar abscess, or treat with antibiotics and recheck?",Emergency medicine,Peritonsillar abscess
 "Ear, nose and throat",Keep a child in hospital overnight after tonsillectomy for sleep apnea?,Anesthesia and pain,Children's anesthesia
+"Ear, nose and throat","Put back a tracheostomy tube that fell out, or intubate through the mouth?",Emergency medicine,Upper airway obstruction
 "Ear, nose and throat","Remove the larynx, or try to preserve it, in advanced larynx cancer?",Oncology,Head and neck cancer
+"Ear, nose and throat","Stop an overused decongestant spray at once, or taper it?",Allergy and immunology,Allergic rhinitis
 "Ear, nose and throat",Take a child with a choking episode but normal X-ray for bronchoscopy?,Emergency medicine,Inhaled object
+"Ear, nose and throat",Take a child with a choking episode but normal X-ray for bronchoscopy?,Emergency medicine,Inhaled object in a child
+"Ear, nose and throat","Treat a draining ear tube in a child with ear drops, oral antibiotics or both?",Pediatrics and newborn care,Childhood ear infection
+"Ear, nose and throat","Watch, radiate or remove a newly found vestibular schwannoma?",Neurosurgery and spine,Benign brain tumors
 Emergency medicine,Activate a stroke pathway for sudden painless loss of vision in one eye?,Ophthalmology,Retinal artery occlusion
+Emergency medicine,Activate the cath lab for an ECG that suggests a blocked artery without classic ST elevation?,Cardiology,Acute coronary syndrome
 Emergency medicine,Admit or send home an infant with bronchiolitis who is feeding less than usual?,Pediatrics and newborn care,Bronchiolitis
 Emergency medicine,Aspirate a hot swollen joint when gout seems the likely cause?,Rheumatology,Acute hot joint
+Emergency medicine,Call the full trauma team for an older adult after a low fall with near-normal vital signs?,General surgery and trauma,Injured older adult
+Emergency medicine,"Convert a tourniquet to a pressure dressing, or leave it on until surgery?",General surgery and trauma,Severe limb injury
+Emergency medicine,"Cut the outer eyelid tendon at the bedside for a tense, bulging eye after injury?",Ophthalmology,Eye injury
+Emergency medicine,Delay insulin until potassium is replaced in ketoacidosis?,Critical care,Diabetic ketoacidosis
 Emergency medicine,Delay insulin until potassium is replaced in ketoacidosis?,Endocrinology and diabetes,Diabetic ketoacidosis
 Emergency medicine,Discharge or admit after vomiting blood when the patient is now stable?,Gastroenterology and liver,Upper GI bleeding
 Emergency medicine,Discharge with rapid clinic follow-up or admit after stroke symptoms that fully resolved?,Neurology and stroke,Transient ischemic attack
@@ -56,21 +99,27 @@ Emergency medicine,Do a lumbar puncture in a young child after a febrile seizure
 Emergency medicine,Do a lumbar puncture or CT angiogram after a normal early head CT?,Neurology and stroke,Subarachnoid hemorrhage
 Emergency medicine,Give concentrated saline for low sodium with confusion or a seizure?,Endocrinology and diabetes,Low sodium
 Emergency medicine,Give concentrated saline for low sodium with confusion or a seizure?,Nephrology,Hyponatremia
+Emergency medicine,"Give oxygen by neck, face or both when a breathless patient has a neck opening and no history?","Ear, nose and throat",Tracheostomy
 Emergency medicine,Give stress-dose steroid before cortisol results when low blood pressure persists?,Endocrinology and diabetes,Adrenal crisis
-Emergency medicine,How long to observe after symptoms resolve before discharge?,Allergy and immunology,Anaphylaxis
+Emergency medicine,Give the full initial fluid volume in septic shock with heart failure or dialysis?,Critical care,Septic shock
 Emergency medicine,Intubate early after a facial burn or smoke exposure when breathing is still comfortable?,General surgery and trauma,Burns
 Emergency medicine,Intubate early after a facial burn or smoke exposure when breathing is still comfortable?,Plastic surgery and burns,Smoke inhalation
 Emergency medicine,Intubate or keep trying other support when a patient with severe asthma is tiring?,Pulmonology and sleep,Asthma
+Emergency medicine,Is a very fast heart rate in an infant sinus rhythm or supraventricular tachycardia?,Pediatrics and newborn care,Congenital heart disease
 Emergency medicine,Is continuous vertigo from the inner ear or a brainstem stroke?,"Ear, nose and throat",Vertigo
+Emergency medicine,Observe how long after anaphylaxis symptoms resolve before discharge?,Allergy and immunology,Anaphylaxis
 Emergency medicine,"Observe, aspirate or drain a first spontaneous pneumothorax in a stable patient?",Pulmonology and sleep,Pneumothorax
 Emergency medicine,Order CT angiography of the aorta in chest or back pain with a normal chest X-ray?,Cardiology,Acute aortic syndrome
+Emergency medicine,Order CT angiography of the aorta in chest or back pain with a normal chest X-ray?,Cardiology,Aortic dissection
 Emergency medicine,Order CT angiography or plan colonoscopy for heavy rectal bleeding?,Gastroenterology and liver,Lower GI bleeding
 Emergency medicine,Order CT angiography or plan colonoscopy for heavy rectal bleeding?,Radiology,Active bleeding
 Emergency medicine,Order CT angiography when pulses are normal after a dislocated knee is reduced?,Orthopedics and sports medicine,Knee dislocation
 Emergency medicine,Order abdominal CT in a child after blunt trauma with a mild belly exam?,General surgery and trauma,Blunt abdominal injury
 Emergency medicine,"Order orbital CT for a child with a red, swollen eyelid and fever?",Ophthalmology,Orbital cellulitis
 Emergency medicine,Reverse a direct oral anticoagulant or stop it and support when bleeding is serious?,Hematology and transfusion,Anticoagulant bleeding
+Emergency medicine,Send a child with a buckle fracture of the wrist home in a removable splint without clinic visits?,Orthopedics and sports medicine,Child forearm and leg fracture
 Emergency medicine,Send home on an oral anticoagulant or admit?,Pulmonology and sleep,Pulmonary embolism
+Emergency medicine,"Start a vasopressor through an arm vein, or wait for a central line?",Critical care,Septic shock
 Emergency medicine,Start acetylcysteine before the drug level is back or when the time of ingestion is unknown?,Toxicology and poisoning,Acetaminophen poisoning
 Emergency medicine,Start noninvasive ventilation or adjust controlled oxygen first when carbon dioxide is high?,Pulmonology and sleep,COPD
 Emergency medicine,Start rabies prevention now or wait for animal observation or testing?,Infectious disease,Rabies exposure
@@ -78,179 +127,410 @@ Emergency medicine,Start rabies prevention now or wait for animal observation or
 Emergency medicine,Start rabies prevention now or wait for animal observation or testing?,"Public health, travel and occupational medicine",Rabies exposure
 Emergency medicine,"Treat at home, on the ward or in ICU?",Pulmonology and sleep,Pneumonia
 Emergency medicine,"Use rapid sequence intubation, an awake technique or a surgical airway when a hard airway is predicted?",Critical care,Acute respiratory failure
+Emergency medicine,Use ultrasound rather than CT for suspected kidney stone pain?,Urology,Kidney stone
+Emergency medicine,Which calming medicine for a severely agitated child or teenager?,Psychiatry and addiction,Agitation
+Emergency medicine,Which first treatment for a severe migraine attack in the emergency department?,Neurology and stroke,Migraine
+Emergency medicine,Which sedative for an adult having a short painful procedure in the department?,Anesthesia and pain,Procedural sedation
 Endocrinology and diabetes,Biopsy this thyroid nodule or follow it with ultrasound?,Radiology,Thyroid nodule
 Endocrinology and diabetes,Offer systemic hormone therapy for severe hot flashes?,Obstetrics and gynecology,Menopause symptoms
 Endocrinology and diabetes,Offer systemic hormone therapy for severe hot flashes?,Primary care and prevention,Menopause
 Endocrinology and diabetes,Operate urgently or treat with steroids and observe in pituitary apoplexy?,Neurosurgery and spine,Benign brain tumors
 Endocrinology and diabetes,"Pause the bisphosphonate after several years of treatment, or continue?",Primary care and prevention,Osteoporosis
+Endocrinology and diabetes,"Start insulin with the first fluids, or wait until fluid alone stops lowering glucose?",Critical care,Hyperosmolar crisis
+Endocrinology and diabetes,Start puberty suppression in an adolescent with gender incongruence in early puberty?,Pediatrics and newborn care,Gender incongruence
+Endocrinology and diabetes,Start testosterone in a man with symptoms and a low result?,Urology,Low testosterone
+Endocrinology and diabetes,Stop or switch the osteoporosis drug after an atypical thigh bone fracture?,Orthopedics and sports medicine,Fragility fracture prevention
+Endocrinology and diabetes,"Try a second drug, capsaicin patch or spinal stimulator for lasting diabetic nerve pain?",Anesthesia and pain,Nerve pain drugs
 Endocrinology and diabetes,Which hormone tests or repeat imaging does an adrenal mass found by chance need?,Radiology,Incidental findings
+Endocrinology and diabetes,Which hormone tests or repeat imaging does an adrenal mass found by chance need?,Urology,Adrenal mass
+Endocrinology and diabetes,Which next step when Cushing disease persists or returns after pituitary surgery?,Neurosurgery and spine,Pituitary tumor surgery
+Gastroenterology and liver,Add insulin or plasma exchange for pancreatitis caused by very high triglycerides?,Cardiology,High cholesterol
+Gastroenterology and liver,"Biopsy the liver through the skin, through the neck vein, or not at all when blood tests leave doubt?",Radiology,Image-guided biopsy
+Gastroenterology and liver,Choose infliximab or vedolizumab for immunotherapy colitis that resists steroids?,Oncology,Immunotherapy side effects
 Gastroenterology and liver,Do both upper and lower endoscopy for iron deficiency anemia without gut symptoms?,Primary care and prevention,Iron deficiency anemia
+Gastroenterology and liver,"Feed by mouth, by tube or through a vein in acute pancreatitis?",Nutrition and obesity medicine,Feeding in gut disease
+Gastroenterology and liver,Give antibiotics or treat without them for mild acute diverticulitis?,General surgery and trauma,Diverticulitis
 Gastroenterology and liver,Give antiviral prophylaxis before immune-suppressing drugs in current or past hepatitis B?,Infectious disease,Hepatitis B reactivation
+Gastroenterology and liver,Offer an early shunt (TIPS) within days of controlling a variceal bleed?,Radiology,Shunt for portal hypertension
 Gastroenterology and liver,"Remove a swallowed button battery or stuck food immediately, or wait?",Pediatrics and newborn care,Childhood poisoning
+Gastroenterology and liver,Remove the stomach or keep watching in a healthy CDH1 gene carrier?,Genetics and rare disease,Other inherited cancer syndromes
+Gastroenterology and liver,Send stool tests or treat without testing in acute diarrhea?,Pathology and laboratory,Urine and stool testing
 Gastroenterology and liver,Start antiviral treatment or monitor in chronic hepatitis B?,Infectious disease,Chronic hepatitis B
+Gastroenterology and liver,"Start blood removal for raised ferritin with hemochromatosis genes, or look for another cause?",Genetics and rare disease,Hereditary hemochromatosis
+Gastroenterology and liver,"Start simplified hepatitis C treatment now, or refer to a specialist?",Infectious disease,Hepatitis C
 Gastroenterology and liver,"Tap the ascites on admission in a patient with cirrhosis, even without fever?",Emergency medicine,Cirrhosis with ascites
+Gastroenterology and liver,Test for Wilson disease in a young patient with unexplained liver disease or liver failure?,Genetics and rare disease,Wilson disease
 Gastroenterology and liver,Transfer now to a transplant center for acute liver injury with confusion or raised INR?,Critical care,Acute liver failure
 Gastroenterology and liver,Transfer now to a transplant center for acute liver injury with confusion or raised INR?,Emergency medicine,Acute liver failure
-Gastroenterology and liver,Use a simplified treatment course or refer to a specialist for hepatitis C?,Infectious disease,Hepatitis C
+Gastroenterology and liver,"Watch, sample or remove an incidental pancreatic cyst?",Radiology,Incidental findings
+Gastroenterology and liver,"Watch, stop estrogen or remove a liver adenoma found on a scan?",General surgery and trauma,Liver and bile duct tumors
+Gastroenterology and liver,Which treatment for bleeding stomach varices?,Radiology,Shunt for portal hypertension
 Gastroenterology and liver,"Which treatment for eosinophilic esophagitis, and does a narrowing need stretching as well?",Allergy and immunology,Eosinophilic esophagitis
 General surgery and trauma,"Admit an older adult with several rib fractures to ICU, a ward or send home?",Emergency medicine,Rib fractures
 General surgery and trauma,Clear the neck by exam alone or order a CT after blunt injury?,Neurosurgery and spine,Cervical spine injury
+General surgery and trauma,Embolize or pack the pelvis first when a pelvic fracture causes shock?,Radiology,Emergency bleeding embolization
 General surgery and trauma,Explore in the operating room now or image first when necrotizing infection is suspected?,Infectious disease,Necrotizing soft tissue infection
 General surgery and trauma,Explore in the operating room now or image first when necrotizing infection is suspected?,Plastic surgery and burns,Necrotizing soft tissue infection
+General surgery and trauma,Fix broken ribs surgically or continue pain control and breathing support?,"Heart, chest and vascular surgery",Chest wall and diaphragm
 General surgery and trauma,Get an urgent contrast study or go straight to surgery for green vomiting in a newborn?,Radiology,Childhood imaging
+General surgery and trauma,Go straight to surgery or get CT angiography for an injured limb with a weak pulse?,Emergency medicine,Bleeding limb injury
+General surgery and trauma,"Hold blood pressure low until bleeding is controlled, or raise it toward normal after injury?",Emergency medicine,Major trauma
 General surgery and trauma,"Observe, embolize or remove the spleen after blunt spleen injury in an adult?",Radiology,Active bleeding
+General surgery and trauma,Offer a second lumpectomy or a mastectomy when cancer returns in a conserved breast?,Oncology,Breast cancer
 General surgery and trauma,Offer watch and wait instead of removing the rectum after a complete clinical response?,Oncology,Colorectal cancer
 General surgery and trauma,Open the neck wound at the bedside for swelling after thyroid surgery?,"Ear, nose and throat",Thyroid surgery
+General surgery and trauma,Operate on or actively monitor low-risk ductal carcinoma in situ?,Oncology,Breast cancer
+General surgery and trauma,Operate or observe when breast needle biopsy shows atypia or lobular change?,Radiology,Breast imaging
+General surgery and trauma,"Oral treatment at home, hospital washouts or a stoma for bowel infection in Hirschsprung disease?",Pediatrics and newborn care,Newborn surgical emergencies
 General surgery and trauma,Remove the gallbladder this admission or weeks later after gallstone pancreatitis?,Gastroenterology and liver,Acute pancreatitis
+General surgery and trauma,Repair a newborn's diaphragm hernia now or wait until lungs and circulation settle?,Pediatrics and newborn care,Newborn pulmonary hypertension
+General surgery and trauma,Repair or watch a paraesophageal hernia with few or no symptoms?,"Heart, chest and vascular surgery",Achalasia and reflux surgery
 General surgery and trauma,Send the patient home with an opioid or non-opioid pain relief only?,Anesthesia and pain,Pain after surgery
 General surgery and trauma,Send the patient home with an opioid or non-opioid pain relief only?,Emergency medicine,Acute pain
 General surgery and trauma,Send the patient home with an opioid or non-opioid pain relief only?,Medication safety and care transitions,Opioid safety
 General surgery and trauma,Take off the neck collar in an unconscious injured patient when the CT looks normal?,Neurosurgery and spine,Cervical spine injury
+General surgery and trauma,"Which route to drain infected dead pancreatic tissue: endoscope, skin drain or surgery?",Critical care,Severe pancreatitis in ICU
 Genetics and rare disease,"Advise against pregnancy, or for surgery first, in a woman with Marfan or Loeys-Dietz syndrome?","Heart, chest and vascular surgery",Thoracic aortic aneurysm
 Genetics and rare disease,"Order exome or genome sequencing first, or a chromosome microarray and fragile X test?",Pediatrics and newborn care,Developmental delay
 Genetics and rare disease,Send a blood test for an inherited variant when tumor sequencing finds a cancer gene change?,Pathology and laboratory,Genetic test findings
 Genetics and rare disease,"Treat a plexiform tumor with a MEK inhibitor, surgery or observation?",Neurosurgery and spine,Nerve sheath tumor
+Geriatrics and palliative care,"Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?",Radiology,Brain imaging
 Geriatrics and palliative care,"Is new confusion delirium, dementia, or both?",Psychiatry and addiction,Delirium
 Geriatrics and palliative care,Operate on a hip fracture in someone with advanced dementia or near the end of life?,Orthopedics and sports medicine,Hip fracture
 Geriatrics and palliative care,Place a feeding tube in advanced dementia when eating declines?,Gastroenterology and liver,Feeding tube
+Geriatrics and palliative care,Place a feeding tube in advanced dementia when eating declines?,Gastroenterology and liver,Feeding tube decisions
 Geriatrics and palliative care,Place a feeding tube in advanced dementia when eating declines?,Nutrition and obesity medicine,Nutrition near the end of life
+Geriatrics and palliative care,Screen an older adult with no complaints for memory problems at a yearly visit?,Neurology and stroke,Dementia
 Geriatrics and palliative care,Start an osteoporosis drug before discharge after a hip fracture?,Orthopedics and sports medicine,Hip fracture
+Geriatrics and palliative care,Stop glucose checks and insulin in the last days of life?,Endocrinology and diabetes,Diabetes in older adults
 Geriatrics and palliative care,Which drug for Alzheimer agitation when non-drug care is not enough?,Psychiatry and addiction,Behavior change in dementia
 "Heart, chest and vascular surgery",Can this patient with poor lung function survive removal of a lobe?,Anesthesia and pain,Lung surgery anesthesia
+"Heart, chest and vascular surgery",Choose a mechanical or a tissue valve for an adult having surgical valve replacement?,Cardiology,Prosthetic heart valve
+"Heart, chest and vascular surgery","Clear the clot now for a tense, blue, painful leg from a massive vein clot?",Radiology,Catheter clot treatment
+"Heart, chest and vascular surgery","Inject, embolize, operate or use a drug for a painful vascular malformation?",Dermatology,Birthmarks and genetic skin disease
 "Heart, chest and vascular surgery","Offer a procedure for leg pain on walking, or continue exercise and drug therapy?",Cardiology,Peripheral artery disease
+"Heart, chest and vascular surgery",Offer a procedure or drugs alone for a tight carotid narrowing with no symptoms?,Neurology and stroke,Carotid stenosis
+"Heart, chest and vascular surgery",Offer surgery to strip the tumor from the lung lining in pleural mesothelioma?,Oncology,Pleural mesothelioma
+"Heart, chest and vascular surgery",Open surgery or catheter treatment for a blocked gut artery found on CT?,General surgery and trauma,Acute abdominal pain
 "Heart, chest and vascular surgery",Operate on this ascending aneurysm now or keep scanning?,Cardiology,Thoracic aortic aneurysm
 "Heart, chest and vascular surgery",Operate soon or wait after a recent clopidogrel or ticagrelor dose?,Anesthesia and pain,Heart surgery anesthesia
+"Heart, chest and vascular surgery",Repair a leaking tricuspid valve while operating on the left-sided heart valves?,Cardiology,Tricuspid regurgitation
 "Heart, chest and vascular surgery","Repair with vein, a synthetic or engineered graft, or a temporary shunt after limb trauma?",General surgery and trauma,Severe limb injury
+"Heart, chest and vascular surgery",Stent a blocked iliac vein for a swollen or ulcerated leg years after a clot?,Radiology,Catheter clot treatment
+"Heart, chest and vascular surgery",Stent or bypass narrowed gut arteries causing pain after meals and weight loss?,Gastroenterology and liver,Mesenteric ischemia
+Hematology and transfusion,Change the BTK inhibitor when new atrial fibrillation or troublesome bruising appears?,Cardiology,Cancer therapy heart effects
+Hematology and transfusion,Give Rh immune globulin after RhD-positive platelets or red cells go to an RhD-negative girl or woman?,Pathology and laboratory,Rh disease prevention
+Hematology and transfusion,Give platelets before a central line or lumbar puncture when the count is low?,Critical care,Central lines
 Hematology and transfusion,"Is a needle biopsy enough for a suspicious lymph node, or remove the whole node?",Pathology and laboratory,Leukemia and lymphoma workup
+Hematology and transfusion,"Is a poor platelet rise after transfusion immune, and are matched platelets needed?",Pathology and laboratory,Platelet transfusion
 Hematology and transfusion,Move from factor infusions to a non-factor preventive drug or gene therapy?,Genetics and rare disease,Hemophilia
 Hematology and transfusion,Pursue gene therapy or donor transplant instead of continuing disease-modifying drugs?,Genetics and rare disease,Sickle cell disease
+Hematology and transfusion,"Replace fibrinogen in major bleeding, and with cryoprecipitate or concentrate?",Pathology and laboratory,"Plasma, cryoprecipitate and factor products"
+Hematology and transfusion,"Reverse warfarin with vitamin K alone, or add prothrombin complex concentrate or plasma?",Medication safety and care transitions,Bleeding on anticoagulants
 Hematology and transfusion,Start plasma exchange before the ADAMTS13 enzyme result is back?,Pathology and laboratory,Therapeutic apheresis
+Hematology and transfusion,Start regular transfusions after an abnormal brain artery ultrasound in a child with sickle cell disease?,Neurology and stroke,Stroke in sickle cell disease
 Hematology and transfusion,Stop heparin and send antibody tests when platelets fall in hospital?,Medication safety and care transitions,Anticoagulant safety
+Hematology and transfusion,Stop heparin and send antibody tests when platelets fall in hospital?,Medication safety and care transitions,Clot prevention in hospital
 Hematology and transfusion,Transfuse red cells in a stable hospital patient with a low hemoglobin?,Critical care,ICU anemia
+Hematology and transfusion,Trust a normal G6PD level taken during or soon after hemolysis?,Pathology and laboratory,Hemoglobin and red cell enzyme testing
 Hematology and transfusion,Use exchange rather than simple transfusion for acute chest syndrome?,Pathology and laboratory,Therapeutic apheresis
 Hematology and transfusion,When to restart the anticoagulant after a major bleed?,Medication safety and care transitions,Bleeding on anticoagulants
 Infectious disease,Add microbiome therapy after repeat C. difficile infection?,Gastroenterology and liver,C. difficile infection
+Infectious disease,Add rifampin for staph infection when the joint replacement is kept or exchanged in one stage?,Orthopedics and sports medicine,Prosthetic joint infection
 Infectious disease,Get a head CT before lumbar puncture in suspected meningitis?,Neurology and stroke,Meningitis
+Infectious disease,Give antibiotics for bloody diarrhea before the Shiga toxin result is back?,Gastroenterology and liver,Acute infectious diarrhea
+Infectious disease,Give antibiotics for bone infection under a pressure ulcer when no flap surgery is planned?,Rehabilitation medicine,Pressure injury
+Infectious disease,Give linezolid to a patient taking an antidepressant or methadone?,Medication safety and care transitions,Drug interactions
+Infectious disease,How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital?,Cardiology,Endocarditis
+Infectious disease,Order same-day malaria testing for fever after travel to an endemic area?,"Public health, travel and occupational medicine",Illness after travel
+Infectious disease,Prevent cytomegalovirus after organ transplant with daily drugs or regular blood tests?,Nephrology,Kidney transplant infection
 Infectious disease,Start empiric antifungal treatment for suspected Candida infection in the ICU?,Critical care,ICU infection
+Infectious disease,Stop acyclovir after one negative herpes test of the spinal fluid?,Neurology and stroke,Encephalitis
 Infectious disease,Stop pneumonia antibiotics at day 3 to 5 or continue the course?,Pulmonology and sleep,Pneumonia
 Infectious disease,Switch from intravenous to oral antibiotics today?,Medication safety and care transitions,Intravenous to oral switch
+Infectious disease,Which antibiotic plan for a first recurrence of C. difficile infection?,Gastroenterology and liver,C. difficile infection
+Infectious disease,"Which antiviral plan for influenza in hospital: oseltamivir alone, longer or combined?",Critical care,Severe pneumonia
+Infectious disease,Which next treatment when Lyme arthritis persists after one antibiotic course?,Rheumatology,Acute hot joint
+Infectious disease,Which preventive tuberculosis regimen for this person?,"Public health, travel and occupational medicine",Tuberculosis contacts
+Infectious disease,Which protection after chickenpox exposure in a pregnant or immune-suppressed person without immunity?,Obstetrics and gynecology,Infections in pregnancy
+Infectious disease,Which tests when endocarditis looks likely but blood cultures stay negative?,Cardiology,Endocarditis
+Medication safety and care transitions,Avoid codeine or tramadol when a stored gene result shows abnormal activation?,Genetics and rare disease,Drug-gene interaction
 Medication safety and care transitions,Change the vancomycin dose after the first levels?,Infectious disease,Vancomycin dosing
 Medication safety and care transitions,"Cut an antibiotic dose now in new kidney injury, or keep full dose for the first days?",Critical care,Acute kidney injury
 Medication safety and care transitions,"Cut an antibiotic dose now in new kidney injury, or keep full dose for the first days?",Nephrology,Acute kidney injury
 Medication safety and care transitions,"Discharge home with services, or to a rehabilitation or nursing facility?",Geriatrics and palliative care,Frailty
 Medication safety and care transitions,Give a medical inpatient heparin injections to prevent clots?,Hematology and transfusion,Clot prevention
+Medication safety and care transitions,Give an extra drug for high blood pressure without symptoms on the ward?,Cardiology,High blood pressure
 Medication safety and care transitions,Give vitamin K for a very high INR without bleeding?,Emergency medicine,High INR
 Medication safety and care transitions,Order an HLA gene test before starting carbamazepine or allopurinol?,Dermatology,Severe drug rash
 Medication safety and care transitions,Use continuous breathing monitoring for an inpatient starting strong opioids?,Anesthesia and pain,Recovery room problems
+Nephrology,Accept a kidney from a donor with hepatitis C virus for a recipient without it?,Infectious disease,Other infection after transplant
+Nephrology,Choose dialysis or conservative care without dialysis in a frail older adult?,Geriatrics and palliative care,Serious illness planning
+Nephrology,"Create a fistula, graft or tunneled catheter for planned hemodialysis?","Heart, chest and vascular surgery",Vessel malformation and dialysis steal
+Nephrology,"Dialyze a drowsy kidney patient with gabapentin, pregabalin or baclofen build-up, or wait it out?",Medication safety and care transitions,Kidney dosing
+Nephrology,"Lower tacrolimus before the first azole dose, or wait for the next blood level?",Medication safety and care transitions,Transplant drug interactions
+Nephrology,"Open a narrowed kidney artery with a stent, or treat with drugs alone?",Cardiology,High blood pressure
+Nephrology,"Order metabolic tests after a first kidney stone, or give diet advice only?",Urology,Kidney stone
 Nephrology,Re-lower sodium when correction is going too fast?,Endocrinology and diabetes,Low sodium
+Nephrology,Start immune drugs for class V lupus nephritis without nephrotic syndrome?,Rheumatology,Lupus nephritis
+Nephrology,Stop maintenance immune drugs after years of remission in lupus nephritis?,Rheumatology,Lupus nephritis
+Nephrology,"Tell a person with kidney disease and high potassium to avoid fruit and vegetables, or look elsewhere first?",Nutrition and obesity medicine,Kidney and liver disease diet
+Nephrology,Which anticoagulant for the continuous dialysis circuit in ICU?,Critical care,Acute kidney injury
+Nephrology,Which bone drug for osteoporosis when eGFR is under 30 or on dialysis?,Endocrinology and diabetes,Osteoporosis
 Neurology and stroke,Close a patent foramen ovale after a stroke with no other cause?,Cardiology,Congenital heart disease
 Neurology and stroke,"Declare death by neurologic criteria now, or wait and add an ancillary test?",Critical care,Limits of treatment
+Neurology and stroke,Give platelets or desmopressin for a brain bleed in a patient on antiplatelet drugs?,Neurosurgery and spine,Intracerebral hemorrhage
 Neurology and stroke,Offer gene therapy to a boy with Duchenne muscular dystrophy?,Genetics and rare disease,Duchenne muscular dystrophy
 Neurology and stroke,Offer gene therapy to a boy with Duchenne muscular dystrophy?,Rehabilitation medicine,Duchenne muscular dystrophy
+Neurology and stroke,"Order Alzheimer biomarkers in mild cognitive impairment, and which kind first?",Geriatrics and palliative care,Dementia
+Neurology and stroke,Start acetazolamide or rely on weight loss in idiopathic intracranial hypertension with safe vision?,Ophthalmology,Papilledema
 Neurology and stroke,Start an antiseizure drug after one unprovoked seizure?,Emergency medicine,First seizure
+Neurology and stroke,Start omaveloxolone in a person with Friedreich ataxia?,Genetics and rare disease,Other inherited nerve and muscle disease
+Neurology and stroke,Tell a person with dementia the diagnosis when the family asks you not to?,Primary care and prevention,Memory concerns
+Neurology and stroke,"Treat tics now, or teach and watch?",Psychiatry and addiction,Tic disorders
+Neurology and stroke,What to change when a stroke happens on an anticoagulant for atrial fibrillation?,Cardiology,Atrial fibrillation
+Neurology and stroke,Which step for freezing of gait and falls in Parkinson disease?,Rehabilitation medicine,Multiple sclerosis and Parkinson rehab
 Neurology and stroke,Which treatment should an infant with spinal muscular atrophy found on newborn screening start?,Genetics and rare disease,Spinal muscular atrophy
 Neurology and stroke,Which treatment should an infant with spinal muscular atrophy found on newborn screening start?,Pediatrics and newborn care,Spinal muscular atrophy
+Neurosurgery and spine,Add antibiotics into the ventricle when a drain or shunt infection is not clearing?,Infectious disease,Bacterial meningitis
 Neurosurgery and spine,Add fusion to decompression for lumbar stenosis with a slipped vertebra?,Orthopedics and sports medicine,Lumbar spinal stenosis
 Neurosurgery and spine,Add middle meningeal artery embolization to drainage of a chronic subdural hematoma?,Radiology,Chronic subdural hematoma
 Neurosurgery and spine,Decompress the spinal cord before radiation when a metastasis presses on it?,Oncology,Spinal cord compression
-Neurosurgery and spine,Evacuate a large lobar or deep brain bleed by minimally invasive surgery?,Neurology and stroke,Intracerebral hemorrhage
+Neurosurgery and spine,Evacuate a brain bleed above the tentorium by minimally invasive surgery?,Neurology and stroke,Intracerebral hemorrhage
 Neurosurgery and spine,Get an emergency spine MRI tonight for back pain with new bladder or saddle symptoms?,Orthopedics and sports medicine,Cauda equina syndrome
+Neurosurgery and spine,Is new enhancement on MRI after chemoradiation true tumor growth or treatment effect?,Radiology,Brain imaging
 Neurosurgery and spine,Operate for leg pain from a herniated lumbar disc after failed early treatment?,Orthopedics and sports medicine,Lumbar disc herniation
+Neurosurgery and spine,"Operate for lumbar stenosis without a slip that limits walking, or keep to exercise therapy?",Rehabilitation medicine,Spinal stenosis
 Neurosurgery and spine,"Operate for mild cervical myelopathy, or follow without surgery?",Orthopedics and sports medicine,Cervical myelopathy
 Neurosurgery and spine,"Operate tonight for confirmed cauda equina compression, or first thing in the morning?",Orthopedics and sports medicine,Cauda equina syndrome
+Neurosurgery and spine,Repeat catheter angiography after a subarachnoid hemorrhage with a normal first angiogram?,Neurology and stroke,Subarachnoid hemorrhage
+Neurosurgery and spine,Which action first when nerve monitoring signals drop during spine surgery?,Anesthesia and pain,Brain and spine surgery anesthesia
+Neurosurgery and spine,Which operation for a baby with one fused skull suture: endoscopic strip or open remodeling?,Plastic surgery and burns,Infant head shape
+Neurosurgery and spine,Which procedure for disabling essential tremor that drugs no longer control?,Neurology and stroke,Essential tremor
+Neurosurgery and spine,Which treatment next when brain pressure rises despite sedation and head-up position?,Critical care,Severe brain injury
+Nutrition and obesity medicine,Change long-acting tablets to another form after gastric bypass?,Medication safety and care transitions,Swallowing tablets and tubes
+Nutrition and obesity medicine,Hold a GLP-1 drug before elective surgery or sedated endoscopy?,Gastroenterology and liver,Endoscopy planning
+Obstetrics and gynecology,Cut insulin as soon as the placenta is delivered?,Endocrinology and diabetes,Diabetes in pregnancy
+Obstetrics and gynecology,Deliver the baby at once during maternal cardiac arrest?,Critical care,Obstetric critical illness
 Obstetrics and gynecology,Deliver the baby at once during maternal cardiac arrest?,Emergency medicine,Maternal cardiac arrest
+Obstetrics and gynecology,Do a cesarean for genital herpes near birth?,Infectious disease,Genital ulcers and herpes
 Obstetrics and gynecology,Get same-day heart tests for breathlessness late in pregnancy or after birth?,Cardiology,Peripartum cardiomyopathy
+Obstetrics and gynecology,Give preventive heparin during pregnancy after a past clot or with an inherited clotting disorder?,Hematology and transfusion,Venous thromboembolism
+Obstetrics and gynecology,"Give the RSV vaccine in late pregnancy, or rely on the antibody shot for the baby?",Primary care and prevention,Adult vaccination
+Obstetrics and gynecology,"Give the RSV vaccine in late pregnancy, or rely on the antibody shot for the baby?","Public health, travel and occupational medicine",RSV protection
+Obstetrics and gynecology,How to stop heavy vaginal bleeding from cervical cancer tonight?,Oncology,Advanced cervical cancer
+Obstetrics and gynecology,Offer hormone treatment instead of hysterectomy to a patient with early endometrial cancer who wants a child?,Oncology,Endometrial cancer
+Obstetrics and gynecology,Offer preventive hysterectomy and ovary removal to a patient with Lynch syndrome?,Genetics and rare disease,Lynch syndrome
+Obstetrics and gynecology,Offer vaginal hormones for dryness and pain after breast cancer?,Oncology,Survivorship after breast or pelvic cancer
+Obstetrics and gynecology,Operate again when ovarian cancer returns more than six months after platinum?,Oncology,Ovarian cancer
+Obstetrics and gynecology,Plan birth at a heart center when the fetus has a heart defect?,Pediatrics and newborn care,Congenital heart disease
+Obstetrics and gynecology,Plan cesarean and intravenous zidovudine for birth when the mother has HIV?,Infectious disease,HIV in pregnancy
+Obstetrics and gynecology,Plan vaginal birth with an epidural or cesarean when the mother has heart disease?,Cardiology,Cardiac disease in pregnancy
+Obstetrics and gynecology,Refer for repair before birth when the fetus has open spina bifida?,Neurosurgery and spine,Open spina bifida
+Obstetrics and gynecology,Remove the pelvic organs for cervical cancer that returns in the center of the pelvis?,Oncology,Advanced cervical cancer
+Obstetrics and gynecology,"Send an ovarian mass to a gynecologic oncologist, or watch with repeat ultrasound?",Radiology,"Kidney, uterus and scrotum imaging"
+Obstetrics and gynecology,Start an antiviral in late pregnancy for hepatitis B to protect the baby?,Gastroenterology and liver,Hepatitis B
 Obstetrics and gynecology,Start insulin or metformin when diet has not controlled gestational diabetes?,Endocrinology and diabetes,Gestational diabetes
 Obstetrics and gynecology,Start low-dose aspirin early in pregnancy to prevent preeclampsia?,Primary care and prevention,Pregnancy
-Obstetrics and gynecology,Test a teenager with heavy periods for a bleeding disorder before starting hormones?,Hematology and transfusion,von Willebrand disease
+Obstetrics and gynecology,Test a teenager with heavy periods for a bleeding disorder before starting hormones?,Hematology and transfusion,Von Willebrand disease
+Obstetrics and gynecology,Treat the mother with rhythm drugs or deliver for a lasting fast fetal heartbeat?,Pediatrics and newborn care,Congenital heart disease
+Obstetrics and gynecology,"Wait before clamping the cord, milk it, or clamp at once in a very preterm birth?",Pediatrics and newborn care,Delivery room preterm care
+Obstetrics and gynecology,What next when a uterine sarcoma is found by chance after fibroid surgery?,Oncology,Uterine sarcoma
+Obstetrics and gynecology,What to do when standard surgery is too risky for a patient with early endometrial cancer?,Oncology,Endometrial cancer
 Obstetrics and gynecology,When should a BRCA carrier have the tubes and ovaries removed?,Genetics and rare disease,Hereditary breast and ovarian cancer
-Obstetrics and gynecology,"Which cervical screening test to offer: self-collected HPV, clinician HPV test or smear?",Primary care and prevention,Cervical cancer screening
 Obstetrics and gynecology,"Which contraceptive is safe with migraine, high blood pressure, smoking or a past clot?",Primary care and prevention,Contraception
 Obstetrics and gynecology,Which drug next when oxytocin has not stopped bleeding after birth?,Anesthesia and pain,Bleeding after birth
+Obstetrics and gynecology,"Which groin node surgery, if any, for vulvar cancer?",Oncology,Vulvar and vaginal cancer
+Obstetrics and gynecology,Which step next when leg bending and pressure above the pubic bone have not freed the shoulders?,Emergency medicine,Imminent delivery
+Obstetrics and gynecology,Which treatment for bothersome urine leakage with coughing or exercise?,Urology,Stress incontinence
+Obstetrics and gynecology,Which treatment for moderate or severe depression in the weeks after birth?,Psychiatry and addiction,Mental illness around birth
+Oncology,Add an androgen pathway drug when PSA rises on hormone therapy but scans show no spread?,Urology,Advanced prostate cancer
+Oncology,Add immunotherapy or induction chemotherapy to chemoradiation for locally advanced cervical cancer?,Obstetrics and gynecology,Cervical cancer
 Oncology,Can this patient with low neutrophils and fever go home on oral antibiotics?,Hematology and transfusion,Febrile neutropenia
 Oncology,Can this patient with low neutrophils and fever go home on oral antibiotics?,Infectious disease,Neutropenic fever
+Oncology,Change treatment when joint pain on an aromatase inhibitor makes a woman want to stop?,Rheumatology,Immunotherapy and drug-caused arthritis
 Oncology,Do a sentinel node biopsy for a thin melanoma?,Dermatology,Melanoma
+Oncology,Give chemotherapy around surgery or chemoradiation first for cancer at the esophagus-stomach junction?,"Heart, chest and vascular surgery",Esophageal cancer
+Oncology,Give chemotherapy or observe after complete surgery for stage I ovarian cancer?,Obstetrics and gynecology,Ovarian cancer
+Oncology,Give fluorouracil or capecitabine again after chest pain during treatment?,Cardiology,Cancer therapy heart effects
 Oncology,Give immunotherapy with chemotherapy before resection of stage II or III lung cancer?,"Heart, chest and vascular surgery",Lung cancer surgery
+Oncology,Give preventive octreotide before surgery or liver embolization in carcinoid syndrome?,Anesthesia and pain,Vascular and organ transplant anesthesia
 Oncology,"Give salvage radiation for a rising PSA after prostatectomy, and add hormone therapy?",Urology,Prostate cancer
+Oncology,"Is belly pain with low neutrophils bowel wall inflammation, and does it need a surgeon?",Infectious disease,Neutropenic fever
 Oncology,Is the risk of distant spread low enough to leave out chemotherapy in hormone-positive early breast cancer?,Pathology and laboratory,Breast biopsy and biomarkers
+Oncology,Offer a PARP inhibitor after first-line chemotherapy for advanced ovarian cancer?,Obstetrics and gynecology,Ovarian cancer
+Oncology,Remove the kidney first or give chemotherapy first for a child with a kidney tumor?,Urology,Wilms tumor
+Oncology,Repeat drainage or place a tunneled drain for cancer fluid in the belly?,Geriatrics and palliative care,Fluid build-up in advanced illness
+Oncology,Start a bone-strengthening drug in a man on long-term hormone therapy?,Urology,Advanced prostate cancer
 Oncology,Start a preventive anticoagulant in an outpatient beginning chemotherapy?,Hematology and transfusion,Clot prevention
 Oncology,Use a direct oral anticoagulant or injected heparin for a new clot in someone with cancer?,Hematology and transfusion,Venous thromboembolism
+Oncology,"Use mouth cooling, light therapy or mouth care alone to prevent severe mouth sores?",Dental and oral health,Dental care around cancer treatment
+Oncology,Watch a desmoid tumor or start treatment?,General surgery and trauma,Soft tissue tumors
+Oncology,Which first drugs for metastatic or recurrent endometrial cancer?,Obstetrics and gynecology,Endometrial cancer
+Oncology,Which second drug when cervical cancer grows after chemotherapy and immunotherapy?,Obstetrics and gynecology,Cervical cancer
+Oncology,Which treatment after surgery for early endometrial cancer once the molecular class is known?,Obstetrics and gynecology,Endometrial cancer
+Oncology,"Which treatment before surgery for locally advanced, mismatch repair-proficient rectal cancer?",General surgery and trauma,Colon and rectal cancer
+Oncology,Which treatment for metastatic pheochromocytoma or paraganglioma?,Endocrinology and diabetes,Pheochromocytoma
 Oncology,Which treatment to add to hormone therapy plus an androgen pathway drug in new metastatic prostate cancer?,Radiology,Radioligand therapy
 Oncology,Which treatment to add to hormone therapy plus an androgen pathway drug in new metastatic prostate cancer?,Urology,Advanced prostate cancer
+Oncology,Which treatment to start first when a fast-growing neck mass is likely anaplastic thyroid cancer?,Endocrinology and diabetes,Thyroid cancer
+Oncology,Which treatment when low-grade serous ovarian cancer returns?,Obstetrics and gynecology,Ovarian cancer
 Ophthalmology,Do these photos show more than mild retinopathy in an adult with diabetes never told of eye disease?,Endocrinology and diabetes,Diabetic retinopathy
 Ophthalmology,Is plus disease present on this preterm baby's retinal exam?,Pediatrics and newborn care,Retinopathy of prematurity
+Ophthalmology,Order routine blood tests and an ECG before cataract surgery under local anesthetic?,Anesthesia and pain,Preoperative risk
+Ophthalmology,Scan the neck arteries tonight for a new small pupil with a slightly droopy lid?,Radiology,"Head, neck and spine imaging"
+Ophthalmology,"Start yearly retinal tests now, or after five years of hydroxychloroquine?",Rheumatology,Lupus
+Orthopedics and sports medicine,Cast or screw a scaphoid fracture through the waist or upper end?,Plastic surgery and burns,Hand trauma
+Orthopedics and sports medicine,Clear an athlete to return to contact sport after infectious mononucleosis?,Pediatrics and newborn care,Sports clearance
 Orthopedics and sports medicine,"Cool a collapsed athlete on site before transport, or leave at once for hospital?","Public health, travel and occupational medicine",Heat illness at work
+Orthopedics and sports medicine,"Explore the radial nerve now, or wait, when the wrist drops after a humerus fracture?",Plastic surgery and burns,Nerve injury
 Orthopedics and sports medicine,"Inject steroid again, or release the pulley, for a trigger finger that has come back?",Plastic surgery and burns,Trigger finger
+Orthopedics and sports medicine,"Inject, stretch the joint or release a frozen shoulder, or stay with exercise?",Rehabilitation medicine,"Neck, shoulder and tendon pain"
+Orthopedics and sports medicine,Keep or remove the metal when a fracture is infected before it has healed?,Infectious disease,Bone infection
+Orthopedics and sports medicine,Offer a nerve or artery procedure for knee arthritis pain when replacement is unsafe or unwanted?,Radiology,Other targeted embolization
+Orthopedics and sports medicine,Offer cement augmentation for a painful osteoporotic spine fracture?,Radiology,Spine and bone procedures
 Orthopedics and sports medicine,"Offer surgery now, or a splint or steroid injection first, for carpal tunnel syndrome?",Plastic surgery and burns,Carpal tunnel syndrome
 Orthopedics and sports medicine,"Offer surgery now, or a splint or steroid injection first, for carpal tunnel syndrome?",Rehabilitation medicine,Nerve entrapment and radiculopathy
+Orthopedics and sports medicine,"Operate on thumb base arthritis, and by bone removal, fusion or implant?",Plastic surgery and burns,Thumb base arthritis
 Orthopedics and sports medicine,"Repair a full-thickness rotator cuff tear early, or try exercise therapy first?",Rehabilitation medicine,Joint and tendon pain
 Orthopedics and sports medicine,Start a brace for a growing child with a moderate spinal curve?,Rehabilitation medicine,Adolescent scoliosis
 Orthopedics and sports medicine,"Try to save this badly injured leg, or amputate early?",Plastic surgery and burns,Severe leg injury
 Orthopedics and sports medicine,"Wash out a swollen, bent finger tonight, or start antibiotics and watch?",Plastic surgery and burns,Hand infection
 Pathology and laboratory,Does this Pap slide hold abnormal cells that need a pathologist's review?,Obstetrics and gynecology,Cervical cancer screening
+Pediatrics and newborn care,Add a second medicine to immune globulin at the start for a child with Kawasaki disease?,Rheumatology,Kawasaki disease
+Pediatrics and newborn care,Clip a tongue-tie in a breastfed newborn with painful or poor feeding?,Dental and oral health,Cleft and tongue-tie
+Pediatrics and newborn care,Diagnose acute rheumatic fever in a child with joint pain weeks after a sore throat?,Cardiology,Mitral stenosis and rheumatic disease
 Pediatrics and newborn care,"Diagnose autism in primary care now, or refer a child aged 18 to 72 months to a specialist?",Psychiatry and addiction,Autism
 Pediatrics and newborn care,Give RSV antibody to a baby whose mother was vaccinated in pregnancy?,"Public health, travel and occupational medicine",RSV protection
 Pediatrics and newborn care,"Give a full penicillin course, one injection or follow-up only to a baby exposed to syphilis?",Infectious disease,Syphilis
+Pediatrics and newborn care,Give hepatitis B immune globulin with the vaccine when the mother is positive or untested?,"Public health, travel and occupational medicine",Childhood vaccination
 Pediatrics and newborn care,Give probiotics to a very preterm baby to prevent bowel disease?,Nutrition and obesity medicine,Preterm nutrition
 Pediatrics and newborn care,Give the hepatitis B vaccine at birth when the mother tests negative?,"Public health, travel and occupational medicine",Childhood vaccination
 Pediatrics and newborn care,Offer weight-loss medicine or surgery to an adolescent with obesity?,Nutrition and obesity medicine,Childhood obesity
+Pediatrics and newborn care,"Repeat a newborn screen taken too early, after a transfusion or in a very preterm baby?",Pathology and laboratory,Newborn metabolic emergency
+Pediatrics and newborn care,Start a milk-free diet for a well baby with blood-streaked stools?,Allergy and immunology,Food allergy
+Pediatrics and newborn care,"Start chelation, or remove the source and retest, for a child with a raised blood lead level?","Public health, travel and occupational medicine",Lead exposure
 Pediatrics and newborn care,"Start chelation, or remove the source and retest, for a child with a raised blood lead level?",Toxicology and poisoning,Lead poisoning
+Pediatrics and newborn care,Start high-flow oxygen on the ward for an infant with bronchiolitis whose breathing is harder?,Emergency medicine,Bronchiolitis
+Pediatrics and newborn care,Start levothyroxine before confirming tests return in a newborn with an abnormal thyroid screen?,Endocrinology and diabetes,Congenital hypothyroidism
 Pediatrics and newborn care,"Start propranolol for a baby's hemangioma, or watch it?",Dermatology,Infantile hemangioma
+Pediatrics and newborn care,"Start propranolol for a baby's hemangioma, or watch it?",Plastic surgery and burns,Infant hemangioma
 Pediatrics and newborn care,"Start propranolol for a baby's hemangioma, or watch it?",Plastic surgery and burns,Infantile hemangioma
 Pediatrics and newborn care,Start prostaglandin before an echo in a blue or shocked newborn?,Cardiology,Congenital heart disease
 Pediatrics and newborn care,Start prostaglandin before an echo in a blue or shocked newborn?,"Heart, chest and vascular surgery",Congenital heart disease
+Pediatrics and newborn care,Supplement a breastfed newborn who has lost 8 to 10 percent of birth weight?,Nutrition and obesity medicine,Infant feeding problems
 Pediatrics and newborn care,"Tell parents their high-risk infant likely has cerebral palsy now, or wait for clearer signs?",Rehabilitation medicine,Cerebral palsy
+Pediatrics and newborn care,Use donor milk or preterm formula when a very preterm baby's own mother's milk runs short?,Nutrition and obesity medicine,Preterm nutrition
+Pediatrics and newborn care,Which next treatment when fever returns after immune globulin for Kawasaki disease?,Rheumatology,Kawasaki disease
+Pediatrics and newborn care,Which preventive HIV medicines for a newborn whose mother has HIV?,Infectious disease,HIV in pregnancy
+Pediatrics and newborn care,Which program for a teenager whose concussion symptoms last beyond four weeks?,Neurology and stroke,Pediatric concussion
 Plastic surgery and burns,Change the hourly fluid rate when urine output is off target in the first day?,General surgery and trauma,Burns
+Plastic surgery and burns,"Cover an open shin fracture with a flap within days, or keep cleaning and wait?",Orthopedics and sports medicine,Open fracture
 Plastic surgery and burns,Give a clot-dissolving drug for frostbite with no blood flow after rewarming?,Emergency medicine,Frostbite
 Plastic surgery and burns,"Offer flap surgery for a deep pelvic pressure wound, or keep to dressings?",Rehabilitation medicine,Pressure injury
+Plastic surgery and burns,Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?,Psychiatry and addiction,Body-focused and hoarding disorders
 Plastic surgery and burns,Release a tight burn scar now or wait for it to soften?,Rehabilitation medicine,Burn rehabilitation
+Plastic surgery and burns,"Release the ulnar nerve at the elbow in place, or move it forward?",Orthopedics and sports medicine,Thumb and hand arthritis
 Plastic surgery and burns,Take a free flap back to surgery when its color or signal changes?,"Ear, nose and throat",Free flap reconstruction
 Plastic surgery and burns,"Transfer this burn to a burn center now, or treat locally with remote burn advice?",Emergency medicine,Burns
 Plastic surgery and burns,"Transfer this burn to a burn center now, or treat locally with remote burn advice?",General surgery and trauma,Burns
 Plastic surgery and burns,Treat this burn as deep and unlikely to heal within three weeks on its own?,Dermatology,Thermal burn
 Plastic surgery and burns,Treat this burn as deep and unlikely to heal within three weeks on its own?,General surgery and trauma,Burns
+Primary care and prevention,Act on a urine drug test that shows an unexpected drug or no prescribed opioid?,Anesthesia and pain,Long-term opioid treatment
 Primary care and prevention,Add an SGLT2 inhibitor or a GLP-1 drug for heart or kidney protection regardless of A1c?,Endocrinology and diabetes,Type 2 diabetes
+Primary care and prevention,Add backup or switch from the pill when starting tirzepatide or an antiseizure drug?,Nutrition and obesity medicine,Obesity medicine safety
+Primary care and prevention,Add medicine to counseling for a teenager who vapes nicotine every day?,Psychiatry and addiction,Tobacco use
+Primary care and prevention,"Ask for an urgent rheumatology visit for new swollen joints, or recheck in a few weeks?",Rheumatology,Suspected inflammatory arthritis
+Primary care and prevention,Change the catheter before taking urine from a catheter user at home with a new fever?,Infectious disease,Urinary tract infection
 Primary care and prevention,"Follow up, refer or ignore an incidental lung nodule on a scan done for another reason?",Pulmonology and sleep,Lung nodule
-Primary care and prevention,"Give RSV vaccine in pregnancy, or plan antibody protection for the baby after birth?","Public health, travel and occupational medicine",RSV protection
+Primary care and prevention,"Give an RSV vaccine to an adult aged 50 to 74, or wait until 75?","Public health, travel and occupational medicine",RSV protection
+Primary care and prevention,"Give brief advice, assess for alcohol use disorder or start treatment after a positive alcohol screen?",Psychiatry and addiction,Alcohol use disorder
 Primary care and prevention,Hold the ACE inhibitor when creatinine or potassium rises after starting it?,Nephrology,Chronic kidney disease
+Primary care and prevention,Offer a blood test for colon cancer to someone who declines stool tests and colonoscopy?,Gastroenterology and liver,Colorectal cancer screening
+Primary care and prevention,Offer a glucose sensor to an adult with type 2 diabetes who does not use insulin?,Endocrinology and diabetes,Type 2 diabetes
 Primary care and prevention,"Offer a pneumococcal vaccine now, and which product given past doses?","Public health, travel and occupational medicine",Adult vaccination
 Primary care and prevention,Offer colonoscopy or a stool test for average-risk colorectal cancer screening?,Gastroenterology and liver,Colorectal cancer screening
 Primary care and prevention,Order a bone density scan before age 65 in a postmenopausal woman?,Endocrinology and diabetes,Osteoporosis
 Primary care and prevention,Order a coronary calcium scan when cardiovascular risk leaves the statin decision unclear?,Cardiology,Cardiovascular prevention
+Primary care and prevention,Order a coronary calcium scan when cardiovascular risk leaves the statin decision unclear?,Cardiology,High cholesterol
+Primary care and prevention,Reduce sulfonylurea or insulin in an older adult with a low A1c?,Geriatrics and palliative care,Multiple medicines
 Primary care and prevention,"Refer to nephrology now, or keep managing in primary care?",Nephrology,Chronic kidney disease
 Primary care and prevention,"Refer, biopsy or watch a skin lesion that looks suspicious for cancer?",Dermatology,Suspicious skin lesion
 Primary care and prevention,"Refer, biopsy or watch a skin lesion that looks suspicious for cancer?",Oncology,Skin melanoma
+Primary care and prevention,Send a throat culture after a negative rapid strep test?,Pathology and laboratory,"Respiratory, wound and tuberculosis testing"
 Primary care and prevention,"Start a GLP-1 weight loss drug, or refer for bariatric surgery?",Endocrinology and diabetes,Obesity
-Primary care and prevention,Start levothyroxine for a mildly raised TSH with normal thyroid hormone?,Endocrinology and diabetes,Hypothyroidism
+Primary care and prevention,Start a bone drug for low bone density that is not yet osteoporosis?,Endocrinology and diabetes,Osteoporosis
+Primary care and prevention,Start an opioid trial for chronic noncancer pain when other treatments have not helped enough?,Anesthesia and pain,Long-term opioid treatment
+Primary care and prevention,Start colonoscopy before age 45 because a relative had colon cancer or advanced polyps?,Gastroenterology and liver,Colorectal cancer screening
+Primary care and prevention,Start levothyroxine when a mildly raised TSH is confirmed on repeat with normal thyroid hormone?,Endocrinology and diabetes,Hypothyroidism
+Primary care and prevention,Start one or two long-acting inhalers for newly confirmed COPD?,Pulmonology and sleep,COPD
+Primary care and prevention,Start quit-smoking medicine in a person who is not ready to stop?,Psychiatry and addiction,Tobacco use
 Primary care and prevention,"Start tablets now for stage 1 hypertension, or try lifestyle change first?",Cardiology,High blood pressure
+Primary care and prevention,Stop routine cancer screening in an older adult with limited life expectancy?,Geriatrics and palliative care,Life expectancy and care goals
 Primary care and prevention,"Stop, switch or rechallenge the statin when a patient reports muscle pain?",Cardiology,High cholesterol
 Primary care and prevention,"Swab for strep throat, treat, or do neither?",Emergency medicine,Sore throat
+Primary care and prevention,Test for liver scarring or sleep apnea at a first visit for obesity?,Nutrition and obesity medicine,Adult obesity
 Primary care and prevention,Test for primary aldosteronism or another secondary cause of hypertension?,Cardiology,High blood pressure
 Primary care and prevention,Test for primary aldosteronism or another secondary cause of hypertension?,Endocrinology and diabetes,Primary aldosteronism
+Primary care and prevention,Test hearing in an older adult who reports no hearing trouble?,Geriatrics and palliative care,Hearing and vision loss
+Primary care and prevention,"Treat a red, swollen breast as infection, or look for abscess or inflammatory cancer?",Oncology,Breast cancer
 Primary care and prevention,Treat bacteria in the urine of a patient without urinary symptoms?,Infectious disease,Urinary tract infection
+Primary care and prevention,"Watch, investigate or treat a low TSH with normal thyroid hormone levels?",Endocrinology and diabetes,Other causes of overactive thyroid
+Primary care and prevention,Which cervical screening test and interval for an average-risk patient aged 21 to 65?,Obstetrics and gynecology,Cervical cancer screening
 Primary care and prevention,Withhold a live vaccine because of immune suppression or pregnancy?,Infectious disease,Vaccination in immune suppression
 Psychiatry and addiction,"Admit a new mother with sudden confusion, elation or strange beliefs?",Obstetrics and gynecology,Perinatal mental health
 Psychiatry and addiction,"Is fever with stiffness neuroleptic malignant syndrome, serotonin syndrome or infection?",Medication safety and care transitions,Drug interactions
+Psychiatry and addiction,"Is fever with stiffness neuroleptic malignant syndrome, serotonin syndrome or infection?",Toxicology and poisoning,Antipsychotic overdose
 Psychiatry and addiction,"Is fever with stiffness neuroleptic malignant syndrome, serotonin syndrome or infection?",Toxicology and poisoning,Serotonin toxicity
 Psychiatry and addiction,Let a suicidal teenager go home with family rather than admit?,Pediatrics and newborn care,Teen suicide risk
+Psychiatry and addiction,"Prescribe a stimulant, benzodiazepine or buprenorphine by video without an in-person visit?",Primary care and prevention,Medicine request
+Psychiatry and addiction,Send to emergency a patient who becomes drowsy or confused after a long-acting olanzapine injection?,Toxicology and poisoning,Antipsychotic overdose
+Psychiatry and addiction,Start methadone or buprenorphine for a hospital patient with untreated opioid use disorder?,Medication safety and care transitions,Opioid safety
 Psychiatry and addiction,Treat alcohol withdrawal at home rather than in hospital?,Primary care and prevention,Alcohol use
-Psychiatry and addiction,Use zuranolone or a standard antidepressant for severe postpartum depression?,Obstetrics and gynecology,Perinatal mental health
+Psychiatry and addiction,Which medicine to prevent drinking relapse in a patient with cirrhosis?,Gastroenterology and liver,Alcohol use in liver disease
 "Public health, travel and occupational medicine",Give flu antivirals to every nursing home resident after two flu cases?,Geriatrics and palliative care,Nursing home care
+"Public health, travel and occupational medicine",Remove a pesticide handler from spraying when the cholinesterase level falls?,Toxicology and poisoning,Pesticide poisoning
 "Public health, travel and occupational medicine",Remove a worker from lead work at this blood lead level?,Toxicology and poisoning,Lead poisoning
 "Public health, travel and occupational medicine",Test at work before moving a worker with suspected job-caused asthma?,Pulmonology and sleep,Occupational lung disease
-Pulmonology and sleep,Escalate beyond anticoagulation for a normotensive pulmonary embolism with right heart strain?,Cardiology,Pulmonary embolism
-Pulmonology and sleep,Escalate beyond anticoagulation for a normotensive pulmonary embolism with right heart strain?,Hematology and transfusion,Venous thromboembolism
+Pulmonology and sleep,Continue a pregnancy in a patient with pulmonary arterial hypertension?,Cardiology,Cardiac disease in pregnancy
+Pulmonology and sleep,Go straight to airway control and embolization in a patient coughing up large amounts of blood?,"Heart, chest and vascular surgery",Airway narrowing and bleeding
+Pulmonology and sleep,Move from mask to tracheostomy ventilation when support is needed most of the day?,Rehabilitation medicine,Neuromuscular breathing weakness
+Pulmonology and sleep,Open a windpipe or main airway blocked by tumor before cancer treatment starts?,"Heart, chest and vascular surgery",Airway narrowing and bleeding
+Pulmonology and sleep,Refer severe emphysema for endobronchial valves or lung volume reduction surgery?,"Heart, chest and vascular surgery",Emphysema surgery
+Pulmonology and sleep,Sample chest lymph nodes by ultrasound bronchoscopy before surgery when PET shows none involved?,Oncology,Lung cancer
+Pulmonology and sleep,Treat new shadows in both lungs in a person who vapes as vaping injury or as infection?,Toxicology and poisoning,Cannabis poisoning
+Pulmonology and sleep,Which next treatment for a child whose sleep apnea persists after tonsil removal?,"Ear, nose and throat",Sleep apnea surgery
 Pulmonology and sleep,Which scan first when pulmonary embolism is suspected in pregnancy?,Radiology,Imaging in pregnancy
+Pulmonology and sleep,Which scan first when pulmonary embolism is suspected in pregnancy?,Radiology,Pulmonary embolism
+Pulmonology and sleep,Which step for milky chest fluid when diet and drainage do not stop the leak?,Radiology,Other targeted embolization
+Pulmonology and sleep,Which treatment for an adult who acts out dreams and has injured a bed partner?,Neurology and stroke,Leg jerks and sleep behavior
 Radiology,Give contrast again to someone who reacted to it before?,Allergy and immunology,Drug allergy
 Radiology,Is a 6 to 15 mm nodule found by chance in an adult suspicious enough to go beyond repeat CT?,Oncology,Lung cancer
 Radiology,Is a 6 to 15 mm nodule found by chance in an adult suspicious enough to go beyond repeat CT?,Pulmonology and sleep,Lung nodule
+Radiology,"Send home a patient with a small, stable collapsed lung after a lung biopsy?",Pulmonology and sleep,Lung nodule
+Rheumatology,Delay rituximab so vaccines can be given first?,Infectious disease,Infection risk before immune drugs
+Rheumatology,Give rotavirus vaccine on time to a baby exposed to a biologic before birth?,Gastroenterology and liver,Inflammatory bowel disease
 Rheumatology,Order a wide cancer search in an adult with new dermatomyositis?,Dermatology,Dermatomyositis
+Rheumatology,Order artery ultrasound or temporal artery biopsy first for suspected giant cell arteritis?,Ophthalmology,Ischemic optic neuropathy
 Rheumatology,Start high-dose steroids before testing for suspected giant cell arteritis?,Neurology and stroke,Giant cell arteritis
+Rheumatology,Which eye exam schedule suits a child with juvenile arthritis and no eye symptoms?,Ophthalmology,Uveitis
+Toxicology and poisoning,Give digoxin antibody fragments to an older adult with long-term digoxin toxicity?,Medication safety and care transitions,Drug levels
+Toxicology and poisoning,Request botulism antitoxin before laboratory confirmation?,Neurology and stroke,Lambert-Eaton and botulism
+Toxicology and poisoning,Request botulism antitoxin before laboratory confirmation?,"Public health, travel and occupational medicine",Biologic and nuclear threats
+Toxicology and poisoning,"Send for an emergency X-ray, with honey on the way, a child who may have swallowed a button battery?",Pediatrics and newborn care,Swallowed or inhaled object
 Toxicology and poisoning,Treat sudden vomiting and high blood pressure after fentanyl use as medetomidine withdrawal?,Psychiatry and addiction,Opioid use disorder
+Toxicology and poisoning,Which treatment first for low blood pressure after a calcium channel blocker overdose?,Critical care,Poisoning
 Urology,Choose surveillance or treatment for favorable intermediate-risk prostate cancer?,Oncology,Prostate cancer
 Urology,"Drain an infected, blocked kidney tonight by stent or nephrostomy tube?",Radiology,Infected blocked kidney
+Urology,"Drain an infected, blocked kidney tonight by stent or nephrostomy tube?",Radiology,"Tubes, ports and vein access"
+Urology,Give vaginal estrogen to a breast cancer survivor with repeated bladder infections?,Primary care and prevention,Urinary tract infection
+Urology,"Operate on, scan or watch a mass left in the abdomen after chemotherapy for testicular cancer?",Oncology,Testicular cancer
 Urology,Order a prostate-specific PET scan or CT and bone scan to stage new higher-risk prostate cancer?,Oncology,Prostate cancer
 Urology,Order a prostate-specific PET scan or CT and bone scan to stage new higher-risk prostate cancer?,Radiology,PET scanning
 Urology,Order bladder pressure testing for a patient with spinal cord injury or spina bifida?,Rehabilitation medicine,Neurogenic bladder
 Urology,"Remove the bladder, or spare it with chemoradiation, for muscle-invasive cancer?",Oncology,Bladder cancer
+Urology,"Remove, ablate or watch a solid kidney mass under 4 cm?",Radiology,Kidney tumor treatment
+Urology,"Start catheters and a bladder drug soon after birth in spina bifida, or watch closely?",Rehabilitation medicine,Spina bifida
+Urology,Start hormone treatment for a PSA rise after surgery and radiation when scans show no spread?,Oncology,Prostate cancer
 Urology,Take a boy with sudden testicular pain straight to surgery without ultrasound?,Emergency medicine,Testicular pain
+Urology,Which procedure for bothersome urinary symptoms from an enlarged prostate?,Radiology,Other targeted embolization

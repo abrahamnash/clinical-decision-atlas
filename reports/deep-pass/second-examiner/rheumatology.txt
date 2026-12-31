@@ -1,0 +1,28 @@
+rheuma-093	usual hydroxychloroquine option for lupus carriers missing	Start aspirin when antiphospholipid antibodies persist but there has never been a clot?
+rheuma-106	imaging criteria do not address referral; SPARTAN referral guide does	Refer a person whose back pain began before age 45 to rheumatology?
+rheuma-138	classification criteria are not a validated model for biopsy choice	Biopsy a mass that looks like IgG4 disease before starting steroids?
+rheuma-204	three sources listed, one European; body label inconsistent	Which drug should follow a failed TNF inhibitor in psoriatic arthritis?
+rheuma-215	choosing a treatment is stage 6, not dosing	Give months of antibiotics when arthritis persists after a chlamydia infection?
+rheuma-235	no validated score for choosing between bone drugs	Which bone drug first for a person on prednisone who already has a spine fracture?
+rheuma-209	ulcers with net-like skin belong under small vessel disease	Which tests for painful ankle ulcers with net-like purple skin?
+rheuma-241	off-label preventive drug rests on patient values	Treat a person with rheumatoid antibodies and joint pain but no joint swelling?
+rheuma-075	guideline id	Tap a hot swollen joint now in a person taking a blood thinner?
+rheuma-085	guideline id	Which next step when familial Mediterranean fever attacks continue on colchicine?
+rheuma-007	guideline id	Start plasma exchange now for suspected catastrophic antiphospholipid syndrome?
+rheuma-006	guideline id	Use warfarin instead of a direct oral anticoagulant after a clot with antiphospholipid antibodies?
+rheuma-096	guideline id	Switch or strengthen treatment when a new clot forms on warfarin in antiphospholipid syndrome?
+rheuma-099	guideline id	Bridge with heparin when warfarin must stop for surgery in antiphospholipid syndrome?
+rheuma-122	guideline id	Taper opioids in a person with fibromyalgia who has taken them for years?
+rheuma-129	guideline id	Order dual-energy CT when gout is suspected but no joint fluid can be obtained?
+rheuma-131	guideline id	Give colchicine for a gout flare to a transplant recipient on cyclosporine or tacrolimus?
+rheuma-143	guideline id	Order TPMT and NUDT15 gene tests before azathioprine, or start low and watch counts?
+rheuma-168	guideline id	Lower the hydroxychloroquine dose when kidney function falls in quiet lupus?
+rheuma-035	guideline id	Stop hydroxychloroquine when retinal screening looks abnormal?
+rheuma-224	guideline id	Send a person with rheumatoid arthritis and newly clumsy hands for a neck MRI tonight?
+rheuma-237	guideline id	Biopsy before treating ankle arthritis with tender red shin lumps and swollen chest nodes?
+rheuma-244	guideline id	Give antibiotics without a breath test for bloating and weight loss in scleroderma?
+rheuma-250	guideline id	Go ahead with pregnancy now in a woman with Takayasu arteritis?
+rheuma-186	guideline id	Raise the steroid or look for another disease when polymyalgia barely improves?
+rheuma-042	guideline id	Add a steroid-sparing drug when polymyalgia returns during the steroid taper?
+rheuma-190	guideline id	Which contraception suits a woman with lupus or antiphospholipid antibodies?
+rheuma-195	guideline id	Which fertility protection before cyclophosphamide for lupus or vasculitis?

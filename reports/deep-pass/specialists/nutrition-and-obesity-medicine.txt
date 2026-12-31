@@ -1,0 +1,30 @@
+NUTRITION AND OBESITY MEDICINE REVIEW NOTES
+
+Counts (252 rows read): accepted as they stand 177; fixed 74; dropped 1; added 10. check.py: OK.
+Of the 74 fixes, 69 only attach a guideline id already on file (source text unchanged); 5 change content:
+- 8: source "ASPEN: obesity with low muscle mass" (no such guidance) -> ADA obesity standards, B2
+- 44: endoscopic procedure versus surgery, oversight B -> C; B40 attached
+- 120: "Local policy" -> Canadian Paediatric Society: cow's milk protein allergy
+- 231: refeeding start rate moved from stage 5 / drug to stage 7 / proc
+- 191: both cited guidelines' ids attached (B2, C2)
+Dropped 193 (older adult losing strength on an obesity drug): same decision as row 8.
+Added 10: feeding tube in advanced dementia; GLP-1 drug before anesthesia; feeding route in severe acute pancreatitis; first-visit tests for adult obesity; standard versus specialty tube formula; triglycerides at pancreatitis level (the problem name promised it, no row had it); early peanut introduction (C6 was on file, unused); supplementing a breastfed newborn with heavy weight loss (C3 unused); tube feeding on vasopressors in adults; oral contraceptive with tirzepatide.
+A1 (ASPEN 2022 critical care) was NOT attached to rows on residual volumes, small bowel feeding, diarrhea, gas test or bowel ischemia: that document covers only energy, protein, intravenous feeding and fat emulsion.
+
+Facts looked up (8 searches, search results only, no page fetched)
+1. GE Critical Care Suite with Enteric Tube Positioning AI Algorithm, 510(k) K253502 (decision 14 Apr 2026; version 3.0 adds children). Row 88 readiness 3 stands. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253502
+2. Saxenda US label revised 02/2026 still reads adults and children aged 12 and older; ages 6 to 11 approved in the EU only. Row 36 "off label" stands. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/206321s024lbl.pdf
+3. Tirzepatide in teenagers: SURMOUNT-ADOLESCENTS reported Nov 2026; no FDA teen obesity indication found. Row 35 "off label" stands. https://www.healio.com/news/endocrinology/20261116/tirzepatide-confers-robust-weight-loss-for-adolescents-with-obesity
+4. Apraglutide: not approved; FDA asked for a confirmatory phase 3 trial. Teduglutide remains the only US GLP-2 drug (rows 124, 131, 134). https://www.fiercebiotech.com/biotech/ironwood-rethinks-options-after-fda-demands-another-phase-3-trial-gi-drug
+5. Retatrutide: not approved; Lilly plans to file in Q1 2027. Row 197 (online peptide) stands. https://www.drugs.com/history/retatrutide
+6. GLP-1 drugs around surgery: 2024 multisociety guidance (ASA, AGA, ASMBS, ISPCOP, SAGES): most continue; liquid diet the day before for higher risk. New row. https://www.eurekalert.org/news-releases/1063110
+7. Canadian Paediatric Society position statement, cow's milk protein allergy in infants and children (June 2024). Used for row 120. https://cps.ca/en/documents/position/cows-milk-protein-allergy
+8. Zepbound label letters 2026 (suicide warning removed, dosing updates): no new population. https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/217806Orig1s042ltr.pdf
+
+For a human specialist to check first
+1. Still "Local policy": 22, 24, 26, 30, 57, 64, 73, 219, 220, 242, 246, 248, 249. I found nothing North American on file that clearly covers them; 24 (drug for avoidant restrictive eating) may fit the APA guideline (C2), not opened in full. Row 26 (home therapeutic food for severe wasting) is global-health practice; decide if it belongs.
+2. New rows cite bodies from memory, not lookup, with no id on file: AGS (dementia tubes), AGA and ACG (pancreatitis), ACC and Endocrine Society (triglycerides), NIAID (peanut), Academy of Breastfeeding Medicine. The CPS statement (row 120) focuses on non-IgE allergy and is not in the guides list.
+3. Row 120 lists a broken-down rice formula; confirm it is sold in the US and Canada. Row 122 lists domperidone "where legal" (not FDA approved).
+4. Rows 199 and 200 rest on news reports of the cagrilintide-semaglutide and orforglipron approvals (B34, B35), not on labels; row 190 on a news report of the optic nerve warning (B33).
+5. Attached ids B24, B25, B8, C2 point to documents logged as title-only; the fit is by topic. The Academy for Eating Disorders is cited on rows 68 to 74 with no document on file.
+6. Near pairs kept on purpose: 99/100 (child gastrostomy replacement), 75/76, 232/243 (thiamine), 126/143 (line infection). Questions 115, 132, 141, 228 do not start with a verb or "Which".

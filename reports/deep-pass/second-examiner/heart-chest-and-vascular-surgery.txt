@@ -1,0 +1,27 @@
+heart-079	permanent mesh option missing though listed in inputs	Reinforce a large hiatal hernia repair with mesh?
+heart-229	chemical pleurodesis option missing	Which treatment for an air leak still present five days after lung resection?
+heart-057	extra-anatomic bypass alternative missing	Remove an infected aortic graft or try to save it?
+heart-062	values decide for lifestyle-limiting claudication, so oversight C	Offer a procedure for leg pain on walking, or continue exercise and drug therapy?
+heart-021	no AHA statement covers this newborn choice	Offer staged surgery, transplant or comfort care for a newborn with a tiny left heart?
+heart-037	no separate AATS statement on injection drug use exists	Which procedure for tricuspid endocarditis in a person who injects drugs?
+heart-167	no separate AATS statement on injection drug use exists	Offer another valve operation when infection returns after a person injects drugs again?
+heart-050	no validated score chooses surgery versus enzyme therapy	Operate on a loculated pleural infection or try a tube with clot-dissolving drugs?
+heart-043	shock stage is a label, not a validated pump-choice model	Which temporary pump for shock after a heart attack or failure to leave bypass?
+heart-047	major surgery and airway risk, so oversight C	Biopsy an anterior chest mass before removing it?
+heart-201	surgery versus watching rests on values, so oversight C	Remove or watch a small front chest mass found by chance on CT?
+heart-124	guideline id	Implant a permanent pacemaker for heart block after valve surgery, or wait?
+heart-174	guideline id	Which catheter treatment for blocked arteries below the knee in a threatened limb?
+heart-064	guideline id	Remove a new pelvic and thigh vein clot by catheter when the leg is not threatened?
+heart-040	guideline id	Repair with vein, a synthetic or engineered graft, or a temporary shunt after limb trauma?
+heart-181	guideline id	Tie off or repair an injured limb artery in a patient in shock?
+heart-182	guideline id	Treat or watch a small inner tear in a limb artery when pulses are normal?
+heart-188	guideline id	Which plan for a lung cancer growing into the top ribs and arm nerves?
+heart-196	guideline id	Feel both lungs through open surgery, or use keyhole, for a child's bone cancer metastases?
+heart-199	guideline id	Hold or start an anticoagulant on heart-lung support (ECMO) in the first day after heart surgery?
+heart-214	guideline id	Go back on bypass when a repaired mitral valve blocks blood leaving the heart?
+heart-216	guideline id	Remove the thymus early in a child with generalized myasthenia, or wait?
+heart-220	guideline id	List a child with a failing Fontan circulation, or treat a fixable cause first?
+heart-226	guideline id	Seal the pleura after a collapsed lung in cystic fibrosis?
+heart-251	guideline id	Open surgery or catheter treatment for a blocked gut artery found on CT?
+heart-060	guideline id	Remove an early esophageal cancer through the endoscope, or by esophagectomy?
+heart-253	guideline id	Stent or bypass narrowed gut arteries causing pain after meals and weight loss?

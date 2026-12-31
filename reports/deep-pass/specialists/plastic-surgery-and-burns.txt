@@ -1,0 +1,28 @@
+plastic-surgery-and-burns: specialist review notes
+
+COUNTS: 245 rows read. Accepted as they stand 214. Fixed 30. Dropped 1 (row 74, same as 58). Added 15.
+Commonest fault: a guideline already on file (or an ABA/ASPS document) not cited or attached; several rows said NCCN or "Local policy" where ASPS or ABA guidance exists.
+Fix types: 19 guideline ids attached; 9 sources corrected; 1 inputs (row 56); 1 ai_task (row 178); 1 readiness level (row 196).
+Adds: first treatment of carpal tunnel, trigger finger, fresh scaphoid fracture, flexor sheath infection, thumb base arthritis, ulnar nerve at elbow, open shin fracture flap cover, lower jaw fracture, intubation before burn transfer, cyanide and carbon monoxide treatment, infant hemangioma, cleft lip molding, adult burn dressing pain, drug treatment of toxic epidermal necrolysis, upper eyelid surgery for visual field.
+
+LOOKUPS (10 of 12 used)
+1. DeepView AI System, De Novo DEN250028, granted 21 May 2026; detects deep partial and full thickness thermal burn and segments areas unlikely to heal in 21 days; not for excision sizing; company says head, hands and feet are a planned label expansion. Row 56 kept at level 3, body site added.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN250028  https://fda.innolitics.com/device/DEN250028
+   https://www.morningstar.com/news/globe-newswire/9901183/spectral-ai-marks-transformational-2026-highlighted-by-achieving-fda-de-novo-clearance-securing-first-commercial-sale-expanding-leadership-team-and-advancing-commercial-execution
+2. StrataGraft: no sign of withdrawal found; adult deep partial-thickness label stands. Row 66 unchanged.  https://www.fda.gov/media/150129/download
+3. RECELL: alone for partial-thickness burns only from age 18; with meshed graft for full-thickness burns in children and adults; other skin defects from age 15. Rows 59 and 66 are right as written.  https://fda.gov/media/175574/download  https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/recell-autologous-cell-harvesting-device
+4. ABA guideline library (titles only, page read in part): includes deep venous thrombosis prophylaxis, escharotomy, electrical injuries, toxic epidermal necrolysis, ventilator pneumonia, and an expert white paper on surgical management of the burn wound and skin substitutes. Used for rows 60, 65, 199, 245. No ABA guideline found on preventive antibiotics at excision or on propranolol, so rows 35 and 193 stay Local policy.  https://ameriburn.org/aba-announces-new-pain-guidelines/
+5. Burn Navigator (Arcos): FDA 510(k)-cleared decision support giving hourly burn fluid recommendations (predicate BRDSS-C K140387). Row 196 raised to level 3.  https://www.accessdata.fda.gov/cdrh_docs/pdf14/K140387.pdf  https://apps.apple.com/us/app/burn-nav/id1273792057
+6. Rayvolve (AZmed): cleared for fracture detection in adults and children from 2 years (K240845); K260378 (May 2026) adds dislocations and joint effusions. Row 153 stands.  https://fda.innolitics.com/device/K240845  https://fda.innolitics.com/device/K260378
+7. ASPS position statement of 3 Feb 2026: delay chest, genital and facial gender surgery to at least 19; ASPS says it is not a clinical guideline. Row 143 stands.  https://www.plasticsurgery.org/documents/health-policy/positions/2026-gender-surgery-children-adolescents.pdf
+8. ASPS guideline list: reduction mammaplasty and upper eyelid surgery guidelines reaffirmed 2026; abdominoplasty guideline (seroma part) still in draft; an ASPS implant lymphoma guideline is listed for 2024. Used for rows 1, 5 and the eyelid add.  https://www.plasticsurgery.org/for-medical-professionals/quality-and-registries/evidence-based-clinical-practice-guidelines  https://www.guidelinecentral.com/insights/plastic-surgery-guidelines-rundown/
+9. AAOS carpal tunnel guideline 2024: CTS-6 as good as nerve tests; advises against steroid injection for lasting benefit. Rows 77 and 80 agree; first-treatment row added.  https://www.aafp.org/afp/2025/0900/practice-guidelines-carpal-tunnel-syndrome  https://aaos.org/aaosnow/2024/jul/research/research01
+10. No AAOS guideline found for trigger finger, thumb base arthritis, scaphoid or cubital tunnel, so those adds say Local policy.
+
+FOR A HUMAN SPECIALIST TO CHECK FIRST
+1. Row 196: Burn Navigator is FDA-cleared rule-based software, not machine learning. Decide whether that counts as level 3; if not, set back to 2. Row 202 asks nearly the same and stays at 2.
+2. Row 56: confirm DeepView's exact label limits (body sites, ages) from the FDA decision summary before relying on level 3.
+3. Rows 1 and 5: I cite an ASPS implant lymphoma guideline from a listing only; I did not open it. Confirm title and year.
+4. Rows 60, 65, 199, 245: ABA documents confirmed by title only; some are old (expert white paper, 2006-era guidelines). Check they still say what the rows need.
+5. Many hand, face-fracture and flap-rescue rows remain Local policy because no North American body publishes guidance; 3/26 (tight implant) and 167/210/238 (leeches, failing flap) overlap and could be merged.
+6. Added rows are unsourced beyond named bodies: check the ACS orthopaedic trauma source for flap timing and the ACEP source for hyperbaric oxygen.

@@ -4,14 +4,39 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ophthalmology.md)
 
-**73 decisions across 35 clinical problems.** Open a problem to see its decisions, in order of care.
+**260 decisions across 52 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 38 · 🔺 Clinician decides: 35
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 112 · 🔺 Clinician decides: 148
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Amblyopia</b> (1)</summary>
+<summary><b>Abusive head injury</b> (1)</summary>
+
+**🟡 Ask for a dilated eye exam in an infant with suspected abusive head injury?**
+
+- *When:* Choose tests
+- *Options:* Dilated exam by an eye specialist within a day or two / Delay dilation while pupils are monitored, then examine / No eye exam when brain imaging and exam are normal
+- *It depends on:* brain bleed or swelling on scan, unexplained fractures or bruises, altered alertness, age, days since injury, need for pupil checks
+- *AI today:* Early research
+- *Guidance to check:* AAP: eye examination in the evaluation of child abuse
+- *Documents:* [The Eye Examination in the Evaluation of Child Abuse](https://doi.org/10.1542/peds.2018-1411) (2018)
+- <sub>`ophtha-074`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Amblyopia</b> (4)</summary>
+
+**🟡 Refer a preschool child after a failed vision or photo screen, or screen again?**
+
+- *When:* Prevent and screen
+- *Options:* Refer for a full eye exam with drops / Repeat the screen within months / Refer at once for an eye turn or abnormal red reflex
+- *It depends on:* age, screen type and result, difference between the eyes, eye turn or droopy lid seen, family history of lazy eye, how well the child cooperated
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: vision screening in children; AAO: pediatric eye evaluations
+- *Documents:* [Pediatric Eye Evaluations Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.10.030) (2023); [Instrument-Based Screening for the Detection of Amblyopia and Amblyopia Risk Factors: A Report…](https://doi.org/10.1016/j.ophtha.2025.07.007) (2025)
+- <sub>`ophtha-075`, reviewed by an AI specialist</sub>
 
 **🟡 Start patching or atropine drops now, or try glasses alone first in a child with a weak eye?**
 
@@ -20,12 +45,33 @@
 - *It depends on:* age, acuity in each eye, glasses need, eye turn, weeks already in glasses, likely cooperation
 - *AI today:* Early research
 - *Guidance to check:* AAO: amblyopia
+- *Documents:* [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023)
 - <sub>`ophtha-001`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for a weak eye first found after age seven?**
+
+- *When:* Choose treatment
+- *Options:* Glasses alone then recheck / Add patching or atropine drops / Digital headset or tablet treatment with glasses / Accept and protect the good eye
+- *It depends on:* age, acuity in each eye, any past treatment, glasses need and wear, eye turn, school and family willingness
+- *AI today:* Early research
+- *Guidance to check:* AAO: amblyopia
+- *Documents:* [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023)
+- <sub>`ophtha-076`, reviewed by an AI specialist</sub>
+
+**🟡 Step up, switch or taper when a child's weak eye stops improving?**
+
+- *When:* Monitor
+- *Options:* Check wear, glasses and diagnosis / Increase patching or atropine / Switch to filter or digital treatment / Taper with recurrence checks
+- *It depends on:* months of treatment, true hours worn, change in glasses strength, acuity in both eyes, skin or drop side effects, missed nerve or retinal disease
+- *AI today:* Early research
+- *Guidance to check:* AAO: amblyopia
+- *Documents:* [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023)
+- <sub>`ophtha-077`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Angle closure</b> (3)</summary>
+<summary><b>Angle closure</b> (7)</summary>
 
 **🔺 Treat a painful red eye with haloes and vomiting as acute angle closure before the eye specialist arrives?**
 
@@ -34,7 +80,27 @@
 - *It depends on:* eye pressure, fixed mid-size pupil, cloudy cornea, vision, new drugs that widen the pupil or topiramate, kidney disease or asthma
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary angle-closure disease
+- *Documents:* [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026)
 - <sub>`ophtha-002`, reviewed by an AI specialist</sub>
+
+**🔺 Is sudden angle closure in both eyes a drug reaction that needs the drug stopped, not iris laser?**
+
+- *When:* Diagnose
+- *Options:* Stop the drug and give pupil-widening and pressure drops / Ultrasound the ciliary body first / Treat as pupil block with laser
+- *It depends on:* topiramate or sulfa-type drug in past weeks, both eyes affected, new nearsightedness, fluid around the ciliary body on ultrasound, headache or migraine treatment
+- *AI today:* Early research
+- *Guidance to check:* FDA: topiramate label
+- <sub>`ophtha-078`, reviewed by an AI specialist</sub>
+
+**🟡 Give an anticholinergic, decongestant or eye-dilating drug to someone told they have narrow angles?**
+
+- *When:* Choose treatment
+- *Options:* Give it with warning signs explained / Choose a different drug / Ask eye care to check the angle first
+- *It depends on:* iris opening or lens surgery already done, type of glaucoma, how badly the drug is needed, last angle exam, past attack, access to eye care
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary angle-closure disease
+- *Documents:* [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026)
+- <sub>`ophtha-079`, reviewed by an AI specialist</sub>
 
 **🔺 Remove the clear lens or make a laser iris opening for established angle closure?**
 
@@ -43,6 +109,7 @@
 - *It depends on:* eye pressure, nerve damage, age, cataract, iris adhesions, corneal cell health
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary angle-closure disease
+- *Documents:* [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026)
 - <sub>`ophtha-003`, reviewed by an AI specialist</sub>
 
 **🟡 Treat narrow angles without raised pressure or damage, or watch?**
@@ -52,12 +119,50 @@
 - *It depends on:* extent of iris contact, acute attack in the other eye, family history, access to urgent care, need for repeat dilation, angle scan
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary angle-closure disease
+- *Documents:* [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026)
 - <sub>`ophtha-004`, reviewed by an AI specialist</sub>
+
+**🔺 Which step for a flat front chamber with high pressure soon after eye surgery?**
+
+- *When:* Choose treatment
+- *Options:* Pupil-widening and fluid-lowering drugs / Laser through the lens capsule and vitreous face / Vitrectomy with a passage to the front chamber / Drain blood under the choroid
+- *It depends on:* open iris hole seen, blood or fluid under the choroid on ultrasound, lens status, response to pupil-widening drops, corneal contact, small eye
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-080`, reviewed by an AI specialist</sub>
+
+**🔺 Which step when drugs don't break an acute angle closure attack?**
+
+- *When:* Choose treatment
+- *Options:* Laser iris opening once the cornea clears / Laser to shrink the outer iris / Drain fluid from the front chamber / Early lens removal
+- *It depends on:* hours since onset, corneal clarity, pressure after drugs, dense cataract, drug-related cause, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary angle-closure disease
+- *Documents:* [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026)
+- <sub>`ophtha-081`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Blocked tear duct</b> (1)</summary>
+<summary><b>Blocked tear duct</b> (3)</summary>
+
+**🔺 Admit a newborn with a blue lump beside the nose and noisy breathing?**
+
+- *When:* Triage
+- *Options:* Admit for airway watch, scope and urgent probing / Admit for IV antibiotics then probing when infected / Same-week probing when breathing is easy / Massage with next-day review
+- *It depends on:* breathing or feeding trouble, both sides, skin redness or fever, lump inside the nose, age in days, oxygen level
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-082`, reviewed by an AI specialist</sub>
+
+**🔺 Operate, stent or live with it when an adult's tear duct is blocked?**
+
+- *When:* Choose treatment
+- *Options:* Watch and wipe / Tear duct bypass through skin or nose / Balloon or stent / Scan and biopsy when a tumor is possible
+- *It depends on:* past tear sac infection, blood in tears or firm lump, partial or full block on washing, bother from watering, blood thinners, planned eye surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-083`, reviewed by an AI specialist</sub>
 
 **🟡 Probe a baby's blocked tear duct now, or keep massaging and wait?**
 
@@ -65,31 +170,45 @@
 - *Options:* Massage and wait through infancy / Office probing without anesthesia / Probing under anesthesia / Urgent treatment of a swollen tear sac
 - *It depends on:* age in months, discharge and sore skin, past tear sac infection, swelling beside the nose at birth, large or cloudy cornea, family preference
 - *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`ophtha-061`, draft</sub>
+- *Guidance to check:* AAO: probing for blocked tear ducts in infants
+- *Documents:* [Office- or Facility-Based Probing for Congenital Nasolacrimal Duct Obstruction: A Report by…](https://doi.org/10.1016/j.ophtha.2020.10.028) (2021)
+- <sub>`ophtha-061`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cataract</b> (3)</summary>
+<summary><b>Cataract</b> (16)</summary>
 
-**🔺 Operate on this cataract now, or change glasses and wait?**
+**🟡 Order routine blood tests and an ECG before cataract surgery under local anesthetic?**
 
-- *When:* Choose treatment
-- *Options:* Update glasses and review / Surgery on one eye / Treat other eye disease first
-- *It depends on:* effect on daily tasks and driving, acuity and glare, other eye disease, falls, ability to lie still, patient goals
+- *When:* Choose tests
+- *Options:* No routine tests / Tests only for new or unstable problems / Medical review first for unstable disease
+- *It depends on:* new or unstable heart or lung symptoms, anesthetic type planned, diabetes control, blood thinner use, last medical review, facility rules
 - *AI today:* Early research
 - *Guidance to check:* AAO: cataract in the adult eye
-- <sub>`ophtha-005`, reviewed by an AI specialist</sub>
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022); [Preoperative Care for Cataract Surgery: The Society for Ambulatory Anesthesia Position…](https://doi.org/10.1213/ane.0000000000005652) (2021); [Preoperative Evaluation of Patients Undergoing Cataract Surgery: Recommendations, Challenges,…](https://doi.org/10.1097/aln.0000000000005883) (2026)
+- *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
+- <sub>`ophtha-084`, reviewed by an AI specialist</sub>
 
-**🔺 Which lens implant suits this patient when macular or corneal disease is present?**
+**🟡 Repeat eye measurements after treating dry eye, before choosing the lens implant power?**
+
+- *When:* Choose tests
+- *Options:* Accept the current measurements / Treat the eye surface, then measure again / Stop contact lenses, then measure again
+- *It depends on:* variation between readings, corneal staining, contact lens wear and time without it, distorted corneal map, wish for an astigmatism or multifocal lens, urgency of surgery
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye; AAO: dry eye syndrome
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022); [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024)
+- <sub>`ophtha-085`, reviewed by an AI specialist</sub>
+
+**🔺 Exchange the implant, add laser or use glasses when vision is off target after cataract surgery?**
 
 - *When:* Choose treatment
-- *Options:* Single-focus lens / Astigmatism-correcting lens / Extended-focus lens / Multifocal lens
-- *It depends on:* macular scan, corneal shape and astigmatism, dry eye, glaucoma, night driving, wish to avoid glasses
+- *Options:* Glasses or contact lens / Rotate or exchange the implant / Add a second implant / Laser the cornea
+- *It depends on:* size and stability of the error, weeks since surgery, capsule already opened by laser, rotated astigmatism lens, corneal health, patient goals
 - *AI today:* Early research
 - *Guidance to check:* AAO: cataract in the adult eye
-- <sub>`ophtha-006`, reviewed by an AI specialist</sub>
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-092`, reviewed by an AI specialist</sub>
 
 **🔺 How soon should a baby with a dense cataract have surgery?**
 
@@ -98,12 +217,166 @@
 - *It depends on:* age in weeks, one or both eyes, density and size, steady eye movements, other illness, family ability to patch
 - *AI today:* Early research
 - *Guidance to check:* AAO: pediatric eye evaluations; AAO: amblyopia
+- *Documents:* [Pediatric Eye Evaluations Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.10.030) (2023); [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023)
 - <sub>`ophtha-007`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on the second eye within weeks, later or not at all after the first cataract surgery?**
+
+- *When:* Choose treatment
+- *Options:* Second eye within weeks / Wait until the first eye settles, then adjust the lens plan / Contact lens or glasses only
+- *It depends on:* cataract effect in the second eye, imbalance between the eyes, first eye result and lens power error, complication in the first eye, falls or driving, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-086`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on this cataract now, or change glasses and wait?**
+
+- *When:* Choose treatment
+- *Options:* Update glasses and review / Surgery on one eye / Treat other eye disease first
+- *It depends on:* effect on daily tasks and driving, acuity and glare, other eye disease, falls, ability to lie still, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-005`, reviewed by an AI specialist</sub>
+
+**🔺 Put in a lens implant or fit a contact lens after cataract removal in a baby?**
+
+- *When:* Choose treatment
+- *Options:* Contact lens now, implant when older / Implant now / Glasses when both eyes are affected
+- *It depends on:* age in months, one or both eyes, eye size, family ability to handle a contact lens, access to repeat anesthetics, glaucoma risk
+- *AI today:* Early research
+- *Guidance to check:* AAO: lens implantation in early childhood; NIH: Infant Aphakia Treatment Study
+- <sub>`ophtha-087`, reviewed by an AI specialist</sub>
+
+**🔺 Remove both cataracts on the same day, or weeks apart?**
+
+- *When:* Choose treatment
+- *Options:* Weeks apart / Same day as two separate operations / A few days apart
+- *It depends on:* infection or inflammation risk, uncertain lens power from past laser surgery or eye length, corneal cell disease, need for general anesthetic, travel and help at home, separate instruments for each eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Updated cataract PPP raises questions (news release)](https://aao.org/newsroom/news-releases/detail/updated-cataract-ppp-raises-questions); [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-088`, reviewed by an AI specialist</sub>
+
+**🔺 Use a general anesthetic for cataract surgery in a person with dementia, or avoid surgery?**
+
+- *When:* Choose treatment
+- *Options:* Numbing drops with a familiar companion / Light sedation / General anesthetic / No surgery and better lighting and glasses
+- *It depends on:* ability to lie still and follow requests, likely gain in daily life, delirium and heart risk, both eyes needing surgery, prior wishes and legal decision maker, support for eye drops
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-089`, reviewed by an AI specialist</sub>
+
+**🔺 Which lens implant suits this patient when macular or corneal disease is present?**
+
+- *When:* Choose treatment
+- *Options:* Single-focus lens / Astigmatism-correcting lens / Extended-focus lens / Multifocal lens
+- *It depends on:* macular scan, corneal shape and astigmatism, dry eye, glaucoma, night driving, wish to avoid glasses
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022); [Multifocal and Accommodating Intraocular Lenses for the Treatment of Presbyopia: A Report by…](https://doi.org/10.1016/j.ophtha.2021.03.013) (2021)
+- <sub>`ophtha-006`, reviewed by an AI specialist</sub>
+
+**🟡 How to set lens implant power in an eye that had laser vision correction years ago?**
+
+- *When:* Dose and deliver
+- *Options:* Formula made for past laser eyes / Average of several such formulas / Add a measurement during surgery / Light-adjustable implant tuned afterward
+- *It depends on:* nearsighted or farsighted laser type, old records, corneal map, spread between formulas, distance or near aim, acceptance of glasses
+- *AI today:* Validated tools
+- *Guidance to check:* AAO: lens power after laser vision correction
+- *Documents:* [Intraoperative Aberrometry versus Preoperative Biometry for Intraocular Lens Power…](https://doi.org/10.1016/j.ophtha.2024.08.007) (2025); [Intraocular Lens Power Calculation in Eyes with Previous Excimer Laser Surgery for Myopia: A…](https://doi.org/10.1016/j.ophtha.2020.10.031) (2021)
+- <sub>`ophtha-090`, reviewed by an AI specialist</sub>
+
+**🟡 Keep blood thinners going for cataract surgery, or pause them?**
+
+- *When:* Dose and deliver
+- *Options:* Continue, with numbing drops instead of a needle / Continue, with a blunt-tip block / Pause only after the prescriber agrees
+- *It depends on:* drug and reason for it, recent stent or clot, latest INR if on warfarin, needle block or drops only, added glaucoma or eyelid surgery, only seeing eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-091`, reviewed by an AI specialist</sub>
+
+**🔺 How soon to refer when a piece of lens drops into the back of the eye during surgery?**
+
+- *When:* Monitor
+- *Options:* Retina surgeon today for high pressure, infection or detachment / Retina surgeon within days, with drops / Watch a small soft fragment on drops
+- *It depends on:* size and hardness of the piece, eye pressure, inflammation, corneal clarity, retinal tear or detachment on ultrasound, access to a retina surgeon
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-093`, reviewed by an AI specialist</sub>
+
+**🟡 Laser the cloudy capsule behind a lens implant now, or wait?**
+
+- *When:* Monitor
+- *Options:* Laser now / Watch while vision is good / Scan the macula first / Delay while lens exchange is still possible
+- *It depends on:* glare and vision loss, months since surgery, macular swelling, retinal tear risk, possible need to exchange the implant, active inflammation
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-094`, reviewed by an AI specialist</sub>
+
+**🔺 Release fluid or rely on drugs for very high eye pressure hours after cataract surgery?**
+
+- *When:* Monitor
+- *Options:* Pressure drops and recheck / Add pressure-lowering pills or infusion / Release fluid through the wound under clean conditions
+- *It depends on:* pressure level, pain and vomiting, corneal swelling, existing glaucoma damage, infection signs, kidney disease or sulfa allergy
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-095`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment when the macula swells weeks after cataract surgery?**
+
+- *When:* Monitor
+- *Options:* Anti-inflammatory plus steroid drops / Steroid injection / Injection against new vessels when diabetes is the driver / Free trapped gel surgically
+- *It depends on:* vision, diabetes or vein occlusion, uveitis, past steroid pressure rise, gel caught in the wound, weeks on drops
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-096`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood eye turn</b> (1)</summary>
+<summary><b>Central serous fluid</b> (3)</summary>
+
+**🟡 Treat a first episode of central serous fluid, or wait a few months?**
+
+- *When:* Choose treatment
+- *Options:* Wait and stop avoidable steroids / Low-dose light-activated laser early / Injections if new vessels are present
+- *It depends on:* weeks of symptoms, steroid use by any route, vision needs at work, past episodes, new vessels on scan, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Central serous chorioretinopathy: An evidence-based treatment guideline](https://doi.org/10.1016/j.preteyeres.2024.101236) (2024)
+- <sub>`ophtha-097`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for central serous fluid that has lasted for months?**
+
+- *When:* Choose treatment
+- *Options:* Low-dose light-activated laser / Heat laser to a leak away from the center / Injections for new vessels / Watch when vision loss is fixed
+- *It depends on:* leak site, distance from the center, new vessels, atrophy, verteporfin supply, other eye
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Central serous chorioretinopathy: An evidence-based treatment guideline](https://doi.org/10.1016/j.preteyeres.2024.101236) (2024)
+- <sub>`ophtha-098`, reviewed by an AI specialist</sub>
+
+**🟡 Stop the steroid another doctor prescribed when fluid collects under the macula?**
+
+- *When:* Monitor
+- *Options:* Keep the steroid and watch / Taper with the prescriber and change to another drug / Change route or drop needless inhaled, nasal or joint doses
+- *It depends on:* disease the steroid controls, route and dose, months of use, adrenal suppression risk, substitute available, vision in both eyes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-099`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Childhood eye turn</b> (4)</summary>
 
 **🔺 Operate early on a baby whose eyes turn inward, or treat with glasses first?**
 
@@ -112,12 +385,43 @@
 - *It depends on:* age at onset, size and constancy of the turn, farsightedness, weak eye, nerve palsy signs, neurologic disease
 - *AI today:* Early research
 - *Guidance to check:* AAO: esotropia and exotropia
+- *Documents:* [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023)
 - <sub>`ophtha-008`, reviewed by an AI specialist</sub>
+
+**🔺 Watch, patch, give stronger minus glasses or operate for an eye that drifts outward now and then?**
+
+- *When:* Choose treatment
+- *Options:* Watch with regular checks / Part-time patching / Stronger minus glasses / Eye muscle surgery
+- *It depends on:* time spent drifting, control on exam, depth perception, age, nearsightedness, social distress
+- *AI today:* Early research
+- *Guidance to check:* AAO: esotropia and exotropia
+- *Documents:* [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023)
+- <sub>`ophtha-100`, reviewed by an AI specialist</sub>
+
+**🔺 Operate, add bifocals or recheck glasses when an inward turn persists in full glasses?**
+
+- *When:* Monitor
+- *Options:* Repeat the refraction and update glasses / Bifocal glasses / Eye muscle surgery / Treat the weak eye first
+- *It depends on:* hours of glasses wear, repeat refraction with drops, turn at distance and near, weak eye, age, months since onset
+- *AI today:* Early research
+- *Guidance to check:* AAO: esotropia and exotropia
+- *Documents:* [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023)
+- <sub>`ophtha-101`, reviewed by an AI specialist</sub>
+
+**🔺 Wait or act when the eyes cross inward soon after surgery for an outward turn?**
+
+- *When:* Monitor
+- *Options:* Wait with patch or prism / Glasses for farsightedness / Botulinum toxin / Early return to surgery
+- *It depends on:* days since surgery, size of the turn, limited eye movement suggesting a slipped muscle, double vision, age and lazy eye risk, farsightedness
+- *AI today:* Early research
+- *Guidance to check:* AAO: esotropia and exotropia
+- *Documents:* [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023)
+- <sub>`ophtha-102`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood glaucoma</b> (3)</summary>
+<summary><b>Childhood glaucoma</b> (5)</summary>
 
 **🔺 Refer a baby with watering, light avoidance or a large cloudy cornea for urgent pressure checks?**
 
@@ -126,44 +430,73 @@
 - *It depends on:* corneal diameter and clouding, tearing without discharge, light avoidance, one eye larger, family history, port-wine stain on the face
 - *AI today:* Early research
 - *Guidance to check:* AAO: pediatric eye evaluations
-- <sub>`ophtha-062`, draft</sub>
+- *Documents:* [Pediatric Eye Evaluations Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.10.030) (2023)
+- <sub>`ophtha-062`, reviewed by an AI specialist</sub>
+
+**🟡 Order gene testing in a child or young adult with open-angle glaucoma?**
+
+- *When:* Choose tests
+- *Options:* Gene panel with counseling and testing of relatives / Eye exams of relatives without a gene test / Treat first and revisit testing later
+- *It depends on:* age at onset, relatives with early glaucoma, iris or corneal changes, pressure height, steroid use, family wish to know
+- *AI today:* Early research
+- *Guidance to check:* AAO: genetic testing for inherited eye disease
+- <sub>`ophtha-103`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on the drainage angle first or start drops in an infant with congenital glaucoma?**
 
 - *When:* Choose treatment
-- *Options:* Angle surgery through the cornea / Angle surgery from outside the eye / Drops as a bridge to surgery, avoiding brimonidine / Drainage tube after failed angle surgery
+- *Options:* Angle surgery through the cornea / Angle surgery from outside the eye / Drops as a bridge to surgery, avoiding brimonidine
 - *It depends on:* age, corneal clarity for a view of the angle, corneal diameter, pressure under anesthesia, apnea risk with brimonidine, other eye or body anomalies
 - *AI today:* Early research
 - *Guidance to check:* FDA: brimonidine ophthalmic label
 - <sub>`ophtha-009`, reviewed by an AI specialist</sub>
 
-**🟡 Book lifelong pressure checks after cataract surgery in infancy, and how often?**
+**🔺 Which operation when a baby's first glaucoma angle surgery fails?**
+
+- *When:* Choose treatment
+- *Options:* Repeat angle surgery on the untreated part / Drainage tube / Filtering surgery with scar-blocking drug / Laser to the ciliary body
+- *It depends on:* age, how much of the angle was treated, corneal clarity, eye length and pressure under anesthesia, past cataract surgery, other body problems
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-104`, reviewed by an AI specialist</sub>
+
+**🟡 How often to check eye pressure for life after cataract surgery in infancy?**
 
 - *When:* Hand over and follow up
 - *Options:* Exams every few months in the early years / Yearly exams for life / Exam under anesthesia when clinic readings are unreliable
 - *It depends on:* age at surgery, small eye or cornea, lens implant or none, years since surgery, pressure and corneal thickness, optic nerve change
 - *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ophtha-063`, draft</sub>
+- <sub>`ophtha-063`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Childhood myopia</b> (1)</summary>
+<summary><b>Childhood myopia</b> (2)</summary>
 
 **🟡 Which treatment to slow myopia should this child start?**
 
 - *When:* Choose treatment
-- *Options:* Single-focus glasses and outdoor time / Myopia-control glasses / Dual-focus contact lenses / Compounded low-dose atropine
+- *Options:* Single-focus glasses and outdoor time / Myopia-control glasses / Dual-focus soft or overnight reshaping contact lenses / Compounded low-dose atropine, alone or with a control lens
 - *It depends on:* age, yearly change in refraction or eye length, parents with myopia, lens hygiene, pupil side effects, cost
 - *AI today:* Early research
-- *Guidance to check:* FDA: Essilor Stellest marketing authorization; AAO: refractive errors
+- *Guidance to check:* FDA: Essilor Stellest marketing authorization; AAO: multifocal contact lenses for childhood myopia
+- *Documents:* [Multifocal Soft Contact Lenses for the Treatment of Myopia Progression in Children: A Report…](https://doi.org/10.1016/j.ophtha.2024.09.031) (2025); [The year in optometry: 10 stories that defined eye care in 2025](https://www.ophthalmologytimes.com/view/the-year-in-optometry-10-stories-that-defined-eye-care-in-2025) (2025)
 - <sub>`ophtha-010`, reviewed by an AI specialist</sub>
+
+**🟡 Change, combine or stay when a child's myopia keeps worsening on control treatment?**
+
+- *When:* Monitor
+- *Options:* Fix wear and outdoor time first / Raise compounded atropine strength / Combine a control lens with atropine / Switch to another control lens
+- *It depends on:* true hours of lens or drop use, yearly change in refraction and eye length, age, outdoor time, side effects, lens hygiene
+- *AI today:* Early research
+- *Guidance to check:* AAO: multifocal contact lenses for childhood myopia; FDA: Essilor Stellest marketing authorization
+- <sub>`ophtha-105`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Choroidal melanoma</b> (1)</summary>
+<summary><b>Choroidal melanoma</b> (5)</summary>
 
 **🟡 Is this pigmented spot under the retina a harmless mole or an early melanoma?**
 
@@ -174,10 +507,92 @@
 - *Guidance to check:* NCCN: uveal melanoma
 - <sub>`ophtha-011`, reviewed by an AI specialist</sub>
 
+**🟡 Start injections before radiation damage to the retina appears?**
+
+- *When:* Choose treatment
+- *Options:* Watch and inject when swelling appears / Preventive injections on a schedule / Steroid implant in the eye
+- *It depends on:* radiation dose to macula and nerve, months since plaque, swelling on scan, vision, diabetes, visit burden
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-106`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a small suspicious choroidal tumor now, or wait for growth?**
+
+- *When:* Choose treatment
+- *Options:* Rescan in months / Radiation plaque now / Needle sample to guide the choice / Enter a drug trial
+- *It depends on:* thickness and width, fluid, orange pigment, distance to optic nerve, vision at risk from radiation, only seeing eye
+- *AI today:* Early research
+- *Guidance to check:* ABS: brachytherapy of uveal melanoma; NCCN: uveal melanoma
+- *Documents:* [The American Brachytherapy Society recommendations for brachytherapy of uveal melanomas](https://www.redjournal.org/article/S0360-3016%2803%2900006-3/abstract) (2003)
+- <sub>`ophtha-107`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a proven melanoma inside the eye?**
+
+- *When:* Choose treatment
+- *Options:* Radiation plaque / Proton beam / Removal of the eye / Focused radiosurgery
+- *It depends on:* thickness and base width, distance to optic nerve, spread outside the eye, vision left, other eye, scans for distant spread
+- *AI today:* Early research
+- *Guidance to check:* ABS: plaque brachytherapy for eye melanoma; NCCN: uveal melanoma
+- *Documents:* [The American Brachytherapy Society consensus guidelines for plaque brachytherapy of uveal…](https://www.americanbrachytherapy.org/ABS/document-server/?cfp=ABS/assets/File/public/consensus-statements/plaque_brachytherapy.pdf)
+- <sub>`ophtha-108`, reviewed by an AI specialist</sub>
+
+**🟡 How often to scan the liver after treatment of a melanoma in the eye?**
+
+- *When:* Monitor
+- *Options:* Contrast MRI or CT every few months / Longer gaps after years without spread / Liver ultrasound at long gaps for low risk / No routine scans by choice
+- *It depends on:* gene class or chromosome 3 result, PRAME status, tumor size and stage, years since treatment, eGFR or contrast allergy, wish to know
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: uveal melanoma
+- *Documents:* [Metastatic Uveal Melanoma Surveillance: A Delphi Panel Consensus](https://doi.org/10.3390/cancers18010121) (2025)
+- <sub>`ophtha-109`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Conjunctivitis</b> (1)</summary>
+<summary><b>Choroidal metastasis</b> (1)</summary>
+
+**🔺 Radiate a cancer that has spread to the eye, or rely on the drugs for the body?**
+
+- *When:* Choose treatment
+- *Options:* Whole-body treatment with close eye scans / External radiation / Plaque or light-activated laser to one spot / Comfort care only
+- *It depends on:* main cancer and drug targets, untreated or on treatment, fluid at the macula, one or both eyes, brain scan, life expectancy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-110`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Conjunctivitis</b> (7)</summary>
+
+**🔺 Admit an adult with heavy pus and a swollen eye that may be gonorrhea?**
+
+- *When:* Triage
+- *Options:* Inject, rinse the eye and review next day / Admit for repeat rinsing and treatment by vein / Eye specialist before leaving if the cornea is unclear or hazy
+- *It depends on:* corneal ulcer or clouding, speed of onset, amount of pus, genital symptoms or exposure, cephalosporin allergy, next-day eye review available
+- *AI today:* Early research
+- *Guidance to check:* CDC: sexually transmitted infections treatment
+- *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
+- <sub>`ophtha-111`, reviewed by an AI specialist</sub>
+
+**🟡 Biopsy for cancer when one eye stays red for months despite drops?**
+
+- *When:* Choose tests
+- *Options:* Biopsy lid and conjunctiva / Stop all drops and recheck in weeks / Refer to an eye tumor clinic
+- *It depends on:* one eye only, lash loss or thickened lid, raised or frond-like patch, age, immune suppression, drops used and response
+- *AI today:* Early research
+- *Guidance to check:* AAO: conjunctivitis; AAO: blepharitis
+- *Documents:* [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024); [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-113`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy the conjunctiva when it scars without a clear cause?**
+
+- *When:* Choose tests
+- *Options:* Biopsy eye and mouth lining for immune staining / Stop suspect drops and photograph / Start immune treatment before results if scarring is fast
+- *It depends on:* shrinking lower lid pocket, mouth or skin or throat sores, long-term glaucoma drops, past chemical burn or drug reaction, speed of scarring, blood thinners
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-112`, reviewed by an AI specialist</sub>
 
 **🟡 Give antibiotic drops for a red, sticky eye, or advise comfort care only?**
 
@@ -186,30 +601,130 @@
 - *It depends on:* pain or light sensitivity, vision change, contact lens wear, amount of discharge, duration, immune suppression
 - *AI today:* Early research
 - *Guidance to check:* AAO: conjunctivitis
-- <sub>`ophtha-064`, draft</sub>
+- *Documents:* [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024)
+- <sub>`ophtha-064`, reviewed by an AI specialist</sub>
+
+**🟡 Move a child with severe spring eye allergy from steroid bursts to cyclosporine drops?**
+
+- *When:* Choose treatment
+- *Options:* Antihistamine drops and cold compresses / Short steroid burst with pressure checks / Regular cyclosporine drops / Skin or allergy drug that treats the whole body
+- *It depends on:* shield-shaped corneal ulcer, steroid courses this year, eye pressure, age, season length, eczema or asthma
+- *AI today:* Early research
+- *Guidance to check:* FDA: cyclosporine ophthalmic emulsion label; AAO: conjunctivitis
+- *Documents:* [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024)
+- <sub>`ophtha-114`, reviewed by an AI specialist</sub>
+
+**🟡 Use steroid drops for viral conjunctivitis that leaves membranes or cloudy corneal spots?**
+
+- *When:* Choose treatment
+- *Options:* Cold compresses and tears only / Peel membranes and give a short steroid course / Steroid-free immune drops / Refer before any steroid
+- *It depends on:* vision effect, membranes under the lids, herpes excluded, weeks since onset, past steroid pressure rise, ability to attend checks
+- *AI today:* Early research
+- *Guidance to check:* AAO: conjunctivitis
+- *Documents:* [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024)
+- <sub>`ophtha-115`, reviewed by an AI specialist</sub>
+
+**🟡 How long to keep a health worker with viral conjunctivitis away from patients?**
+
+- *When:* Hand over and follow up
+- *Options:* Off work until symptoms and discharge end / Off work for a fixed period / Non-patient duties until clear
+- *It depends on:* epidemic adenovirus confirmed or suspected, discharge still present, days since onset, second eye involved, work with newborns or eye patients, current outbreak
+- *AI today:* Early research
+- *Guidance to check:* CDC: infection control in health care personnel
+- *Documents:* [Infection control in health care personnel: conjunctivitis update supplement](https://portugues.cdc.gov/infection-control/media/pdfs/IC-in-HCP-Update-Conjunctivitis-Supplement-508.pdf)
+- <sub>`ophtha-116`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Corneal infection</b> (3)</summary>
+<summary><b>Corneal infection</b> (11)</summary>
 
 **🔺 Send a contact lens wearer with a painful red eye to an eye specialist the same day?**
 
 - *When:* Triage
-- *Options:* Same-day eye specialist / Stop lenses, start antibiotic drops and recheck next day / Stop lenses and routine review
+- *Options:* Same-day eye specialist / Stop lenses, start antibiotic drops that cover Pseudomonas and recheck next day / Stop lenses and recheck next day when staining and vision are normal
 - *It depends on:* white spot on the cornea, dye staining, vision, pus level in the eye, sleeping or swimming in lenses, soil or plant injury
 - *AI today:* Early research
 - *Guidance to check:* AAO: bacterial keratitis; CDC: contact lens health
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
 - <sub>`ophtha-012`, reviewed by an AI specialist</sub>
 
-**🟡 Add steroid drops to antivirals for herpes simplex disease of the cornea?**
+**🔺 Scrape and culture this corneal ulcer, or start antibiotic drops without a sample?**
+
+- *When:* Choose tests
+- *Options:* Start drops without a culture / Scrape for smear and culture, then start drops at once / Add scan or DNA test for amoeba, fungus or herpes
+- *It depends on:* size and distance from the center, depth or melting, drops already tried, contact lens wear, plant or water exposure, branching or satellite edges
+- *AI today:* Early research
+- *Guidance to check:* AAO: bacterial keratitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
+- <sub>`ophtha-117`, reviewed by an AI specialist</sub>
+
+**🔺 Test for an amoeba when a contact lens wearer has pain out of proportion to the eye findings?**
+
+- *When:* Choose tests
+- *Options:* Corneal scan or scraping within a day / Start anti-amoeba drops while tests run / Refer today to a cornea center and stop steroid
+- *It depends on:* water or shower exposure, weeks of symptoms, ring-shaped or nerve-line changes, failed antiviral treatment, recent steroid drops, access to corneal scanning
+- *AI today:* Early research
+- *Guidance to check:* CDC: Acanthamoeba keratitis
+- <sub>`ophtha-118`, reviewed by an AI specialist</sub>
+
+**🟡 Is this white spot at the edge of the cornea an infection or a lid-related immune reaction?**
+
+- *When:* Diagnose
+- *Options:* Treat as infection and recheck next day / Scrape before treatment / Steroid-antibiotic drops with lid care and early recheck
+- *It depends on:* break in the surface over the spot, pain and discharge, contact lens wear, lid margin disease, clear zone to the limbus, number of spots
+- *AI today:* Early research
+- *Guidance to check:* AAO: bacterial keratitis; AAO: blepharitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024); [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-119`, reviewed by an AI specialist</sub>
+
+**🔺 Add steroid drops to antivirals for herpes simplex disease of the cornea?**
 
 - *When:* Choose treatment
-- *Options:* Antiviral alone / Antiviral plus steroid drops / Long-term oral antiviral prevention
+- *Options:* Antiviral alone / Antiviral plus steroid drops / Antiviral now, cornea review before any steroid
 - *It depends on:* surface ulcer present, stromal haze or swelling, past recurrences, corneal sensation, eye pressure, corneal graft
 - *AI today:* Early research
 - *Guidance to check:* AAO: herpes simplex virus keratitis
-- <sub>`ophtha-065`, draft</sub>
+- <sub>`ophtha-065`, reviewed by an AI specialist</sub>
+
+**🔺 Glue, patch or graft a cornea that has perforated or is about to?**
+
+- *When:* Choose treatment
+- *Options:* Tissue glue with a bandage contact lens / Amniotic membrane patch / Patch or full-thickness graft / Shield and transfer to a cornea surgeon tonight
+- *It depends on:* size and position of the hole, active infection, iris plugging the hole, autoimmune disease, useful vision left, graft tissue available
+- *AI today:* Early research
+- *Guidance to check:* AAO: bacterial keratitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
+- <sub>`ophtha-120`, reviewed by an AI specialist</sub>
+
+**🔺 Start one ready-made antibiotic drop, or two strong compounded drops, for a bacterial corneal ulcer?**
+
+- *When:* Choose treatment
+- *Options:* One fluoroquinolone drop / Two fortified antibiotic drops / Add cover for resistant staph / Admit for round-the-clock drops
+- *It depends on:* size, depth and position, resistant staph risk, contact lens wear, one-eyed patient, pharmacy that can compound tonight, ability to give hourly drops
+- *AI today:* Early research
+- *Guidance to check:* AAO: bacterial keratitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
+- <sub>`ophtha-121`, reviewed by an AI specialist</sub>
+
+**🔺 Which antifungal plan for a corneal ulcer proven or strongly suspected to be fungal?**
+
+- *When:* Choose treatment
+- *Options:* Natamycin drops / Voriconazole or amphotericin drops / Add antifungal pills for deep disease / Early corneal graft
+- *It depends on:* thread-like fungus or yeast on smear, depth, size, recent steroid drops, days without response, thinning of the cornea
+- *AI today:* Early research
+- *Guidance to check:* FDA: natamycin ophthalmic label
+- <sub>`ophtha-122`, reviewed by an AI specialist</sub>
+
+**🔺 Add steroid drops to antibiotics for a bacterial corneal ulcer?**
+
+- *When:* Monitor
+- *Options:* Antibiotic alone / Add steroid once the organism is known and healing has begun / Wait for repeat cultures or scan
+- *It depends on:* organism identified, response after two days of antibiotics, fungus or amoeba or Nocardia excluded, central position, thinning, past herpes
+- *AI today:* Early research
+- *Guidance to check:* AAO: bacterial keratitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
+- <sub>`ophtha-123`, reviewed by an AI specialist</sub>
 
 **🔺 Change treatment when a corneal ulcer is no better after two days of antibiotic drops?**
 
@@ -218,12 +733,22 @@
 - *It depends on:* culture result, ulcer size and depth, pain out of proportion, water or plant exposure, drop adherence, steroid use
 - *AI today:* Early research
 - *Guidance to check:* AAO: bacterial keratitis
+- *Documents:* [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024)
 - <sub>`ophtha-013`, reviewed by an AI specialist</sub>
+
+**🟡 How long to keep daily antiviral pills after herpes simplex infection of the cornea?**
+
+- *When:* Monitor
+- *Options:* No long-term pills / Daily pills for about a year, then review / Daily pills while steroid drops or graft risk continue / Pills only around eye surgery
+- *It depends on:* number of recurrences, deep corneal disease, corneal graft or planned eye surgery, long-term steroid drops, eGFR, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AAO: herpes simplex virus keratitis
+- <sub>`ophtha-124`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Corneal transplant</b> (3)</summary>
+<summary><b>Corneal transplant</b> (8)</summary>
 
 **🔺 See a corneal graft patient with a newly red, sore or blurry eye the same day?**
 
@@ -232,7 +757,38 @@
 - *It depends on:* days of symptoms, vision drop, light sensitivity, steroid drops missed or stopped, graft type and age, loose or broken stitch
 - *AI today:* Early research
 - *Guidance to check:* AAO: corneal edema and opacification
-- <sub>`ophtha-066`, draft</sub>
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-066`, reviewed by an AI specialist</sub>
+
+**🔺 Add steroid by vein or mouth to hourly drops for corneal graft rejection?**
+
+- *When:* Choose treatment
+- *Options:* Frequent strong steroid drops / Add injection beside the eye / Add pills or infusion / Culture and delay steroid if infection is possible
+- *It depends on:* full-thickness or inner-layer graft, days since onset, swelling and new vessels, past rejection, infection or herpes excluded, diabetes
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal edema and opacification
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-125`, reviewed by an AI specialist</sub>
+
+**🔺 Operate now for Fuchs corneal dystrophy, or manage with drops and wait?**
+
+- *When:* Choose treatment
+- *Options:* Salt drops and review / Cataract surgery alone / Membrane stripping without a graft / Inner-layer graft with or without cataract surgery / Cell injection only within a trial
+- *It depends on:* morning blur, corneal thickness and swelling on scan, cataract present, cell count, work needs, other eye result
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal edema and opacification
+- *Documents:* [EyeWorld Weekly, October 24, 2025](https://www.eyeworld.org/?p=46371) (2025); [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-127`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the graft or implant an artificial cornea after graft failure?**
+
+- *When:* Choose treatment
+- *Options:* Inner-layer graft under the old graft / New full-thickness graft / Artificial cornea / No more surgery and vision support
+- *It depends on:* number of failures, cause such as rejection or burn, tear film and lid health, glaucoma, other eye vision, lifelong drops and visits possible
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal edema and opacification
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-128`, reviewed by an AI specialist</sub>
 
 **🔺 Which corneal graft fits an eye with a failing inner cell layer?**
 
@@ -241,7 +797,28 @@
 - *It depends on:* stromal scarring, front chamber depth, glaucoma tube or past surgery, lens status, ability to lie flat afterward, prior failed graft
 - *AI today:* Early research
 - *Guidance to check:* AAO: corneal edema and opacification
-- <sub>`ophtha-067`, draft</sub>
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-067`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation, if any, for a child's cloudy cornea that blocks vision?**
+
+- *When:* Choose treatment
+- *Options:* Inner-layer graft / Full-thickness graft / Widen the pupil or treat glaucoma first / No graft, with lazy eye treatment
+- *It depends on:* age and lazy eye risk, one or both eyes, glaucoma, cause and iris adhesions, family ability for drops and visits, anesthetic risk
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal edema and opacification
+- *Documents:* [Pediatric Endothelial Keratoplasty: A Modified Delphi Consensus by the Endothelial…](https://doi.org/10.1016/j.ajo.2026.10.013) (2026); [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-126`, reviewed by an AI specialist</sub>
+
+**🔺 Put a new air bubble under an inner corneal graft that is partly detached?**
+
+- *When:* Monitor
+- *Options:* Watch a small edge detachment / New bubble in the clinic or operating room / Replace the graft
+- *It depends on:* area detached and central or edge, days since surgery, corneal swelling, upside-down graft, eye pressure and pupil block, ability to lie flat
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal edema and opacification
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-129`, reviewed by an AI specialist</sub>
 
 **🟡 Stop steroid drops a year after a corneal graft, or keep a low dose for life?**
 
@@ -250,12 +827,13 @@
 - *It depends on:* graft type, past rejection, steroid pressure rise, glaucoma, lens status, herpes history
 - *AI today:* Early research
 - *Guidance to check:* AAO: corneal edema and opacification
-- <sub>`ophtha-068`, draft</sub>
+- *Documents:* [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-068`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Diabetic retinopathy</b> (7)</summary>
+<summary><b>Diabetic retinopathy</b> (14)</summary>
 
 **🟡 Lengthen the gap to the next retinal screen after a normal exam in an adult with diabetes?**
 
@@ -264,7 +842,18 @@
 - *It depends on:* type and duration of diabetes, A1c, past exam results, blood pressure, kidney disease, pregnancy plans
 - *AI today:* Validated tools
 - *Guidance to check:* ADA: Standards of Care, retinopathy; AAO: diabetic retinopathy
-- <sub>`ophtha-069`, draft</sub>
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-069`, reviewed by an AI specialist</sub>
+
+**🟡 Check the retina before a GLP-1 drug, pump or surgery drops glucose fast?**
+
+- *When:* Choose tests
+- *Options:* Exam first, then start / Start now and examine within weeks / Start now with the usual yearly exam
+- *It depends on:* last retinal exam and grade, A1c and expected fall, insulin use, type of drug or operation, kidney disease, new visual symptoms
+- *AI today:* Early research
+- *Guidance to check:* ADA: Standards of Care, retinopathy; FDA: semaglutide injection label
+- *Documents:* [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s012) (2027)
+- <sub>`ophtha-130`, reviewed by an AI specialist</sub>
 
 **🟡 Repeat the retinal exam during pregnancy in a patient with diabetes already known before conception?**
 
@@ -273,6 +862,7 @@
 - *It depends on:* retinopathy grade before pregnancy, A1c and speed of its fall, blood pressure, kidney disease, trimester, visual symptoms
 - *AI today:* Early research
 - *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
 - <sub>`ophtha-014`, reviewed by an AI specialist</sub>
 
 **🟡 Do these photos show more than mild retinopathy in an adult with diabetes never told of eye disease?**
@@ -282,26 +872,29 @@
 - *It depends on:* image quality in both eyes, hemorrhages and new vessels, signs of macular swelling, visual symptoms, pregnancy, camera model
 - *AI today:* Authorized product, such as LumineticsCore
 - *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
 - *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md)
 - <sub>`ophtha-015`, reviewed by an AI specialist</sub>
 
-**🟡 Start eye injections for central macular swelling when vision is still good?**
+**🟡 Add fenofibrate to slow early diabetic retinopathy?**
 
 - *When:* Choose treatment
-- *Options:* Observe closely and treat if vision falls / Start injections now / Focal laser
-- *It depends on:* visual acuity, central retinal thickness, change since last visit, ability to attend visits, retinopathy severity, fellow eye
+- *Options:* Improve glucose and blood pressure only / Add fenofibrate with kidney checks / Refer for eye review first
+- *It depends on:* retinopathy grade, eGFR, statin use, gallstone or pancreatitis history, A1c and blood pressure, triglycerides
 - *AI today:* Early research
-- *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
-- <sub>`ophtha-016`, reviewed by an AI specialist</sub>
+- *Guidance to check:* ADA: Standards of Care, retinopathy
+- *Documents:* [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s012) (2027)
+- <sub>`ophtha-131`, reviewed by an AI specialist</sub>
 
-**🟡 Use laser or eye injections for new abnormal vessels in proliferative disease?**
+**🟡 Inject, laser or watch severe nonproliferative retinopathy without macular swelling?**
 
 - *When:* Choose treatment
-- *Options:* Laser to the outer retina / Injections with strict follow-up / Laser plus injections
-- *It depends on:* likelihood of missed visits, macular swelling, vitreous hemorrhage, traction on the retina, recent stroke, fellow eye vision
+- *Options:* Watch every few months / Start injections / Early laser to the outer retina
+- *It depends on:* reliability of follow-up, state of the other eye, blood flow gaps on wide images, A1c trend, pregnancy, planned cataract surgery
 - *AI today:* Early research
-- *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
-- <sub>`ophtha-017`, reviewed by an AI specialist</sub>
+- *Guidance to check:* AAO: diabetic retinopathy; AOA: eye care in diabetes
+- *Documents:* [Eye Care of the Patient with Diabetes Mellitus, evidence-based guideline, second edition](https://www.aoa.org/assets/documents/ebo/ebo-cpg-diabetes-mellitus-second-edition.pdf); [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-132`, reviewed by an AI specialist</sub>
 
 **🔺 Operate now or wait when vitreous hemorrhage blocks the view in proliferative disease?**
 
@@ -310,7 +903,68 @@
 - *It depends on:* ultrasound for detachment, duration, vision in the other eye, past laser, traction near the macula, fitness for surgery
 - *AI today:* Early research
 - *Guidance to check:* AAO: diabetic retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
 - <sub>`ophtha-018`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a diabetic traction detachment before it reaches the macula?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat scans / Complete outer laser and watch / Vitrectomy now
+- *It depends on:* distance from the macula, change over weeks, added tear, past laser, vision in the other eye, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* AAO: diabetic retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-133`, reviewed by an AI specialist</sub>
+
+**🟡 Start eye injections for central macular swelling when vision is still good?**
+
+- *When:* Choose treatment
+- *Options:* Observe closely and treat if vision falls / Start injections now / Focal laser
+- *It depends on:* visual acuity, central retinal thickness, change since last visit, ability to attend visits, retinopathy severity, fellow eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-016`, reviewed by an AI specialist</sub>
+
+**🔺 Treat macular swelling first, or operate on the cataract at the same time?**
+
+- *When:* Choose treatment
+- *Options:* Injections until dry, then surgery / Surgery with an injection or steroid implant the same day / Surgery first when the retina can't be seen
+- *It depends on:* central swelling and vision, how much the cataract hides the retina, retinopathy grade, recent injections, steroid pressure rise, need for laser
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye; AAO: diabetic retinopathy
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022); [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-134`, reviewed by an AI specialist</sub>
+
+**🟡 Use laser or eye injections for new abnormal vessels in proliferative disease?**
+
+- *When:* Choose treatment
+- *Options:* Laser to the outer retina / Injections with strict follow-up / Laser plus injections
+- *It depends on:* likelihood of missed visits, macular swelling, vitreous hemorrhage, traction on the retina, recent stroke, fellow eye vision
+- *AI today:* Early research
+- *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-017`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment first when central macular swelling has already cut vision?**
+
+- *When:* Choose treatment
+- *Options:* Aflibercept or faricimab / Bevacizumab first with a planned switch / Steroid implant in the eye / Ranibizumab
+- *It depends on:* how far vision has fallen, central retinal thickness, recent stroke, steroid pressure rise, lens status, ability to attend visits
+- *AI today:* Early research
+- *Guidance to check:* AAO: diabetic retinopathy; ADA: Standards of Care, retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-135`, reviewed by an AI specialist</sub>
+
+**🟡 What next when macular swelling persists after six months of injections?**
+
+- *When:* Monitor
+- *Options:* Keep injecting while vision holds / Change to a longer-acting drug / Steroid implant, alone or added / Laser or surgery for a treatable cause
+- *It depends on:* injections actually given, vision, scar membrane pulling on the macula, lens status, glaucoma or steroid response, blood pressure and kidney disease
+- *AI today:* Early research
+- *Guidance to check:* AAO: diabetic retinopathy
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-136`, reviewed by an AI specialist</sub>
 
 **🟡 Recall urgently a patient with proliferative retinopathy who missed injections or visits?**
 
@@ -319,12 +973,23 @@
 - *It depends on:* weeks overdue, treated by injection alone, past laser, only seeing eye, reason for missed visits, pregnancy
 - *AI today:* Early research
 - *Guidance to check:* AAO: diabetic retinopathy
-- <sub>`ophtha-070`, draft</sub>
+- *Documents:* [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-070`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Double vision</b> (1)</summary>
+<summary><b>Double vision</b> (5)</summary>
+
+**🔺 Get an MRI now or watch a new sixth nerve palsy in an older adult with diabetes or hypertension?**
+
+- *When:* Choose tests
+- *Options:* MRI with contrast now / Watch and image if not better in weeks / Test for giant cell arteritis today
+- *It depends on:* headache or jaw pain, other nerve signs, both sides affected, cancer history, swollen optic nerves, weeks without recovery
+- *AI today:* Early research
+- *Guidance to check:* ACR: cranial neuropathy
+- *Documents:* [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022)
+- <sub>`ophtha-137`, reviewed by an AI specialist</sub>
 
 **🔺 Get urgent artery imaging for a new third nerve palsy, even if the pupil is normal?**
 
@@ -333,26 +998,144 @@
 - *It depends on:* pupil size and reaction, complete or partial palsy, headache, age, diabetes, giant cell arteritis signs
 - *AI today:* Early research
 - *Guidance to check:* ACR: cranial neuropathy
+- *Documents:* [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022)
 - <sub>`ophtha-019`, reviewed by an AI specialist</sub>
+
+**🔺 Image the brain now for a child with new double vision or a sudden inward eye turn?**
+
+- *When:* Choose tests
+- *Options:* MRI today / Emergency CT for drowsiness or vomiting / Check for glasses need and recheck within days
+- *It depends on:* headache or vomiting, unsteadiness, eye that can't turn outward, swollen optic nerves, farsightedness, recent virus or head injury
+- *AI today:* Early research
+- *Guidance to check:* AAO: esotropia and exotropia; ACR: cranial neuropathy
+- *Documents:* [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023)
+- <sub>`ophtha-138`, reviewed by an AI specialist</sub>
+
+**🔺 Which first test when double vision varies through the day and the pupils are normal?**
+
+- *When:* Choose tests
+- *Options:* Ice pack test plus antibody blood test / Single-fiber nerve test / MRI first when signs don't fit / Same-day hospital care for swallowing or breathing trouble
+- *It depends on:* droopy lid that tires, trouble swallowing or breathing, thyroid disease, pattern of eye movement loss, checkpoint inhibitor use, pain
+- *AI today:* Early research
+- *Guidance to check:* AANEM: myasthenia gravis testing
+- <sub>`ophtha-139`, reviewed by an AI specialist</sub>
+
+**🔺 Use prisms, botulinum toxin or surgery when double vision lasts for months?**
+
+- *When:* Choose treatment
+- *Options:* Prism or patch / Botulinum toxin injection / Eye muscle surgery / Keep watching for recovery
+- *It depends on:* cause found and stable, size of the turn, same in all gazes or not, months since onset, thyroid eye disease activity, work and driving needs
+- *AI today:* Early research
+- *Guidance to check:* AAO: adult strabismus
+- *Documents:* [Adult Strabismus Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.040) (2024); [Botulinum Toxin Injection for the Treatment of Strabismus: A Report by the American Academy of…](https://doi.org/10.1016/j.ophtha.2021.05.009) (2021)
+- <sub>`ophtha-140`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Drooping eyelid</b> (1)</summary>
+<summary><b>Drooping eyelid</b> (5)</summary>
 
 **🔺 Investigate a new drooping eyelid for nerve or muscle disease before planning surgery?**
 
 - *When:* Choose tests
-- *Options:* Eyelid surgery referral / Artery imaging of head and neck today / Myasthenia antibody tests / Trial of lid-lifting drops
+- *Options:* Artery imaging of head and neck today / Ice pack test plus myasthenia antibody test / Trial of lid-lifting drops / Eyelid surgery referral when no warning signs
 - *It depends on:* unequal pupils, double vision, worse with fatigue, neck or face pain, speed of onset, contact lens wear or past eye surgery
 - *AI today:* Early research
+- *Guidance to check:* ACR: cranial neuropathy; AAO: drugs for drooping eyelid
+- *Documents:* [Pharmacologic Agents Used in the Assessment or Correction of Blepharoptosis: A Report by the…](https://doi.org/10.1016/j.ophtha.2025.01.018) (2025)
+- <sub>`ophtha-071`, reviewed by an AI specialist</sub>
+
+**🔺 Add a lid weight or sew the lids partly shut when facial palsy leaves the eye exposed?**
+
+- *When:* Choose treatment
+- *Options:* Drops, ointment and night taping / Moisture chamber or scleral lens / Lid weight / Partial lid closure stitch
+- *It depends on:* corneal feeling, dye staining or ulcer, lid gap on closing, expected nerve recovery, only seeing eye, ability to use ointment
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Bell's palsy
+- *Documents:* [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013)
+- <sub>`ophtha-141`, reviewed by an AI specialist</sub>
+
+**🔺 Operate early for a child's droopy lid from birth, or watch and treat the lazy eye?**
+
+- *When:* Choose treatment
+- *Options:* Watch with regular vision checks / Glasses and patching / Sling or flap surgery soon / Tighten the lid muscle
+- *It depends on:* lid covering the pupil, head tilted back, astigmatism and acuity in each eye, lid muscle strength, jaw winking or weak eye movement, anesthesia risk
+- *AI today:* Early research
+- *Guidance to check:* AAO: amblyopia; AAO: severe congenital ptosis repair
+- *Documents:* [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023); [Severe Congenital Ptosis Repair: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2026.03.014) (2026)
+- <sub>`ophtha-142`, reviewed by an AI specialist</sub>
+
+**🔺 Operate or protect the eye first when an eyelid turns in and lashes rub the cornea?**
+
+- *When:* Choose treatment
+- *Options:* Lubricant and taping / Botulinum toxin injection / Quick everting stitches in clinic / Full lid tightening surgery
+- *It depends on:* corneal ulcer, scarred inner lid, spasm or loose lid, blood thinners, frailty, ability to attend surgery
+- *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ophtha-071`, draft</sub>
+- <sub>`ophtha-143`, reviewed by an AI specialist</sub>
+
+**🟡 Try lid-lifting drops or operate for an adult's stretched droopy lid?**
+
+- *When:* Choose treatment
+- *Options:* Oxymetazoline drops / Lid muscle surgery / Skin removal alone or with lid surgery / Leave it alone
+- *It depends on:* upper field blocked, lid muscle strength, response to a test drop, dry eye, blood pressure and heart disease, extra skin
+- *AI today:* Early research
+- *Guidance to check:* AAO: drugs for drooping eyelid; FDA: oxymetazoline ophthalmic label
+- *Documents:* [Pharmacologic Agents Used in the Assessment or Correction of Blepharoptosis: A Report by the…](https://doi.org/10.1016/j.ophtha.2025.01.018) (2025); [Health-Related Quality-of-Life Outcomes for Upper Blepharoplasty and Blepharoptosis Surgery: A…](https://doi.org/10.1016/j.ophtha.2025.07.014) (2025)
+- <sub>`ophtha-144`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Dry eye</b> (1)</summary>
+<summary><b>Dry eye</b> (8)</summary>
+
+**🟡 Tape, seal or sew the eyelids when a sedated or paralyzed ICU patient's eyes stay open?**
+
+- *When:* Prevent and screen
+- *Options:* Lubricant ointment on schedule / Moisture cover or tape after ointment / Temporary lid suture / Same-day eye exam for a white or hazy cornea
+- *It depends on:* amount of eye left uncovered, corneal staining or white spot, expected days of sedation, prone position, facial palsy, need for pupil checks
+- *AI today:* Early research
+- *Guidance to check:* SCCM: sustained neuromuscular blockade
+- <sub>`ophtha-145`, reviewed by an AI specialist</sub>
+
+**🟡 Treat constant eye pain as nerve pain when the eye surface looks healthy?**
+
+- *When:* Diagnose
+- *Options:* Keep treating the eye surface / Nerve pain drug with pain clinic input / Look again for hidden infection, inflammation or lid disease
+- *It depends on:* pain change after a numbing drop, past laser or cataract surgery, migraine or fibromyalgia, contact lens or amoeba risk, eye pressure and inflammation, mood and sleep
+- *AI today:* Early research
+- *Guidance to check:* AAO: dry eye syndrome
+- *Documents:* [TFOS DEWS III: Diagnostic Methodology](https://doi.org/10.1016/j.ajo.2025.05.033) (2025); [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024)
+- <sub>`ophtha-146`, reviewed by an AI specialist</sub>
+
+**🟡 Move to blood serum drops or a scleral lens for severe dry eye?**
+
+- *When:* Choose treatment
+- *Options:* Drops made from the patient's own serum / Scleral contact lens / Amniotic membrane lens / Saliva and tear-stimulating pills
+- *It depends on:* corneal staining or open sore, Sjogren or graft-versus-host disease, anemia or infection for blood draw, hand skills, cost, treatments failed
+- *AI today:* Early research
+- *Guidance to check:* AAO: serum-based eye drops; AAO: dry eye syndrome
+- *Documents:* [TFOS DEWS III: Management and Therapy](https://doi.org/10.1016/j.ajo.2025.05.039) (2025); [Autologous Serum-Based Eye Drops for Treatment of Ocular Surface Disease: A Report by the…](https://doi.org/10.1016/j.ophtha.2019.08.018) (2020); [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024)
+- <sub>`ophtha-147`, reviewed by an AI specialist</sub>
+
+**🟡 Place tear duct plugs now, or calm the eye surface first?**
+
+- *When:* Choose treatment
+- *Options:* Calm inflammation and lids first / Dissolving plug as a trial / Longer-lasting plug / Seal the duct permanently
+- *It depends on:* tear volume, inflammation or lid disease, allergy, treatments already tried, watery eye, past plug infection or loss
+- *AI today:* Early research
+- *Guidance to check:* AAO: dry eye syndrome
+- *Documents:* [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024)
+- <sub>`ophtha-148`, reviewed by an AI specialist</sub>
+
+**🔺 Start nerve growth factor drops for a corneal sore that will not heal and has no feeling?**
+
+- *When:* Choose treatment
+- *Options:* Stop toxic drops and lubricate / Cenegermin drops / Amniotic membrane or bandage lens / Partly sew the lids
+- *It depends on:* depth of the sore, corneal feeling, past herpes or nerve surgery, toxic drops, infection excluded, cancer in or near the eye
+- *AI today:* Early research
+- *Guidance to check:* FDA: cenegermin label
+- <sub>`ophtha-149`, reviewed by an AI specialist</sub>
 
 **🟡 Which next step when artificial tears no longer control dry eye?**
 
@@ -361,12 +1144,42 @@
 - *It depends on:* oil gland blockage, tear film break-up time, tear volume, corneal staining, joint or mouth dryness, drying drugs
 - *AI today:* Early research
 - *Guidance to check:* AAO: dry eye syndrome; AAO: blepharitis
+- *Documents:* [TFOS DEWS III: Management and Therapy](https://doi.org/10.1016/j.ajo.2025.05.039) (2025); [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024); [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
 - <sub>`ophtha-020`, reviewed by an AI specialist</sub>
+
+**🟡 Which prescription next when cyclosporine or lifitegrast drops fail or sting too much?**
+
+- *When:* Choose treatment
+- *Options:* Tear-stimulating acoltremon drops / Evaporation-blocking drops / Tear-stimulating nasal spray / Short steroid course then retry
+- *It depends on:* months of regular use, low tear volume or fast evaporation, oil gland disease, corneal staining, contact lens wear, cost and coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: acoltremon ophthalmic label; AAO: dry eye syndrome
+- *Documents:* [TFOS DEWS III: Management and Therapy](https://doi.org/10.1016/j.ajo.2025.05.039) (2025); [FDA approves first-in-class DED drop](https://www.eyeworld.org/?p=43740) (2025); [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024)
+- <sub>`ophtha-150`, reviewed by an AI specialist</sub>
+
+**🔺 Ask the transplant team to step up whole-body treatment for eye graft-versus-host disease?**
+
+- *When:* Monitor
+- *Options:* Local eye treatment only / Local treatment plus same-week transplant review / Same-day joint review for a melting cornea
+- *It depends on:* corneal ulcer or thinning, conjunctival scarring, other organs involved, current immune drugs, infection risk, response to local treatment
+- *AI today:* Early research
+- *Guidance to check:* NIH: chronic graft-versus-host disease
+- <sub>`ophtha-151`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Dry macular degeneration</b> (2)</summary>
+<summary><b>Dry macular degeneration</b> (6)</summary>
+
+**🟡 Inject or watch when a scan shows new fluid but no leaking vessels?**
+
+- *When:* Diagnose
+- *Options:* Repeat the scan in weeks / Order dye images or a vessel flow scan now / Start a trial of injections
+- *It depends on:* fluid site, change since last scan, blood on exam, vessel flow scan and dye images, vision change, wet disease in the other eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
+- <sub>`ophtha-152`, reviewed by an AI specialist</sub>
 
 **🟡 Is the risk of advanced disease high enough for supplements, home monitoring or light therapy?**
 
@@ -375,6 +1188,7 @@
 - *It depends on:* drusen size, pigment change, advanced disease in the other eye, smoking, acuity, current vitamins
 - *AI today:* Validated tools
 - *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-021`, reviewed by an AI specialist</sub>
 
 **🔺 Start complement inhibitor injections for geographic atrophy?**
@@ -384,21 +1198,72 @@
 - *It depends on:* distance of atrophy from the center, growth rate, acuity, wet disease in either eye, past eye inflammation, visit burden
 - *AI today:* Early research
 - *Guidance to check:* AAO: age-related macular degeneration; FDA: pegcetacoplan intravitreal label
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-022`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, space out or stop geographic atrophy injections after the first year?**
+
+- *When:* Monitor
+- *Options:* Continue monthly / Every other month with a drug labeled for it / Stop and support vision
+- *It depends on:* growth of atrophy on images, distance from the center, vision, eye inflammation so far, new wet disease, visit burden
+- *AI today:* Early research
+- *Guidance to check:* FDA: avacincaptad pegol label; FDA: pegcetacoplan intravitreal label
+- *Documents:* [Q1 2025 Recap: Ophthalmology News and Updates](https://www.hcplive.com/view/q1-2025-recap-ophthalmology-news-and-updates) (2025)
+- <sub>`ophtha-153`, reviewed by an AI specialist</sub>
+
+**🔺 Give more geographic atrophy injections after the drug has inflamed the eye?**
+
+- *When:* Monitor
+- *Options:* Stop this drug for good / Resume after a mild reaction clears / Change to the other drug after full recovery
+- *It depends on:* inflammation mild or with blocked retinal vessels, which drug, number of doses, infection excluded, vision lost, other eye treated
+- *AI today:* Early research
+- *Guidance to check:* ASRS: retinal vasculitis after pegcetacoplan; FDA: pegcetacoplan intravitreal label
+- *Documents:* [Retinal Vasculitis After Intravitreal Pegcetacoplan: Report From the ASRS Research and Safety…](https://doi.org/10.1177/24741264231220224) (2024)
+- <sub>`ophtha-154`, reviewed by an AI specialist</sub>
+
+**🟡 Refer for vision rehabilitation now, or after eye treatment has finished?**
+
+- *When:* Hand over and follow up
+- *Options:* Refer now alongside treatment / Magnifier and lighting advice in clinic, review soon / Refer when treatment ends
+- *It depends on:* reading and glare trouble, vision in both eyes, low mood or visual hallucinations, falls, driving, living alone
+- *AI today:* Early research
+- *Guidance to check:* AAO: vision rehabilitation
+- <sub>`ophtha-155`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Endophthalmitis</b> (2)</summary>
+<summary><b>Endophthalmitis</b> (5)</summary>
 
 **🔺 Bring in tonight a patient with pain or falling vision days after eye surgery or an injection?**
 
 - *When:* Triage
-- *Options:* See tonight / Direct to an emergency department with eye cover / Early morning visit only if vision and comfort are normal
+- *Options:* See in the eye clinic tonight / Direct to an emergency department with eye cover / Send straight to a retina surgeon tonight
 - *It depends on:* days since procedure, vision change, pain, redness and discharge, pus level in the eye, operating surgeon contact
 - *AI today:* Early research
 - *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
 - <sub>`ophtha-023`, reviewed by an AI specialist</sub>
+
+**🔺 Is severe inflammation the day after cataract surgery a toxic reaction or infection?**
+
+- *When:* Diagnose
+- *Options:* Treat as infection, sample and inject today / Hourly steroid drops and recheck within hours / Ultrasound and second opinion within the hour
+- *It depends on:* hours since surgery, pain, gel haze on ultrasound, corneal swelling edge to edge, other cases on the same list, eye pressure
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-156`, reviewed by an AI specialist</sub>
+
+**🔺 Add eye injections to vein treatment when infection reaches the eye from the blood?**
+
+- *When:* Choose treatment
+- *Options:* Whole-body treatment with repeat eye exams / Add injection into the eye / Vitrectomy with sample and injection
+- *It depends on:* yeast, mold or bacteria, gel involved or retina only, distance from the macula, drug entry into the eye, liver abscess or injected drug use, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* IDSA: candidiasis
+- *Documents:* [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious…](https://doi.org/10.1093/cid/civ933) (2016)
+- <sub>`ophtha-157`, reviewed by an AI specialist</sub>
 
 **🔺 Inject antibiotics into the eye or go straight to vitrectomy for suspected infection inside the eye?**
 
@@ -407,12 +1272,23 @@
 - *It depends on:* vision level, days since procedure, view of the retina, bleb or trauma cause, bloodstream infection, operating room access
 - *AI today:* Early research
 - *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
 - <sub>`ophtha-024`, reviewed by an AI specialist</sub>
+
+**🟡 Inject an antibiotic into the eye at the end of cataract surgery to prevent infection?**
+
+- *When:* Dose and deliver
+- *Options:* Moxifloxacin or cefuroxime in the front chamber / Antiseptic wash and antibiotic drops only / Both injection and drops
+- *It depends on:* drug allergy, past retinal vessel reaction to vancomycin, approved or compounded product, capsule torn, corneal cell health, both eyes the same day
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye; FDA: vancomycin intraocular warning
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-158`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Eye injury</b> (4)</summary>
+<summary><b>Eye injury</b> (10)</summary>
 
 **🔺 Shield the eye and call surgery for a possible ruptured globe, or keep examining?**
 
@@ -423,14 +1299,14 @@
 - *Guidance to check:* DoD Joint Trauma System: eye trauma
 - <sub>`ophtha-025`, reviewed by an AI specialist</sub>
 
-**🔺 Cut the outer eyelid tendon now for a tense orbit after trauma or surgery?**
+**🔺 Transfer or keep irrigating after a chemical splash to the eye?**
 
 - *When:* Triage
-- *Options:* Release at the bedside now / Call ophthalmology to the bedside at once while preparing / Shield if rupture is suspected
-- *It depends on:* vision, pupil response, bulging, eye pressure, time from injury, ruptured globe signs
+- *Options:* Keep irrigating and recheck pH / Urgent eye specialist transfer once pH is normal / Irrigate during transfer
+- *It depends on:* surface pH, alkali or acid, trapped particles, white limbus, corneal clouding, vision
 - *AI today:* Early research
 - *Guidance to check:* DoD Joint Trauma System: eye trauma
-- <sub>`ophtha-026`, reviewed by an AI specialist</sub>
+- <sub>`ophtha-028`, reviewed by an AI specialist</sub>
 
 **🔺 Admit a child or adult with blood in the front of the eye after injury?**
 
@@ -441,19 +1317,74 @@
 - *Guidance to check:* Local policy
 - <sub>`ophtha-027`, reviewed by an AI specialist</sub>
 
-**🔺 Transfer or keep irrigating after a chemical splash to the eye?**
+**🔺 Add amniotic membrane to drug treatment in the first week after a chemical eye burn?**
 
-- *When:* Dose and deliver
-- *Options:* Keep irrigating and recheck pH / Urgent eye specialist transfer once pH is normal / Irrigate during transfer
-- *It depends on:* surface pH, alkali or acid, trapped particles, white limbus, corneal clouding, vision
+- *When:* Choose treatment
+- *Options:* Steroid, antibiotic and lubricant drops alone / Add amniotic membrane / Urgent surgery for a dying eye wall / Refer to a stem cell center
+- *It depends on:* white limbus extent, size of the surface defect, alkali or acid, eye pressure, lid damage, both eyes injured
+- *AI today:* Early research
+- *Guidance to check:* AAO: amniotic membrane for ocular burns
+- *Documents:* [Efficacy of Amniotic Membrane Grafting for the Treatment of Chemical and Thermal Ocular…](https://doi.org/10.1016/j.ophtha.2024.08.021) (2025)
+- <sub>`ophtha-159`, reviewed by an AI specialist</sub>
+
+**🔺 Operate within a day for an orbital floor fracture that traps an eye muscle?**
+
+- *When:* Choose treatment
+- *Options:* Urgent release within a day / Repair within two weeks if double vision or a sunken eye persists / Observe without surgery
+- *It depends on:* pain and limited upward gaze, vomiting or slow pulse on looking up, age, muscle caught on CT, little bruising despite the fracture, double vision looking straight ahead
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-160`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a foreign body inside the eye tonight, or close the wound and remove it later?**
+
+- *When:* Choose treatment
+- *Options:* Close and remove in one operation today / Close now with antibiotics, remove within days / Leave a small inert piece and watch
+- *It depends on:* metal, copper, glass or plant, infection signs, retinal detachment, view into the eye, hours since injury, retina surgeon available
 - *AI today:* Early research
 - *Guidance to check:* DoD Joint Trauma System: eye trauma
-- <sub>`ophtha-028`, reviewed by an AI specialist</sub>
+- <sub>`ophtha-161`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or repair an injured eye that sees no light?**
+
+- *When:* Choose treatment
+- *Options:* Repair first and decide later / Remove the eye after discussion / Refer to a trauma center for a second opinion
+- *It depends on:* repair technically possible, light perception rechecked by a specialist, state of the other eye, pain, awake consent, risk of immune attack on the other eye
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: eye trauma
+- <sub>`ophtha-162`, reviewed by an AI specialist</sub>
+
+**🔺 Repair an eyelid cut near the inner corner tonight, or within days by a specialist?**
+
+- *When:* Choose treatment
+- *Options:* Clean, cover and refer for repair within a few days / Repair with a tear duct stent now / Repair the globe first
+- *It depends on:* tear duct involved on probing, open globe excluded, bite wound, fat visible in the wound, child needing anesthetic, days since injury
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-163`, reviewed by an AI specialist</sub>
+
+**🔺 Wash out blood in the front of the eye earlier in a patient with sickle cell disease or trait?**
+
+- *When:* Choose treatment
+- *Options:* Drops with pressure checks through the day / Early surgical washout / Same-day joint plan with hematology
+- *It depends on:* sickle test result, eye pressure and hours raised, optic nerve health, size of the clot, corneal staining, kidney disease and acetazolamide risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-164`, reviewed by an AI specialist</sub>
+
+**🔺 Which antibiotic plan, by vein or into the eye, around open globe repair?**
+
+- *When:* Dose and deliver
+- *Options:* Antibiotics by vein now, then review / Add injection into the eye at repair / Oral antibiotic if vein access is delayed
+- *It depends on:* metal or soil or plant injury, foreign body inside the eye, hours since injury, lens broken, allergy, kidney function
+- *AI today:* Early research
+- *Guidance to check:* DoD Joint Trauma System: eye trauma
+- <sub>`ophtha-165`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Eyelid lump</b> (1)</summary>
+<summary><b>Eyelid lump</b> (3)</summary>
 
 **🟡 Biopsy an eyelid lump that keeps returning, or treat it as a stye again?**
 
@@ -461,13 +1392,111 @@
 - *Options:* Warm compresses and review / Drain and send tissue / Full-thickness biopsy / Refer to an eyelid surgeon
 - *It depends on:* lash loss, return at the same site, ulcer or bleeding, age, long one-sided lid inflammation, immune suppression
 - *AI today:* Early research
+- *Guidance to check:* AAO: blepharitis
+- *Documents:* [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-072`, reviewed by an AI specialist</sub>
+
+**🟡 Keep using heat, inject steroid or cut open an eyelid lump that won't settle?**
+
+- *When:* Choose treatment
+- *Options:* Heat and lid cleaning longer / Steroid injection / Cut and drain with tissue sent if unusual
+- *It depends on:* weeks present, lash loss or repeat at one spot, vision blurred by pressure, skin tone, near the tear duct, child needing anesthesia
+- *AI today:* Early research
 - *Guidance to check:* Local policy
-- <sub>`ophtha-072`, draft</sub>
+- <sub>`ophtha-166`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a basal cell cancer at the inner eyelid or growing into the orbit?**
+
+- *When:* Choose treatment
+- *Options:* Margin-checked surgery with repair / Hedgehog inhibitor before surgery / Radiation / Removal of the orbit contents
+- *It depends on:* depth on scan, eye movement limited, past radiation or gene syndrome, only seeing eye, fitness for surgery, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAO: vismodegib for basal cell cancer around the eye; NCCN: basal cell skin cancer
+- *Documents:* [Oral Hedgehog Inhibitor, Vismodegib, for Locally Advanced Periorbital and Orbital Basal Cell…](https://doi.org/10.1016/j.ophtha.2024.06.007) (2024)
+- <sub>`ophtha-167`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hydroxychloroquine eye toxicity</b> (1)</summary>
+<summary><b>Eyelid margin disease</b> (3)</summary>
+
+**🟡 Add an oral antibiotic for lid margin disease that keeps inflaming the cornea?**
+
+- *When:* Choose treatment
+- *Options:* Heat and lid care only / Doxycycline course / Azithromycin course / Short steroid-antibiotic ointment
+- *It depends on:* rosacea, corneal vessels or ulcers, child under eight, pregnancy or breastfeeding, heart rhythm risk, response to heat and lid care
+- *AI today:* Early research
+- *Guidance to check:* AAO: blepharitis
+- *Documents:* [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-168`, reviewed by an AI specialist</sub>
+
+**🟡 Pay for office heat or light treatment for blocked lid glands, or continue home care?**
+
+- *When:* Choose treatment
+- *Options:* Warm compresses and lid care / Office heat and expression / Intense pulsed light / Treat mites or inflammation first
+- *It depends on:* gland loss on imaging, thick or absent oil, rosacea, skin tone for light treatment, implanted metal or recent lid surgery, cost
+- *AI today:* Early research
+- *Guidance to check:* AAO: blepharitis
+- *Documents:* [TFOS DEWS III: Management and Therapy](https://doi.org/10.1016/j.ajo.2025.05.039) (2025); [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-169`, reviewed by an AI specialist</sub>
+
+**🟡 Treat lash mites with lotilaner drops, or keep to lid cleaning?**
+
+- *When:* Choose treatment
+- *Options:* Lid cleaning alone / Lotilaner drops / Tea tree-based lid care / Ivermectin as an off-label choice
+- *It depends on:* waxy collars on lashes, itch and redness, months of lid cleaning, contact lens wear, pregnancy, coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: lotilaner ophthalmic label; AAO: blepharitis
+- *Documents:* [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024)
+- <sub>`ophtha-170`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Growths on the eye surface</b> (3)</summary>
+
+**🔺 Biopsy or photograph a brown patch on the white of the eye?**
+
+- *When:* Choose tests
+- *Options:* Photograph and recheck / Map biopsies of flat spread / Remove whole nodule at an eye cancer center
+- *It depends on:* new or changing in an adult, size and thickness, feeder vessels, patch under the lids, skin tone and both eyes affected, past melanoma
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-171`, reviewed by an AI specialist</sub>
+
+**🟡 Remove this pterygium now, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Lubricant and sun protection / Remove with the patient's own conjunctiva as graft / Add a drug that limits regrowth / Biopsy if unusual
+- *It depends on:* growth toward the pupil, astigmatism, blocked eye movement, unusual look or fast growth, age and past recurrence, planned cataract surgery
+- *AI today:* Early research
+- *Guidance to check:* AAO: pterygium surgery
+- <sub>`ophtha-172`, reviewed by an AI specialist</sub>
+
+**🔺 Use chemotherapy drops or surgery for a suspected surface cancer of the eye?**
+
+- *When:* Choose treatment
+- *Options:* Biopsy first / Wide removal with freezing / Fluorouracil or mitomycin drops / Surgery then drops
+- *It depends on:* size and clock hours involved, growth into the eye or orbit, certainty of diagnosis on scan, HIV or immune suppression, access to compounded drops, past recurrence
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-173`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hydroxychloroquine eye toxicity</b> (2)</summary>
+
+**🟡 Start yearly retinal tests now, or after five years of hydroxychloroquine?**
+
+- *When:* Prevent and screen
+- *Options:* Yearly tests from now / First exam now, then yearly after five years / More frequent tests for very high risk
+- *It depends on:* dose per kilogram, eGFR, tamoxifen use, age at start, macular disease on the first exam, years already taken
+- *AI today:* Early research
+- *Guidance to check:* AAO: hydroxychloroquine retinopathy screening
+- *Documents:* [Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025…](https://doi.org/10.1016/j.ophtha.2025.11.001) (2026); [2025 American College of Rheumatology (ACR) Guideline for the Treatment of Systemic Lupus…](https://doi.org/10.1002/art.43452) (2026)
+- *Also faced in:* [Rheumatology](rheumatology.md)
+- <sub>`ophtha-174`, reviewed by an AI specialist</sub>
 
 **🟡 Do this retinal scan and autofluorescence image show early hydroxychloroquine damage?**
 
@@ -476,26 +1505,80 @@
 - *It depends on:* years of use and age at start, dose per kilogram, eGFR, tamoxifen use, repeatable change on scan and autofluorescence, damage pattern outside the center
 - *AI today:* Early research
 - *Guidance to check:* AAO: hydroxychloroquine retinopathy screening; ACR: hydroxychloroquine retinal toxicity
+- *Documents:* [Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025…](https://doi.org/10.1016/j.ophtha.2025.11.001) (2026)
 - <sub>`ophtha-029`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Ischemic optic neuropathy</b> (1)</summary>
+<summary><b>Inherited retinal disease</b> (2)</summary>
 
-**🟡 Stop a GLP-1 drug after sudden vision loss from ischemic optic neuropathy?**
+**🟡 Which gene test for suspected inherited retinal disease?**
+
+- *When:* Choose tests
+- *Options:* Retinal gene panel with counseling / Exome or genome test / Repeat analysis of an old result / No test after counseling
+- *It depends on:* age at onset, family pattern, hearing, kidney or weight problems, scan and electrical test pattern, past panel date, trial or drug interest
+- *AI today:* Early research
+- *Guidance to check:* AAO: inherited retinal degenerations
+- <sub>`ophtha-175`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for RPE65 gene therapy when vision is already poor?**
+
+- *When:* Choose treatment
+- *Options:* Refer to a treatment center now / Repeat tests to prove enough living retina / Low vision care without gene therapy
+- *It depends on:* two confirmed disease-causing changes, living retinal cells on scan, age, light sensitivity test, active eye infection or inflammation, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* FDA: voretigene neparvovec label
+- <sub>`ophtha-176`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Ischemic optic neuropathy</b> (3)</summary>
+
+**🔺 Correct blood pressure and anemia at once when sight is lost after long surgery or dialysis?**
+
+- *When:* Choose treatment
+- *Options:* Correct both now with an urgent eye exam and MRI / Eye exam and MRI first, then correct if the nerve is starved / Change dialysis fluid removal and blood pressure pills
+- *It depends on:* minutes to days since the event, low blood pressure, blood loss and hemoglobin, prone surgery, giant cell arteritis signs, pupil response
+- *AI today:* Early research
+- *Guidance to check:* ASA: visual loss after spine surgery
+- *Documents:* [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated…](https://doi.org/10.1097/aln.0000000000002503) (2019)
+- <sub>`ophtha-177`, reviewed by an AI specialist</sub>
+
+**🔺 Stop a GLP-1 drug after sudden vision loss from ischemic optic neuropathy?**
 
 - *When:* Monitor
 - *Options:* Stop and change diabetes drug / Hold until neuro-ophthalmology review / Continue after documented discussion
 - *It depends on:* confirmed diagnosis, giant cell arteritis excluded, drug and time since start, A1c, heart and kidney benefit, vision in the other eye
 - *AI today:* Early research
 - *Guidance to check:* FDA: GLP-1 receptor agonist label
+- *Documents:* [Fourth-quarter 2026 FDA actions in eye care: a recap](https://www.ophthalmologytimes.com/view/fourth-quarter-2026-fda-actions-in-eye-care-a-recap) (2026)
 - <sub>`ophtha-030`, reviewed by an AI specialist</sub>
+
+**🔺 Restart an erection pill after ischemic optic neuropathy in one eye?**
+
+- *When:* Hand over and follow up
+- *Options:* Avoid the pills for good / Use a different erection treatment / Restart after a documented talk about risk
+- *It depends on:* which eye still sees well, crowded nerve in the other eye, timing of last pill, sleep apnea and blood pressure treatment, other erection options, patient priorities
+- *AI today:* Early research
+- *Guidance to check:* FDA: sildenafil label
+- <sub>`ophtha-178`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Keratoconus</b> (1)</summary>
+<summary><b>Keratoconus</b> (4)</summary>
+
+**🔺 Leave contact lenses behind for a corneal graft in advanced keratoconus?**
+
+- *When:* Choose treatment
+- *Options:* Refit with a scleral lens / Ring segments in the cornea / Partial graft keeping the inner layer / Full-thickness graft
+- *It depends on:* vision with a scleral lens, lens tolerance, central scar, thickness, past inner-layer tear, job and lifestyle risk of eye injury
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal ectasia; AAO: corneal edema and opacification
+- *Documents:* [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024); [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024)
+- <sub>`ophtha-179`, reviewed by an AI specialist</sub>
 
 **🟡 Offer corneal cross-linking now, or wait for proof of progression?**
 
@@ -504,12 +1587,102 @@
 - *It depends on:* age, change on corneal maps, corneal thickness, eye rubbing, allergy, acuity with lenses
 - *AI today:* Early research
 - *Guidance to check:* AAO: corneal ectasia; FDA: riboflavin cross-linking label
+- *Documents:* [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024)
 - <sub>`ophtha-031`, reviewed by an AI specialist</sub>
+
+**🟡 Remove the corneal surface layer for cross-linking, or leave it on?**
+
+- *When:* Choose treatment
+- *Options:* Surface layer removed / Surface layer left on with the approved oxygen method / Refer to a trial or center
+- *It depends on:* corneal thickness, speed of worsening, age, slow healing or infection risk, need to return to work or school, access and coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: riboflavin cross-linking labels; AAO: corneal ectasia
+- *Documents:* [Novel corneal cross-linking therapy OK'd for keratoconus (epocrates report of the Epioxa…](https://epocrates.com/online/article/novel-corneal-cross-linking-therapy-okd-for-keratoconus) (2025); [EyeWorld Weekly, October 24, 2025](https://www.eyeworld.org/?p=46371) (2025); [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024)
+- <sub>`ophtha-180`, reviewed by an AI specialist</sub>
+
+**🔺 Treat sudden corneal swelling in keratoconus with a gas bubble, or let it settle?**
+
+- *When:* Choose treatment
+- *Options:* Salt drops and close review / Gas bubble with or without stitches / Urgent repair if leaking
+- *It depends on:* size of the inner tear, pain and vision, leak on dye test, days since onset, contact lens dependence, ability to attend checks
+- *AI today:* Early research
+- *Guidance to check:* AAO: corneal ectasia
+- *Documents:* [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024)
+- <sub>`ophtha-181`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Newborn conjunctivitis</b> (1)</summary>
+<summary><b>Macular hole and membrane</b> (4)</summary>
+
+**🔺 Operate on a macular hole, or give it time to close?**
+
+- *When:* Choose treatment
+- *Options:* Watch with a scan in weeks / Trial of drops for a small hole / Vitrectomy with gas
+- *It depends on:* full or partial thickness, hole size, traction on scan, weeks of symptoms, vision, other eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: idiopathic macular hole
+- *Documents:* [Idiopathic Macular Hole Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.021) (2025)
+- <sub>`ophtha-182`, reviewed by an AI specialist</sub>
+
+**🔺 Release or watch vitreous traction on the macula when no hole has formed?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat scans / Gas bubble injection after warning of tears / Vitrectomy
+- *It depends on:* vision and distortion, width of the attachment, months of symptoms, hole in the other eye, scar membrane, severe myopia
+- *AI today:* Early research
+- *Guidance to check:* AAO: idiopathic epiretinal membrane and vitreomacular traction; AAO: idiopathic macular hole
+- *Documents:* [Idiopathic Macular Hole Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.021) (2025); [Idiopathic Epiretinal Membrane and Vitreomacular Traction Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.019) (2025)
+- <sub>`ophtha-183`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a membrane on the macula while vision is still fairly good?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat scans / Vitrectomy and membrane peel / Treat the cataract first / Combined cataract and membrane surgery
+- *It depends on:* distortion in daily tasks, vision, change on scan, cataract, photoreceptor damage, job needs
+- *AI today:* Early research
+- *Guidance to check:* AAO: idiopathic epiretinal membrane and vitreomacular traction
+- *Documents:* [Idiopathic Epiretinal Membrane and Vitreomacular Traction Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.019) (2025)
+- <sub>`ophtha-184`, reviewed by an AI specialist</sub>
+
+**🟡 Require strict face-down positioning after macular hole surgery?**
+
+- *When:* Dose and deliver
+- *Options:* No face-down positioning / Face down for a few days / Longer face-down positioning for a large hole
+- *It depends on:* hole size and duration, neck or back disease, risk of falls or pressure sores, help at home, early scan through the gas, lens status
+- *AI today:* Early research
+- *Guidance to check:* AAO: idiopathic macular hole
+- *Documents:* [Idiopathic Macular Hole Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.021) (2025)
+- <sub>`ophtha-185`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Macular telangiectasia</b> (1)</summary>
+
+**🔺 Implant the cell device for macular telangiectasia type 2, or keep watching?**
+
+- *When:* Choose treatment
+- *Options:* Watch with yearly scans / Implant in one eye / Treat new vessels first
+- *It depends on:* photoreceptor loss on scan, vision and reading speed, new vessels, night vision needs, blood thinner use, eye infection
+- *AI today:* Early research
+- *Guidance to check:* FDA: revakinagene taroretcel label
+- *Documents:* [Q1 2025 Recap: Ophthalmology News and Updates](https://www.hcplive.com/view/q1-2025-recap-ophthalmology-news-and-updates) (2025)
+- <sub>`ophtha-186`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Newborn conjunctivitis</b> (2)</summary>
+
+**🟡 Give antibiotic eye ointment at birth, or rely on the mother's infection tests?**
+
+- *When:* Prevent and screen
+- *Options:* Eye ointment for the baby / No ointment after negative maternal tests where law allows / Test the baby and treat by injection when the mother has untreated gonorrhea
+- *It depends on:* state or provincial law, mother's gonorrhea and chlamydia tests, prenatal care, untreated infection at delivery, parent refusal
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: newborn gonococcal eye infection prevention; CPS: preventing ophthalmia neonatorum
+- <sub>`ophtha-187`, reviewed by an AI specialist</sub>
 
 **🔺 Admit a newborn with pus from the eyes for treatment by vein or injection?**
 
@@ -518,12 +1691,13 @@
 - *It depends on:* age in days, amount of pus, mother's infection tests, corneal clouding, fever or poor feeding, gram stain
 - *AI today:* Early research
 - *Guidance to check:* CDC: sexually transmitted infections treatment; AAP: neonatal conjunctivitis
+- *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
 - <sub>`ophtha-032`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Open-angle glaucoma</b> (7)</summary>
+<summary><b>Open-angle glaucoma</b> (18)</summary>
 
 **🟡 Offer a full glaucoma exam to an adult with no eye symptoms?**
 
@@ -534,6 +1708,16 @@
 - *Guidance to check:* USPSTF: primary open-angle glaucoma screening; AAO: comprehensive adult medical eye evaluation
 - <sub>`ophtha-033`, reviewed by an AI specialist</sub>
 
+**🟡 Which hidden cause to look for when glaucoma worsens at normal eye pressure?**
+
+- *When:* Choose tests
+- *Options:* Repeat pressures at different hours only / Overnight blood pressure monitoring with a pill review / Sleep study / MRI of brain and orbits
+- *It depends on:* bedtime blood pressure pills, fainting or low blood pressure, snoring and daytime sleepiness, migraine or cold fingers, thin cornea, pale rim or unusual field
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
+- <sub>`ophtha-188`, reviewed by an AI specialist</sub>
+
 **🟡 Is this cupped optic nerve glaucoma, a normal variant or a sign of brain or nerve disease?**
 
 - *When:* Diagnose
@@ -541,6 +1725,7 @@
 - *It depends on:* nerve rim color and shape, eye pressure, nerve fiber and macular scan, visual field pattern, acuity and color vision, age
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary open-angle glaucoma; AAO: primary open-angle glaucoma suspect
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026); [Primary Open-Angle Glaucoma Suspect Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.028) (2026)
 - <sub>`ophtha-034`, reviewed by an AI specialist</sub>
 
 **🟡 Is the risk of glaucoma high enough to treat raised pressure when the nerve is still healthy?**
@@ -550,7 +1735,18 @@
 - *It depends on:* eye pressure, corneal thickness, age, cup-to-disc ratio, visual field variation, family history
 - *AI today:* Validated tools
 - *Guidance to check:* AAO: primary open-angle glaucoma suspect
+- *Documents:* [Primary Open-Angle Glaucoma Suspect Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.028) (2026)
 - <sub>`ophtha-035`, reviewed by an AI specialist</sub>
+
+**🔺 Add a pressure-lowering procedure to cataract surgery in mild or moderate glaucoma?**
+
+- *When:* Choose treatment
+- *Options:* Cataract surgery alone / Add a drainage-canal stent or cutting procedure / Combine with a filter or tube / Laser to the angle first
+- *It depends on:* number of drops, pressure and target, open angle on exam, field stage, blood thinners, past uveitis
+- *AI today:* Early research
+- *Guidance to check:* AAO: trabecular procedures with cataract surgery
+- *Documents:* [Trabecular Procedures Combined with Cataract Surgery for Open-Angle Glaucoma: A Report by the…](https://doi.org/10.1016/j.ophtha.2023.10.009) (2024)
+- <sub>`ophtha-189`, reviewed by an AI specialist</sub>
 
 **🟡 Offer laser to the drainage angle or drops as first treatment for new glaucoma?**
 
@@ -559,7 +1755,27 @@
 - *It depends on:* disease stage, open angle on exam, eye pressure, ability to use drops, eye surface disease, asthma or slow pulse
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Selective Laser Trabeculoplasty for the Treatment of Glaucoma: A Report by the American…](https://doi.org/10.1016/j.ophtha.2023.07.029) (2024); [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
 - <sub>`ophtha-036`, reviewed by an AI specialist</sub>
+
+**🟡 Which glaucoma eye drop first when asthma, slow pulse or past eye inflammation limits the choice?**
+
+- *When:* Choose treatment
+- *Options:* Prostaglandin-type drop / Beta blocker drop / Carbonic anhydrase inhibitor or alpha agonist drop / Rho kinase inhibitor drop
+- *It depends on:* asthma or lung disease, slow pulse or heart block, past uveitis or macular swelling, sulfa allergy and kidney function, eye surface disease, cost and dosing ability
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary open-angle glaucoma; FDA: timolol ophthalmic label
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
+- <sub>`ophtha-190`, reviewed by an AI specialist</sub>
+
+**🔺 Which glaucoma plan for a woman who is pregnant, breastfeeding or trying to conceive?**
+
+- *When:* Choose treatment
+- *Options:* Pause drops and check pressure often / Keep the fewest drops with tear duct pressing / Laser to the drainage angle / Surgery when sight is at risk
+- *It depends on:* trimester or breastfeeding, nerve damage and pressure, current drops, sight in the other eye, asthma, chance of laser before conception
+- *AI today:* Early research
+- *Guidance to check:* FDA: brimonidine ophthalmic label; FDA: latanoprost label
+- <sub>`ophtha-191`, reviewed by an AI specialist</sub>
 
 **🔺 Which operation fits when glaucoma worsens despite drops and laser?**
 
@@ -568,7 +1784,37 @@
 - *It depends on:* disease severity, target pressure, past eye surgery, cataract, conjunctival scarring, blood thinners
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Aqueous Shunts with Extraocular Reservoir for Open-Angle Adult Glaucoma: A Report by the…](https://doi.org/10.1016/j.ophtha.2023.10.007) (2024); [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
 - <sub>`ophtha-037`, reviewed by an AI specialist</sub>
+
+**🟡 Which target pressure to agree for a patient starting glaucoma treatment?**
+
+- *When:* Choose treatment
+- *Options:* Aim for a moderate fall and recheck / Aim for a low pressure from the start / Accept a relaxed target and watch fields
+- *It depends on:* extent of nerve and field damage, untreated eye pressure, age and life expectancy, speed of field loss, disc hemorrhage, sight in the other eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
+- <sub>`ophtha-192`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment tonight for a red, sore eye with a past glaucoma filtering bleb?**
+
+- *When:* Choose treatment
+- *Options:* Culture and intensive antibiotic drops with daily review / Vitreous sample and antibiotic injection / Vitrectomy with antibiotic injection
+- *It depends on:* pus in the bleb, cells or pus in the front chamber, hazy vitreous, vision drop, bleb leak, view of the retina
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-193`, reviewed by an AI specialist</sub>
+
+**🟡 Add, switch or check drop use when pressure stays above target on one glaucoma drop?**
+
+- *When:* Monitor
+- *Options:* Fix drop use and recheck / Switch to another drop or a preservative-free one / Add a second drug or combined bottle / Laser or a drug-releasing implant
+- *It depends on:* missed doses and refill record, drop technique, fall from starting pressure, red or sore eyes from preservative, corneal cell health, cost
+- *AI today:* Early research
+- *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Selective Laser Trabeculoplasty for the Treatment of Glaucoma: A Report by the American…](https://doi.org/10.1016/j.ophtha.2023.07.029) (2024); [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
+- <sub>`ophtha-194`, reviewed by an AI specialist</sub>
 
 **🟡 Is this visual field truly worse, or is it test variation?**
 
@@ -577,7 +1823,36 @@
 - *It depends on:* field reliability, number of past fields, matching nerve scan change, eye pressure, disc hemorrhage, cataract
 - *AI today:* Validated tools
 - *Guidance to check:* AAO: primary open-angle glaucoma
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
 - <sub>`ophtha-038`, reviewed by an AI specialist</sub>
+
+**🟡 Stop, weaken or keep the steroid when a drop, inhaler, cream or tablet raises eye pressure?**
+
+- *When:* Monitor
+- *Options:* Switch to a weaker or steroid-free drug with the prescriber / Keep the steroid and add pressure drops / Laser or surgery when the steroid must continue
+- *It depends on:* reason for the steroid and flare risk, route and strength, pressure level, nerve damage, weeks of use, past glaucoma or family history
+- *AI today:* Early research
+- *Guidance to check:* FDA: difluprednate ophthalmic label
+- <sub>`ophtha-195`, reviewed by an AI specialist</sub>
+
+**🔺 Watch, patch or reoperate for very low eye pressure after glaucoma surgery?**
+
+- *When:* Monitor
+- *Options:* Watch with steroid and pupil-widening drops / Bandage lens or gel injection / Return to surgery to close a leak or tighten the flap
+- *It depends on:* flat front chamber, leak on dye test, blurred vision or macular folds, fluid or blood under the choroid, weeks since surgery, scar-blocking drug used
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-196`, reviewed by an AI specialist</sub>
+
+**🟡 Which test to follow glaucoma when visual field results can't be trusted?**
+
+- *When:* Monitor
+- *Options:* Repeat the field with coaching or a shorter test / Rely on nerve and macular scans / Test the central field only / Electrical test of the retina
+- *It depends on:* reason for unreliable fields, disease stage, defect near the center, nerve scan at its floor, memory or hand problems, macular disease
+- *AI today:* Early research
+- *Guidance to check:* AAO: central visual field testing; AAO: visual electrophysiology for glaucoma
+- *Documents:* [Visual Electrophysiology for the Diagnosis of Glaucoma: A Report by the American Academy of…](https://doi.org/10.1016/j.ophtha.2026.04.014) (2026); [Central Visual Field Testing in Early Glaucoma: A Report by the American Academy of…](https://doi.org/10.1016/j.ophtha.2023.10.008) (2024)
+- <sub>`ophtha-197`, reviewed by an AI specialist</sub>
 
 **🟡 Bring a patient with treated glaucoma back in weeks, in months or in a year?**
 
@@ -586,26 +1861,151 @@
 - *It depends on:* target pressure reached, rate of field loss, disease stage, time stable, adherence to drops, only seeing eye
 - *AI today:* Early research
 - *Guidance to check:* AAO: primary open-angle glaucoma
-- <sub>`ophtha-073`, draft</sub>
+- *Documents:* [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026)
+- <sub>`ophtha-073`, reviewed by an AI specialist</sub>
+
+**🔺 Stop glaucoma drops in a person near the end of life or with advanced dementia?**
+
+- *When:* Hand over and follow up
+- *Options:* Keep all drops / Cut to one easy drop / Stop drops and treat pain if it comes / Laser once instead of drops
+- *It depends on:* life expectancy, pressure without drops, risk of a painful eye, sight that still matters to the person, distress from drops, carer burden
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`ophtha-198`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Optic neuritis</b> (1)</summary>
+<summary><b>Optic neuritis</b> (3)</summary>
 
-**🔺 Start high-dose steroids now and add plasma exchange if vision stays very poor?**
+**🔺 Which added tests when optic neuritis is painless, both-sided or keeps getting worse?**
+
+- *When:* Choose tests
+- *Options:* MRI of brain and orbits plus antibody tests / Add spinal tap, syphilis test and chest imaging / Leber gene test when loss is painless in both eyes / Brain MRI only when the attack proves typical
+- *It depends on:* pain with eye movement, one or both eyes, severe nerve swelling or bleeding, days of worsening, age, cancer, infection or sarcoid clues
+- *AI today:* Early research
+- *Guidance to check:* ACR: orbits, vision and visual loss
+- *Documents:* [Consensus statement for the diagnosis and management of optic neuritis](https://doi.org/10.4103/ijo.ijo_1634_26) (2026); [ACR Appropriateness Criteria® Vision Loss](https://doi.org/10.1016/j.jacr.2025.08.030) (2025)
+- <sub>`ophtha-199`, reviewed by an AI specialist</sub>
+
+**🔺 Watch, give high-dose steroids or add early plasma exchange for a new attack of optic neuritis?**
 
 - *When:* Choose treatment
-- *Options:* Observe mild typical cases / High-dose steroid now / Steroid plus early plasma exchange
-- *It depends on:* acuity, days since onset, antibody status or suspicion, both eyes affected, response to steroid, infection
+- *Options:* Watch a mild typical attack / High-dose steroid now / Steroid plus early plasma exchange
+- *It depends on:* acuity, days since onset, pain, antibody status or suspicion, both eyes affected, response to steroid, infection
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* National Eye Institute: Optic Neuritis Treatment Trial
+- *Documents:* [Consensus statement for the diagnosis and management of optic neuritis](https://doi.org/10.4103/ijo.ijo_1634_26) (2026)
 - <sub>`ophtha-039`, reviewed by an AI specialist</sub>
+
+**🔺 Stop steroids after the first days for optic neuritis, or taper them over weeks?**
+
+- *When:* Dose and deliver
+- *Options:* Stop after the short high-dose course / Short taper / Slow taper until antibody results return / Hand over for long-term immune treatment
+- *It depends on:* antibody results or results still pending, sight recovery so far, both eyes affected, diabetes or mood problems, past attacks
+- *AI today:* Early research
+- *Guidance to check:* National Eye Institute: Optic Neuritis Treatment Trial
+- *Documents:* [Consensus statement for the diagnosis and management of optic neuritis](https://doi.org/10.4103/ijo.ijo_1634_26) (2026)
+- <sub>`ophtha-200`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Papilledema</b> (1)</summary>
+<summary><b>Orbital mass and infection</b> (6)</summary>
+
+**🔺 Order artery imaging for a red, bulging eye with a whooshing sound?**
+
+- *When:* Choose tests
+- *Options:* CT or MRI with artery views today / Catheter angiography with treatment ready / Pressure drops and watch for a slow leak
+- *It depends on:* recent head injury, corkscrew eye surface vessels, eye pressure, double vision, sight loss, pregnancy or vessel wall disease
+- *AI today:* Early research
+- *Guidance to check:* ACR: orbits, vision and visual loss
+- <sub>`ophtha-201`, reviewed by an AI specialist</sub>
+
+**🔺 Add steroids to antibiotics for a bacterial infection of the orbit?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics alone / Add steroid once infection is responding / Drain first / No steroid and urgent biopsy when fungus is possible
+- *It depends on:* vision and pupil response, abscess on scan, fever trend on antibiotics, diabetes or weak immunity, black tissue or numb cheek, age
+- *AI today:* Early research
+- *Guidance to check:* AAO: steroids for orbital cellulitis
+- *Documents:* [The Role of Corticosteroids in the Management of Orbital Cellulitis: A Report by the American…](https://doi.org/10.1016/j.ophtha.2026.03.015) (2026)
+- <sub>`ophtha-202`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy first or try steroids for painful orbital swelling with no infection found?**
+
+- *When:* Choose treatment
+- *Options:* Biopsy before steroids / Steroid trial with early review / Blood tests and chest imaging, then biopsy if no answer
+- *It depends on:* site on scan such as tear gland or eye muscle, one or both sides, past cancer, vasculitis or IgG4 clues, vision loss, safe access to tissue
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-203`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy tonight, within a day or two, or treat as infection when a child's eye bulges fast?**
+
+- *When:* Choose treatment
+- *Options:* MRI and biopsy within a day or two / Relieve pressure on the nerve now / Short antibiotic trial with next-day review
+- *It depends on:* days of growth, fever and sinus disease, vision and pupil response, solid mass on scan, bruising or belly mass, low blood counts
+- *AI today:* Early research
+- *Guidance to check:* NIH: childhood rhabdomyosarcoma treatment
+- <sub>`ophtha-204`, reviewed by an AI specialist</sub>
+
+**🔺 Drain an abscess beside the orbit from sinus infection now, or give antibiotics by vein and watch?**
+
+- *When:* Choose treatment
+- *Options:* Antibiotics by vein with eye checks every few hours / Drain the abscess and sinuses now / Drain if no better in two days
+- *It depends on:* age under nine, abscess size and position on CT, vision and pupil response, frontal sinus or brain involvement, gas in the abscess, change after two days of antibiotics
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-205`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or watch a smooth, round mass found behind the eye?**
+
+- *When:* Choose treatment
+- *Options:* Repeat MRI and fields / Remove it / Focused radiation when deep / Biopsy when the scan is not typical
+- *It depends on:* optic nerve squeezed, growth between scans, bulging or double vision, typical scan pattern, depth near the nerve, age and fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-206`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Painful blind or new-vessel glaucoma</b> (3)</summary>
+
+**🔺 Give an eye injection, retinal laser or both when new vessels grow on the iris?**
+
+- *When:* Choose treatment
+- *Options:* Injection now then full retinal laser / Full retinal laser alone / Injection alone with close visits / Injection with vitrectomy and laser when blood blocks the view
+- *It depends on:* angle open or closed, eye pressure, clear view for laser, cause such as vein blockage or diabetes, recent stroke, likelihood of return visits
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal vein occlusions; AAO: diabetic retinopathy
+- *Documents:* [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025); [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-207`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation when new-vessel glaucoma stays high on full drug treatment?**
+
+- *When:* Choose treatment
+- *Options:* Drainage tube / Filtering surgery with scar-blocking drug / Laser to the ciliary body / Comfort care only
+- *It depends on:* useful sight left, new vessels still active, angle closed, past retinal laser, sight in the other eye, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* AAO: aqueous shunts; AAO: diabetic retinopathy
+- *Documents:* [Aqueous Shunts with Extraocular Reservoir for Open-Angle Adult Glaucoma: A Report by the…](https://doi.org/10.1016/j.ophtha.2023.10.007) (2024); [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025)
+- <sub>`ophtha-208`, reviewed by an AI specialist</sub>
+
+**🔺 Which relief for a painful eye that can no longer see?**
+
+- *When:* Choose treatment
+- *Options:* Steroid and pupil-relaxing drops / Laser to the ciliary body / Nerve-numbing injection behind the eye / Remove the eye or its contents
+- *It depends on:* cause of pain, tumor excluded by ultrasound, corneal breakdown, eye pressure, wish to keep the eye, fitness for anesthesia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-209`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Papilledema</b> (4)</summary>
 
 **🔺 Send a patient with swollen optic nerves for same-day brain imaging?**
 
@@ -616,10 +2016,37 @@
 - *Guidance to check:* ACR: orbits, vision and visual loss
 - <sub>`ophtha-040`, reviewed by an AI specialist</sub>
 
+**🔺 Which test shows whether raised optic nerves are truly swollen or only crowded or holding drusen?**
+
+- *When:* Choose tests
+- *Options:* Eye ultrasound / Nerve scan with autofluorescence photos / Repeat photos within weeks / Go straight to brain imaging and spinal tap
+- *It depends on:* headache, whooshing or double vision, blood vessels hidden at the nerve edge, farsighted small eyes, weight and drugs, age, past photos
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-210`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation when swollen optic nerves threaten sight despite medicine?**
+
+- *When:* Choose treatment
+- *Options:* Optic nerve sheath opening / Spinal fluid shunt / Brain vein stent / Short-term spinal drain while surgery is arranged
+- *It depends on:* speed of field and acuity loss, headache severity, opening pressure, narrowed brain veins, pregnancy, local surgical skill
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-211`, reviewed by an AI specialist</sub>
+
+**🟡 Recheck fields and nerves within days, weeks or months while raised brain pressure is treated?**
+
+- *When:* Monitor
+- *Options:* Within days / Every few weeks / Every few months once stable
+- *It depends on:* grade of swelling, field loss, sight worsening, days on treatment, weight change, pregnancy, ability to report changes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-212`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Refractive surgery</b> (1)</summary>
+<summary><b>Refractive surgery</b> (4)</summary>
 
 **🟡 Is this cornea safe for laser vision correction?**
 
@@ -628,12 +2055,88 @@
 - *It depends on:* corneal map pattern, corneal thickness, planned tissue removal, age, refraction stability, family history of keratoconus
 - *AI today:* Validated tools
 - *Guidance to check:* AAO: refractive surgery; AAO: corneal ectasia
+- *Documents:* [Refractive Surgery Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.10.032) (2023); [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024)
 - <sub>`ophtha-041`, reviewed by an AI specialist</sub>
+
+**🟡 Prescribe near-vision drops at age 45 to 60, or choose glasses or surgery?**
+
+- *When:* Choose treatment
+- *Options:* Reading glasses or contact lenses / Aceclidine, pilocarpine, carbachol-brimonidine or phentolamine drops after a retinal exam / One eye set for near / Lens replacement
+- *It depends on:* severe nearsightedness, past retinal tear or detachment, dilated exam done, night driving, iris inflammation, past eye surgery
+- *AI today:* Early research
+- *Guidance to check:* FDA: aceclidine ophthalmic label; FDA: carbachol and brimonidine ophthalmic label
+- *Documents:* [What's new in 2025-26: ophthalmic drugs and drug delivery systems](https://www.optometrytimes.com/view/what-s-new-in-2025-26-ophthalmic-drugs-and-drug-delivery-systems) (2025)
+- <sub>`ophtha-213`, reviewed by an AI specialist</sub>
+
+**🔺 Which operation for severe nearsightedness in an adult who wants to stop wearing glasses?**
+
+- *When:* Choose treatment
+- *Options:* Laser on the cornea / Implantable lens with the natural lens kept / Natural lens replaced / Stay with glasses or contact lenses
+- *It depends on:* stable refraction, corneal thickness and map, front chamber depth and cell count, age, retinal tears or thinning, pilot or military rules
+- *AI today:* Early research
+- *Guidance to check:* AAO: refractive surgery
+- *Documents:* [Refractive Surgery Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.10.032) (2023)
+- <sub>`ophtha-214`, reviewed by an AI specialist</sub>
+
+**🔺 Return to the operating room tonight for a laser flap that has moved or wrinkled?**
+
+- *When:* Monitor
+- *Options:* Lift, smooth and replace the flap today / Bandage lens and next-day review / Shield and transfer to a cornea surgeon
+- *It depends on:* hours since injury, vision, folds or gap at the edge, cells growing under the flap, infection signs, open globe excluded
+- *AI today:* Early research
+- *Guidance to check:* AAO: refractive surgery
+- *Documents:* [Refractive Surgery Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.10.032) (2023)
+- <sub>`ophtha-215`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Retinal detachment</b> (3)</summary>
+<summary><b>Retinal artery occlusion</b> (3)</summary>
+
+**🔺 Send a patient whose artery occlusion happened days ago to a stroke center today?**
+
+- *When:* Triage
+- *Options:* Stroke center today / Rapid stroke clinic with artery and heart tests within a day or two / Usual outpatient tests
+- *It depends on:* days since onset, central or branch, weakness or speech trouble, atrial fibrillation, carotid narrowing, access to rapid clinic
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal and ophthalmic artery occlusions; AHA: central retinal artery occlusion
+- *Documents:* [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025)
+- <sub>`ophtha-216`, reviewed by an AI specialist</sub>
+
+**🔺 Start steroids for giant cell arteritis tonight in an older adult with an artery occlusion?**
+
+- *When:* Triage
+- *Options:* Steroids now plus blood tests / Urgent blood tests, then decide within hours / No steroids when a plaque is seen and symptoms are absent
+- *It depends on:* age, plaque seen in the artery, jaw pain or scalp tenderness, recent weight loss or fever, brief vision loss before, ESR, CRP and platelet results
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal and ophthalmic artery occlusions; ACR: giant cell arteritis
+- *Documents:* [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025)
+- <sub>`ophtha-217`, reviewed by an AI specialist</sub>
+
+**🔺 Give a clot-dissolving drug within hours of a central retinal artery occlusion?**
+
+- *When:* Choose treatment
+- *Options:* No clot-dissolving drug: aspirin and stroke work-up / Give it by vein after frank consent / Hyperbaric oxygen where available / Enter a trial
+- *It depends on:* exact time last seeing well, how much vision is left, giant cell arteritis signs, bleeding risk and head scan, blood thinner use, trial open nearby
+- *AI today:* Early research
+- *Guidance to check:* AHA: acute ischemic stroke; AAO: retinal and ophthalmic artery occlusions
+- *Documents:* [Gaps in system of care in acute central retinal artery occlusion](https://www.thelancet.com/journals/laneur/article/PIIS1474-4422%2826%2900131-6/fulltext) (2026); [Central retinal artery occlusion (CRAO)](https://www.stroke-manual.com/central-retinal-artery-occlusion-crao/) (2026); [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025)
+- <sub>`ophtha-218`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Retinal detachment</b> (8)</summary>
+
+**🟡 Laser a symptom-free retinal tear or lattice, or leave it alone?**
+
+- *When:* Prevent and screen
+- *Options:* Leave alone and teach warning signs / Laser or freezing around it / Repeat dilated exam in months
+- *It depends on:* tear shape and size, flashes or floaters, detachment in the other eye or family, severe myopia, planned lens surgery, ability to return fast
+- *AI today:* Early research
+- *Guidance to check:* AAO: posterior vitreous detachment and retinal breaks
+- *Documents:* [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice…](https://doi.org/10.1016/j.ophtha.2024.12.023) (2025)
+- <sub>`ophtha-219`, reviewed by an AI specialist</sub>
 
 **🔺 See a patient with new flashes and floaters today, or within days?**
 
@@ -642,7 +2145,26 @@
 - *It depends on:* curtain over vision, acuity loss, shower of dark spots, severe myopia, past eye surgery, detachment in the other eye
 - *AI today:* Early research
 - *Guidance to check:* AAO: posterior vitreous detachment and retinal breaks
+- *Documents:* [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice…](https://doi.org/10.1016/j.ophtha.2024.12.023) (2025)
 - <sub>`ophtha-042`, reviewed by an AI specialist</sub>
+
+**🔺 Look for a medical cause first when a detachment has no tear?**
+
+- *When:* Choose tests
+- *Options:* Medical and scan work-up today / Repeat careful search for a small tear / Treat as inflammatory disease with steroids
+- *It depends on:* both eyes, fluid that shifts with posture, headache or hearing change, very high blood pressure or late pregnancy, mass on ultrasound, cancer or drug history
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-220`, reviewed by an AI specialist</sub>
+
+**🔺 Operate again when scar tissue has pulled the retina off once more?**
+
+- *When:* Choose treatment
+- *Options:* Repeat vitrectomy with oil or gas / Repeat surgery plus methotrexate injections / No more surgery, support vision
+- *It depends on:* vision left, scar extent, number of past operations, vision in the other eye, eye pressure, patient goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-221`, reviewed by an AI specialist</sub>
 
 **🔺 Repair this detachment tonight, or on the next available list?**
 
@@ -651,21 +2173,60 @@
 - *It depends on:* macula attached or not, days since central vision fell, tear position, distance to macula, last meal, surgical team skill
 - *AI today:* Early research
 - *Guidance to check:* AAO: posterior vitreous detachment and retinal breaks
+- *Documents:* [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice…](https://doi.org/10.1016/j.ophtha.2024.12.023) (2025)
 - <sub>`ophtha-043`, reviewed by an AI specialist</sub>
 
 **🔺 Which repair suits this retinal detachment?**
 
 - *When:* Choose treatment
-- *Options:* Vitrectomy / Gas bubble in clinic / Scleral buckle / Vitrectomy plus buckle
+- *Options:* Vitrectomy, with or without a buckle / Scleral buckle / Gas bubble in clinic / Laser to wall off a small outer detachment
 - *It depends on:* number and position of tears, age, lens status, scarring on the retina, ability to hold head position, macula status
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`ophtha-044`, reviewed by an AI specialist</sub>
 
+**🔺 Remove the silicone oil now, later or never?**
+
+- *When:* Monitor
+- *Options:* Remove now / Leave and review in months / Leave for good / Exchange for fresh oil
+- *It depends on:* months since surgery, retina flat under oil, eye pressure and cornea, oil breaking into droplets, vision potential, only seeing eye
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-222`, reviewed by an AI specialist</sub>
+
+**🔺 Clear a patient with gas in the eye to fly or have a general anesthetic?**
+
+- *When:* Hand over and follow up
+- *Options:* No flight or nitrous oxide until an exam shows the gas gone / Urgent surgery with a nitrous-free anesthetic / Ground travel at low altitude
+- *It depends on:* gas type and date placed, bubble still visible, altitude of travel, urgency of the operation, nitrous oxide planned, eye pressure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-223`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Retinal vein occlusion</b> (1)</summary>
+<summary><b>Retinal vein occlusion</b> (4)</summary>
+
+**🟡 Test for clotting or inflammatory disease after a vein occlusion in a younger adult?**
+
+- *When:* Choose tests
+- *Options:* Blood pressure, glucose, lipids and blood count only / Add antiphospholipid and clotting tests / Add syphilis and inflammation tests
+- *It depends on:* age, blood pressure and lipids, past clots or pregnancy loss, estrogen use, both eyes affected, inflammation in the eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal vein occlusions
+- *Documents:* [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025)
+- <sub>`ophtha-224`, reviewed by an AI specialist</sub>
+
+**🔺 Laser a poorly perfused central vein occlusion before new vessels appear?**
+
+- *When:* Choose treatment
+- *Options:* Watch monthly with iris and angle checks / Outer retinal laser now / Laser as soon as new vessels appear, plus injections
+- *It depends on:* vision and pupil response, extent of lost blood flow, reliability of monthly visits, vessels on the iris or drainage angle, injections being given, time since onset
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal vein occlusions
+- *Documents:* [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025)
+- <sub>`ophtha-225`, reviewed by an AI specialist</sub>
 
 **🟡 Use eye injections against new vessels or a steroid implant for macular swelling?**
 
@@ -674,12 +2235,23 @@
 - *It depends on:* glaucoma or steroid pressure rise, lens status, recent stroke, visit burden, acuity, retinal blood supply
 - *AI today:* Early research
 - *Guidance to check:* AAO: retinal vein occlusions
+- *Documents:* [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025)
 - <sub>`ophtha-045`, reviewed by an AI specialist</sub>
+
+**🟡 Stop injections once swelling after a vein occlusion has cleared?**
+
+- *When:* Monitor
+- *Options:* Stop and scan monthly / Lengthen the interval step by step / Keep the present interval
+- *It depends on:* months dry at the current interval, past recurrence, blood flow loss, vision, only seeing eye, burden of visits
+- *AI today:* Early research
+- *Guidance to check:* AAO: retinal vein occlusions
+- *Documents:* [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025)
+- <sub>`ophtha-226`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Retinoblastoma</b> (1)</summary>
+<summary><b>Retinoblastoma</b> (3)</summary>
 
 **🔺 How urgently should a child with a white pupil or absent red reflex be seen?**
 
@@ -690,10 +2262,28 @@
 - *Guidance to check:* AAP: red reflex examination; NIH: retinoblastoma treatment
 - <sub>`ophtha-046`, reviewed by an AI specialist</sub>
 
+**🔺 Examine a newborn sibling under anesthesia, or wait for the gene result?**
+
+- *When:* Choose tests
+- *Options:* Test the known change and examine awake from birth / Exams under anesthesia on a schedule until the result / Stop exams after a true negative test
+- *It depends on:* gene change known in the family, one or both eyes affected in the relative, age in weeks, days to the result, quality of an awake exam, anesthetic risk
+- *AI today:* Early research
+- *Guidance to check:* AAOOP: screening children at risk for retinoblastoma
+- <sub>`ophtha-227`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the eye or try to save it in a child with retinoblastoma?**
+
+- *When:* Choose treatment
+- *Options:* Remove the eye / Drug into the eye artery with local laser or freezing / Drug by vein with local treatment / Radiation plaque
+- *It depends on:* tumor group, chance of useful vision, other eye, optic nerve or outside spread, high pressure or bleeding, inherited gene change
+- *AI today:* Early research
+- *Guidance to check:* NIH: retinoblastoma treatment
+- <sub>`ophtha-228`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Retinopathy of prematurity</b> (4)</summary>
+<summary><b>Retinopathy of prematurity</b> (6)</summary>
 
 **🟡 Which preterm babies outside the standard birth weight and age limits still need eye exams?**
 
@@ -702,6 +2292,7 @@
 - *It depends on:* gestational age, birth weight, early weight gain, oxygen need, unstable course, transfusion
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: retinopathy of prematurity screening; CPS: retinopathy of prematurity
+- *Documents:* [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018)
 - <sub>`ophtha-047`, reviewed by an AI specialist</sub>
 
 **🔺 Is plus disease present on this preterm baby's retinal exam?**
@@ -711,8 +2302,18 @@
 - *It depends on:* vessel width and twisting, zone, stage, change since last exam, image quality, age since conception
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: retinopathy of prematurity screening
+- *Documents:* [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018)
 - *Also faced in:* [Pediatrics and newborn care](pediatrics-and-newborn-care.md)
 - <sub>`ophtha-048`, reviewed by an AI specialist</sub>
+
+**🔺 Transfer a preterm baby for retinal surgery when the retina starts to detach?**
+
+- *When:* Choose treatment
+- *Options:* Transfer for vitrectomy within days / Buckle surgery or laser first / Watch a stable small detachment closely / Comfort and vision support when beyond repair
+- *It depends on:* macula on or off, speed of change, active vessels, age and lung stability, travel risk, treating surgeon available
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-229`, reviewed by an AI specialist</sub>
 
 **🔺 Use laser or an eye injection for a preterm baby with severe retinopathy?**
 
@@ -721,7 +2322,18 @@
 - *It depends on:* zone, aggressive pattern, fitness for anesthesia, reliable long follow-up, lung disease, family preference
 - *AI today:* Early research
 - *Guidance to check:* AAP: retinopathy of prematurity screening; CPS: retinopathy of prematurity
+- *Documents:* [Anti-VEGF versus Laser Photocoagulation Surgery for Primary Treatment of Retinopathy of…](https://doi.org/10.1016/j.ophtha.2026.05.007) (2026); [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018)
 - <sub>`ophtha-049`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the injection, laser or watch when retinopathy returns after an eye injection?**
+
+- *When:* Monitor
+- *Options:* Laser to the bare retina / Second injection / Exam within days without treatment / Surgical review for pulling
+- *It depends on:* weeks since injection, plus disease or new ridge, zone and bare retina left, scar tissue pulling, fitness for anesthesia, travel and follow-up
+- *AI today:* Early research
+- *Guidance to check:* AAP: retinopathy of prematurity screening
+- *Documents:* [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018)
+- <sub>`ophtha-230`, reviewed by an AI specialist</sub>
 
 **🟡 Stop retinal exams before a preterm baby goes home, or book more?**
 
@@ -730,7 +2342,40 @@
 - *It depends on:* vessels reaching the retinal edge, age since conception, past eye injection, residual disease, travel distance, named eye specialist
 - *AI today:* Early research
 - *Guidance to check:* AAP: retinopathy of prematurity screening; CPS: retinopathy of prematurity
+- *Documents:* [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018)
 - <sub>`ophtha-050`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Scleritis</b> (3)</summary>
+
+**🔺 Cut out and culture an inflamed white of the eye after past pterygium surgery?**
+
+- *When:* Diagnose
+- *Options:* Take tissue and start strong antibiotic drops / Cut away dead tissue with antibiotics by mouth or vein / Treat as immune scleritis with steroids once cultures are negative
+- *It depends on:* years since surgery, use of mitomycin or radiation, calcium plaque, pus or abscess, soil or water injury, worse on steroids
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-231`, reviewed by an AI specialist</sub>
+
+**🔺 Start rituximab or cyclophosphamide at once for scleritis with tissue loss?**
+
+- *When:* Choose treatment
+- *Options:* High-dose steroids plus rituximab / High-dose steroids plus cyclophosphamide / Tissue sample first when infection is possible / Patch graft with drug treatment
+- *It depends on:* depth of thinning, both eyes, ANCA and urine results, rheumatoid arthritis, infection excluded, hepatitis B test
+- *AI today:* Early research
+- *Guidance to check:* ACR: ANCA vasculitis
+- <sub>`ophtha-232`, reviewed by an AI specialist</sub>
+
+**🟡 Which first treatment for painful scleritis without tissue loss?**
+
+- *When:* Choose treatment
+- *Options:* Anti-inflammatory tablets / Steroid tablets / Steroid injection under the conjunctiva / Culture before any steroid
+- *It depends on:* pain level, diffuse, lumpy or back-of-eye type, corneal ulcer, eGFR and stomach ulcer risk, blood thinners, infection or recent eye surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-233`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -740,25 +2385,80 @@
 **🟡 Keep a patient on long-term antiviral pills after shingles of the eye?**
 
 - *When:* Choose treatment
-- *Options:* Stop after the acute course / Continue low-dose suppression / Restart only on recurrence
-- *It depends on:* corneal or iris inflammation, days since rash, immune status, eGFR, age, past recurrences
+- *Options:* Stop after the acute course / Continue low-dose suppression for a year, then review / Restart only on recurrence
+- *It depends on:* corneal or iris inflammation, time since the attack, immune status, eGFR, age at onset, past recurrences
 - *AI today:* Early research
-- *Guidance to check:* Local policy
+- *Guidance to check:* NIH: Zoster Eye Disease Study
+- *Documents:* [Low-Dose Valacyclovir in Herpes Zoster Ophthalmicus: The Zoster Eye Disease Randomized…](https://doi.org/10.1001/jamaophthalmol.2024.6114) (2025); [Time-Varying Effects of Valacyclovir Prophylaxis in the Zoster Eye Disease Study: A Post Hoc…](https://doi.org/10.1001/jamaophthalmol.2026.3202) (2026)
 - <sub>`ophtha-051`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thyroid eye disease</b> (2)</summary>
+<summary><b>Sickle cell retinopathy</b> (1)</summary>
 
-**🟡 Which drug first for moderate to severe thyroid eye disease?**
+**🟡 Laser, inject or watch new retinal vessels found in sickle cell disease?**
 
 - *When:* Choose treatment
-- *Options:* Intravenous steroid / Growth factor receptor blocker infusion / Interleukin-6 blocker injected at home / Surgery once inflammation settles
-- *It depends on:* bulging, double vision, inflammation score, hearing loss, diabetes or bowel disease, pregnancy plans
+- *Options:* Watch with repeat exams / Scatter laser to the starved retina / Injection for bleeding, then laser / Surgery for detachment or blood that won't clear
+- *It depends on:* hemoglobin type, extent of new vessels, vitreous bleeding, traction or detachment, vision in the other eye, reliability of follow-up
 - *AI today:* Early research
-- *Guidance to check:* ATA: thyroid eye disease; FDA: teprotumumab label
-- <sub>`ophtha-052`, reviewed by an AI specialist</sub>
+- *Guidance to check:* NIH: sickle cell disease, eye complications
+- *Documents:* [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014)
+- <sub>`ophtha-234`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Slow optic nerve loss</b> (3)</summary>
+
+**🔺 Order MRI, blood tests or gene tests first for unexplained slow optic nerve loss?**
+
+- *When:* Choose tests
+- *Options:* MRI of brain and orbits plus vitamin and syphilis tests / Blood tests first when diet or drugs explain it / Gene panel after a normal MRI
+- *It depends on:* one or both eyes, color loss and pupil sign, field pattern crossing the midline, diet, alcohol, tobacco or stomach surgery, drugs, family history
+- *AI today:* Early research
+- *Guidance to check:* ACR: orbits, vision and visual loss
+- *Documents:* [ACR Appropriateness Criteria® Vision Loss](https://doi.org/10.1016/j.jacr.2025.08.030) (2025)
+- <sub>`ophtha-235`, reviewed by an AI specialist</sub>
+
+**🟡 Seek idebenone or a trial for recent vision loss from Leber hereditary optic neuropathy?**
+
+- *When:* Choose treatment
+- *Options:* Apply for idebenone access / Refer to a gene therapy trial / Low vision help and stop smoking and alcohol without a drug
+- *It depends on:* gene variant, months since each eye lost sight, age, nerve scan thickness, smoking and alcohol, access outside standard approval
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-236`, reviewed by an AI specialist</sub>
+
+**🟡 Which eye test schedule for a person starting ethambutol?**
+
+- *When:* Monitor
+- *Options:* Baseline test then act on symptoms / Baseline and monthly acuity and color tests / Add fields and nerve scans for high risk / Ask for an ethambutol-free plan
+- *It depends on:* dose for weight, kidney function, planned months of treatment, age, existing eye disease, ability to report color or vision change
+- *AI today:* Early research
+- *Guidance to check:* CDC: tuberculosis treatment; FDA: ethambutol label
+- <sub>`ophtha-237`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Stevens-Johnson syndrome</b> (1)</summary>
+
+**🔺 Cover the eyes with amniotic membrane in the first days of Stevens-Johnson syndrome?**
+
+- *When:* Choose treatment
+- *Options:* Lubricant, steroid and antibiotic drops with daily eye exams / Add amniotic membrane now / Transfer to a center with eye and burn teams
+- *It depends on:* days since onset, staining of cornea and lid edges, membranes under the lids, lash line involved, ventilated or fit to move, eye surgeon available
+- *AI today:* Early research
+- *Guidance to check:* Society of Dermatology Hospitalists: Stevens-Johnson syndrome
+- *Documents:* [Society of Dermatology Hospitalists supportive care guidelines for the management of…](https://doi.org/10.1016/j.jaad.2020.02.066) (2020)
+- <sub>`ophtha-238`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Thyroid eye disease</b> (5)</summary>
 
 **🔺 Decompress the orbit when thyroid disease is squeezing the optic nerve?**
 
@@ -767,30 +2467,125 @@
 - *It depends on:* acuity and color vision, pupil response, visual field, crowding on CT, response to steroid, corneal exposure
 - *AI today:* Early research
 - *Guidance to check:* ATA: thyroid eye disease
+- *Documents:* [Management of thyroid eye disease: a Consensus Statement by the American Thyroid Association…](https://doi.org/10.1530/etj-22-0189) (2022)
 - <sub>`ophtha-053`, reviewed by an AI specialist</sub>
+
+**🟡 Watch, give selenium or treat more strongly when thyroid eye disease is mild?**
+
+- *When:* Choose treatment
+- *Options:* Lubricants, stop smoking and watch / Add a selenium course / Treat as moderate disease when daily life suffers
+- *It depends on:* months since onset, activity signs, selenium intake in the region, smoking, thyroid level control, effect on daily life
+- *AI today:* Early research
+- *Guidance to check:* ATA: thyroid eye disease
+- *Documents:* [Management of thyroid eye disease: a Consensus Statement by the American Thyroid Association…](https://doi.org/10.1530/etj-22-0189) (2022); [WSOPRAS and ITEDS Consensus Statement on the Assessment and Management of Thyroid Eye Disease](https://doi.org/10.1097/iop.0000000000003277) (2026)
+- <sub>`ophtha-239`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug first for moderate to severe thyroid eye disease?**
+
+- *When:* Choose treatment
+- *Options:* Steroid by vein, with or without orbital radiation / Teprotumumab or veligrotug infusions / Satralizumab injections at home, or rituximab when steroids fail / Watch closely, then surgery once settled
+- *It depends on:* active or settled disease, bulging and double vision, hearing loss, diabetes or bowel disease, pregnancy plans, sight threat
+- *AI today:* Early research
+- *Guidance to check:* ATA: thyroid eye disease; FDA: satralizumab label
+- *Documents:* [Orbital Radiation for Thyroid Eye Disease: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2021.10.025) (2022); [Management of thyroid eye disease: a Consensus Statement by the American Thyroid Association…](https://doi.org/10.1530/etj-22-0189) (2022); [THRIVE: A Phase 3, Randomized, Double-Masked, Placebo-Controlled Study of Veligrotug for…](https://doi.org/10.1016/j.ophtha.2026.04.022) (2026); [FDA approves veligrotug-vvze (Lumvoa) for thyroid eye disease across active and ch...](https://www.ophthalmologytimes.com/view/fda-approves-veligrotug-vvze-lumvoa-for-thyroid-eye-disease-across-active-and-ch) (2026); [Efficacy and Safety of Satralizumab for Thyroid Eye Disease: Week 24 Results from the Phase…](https://doi.org/10.1016/j.ophtha.2026.08.039) (2027)
+- <sub>`ophtha-052`, reviewed by an AI specialist</sub>
+
+**🟡 Continue the antibody infusion when hearing or blood sugar worsens during thyroid eye disease treatment?**
+
+- *When:* Monitor
+- *Options:* Continue with repeat hearing and sugar checks / Pause for a hearing specialist or diabetes treatment / Stop and change treatment
+- *It depends on:* baseline hearing test, size of hearing change, ringing, diabetes and A1c, infusions left, eye response so far
+- *AI today:* Early research
+- *Guidance to check:* FDA: teprotumumab label; FDA: veligrotug label
+- *Documents:* [FDA approves veligrotug-vvze (Lumvoa) for thyroid eye disease across active and ch...](https://www.ophthalmologytimes.com/view/fda-approves-veligrotug-vvze-lumvoa-for-thyroid-eye-disease-across-active-and-ch) (2026)
+- <sub>`ophtha-240`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat the antibody, change treatment or operate when thyroid eye disease returns?**
+
+- *When:* Monitor
+- *Options:* Second antibody course / Steroid by vein, with or without radiation / Satralizumab injections or rituximab / Watch, then surgery once stable
+- *It depends on:* months since the last infusion, inflamed or settled, sight or color loss, hearing after the first course, bulging versus double vision, smoking and thyroid level
+- *AI today:* Early research
+- *Guidance to check:* ATA: thyroid eye disease
+- *Documents:* [Management of thyroid eye disease: a Consensus Statement by the American Thyroid Association…](https://doi.org/10.1530/etj-22-0189) (2022); [Efficacy and Safety of Satralizumab for Thyroid Eye Disease: Week 24 Results from the Phase…](https://doi.org/10.1016/j.ophtha.2026.08.039) (2027); [FDA approves veligrotug-vvze (Lumvoa) for thyroid eye disease across active and ch...](https://www.ophthalmologytimes.com/view/fda-approves-veligrotug-vvze-lumvoa-for-thyroid-eye-disease-across-active-and-ch) (2026)
+- <sub>`ophtha-241`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Uveitis</b> (3)</summary>
+<summary><b>Unequal pupils</b> (1)</summary>
+
+**🔺 Scan the neck arteries tonight for a new small pupil with a slightly droopy lid?**
+
+- *When:* Choose tests
+- *Options:* Artery imaging of head and neck now / Confirm with eye drops first / MRI of brain, neck and upper chest / Neck and belly imaging with urine test in a young child
+- *It depends on:* neck, face or head pain, hours or days since onset, neck injury or manipulation, arm pain or lung cancer risk, old photos, reaction to dilating drops
+- *AI today:* Early research
+- *Guidance to check:* ACR: Horner syndrome
+- *Documents:* [ACR Appropriateness Criteria® Horner Syndrome](https://doi.org/10.1016/j.jacr.2025.08.041) (2025)
+- *Also faced in:* [Radiology](radiology.md)
+- <sub>`ophtha-242`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Uveitis</b> (14)</summary>
+
+**🔺 Sample the vitreous for lymphoma when an older adult's uveitis keeps returning?**
+
+- *When:* Choose tests
+- *Options:* Vitreous sample off steroids with cell and gene tests / Brain MRI and spinal fluid first / Another immune drug trial with early review
+- *It depends on:* age, clumps under the retina, poor or brief response to steroids, new memory or balance trouble, past lymphoma, days off steroids
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-243`, reviewed by an AI specialist</sub>
+
+**🟡 Scan the brain before a TNF blocker for intermediate uveitis?**
+
+- *When:* Choose tests
+- *Options:* MRI of the brain first / Neurology review of symptoms, then decide / Choose a drug that isn't a TNF blocker / Start without a scan
+- *It depends on:* numbness, weakness or past optic neuritis, age and sex, family history of multiple sclerosis, vein inflammation, sarcoidosis signs, other drugs suitable
+- *AI today:* Early research
+- *Guidance to check:* FDA: adalimumab label
+- <sub>`ophtha-244`, reviewed by an AI specialist</sub>
 
 **🟡 Which tests does a first attack of inflammation inside the eye need?**
 
 - *When:* Choose tests
-- *Options:* No tests for a mild first front-of-eye attack / Syphilis test, chest imaging and HLA-B27 / Sample eye fluid
+- *Options:* No tests for a mild first front-of-eye attack / Syphilis test plus tests guided by the history / Syphilis and tuberculosis tests, chest imaging and HLA-B27 / Sample eye fluid
 - *It depends on:* site of inflammation, one or both eyes, back pain, cough or skin signs, sexual history, travel and tuberculosis exposure
 - *AI today:* Early research
 - *Guidance to check:* CDC: sexually transmitted infections treatment
+- *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
 - <sub>`ophtha-054`, reviewed by an AI specialist</sub>
 
 **🟡 Add adalimumab or methotrexate when uveitis returns as steroids are lowered?**
 
 - *When:* Choose treatment
-- *Options:* Methotrexate or mycophenolate / Adalimumab / Steroid implant in the eye / Restart steroid briefly
+- *Options:* Methotrexate or mycophenolate / Adalimumab, alone or with methotrexate / Steroid implant in the eye / Raise the steroid and taper more slowly
 - *It depends on:* steroid dose at relapse, tuberculosis and hepatitis tests, multiple sclerosis, pregnancy plans, liver disease, macular swelling
 - *AI today:* Early research
 - *Guidance to check:* FDA: adalimumab label
 - <sub>`ophtha-055`, reviewed by an AI specialist</sub>
+
+**🔺 Do a spinal tap before treating syphilis in the eye as neurosyphilis?**
+
+- *When:* Choose treatment
+- *Options:* Penicillin by vein for the full course without a tap / Spinal tap first, then penicillin by vein / Desensitize for penicillin allergy, then treat
+- *It depends on:* eye findings confirmed on exam, nerve, hearing or meningitis signs, HIV status, penicillin allergy, pregnancy, blood test titers
+- *AI today:* Early research
+- *Guidance to check:* CDC: sexually transmitted infections treatment
+- *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
+- <sub>`ophtha-249`, reviewed by an AI specialist</sub>
+
+**🟡 Start an immune drug with the first steroids for birdshot or Vogt-Koyanagi-Harada disease?**
+
+- *When:* Choose treatment
+- *Options:* High-dose steroids with an immune drug from the start / Steroids alone, add a drug on relapse / Steroid implant in the eye
+- *It depends on:* firm diagnosis on scans, days since onset, hearing or skin signs, visual field and electrical test change, infection tests, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-245`, reviewed by an AI specialist</sub>
 
 **🔺 Start antivirals for suspected acute retinal necrosis before the eye fluid result?**
 
@@ -801,19 +2596,139 @@
 - *Guidance to check:* AAO: acute retinal necrosis
 - <sub>`ophtha-056`, reviewed by an AI specialist</sub>
 
+**🔺 Start steroids by mouth for sight-threatening uveitis before infection tests return?**
+
+- *When:* Choose treatment
+- *Options:* Wait for syphilis and tuberculosis results / Start infection treatment first, add steroid later / Start infection cover and steroid together / Start steroids now with daily review
+- *It depends on:* speed of vision loss, white retinal patches, herpes virus or toxoplasma risk, eye fluid PCR, sexual and tuberculosis exposure, HIV or immune drugs, both eyes, hours until results
+- *AI today:* Early research
+- *Guidance to check:* AAO: uveitis; CDC: sexually transmitted infections treatment
+- *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
+- <sub>`ophtha-246`, reviewed by an AI specialist</sub>
+
+**🟡 Treat an active toxoplasma patch in the retina, or let it settle?**
+
+- *When:* Choose treatment
+- *Options:* Watch a small outer patch / Trimethoprim-sulfamethoxazole, with steroid once covered / Pyrimethamine combination / Antibiotic injection into the eye
+- *It depends on:* distance from macula and optic nerve, inflammation in the vitreous, immune status, pregnancy, sulfa allergy or G6PD deficiency, past recurrences
+- *AI today:* Early research
+- *Guidance to check:* AAO: toxoplasma retinochoroiditis
+- <sub>`ophtha-247`, reviewed by an AI specialist</sub>
+
+**🟡 Treat one-sided uveitis with high eye pressure as a viral infection?**
+
+- *When:* Choose treatment
+- *Options:* Antiviral pills with steroid drops / Sample front eye fluid first / Steroid and pressure drops only
+- *It depends on:* patchy iris loss, past cold sores or shingles, corneal feeling, pressure during attacks, immune status, eGFR
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-248`, reviewed by an AI specialist</sub>
+
+**🟡 Treat the eye alone or the whole body for uveitis at the back of the eye?**
+
+- *When:* Choose treatment
+- *Options:* Steroid injection or implant in the eye / Steroid pills with an immune drug / Adalimumab / Watch when mild and vision is safe
+- *It depends on:* one or both eyes, disease elsewhere in the body, glaucoma or steroid pressure rise, lens status, pregnancy plans, infection excluded
+- *AI today:* Early research
+- *Guidance to check:* FDA: fluocinolone intravitreal implant label; FDA: adalimumab label
+- <sub>`ophtha-250`, reviewed by an AI specialist</sub>
+
+**🔺 Wait for months without inflammation before cataract surgery in an eye with uveitis?**
+
+- *When:* Choose treatment
+- *Options:* Wait for a longer quiet period / Operate now with extra steroid cover / Operate early when the lens is causing the inflammation
+- *It depends on:* months quiet, view of the retina needed, macular swelling, child with joint disease, steroid cover plan, eye pressure
+- *AI today:* Early research
+- *Guidance to check:* AAO: cataract in the adult eye
+- *Documents:* [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022)
+- <sub>`ophtha-251`, reviewed by an AI specialist</sub>
+
+**🟡 Stop adalimumab in a child whose joint-related uveitis has been quiet for two years?**
+
+- *When:* Monitor
+- *Options:* Continue adalimumab / Lengthen the dose gap / Stop with monthly eye checks
+- *It depends on:* years without eye activity on treatment, joints quiet, eye damage already present, methotrexate still taken, access to frequent eye checks, family wishes
+- *AI today:* Early research
+- *Guidance to check:* ACR: juvenile arthritis uveitis
+- *Documents:* [2026 American College of Rheumatology (ACR) Juvenile Idiopathic Arthritis (JIA) Guidelines:…](https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt4e307b8933591fa5/jia-guidelines-summary-2026.pdf) (2026); [2019 American College of Rheumatology/Arthritis Foundation Guideline for the Screening,…](https://doi.org/10.1002/art.40885) (2019)
+- <sub>`ophtha-252`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment for macular swelling that remains after uveitis has gone quiet?**
+
+- *When:* Monitor
+- *Options:* Steroid injection or implant in the eye / Acetazolamide tablets / Injections that block vessel leakage / Step up whole-body treatment
+- *It depends on:* glaucoma or steroid pressure rise, lens status, scar membrane, vision, one or both eyes, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* FDA: dexamethasone intravitreal implant label
+- <sub>`ophtha-253`, reviewed by an AI specialist</sub>
+
 </details>
 
 <details>
-<summary><b>Wet macular degeneration</b> (4)</summary>
+<summary><b>Vision loss and driving</b> (1)</summary>
+
+**🔺 Advise against driving, or report to the licensing body, when vision falls below the legal standard?**
+
+- *When:* Hand over and follow up
+- *Options:* Advise and document, then retest after treatment / Report to the licensing authority / Refer for a formal driving and field assessment
+- *It depends on:* acuity in the better eye, visual field width, double vision, state or provincial reporting law, job dependence on driving, fixable cause such as cataract
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`ophtha-254`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Wet macular degeneration</b> (11)</summary>
+
+**🟡 Add low-dose light-activated laser to injections for polyp-type wet disease?**
+
+- *When:* Choose treatment
+- *Options:* Injections alone / Injections plus light-activated laser / Heat laser to a polyp away from the center
+- *It depends on:* polyps on green dye images, number of injections already given, remaining fluid, bleeding, vision, verteporfin supply
+- *AI today:* Early research
+- *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
+- <sub>`ophtha-255`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a refillable drug port instead of repeating injections?**
+
+- *When:* Choose treatment
+- *Options:* Keep injections / Change to a longer-acting injection / Implant the port with scheduled refills
+- *It depends on:* good response to at least two injections, thin or scarred conjunctiva, active eye infection or inflammation, ability to attend refills and report pain, vision in the other eye, blood thinners
+- *AI today:* Early research
+- *Guidance to check:* FDA: ranibizumab ocular implant label
+- *Documents:* [SUSVIMO (ranibizumab injection) for intravitreal use via ocular implant, prescribing…](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s008lbl.pdf) (2025)
+- <sub>`ophtha-256`, reviewed by an AI specialist</sub>
 
 **🟡 Which injection should come first for new wet macular degeneration?**
 
 - *When:* Choose treatment
-- *Options:* Bevacizumab / Standard aflibercept or ranibizumab / Longer-acting aflibercept or faricimab
+- *Options:* Bevacizumab, repackaged or the approved eye product / Standard aflibercept or ranibizumab, including biosimilars / Longer-acting aflibercept or faricimab
 - *It depends on:* visual acuity, fluid and hemorrhage on retinal scan, recent stroke or heart attack, past eye inflammation, visit burden, coverage rules
 - *AI today:* Early research
-- *Guidance to check:* AAO: age-related macular degeneration; FDA: bevacizumab ophthalmic label
+- *Guidance to check:* AAO: age-related macular degeneration; FDA: faricimab intravitreal label
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-057`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment for a large fresh bleed under the macula?**
+
+- *When:* Choose treatment
+- *Options:* Injections alone / Gas bubble with a clot-dissolving drug, plus injections / Vitrectomy with a clot-dissolving drug under the retina / Low vision support only
+- *It depends on:* days since the bleed, size and thickness, vision before it, blood thinner use, ability to hold head position, vision in the other eye
+- *AI today:* Early research
+- *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
+- <sub>`ophtha-257`, reviewed by an AI specialist</sub>
+
+**🟡 Inject both eyes on the same day?**
+
+- *When:* Dose and deliver
+- *Options:* Both eyes in one visit with separate preparation / Eyes on different days / One eye today, extend the interval in the other
+- *It depends on:* active disease in both eyes, past infection or inflammation after injection, first dose of a new drug, travel burden, separate drug lots available, vision in each eye
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ophtha-258`, reviewed by an AI specialist</sub>
 
 **🟡 Lengthen, hold or shorten the time between injections at this visit?**
 
@@ -822,7 +2737,28 @@
 - *It depends on:* fluid type and site on retinal scan, new hemorrhage, acuity change, current interval, past recurrence interval, only seeing eye
 - *AI today:* Early research
 - *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-058`, reviewed by an AI specialist</sub>
+
+**🟡 Change the drug when fluid stays despite monthly injections?**
+
+- *When:* Monitor
+- *Options:* Keep the same drug and interval / Change to a different or higher-dose drug / Repeat dye images to recheck the diagnosis / Accept stable fluid and keep vision goals
+- *It depends on:* number and spacing of injections so far, fluid site and amount, vision trend, polyps or central serous disease on dye images, past eye inflammation, current drug
+- *AI today:* Early research
+- *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
+- <sub>`ophtha-259`, reviewed by an AI specialist</sub>
+
+**🟡 Give the next macular injection on time after a recent stroke or heart attack?**
+
+- *When:* Monitor
+- *Options:* Inject on schedule / Delay for some weeks with close scans / Change to a drug with lower blood levels
+- *It depends on:* days since the event, disease activity on scan, only seeing eye, current drug, other disease control, patient's view of the risk
+- *AI today:* Early research
+- *Guidance to check:* AAO: age-related macular degeneration; FDA: ranibizumab intravitreal label
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
+- <sub>`ophtha-260`, reviewed by an AI specialist</sub>
 
 **🟡 Is there fluid on home retinal scans taken between clinic visits for treated wet disease?**
 
@@ -831,6 +2767,7 @@
 - *It depends on:* fluid volume trend over several days, scan quality, vision change, days since injection, acuity, clinic scan baseline
 - *AI today:* Authorized product, such as Notal Vision Home OCT System (SCANLY)
 - *Guidance to check:* AAO: age-related macular degeneration
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-059`, reviewed by an AI specialist</sub>
 
 **🔺 Stop injections when the macula is scarred and vision no longer improves?**
@@ -840,7 +2777,121 @@
 - *It depends on:* acuity trend, scar and atrophy on scan, active bleeding, fellow eye vision, burden of visits, patient goals
 - *AI today:* Early research
 - *Guidance to check:* AAO: age-related macular degeneration; AAO: vision rehabilitation
+- *Documents:* [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025)
 - <sub>`ophtha-060`, reviewed by an AI specialist</sub>
+
+**🔺 Treat eye inflammation days after a macular injection as infection or as a drug reaction?**
+
+- *When:* Monitor
+- *Options:* Sample and inject antibiotics now / Steroid drops with next-day review / Urgent dye images and steroids for vessel inflammation, and stop that drug
+- *It depends on:* days since injection, pain, vision drop, pus level in the eye, view of the retina and blocked vessels, drug given
+- *AI today:* Early research
+- *Guidance to check:* FDA: aflibercept 8 mg label
+- *Documents:* [EYLEA HD (aflibercept) injection prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761355s005lbl.pdf) (2026)
+- <sub>`ophtha-261`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+177 of 260 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 91 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [Cataract in the Adult Eye Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2021.10.006) (2022) | AAO | 19 | AI saw it only in search results |
+| [Diabetic Retinopathy Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.020) (2025) | AAO | 14 | AI saw it only in search results |
+| [Age-Related Macular Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.018) (2025) | AAO | 11 | AI saw it only in search results |
+| [Corneal Edema and Opacification Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.039) (2024) | AAO | 9 | AI saw it only in search results |
+| [Primary Open-Angle Glaucoma Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.029) (2026) | AAO | 9 | AI saw it only in search results |
+| [Bacterial Keratitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.035) (2024) | AAO | 7 | AI saw it only in search results |
+| [Blepharitis Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.036) (2024) | AAO | 7 | AI saw it only in search results |
+| [Dry Eye Syndrome Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.041) (2024) | AAO | 6 | AI saw it only in search results |
+| [Amblyopia Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.11.003) (2023) | AAO | 5 | AI opened the full text |
+| [Corneal Ectasia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.038) (2024) | AAO | 5 | AI saw it only in search results |
+| [Esotropia and Exotropia Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.11.002) (2023) | AAO | 5 | AI opened the full text |
+| [Primary Angle-Closure Disease Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.030) (2026) | AAO | 5 | AI saw it only in search results |
+| [Retinal Vein Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.025) (2025) | AAO | 5 | AI saw it only in search results |
+| [Screening Examination of Premature Infants for Retinopathy of Prematurity](https://doi.org/10.1542/peds.2018-3061) (2018) | AAP | 5 | AI read the summary |
+| [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 5 | AI opened the full text |
+| [Conjunctivitis Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2023.12.037) (2024) | AAO | 4 | AI saw it only in search results |
+| [Management of thyroid eye disease: a Consensus Statement by the American Thyroid Association and the European Thyroid Association](https://doi.org/10.1530/etj-22-0189) (2022) | ATA and ETA | 4 | AI opened the full text |
+| [TFOS DEWS III: Management and Therapy](https://doi.org/10.1016/j.ajo.2025.05.039) (2025) | TFOS | 4 | AI read the summary |
+| [Consensus statement for the diagnosis and management of optic neuritis](https://doi.org/10.4103/ijo.ijo_1634_26) (2026) | Indian expert panel | 3 | AI read the summary |
+| [FDA approves veligrotug-vvze (Lumvoa) for thyroid eye disease across active and ch...](https://www.ophthalmologytimes.com/view/fda-approves-veligrotug-vvze-lumvoa-for-thyroid-eye-disease-across-active-and-ch) (2026) | Ophthalmology Times | 3 | AI saw it only in search results |
+| [Idiopathic Macular Hole Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.021) (2025) | AAO | 3 | AI saw it only in search results |
+| [Pediatric Eye Evaluations Preferred Practice Pattern](https://doi.org/10.1016/j.ophtha.2022.10.030) (2023) | AAO | 3 | AI opened the full text |
+| [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.023) (2025) | AAO | 3 | AI saw it only in search results |
+| [Refractive Surgery Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2022.10.032) (2023) | AAO | 3 | AI saw it only in search results |
+| [Retinal and Ophthalmic Artery Occlusions Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.024) (2025) | AAO | 3 | AI saw it only in search results |
+| [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s012) (2027) | ADA | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022) | ACR | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Vision Loss](https://doi.org/10.1016/j.jacr.2025.08.030) (2025) | ACR | 2 | AI read the summary |
+| [Aqueous Shunts with Extraocular Reservoir for Open-Angle Adult Glaucoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2023.10.007) (2024) | AAO | 2 | AI read the summary |
+| [Central serous chorioretinopathy: An evidence-based treatment guideline](https://doi.org/10.1016/j.preteyeres.2024.101236) (2024) | Expert group (Prog Retin Eye Res) | 2 | AI read the summary |
+| [Efficacy and Safety of Satralizumab for Thyroid Eye Disease: Week 24 Results from the Phase III SatraGO-1 and SatraGO-2 Randomized Trials](https://doi.org/10.1016/j.ophtha.2026.08.039) (2027) | Ophthalmology (trial) | 2 | AI read the summary |
+| [EyeWorld Weekly, October 24, 2025](https://www.eyeworld.org/?p=46371) (2025) | EyeWorld (ASCRS) | 2 | AI saw it only in search results |
+| [Idiopathic Epiretinal Membrane and Vitreomacular Traction Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2024.12.019) (2025) | AAO | 2 | AI saw it only in search results |
+| [Pharmacologic Agents Used in the Assessment or Correction of Blepharoptosis: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2025.01.018) (2025) | AAO | 2 | AI read the summary |
+| [Primary Open-Angle Glaucoma Suspect Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2025.12.028) (2026) | AAO | 2 | AI saw it only in search results |
+| [Q1 2025 Recap: Ophthalmology News and Updates](https://www.hcplive.com/view/q1-2025-recap-ophthalmology-news-and-updates) (2025) | HCPLive (news on FDA actions) | 2 | AI saw it only in search results |
+| [Selective Laser Trabeculoplasty for the Treatment of Glaucoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2023.07.029) (2024) | AAO | 2 | AI read the summary |
+| [Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision)](https://doi.org/10.1016/j.ophtha.2025.11.001) (2026) | AAO | 2 | AI saw it only in search results |
+| [2019 American College of Rheumatology/Arthritis Foundation Guideline for the Screening, Monitoring, and Treatment of Juvenile Idiopathic Arthritis-Associated Uveitis](https://doi.org/10.1002/art.40885) (2019) | ACR-Rheum/Arthritis Foundation | 1 | AI read the summary |
+| [2025 American College of Rheumatology (ACR) Guideline for the Treatment of Systemic Lupus Erythematosus](https://doi.org/10.1002/art.43452) (2026) | ACR (rheumatology) | 1 | AI opened the full text |
+| [2026 American College of Rheumatology (ACR) Juvenile Idiopathic Arthritis (JIA) Guidelines: Summary](https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt4e307b8933591fa5/jia-guidelines-summary-2026.pdf) (2026) | ACR-Rheum | 1 | AI opened the full text |
+| [ACR Appropriateness Criteria® Horner Syndrome](https://doi.org/10.1016/j.jacr.2025.08.041) (2025) | ACR | 1 | AI read the summary |
+| [Adult Strabismus Preferred Practice Pattern®](https://doi.org/10.1016/j.ophtha.2023.12.040) (2024) | AAO | 1 | AI saw it only in search results |
+| [Anti-VEGF versus Laser Photocoagulation Surgery for Primary Treatment of Retinopathy of Prematurity: Neurodevelopmental Outcomes: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2026.05.007) (2026) | AAO | 1 | AI read the summary |
+| [Autologous Serum-Based Eye Drops for Treatment of Ocular Surface Disease: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2019.08.018) (2020) | AAO | 1 | AI read the summary |
+| [Botulinum Toxin Injection for the Treatment of Strabismus: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2021.05.009) (2021) | AAO | 1 | AI read the summary |
+| [Central Visual Field Testing in Early Glaucoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2023.10.008) (2024) | AAO | 1 | AI read the summary |
+| [Central retinal artery occlusion (CRAO)](https://www.stroke-manual.com/central-retinal-artery-occlusion-crao/) (2026) | stroke-manual.com, citing AHA/ASA 2026 | 1 | AI saw it only in search results |
+| [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933) (2016) | IDSA | 1 | AI read the summary |
+| [Clinical practice guideline: Bell's palsy](https://doi.org/10.1177/0194599813505967) (2013) | AAO-HNS | 1 | AI read the summary |
+| [EYLEA HD (aflibercept) injection prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761355s005lbl.pdf) (2026) | FDA | 1 | AI saw it only in search results |
+| [Efficacy of Amniotic Membrane Grafting for the Treatment of Chemical and Thermal Ocular Surface Injuries: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2024.08.021) (2025) | AAO | 1 | AI read the summary |
+| [Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014](https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease) (2014) | NIH (NHLBI) | 1 | AI saw it only in search results |
+| [Eye Care of the Patient with Diabetes Mellitus, evidence-based guideline, second edition](https://www.aoa.org/assets/documents/ebo/ebo-cpg-diabetes-mellitus-second-edition.pdf) | AOA | 1 | AI saw it only in search results |
+| [FDA approves first-in-class DED drop](https://www.eyeworld.org/?p=43740) (2025) | EyeWorld (ASCRS) | 1 | AI saw it only in search results |
+| [Fourth-quarter 2026 FDA actions in eye care: a recap](https://www.ophthalmologytimes.com/view/fourth-quarter-2026-fda-actions-in-eye-care-a-recap) (2026) | Ophthalmology Times | 1 | AI saw it only in search results |
+| [Gaps in system of care in acute central retinal artery occlusion](https://www.thelancet.com/journals/laneur/article/PIIS1474-4422%2826%2900131-6/fulltext) (2026) | Lancet Neurology authors' reply | 1 | AI saw it only in search results |
+| [Health-Related Quality-of-Life Outcomes for Upper Blepharoplasty and Blepharoptosis Surgery: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2025.07.014) (2025) | AAO | 1 | AI read the summary |
+| [Infection control in health care personnel: conjunctivitis update supplement](https://portugues.cdc.gov/infection-control/media/pdfs/IC-in-HCP-Update-Conjunctivitis-Supplement-508.pdf) | CDC | 1 | AI saw it only in search results |
+| [Instrument-Based Screening for the Detection of Amblyopia and Amblyopia Risk Factors: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2025.07.007) (2025) | AAO | 1 | AI read the summary |
+| [Intraocular Lens Power Calculation in Eyes with Previous Excimer Laser Surgery for Myopia: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2020.10.031) (2021) | AAO | 1 | AI read the summary |
+| [Intraoperative Aberrometry versus Preoperative Biometry for Intraocular Lens Power Calculations: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2024.08.007) (2025) | AAO | 1 | AI read the summary |
+| [Low-Dose Valacyclovir in Herpes Zoster Ophthalmicus: The Zoster Eye Disease Randomized Clinical Trial](https://doi.org/10.1001/jamaophthalmol.2024.6114) (2025) | ZEDS trial | 1 | AI read the summary |
+| [Metastatic Uveal Melanoma Surveillance: A Delphi Panel Consensus](https://doi.org/10.3390/cancers18010121) (2025) | North American Delphi panel | 1 | AI read the summary |
+| [Multifocal Soft Contact Lenses for the Treatment of Myopia Progression in Children: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2024.09.031) (2025) | AAO | 1 | AI read the summary |
+| [Multifocal and Accommodating Intraocular Lenses for the Treatment of Presbyopia: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2021.03.013) (2021) | AAO | 1 | AI read the summary |
+| [Novel corneal cross-linking therapy OK'd for keratoconus (epocrates report of the Epioxa approval)](https://epocrates.com/online/article/novel-corneal-cross-linking-therapy-okd-for-keratoconus) (2025) | FDA | 1 | AI saw it only in search results |
+| [Office- or Facility-Based Probing for Congenital Nasolacrimal Duct Obstruction: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2020.10.028) (2021) | AAO | 1 | AI read the summary |
+| [Oral Hedgehog Inhibitor, Vismodegib, for Locally Advanced Periorbital and Orbital Basal Cell Carcinoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2024.06.007) (2024) | AAO | 1 | AI read the summary |
+| [Orbital Radiation for Thyroid Eye Disease: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2021.10.025) (2022) | AAO | 1 | AI read the summary |
+| [Pediatric Endothelial Keratoplasty: A Modified Delphi Consensus by the Endothelial Keratoplasty Learners Group Study Group on Indications, Surgical Techniques, and Postoperative Care](https://doi.org/10.1016/j.ajo.2026.10.013) (2026) | EK Learners Group | 1 | AI read the summary |
+| [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated Report by the American Society of Anesthesiologists Task Force on Perioperative Visual Loss, the North American Neuro-Ophthalmology Society, and the Society for Neuroscience in Anesthesiology and Critical Care](https://doi.org/10.1097/aln.0000000000002503) (2019) | ASA/NANOS/SNACC | 1 | AI saw it only in search results |
+| [Preoperative Care for Cataract Surgery: The Society for Ambulatory Anesthesia Position Statement](https://doi.org/10.1213/ane.0000000000005652) (2021) | SAMBA | 1 | AI read the summary |
+| [Preoperative Evaluation of Patients Undergoing Cataract Surgery: Recommendations, Challenges, and Ethical Considerations](https://doi.org/10.1097/aln.0000000000005883) (2026) | Review in Anesthesiology | 1 | AI read the summary |
+| [Retinal Vasculitis After Intravitreal Pegcetacoplan: Report From the ASRS Research and Safety in Therapeutics (ReST) Committee](https://doi.org/10.1177/24741264231220224) (2024) | ASRS | 1 | AI read the summary |
+| [SUSVIMO (ranibizumab injection) for intravitreal use via ocular implant, prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/761197s008lbl.pdf) (2025) | FDA | 1 | AI saw it only in search results |
+| [Severe Congenital Ptosis Repair: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2026.03.014) (2026) | AAO | 1 | AI read the summary |
+| [Society of Dermatology Hospitalists supportive care guidelines for the management of Stevens-Johnson syndrome/toxic epidermal necrolysis in adults](https://doi.org/10.1016/j.jaad.2020.02.066) (2020) | Society of Dermatology Hospitalists | 1 | AI read the summary |
+| [TFOS DEWS III: Diagnostic Methodology](https://doi.org/10.1016/j.ajo.2025.05.033) (2025) | TFOS | 1 | AI read the summary |
+| [THRIVE: A Phase 3, Randomized, Double-Masked, Placebo-Controlled Study of Veligrotug for Active Thyroid Eye Disease](https://doi.org/10.1016/j.ophtha.2026.04.022) (2026) | Ophthalmology (trial) | 1 | AI read the summary |
+| [The American Brachytherapy Society consensus guidelines for plaque brachytherapy of uveal melanoma and retinoblastoma](https://www.americanbrachytherapy.org/ABS/document-server/?cfp=ABS/assets/File/public/consensus-statements/plaque_brachytherapy.pdf) | ABS | 1 | AI saw it only in search results |
+| [The American Brachytherapy Society recommendations for brachytherapy of uveal melanomas](https://www.redjournal.org/article/S0360-3016%2803%2900006-3/abstract) (2003) | ABS | 1 | AI read the summary |
+| [The Eye Examination in the Evaluation of Child Abuse](https://doi.org/10.1542/peds.2018-1411) (2018) | AAP | 1 | AI read the summary |
+| [The Role of Corticosteroids in the Management of Orbital Cellulitis: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2026.03.015) (2026) | AAO | 1 | AI read the summary |
+| [The year in optometry: 10 stories that defined eye care in 2025](https://www.ophthalmologytimes.com/view/the-year-in-optometry-10-stories-that-defined-eye-care-in-2025) (2025) | Ophthalmology Times | 1 | AI saw it only in search results |
+| [Time-Varying Effects of Valacyclovir Prophylaxis in the Zoster Eye Disease Study: A Post Hoc Exploratory Analysis of a Randomized Clinical Trial](https://doi.org/10.1001/jamaophthalmol.2026.3202) (2026) | ZEDS trial | 1 | AI read the summary |
+| [Trabecular Procedures Combined with Cataract Surgery for Open-Angle Glaucoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2023.10.009) (2024) | AAO | 1 | AI read the summary |
+| [Updated cataract PPP raises questions (news release)](https://aao.org/newsroom/news-releases/detail/updated-cataract-ppp-raises-questions) | AAO | 1 | AI saw it only in search results |
+| [Visual Electrophysiology for the Diagnosis of Glaucoma: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2026.04.014) (2026) | AAO | 1 | AI read the summary |
+| [WSOPRAS and ITEDS Consensus Statement on the Assessment and Management of Thyroid Eye Disease](https://doi.org/10.1097/iop.0000000000003277) (2026) | WSOPRAS and ITEDS | 1 | AI opened the full text |
+| [What's new in 2025-26: ophthalmic drugs and drug delivery systems](https://www.optometrytimes.com/view/what-s-new-in-2025-26-ophthalmic-drugs-and-drug-delivery-systems) (2025) | Optometry Times | 1 | AI saw it only in search results |
 
 </details>
 
@@ -849,4 +2900,8 @@
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
 - Activate a stroke pathway for sudden painless loss of vision in one eye? ([Emergency medicine](emergency-medicine.md))
+- Cut the outer eyelid tendon at the bedside for a tense, bulging eye after injury? ([Emergency medicine](emergency-medicine.md))
 - Order orbital CT for a child with a red, swollen eyelid and fever? ([Emergency medicine](emergency-medicine.md))
+- Start acetazolamide or rely on weight loss in idiopathic intracranial hypertension with safe vision? ([Neurology and stroke](neurology-and-stroke.md))
+- Order artery ultrasound or temporal artery biopsy first for suspected giant cell arteritis? ([Rheumatology](rheumatology.md))
+- Which eye exam schedule suits a child with juvenile arthritis and no eye symptoms? ([Rheumatology](rheumatology.md))

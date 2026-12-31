@@ -9,7 +9,7 @@
 [**Explore the specialties**](#explore-the-37-specialties) · [**Test yourself**](#would-you-let-ai-decide) · [**Open the 3D map**](#see-it-move) · [**Help build it**](#help-build-it)
 
 <!-- auto:numbers -->
-| **2,758** | **37** | **1,357** | **9** |
+| **9,945** | **37** | **1,954** | **9** |
 | :---: | :---: | :---: | :---: |
 | decisions so far | specialties | clinical problems | stages of care |
 <!-- /auto:numbers -->
@@ -17,7 +17,7 @@
 </div>
 
 > [!WARNING]
-> AI agents drafted and checked this first version. **No clinician has reviewed it yet.** It is for planning research and tools, not for patient care.
+> AI agents drafted and checked everything here. **No clinician has reviewed it yet.** It is for planning research and tools, not for patient care.
 
 ## Why map decisions?
 
@@ -118,79 +118,79 @@ Pick any specialty to open its page. Each clinical problem unfolds into its deci
 
 <!-- auto:specialties -->
 <details open>
-<summary>🚪 <b>First contact</b> (480 decisions)</summary>
+<summary>🚪 <b>First contact</b> (1,741 decisions)</summary>
 
 | Specialty | Decisions | 🟦 | 🟡 | 🔺 |
 | :--- | ---: | ---: | ---: | ---: |
-| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 67 |  | 48 | 19 |
-| [Emergency medicine](specialties/emergency-medicine.md) | 137 | 1 | 75 | 61 |
-| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 68 |  | 26 | 42 |
-| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 71 | 1 | 29 | 41 |
-| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 69 |  | 41 | 28 |
-| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 68 |  | 27 | 41 |
+| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 308 | 6 | 221 | 81 |
+| [Emergency medicine](specialties/emergency-medicine.md) | 377 | 1 | 114 | 262 |
+| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 301 | 1 | 133 | 167 |
+| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 255 |  | 114 | 141 |
+| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 251 |  | 134 | 117 |
+| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 249 |  | 43 | 206 |
 
 </details>
 
 <details>
-<summary>🫀 <b>Organs and systems</b> (811 decisions)</summary>
+<summary>🫀 <b>Organs and systems</b> (3,021 decisions)</summary>
 
 | Specialty | Decisions | 🟦 | 🟡 | 🔺 |
 | :--- | ---: | ---: | ---: | ---: |
-| [Cardiology](specialties/cardiology.md) | 142 |  | 59 | 83 |
-| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 63 |  | 29 | 34 |
-| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 69 |  | 40 | 29 |
-| [Nephrology](specialties/nephrology.md) | 67 | 1 | 40 | 26 |
-| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 63 | 1 | 41 | 21 |
-| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 67 |  | 26 | 41 |
-| [Rheumatology](specialties/rheumatology.md) | 74 |  | 50 | 24 |
-| [Allergy and immunology](specialties/allergy-and-immunology.md) | 70 |  | 57 | 13 |
-| [Infectious disease](specialties/infectious-disease.md) | 61 |  | 34 | 27 |
-| [Oncology](specialties/oncology.md) | 67 |  | 25 | 42 |
-| [Dermatology](specialties/dermatology.md) | 68 |  | 43 | 25 |
+| [Cardiology](specialties/cardiology.md) | 375 |  | 142 | 233 |
+| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 249 |  | 124 | 125 |
+| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 307 |  | 174 | 133 |
+| [Nephrology](specialties/nephrology.md) | 250 | 1 | 141 | 108 |
+| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 243 | 1 | 135 | 107 |
+| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 253 |  | 93 | 160 |
+| [Rheumatology](specialties/rheumatology.md) | 252 |  | 165 | 87 |
+| [Allergy and immunology](specialties/allergy-and-immunology.md) | 248 |  | 207 | 41 |
+| [Infectious disease](specialties/infectious-disease.md) | 303 |  | 179 | 124 |
+| [Oncology](specialties/oncology.md) | 293 |  | 116 | 177 |
+| [Dermatology](specialties/dermatology.md) | 248 |  | 177 | 71 |
 
 </details>
 
 <details>
-<summary>🔪 <b>Surgery and procedures</b> (616 decisions)</summary>
+<summary>🔪 <b>Surgery and procedures</b> (2,316 decisions)</summary>
 
 | Specialty | Decisions | 🟦 | 🟡 | 🔺 |
 | :--- | ---: | ---: | ---: | ---: |
-| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 68 |  | 15 | 53 |
-| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 66 | 2 | 29 | 35 |
-| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 67 | 1 | 13 | 53 |
-| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 71 |  | 11 | 60 |
-| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 66 |  | 30 | 36 |
-| [Urology](specialties/urology.md) | 73 |  | 35 | 38 |
-| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 71 |  | 24 | 47 |
-| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 66 |  | 27 | 39 |
-| [Critical care](specialties/critical-care.md) | 68 | 1 | 32 | 35 |
+| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 253 |  | 36 | 217 |
+| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 248 | 2 | 84 | 162 |
+| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 251 | 1 | 24 | 226 |
+| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 256 |  | 36 | 220 |
+| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 249 |  | 115 | 134 |
+| [Urology](specialties/urology.md) | 256 |  | 100 | 156 |
+| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 313 |  | 103 | 210 |
+| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 250 |  | 83 | 167 |
+| [Critical care](specialties/critical-care.md) | 240 | 1 | 91 | 148 |
 
 </details>
 
 <details>
-<summary>🧠 <b>Brain, mind and senses</b> (425 decisions)</summary>
+<summary>🧠 <b>Brain, mind and senses</b> (1,564 decisions)</summary>
 
 | Specialty | Decisions | 🟦 | 🟡 | 🔺 |
 | :--- | ---: | ---: | ---: | ---: |
-| [Neurology and stroke](specialties/neurology-and-stroke.md) | 68 |  | 29 | 39 |
-| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 71 |  | 41 | 30 |
-| [Ophthalmology](specialties/ophthalmology.md) | 73 |  | 38 | 35 |
-| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 71 |  | 31 | 40 |
-| [Dental and oral health](specialties/dental-and-oral-health.md) | 75 | 2 | 50 | 23 |
-| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 67 |  | 41 | 26 |
+| [Neurology and stroke](specialties/neurology-and-stroke.md) | 307 |  | 140 | 167 |
+| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 249 |  | 127 | 122 |
+| [Ophthalmology](specialties/ophthalmology.md) | 260 |  | 112 | 148 |
+| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 251 |  | 119 | 132 |
+| [Dental and oral health](specialties/dental-and-oral-health.md) | 251 | 2 | 175 | 74 |
+| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 246 |  | 143 | 103 |
 
 </details>
 
 <details>
-<summary>🔬 <b>Behind the diagnosis</b> (426 decisions)</summary>
+<summary>🔬 <b>Behind the diagnosis</b> (1,303 decisions)</summary>
 
 | Specialty | Decisions | 🟦 | 🟡 | 🔺 |
 | :--- | ---: | ---: | ---: | ---: |
-| [Radiology](specialties/radiology.md) | 64 |  | 43 | 21 |
-| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 70 | 1 | 38 | 31 |
-| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 154 | 1 | 49 | 104 |
-| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 66 |  | 46 | 20 |
-| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 72 | 2 | 39 | 31 |
+| [Radiology](specialties/radiology.md) | 237 |  | 146 | 91 |
+| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 250 | 1 | 148 | 101 |
+| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 327 | 1 | 101 | 225 |
+| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 239 |  | 154 | 85 |
+| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 250 | 3 | 149 | 98 |
 
 </details>
 <!-- /auto:specialties -->
@@ -206,7 +206,7 @@ These ratings are a first estimate by AI agents, and the part most worth arguing
 
 ## Who is already working on this?
 
-The companion [landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals running studies, the open code and the open datasets for each specialty. It shows a mismatch: about 70% of these decisions are about *choosing* a test or treatment, but most shared code is about *seeing* something, such as a tumor on a scan.
+The companion [landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals running studies, the open code and the open datasets for each specialty. It shows a mismatch: about 86% of these decisions are about *choosing* a test or treatment, but most shared code is about *seeing* something, such as a tumor on a scan.
 
 ## See it move
 
@@ -235,20 +235,30 @@ Trust it for **which decisions exist**. Don't rely on the details yet.
 <!-- auto:status -->
 | Checking so far | Decisions |
 | :--- | ---: |
-| An AI acting as a senior specialist reviewed it | 1,935 |
-| A second AI challenged it (first three specialties) | 342 |
-| Draft only | 481 |
-| **A clinician reviewed it** | 0 |
+| Reviewed by an AI acting as a senior specialist | 9,945 |
+| Tied to a named document, mostly guidelines (2,961 documents) | 6,799 |
+| **Reviewed by a clinician** | 0 |
 <!-- /auto:status -->
 
-In a blind test, fresh AI specialists judged 68 random decisions: **41 were right, 27 needed a change and none were wrong.** Our bar is 90% right, so we aren't there. We fixed those 27, but the rest probably have faults at a similar rate. The usual ones are an outdated guideline or a missing option.
+We test it blind: fresh AI specialists judge random decisions without knowing who wrote them.
 
-It is also far from complete. Medicine has many more decisions than this, perhaps 15,000 to 25,000 by our rough estimate.
+| Blind test | Judged | Right | Needed a change | Wrong |
+| :--- | ---: | ---: | ---: | ---: |
+| First version | 68 | 41 (60%) | 27 | 0 |
+| Deep pass, first look | 153 | 130 (85%) | 23 | 0 |
+| **Deep pass, after a second examiner** | **148** | **122 (82%)** | **26** | **0** |
+
+**Our bar is 90%, so we aren't there.** We fixed every fault found, but about one decision in six probably still has one. The usual fault is a missing option, then the wrong source or the wrong stage of care. The second examiner didn't raise the score, so more AI checking of this kind won't be enough. It needs clinicians.
+
+Two more limits:
+
+- **Most documents were read only as summaries.** Of the 2,961 linked, AI opened the full text of about one in ten. A computer check matched 2,351 links to the same title in PubMed or Crossref, two public indexes of papers. The other 610 are mostly web pages it couldn't check.
+- **It isn't complete.** Our rough guess for all of medicine is 15,000 to 25,000 decisions.
 
 ## What comes next
 
 - [x] **Breadth:** a first pass across every specialty
-- [ ] **Depth:** one condition at a time, opening the current guideline *before* writing each decision
+- [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
 - [ ] **People:** clinicians review their own specialty
 - [ ] **Tools:** pick the decisions where a tool could help patients most, then build and test one
 
@@ -266,12 +276,18 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Never add patient data. To pick u
 <summary><b>How it was made</b></summary>
 <br/>
 
-1. [One agent per specialty](prompts/mapper.md) listed the decisions, working through its board exam outline and recent drug and guideline changes.
-2. [Another agent](prompts/specialist.md), acting as a senior specialist, corrected the list and added what was missing.
-3. [Repeats were merged](prompts/find_duplicates.md), so a decision faced by two specialties appears once and links to both.
-4. [A fresh panel](prompts/blind_test.md) judged a random sample blind.
+**First pass** (2,758 decisions): [one agent per specialty](prompts/mapper.md) listed the decisions, and [another](prompts/specialist.md) corrected them.
 
-The first three specialties (emergency medicine, cardiology and rare disease) used an earlier version of these steps. What each reviewer changed, and couldn't check, is in [`reports/`](reports/).
+**Deep pass** (9,945 decisions), for each of the 37 specialties:
+
+1. [A planner](prompts/deep/1_plan.md) divided the specialty into three or four parts and named what was missing.
+2. [One writer per part](prompts/deep/2_write.md) looked up current guidance, wrote 45 to 60 new decisions and rechecked the old ones.
+3. [A senior specialist](prompts/deep/3_review.md) judged every row.
+4. [Repeats were merged](prompts/find_duplicates.md): 308 were folded, so a decision faced by two specialties appears once and links to both.
+5. [A second examiner](prompts/deep/4_second_examiner.md) reread everything for the faults the blind test had found.
+6. [A fresh panel](prompts/blind_test.md) judged a random sample blind.
+
+All of these were AI agents. What each one changed, and couldn't check, is in [`reports/`](reports/).
 
 </details>
 
@@ -298,10 +314,11 @@ They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](da
 | `ai_task` | What an AI would do, such as predict, detect or recommend |
 | `maturity` | How ready AI is, from 0 (human judgment) to 3 (an FDA-authorized product) |
 | `oversight` | A: AI acts, clinician audits. B: AI suggests, clinician confirms. C: clinician decides |
-| `sources` | The body whose guidance should be checked, not yet a specific document |
+| `sources` | The body whose guidance should be checked |
+| `guidelines` | The documents it rests on, listed in [`guidelines.csv`](data/guidelines.csv). Empty when none was found |
 | `status` | How far it has been checked. Only a clinician can set `reviewed` |
 
-If you reword a question, change it in `data/shared.csv` too. That file lists decisions shared between specialties.
+If you reword a question, change it in `data/ids.csv` and `data/shared.csv` too. The first keeps each decision's permanent `id`. The second lists decisions shared between specialties. IDs no longer in use are in `data/retired_ids.csv`.
 
 </details>
 

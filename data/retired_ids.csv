@@ -1,0 +1,87 @@
+id,specialty,question,now
+cardio-116,Cardiology,Choose a mechanical or tissue valve in a middle-aged adult needing valve replacement?,heart-100
+critic-012,Critical care,Is there enough agreeing evidence to call a poor brain outcome after cardiac arrest?,
+critic-014,Critical care,"Start mechanical circulatory support, or continue inotropes and vasopressors?",
+critic-043,Critical care,"Start norepinephrine through a peripheral vein, or wait for a central line?",emerge-340
+critic-061,Critical care,Start high-dose insulin or ECMO for shock from calcium channel or beta blocker overdose?,toxico-092
+dental-001,Dental and oral health,Give an antibiotic before dental work because of a heart condition?,
+dental-015,Dental and oral health,Cut an infant's tongue-tie or support breastfeeding first?,pediat-236
+dental-032,Dental and oral health,Release a tense eye socket at the bedside before CT after facial injury?,
+dental-033,Dental and oral health,Free a trapped eye muscle in a child's orbital fracture today?,
+dermat-012,Dermatology,Which drug to add when hives persist on high-dose antihistamines?,
+dermat-013,Dermatology,Order patch testing for a stubborn hand or face rash?,
+dermat-016,Dermatology,Inject hyaluronidase at once for pain and blanching after a face filler?,
+dermat-026,Dermatology,Give immunotherapy before surgery when melanoma has reached removable lymph nodes?,
+dermat-054,Dermatology,Transfer a patient with blistering skin detachment to a burn center tonight?,
+dermat-068,Dermatology,Use doxycycline for early syphilis while benzathine penicillin is in short supply?,
+emerge-039,Emergency medicine,Step up from low-flow to high-flow oxygen in an infant tiring with bronchiolitis?,pediat-120
+emerge-132,Emergency medicine,"Which tests, decontamination and observation time for an overdose of an unknown substance?",
+endocr-004,Endocrinology and diabetes,Start levothyroxine in a newborn before the confirmatory blood test returns?,pediat-167
+gastro-028,Gastroenterology and liver,Start terlipressin for kidney injury in cirrhosis?,
+gastro-057,Gastroenterology and liver,Hold a GLP-1 drug or change the diet before sedated endoscopy?,nutrit-224
+genera-030,General surgery and trauma,Give antibiotics or manage without them for uncomplicated diverticulitis?,gastro-160
+geneti-006,Genetics and rare disease,Add a fat-measuring MRI sequence to standard T1 and STIR images when scanning Gaucher marrow?,
+geneti-048,Genetics and rare disease,"Which bone density site can be trusted when the spine or hip has collapse, dead bone or metal?",
+geneti-062,Genetics and rare disease,"Adjust digoxin, a beta blocker or an antidepressant when starting eliglustat?",
+geneti-066,Genetics and rare disease,"Read changed marrow signal on treatment as recovery, active infiltration or normal blood-forming marrow?",
+geneti-074,Genetics and rare disease,"Refer hip osteonecrosis to orthopedics now, or follow it with repeat MRI?",
+geneti-145,Genetics and rare disease,Is high ferritin due to inherited iron overload that needs blood removal?,gastro-206
+geneti-147,Genetics and rare disease,When to offer removal of the uterus and ovaries to a woman with Lynch syndrome?,obstet-203
+geneti-154,Genetics and rare disease,"Test for Wilson disease in a young person with unexplained liver, movement or psychiatric illness?",gastro-309
+geriat-065,Geriatrics and palliative care,"Screen an older adult with no complaint for hearing loss, and by which method?",primar-139
+heart-015,"Heart, chest and vascular surgery",Offer a catheter valve for severe native aortic regurgitation when surgery is high risk?,cardio-160
+heart-034,"Heart, chest and vascular surgery",Does a changed blood test mean rejection that needs biopsy in a stable heart recipient?,
+hemato-047,Hematology and transfusion,Give clot prevention during pregnancy or after birth to someone with a past clot?,obstet-098
+hemato-060,Hematology and transfusion,Which first treatment for myelodysplastic syndrome with anemia?,
+infect-020,Infectious disease,Plan cesarean birth and intravenous zidovudine for HIV in late pregnancy?,obstet-187
+medica-013,Medication safety and care transitions,Add an opioid for a child in pain after tonsil removal?,anesth-094
+medica-043,Medication safety and care transitions,Continue antiplatelet drugs through surgery in a patient with a coronary stent?,anesth-201
+medica-064,Medication safety and care transitions,Give extra steroid cover at surgery to a patient on long-term steroids?,anesth-190
+nephro-002,Nephrology,Give intravenous contrast for CT when eGFR is under 30?,
+nephro-014,Nephrology,Biopsy the kidney in an adult with new nephrotic syndrome?,
+nephro-033,Nephrology,Give intravenous bicarbonate for severe metabolic acidosis with acute kidney injury in ICU?,critic-207
+nephro-066,Nephrology,Continue avacopan for ANCA vasculitis given liver injury reports and disputed benefit?,
+neurol-015,Neurology and stroke,Use a cognitive screening test in an older adult who has no memory complaints?,geriat-180
+neurol-052,Neurology and stroke,Start regular transfusions in a child with sickle cell disease and fast transcranial Doppler flow?,hemato-202
+neurol-057,Neurology and stroke,Add stenting or surgery to medical therapy for severe carotid narrowing without symptoms?,heart-107
+neuros-032,Neurosurgery and spine,Offer repair of open spina bifida before birth instead of after delivery?,obstet-168
+nutrit-029,Nutrition and obesity medicine,Give full or reduced calories during the first week in the ICU?,critic-157
+nutrit-045,Nutrition and obesity medicine,Slow drug-driven weight loss in an older adult who is losing strength?,
+nutrit-054,Nutrition and obesity medicine,Give donor milk or preterm formula when a very preterm baby's mother has little milk?,pediat-222
+obstet-063,Obstetrics and gynecology,"Which cervical screening test to offer: self-collected HPV, clinician HPV test or smear?",primar-104
+oncolo-032,Oncology,Escalate beyond steroids when immunotherapy colitis has not improved after a few days?,gastro-195
+oncolo-034,Oncology,Sample the central chest lymph nodes before lung surgery when the PET scan looks clear?,pulmon-154
+oncolo-043,Oncology,Ask for extra stains or a second pathologist when a prostate biopsy has a tiny suspicious focus?,
+ophtha-026,Ophthalmology,Cut the outer eyelid tendon now for a tense orbit after trauma or surgery?,emerge-244
+pathol-008,Pathology and laboratory,Wait for gene results before issuing a final grade for a diffuse brain tumor?,
+pathol-037,Pathology and laboratory,Which platelets should be given when counts keep failing to rise after transfusion?,hemato-187
+pediat-009,Pediatrics and newborn care,"Order ultrasound, observe or call the surgeon for a child with right-sided belly pain?",
+pediat-013,Pediatrics and newborn care,"Draw fluid from the hip of a limping, feverish child?",
+pediat-015,Pediatrics and newborn care,"Send in a toddler who may have swallowed someone's medicine, or watch at home?",
+pediat-027,Pediatrics and newborn care,Send home a well-looking feverish baby aged 29 to 60 days?,
+pediat-029,Pediatrics and newborn care,Give antibiotics at once to a feverish child with a purple spotted rash?,
+pediat-030,Pediatrics and newborn care,Agree to puberty-pausing medicine for a young person with gender incongruence?,endocr-134
+pediat-031,Pediatrics and newborn care,Call the surgeon before or after an upper GI X-ray study when a newborn vomits green?,
+pediat-059,Pediatrics and newborn care,Start acetylcysteine for a teenager after an acetaminophen overdose?,
+pediat-061,Pediatrics and newborn care,Order a hip ultrasound for a baby with breech birth or family history but a normal hip exam?,
+pediat-065,Pediatrics and newborn care,Order a direct bilirubin for a baby still jaundiced at two to three weeks of age?,
+plasti-052,Plastic surgery and burns,Give the cyanide antidote before any lab proof after an enclosed-space fire?,
+plasti-062,Plastic surgery and burns,Which operation for an infant's single fused skull suture: early endoscopic or later open repair?,neuros-129
+primar-004,Primary care and prevention,"Give RSV vaccine in pregnancy, or plan antibody protection for the baby after birth?",obstet-303
+primar-064,Primary care and prevention,"Stop or delay denosumab injections, given the fracture risk when it wears off?",
+psychi-038,Psychiatry and addiction,Start feeding slowly or at higher calories in a severely underweight patient?,
+psychi-042,Psychiatry and addiction,Use zuranolone or a standard antidepressant for severe postpartum depression?,obstet-235
+psychi-046,Psychiatry and addiction,"Send home a patient who has woken after naloxone, or observe longer?",
+public-007,"Public health, travel and occupational medicine",Give botulism antitoxin before laboratory proof?,toxico-206
+public-011,"Public health, travel and occupational medicine",Add hepatitis B immune globulin at birth when the mother's status is unknown?,pediat-158
+public-012,"Public health, travel and occupational medicine",Which overdue vaccines should a child who has fallen behind get today?,
+public-043,"Public health, travel and occupational medicine",Offer an RSV vaccine to this adult aged 50 to 74?,primar-076
+pulmon-049,Pulmonology and sleep,Escalate beyond anticoagulation for a normotensive pulmonary embolism with right heart strain?,cardio-348
+radiol-024,Radiology,Order a dedicated kidney scan for a small kidney lesion found by chance?,
+radiol-040,Radiology,Add catheter clot treatment when the right heart is strained but blood pressure holds?,cardio-348
+rehabi-063,Rehabilitation medicine,"Stop a blood thinner before a spine injection, and for how long?",anesth-233
+toxico-024,Toxicology and poisoning,"Test this toddler's blood for lead, or use risk questions only?",
+toxico-065,Toxicology and poisoning,Remove a pesticide handler from spraying when cholinesterase falls below baseline?,public-215
+urolog-046,Urology,"Choose pelvic floor therapy, a sling or a bulking injection for a woman with stress incontinence?",obstet-298
+urolog-061,Urology,Add a drug when PSA rises on hormone therapy but scans show no metastases?,oncolo-250
+urolog-073,Urology,Remove the kidney first or give chemotherapy first in a child with a kidney tumor?,oncolo-141

@@ -1,0 +1,24 @@
+m1-01|Right|Real paradoxical neurologic worsening on chelation; inputs and options match AASLD 2022 guidance; clinician-decides is safe.|
+m1-02|Needs a fix|Real choice, but options omit staged cover when donor skin is short; the ABA guideline title could not be confirmed.|Add options "temporary allograft or dermal template, autograft later" and "autologous cell spray with wide mesh"; replace source with ISBI burn practice guidelines or Local policy.
+m1-03|Right|Standard ATA approach: euthyroid plus iodine before thyroidectomy, rapid preparation when urgent; inputs change the answer.|
+m1-04|Right|Sistrunk timing after infection, solid component work-up and thyroid check are the real decision points.|
+m1-05|Right|Matches CDC: cryotherapy, acid or surgery are usable in pregnancy; deferral is reasonable; obstruction and bleeding drive the choice.|
+m1-06|Needs a fix|Real refractory chylothorax decision, but two commonly used steps are missing.|Add option "octreotide or somatostatin trial"; add lymphangiography to the catheter option; add "indwelling pleural catheter for malignant cases".
+m1-07|Right|Stopping or narrowing the inciting antibiotic is core IDSA/SHEA and ACG advice; options are realistic.|
+m1-08|Right|Matches AUA and CUA: two low morning levels, LH/FSH, fertility, hematocrit and PSA all change the plan.|
+m1-09|Right|Real fitness-for-duty call; open or weeping skin and patient contact truly decide restriction; options graded sensibly.|
+m1-10|Needs a fix|Real differential, but bronchoscopy with lavage is missing and the source covers only one cause.|Add option "bronchoscopy with serial lavage to confirm bleeding and culture"; add hemoglobin drop and imaging to inputs; add a second source such as ATS or Local policy.
+m1-11|Right|Empirical cover by Gram stain, MRSA risk, gonococcal exposure and prosthesis is correct; aspirate-first option included.|
+m1-12|Right|Early amniotic membrane within days for severe ocular SJS is current practice; grading inputs are right.|
+m1-13|Right|Real pharmacist conflict decision; values-based, clinician decides; ISMP and ASHP sources fit.|
+m1-14|Right|Esmolol titration versus cautious propranolol versus holding in low-output failure matches ATA guidance.|
+m1-15|Right|Real end-of-battery decision; 2025 EHRA/HRS upgrade and downgrade consensus exists; options complete.|
+m1-16|Right|Matches CHEST 2022 and AHA/ACC 2024: drug-specific interruption, bridging mainly for mechanical valves or high clot risk.|
+m1-17|Right|Options match current practice; tirzepatide is labeled for OSA with obesity; VA/DoD guideline updated 2025.|
+m1-18|Right|CDC expanded access protocol still active in 2026 and limited to severe disease or severe immune compromise, as framed.|
+m1-19|Needs a fix|Current for the MET drug, but HER2 protein overexpression option after prior therapy is missing.|Add input "HER2 protein level (IHC 3+)" and option "trastuzumab deruxtecan if HER2 IHC 3+"; note the MET drug is for nonsquamous only.
+m1-20|Right|Repair at about 3 to 6 months, earlier for failure, banding for small or unbalanced cases, catheter if late.|
+m1-21|Right|Steroids with rituximab or cyclophosphamide by severity, after excluding infection and arterial disease, is standard.|
+m1-22|Right|USPSTF 2020 finds insufficient evidence; Medicare visit requires detection; options and validated-tool maturity are fair.|
+m1-23|Right|Timing window before muscle atrophy, nerve continuity and prognosis correctly drive reanimation choice.|
+m1-24|Right|VNS, RNS and thalamic DBS are the real options; AAN VNS guideline reaffirmed 2025; inputs fit.|

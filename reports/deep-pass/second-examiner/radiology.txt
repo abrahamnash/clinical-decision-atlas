@@ -1,0 +1,38 @@
+radiol-003	Missing endoscopic ultrasound route; no validated score for route	Drain infected blocked bile ducts by endoscopy or through the liver tonight?
+radiol-005	guideline id	Send an unexpected bone lesion to a sarcoma center, or leave it alone?
+radiol-085	Stage wrong: this chooses a treatment	Give a blocking or clearing drug after a wrong or leaked radioactive dose?
+radiol-091	IDSA has no brain abscess guideline	Is a ring-enhancing brain lesion an abscess, a tumor or a demyelinating plaque?
+radiol-126	Choosing Wisely is retired; ACR criteria do not cover this	Repeat a scan done at another hospital, or work from the outside images?
+radiol-158	No validated score for this question	Which work-up does this scar pattern on heart MRI call for?
+radiol-173	Stage wrong: complication watch after treatment	Is fever after liver embolization or ablation the expected reaction or an abscess?
+radiol-175	Comfort care option makes this a values decision	Offer radioembolization when liver cancer has grown into a portal vein branch?
+radiol-178	Comfort care option makes this a values decision	Repeat embolization, switch or stop when liver cancer is still active on the scan?
+radiol-206	Two choices folded; thyroid covered by another row	Investigate a bright bowel spot found by chance on PET?
+radiol-190	Stage wrong: reading a screening finding, not on treatment	Rescan in weeks, or act now, on a large new nodule that may be infection on a screening CT?
+radiol-191	Stage wrong: follow-up, not on treatment	Rescan, biopsy or stop following a persistent pure ground-glass lung nodule?
+radiol-062	Missing input: progression on somatostatin drug	Start lutetium dotatate for a neuroendocrine tumor, first or after a somatostatin drug fails?
+radiol-219	Carcinoid crisis guidance exists beyond the label	Which first treatment for flushing and low blood pressure during a lutetium dotatate infusion?
+radiol-090	guideline id	Is a missing or narrow brain sinus on vein imaging a clot or just a small normal channel?
+radiol-010	guideline id	Diagnose heart amyloid from a bone-tracer scan without a heart biopsy?
+radiol-120	guideline id	Is a round disc in a child's food pipe on X-ray a coin or a button battery?
+radiol-122	guideline id	Sedate a young child for MRI, or try feed-and-wrap, distraction or a fast scan?
+radiol-143	guideline id	Restart feeds or repeat the X-ray when a feeding tube may have moved?
+radiol-150	guideline id	Is narrowing of a neck artery on CT angiography after injury real or an artifact?
+radiol-057	guideline id	Clear a clotted dialysis access tonight, or place a temporary catheter first?
+radiol-137	guideline id	Treat a narrowed chest vein on the dialysis fistula side when swelling is mild?
+radiol-056	guideline id	Treat a narrowed dialysis fistula with plain balloon, drug-coated balloon or stent graft?
+radiol-138	guideline id	Balloon a fistula narrowing found on a routine scan when dialysis runs well?
+radiol-058	guideline id	Balloon a new dialysis fistula that is not maturing, or give it more time?
+radiol-026	guideline id	Order a bone density test for someone 50 or over whose routine X-ray suggests thin bones?
+radiol-031	guideline id	Treat a liver mass as cancer from its scan alone, or biopsy it first?
+radiol-183	guideline id	Send for hyperbaric oxygen when air enters the arteries during a lung biopsy?
+radiol-192	guideline id	Stop lung nodule scans in a frail older adult?
+radiol-215	guideline id	Give a fixed or a calculated radioiodine dose for an overactive thyroid?
+radiol-216	guideline id	Postpone radioiodine after a recent contrast CT or amiodarone?
+radiol-133	guideline id	Give iodinated contrast to a patient with an overactive thyroid or thyroid cancer?
+radiol-019	guideline id	Give epinephrine now for hives, wheeze or faintness just after contrast?
+radiol-135	guideline id	Send home, observe or admit after a contrast reaction has settled?
+radiol-123	guideline id	Check thyroid function after a child under 3 has had iodinated contrast?
+radiol-141	guideline id	Go on with bronchial artery embolization when a spinal cord artery is seen?
+radiol-139	guideline id	Embolize a large muscle or belly-wall bleed in a person on a blood thinner?
+radiol-088	guideline id	Add CT angiography tonight for a dense artery or subtle stroke change on a plain head CT?

@@ -4,14 +4,14 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/cardiology.md)
 
-**142 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
+**375 decisions across 52 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 59 · 🔺 Clinician decides: 83
+🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 142 · 🔺 Clinician decides: 233
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute coronary syndrome</b> (8)</summary>
+<summary><b>Acute coronary syndrome</b> (22)</summary>
 
 **🔺 Is sudden lung fluid or shock after a heart attack a torn mitral valve or septum needing emergency surgery?**
 
@@ -20,52 +20,78 @@
 - *It depends on:* days since heart attack, new murmur, bedside echo, blood pressure, oxygen step-up on catheterization, late or no reperfusion
 - *AI today:* Early research
 - *Guidance to check:* AHA: mechanical complications of myocardial infarction; ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
 - <sub>`cardio-001`, reviewed by an AI specialist</sub>
+
+**🟡 Look again for a clot in the left ventricle after a large front-wall heart attack?**
+
+- *When:* Choose tests
+- *Options:* Contrast echocardiogram before discharge / Cardiac MRI / Repeat echocardiogram within weeks / No further imaging
+- *It depends on:* apex movement, ejection fraction, echo image quality, days since heart attack, anticoagulant already taken, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA: left ventricular thrombus; ACC/AHA: acute coronary syndromes
+- *Documents:* [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001092) (2022)
+- <sub>`cardio-143`, reviewed by an AI specialist</sub>
 
 **🟡 Order cardiac MRI or artery-wall imaging after a heart attack with no blocked artery?**
 
 - *When:* Choose tests
 - *Options:* Cardiac MRI / Imaging inside the artery / Both / Treat without further tests
 - *It depends on:* troponin peak, wall motion pattern, angiogram quality, recent viral illness, emotional trigger, time since event
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AHA: myocardial infarction with nonobstructive coronary arteries; ACC/AHA: acute coronary syndromes
-- <sub>`cardio-017`, challenged by a second AI</sub>
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-017`, reviewed by an AI specialist</sub>
 
 **🔺 Is a raised troponin a plaque-rupture heart attack, supply-demand mismatch or other heart injury?**
 
 - *When:* Diagnose
 - *Options:* Treat as plaque rupture / Correct underlying stressor / Image for myocarditis or other injury
 - *It depends on:* troponin trend, symptoms, ECG changes, sepsis or anemia, heart rate and blood pressure, kidney disease
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA: universal definition of myocardial infarction
-- <sub>`cardio-018`, challenged by a second AI</sub>
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-018`, reviewed by an AI specialist</sub>
 
-**🔺 How soon should angiography happen in a heart attack without ST elevation?**
+**🔺 Is new chest pain days after a heart attack pericarditis, a closing stent or a wall tear?**
 
-- *When:* Choose treatment
-- *Options:* Immediate / Within 24 hours / Before discharge / Selective invasive
-- *It depends on:* ongoing pain, risk score, heart failure or shock, arrhythmia, kidney function, frailty
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: acute coronary syndromes
-- <sub>`cardio-019`, challenged by a second AI</sub>
-
-**🔺 Give clot-dissolving drugs or transfer for stenting when the nearest catheter lab is far away?**
-
-- *When:* Choose treatment
-- *Options:* Clot-dissolving drug then transfer / Direct transfer for stenting / Transfer without clot-dissolving drug
-- *It depends on:* time since symptom onset, expected transfer time, stroke or bleeding history, shock, anticoagulant use, age
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: Mission Lifeline systems of care
-- <sub>`cardio-020`, challenged by a second AI</sub>
+- *When:* Diagnose
+- *Options:* Repeat angiography now / Urgent echocardiogram first / Treat as pericarditis with high-dose aspirin and watch
+- *It depends on:* pain with breathing or posture, rub, new ECG change from discharge tracing, troponin rise, fluid on echo, missed antiplatelet doses
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: mechanical complications of myocardial infarction
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-144`, reviewed by an AI specialist</sub>
 
 **🔺 Also stent the other narrowed arteries after opening the one causing the heart attack?**
 
 - *When:* Choose treatment
-- *Options:* Same procedure / Staged stenting / Pressure or stress test first / Medical therapy
-- *It depends on:* cardiogenic shock, narrowing severity, kidney function, lesion complexity, symptoms, frailty
-- *AI today:* Validated tools
+- *Options:* Same procedure if stable / Staged stenting, with pressure testing if unclear / Bypass surgery referral / Medical therapy
+- *It depends on:* cardiogenic shock, narrowing severity, left main or three-vessel disease, kidney function, lesion complexity, frailty
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA/SCAI: coronary artery revascularization
-- <sub>`cardio-021`, challenged by a second AI</sub>
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025); [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1016/j.jacc.2021.09.006) (2022)
+- <sub>`cardio-021`, reviewed by an AI specialist</sub>
+
+**🔺 Choose angiography or drugs alone for a heart attack without ST elevation in a frail adult over 80?**
+
+- *When:* Choose treatment
+- *Options:* Early angiography / Drugs first, angiography if pain returns / Drugs alone
+- *It depends on:* ongoing pain or shock, frailty score, memory and daily function, bleeding risk, kidney function, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AHA: coronary revascularization in older adults; ACC/AHA: acute coronary syndromes
+- *Documents:* [Coronary Artery Revascularization in the Older Adult Population: A Scientific Statement From…](https://doi.org/10.1161/cir.0000000000001387) (2025)
+- <sub>`cardio-145`, reviewed by an AI specialist</sub>
+
+**🟡 Choose heparin, bivalirudin or enoxaparin for stenting during a heart attack?**
+
+- *When:* Choose treatment
+- *Options:* Unfractionated heparin / Bivalirudin with an infusion after stenting / Enoxaparin
+- *It depends on:* ST elevation or not, bleeding risk, wrist or groin access, kidney function, past heparin-induced low platelets, anticoagulant already given
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA/SCAI: coronary artery revascularization
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-146`, reviewed by an AI specialist</sub>
 
 **🟡 Choose prasugrel, ticagrelor or clopidogrel alongside aspirin after a heart attack?**
 
@@ -74,7 +100,98 @@
 - *It depends on:* prior stroke, age and weight, bleeding risk, anticoagulant use, stent or drugs-only plan, breathlessness
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: acute coronary syndromes; FDA: prasugrel and ticagrelor labeling
-- <sub>`cardio-022`, challenged by a second AI</sub>
+- *Documents:* [Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific…](https://doi.org/10.1161/cir.0000000000001478) (2026)
+- <sub>`cardio-022`, reviewed by an AI specialist</sub>
+
+**🟡 Give a second antiplatelet drug before angiography in a heart attack without ST elevation?**
+
+- *When:* Choose treatment
+- *Options:* Wait until the angiogram shows the anatomy / Load clopidogrel or ticagrelor early / Intravenous cangrelor in the lab
+- *It depends on:* hours until angiography, bleeding risk, chance of early bypass surgery, certainty of diagnosis, anticoagulant use, ability to swallow
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-147`, reviewed by an AI specialist</sub>
+
+**🔺 Give clot-dissolving drugs or transfer for stenting when the nearest catheter lab is far away?**
+
+- *When:* Choose treatment
+- *Options:* Clot-dissolving drug now, then transfer / Direct transfer for primary stenting / Clot-dissolving drug and stay, transfer only if it fails
+- *It depends on:* time since symptom onset, expected transfer time, stroke or bleeding history, shock, anticoagulant use, age
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: Mission Lifeline systems of care
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-020`, reviewed by an AI specialist</sub>
+
+**🔺 Go for rescue stenting when a clot-dissolving drug may not have opened the artery?**
+
+- *When:* Choose treatment
+- *Options:* Immediate angiography and rescue stenting / Transfer now and angiography within a day / Transfer now and repeat the ECG on the way
+- *It depends on:* fall in ST elevation, ongoing pain, shock or dangerous rhythm, time since the drug, bleeding, transfer distance
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-148`, reviewed by an AI specialist</sub>
+
+**🔺 How soon should angiography happen in a heart attack without ST elevation?**
+
+- *When:* Choose treatment
+- *Options:* Immediate / Within 24 hours / Before discharge / Selective invasive
+- *It depends on:* ongoing pain, risk score, heart failure or shock, arrhythmia, kidney function, frailty
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-019`, reviewed by an AI specialist</sub>
+
+**🔺 Open the blocked artery when a stable patient arrives more than 12 hours after a heart attack began?**
+
+- *When:* Choose treatment
+- *Options:* Urgent angiography and stenting / Angiography this admission, stent if ischemia or a partly open artery / Drugs without opening the artery
+- *It depends on:* hours since onset, ongoing pain, heart failure or shock, dangerous rhythm, artery fully or partly blocked, live muscle on imaging
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-149`, reviewed by an AI specialist</sub>
+
+**🔺 Prescribe a wearable defibrillator in the weeks after a heart attack with low ejection fraction?**
+
+- *When:* Choose treatment
+- *Options:* Wearable defibrillator until the recheck / Heart failure drugs and recheck after 40 days / Rhythm study or early implant for sustained late arrhythmia
+- *It depends on:* ejection fraction, late ventricular tachycardia, artery opened or not, likely hours of wear, days since heart attack, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias and sudden death prevention; ACC/AHA: acute coronary syndromes
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018); [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-150`, reviewed by an AI specialist</sub>
+
+**🔺 Stent now, balloon only or drugs alone for a heart attack in someone bleeding or with cancer?**
+
+- *When:* Choose treatment
+- *Options:* Stent with a short antiplatelet course / Balloon now and stent later / Drugs alone / Control bleeding first, then angiography
+- *It depends on:* ST elevation or shock, bleeding site and control, platelet count, cancer outlook, surgery planned soon, artery at risk
+- *AI today:* Early research
+- *Guidance to check:* AHA: coronary disease in cancer; ACC/AHA: acute coronary syndromes
+- *Documents:* [Coronary Atherosclerosis in Patients With Cancer and Survivors: A Scientific Statement From…](https://doi.org/10.1161/cir.0000000000001391) (2026)
+- <sub>`cardio-151`, reviewed by an AI specialist</sub>
+
+**🟡 Which anticoagulant and how many antiplatelet drugs for a ventricular clot after a heart attack?**
+
+- *When:* Choose treatment
+- *Options:* Warfarin plus one antiplatelet drug / Direct oral anticoagulant plus one antiplatelet drug / Brief triple therapy then step down
+- *It depends on:* stent date, bleeding risk, kidney function, clot size and movement, drug interactions, access to INR checks
+- *AI today:* Early research
+- *Guidance to check:* AHA: left ventricular thrombus; ACC/AHA: acute coronary syndromes
+- *Documents:* [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001092) (2022)
+- <sub>`cardio-152`, reviewed by an AI specialist</sub>
+
+**🔺 Which support first for low blood pressure in a heart attack that involves the right ventricle?**
+
+- *When:* Choose treatment
+- *Options:* Small fluid trial during urgent artery opening / Vasoactive drug during urgent artery opening / Pace or restore rhythm during urgent artery opening / Right-sided mechanical support
+- *It depends on:* right-sided ECG leads, neck veins, clear or wet lungs, heart rate and block, right ventricle on echo, recent nitrate or diuretic
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: right-sided heart failure
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-153`, reviewed by an AI specialist</sub>
 
 **🟡 Shorten or extend dual antiplatelet therapy after a coronary stent?**
 
@@ -82,50 +199,155 @@
 - *Options:* Stop aspirin early / Stop P2Y12 inhibitor early / Complete standard course / Extend
 - *It depends on:* bleeding risk, stent complexity, heart attack or stable indication, diabetes, anemia, upcoming surgery
 - *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA: dual antiplatelet therapy
-- <sub>`cardio-023`, challenged by a second AI</sub>
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC: antiplatelet therapy in atherosclerotic disease
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025); [Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific…](https://doi.org/10.1161/cir.0000000000001478) (2026); [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026)
+- <sub>`cardio-023`, reviewed by an AI specialist</sub>
+
+**🟡 Stop the anticoagulant when a repeat scan shows the ventricular clot has gone or turned flat?**
+
+- *When:* Monitor
+- *Options:* Stop / Continue and scan again / Change the anticoagulant and scan again
+- *It depends on:* clot on repeat imaging, apex movement, ejection fraction, bleeding, months treated, other reason for an anticoagulant
+- *AI today:* Early research
+- *Guidance to check:* AHA: left ventricular thrombus
+- *Documents:* [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001092) (2022)
+- <sub>`cardio-154`, reviewed by an AI specialist</sub>
+
+**🟡 Stop the beta blocker long after a heart attack when ejection fraction is normal?**
+
+- *When:* Monitor
+- *Options:* Stop with a planned check / Continue / Lower the dose / Switch to another angina or blood pressure drug
+- *It depends on:* ejection fraction, time since heart attack, angina, past arrhythmia, blood pressure, tiredness or slow pulse
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: chronic coronary disease
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023); [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-155`, reviewed by an AI specialist</sub>
+
+**🟡 Send a stable patient home within about two days of stenting for an ST elevation heart attack?**
+
+- *When:* Hand over and follow up
+- *Options:* Home by day two or three with early visit / Stay for monitoring / Stay for staged stenting
+- *It depends on:* artery flow after stenting, ejection fraction, arrhythmia, blocked arteries still untreated, access site, antiplatelet drugs in hand
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-156`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Angina with open arteries</b> (2)</summary>
+<summary><b>Angina with open arteries</b> (5)</summary>
 
 **🔺 Test small-vessel function and artery spasm when angina persists without a blocked artery?**
 
 - *When:* Choose tests
 - *Options:* Invasive function testing / PET or MRI blood flow measurement / Trial of treatment without testing
 - *It depends on:* symptom pattern, stress test result, rest or night pain, prior treatment response, sex, procedural risk
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: evaluation of chest pain; ACC/AHA: chronic coronary disease
-- <sub>`cardio-024`, challenged by a second AI</sub>
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023); [State of the Art: Evaluation and Medical Management of Nonobstructive Coronary Artery Disease…](https://doi.org/10.1161/cir.0000000000001394) (2025)
+- <sub>`cardio-024`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a defibrillator after a cardiac arrest caused by coronary artery spasm?**
+
+- *When:* Choose treatment
+- *Options:* Defibrillator plus spasm drugs / Spasm drugs and trigger removal alone / Monitoring with repeat spasm test
+- *It depends on:* rhythm at arrest, spasm on full drug doses, smoking or stimulant use, other cause excluded, number of arteries involved, drug adherence
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias and sudden death prevention
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-157`, reviewed by an AI specialist</sub>
 
 **🟡 Treat as artery spasm or as small-vessel disease when choosing the first angina drug?**
 
 - *When:* Choose treatment
-- *Options:* Calcium channel blocker with or without nitrate / Beta blocker / Combination / Reconsider noncardiac cause
+- *Options:* Calcium channel blocker with or without nitrate / Beta blocker / Calcium channel blocker plus beta blocker / Reconsider noncardiac cause
 - *It depends on:* function test result, pain at rest or on effort, heart rate, blood pressure, triggers such as stimulants, asthma
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA: chronic coronary disease; AHA: ischemia with nonobstructive coronary arteries
-- <sub>`cardio-025`, challenged by a second AI</sub>
+- *Guidance to check:* ACC/AHA: chronic coronary disease; AHA: nonobstructive coronary artery disease
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023); [State of the Art: Evaluation and Medical Management of Nonobstructive Coronary Artery Disease…](https://doi.org/10.1161/cir.0000000000001394) (2025)
+- <sub>`cardio-025`, reviewed by an AI specialist</sub>
+
+**🟡 Which second drug when small-vessel angina persists on the first?**
+
+- *When:* Choose treatment
+- *Options:* Combine beta blocker and calcium channel blocker / Ranolazine / ACE inhibitor / Low-dose drug for pain sensitivity
+- *It depends on:* first drug tried, resting pulse, blood pressure, function test result, constipation or migraine, sensitivity to catheter touch
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: chronic coronary disease
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-158`, reviewed by an AI specialist</sub>
+
+**🟡 Keep the statin when chest pain tests show plaque but no blocked artery?**
+
+- *When:* Monitor
+- *Options:* Continue or strengthen the statin / Stop and reassess risk / Continue with a repeat plaque scan later
+- *It depends on:* plaque amount and features on CT, calcium score, LDL cholesterol, 10-year risk, side effects, patient view
+- *AI today:* Early research
+- *Guidance to check:* AHA: nonobstructive coronary artery disease; ACC/AHA: dyslipidemia
+- *Documents:* [State of the Art: Evaluation and Medical Management of Nonobstructive Coronary Artery Disease…](https://doi.org/10.1161/cir.0000000000001394) (2025)
+- <sub>`cardio-159`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Aortic regurgitation</b> (1)</summary>
+<summary><b>Aortic regurgitation</b> (4)</summary>
+
+**🔺 Offer a transcatheter valve for severe symptomatic aortic regurgitation when surgery is high risk?**
+
+- *When:* Choose treatment
+- *Options:* Transcatheter valve made for regurgitation / High-risk surgery at an expert center / Drugs and palliative care
+- *It depends on:* surgical risk, leaflet number and calcium, ring and root size on CT, ejection fraction, cause such as infection or dissection, frailty and goals
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; FDA: Trilogy transcatheter valve approval
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [Trilogy Transcatheter Heart Valve System, P250024, summary of safety and effectiveness](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250024B.pdf) (2026); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021); [Trilogy Transcatheter Heart Valve System premarket approval P250024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P250024) (2026)
+- *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
+- <sub>`cardio-160`, reviewed by an AI specialist</sub>
 
 **🔺 Operate on severe aortic regurgitation when the patient has no symptoms?**
 
 - *When:* Choose treatment
 - *Options:* Valve surgery / Surveillance / Cardiac MRI to confirm severity
 - *It depends on:* ejection fraction, end-systolic size, size trend, exercise test, aortic root size, surgical risk
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; ASE: native valvular regurgitation
-- <sub>`cardio-026`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-026`, reviewed by an AI specialist</sub>
+
+**🔺 Send sudden severe aortic regurgitation straight to surgery, or stabilize first?**
+
+- *When:* Choose treatment
+- *Options:* emergency surgery / vasodilator and inotrope while moving to surgery / urgent transfer to a valve center
+- *It depends on:* dissection or infection as cause, shock or lung fluid, heart rate, early mitral valve closure on echo, recent stroke, distance to surgeon
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-161`, reviewed by an AI specialist</sub>
+
+**🟡 When to repeat the echocardiogram in aortic regurgitation without symptoms?**
+
+- *When:* Monitor
+- *Options:* repeat within months / repeat yearly / repeat every few years / add cardiac MRI now
+- *It depends on:* leak severity, ventricular size and change since last scan, ejection fraction, aortic width, bicuspid valve, new symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-162`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Aortic stenosis</b> (4)</summary>
+<summary><b>Aortic stenosis</b> (9)</summary>
+
+**🔺 Does the planning CT show anatomy too risky for a standard transcatheter aortic valve?**
+
+- *When:* Diagnose
+- *Options:* go ahead through the leg artery / go ahead with coronary protection or another access route / choose surgical valve / treat clot and rescan
+- *It depends on:* coronary height, aortic root width, ring size and calcium, bicuspid valve type, leg artery size, clot in the left atrium
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; SCCT: CT for transcatheter aortic valve planning
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-163`, reviewed by an AI specialist</sub>
 
 **🟡 Is aortic stenosis truly severe when valve area is small but the gradient is low?**
 
@@ -134,41 +356,85 @@
 - *It depends on:* stroke volume, ejection fraction, CT calcium score, blood pressure at study, measurement error, symptoms
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: valvular heart disease; ASE: aortic stenosis assessment
-- <sub>`cardio-027`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-027`, reviewed by an AI specialist</sub>
 
 **🔺 Choose transcatheter or surgical valve replacement for severe aortic stenosis?**
 
 - *When:* Choose treatment
-- *Options:* Transcatheter valve / Surgical valve / Medical and palliative care
-- *It depends on:* age and life expectancy, surgical risk, bicuspid valve, access vessels, coronary disease, frailty
+- *Options:* Transcatheter valve / Surgical tissue valve / Surgical mechanical valve / Medical and palliative care
+- *It depends on:* age and life expectancy, surgical risk, bicuspid valve, access vessels and coronary height, chance of needing a second valve, other heart surgery needed, frailty
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: valvular heart disease; CMS: transcatheter aortic valve replacement coverage
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive…](https://doi.org/10.1161/cir.0000000000000932) (2021)
 - *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
-- <sub>`cardio-028`, challenged by a second AI</sub>
+- <sub>`cardio-028`, reviewed by an AI specialist</sub>
 
 **🔺 Intervene early in severe aortic stenosis with no symptoms?**
 
 - *When:* Choose treatment
 - *Options:* Replace valve now / Exercise test first / Clinical surveillance
 - *It depends on:* exercise test result, ejection fraction, peak velocity and progression, natriuretic peptide, age, procedural risk
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; FDA: transcatheter aortic valve indications
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
 - *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
-- <sub>`cardio-029`, challenged by a second AI</sub>
+- <sub>`cardio-029`, reviewed by an AI specialist</sub>
+
+**🔺 Offer valve replacement or palliative care to a very frail person with severe aortic stenosis?**
+
+- *When:* Choose treatment
+- *Options:* replace the valve / short trial of rehabilitation then decide / palliative care with symptom drugs
+- *It depends on:* frailty and dependence, dementia, other life-limiting illness, how much the valve causes symptoms, predicted gain in function, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-164`, reviewed by an AI specialist</sub>
+
+**🔺 Open a tight aortic valve with a balloon first, or replace it now, in a patient in shock?**
+
+- *When:* Choose treatment
+- *Options:* urgent transcatheter valve / balloon valvuloplasty then reassess / urgent surgical valve / comfort-focused care
+- *It depends on:* shock severity and lactate, ejection fraction, aortic leak grade, access vessels on CT, reversible illness, goals of care
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-165`, reviewed by an AI specialist</sub>
+
+**🔺 Stent a narrowed coronary artery before a transcatheter aortic valve, afterward, or not at all?**
+
+- *When:* Choose treatment
+- *Options:* stent before the valve / stent after the valve / drugs only / surgical valve plus bypass
+- *It depends on:* site and severity of narrowing, angina or recent heart attack, bleeding risk, life expectancy, kidney function, ease of coronary access later
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-166`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug first for lung fluid in severe aortic stenosis with low or falling blood pressure?**
+
+- *When:* Dose and deliver
+- *Options:* low-dose vasopressor plus careful diuretic / inotrope while arranging valve treatment / closely monitored vasodilator if pressure recovers / shock heart rhythm first
+- *It depends on:* blood pressure, heart rhythm and rate, ejection fraction, bedside echo, urine output, coronary disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-167`, reviewed by an AI specialist</sub>
 
 **🟡 When should the next echocardiogram be done for mild or moderate aortic stenosis?**
 
 - *When:* Monitor
 - *Options:* Earlier than usual / Usual interval / Stop surveillance
 - *It depends on:* current severity, rate of progression, new symptoms, ejection fraction, bicuspid valve, aortic size
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; ACC: echocardiography appropriate use
-- <sub>`cardio-030`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-030`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Arrhythmogenic cardiomyopathy</b> (2)</summary>
+<summary><b>Arrhythmogenic cardiomyopathy</b> (5)</summary>
 
 **🔺 Is a large right ventricle in an athlete normal adaptation or arrhythmogenic cardiomyopathy?**
 
@@ -177,7 +443,18 @@
 - *It depends on:* training load, ECG T-wave inversion, ventricular ectopy, wall motion on MRI, family history, fainting
 - *AI today:* Early research
 - *Guidance to check:* HRS: arrhythmogenic cardiomyopathy; ACC/AHA: competitive athletes with cardiovascular abnormalities
-- <sub>`cardio-031`, challenged by a second AI</sub>
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025); [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019)
+- <sub>`cardio-031`, reviewed by an AI specialist</sub>
+
+**🟡 Is repeated chest pain with raised troponin myocarditis or a desmoplakin gene cardiomyopathy?**
+
+- *When:* Diagnose
+- *Options:* Gene panel and family review now / Treat as myocarditis and repeat MRI / PET or heart biopsy for another cause
+- *It depends on:* earlier similar attacks, family heart disease or sudden death, ring-like left ventricular scar, extra beats, curly hair or thick palms, recent infection
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmogenic cardiomyopathy; ACC: myocarditis expert consensus
+- *Documents:* [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019); [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-168`, reviewed by an AI specialist</sub>
 
 **🔺 Implant a defibrillator in arrhythmogenic cardiomyopathy before any sustained arrhythmia?**
 
@@ -186,39 +463,73 @@
 - *It depends on:* cardiac fainting, extra beat burden, right and left ventricular function, sex and age, T-wave inversion extent, exercise habits
 - *AI today:* Validated tools
 - *Guidance to check:* HRS: arrhythmogenic cardiomyopathy; ACC/AHA/HRS: ventricular arrhythmias
-- <sub>`cardio-032`, challenged by a second AI</sub>
+- *Documents:* [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019)
+- <sub>`cardio-032`, reviewed by an AI specialist</sub>
+
+**🔺 Ablate or change drugs for repeated ventricular tachycardia in arrhythmogenic cardiomyopathy?**
+
+- *When:* Choose treatment
+- *Options:* Beta blocker with sotalol or flecainide / Amiodarone / Ablation from inside and outside the heart / Transplant or nerve surgery referral
+- *It depends on:* shocks and tolerance of the rhythm, drugs tried, right and left ventricular function, exercise level, access to outer-surface ablation, gene
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmogenic cardiomyopathy
+- *Documents:* [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019)
+- <sub>`cardio-169`, reviewed by an AI specialist</sub>
+
+**🔺 How far to limit exercise in a gene carrier with a normal heart?**
+
+- *When:* Hand over and follow up
+- *Options:* No competitive endurance sport / Moderate exercise only / Continue with imaging every six to twelve months
+- *It depends on:* gene involved, age, endurance training load, latest MRI and monitor, family course, patient goals
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmogenic cardiomyopathy; AHA/ACC: competitive athletes with cardiovascular abnormalities
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025); [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019)
+- <sub>`cardio-170`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Atrial fibrillation</b> (9)</summary>
+<summary><b>Atrial fibrillation</b> (22)</summary>
 
-**🟡 Confirm and treat after a wearable flags possible atrial fibrillation?**
+**🔺 Order an urgent chest CT for fever, chest pain or stroke signs in the weeks after ablation?**
+
+- *When:* Triage
+- *Options:* Contrast chest CT now and call the surgeon / Chest CT plus brain imaging / Admit, nothing by mouth, repeat CT if the first is normal
+- *It depends on:* days since ablation, energy type used, pain on swallowing, fever and blood cultures, new neurologic signs, vomiting blood
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; HRS: catheter ablation of atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm…](https://doi.org/10.1016/j.hrthm.2024.03.017) (2024)
+- <sub>`cardio-171`, reviewed by an AI specialist</sub>
+
+**🟡 Which confirming test when a wearable flags possible atrial fibrillation?**
 
 - *When:* Choose tests
-- *Options:* Order a medical-grade ECG or monitor / Start anticoagulation after confirmation / Reassure and watch
-- *It depends on:* recording quality, number of alerts, symptoms, stroke risk, age
-- *AI today:* Authorized product, such as Apple irregular rhythm notification
-- *Guidance to check:* ACC/AHA: Atrial fibrillation
+- *Options:* Clinician reads the wearable's ECG tracing / 12-lead ECG now / Patch monitor for weeks / Reassure and watch
+- *It depends on:* tracing or pulse signal only, tracing quality, number of alerts, symptoms, stroke risk score, age
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
 - <sub>`cardio-002`, reviewed by an AI specialist</sub>
 
-**🔺 Cardiovert now or wait when atrial fibrillation onset is uncertain?**
+**🟡 Which hidden causes to test for when atrial fibrillation is newly found?**
 
-- *When:* Choose treatment
-- *Options:* Cardiovert now / Image left atrium then cardiovert / Anticoagulate three weeks first / Rate control only
-- *It depends on:* hemodynamic stability, time since onset, anticoagulation history, stroke risk, transesophageal echo result, pre-excitation
-- *AI today:* Validated tools
+- *When:* Choose tests
+- *Options:* Echocardiogram plus basic and thyroid blood tests / Add a sleep study / Add coronary testing / Add cardiac MRI and gene test in a young person
+- *It depends on:* snoring or daytime sleepiness, thyroid symptoms, alcohol intake and weight, murmur or heart failure signs, exertional chest pain, age and family history
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CCS: atrial fibrillation
-- <sub>`cardio-003`, reviewed by an AI specialist</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-172`, reviewed by an AI specialist</sub>
 
-**🟡 Start an anticoagulant for atrial fibrillation when bleeding risk is also high?**
+**🔺 Ablate early or use drugs first for atrial fibrillation with a low ejection fraction?**
 
 - *When:* Choose treatment
-- *Options:* Direct oral anticoagulant / Warfarin / Refer for left atrial appendage closure / No anticoagulant
-- *It depends on:* stroke risk score, prior major bleed, kidney function, falls, platelet count, patient preference
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CMS: left atrial appendage closure coverage
-- <sub>`cardio-033`, challenged by a second AI</sub>
+- *Options:* Catheter ablation early / Amiodarone and cardioversion / Rate control and heart failure drugs / Pacing plus atrioventricular node ablation
+- *It depends on:* ejection fraction and suspected cause, heart failure class, core heart failure drugs, scar on MRI, left atrial size, age and frailty
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; HRS: catheter ablation of atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-173`, reviewed by an AI specialist</sub>
 
 **🟡 Anticoagulate brief atrial fibrillation found only by a pacemaker or loop recorder?**
 
@@ -227,7 +538,28 @@
 - *It depends on:* longest episode duration, stroke risk score, prior stroke, bleeding risk, age, true rhythm on tracing
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CCS: atrial fibrillation
-- <sub>`cardio-034`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-034`, reviewed by an AI specialist</sub>
+
+**🔺 Cardiovert now or wait when atrial fibrillation onset is uncertain?**
+
+- *When:* Choose treatment
+- *Options:* Cardiovert now / Image left atrium then cardiovert / Anticoagulate three weeks first / Rate control only
+- *It depends on:* hemodynamic stability, time since onset, anticoagulation history, stroke risk, transesophageal echo result, pre-excitation
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CCS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [The 2020 Canadian Cardiovascular Society/Canadian Heart Rhythm Society Comprehensive…](https://doi.org/10.1016/j.cjca.2020.09.001) (2020)
+- <sub>`cardio-003`, reviewed by an AI specialist</sub>
+
+**🔺 Offer appendage closure to a patient who can safely take an anticoagulant for life?**
+
+- *When:* Choose treatment
+- *Options:* Stay on direct anticoagulant / Appendage closure / Closure at the same time as ablation
+- *It depends on:* stroke risk score, bleeding history, adherence, procedural risk, planned ablation, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CMS: left atrial appendage closure coverage
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [Left Atrial Appendage Closure Noninferior to Blood Thinners for Lowering Stroke Risk, Death in…](https://www.acc.org/about-acc/press-releases/2026/03/28/14/32/left-atrial-appendage-closure-noninferior-to-blood-thinners-for-lowering-stroke-risk-death-in-some-patients-with-afib) (2026)
+- <sub>`cardio-174`, reviewed by an AI specialist</sub>
 
 **🔺 Offer catheter ablation first instead of antiarrhythmic drugs for symptomatic atrial fibrillation?**
 
@@ -236,16 +568,68 @@
 - *It depends on:* age, episode pattern, left atrial size, ejection fraction, sleep apnea and weight, patient preference
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; HRS: catheter ablation of atrial fibrillation
-- <sub>`cardio-035`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm…](https://doi.org/10.1016/j.hrthm.2024.03.017) (2024)
+- <sub>`cardio-035`, reviewed by an AI specialist</sub>
+
+**🔺 Pace and ablate the atrioventricular node when the rate stays fast despite drugs?**
+
+- *When:* Choose treatment
+- *Options:* Node ablation with conduction system or biventricular pacing / Another rhythm ablation / More rate control drugs
+- *It depends on:* failed drugs and ablations, ejection fraction, age and frailty, existing device, pacing site possible, symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; HRS: cardiac physiologic pacing
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [European Society of Cardiology (ESC) clinical consensus statement on indications for…](https://doi.org/10.1093/europace/euaf050) (2025)
+- <sub>`cardio-175`, reviewed by an AI specialist</sub>
+
+**🟡 Restore rhythm early or only slow the rate when recent atrial fibrillation causes few symptoms?**
+
+- *When:* Choose treatment
+- *Options:* Early rhythm control with drug or ablation / Rate control and risk factor treatment / Trial cardioversion to see if the patient feels better
+- *It depends on:* time since diagnosis, stroke risk factors, heart failure, age and frailty, left atrial size, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CCS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-176`, reviewed by an AI specialist</sub>
+
+**🔺 Shock or give a drug for fast atrial fibrillation with pre-excitation?**
+
+- *When:* Choose treatment
+- *Options:* Synchronized shock now / Procainamide or ibutilide with pads on / Cardiovert then ablate the pathway this admission
+- *It depends on:* blood pressure and consciousness, shortest interval between beats, drugs already given, known accessory pathway, QT interval, sedation risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; ACC/AHA/HRS: supraventricular tachycardia
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-177`, reviewed by an AI specialist</sub>
+
+**🔺 Start an anticoagulant for atrial fibrillation when bleeding risk is also high?**
+
+- *When:* Choose treatment
+- *Options:* Direct oral anticoagulant / Warfarin / Refer for left atrial appendage closure / No anticoagulant
+- *It depends on:* stroke risk score, prior major bleed, kidney function, falls, platelet count, patient preference
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; CMS: left atrial appendage closure coverage
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-033`, reviewed by an AI specialist</sub>
 
 **🔺 Which antiarrhythmic drug to use for rhythm control, and must it be started in hospital?**
 
 - *When:* Choose treatment
 - *Options:* Flecainide or propafenone / Sotalol or dofetilide in hospital / Amiodarone / Dronedarone
 - *It depends on:* coronary or structural heart disease, ejection fraction, QT interval, kidney function, interacting drugs, lung or thyroid disease
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; FDA: dofetilide and sotalol labeling
-- <sub>`cardio-134`, draft</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-134`, reviewed by an AI specialist</sub>
+
+**🟡 Which long-term drug to slow atrial fibrillation: beta blocker, calcium channel blocker or digoxin?**
+
+- *When:* Choose treatment
+- *Options:* Beta blocker / Diltiazem or verapamil / Digoxin with level checks / Two-drug combination
+- *It depends on:* ejection fraction, blood pressure, eGFR and potassium, asthma, pre-excitation, resting and exercise heart rate
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; FDA: digoxin label
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-178`, reviewed by an AI specialist</sub>
 
 **🟡 Reduce the direct oral anticoagulant dose for age, weight or kidney function?**
 
@@ -254,57 +638,208 @@
 - *It depends on:* specific drug, age, body weight, creatinine clearance, interacting drugs, reason for treatment
 - *AI today:* Validated tools
 - *Guidance to check:* FDA: direct oral anticoagulant labeling; ACC/AHA/ACCP/HRS: atrial fibrillation
-- <sub>`cardio-036`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-036`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood thinners after left atrial appendage closure, and when to step down?**
+
+- *When:* Dose and deliver
+- *Options:* Short anticoagulant course with or without aspirin / Dual antiplatelet therapy / Single antiplatelet drug / Reduced-dose direct anticoagulant
+- *It depends on:* past bleeding site, stroke risk score, kidney function, recent stent, device type and seal, imaging result at follow-up
+- *AI today:* Early research
+- *Guidance to check:* SCAI/HRS: left atrial appendage closure; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-179`, reviewed by an AI specialist</sub>
 
 **🔺 Which blood thinners to combine, and when to stop aspirin, after a stent in atrial fibrillation?**
 
 - *When:* Dose and deliver
 - *Options:* Anticoagulant plus P2Y12 inhibitor / Short triple therapy / Anticoagulant alone
 - *It depends on:* time since stent, bleeding risk, stroke risk score, heart attack or stable indication, stent complexity, kidney function
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; ACC/AHA: acute coronary syndromes
-- <sub>`cardio-135`, draft</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-135`, reviewed by an AI specialist</sub>
+
+**🟡 Keep an anticoagulant long term after atrial fibrillation first seen during surgery or acute illness?**
+
+- *When:* Monitor
+- *Options:* Stop after a short course and monitor rhythm / Continue long term / No anticoagulant, monitor rhythm
+- *It depends on:* trigger such as sepsis or surgery, episode length, stroke risk score, bleeding risk, left atrial size, rhythm on later monitoring
+- *AI today:* Early research
+- *Guidance to check:* AHA: atrial fibrillation during acute hospitalization; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the…](https://doi.org/10.1161/cir.0000000000001133) (2023); [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-180`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat the ablation when atrial fibrillation returns after a first procedure?**
+
+- *When:* Monitor
+- *Options:* Repeat ablation with pulsed field / Repeat ablation with heat or freezing / Antiarrhythmic drug / Wait out the healing period and treat risk factors
+- *It depends on:* months since ablation, symptoms and rhythm burden, energy used the first time, weight and sleep apnea, left atrial size, ejection fraction
+- *AI today:* Early research
+- *Guidance to check:* HRS: catheter ablation of atrial fibrillation; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm…](https://doi.org/10.1016/j.hrthm.2024.03.017) (2024); [Pulsed field ablation for the interventional treatment of atrial fibrillation: a scientific…](https://doi.org/10.1093/europace/euag080) (2026); [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-181`, reviewed by an AI specialist</sub>
+
+**🔺 Restart an anticoagulant when imaging shows a clot on, or leak around, an appendage device?**
+
+- *When:* Monitor
+- *Options:* Restart anticoagulant and repeat imaging / Seal the leak by catheter / Antiplatelet drug and repeat imaging / Watch a small leak
+- *It depends on:* clot size and mobility, leak size, reason for closure, bleeding risk now, stroke since implant, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; SCAI/HRS: left atrial appendage closure
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-182`, reviewed by an AI specialist</sub>
 
 **🔺 Restart the anticoagulant after a major bleed, and when?**
 
 - *When:* Monitor
 - *Options:* Restart same drug at set date / Restart different drug or dose / Refer for left atrial appendage closure / Do not restart
 - *It depends on:* bleed site and cause, whether source was fixed, stroke risk score, mechanical valve, kidney function, patient preference
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC: bleeding on oral anticoagulants pathway; ACC/AHA/ACCP/HRS: atrial fibrillation
-- <sub>`cardio-136`, draft</sub>
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-136`, reviewed by an AI specialist</sub>
+
+**🔺 Stop the anticoagulant once a successful ablation has healed?**
+
+- *When:* Monitor
+- *Options:* Continue long term / Stop and keep monitoring the rhythm / Close the appendage and stop
+- *It depends on:* stroke risk score, prior stroke, rhythm monitoring result, bleeding history, months since ablation, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; HRS: catheter ablation of atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-183`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Bradycardia</b> (4)</summary>
+<summary><b>Atrial flutter</b> (3)</summary>
+
+**🟡 Ablate first or try other treatment for typical atrial flutter?**
+
+- *When:* Choose treatment
+- *Options:* Catheter ablation / Cardioversion and watch / Rate control and treat the trigger / Long-term antiarrhythmic drug
+- *It depends on:* blood pressure and rate, first or repeat episode, ejection fraction, reversible trigger such as surgery or lung illness, known atrial fibrillation, anticoagulant status
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; ACC/AHA/HRS: supraventricular tachycardia
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-184`, reviewed by an AI specialist</sub>
+
+**🔺 Shock, slow or give bicarbonate when flutter on flecainide or propafenone conducts every beat?**
+
+- *When:* Choose treatment
+- *Options:* Shock now / Stop the drug and slow the node with pads on / Sodium bicarbonate for drug toxicity
+- *It depends on:* blood pressure, beat width on ECG, dose and kidney function, time since last tablet, atrioventricular node blocker taken, known heart disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; FDA: flecainide and propafenone labels
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-185`, reviewed by an AI specialist</sub>
+
+**🟡 Keep the anticoagulant after flutter ablation when atrial fibrillation has never been seen?**
+
+- *When:* Monitor
+- *Options:* Continue long term / Stop after the first weeks and monitor rhythm / Implant a loop recorder and decide on its result
+- *It depends on:* stroke risk score, left atrial size, lung disease or heart failure, atrial fibrillation induced at the procedure, rhythm monitor result, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024); [Management of patients with atrial tachycardia: a clinical consensus statement of the European…](https://doi.org/10.1093/europace/euaf324) (2025)
+- <sub>`cardio-186`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Bradycardia</b> (10)</summary>
 
 **🟡 Does a long pause found on a heart monitor in a person without symptoms need treatment?**
 
 - *When:* Diagnose
 - *Options:* Reassure / Test for sleep apnea / Reduce rate-slowing drug / Electrophysiology referral
 - *It depends on:* time of day, awake or asleep, pause length and mechanism, sleep apnea signs, rate-slowing drugs, athletic training
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
-- <sub>`cardio-037`, challenged by a second AI</sub>
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-037`, reviewed by an AI specialist</sub>
+
+**🔺 Choose a leadless or a conventional pacemaker?**
+
+- *When:* Choose treatment
+- *Options:* Leadless single-chamber pacemaker / Leadless dual-chamber pacemaker / Transvenous pacemaker / Pacemaker on the outer heart surface
+- *It depends on:* vein access, dialysis, prior device infection, need for atrial pacing, ejection fraction and expected pacing share, age and future replacements
+- *AI today:* Early research
+- *Guidance to check:* CMS: leadless pacemaker coverage; HRS: lead management and extraction
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026)
+- <sub>`cardio-038`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a pacemaker in a person with advanced dementia and a slow heart rate?**
+
+- *When:* Choose treatment
+- *Options:* Stop slowing drugs and reassess / Simple single-lead or leadless pacemaker / Comfort care without a device
+- *It depends on:* fainting or falls caused by it, dementia drug or eye drop that slows the heart, earlier wishes and surrogate, life expectancy, agitation and wound risk, block level
+- *AI today:* Human judgment
+- *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-187`, reviewed by an AI specialist</sub>
 
 **🔺 Implant a permanent pacemaker or look for a reversible cause of heart block?**
 
 - *When:* Choose treatment
 - *Options:* Permanent pacemaker / Temporary pacing and treat cause / Observe with telemetry
 - *It depends on:* block level on ECG, symptoms, rate-slowing drugs, potassium, Lyme exposure, recent valve procedure
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
 - <sub>`cardio-004`, reviewed by an AI specialist</sub>
 
-**🔺 Choose a leadless or a conventional pacemaker?**
+**🔺 Pace a child with complete heart block present from birth now, or keep monitoring?**
 
 - *When:* Choose treatment
-- *Options:* Leadless pacemaker / Transvenous pacemaker / Conduction system pacing lead
-- *It depends on:* vein access, dialysis, prior device infection, pacing need, sinus rhythm, age and future replacements
+- *Options:* Permanent pacemaker now / Monitor with regular Holter and echocardiogram / Urgent temporary pacing or drug support for a sick newborn
+- *It depends on:* age, average heart rate and pauses, heart size and function, escape beat width, symptoms or poor growth, structural heart disease
 - *AI today:* Early research
-- *Guidance to check:* CMS: leadless pacemaker coverage; HRS: cardiac physiologic pacing
-- <sub>`cardio-038`, challenged by a second AI</sub>
+- *Guidance to check:* PACES/HRS: implanted devices in children
+- *Documents:* [2021 PACES Expert Consensus Statement on the Indications and Management of Cardiovascular…](https://doi.org/10.1016/j.hrthm.2021.07.038) (2021)
+- <sub>`cardio-188`, reviewed by an AI specialist</sub>
+
+**🔺 Pace or stop the drug when sinus node disease is worsened by a needed rate-slowing drug?**
+
+- *When:* Choose treatment
+- *Options:* Lower or swap the drug / Permanent pacemaker and continue the drug / Ablate the atrial arrhythmia and stop the drug / Monitor without change
+- *It depends on:* symptoms matched to slow rate, why the drug is needed, atrial fibrillation or flutter, other drugs that can replace it, kidney function, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-189`, reviewed by an AI specialist</sub>
+
+**🔺 Place a permanent pacemaker when Lyme heart block has not cleared on antibiotics?**
+
+- *When:* Choose treatment
+- *Options:* Longer antibiotic with temporary pacing or telemetry / Temporary lead with an external pacemaker / Permanent pacemaker
+- *It depends on:* days of antibiotic so far, PR interval trend, need for pacing now, Lyme blood test result, escape rhythm, age
+- *AI today:* Early research
+- *Guidance to check:* IDSA/AAN/ACR: Lyme disease; ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-190`, reviewed by an AI specialist</sub>
+
+**🔺 Place a temporary wire, wait or implant for heart block after a heart attack?**
+
+- *When:* Choose treatment
+- *Options:* Watch with pads and drugs ready / Temporary pacing wire / Permanent pacemaker after a waiting period
+- *It depends on:* infarct location, block level and beat width on ECG, blood pressure, artery reopened or not, days since onset, new bundle branch block
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay; ACC/AHA: acute coronary syndromes
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-191`, reviewed by an AI specialist</sub>
+
+**🟡 Which pacing site for heart block when most beats will be paced?**
+
+- *When:* Choose treatment
+- *Options:* Conduction system pacing / Biventricular pacing / Right ventricular pacing with minimal-pacing settings
+- *It depends on:* expected pacing share, ejection fraction, tricuspid or aortic valve disease, beat width on ECG, frailty and life expectancy, operator experience
+- *AI today:* Early research
+- *Guidance to check:* HRS: cardiac physiologic pacing; ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation…](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023); [European Society of Cardiology (ESC) clinical consensus statement on indications for…](https://doi.org/10.1093/europace/euaf050) (2025)
+- <sub>`cardio-192`, reviewed by an AI specialist</sub>
 
 **🔺 Implant a pacemaker for new conduction delay after transcatheter aortic valve replacement?**
 
@@ -313,12 +848,13 @@
 - *It depends on:* baseline right bundle branch block, PR and QRS change, transient complete block, days since procedure, valve type, telemetry findings
 - *AI today:* Validated tools
 - *Guidance to check:* ACC: conduction disturbances after transcatheter aortic valve replacement; ACC/AHA/HRS: bradycardia and conduction delay
-- <sub>`cardio-039`, challenged by a second AI</sub>
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-039`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cancer therapy heart effects</b> (2)</summary>
+<summary><b>Cancer therapy heart effects</b> (5)</summary>
 
 **🔺 Add heart protection or ask for a different regimen before anthracycline chemotherapy?**
 
@@ -327,7 +863,8 @@
 - *It depends on:* planned cumulative dose, baseline ejection fraction, prior chest radiation, hypertension, age, cancer curability
 - *AI today:* Validated tools
 - *Guidance to check:* ASCO: cardiac dysfunction in cancer survivors; AHA: cardio-oncology
-- <sub>`cardio-040`, challenged by a second AI</sub>
+- *Documents:* [Prevention and Monitoring of Cardiac Dysfunction in Survivors of Adult Cancers: American…](https://doi.org/10.1200/jco.2016.70.5400) (2017)
+- <sub>`cardio-040`, reviewed by an AI specialist</sub>
 
 **🔺 Give high-dose steroids now for suspected immune checkpoint inhibitor myocarditis before tests are complete?**
 
@@ -336,12 +873,53 @@
 - *It depends on:* troponin level, new heart block or arrhythmia, muscle weakness, time since infusion, ejection fraction, coronary disease likelihood
 - *AI today:* Early research
 - *Guidance to check:* ASCO: immune-related adverse events; ACC: myocarditis expert consensus
-- <sub>`cardio-041`, challenged by a second AI</sub>
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-041`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, pause or change anthracycline when troponin rises or ejection fraction falls?**
+
+- *When:* Monitor
+- *Options:* Start heart drugs and continue / Pause and recheck / Switch to another cancer regimen / Continue with dexrazoxane
+- *It depends on:* size of fall and repeat scan, absolute ejection fraction, symptoms, dose given and still due, chance of cure, other cancer options
+- *AI today:* Early research
+- *Guidance to check:* ASCO: cardiac dysfunction in cancer survivors; AHA: cardio-oncology
+- *Documents:* [Prevention and Monitoring of Cardiac Dysfunction in Survivors of Adult Cancers: American…](https://doi.org/10.1200/jco.2016.70.5400) (2017)
+- <sub>`cardio-193`, reviewed by an AI specialist</sub>
+
+**🔺 Pause trastuzumab when ejection fraction falls during breast cancer treatment?**
+
+- *When:* Monitor
+- *Options:* Pause and start heart drugs / Continue with heart drugs / Repeat imaging before deciding
+- *It depends on:* size of fall, absolute ejection fraction, symptoms, strain change, cancer stage, repeat measurement
+- *AI today:* Early research
+- *Guidance to check:* ASCO: cardiac dysfunction in cancer survivors; FDA: trastuzumab labeling
+- *Documents:* [Prevention and Monitoring of Cardiac Dysfunction in Survivors of Adult Cancers: American…](https://doi.org/10.1200/jco.2016.70.5400) (2017)
+- <sub>`cardio-087`, reviewed by an AI specialist</sub>
+
+**🟡 Which heart test, if any, for an adult years after chest radiation with no symptoms?**
+
+- *When:* Monitor
+- *Options:* Echocardiogram / Coronary CT or stress imaging / Echocardiogram plus coronary test / Risk factor control only
+- *It depends on:* years since treatment, heart dose and left-sided field, age at treatment, anthracycline exposure, murmur, vascular risk factors
+- *AI today:* Early research
+- *Guidance to check:* ASCO: cardiac dysfunction in cancer survivors; AHA: cardio-oncology
+- *Documents:* [Prevention and Monitoring of Cardiac Dysfunction in Survivors of Adult Cancers: American…](https://doi.org/10.1200/jco.2016.70.5400) (2017)
+- <sub>`cardio-194`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiac amyloidosis</b> (3)</summary>
+<summary><b>Cardiac amyloidosis</b> (6)</summary>
+
+**🔺 Send suspected light-chain heart amyloid to hematology this week, before heart biopsy?**
+
+- *When:* Triage
+- *Options:* Same-week hematology referral and tissue biopsy / Admit to a joint heart and blood center / Bone scan and routine referral
+- *It depends on:* light chain ratio, urine and blood protein study, natriuretic peptide and troponin, blood pressure, kidney protein loss, myeloma signs
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiac amyloidosis expert consensus; AHA: cardiac amyloidosis
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-195`, reviewed by an AI specialist</sub>
 
 **🟡 Test for amyloidosis in an older adult with thick heart walls and heart failure?**
 
@@ -350,16 +928,28 @@
 - *It depends on:* wall thickness, ECG voltage, carpal tunnel history, neuropathy, strain pattern, age and ancestry
 - *AI today:* Authorized product, such as Ultromics EchoGo Amyloidosis
 - *Guidance to check:* ACC: cardiac amyloidosis expert consensus; AHA: cardiac amyloidosis
-- <sub>`cardio-042`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-042`, reviewed by an AI specialist</sub>
 
 **🔺 Biopsy the heart when the bone scan is positive but a monoclonal protein is present?**
 
 - *When:* Diagnose
 - *Options:* Heart biopsy / Fat or marrow biopsy first / Diagnose transthyretin type without biopsy
 - *It depends on:* light chain ratio, kidney function, bone scan grade, monoclonal protein type, bleeding risk, hematology view
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC: cardiac amyloidosis expert consensus; AHA: cardiac amyloidosis
-- <sub>`cardio-043`, challenged by a second AI</sub>
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-043`, reviewed by an AI specialist</sub>
+
+**🔺 Anticoagulate cardiac amyloidosis in normal rhythm?**
+
+- *When:* Choose treatment
+- *Options:* Start anticoagulant / Longer rhythm monitoring / Transesophageal echo, then decide / No anticoagulant
+- *It depends on:* left atrial contraction and appendage flow, amyloid type, monitor findings, prior stroke, bleeding tendency, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiac amyloidosis expert consensus; AHA: cardiac amyloidosis
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-196`, reviewed by an AI specialist</sub>
 
 **🔺 Which disease-modifying drug to start for transthyretin cardiac amyloidosis?**
 
@@ -368,7 +958,18 @@
 - *It depends on:* functional class and stage, hereditary or wild type, neuropathy, kidney function, life expectancy and frailty, cost and coverage
 - *AI today:* Early research
 - *Guidance to check:* ACC: cardiac amyloidosis expert consensus; FDA: tafamidis, acoramidis and vutrisiran labeling
-- <sub>`cardio-137`, draft</sub>
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-137`, reviewed by an AI specialist</sub>
+
+**🔺 Switch or add a second drug when transthyretin heart amyloid worsens on treatment?**
+
+- *When:* Monitor
+- *Options:* Continue and treat other causes / Switch to a gene-silencing drug / Combine stabilizer and silencer / Move to comfort-focused care
+- *It depends on:* admissions, natriuretic peptide and diuretic dose trend, walk distance, transthyretin level, nerve disease, other cause such as valve or rhythm
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiac amyloidosis expert consensus; FDA: tafamidis, acoramidis and vutrisiran labeling
+- *Documents:* [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the…](https://doi.org/10.1016/j.jacc.2022.11.022) (2023)
+- <sub>`cardio-197`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -380,15 +981,26 @@
 - *When:* Triage
 - *Options:* Immediate angiography / Delayed angiography after neurologic recovery / No angiography
 - *It depends on:* first rhythm, ECG after return of pulse, shock or electrical instability, chest pain before arrest, coma and outlook, other cause found
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* AHA: post-cardiac arrest care; ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
 - *Also faced in:* [Critical care](critical-care.md), [Emergency medicine](emergency-medicine.md)
-- <sub>`cardio-138`, draft</sub>
+- <sub>`cardio-138`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiac disease in pregnancy</b> (1)</summary>
+<summary><b>Cardiac disease in pregnancy</b> (5)</summary>
+
+**🔺 Go straight to coronary angiography for a suspected heart attack in pregnancy or after birth?**
+
+- *When:* Choose tests
+- *Options:* immediate angiography / monitor and treat with drugs first / CT angiography when stable
+- *It depends on:* ST elevation, continuing pain or shock, chance of artery tear, weeks of pregnancy, troponin trend, ventricle movement on echo
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiovascular considerations in pregnancy; ACOG: pregnancy and heart disease
+- *Documents:* [Acute Coronary Syndromes in Premenopausal Women: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001416) (2026)
+- <sub>`cardio-198`, reviewed by an AI specialist</sub>
 
 **🔺 Is this heart condition too risky for pregnancy or for delivery at a local hospital?**
 
@@ -397,35 +1009,128 @@
 - *It depends on:* lesion type, ejection fraction, pulmonary pressure, aortic size, mechanical valve, functional class
 - *AI today:* Validated tools
 - *Guidance to check:* ACOG: pregnancy and heart disease; AHA: cardiovascular considerations in pregnancy
-- <sub>`cardio-044`, challenged by a second AI</sub>
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019); [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-044`, reviewed by an AI specialist</sub>
+
+**🔺 Change heart failure drugs before conception, or once pregnancy is confirmed?**
+
+- *When:* Choose treatment
+- *Options:* change to pregnancy-safe drugs before conception and recheck echo / stop harmful drugs at first positive test / advise delay while the heart recovers
+- *It depends on:* ejection fraction and recent change, current drug list, weeks of pregnancy, blood pressure, kidney function, planned or unplanned pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ACOG: pregnancy and heart disease
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019)
+- <sub>`cardio-199`, reviewed by an AI specialist</sub>
+
+**🔺 Shock or use drugs for new atrial fibrillation or flutter in pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* immediate shock with fetal monitoring / slow the rate and anticoagulate / drug to restore rhythm
+- *It depends on:* blood pressure and lung fluid, hours since onset, pre-excitation on ECG, valve disease, clot risk, thyroid tests
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmias during pregnancy
+- *Documents:* [2023 HRS expert consensus statement on the management of arrhythmias during pregnancy](https://doi.org/10.1016/j.hrthm.2023.05.017) (2023)
+- <sub>`cardio-200`, reviewed by an AI specialist</sub>
+
+**🟡 Which contraception is safest for a woman with serious heart disease?**
+
+- *When:* Choose treatment
+- *Options:* implant or hormonal coil / copper coil / progestin-only method / permanent method for patient or partner
+- *It depends on:* clot risk or mechanical valve, lung pressure, Fontan circulation, anticoagulant or lung vessel drug, heavy periods, wish for later pregnancy
+- *AI today:* Early research
+- *Guidance to check:* CDC: medical eligibility for contraceptive use; ACC/AHA: adults with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-201`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiac sarcoidosis</b> (2)</summary>
+<summary><b>Cardiac sarcoidosis</b> (5)</summary>
 
-**🟡 Look for cardiac sarcoidosis in a younger adult with unexplained heart block?**
+**🔺 Look for cardiac sarcoidosis in a younger adult with unexplained heart block?**
 
 - *When:* Choose tests
 - *Options:* Cardiac MRI and PET before pacemaker / Pacemaker first, imaging later / Chest CT for biopsy site / No further search
 - *It depends on:* age, lung or skin sarcoidosis, ventricular arrhythmia, ejection fraction, MRI scar pattern, Lyme exposure
 - *AI today:* Early research
 - *Guidance to check:* HRS: arrhythmias in cardiac sarcoidosis; AHA: cardiac sarcoidosis
-- <sub>`cardio-045`, challenged by a second AI</sub>
+- *Documents:* [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001240) (2024)
+- <sub>`cardio-045`, reviewed by an AI specialist</sub>
 
 **🔺 Implant a defibrillator instead of a pacemaker for heart block from cardiac sarcoidosis?**
 
 - *When:* Choose treatment
-- *Options:* Defibrillator with pacing / Pacemaker alone / Temporary pacing while treating inflammation
+- *Options:* Defibrillator with pacing / Defibrillator with resynchronization pacing / Pacemaker alone / Temporary pacing while treating inflammation
 - *It depends on:* ejection fraction, MRI scar, PET inflammation, ventricular tachycardia, fainting, planned immunosuppression
 - *AI today:* Early research
 - *Guidance to check:* HRS: arrhythmias in cardiac sarcoidosis; ACC/AHA/HRS: ventricular arrhythmias
-- <sub>`cardio-046`, challenged by a second AI</sub>
+- *Documents:* [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001240) (2024); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-046`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a defibrillator in cardiac sarcoidosis when ejection fraction is only mildly low?**
+
+- *When:* Choose treatment
+- *Options:* Implant defibrillator / Electrophysiology study / Treat inflammation and recheck
+- *It depends on:* MRI scar extent, fainting, nonsustained ventricular tachycardia, pacing need, right ventricle involvement, ejection fraction after treatment
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: arrhythmias in cardiac sarcoidosis
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018); [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001240) (2024)
+- <sub>`cardio-202`, reviewed by an AI specialist</sub>
+
+**🔺 Start steroids for suspected cardiac sarcoidosis without tissue proof?**
+
+- *When:* Choose treatment
+- *Options:* Steroids now / Biopsy first / Steroids plus steroid-sparing drug / Watch with repeat PET
+- *It depends on:* likelihood of diagnosis, PET inflammation, heart block or ventricular arrhythmia, ejection fraction, tuberculosis and infection tests, biopsy site elsewhere
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiac sarcoidosis; HRS: arrhythmias in cardiac sarcoidosis
+- *Documents:* [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001240) (2024)
+- <sub>`cardio-203`, reviewed by an AI specialist</sub>
+
+**🔺 Taper, hold or step up immune treatment after a repeat PET in cardiac sarcoidosis?**
+
+- *When:* Monitor
+- *Options:* Taper steroid / Add methotrexate or similar / Add TNF blocker / Repeat PET after better preparation
+- *It depends on:* PET change and diet preparation, arrhythmia burden, ejection fraction trend, steroid harms, infection, current second drug
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiac sarcoidosis
+- *Documents:* [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American…](https://doi.org/10.1161/cir.0000000000001240) (2024)
+- <sub>`cardio-204`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiogenic shock</b> (2)</summary>
+<summary><b>Cardiogenic shock</b> (9)</summary>
+
+**🔺 Is this child's vomiting and fast breathing cardiogenic shock rather than dehydration or sepsis?**
+
+- *When:* Triage
+- *Options:* Bedside echo before more fluid / Small fluid doses with recheck / Treat as sepsis and call cardiology
+- *It depends on:* liver size, heart rate out of proportion to fever, gallop or murmur, worse after fluid, chest X-ray heart size, lactate
+- *AI today:* Early research
+- *Guidance to check:* AHA: pediatric cardiogenic shock
+- *Documents:* [Surviving Pediatric Cardiogenic Shock: Clinical Approach, Improving Outcomes, and Future…](https://doi.org/10.1161/cir.0000000000001461) (2026)
+- <sub>`cardio-205`, reviewed by an AI specialist</sub>
+
+**🔺 Transfer a patient in cardiogenic shock to a shock center now, or place a pump first?**
+
+- *When:* Triage
+- *Options:* Transfer now on drugs / Place pump locally, then transfer / Shock center team travels to the patient / Stay with local care
+- *It depends on:* shock stage and speed of decline, travel time, local pump skill, arrest and brain state, coronary artery to open, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiogenic shock clinical guidance; SCAI: cardiogenic shock stages
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-206`, reviewed by an AI specialist</sub>
+
+**🔺 Place a lung artery catheter in cardiogenic shock, or steer by echo and lactate?**
+
+- *When:* Choose tests
+- *Options:* Catheter now / Bedside echo, lactate and central line first / Catheter if no response in hours
+- *It depends on:* shock stage and trend, right heart function, doubt about the shock type, pump planned, lactate response, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiogenic shock clinical guidance; SCAI: cardiogenic shock stages
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-207`, reviewed by an AI specialist</sub>
 
 **🔺 Is this heart failure patient entering cardiogenic shock and needing a shock team call?**
 
@@ -434,7 +1139,19 @@
 - *It depends on:* lactate, blood pressure trend, urine output, cool limbs, mental state, vasopressor need
 - *AI today:* Validated tools
 - *Guidance to check:* SCAI: cardiogenic shock stages; AHA: cardiogenic shock
-- <sub>`cardio-047`, challenged by a second AI</sub>
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-047`, reviewed by an AI specialist</sub>
+
+**🔺 Which drug first for cardiogenic shock: vasopressor, inotrope or both?**
+
+- *When:* Choose treatment
+- *Options:* Norepinephrine / Dobutamine or milrinone / Both together / Vasodilator if pressure allows
+- *It depends on:* mean blood pressure, cool or warm limbs, heart rate and arrhythmia, kidney function, right heart function, outflow obstruction on echo
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiogenic shock clinical guidance; AHA: cardiogenic shock
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- *Also faced in:* [Critical care](critical-care.md)
+- <sub>`cardio-208`, reviewed by an AI specialist</sub>
 
 **🔺 Which temporary pump, if any, should support cardiogenic shock not responding to drugs?**
 
@@ -443,12 +1160,72 @@
 - *It depends on:* cause of shock, right ventricle function, oxygenation, leg artery disease, neurologic state after arrest, exit plan
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: acute coronary syndromes; SCAI: cardiogenic shock stages
-- <sub>`cardio-048`, challenged by a second AI</sub>
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- *Also faced in:* [Critical care](critical-care.md)
+- <sub>`cardio-048`, reviewed by an AI specialist</sub>
+
+**🔺 Is dark urine on a catheter heart pump from a bad position, a clot or too high a speed?**
+
+- *When:* Monitor
+- *Options:* Reposition under echo / Lower speed and restore filling / Adjust blood thinner for suspected clot / Exchange or remove pump
+- *It depends on:* pump position on echo, suction alarms and motor current, plasma free hemoglobin, filling pressures, right heart function, blood thinner level
+- *AI today:* Early research
+- *Guidance to check:* SCAI: percutaneous mechanical circulatory support; FDA: catheter heart pump safety notices
+- <sub>`cardio-209`, reviewed by an AI specialist</sub>
+
+**🔺 Move, bypass or remove a temporary heart pump when the leg turns cold?**
+
+- *When:* Monitor
+- *Options:* Add a line feeding the lower leg / Move pump to another site / Remove pump and repair artery
+- *It depends on:* Doppler signals, feeling and movement in the foot, dependence on the pump, catheter size, vasopressor dose, other access sites
+- *AI today:* Early research
+- *Guidance to check:* ACC: cardiogenic shock clinical guidance; SCAI: percutaneous mechanical circulatory support
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-210`, reviewed by an AI specialist</sub>
+
+**🔺 Stop temporary heart support when recovery, transplant and long-term pump all look impossible?**
+
+- *When:* Hand over and follow up
+- *Options:* Withdraw with comfort care / Time-limited trial with agreed end point / Second opinion from transplant center first
+- *It depends on:* brain recovery, organ failure trend, transplant center opinion, days on support, patient's known wishes, family view
+- *AI today:* Human judgment
+- *Guidance to check:* ACC: cardiogenic shock clinical guidance; AHA: palliative care in cardiovascular disease
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-211`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Cardiovascular prevention</b> (1)</summary>
+<summary><b>Cardiovascular prevention</b> (6)</summary>
+
+**🟡 Start a statin early in HIV or chronic inflammatory disease despite a low risk score?**
+
+- *When:* Prevent and screen
+- *Options:* Start a statin that fits current drugs / Scan for coronary calcium first / Follow the standard risk threshold
+- *It depends on:* age, 10-year risk estimate, HIV drug interactions, disease activity, LDL cholesterol, muscle or liver disease
+- *AI today:* Early research
+- *Guidance to check:* NIH: statin therapy in people with HIV; ACC/AHA: dyslipidemia
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-212`, reviewed by an AI specialist</sub>
+
+**🟡 Start a statin under age 40 when 10-year risk is low but 30-year risk is high?**
+
+- *When:* Prevent and screen
+- *Options:* Lifestyle and recheck / Start a statin / Test lipoprotein(a) or scan the arteries first
+- *It depends on:* 30-year risk estimate, LDL cholesterol, early heart disease in family, lipoprotein(a), smoking and blood pressure, pregnancy plans
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: dyslipidemia; ACC/AHA: primary prevention
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-213`, reviewed by an AI specialist</sub>
+
+**🟡 Start heart risk checks early after preeclampsia or menopause before 45?**
+
+- *When:* Prevent and screen
+- *Options:* Yearly blood pressure, cholesterol and glucose checks / One check, then the usual schedule / Early risk clinic referral
+- *It depends on:* type and severity of pregnancy complication, blood pressure now, cholesterol and A1c, smoking, family history, breastfeeding or pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* AHA: pregnancy complications and heart risk; AHA: menopause and heart risk
+- <sub>`cardio-214`, reviewed by an AI specialist</sub>
 
 **🟡 Start or stop low-dose aspirin in an adult with no known cardiovascular disease?**
 
@@ -457,21 +1234,52 @@
 - *It depends on:* age, bleeding history, 10-year cardiovascular risk, coronary calcium score, anticoagulant or NSAID use
 - *AI today:* Validated tools
 - *Guidance to check:* USPSTF: aspirin for primary prevention; ACC/AHA: primary prevention
-- <sub>`cardio-049`, challenged by a second AI</sub>
+- *Documents:* [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026)
+- <sub>`cardio-049`, reviewed by an AI specialist</sub>
+
+**🟡 Test the heart before a middle-aged adult without symptoms starts hard endurance training?**
+
+- *When:* Prevent and screen
+- *Options:* Symptom and risk review only / Exercise ECG / Coronary calcium scan / Gradual training without tests
+- *It depends on:* symptoms on effort, known heart disease or diabetes, family sudden death, current activity level, risk factors, planned intensity
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: sports participation with heart abnormalities; ACC: masters athletes
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1161/cir.0000000000001297) (2025); [Masters Athletes With Abnormal Cardiovascular Findings: A Clinical Consensus Statement of the…](https://doi.org/10.1016/j.jacc.2026.03.025) (2026)
+- <sub>`cardio-215`, reviewed by an AI specialist</sub>
+
+**🟡 Add an obesity drug to prevent heart events in vascular disease without diabetes?**
+
+- *When:* Choose treatment
+- *Options:* Semaglutide / Another obesity drug / Lifestyle program first / Bariatric surgery referral
+- *It depends on:* body mass index, past pancreatitis or gallstones, family medullary thyroid cancer, eye disease, muscle loss or frailty, coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: semaglutide label for heart risk; ACC: medical weight management
+- *Documents:* [Obesity and Cardiovascular Disease: An Obesity Medicine Association (OMA) Clinical Practice…](https://doi.org/10.1016/j.obpill.2026.100283) (2026)
+- <sub>`cardio-216`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chest pain</b> (2)</summary>
+<summary><b>Chest pain</b> (5)</summary>
 
-**🟡 Send home a chest pain patient after early high-sensitivity troponin tests?**
+**🟡 Refer a child or teenager with chest pain for heart tests?**
+
+- *When:* Triage
+- *Options:* reassure without tests / ECG then decide / same-day troponin and echocardiogram / exercise test with cardiology
+- *It depends on:* pain on exertion, fainting or palpitations, recent viral illness, past Kawasaki disease, family sudden death, exam and ECG
+- *AI today:* Early research
+- *Guidance to check:* ACC: pediatric echocardiography appropriate use
+- <sub>`cardio-217`, reviewed by an AI specialist</sub>
+
+**🔺 Send home a chest pain patient after early high-sensitivity troponin tests?**
 
 - *When:* Triage
 - *Options:* Discharge with follow-up / Third troponin and observe / Test before discharge / Admit
 - *It depends on:* troponin values and change, time since pain onset, ECG, risk score, known coronary disease, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: evaluation of chest pain; ACC: acute chest pain in the emergency department pathway
-- <sub>`cardio-139`, draft</sub>
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`cardio-139`, reviewed by an AI specialist</sub>
 
 **🟡 Use CT coronary angiography or stress imaging first for stable chest pain without known disease?**
 
@@ -480,21 +1288,43 @@
 - *It depends on:* age, pretest probability, kidney function, heart rate and rhythm, ability to exercise, prior calcium score
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: evaluation of chest pain
-- <sub>`cardio-050`, challenged by a second AI</sub>
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`cardio-050`, reviewed by an AI specialist</sub>
+
+**🔺 Is sharp chest pain with widespread ST elevation pericarditis or a blocked artery?**
+
+- *When:* Diagnose
+- *Options:* Emergency angiography / Bedside echocardiogram and repeat ECG / Treat as pericarditis
+- *It depends on:* pain with breathing or posture, rub, ST changes in opposite leads, troponin, wall motion on echo, risk factors and age
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: evaluation of chest pain; ACC: pericarditis
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and…](https://doi.org/10.1016/j.jacc.2025.05.023) (2025)
+- <sub>`cardio-218`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for surgery when CT finds a coronary artery arising from the wrong side?**
+
+- *When:* Choose treatment
+- *Options:* Surgical referral / Stress imaging, then decide / Limit hard exercise and follow / No limits
+- *It depends on:* left or right artery, course between the great vessels, slit opening or path inside the wall, fainting or pain on effort, stress test, age and sport
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adult congenital heart disease; AHA/ACC: sports participation with heart abnormalities
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1161/cir.0000000000001297) (2025); [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-219`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Chronic coronary disease</b> (7)</summary>
+<summary><b>Chronic coronary disease</b> (13)</summary>
 
 **🟡 Choose PET, SPECT, stress echocardiogram or stress MRI in known coronary disease?**
 
 - *When:* Choose tests
 - *Options:* PET / SPECT / Stress echocardiogram / Stress MRI
 - *It depends on:* body size, left bundle branch block, ability to exercise, kidney function, implanted device, prior bypass
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC: multimodality imaging appropriate use; ACC/AHA: evaluation of chest pain
-- <sub>`cardio-051`, challenged by a second AI</sub>
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`cardio-051`, reviewed by an AI specialist</sub>
 
 **🟡 Is a moderate narrowing on CT coronary angiography limiting blood flow enough for catheterization?**
 
@@ -503,8 +1333,29 @@
 - *It depends on:* stenosis location, plaque features, CT-derived flow value, symptoms, calcium burden, image quality
 - *AI today:* Authorized product, such as HeartFlow FFRct Analysis
 - *Guidance to check:* ACC/AHA: evaluation of chest pain; SCCT: CT coronary angiography reporting
+- *Documents:* [SCCT, SCAI release consensus document on FFR-CT for coronary disease](https://www.auntminnie.com/clinical-news/ct/news/15826874/scct-scai-release-consensus-document-on-ffrct-for-coronary-disease); [CAD-RADS™ 2.0 - 2022 Coronary Artery Disease-Reporting and Data System: An Expert Consensus…](https://doi.org/10.1016/j.jcct.2022.07.002) (2022)
 - *Also faced in:* [Radiology](radiology.md)
-- <sub>`cardio-052`, challenged by a second AI</sub>
+- <sub>`cardio-052`, reviewed by an AI specialist</sub>
+
+**🟡 Add low-dose colchicine to lower the chance of another heart event?**
+
+- *When:* Choose treatment
+- *Options:* Do not add / Add colchicine / Reach LDL and blood pressure goals first
+- *It depends on:* kidney function, liver disease, interacting drugs such as clarithromycin, blood count, LDL cholesterol at goal, bowel symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: chronic coronary disease; FDA: colchicine label for heart disease
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-220`, reviewed by an AI specialist</sub>
+
+**🔺 Bypass, stent or drugs alone when severe coronary disease comes with a weak left ventricle?**
+
+- *When:* Choose treatment
+- *Options:* Bypass surgery / Stenting / Heart failure drugs first, then reassess
+- *It depends on:* ejection fraction, angina, left main or three-vessel disease, live muscle on imaging, surgical risk, response to heart failure drugs
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; ACC/AHA/HFSA: heart failure
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
+- <sub>`cardio-221`, reviewed by an AI specialist</sub>
 
 **🔺 Stent, bypass or drugs alone for stable multivessel coronary disease?**
 
@@ -513,34 +1364,78 @@
 - *It depends on:* left main disease, diabetes, ejection fraction, anatomical complexity, angina on drugs, surgical risk
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; ACC/AHA: chronic coronary disease
-- <sub>`cardio-053`, challenged by a second AI</sub>
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023); [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
+- <sub>`cardio-053`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a stent that has narrowed again with a drug-coated balloon, another stent or bypass?**
+
+- *When:* Choose treatment
+- *Options:* Drug-coated balloon / New drug-eluting stent / Bypass surgery / Drugs and watch
+- *It depends on:* cause on artery-wall imaging, number of stent layers, left main site, diabetes, vessel size, angina or heart attack
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; FDA: drug-coated coronary balloon approval
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
+- <sub>`cardio-222`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug comes next when angina continues on the first angina drug?**
+
+- *When:* Choose treatment
+- *Options:* Add or swap in a calcium channel blocker or beta blocker / Add a long-acting nitrate / Add ranolazine / Refer for angiography
+- *It depends on:* resting pulse, blood pressure, ejection fraction, ankle swelling or constipation, QT interval and interacting drugs, erectile drug use
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: chronic coronary disease; FDA: ranolazine label
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-223`, reviewed by an AI specialist</sub>
+
+**🔺 Which option next for disabling angina when drugs fail and no artery can be opened?**
+
+- *When:* Choose treatment
+- *Options:* External counterpulsation / Spinal cord stimulation / Coronary sinus device in a trial / Rehabilitation with pain and drug review
+- *It depends on:* second opinion on anatomy, spasm or small vessel testing done, ejection fraction, spine or leg artery disease, mood and pain coping, travel to a center
+- *AI today:* Early research
+- *Guidance to check:* CCS: refractory angina; ACC/AHA: chronic coronary disease
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-224`, reviewed by an AI specialist</sub>
+
+**🟡 Which single antiplatelet drug for the long term once the two-drug course after a stent ends?**
+
+- *When:* Choose treatment
+- *Options:* Aspirin / Clopidogrel / Ticagrelor
+- *It depends on:* ulcer or bleeding history, prior stroke, stent complexity, diabetes, interacting drugs, cost
+- *AI today:* Early research
+- *Guidance to check:* ACC: antiplatelet therapy in atherosclerotic disease; ACC/AHA: chronic coronary disease
+- *Documents:* [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026); [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-225`, reviewed by an AI specialist</sub>
 
 **🔺 Use imaging inside the artery to guide this stent, or rely on the angiogram alone?**
 
 - *When:* Dose and deliver
 - *Options:* Intravascular ultrasound / Optical coherence tomography / Angiogram alone
 - *It depends on:* left main site, lesion length, calcium, branch point, kidney function, previous stent failure
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; ACC/AHA: acute coronary syndromes
-- <sub>`cardio-054`, challenged by a second AI</sub>
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022); [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-054`, reviewed by an AI specialist</sub>
 
 **🟡 Repeat stress testing after a stent or bypass when the patient has no symptoms?**
 
 - *When:* Monitor
 - *Options:* No routine test / Stress imaging / Coronary CT angiography
 - *It depends on:* time since procedure, incomplete treatment, left main stent, ejection fraction change, occupation, activity level
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: chronic coronary disease; ACC: multimodality imaging appropriate use
-- <sub>`cardio-055`, challenged by a second AI</sub>
+- *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-055`, reviewed by an AI specialist</sub>
 
 **🟡 Stop antiplatelet drugs in stable coronary disease when an anticoagulant is needed for life?**
 
 - *When:* Monitor
 - *Options:* Anticoagulant alone / Anticoagulant plus one antiplatelet drug / Review at a set date
 - *It depends on:* time since stent or heart attack, stent complexity, bleeding history, stroke risk, vascular disease elsewhere
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: chronic coronary disease; ACC/AHA/ACCP/HRS: atrial fibrillation
-- <sub>`cardio-056`, challenged by a second AI</sub>
+- *Documents:* [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026); [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-056`, reviewed by an AI specialist</sub>
 
 **🟡 Refer to center-based or home-based cardiac rehabilitation after a heart attack or stent?**
 
@@ -549,12 +1444,13 @@
 - *It depends on:* travel and work limits, exercise risk, insurance coverage, frailty, home support, technology access
 - *AI today:* Early research
 - *Guidance to check:* AHA/ACC: home-based cardiac rehabilitation; CMS: cardiac rehabilitation coverage
-- <sub>`cardio-057`, challenged by a second AI</sub>
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
+- <sub>`cardio-057`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Congenital heart disease</b> (4)</summary>
+<summary><b>Congenital heart disease</b> (11)</summary>
 
 **🟡 Send a child with a heart murmur for cardiac testing, or reassure the family?**
 
@@ -563,40 +1459,122 @@
 - *It depends on:* age, murmur features, symptoms with exertion, growth and feeding, family history, blood pressure in arms and legs
 - *AI today:* Validated tools
 - *Guidance to check:* ACC: pediatric echocardiography appropriate use
-- <sub>`cardio-058`, challenged by a second AI</sub>
+- <sub>`cardio-058`, reviewed by an AI specialist</sub>
 
-**🔺 Close an atrial septal defect found in adulthood?**
+**🔺 Move noncardiac surgery in congenital heart disease to a specialist center?**
 
-- *When:* Choose treatment
-- *Options:* Catheter closure / Surgical closure / Catheterization first / Do not close
-- *It depends on:* shunt size, right heart enlargement, pulmonary vascular resistance, defect type, oxygen level with exercise, symptoms
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: adults with congenital heart disease
-- <sub>`cardio-059`, challenged by a second AI</sub>
+- *When:* Judge risk and stage
+- *Options:* transfer to congenital heart center / operate locally with congenital team advice / operate locally as usual
+- *It depends on:* lesion complexity, single ventricle or lung pressure, ventricle function, low oxygen, urgency, type of surgery, child or adult
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease; AHA: noncardiac surgery in children with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026); [Perioperative Considerations for Pediatric Patients With Congenital Heart Disease Presenting…](https://doi.org/10.1161/hcq.0000000000000113) (2023)
+- <sub>`cardio-226`, reviewed by an AI specialist</sub>
 
 **🔺 Close a ventricular septal defect in an infant now or wait for it to shrink?**
 
 - *When:* Choose treatment
 - *Options:* Surgical closure / Diuretics and higher-calorie feeds with review / Observe / Catheterization first
 - *It depends on:* weight gain, breathing and feeding effort, defect size and site, lung pressure, aortic valve leak, response to diuretics
-- *AI today:* Validated tools
-- *Guidance to check:* AAP: congenital heart disease follow-up; STS: congenital heart surgery
-- <sub>`cardio-060`, challenged by a second AI</sub>
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`cardio-060`, reviewed by an AI specialist</sub>
+
+**🔺 Close an atrial septal defect found in adulthood?**
+
+- *When:* Choose treatment
+- *Options:* Catheter closure / Surgical closure / Catheterization and lung vessel drugs first then retest / Do not close
+- *It depends on:* shunt size, right heart enlargement, pulmonary vascular resistance, defect type, oxygen level with exercise, left heart stiffness, symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-059`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for transplant or keep treating when a right ventricle pumping to the body, or a Fontan heart, fails?**
+
+- *When:* Choose treatment
+- *Options:* heart transplant assessment / heart and liver transplant assessment / fix leak, rhythm or narrowing first / drugs and palliative care
+- *It depends on:* symptoms and exercise capacity, valve leak, arrhythmia, protein loss from the gut, liver scarring, antibodies and past operations
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease; AHA: heart failure in children with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026); [Evaluation and Management of Chronic Heart Failure in Children and Adolescents With Congenital…](https://doi.org/10.1161/cir.0000000000001245) (2024)
+- <sub>`cardio-227`, reviewed by an AI specialist</sub>
+
+**🔺 Reopen an aortic coarctation that has narrowed again in an adult?**
+
+- *When:* Choose treatment
+- *Options:* stent or balloon / surgery / blood pressure drugs and repeat imaging
+- *It depends on:* arm to leg pressure difference, blood pressure at rest and exercise, narrowing and side vessels on CT or MRI, aneurysm at repair site, ventricle thickness, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-228`, reviewed by an AI specialist</sub>
+
+**🔺 Shock, slow or ablate a new fast atrial rhythm in an adult with Fontan circulation?**
+
+- *When:* Choose treatment
+- *Options:* urgent shock if unstable / exclude clot then restore rhythm / slow the rate while calling the congenital center / plan ablation
+- *It depends on:* blood pressure and symptoms, hours since onset, clot on transesophageal echo, anticoagulant use, ventricle function, past ablation
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-229`, reviewed by an AI specialist</sub>
+
+**🔺 Start lung vessel drugs in an adult with Eisenmenger syndrome?**
+
+- *When:* Choose treatment
+- *Options:* start one lung vessel drug / start two drugs / supportive care and iron only / refer for transplant assessment
+- *It depends on:* walking distance and symptoms, oxygen level at rest and exercise, right heart function, iron level, liver function, pregnancy potential
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease; AHA: pulmonary hypertension in congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026); [Pulmonary Hypertension in Congenital Heart Disease: A Scientific Statement From the American…](https://doi.org/10.1161/hhf.0000000000000080) (2023)
+- <sub>`cardio-230`, reviewed by an AI specialist</sub>
 
 **🔺 When to replace a leaking pulmonary valve after childhood repair of tetralogy of Fallot?**
 
 - *When:* Choose treatment
-- *Options:* Transcatheter valve / Surgical valve / Continue MRI surveillance
-- *It depends on:* right ventricular volume on MRI, exercise capacity, arrhythmia, QRS width, pregnancy plans, valve anatomy
-- *AI today:* Validated tools
+- *Options:* Transcatheter valve / Surgical valve / Continue MRI surveillance / Ablate arrhythmia with valve replacement
+- *It depends on:* symptoms, right ventricular end-systolic volume on MRI, exercise capacity, arrhythmia, QRS width, pregnancy plans, valve anatomy
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: adults with congenital heart disease; SCMR: congenital heart disease imaging
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
 - *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
-- <sub>`cardio-061`, challenged by a second AI</sub>
+- <sub>`cardio-061`, reviewed by an AI specialist</sub>
+
+**🔺 Remove blood for a very high red cell count in Eisenmenger syndrome?**
+
+- *When:* Monitor
+- *Options:* fluids and treat iron lack / one careful blood removal with fluid replacement / no treatment
+- *It depends on:* headache or blurred vision, dehydration, iron level, hematocrit, bleeding or clot history, planned surgery
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-231`, reviewed by an AI specialist</sub>
+
+**🟡 Which liver checks, and how often, after Fontan surgery?**
+
+- *When:* Monitor
+- *Options:* ultrasound with tumor marker on a schedule / add liver MRI / liver biopsy or specialist review
+- *It depends on:* years since surgery, platelet count, venous pressure, past liver nodule, alcohol or hepatitis, liver stiffness
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adults with congenital heart disease; AHA: Fontan circulation
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-232`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Coronary procedure complications</b> (3)</summary>
+<summary><b>Coronary procedure complications</b> (6)</summary>
+
+**🔺 Call a surgeon tonight for a tight, swollen forearm after a wrist-access heart procedure?**
+
+- *When:* Triage
+- *Options:* Surgical review now / Pressure cuff and marked hourly checks / Stop or reverse blood thinners and scan
+- *It depends on:* pain on finger stretch, numbness or weakness, swelling spreading above the elbow, hand color, blood thinners still running, ultrasound result
+- *AI today:* Early research
+- *Guidance to check:* AHA: peripheral artery disease in acute care
+- *Documents:* [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`cardio-233`, reviewed by an AI specialist</sub>
 
 **🔺 Go back to the catheter lab for new chest pain in the hours after a stent?**
 
@@ -605,7 +1583,8 @@
 - *It depends on:* ECG change from after the procedure, blood pressure, missed antiplatelet doses, stent result, side branch loss, pain character
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; SCAI: catheterization laboratory best practices
-- <sub>`cardio-062`, challenged by a second AI</sub>
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
+- <sub>`cardio-062`, reviewed by an AI specialist</sub>
 
 **🔺 Is low blood pressure after a coronary procedure from hidden bleeding, tamponade or a closed artery?**
 
@@ -614,7 +1593,27 @@
 - *It depends on:* access site, back or groin pain, hemoglobin trend, neck veins, bedside echo, ECG change
 - *AI today:* Early research
 - *Guidance to check:* SCAI: catheterization laboratory best practices; ACC/AHA/SCAI: coronary artery revascularization
-- <sub>`cardio-063`, challenged by a second AI</sub>
+- *Documents:* [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`cardio-063`, reviewed by an AI specialist</sub>
+
+**🔺 Inject, press, repair or watch a false aneurysm in the groin after a catheter procedure?**
+
+- *When:* Choose treatment
+- *Options:* Ultrasound-guided thrombin injection / Ultrasound-guided compression / Surgical repair / Watch with repeat scan
+- *It depends on:* size, neck width and length, growth or skin threat, infection, leg nerve or blood flow problem, anticoagulant need
+- *AI today:* Early research
+- *Guidance to check:* AHA: peripheral artery disease in acute care
+- *Documents:* [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`cardio-234`, reviewed by an AI specialist</sub>
+
+**🔺 Seal a torn coronary artery in the lab with a balloon, covered stent, coil or surgery?**
+
+- *When:* Choose treatment
+- *Options:* Long balloon inflation / Covered stent / Coil or fat plug for a small branch / Emergency surgery
+- *It depends on:* size of leak, tamponade, site and branch loss, wire or stent cause, heparin on board, surgeon on site
+- *AI today:* Early research
+- *Guidance to check:* SCAI: catheterization laboratory best practices
+- <sub>`cardio-235`, reviewed by an AI specialist</sub>
 
 **🔺 Delay coronary angiography because of poor kidney function, or go ahead with precautions?**
 
@@ -623,12 +1622,23 @@
 - *It depends on:* urgency, eGFR, recent contrast, volume status, diabetes, chance the result changes treatment
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; ACR: contrast media
-- <sub>`cardio-064`, challenged by a second AI</sub>
+- *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
+- <sub>`cardio-064`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Dilated cardiomyopathy</b> (2)</summary>
+<summary><b>Dilated cardiomyopathy</b> (7)</summary>
+
+**🟡 Start heart drugs in a boy with Duchenne before ejection fraction falls?**
+
+- *When:* Prevent and screen
+- *Options:* ACE inhibitor now / ACE inhibitor plus mineralocorticoid blocker / Wait for scar or falling function
+- *It depends on:* age, MRI scar or strain change, blood pressure, resting heart rate, kidney test that ignores muscle mass, potassium
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiac care in neuromuscular disease; CDC: Duchenne muscular dystrophy care
+- *Documents:* [Cardiac treatment for Duchenne muscular dystrophy: consensus recommendations from the ACTION…](https://doi.org/10.1017/s1047951125000587) (2025); [Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone…](https://doi.org/10.1016/s1474-4422%2818%2930025-5) (2018)
+- <sub>`cardio-236`, reviewed by an AI specialist</sub>
 
 **🟡 Send a gene panel in dilated cardiomyopathy when an acquired cause is also present?**
 
@@ -637,7 +1647,26 @@
 - *It depends on:* family history, age at onset, conduction disease, alcohol or chemotherapy exposure, MRI scar pattern, children or siblings at risk
 - *AI today:* Validated tools
 - *Guidance to check:* HFSA: genetic evaluation of cardiomyopathy; AHA: genetic testing for inherited cardiovascular disease
-- <sub>`cardio-065`, challenged by a second AI</sub>
+- <sub>`cardio-065`, reviewed by an AI specialist</sub>
+
+**🟡 Test for Chagas disease in unexplained heart muscle disease or heart block?**
+
+- *When:* Choose tests
+- *Options:* Two different antibody tests / Test and refer for antiparasitic treatment review / No test
+- *It depends on:* birth or long stay in Latin America, mother's origin, bundle branch block, apical aneurysm, stroke, planned immune suppression
+- *AI today:* Early research
+- *Guidance to check:* AHA: Chagas cardiomyopathy; CDC: Chagas disease
+- *Documents:* [Chagas Cardiomyopathy: An Update of Current Clinical Knowledge and Management: A Scientific…](https://doi.org/10.1161/cir.0000000000000599) (2018)
+- <sub>`cardio-237`, reviewed by an AI specialist</sub>
+
+**🟡 Treat heavy trabeculation of the left ventricle as disease or as a normal variant?**
+
+- *When:* Diagnose
+- *Options:* Reassure with one repeat echo / MRI and family work-up / Treat as cardiomyopathy and consider anticoagulant
+- *It depends on:* ejection fraction, MRI scar, athlete or pregnancy, family cardiomyopathy, arrhythmia or stroke, muscle disease signs
+- *AI today:* Early research
+- *Guidance to check:* AHA: genetic testing for inherited cardiovascular disease; HFSA: genetic evaluation of cardiomyopathy
+- <sub>`cardio-238`, reviewed by an AI specialist</sub>
 
 **🔺 Offer a defibrillator above the usual ejection fraction cutoff when a high-risk gene variant is found?**
 
@@ -646,12 +1675,32 @@
 - *It depends on:* gene and variant type, ejection fraction, MRI scar, nonsustained ventricular tachycardia, conduction disease, family sudden death
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: arrhythmogenic cardiomyopathy
-- <sub>`cardio-066`, challenged by a second AI</sub>
+- *Documents:* [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-066`, reviewed by an AI specialist</sub>
+
+**🔺 Restore normal rhythm first when fast atrial fibrillation comes with a new low ejection fraction?**
+
+- *When:* Choose treatment
+- *Options:* Cardiovert and plan ablation / Slow the rate and re-image / Restore rhythm plus full cardiomyopathy work-up
+- *It depends on:* average heart rate and duration, congestion or shock, prior ejection fraction, left atrial clot risk, MRI scar, family history
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation; ACC/AHA/HFSA: heart failure
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-239`, reviewed by an AI specialist</sub>
+
+**🟡 Keep screening a relative of someone with dilated cardiomyopathy after a normal first echo?**
+
+- *When:* Monitor
+- *Options:* Repeat ECG and echo at intervals / Targeted gene test, then decide / Stop screening
+- *It depends on:* gene result in affected relative, relative's own gene result, age, number of affected relatives, conduction disease or arrhythmia, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* HFSA: genetic evaluation of cardiomyopathy; AHA: genetic testing for inherited cardiovascular disease
+- <sub>`cardio-240`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Durable heart pump</b> (2)</summary>
+<summary><b>Durable heart pump</b> (5)</summary>
 
 **🔺 Is a low-flow alarm on an implanted heart pump due to dehydration, right heart failure, clot or bleeding?**
 
@@ -660,7 +1709,18 @@
 - *It depends on:* mean blood pressure, pump power and pulsatility trend, hemoglobin, INR, hemolysis markers, echocardiogram
 - *AI today:* Early research
 - *Guidance to check:* ISHLT: mechanical circulatory support; AHA: resuscitation with mechanical circulatory support
-- <sub>`cardio-067`, challenged by a second AI</sub>
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
+- <sub>`cardio-067`, reviewed by an AI specialist</sub>
+
+**🔺 Which emergency treatment for a sudden stroke in a patient on a heart pump?**
+
+- *When:* Triage
+- *Options:* Clot removal by catheter / Reverse anticoagulant for a bleed / Continue anticoagulant and observe / Hold anticoagulant, then restart
+- *It depends on:* bleed or blocked large artery on CT, time last well, INR, pump clot signs, infection, function before stroke
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: acute ischemic stroke; ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023); [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
+- <sub>`cardio-241`, reviewed by an AI specialist</sub>
 
 **🔺 Implant a long-term heart pump or wait for a transplant in end-stage heart failure?**
 
@@ -669,8 +1729,29 @@
 - *It depends on:* expected waiting time, blood group and antibodies, right heart function, kidney and liver function, caregiver support, patient goals
 - *AI today:* Validated tools
 - *Guidance to check:* ISHLT: mechanical circulatory support; CMS: ventricular assist device coverage
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023); [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and…](https://doi.org/10.1016/j.healun.2024.05.010) (2024)
 - *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
-- <sub>`cardio-068`, challenged by a second AI</sub>
+- <sub>`cardio-068`, reviewed by an AI specialist</sub>
+
+**🔺 Adjust speed, close or replace a leaking aortic valve on a heart pump?**
+
+- *When:* Monitor
+- *Options:* Lower blood pressure and adjust speed / Catheter valve treatment / Surgical valve closure or replacement / Prioritize transplant
+- *It depends on:* leak severity on echo, valve opening, right heart function, blood pressure, transplant timing, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: mechanical circulatory support
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023)
+- <sub>`cardio-242`, reviewed by an AI specialist</sub>
+
+**🔺 Give antibiotics alone or operate for an infected heart pump driveline?**
+
+- *When:* Monitor
+- *Options:* Oral or intravenous antibiotics / Surgical cleaning and driveline move / Pump exchange or upgrade transplant priority / Long-term suppression
+- *It depends on:* depth on CT or PET, blood cultures, organism, pus or abscess, transplant eligibility, earlier relapse
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: mechanical circulatory support; ISHLT: device infection definitions
+- *Documents:* [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical…](https://doi.org/10.1016/j.healun.2022.12.004) (2023); [ISHLT 2024 Infection Definitions for Durable and Acute Mechanical Circulatory Support Devices](https://ishlt.org/list-pages/standards-guidelines) (2024)
+- <sub>`cardio-243`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -684,6 +1765,7 @@
 - *It depends on:* ECG tracing, computer reading, pulse, symptoms, past ECG
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: Atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
 - <sub>`cardio-005`, reviewed by an AI specialist</sub>
 
 </details>
@@ -691,19 +1773,19 @@
 <details>
 <summary><b>Echocardiogram reading</b> (1)</summary>
 
-**🟡 What is the ejection fraction on this echocardiogram?**
+**🟡 Accept the automated ejection fraction on this echocardiogram, or measure it again?**
 
 - *When:* Diagnose
 - *Options:* Accept measurement / Repeat with contrast / Send for MRI
 - *It depends on:* echo video loops, image quality, rhythm
 - *AI today:* Authorized product, such as Ultromics EchoGo Core
 - *Guidance to check:* ASE: Chamber quantification
-- <sub>`cardio-140`, draft</sub>
+- <sub>`cardio-140`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Endocarditis</b> (3)</summary>
+<summary><b>Endocarditis</b> (6)</summary>
 
 **🟡 Give antibiotics before this dental procedure to prevent endocarditis?**
 
@@ -712,7 +1794,8 @@
 - *It depends on:* prosthetic valve, previous endocarditis, congenital heart defect type, type of dental work, penicillin allergy
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: prevention of viridans streptococcal endocarditis
-- <sub>`cardio-069`, challenged by a second AI</sub>
+- *Documents:* [Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From…](https://doi.org/10.1161/cir.0000000000000969) (2021); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-069`, reviewed by an AI specialist</sub>
 
 **🟡 Go on to transesophageal echocardiogram when the transthoracic study is negative?**
 
@@ -721,31 +1804,159 @@
 - *It depends on:* organism, number of positive cultures, prosthetic valve or device, new murmur, embolic signs, image quality
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: infective endocarditis; ACC/AHA: valvular heart disease
-- <sub>`cardio-070`, challenged by a second AI</sub>
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`cardio-070`, reviewed by an AI specialist</sub>
+
+**🔺 Scan the brain before valve surgery in endocarditis when there are no stroke signs?**
+
+- *When:* Choose tests
+- *Options:* brain MRI with vessel images / CT with CT angiography / go to surgery without a scan
+- *It depends on:* vegetation size, organism, headache, urgency of surgery, planned anticoagulation, platelet count, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA: infective endocarditis; STS: surgical treatment of infective endocarditis
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`cardio-244`, reviewed by an AI specialist</sub>
 
 **🔺 Refer for early valve surgery during antibiotic treatment of endocarditis?**
 
 - *When:* Choose treatment
-- *Options:* Urgent surgical referral / Continue antibiotics with repeat imaging / Transfer to endocarditis team
-- *It depends on:* heart failure, abscess or heart block, vegetation size, emboli or stroke, organism, persistent positive cultures
+- *Options:* Urgent surgical referral / Continue antibiotics with repeat imaging / Transfer to endocarditis team / Catheter suction of right-sided vegetation
+- *It depends on:* heart failure, abscess or heart block, left or right side, vegetation size, emboli or stroke, organism, persistent positive cultures
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: infective endocarditis; ACC/AHA: valvular heart disease
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
 - *Also faced in:* [Infectious disease](infectious-disease.md)
-- <sub>`cardio-071`, challenged by a second AI</sub>
+- <sub>`cardio-071`, reviewed by an AI specialist</sub>
+
+**🔺 Repeat transesophageal echo now when endocarditis patients keep fever or develop heart block?**
+
+- *When:* Monitor
+- *Options:* urgent transesophageal echo and surgical call / add cardiac CT for abscess / daily ECG and look for another source
+- *It depends on:* new long PR interval, days of fever on treatment, repeat cultures, valve or root site, new murmur or heart failure, drug fever clues
+- *AI today:* Early research
+- *Guidance to check:* AHA: infective endocarditis
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`cardio-245`, reviewed by an AI specialist</sub>
+
+**🔺 Stop or keep anticoagulation when endocarditis causes a stroke in a mechanical valve patient?**
+
+- *When:* Monitor
+- *Options:* stop all anticoagulation for a set period and rescan / change to intravenous heparin / continue with daily checks
+- *It depends on:* bleeding on brain scan, stroke size, vegetation size, valve position, organism, planned surgery date
+- *AI today:* Early research
+- *Guidance to check:* AHA: infective endocarditis
+- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
+- <sub>`cardio-246`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Heart failure</b> (22)</summary>
+<summary><b>Fainting</b> (9)</summary>
+
+**🔺 Admit or send home an adult after an unexplained faint seen in the emergency department?**
+
+- *When:* Triage
+- *Options:* Send home with clinic follow-up / Send home with a patch monitor / Observe on telemetry / Admit
+- *It depends on:* abnormal ECG, heart disease or heart failure, faint on exertion or lying down, blood pressure, troponin, age
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA/HRS: syncope
+- *Documents:* [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`cardio-247`, reviewed by an AI specialist</sub>
+
+**🔺 Stop sport and test the heart after a child or athlete faints during exertion?**
+
+- *When:* Triage
+- *Options:* Stop sport and do ECG, echocardiogram and exercise test / Admit for urgent cardiology review / Allow sport after a clear reflex faint once effort ended
+- *It depends on:* faint during or just after effort, warning symptoms, injury, family sudden death, resting ECG, murmur
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: competitive athletes with cardiovascular abnormalities; ACC/AHA/HRS: syncope
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025); [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`cardio-248`, reviewed by an AI specialist</sub>
+
+**🟡 Order a tilt test when repeated faints or possible seizures remain unexplained?**
+
+- *When:* Choose tests
+- *Options:* Tilt test / Tilt test with video brain wave recording / Implanted loop recorder / Treat as reflex fainting without the test
+- *It depends on:* eyewitness or video account, duration and movements, standing blood pressures, injury, anxiety or trauma history, past brain wave test
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope; HRS: vasovagal syncope
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015); [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`cardio-249`, reviewed by an AI specialist</sub>
+
+**🔺 Test, record or pace after a faint in a person with bundle branch block?**
+
+- *When:* Choose tests
+- *Options:* Electrophysiology study / Implanted loop recorder / Pacemaker without more tests / Defibrillator assessment if ejection fraction is low
+- *It depends on:* type of block and PR interval, ejection fraction, warning before the faint, injury, neuromuscular or infiltrative disease, frailty
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope; ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019); [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`cardio-250`, reviewed by an AI specialist</sub>
+
+**🟡 Which heart monitor, and for how long, after an unexplained faint?**
+
+- *When:* Choose tests
+- *Options:* Holter for a day or two / Patch or external recorder for weeks / Implanted loop recorder / Hospital telemetry
+- *It depends on:* time between faints, injury, heart disease, resting ECG, warning symptoms, age
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope; HRS: vasovagal syncope
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015); [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`cardio-251`, reviewed by an AI specialist</sub>
+
+**🟡 Is a racing pulse on standing postural tachycardia syndrome or another cause?**
+
+- *When:* Diagnose
+- *Options:* Start postural tachycardia treatment / Treat the other cause and retest / Order a tilt test / Refer to an autonomic clinic
+- *It depends on:* pulse and pressure over ten minutes standing, symptom duration, bed rest or recent infection, anemia and thyroid tests, stimulants or blood pressure drugs, adolescent or adult
+- *AI today:* Early research
+- *Guidance to check:* HRS: postural tachycardia syndrome
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015); [Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International…](https://doi.org/10.1016/j.amjmed.2026.08.012) (2027)
+- <sub>`cardio-252`, reviewed by an AI specialist</sub>
+
+**🟡 Add a drug when reflex faints continue despite fluids, salt and muscle tensing?**
+
+- *When:* Choose treatment
+- *Options:* Midodrine / Fludrocortisone / Lower or stop blood pressure drugs / No drug, repeat the training
+- *It depends on:* blood pressure lying and standing, faints per year, pregnancy potential, heart failure, urinary retention, blood pressure drugs taken
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope; HRS: vasovagal syncope
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015)
+- <sub>`cardio-253`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a pacemaker for repeated reflex faints with long recorded pauses?**
+
+- *When:* Choose treatment
+- *Options:* Dual-chamber pacemaker / More training, fluids and drugs / Nerve ablation in an expert center
+- *It depends on:* age, pause recorded during a spontaneous faint, blood pressure fall on tilt test, warning time and injury, failed simple measures, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope; HRS: vasovagal syncope
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015); [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017); [Correction to: Cardioneuroablation for the treatment of reflex syncope and functional…](https://doi.org/10.1093/europace/euaf023) (2025)
+- <sub>`cardio-254`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug to add when postural tachycardia persists despite fluids, salt and reclined exercise?**
+
+- *When:* Choose treatment
+- *Options:* Low-dose beta blocker or ivabradine / Midodrine / Fludrocortisone or pyridostigmine / No drug, supervised exercise longer
+- *It depends on:* main symptom, blood pressure, asthma, pregnancy potential, sleep and mood, drugs that raise the pulse
+- *AI today:* Early research
+- *Guidance to check:* HRS: postural tachycardia syndrome
+- *Documents:* [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of…](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015); [Canadian Cardiovascular Society Position Statement on Postural Orthostatic Tachycardia…](https://doi.org/10.1016/j.cjca.2019.12.024) (2020)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`cardio-255`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Heart failure</b> (29)</summary>
 
 **🟡 Look for blocked coronary arteries in newly found reduced ejection fraction?**
 
 - *When:* Choose tests
 - *Options:* Invasive angiography / CT coronary angiography / Cardiac MRI first / No ischemic testing
 - *It depends on:* chest pain, age, wall motion pattern, kidney function, revascularization candidacy, alternative cause
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HFSA: heart failure
-- <sub>`cardio-072`, challenged by a second AI</sub>
+- <sub>`cardio-072`, reviewed by an AI specialist</sub>
 
 **🟡 Order an echocardiogram after an AI-read ECG suggests low ejection fraction in an at-risk adult?**
 
@@ -754,7 +1965,16 @@
 - *It depends on:* algorithm output, prior echocardiogram, cardiotoxic drug exposure, blood pressure, natriuretic peptide, age
 - *AI today:* Authorized product, such as Anumana ECG-AI LEF
 - *Guidance to check:* ACC/AHA/HFSA: heart failure
-- <sub>`cardio-073`, challenged by a second AI</sub>
+- <sub>`cardio-073`, reviewed by an AI specialist</sub>
+
+**🟡 Which cause to look for first when heart failure comes with warm limbs and high heart output?**
+
+- *When:* Choose tests
+- *Options:* Blood count, thyroid and thiamine tests / Fistula flow study / Liver imaging for abnormal vessels / Right heart catheterization to confirm high output
+- *It depends on:* dialysis fistula and its flow, hemoglobin, thyroid signs, alcohol use or poor nutrition, liver disease or nosebleeds, obesity
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HFSA: heart failure
+- <sub>`cardio-256`, reviewed by an AI specialist</sub>
 
 **🟡 Is breathlessness with normal ejection fraction due to heart failure when the natriuretic peptide is low?**
 
@@ -763,7 +1983,8 @@
 - *It depends on:* obesity, atrial fibrillation, filling pressure signs, age, lung disease, exercise test findings
 - *AI today:* Authorized product, such as Ultromics EchoGo Heart Failure
 - *Guidance to check:* ACC: heart failure with preserved ejection fraction pathway
-- <sub>`cardio-074`, challenged by a second AI</sub>
+- *Documents:* [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus…](https://doi.org/10.1016/j.jacc.2026.06.018) (2026); [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
+- <sub>`cardio-074`, reviewed by an AI specialist</sub>
 
 **🔺 Refer now for advanced therapy such as heart pump or transplant evaluation?**
 
@@ -772,43 +1993,132 @@
 - *It depends on:* repeated admissions, inotrope need, falling blood pressure, worsening kidney function, drug intolerance, frailty
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/HFSA: heart failure; ISHLT: heart transplant candidacy
-- <sub>`cardio-075`, challenged by a second AI</sub>
+- *Documents:* [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and…](https://doi.org/10.1016/j.healun.2024.05.010) (2024)
+- <sub>`cardio-075`, reviewed by an AI specialist</sub>
 
 **🟡 Add an SGLT2 inhibitor in heart failure with preserved ejection fraction?**
 
 - *When:* Choose treatment
 - *Options:* Add now / Defer until stable / Do not add
 - *It depends on:* eGFR, type 1 diabetes, ketoacidosis history, genital infection history, volume status, frailty
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC: heart failure with preserved ejection fraction pathway; ACC/AHA/HFSA: heart failure
+- *Documents:* [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus…](https://doi.org/10.1016/j.jacc.2026.06.018) (2026); [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
 - <sub>`cardio-006`, reviewed by an AI specialist</sub>
+
+**🟡 Add finerenone, spironolactone or neither when ejection fraction is mildly reduced or preserved?**
+
+- *When:* Choose treatment
+- *Options:* Finerenone / Spironolactone / Neither for now
+- *It depends on:* potassium, eGFR, blood pressure, diabetes with kidney disease, natriuretic peptide, cost and coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: finerenone labeling; ACC: heart failure with preserved ejection fraction pathway
+- *Documents:* [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus…](https://doi.org/10.1016/j.jacc.2026.06.018) (2026); [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
+- <sub>`cardio-081`, reviewed by an AI specialist</sub>
 
 **🔺 Add hydralazine with a nitrate in reduced ejection fraction?**
 
 - *When:* Choose treatment
 - *Options:* Add combination / Raise existing drug doses first / Do not add
 - *It depends on:* self-identified African American patient, symptoms on core drugs, kidney intolerance of other drugs, blood pressure, pill burden, headache or lupus history
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HFSA: heart failure; FDA: isosorbide dinitrate-hydralazine labeling
 - <sub>`cardio-007`, reviewed by an AI specialist</sub>
+
+**🟡 Add sacubitril-valsartan or a beta blocker when ejection fraction is only slightly low?**
+
+- *When:* Choose treatment
+- *Options:* Sacubitril-valsartan / Beta blocker / Both, added in steps / SGLT2 inhibitor and mineralocorticoid blocker only
+- *It depends on:* exact ejection fraction, earlier lower value, sex, blood pressure, prior heart attack or atrial fibrillation, drugs already taken
+- *AI today:* Early research
+- *Guidance to check:* ACC: heart failure with preserved ejection fraction pathway; CCS: heart failure
+- *Documents:* [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus…](https://doi.org/10.1016/j.jacc.2026.06.018) (2026); [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
+- <sub>`cardio-257`, reviewed by an AI specialist</sub>
+
+**🟡 Add vericiguat, ivabradine or digoxin when heart failure worsens despite the core drugs?**
+
+- *When:* Choose treatment
+- *Options:* Vericiguat / Ivabradine / Digoxin / Refer to advanced heart failure clinic instead
+- *It depends on:* heart rate and rhythm, recent admission, blood pressure, eGFR, natriuretic peptide, pregnancy potential
+- *AI today:* Early research
+- *Guidance to check:* ACC: heart failure with reduced ejection fraction pathway; ACC/AHA/HFSA: heart failure
+- <sub>`cardio-079`, reviewed by an AI specialist</sub>
+
+**🟡 Give intravenous iron in reduced ejection fraction with iron deficiency but no anemia?**
+
+- *When:* Choose treatment
+- *Options:* Intravenous iron / Look for bleeding source first / Recheck iron tests later
+- *It depends on:* ferritin, transferrin saturation, ejection fraction, recent admission, symptoms, phosphate or infusion reaction history
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HFSA: heart failure; FDA: ferric carboxymaltose labeling
+- <sub>`cardio-080`, reviewed by an AI specialist</sub>
+
+**🔺 Give stronger diuretics in clinic or at home instead of admitting for fluid overload?**
+
+- *When:* Choose treatment
+- *Options:* Intravenous diuretic in clinic or at home / Under-the-skin furosemide at home / Raise oral dose with early review / Admit
+- *It depends on:* oxygen level and breathing effort, blood pressure, kidney function and potassium, response to oral diuretic, new trigger such as rhythm change, home support
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HFSA: heart failure; FDA: subcutaneous furosemide labeling
+- <sub>`cardio-258`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a lung artery pressure sensor to guide heart failure care at home?**
+
+- *When:* Choose treatment
+- *Options:* Implant sensor / Structured phone or weight monitoring / Usual visits
+- *It depends on:* admission or natriuretic peptide in past year, symptom class, body size, kidney function, ability to take antiplatelet drug, clinic staff to act on readings
+- *AI today:* Early research
+- *Guidance to check:* CMS: implantable pulmonary artery pressure sensor coverage; ACC/AHA/HFSA: heart failure
+- <sub>`cardio-259`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a primary prevention defibrillator when ejection fraction stays low after drug therapy?**
+
+- *When:* Choose treatment
+- *Options:* Implant defibrillator / Implant with resynchronization pacing / Extend drug therapy and re-image / Do not implant
+- *It depends on:* repeat ejection fraction, months of optimal drugs, cause and time since heart attack, QRS width and pattern, life expectancy, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; CMS: implantable defibrillator coverage
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-077`, reviewed by an AI specialist</sub>
+
+**🔺 Offer resynchronization pacing when the QRS is only moderately wide or not left bundle branch block?**
+
+- *When:* Choose treatment
+- *Options:* Resynchronization device / Conduction system pacing / Defibrillator without resynchronization / Continue drugs and re-image
+- *It depends on:* QRS duration, bundle branch pattern, ejection fraction on drugs, symptoms, expected pacing need, atrial fibrillation
+- *AI today:* Early research
+- *Guidance to check:* HRS: cardiac physiologic pacing; ACC/AHA/HFSA: heart failure
+- *Documents:* [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation…](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023)
+- <sub>`cardio-083`, reviewed by an AI specialist</sub>
+
+**🔺 Start a home inotrope infusion for comfort when no pump or transplant is planned?**
+
+- *When:* Choose treatment
+- *Options:* Home infusion with palliative care / Wean and treat symptoms with hospice / Recheck pump or transplant eligibility first
+- *It depends on:* failed attempts to wean, patient goals, defibrillator shocks or arrhythmia, caregiver and line care, hospice rules on infusions, life expectancy
+- *AI today:* Human judgment
+- *Guidance to check:* ACC/AHA/HFSA: heart failure
+- *Documents:* [Integration of Palliative Care into Heart Failure Care: Consensus-Based Recommendations from…](https://doi.org/10.1016/j.cardfail.2024.10.435) (2025); [Palliative Pharmacotherapy for Cardiovascular Disease: A Scientific Statement From the…](https://doi.org/10.1161/hcq.0000000000000131) (2024)
+- <sub>`cardio-260`, reviewed by an AI specialist</sub>
+
+**🟡 Start an incretin weight-loss drug for obesity with preserved ejection fraction heart failure?**
+
+- *When:* Choose treatment
+- *Options:* Start drug with diuretic review / Exercise and diet program first / Bariatric surgery referral / Do not start
+- *It depends on:* body mass index, diabetes, frailty and muscle loss, diuretic dose, eye disease, coverage
+- *AI today:* Early research
+- *Guidance to check:* ACC: heart failure with preserved ejection fraction pathway; FDA: semaglutide and tirzepatide labeling
+- *Documents:* [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus…](https://doi.org/10.1016/j.jacc.2026.06.018) (2026); [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
+- <sub>`cardio-082`, reviewed by an AI specialist</sub>
 
 **🟡 Switch from an ACE inhibitor to sacubitril-valsartan in reduced ejection fraction?**
 
 - *When:* Choose treatment
 - *Options:* Switch after washout / Stay on ACE inhibitor / Optimize other drugs first
 - *It depends on:* blood pressure, eGFR, potassium, angioedema history, symptoms, cost and coverage
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC: heart failure with reduced ejection fraction pathway; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-076`, challenged by a second AI</sub>
-
-**🔺 Implant a primary prevention defibrillator when ejection fraction stays low after drug therapy?**
-
-- *When:* Choose treatment
-- *Options:* Implant / Extend drug therapy and re-image / Do not implant
-- *It depends on:* repeat ejection fraction, months of optimal drugs, time since heart attack, cause, life expectancy, patient goals
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; CMS: implantable defibrillator coverage
-- <sub>`cardio-077`, challenged by a second AI</sub>
+- <sub>`cardio-076`, reviewed by an AI specialist</sub>
 
 **🟡 Which core drug class should start first in new reduced ejection fraction with low-normal blood pressure?**
 
@@ -817,52 +2127,45 @@
 - *It depends on:* systolic pressure, heart rate, eGFR, potassium, congestion, diabetes
 - *AI today:* Early research
 - *Guidance to check:* ACC: heart failure with reduced ejection fraction pathway; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-078`, challenged by a second AI</sub>
+- <sub>`cardio-078`, reviewed by an AI specialist</sub>
 
-**🟡 Add vericiguat, ivabradine or digoxin when heart failure worsens despite the core drugs?**
-
-- *When:* Choose treatment
-- *Options:* Vericiguat / Ivabradine / Digoxin / Refer to advanced heart failure clinic instead
-- *It depends on:* heart rate and rhythm, recent admission, blood pressure, eGFR, natriuretic peptide, pregnancy potential
-- *AI today:* Validated tools
-- *Guidance to check:* ACC: heart failure with reduced ejection fraction pathway; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-079`, challenged by a second AI</sub>
-
-**🟡 Give intravenous iron in reduced ejection fraction with iron deficiency but no anemia?**
+**🔺 Which drug to start first in a child with chronic heart failure and low ejection fraction?**
 
 - *When:* Choose treatment
-- *Options:* Intravenous iron / Look for bleeding source first / Recheck iron tests later
-- *It depends on:* ferritin, transferrin saturation, ejection fraction, recent admission, symptoms, phosphate or infusion reaction history
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA/HFSA: heart failure; FDA: ferric carboxymaltose labeling
-- <sub>`cardio-080`, challenged by a second AI</sub>
+- *Options:* ACE inhibitor / Sacubitril-valsartan / Diuretic first, then add a blocker / Beta blocker added in small steps
+- *It depends on:* age and weight, one or two working ventricles, blood pressure, kidney function and potassium, congestion, cause such as prior anthracycline
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: pediatric heart failure; FDA: sacubitril-valsartan labeling
+- *Documents:* [The International Society for Heart and Lung Transplantation Guidelines for the Management of…](https://doi.org/10.1016/j.healun.2025.06.003) (2025); [Advances and unmet needs in pharmacologic therapy for pediatric heart failure: Insights from…](https://doi.org/10.4103/apc.apc_85_26) (2026)
+- <sub>`cardio-261`, reviewed by an AI specialist</sub>
 
-**🟡 Add finerenone, spironolactone or neither when ejection fraction is mildly reduced or preserved?**
-
-- *When:* Choose treatment
-- *Options:* Finerenone / Spironolactone / Neither for now
-- *It depends on:* potassium, eGFR, blood pressure, diabetes with kidney disease, natriuretic peptide, cost and coverage
-- *AI today:* Validated tools
-- *Guidance to check:* FDA: finerenone labeling; ACC: heart failure with preserved ejection fraction pathway
-- <sub>`cardio-081`, challenged by a second AI</sub>
-
-**🟡 Start an incretin weight-loss drug for obesity with preserved ejection fraction heart failure?**
+**🔺 Which drug to start for reduced ejection fraction when eGFR is below 20 or on dialysis?**
 
 - *When:* Choose treatment
-- *Options:* Start drug with diuretic review / Exercise and diet program first / Bariatric surgery referral / Do not start
-- *It depends on:* body mass index, diabetes, frailty and muscle loss, diuretic dose, eye disease, coverage
-- *AI today:* Validated tools
-- *Guidance to check:* ACC: heart failure with preserved ejection fraction pathway; FDA: semaglutide and tirzepatide labeling
-- <sub>`cardio-082`, challenged by a second AI</sub>
+- *Options:* Beta blocker / Hydralazine with nitrate / Low-dose renin-angiotensin drug with potassium checks / No new drug, adjust fluid removal
+- *It depends on:* dialysis and remaining urine output, potassium, blood pressure drops on dialysis, heart rate, drugs already taken, nephrology view
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HFSA: heart failure
+- <sub>`cardio-262`, reviewed by an AI specialist</sub>
 
-**🔺 Offer resynchronization pacing when the QRS is only moderately wide or not left bundle branch block?**
+**🔺 Which step to take for low sodium in a patient admitted with congested heart failure?**
 
 - *When:* Choose treatment
-- *Options:* Resynchronization device / Defibrillator without resynchronization / Continue drugs and re-image
-- *It depends on:* QRS duration, bundle branch pattern, ejection fraction on drugs, symptoms, expected pacing need, atrial fibrillation
-- *AI today:* Validated tools
-- *Guidance to check:* HRS: cardiac physiologic pacing; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-083`, challenged by a second AI</sub>
+- *Options:* Loop diuretic with fluid limit / Stop thiazide and correct potassium / Concentrated saline with loop diuretic / Short course of vasopressin blocker
+- *It depends on:* sodium level and speed of fall, confusion or seizure, volume status, thiazide use, urine sodium, liver disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HFSA: heart failure; FDA: tolvaptan labeling
+- <sub>`cardio-263`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, halve or stop the beta blocker on admission with worsening heart failure?**
+
+- *When:* Dose and deliver
+- *Options:* Continue / Halve dose / Stop until stable
+- *It depends on:* cool limbs, systolic pressure, heart rate, recent dose increase, inotrope need, heart block
+- *AI today:* Early research
+- *Guidance to check:* ACC: hospitalized heart failure pathway; ACC/AHA/HFSA: heart failure
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
+- <sub>`cardio-085`, reviewed by an AI specialist</sub>
 
 **🟡 Escalate diuretics or change strategy when congestion persists after the first intravenous dose?**
 
@@ -871,6 +2174,7 @@
 - *It depends on:* urine output, urine sodium, creatinine trend, blood pressure, home diuretic dose, lung and neck vein signs
 - *AI today:* Validated tools
 - *Guidance to check:* ACC: hospitalized heart failure pathway; ACC/AHA/HFSA: heart failure
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
 - <sub>`cardio-008`, reviewed by an AI specialist</sub>
 
 **🟡 Which drug to cut first when a heart failure patient is dizzy with low blood pressure?**
@@ -880,16 +2184,7 @@
 - *It depends on:* standing blood pressure, congestion, diuretic dose, non-heart blood pressure drugs, eGFR, low output signs
 - *AI today:* Early research
 - *Guidance to check:* ACC: heart failure with reduced ejection fraction pathway; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-084`, challenged by a second AI</sub>
-
-**🔺 Continue, halve or stop the beta blocker on admission with worsening heart failure?**
-
-- *When:* Dose and deliver
-- *Options:* Continue / Halve dose / Stop until stable
-- *It depends on:* cool limbs, systolic pressure, heart rate, recent dose increase, inotrope need, heart block
-- *AI today:* Early research
-- *Guidance to check:* ACC: hospitalized heart failure pathway; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-085`, challenged by a second AI</sub>
+- <sub>`cardio-084`, reviewed by an AI specialist</sub>
 
 **🟡 Change diuretics when an implanted sensor or device alert shows rising congestion?**
 
@@ -897,7 +2192,7 @@
 - *Options:* Raise diuretic dose / Call patient and recheck / Clinic visit / No change
 - *It depends on:* pressure or impedance trend, weight, symptoms, kidney function, current diuretic dose
 - *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: Heart failure
+- *Guidance to check:* ACC/AHA/HFSA: heart failure
 - <sub>`cardio-009`, reviewed by an AI specialist</sub>
 
 **🟡 Hold the ACE inhibitor or spironolactone when creatinine or potassium rises after starting it?**
@@ -905,18 +2200,9 @@
 - *When:* Monitor
 - *Options:* Continue and recheck / Reduce dose / Stop and treat / Add potassium binder
 - *It depends on:* size of rise, baseline eGFR, volume status, potassium value, interacting drugs, blood pressure
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HFSA: heart failure; ACC: heart failure with reduced ejection fraction pathway
-- <sub>`cardio-086`, challenged by a second AI</sub>
-
-**🔺 Pause trastuzumab when ejection fraction falls during breast cancer treatment?**
-
-- *When:* Monitor
-- *Options:* Pause and start heart drugs / Continue with heart drugs / Repeat imaging before deciding
-- *It depends on:* size of fall, absolute ejection fraction, symptoms, strain change, cancer stage, repeat measurement
-- *AI today:* Validated tools
-- *Guidance to check:* ASCO: cardiac dysfunction in cancer survivors; FDA: trastuzumab labeling
-- <sub>`cardio-087`, challenged by a second AI</sub>
+- <sub>`cardio-086`, reviewed by an AI specialist</sub>
 
 **🔺 Stop any heart failure drugs once ejection fraction has recovered to normal?**
 
@@ -925,7 +2211,7 @@
 - *It depends on:* cause, time since recovery, gene result, natriuretic peptide, drug side effects, pregnancy plans
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HFSA: heart failure; ACC: heart failure with reduced ejection fraction pathway
-- <sub>`cardio-088`, challenged by a second AI</sub>
+- <sub>`cardio-088`, reviewed by an AI specialist</sub>
 
 **🟡 Is this heart failure patient ready to go home, and how soon should they be seen?**
 
@@ -933,13 +2219,34 @@
 - *Options:* Discharge with visit within a week / Stay longer / Home health or remote monitoring
 - *It depends on:* residual congestion, weight trend, kidney function, drugs started, home support, prior admissions
 - *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA/HFSA: heart failure; CMS: Hospital Readmissions Reduction Program
-- <sub>`cardio-089`, challenged by a second AI</sub>
+- *Guidance to check:* ACC/AHA/HFSA: heart failure; ACC: hospitalized heart failure pathway
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
+- <sub>`cardio-089`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Heart transplant</b> (1)</summary>
+<summary><b>Heart transplant</b> (4)</summary>
+
+**🔺 Admit a heart transplant recipient who calls with fever tonight?**
+
+- *When:* Triage
+- *Options:* Emergency department and admit / Same-day transplant clinic with cultures / Home with call back tomorrow for minor illness
+- *It depends on:* temperature and vital signs, months since transplant, recent rejection treatment, new breathlessness or palpitations, drug levels and missed doses, exposure history
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: care of heart transplant recipients; AST: infection in transplant recipients
+- *Documents:* [ISHLT Guidelines for the Care of Heart Transplant Recipients](https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients) (2022)
+- <sub>`cardio-264`, reviewed by an AI specialist</sub>
+
+**🔺 Treat for antibody rejection when ejection fraction falls but the biopsy shows no cell rejection?**
+
+- *When:* Diagnose
+- *Options:* Steroids now, add antibody treatment / Repeat biopsy with antibody stains first / Coronary imaging first / Pump support while treating
+- *It depends on:* shock, donor-specific antibodies, antibody stains on biopsy, missed doses and drug levels, donor artery disease, time since transplant
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: care of heart transplant recipients; AHA: antibody-mediated rejection in heart transplant
+- *Documents:* [ISHLT Guidelines for the Care of Heart Transplant Recipients](https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients) (2022)
+- <sub>`cardio-265`, reviewed by an AI specialist</sub>
 
 **🔺 Biopsy the heart or rely on blood tests to look for rejection after transplant?**
 
@@ -948,35 +2255,140 @@
 - *It depends on:* time since transplant, prior rejection, new symptoms or ejection fraction fall, donor-specific antibodies, immunosuppressant levels, blood test result
 - *AI today:* Validated tools
 - *Guidance to check:* ISHLT: care of heart transplant recipients
-- <sub>`cardio-141`, draft</sub>
+- *Documents:* [ISHLT Guidelines for the Care of Heart Transplant Recipients](https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients) (2022)
+- <sub>`cardio-141`, reviewed by an AI specialist</sub>
+
+**🔺 Switch to sirolimus or everolimus when donor artery disease appears after heart transplant?**
+
+- *When:* Monitor
+- *Options:* Switch or add the drug / Keep drugs and control risk factors / Stent a tight narrowing / Assess for retransplant
+- *It depends on:* severity on angiogram or artery-wall imaging, time since transplant, kidney function and urine protein, wound or planned surgery, rejection history, triglycerides
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: care of heart transplant recipients
+- *Documents:* [ISHLT Guidelines for the Care of Heart Transplant Recipients](https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients) (2022)
+- <sub>`cardio-266`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>High blood pressure</b> (2)</summary>
+<summary><b>Heart tumors and clots</b> (4)</summary>
 
-**🔺 Add spironolactone or refer for renal denervation when blood pressure stays high on three drugs?**
+**🟡 Which test next to tell a heart mass from a clot, tumor or infection?**
+
+- *When:* Choose tests
+- *Options:* cardiac MRI / transesophageal echo / anticoagulate and re-image / PET or biopsy
+- *It depends on:* site and movement, atrial fibrillation or weak wall beneath, fever and cultures, known cancer, central line, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA: left ventricular thrombus; ASE: cardiac sources of embolism
+- *Documents:* [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001092) (2022)
+- <sub>`cardio-267`, reviewed by an AI specialist</sub>
+
+**🔺 How to treat a moving clot in the right heart with lung clots?**
 
 - *When:* Choose treatment
-- *Options:* Add spironolactone / Look for secondary cause / Renal denervation referral / Confirm with home readings
-- *It depends on:* home or 24-hour readings, adherence, aldosterone testing, potassium, eGFR, kidney artery anatomy
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: high blood pressure; CMS: renal denervation coverage
-- <sub>`cardio-090`, challenged by a second AI</sub>
+- *Options:* surgical removal / clot-dissolving drug / catheter suction / heparin with intensive monitoring
+- *It depends on:* blood pressure and oxygen, right heart strain, clot stuck across a heart hole, bleeding risk, recent surgery, pregnancy, local expertise
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: acute pulmonary embolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1016/j.jacc.2025.11.005) (2026); [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC…](https://doi.org/10.1016/j.jacadv.2026.102957) (2026)
+- <sub>`cardio-268`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a left atrial myxoma at once, or delay after a stroke?**
+
+- *When:* Choose treatment
+- *Options:* surgery this admission / delay after a large or bleeding stroke / no surgery and comfort care
+- *It depends on:* size and movement, blocked mitral flow, fainting, stroke size and bleeding, coronary disease, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: secondary stroke prevention; ASE: cardiac sources of embolism
+- <sub>`cardio-269`, reviewed by an AI specialist</sub>
+
+**🔺 Remove a small papillary fibroelastoma or follow it?**
+
+- *When:* Choose treatment
+- *Options:* surgical removal sparing the valve / antiplatelet drug and repeat echo / follow with echo only
+- *It depends on:* stroke or embolus, left or right side, size and movement, surgical risk, other planned heart surgery, clot or infection excluded
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: secondary stroke prevention; ASE: cardiac sources of embolism
+- <sub>`cardio-270`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>High blood pressure</b> (7)</summary>
+
+**🟡 Look for a narrowed aorta in a child or young adult with high blood pressure?**
+
+- *When:* Choose tests
+- *Options:* Echocardiogram first / CT or MR angiography / Usual work-up only
+- *It depends on:* arm to leg pressure difference, delayed leg pulse, murmur, bicuspid valve, Turner syndrome, headaches or leg cramps
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: adult congenital heart disease; AAP: high blood pressure in children
+- *Documents:* [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart…](https://doi.org/10.1161/cir.0000000000001402) (2026)
+- <sub>`cardio-271`, reviewed by an AI specialist</sub>
+
+**🟡 Scan the kidney arteries in high blood pressure that is hard to control?**
+
+- *When:* Choose tests
+- *Options:* Duplex ultrasound / CT angiography / MR angiography / No scan, keep treating with drugs
+- *It depends on:* sudden lung fluid, creatinine rise on an ACE inhibitor, unequal kidney size, age at onset, eGFR and contrast risk, whether a result would change treatment
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: high blood pressure
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025)
+- <sub>`cardio-272`, reviewed by an AI specialist</sub>
+
+**🟡 Is blood pressure truly resistant to three drugs, or is another reason keeping it high?**
+
+- *When:* Diagnose
+- *Options:* Home or 24-hour monitoring first / Check missed doses by fills or drug levels / Stop interfering drugs / Test for secondary causes
+- *It depends on:* home or 24-hour readings, cuff size, pharmacy fill record, NSAID or decongestant use, alcohol and salt, sleep apnea signs
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: high blood pressure; AHA: medication adherence and blood pressure
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025); [Medication Adherence and Blood Pressure Control: A Scientific Statement From the American…](https://doi.org/10.1161/hyp.0000000000000203) (2022)
+- <sub>`cardio-273`, reviewed by an AI specialist</sub>
+
+**🔺 Balloon open a kidney artery with fibromuscular dysplasia?**
+
+- *When:* Choose treatment
+- *Options:* Balloon angioplasty without a stent / Drugs with regular scans / Surgery for an aneurysm or complex disease
+- *It depends on:* age, years of high blood pressure, pressure drop across the narrowing, aneurysm, kidney function, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* AHA: fibromuscular dysplasia
+- <sub>`cardio-274`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug next when spironolactone fails, causes side effects or raises potassium?**
+
+- *When:* Choose treatment
+- *Options:* Eplerenone or amiloride / Aldosterone synthase inhibitor / Aprocitentan / Beta blocker or another older drug
+- *It depends on:* potassium, eGFR, sodium, breast symptoms, heart failure or swelling, pregnancy potential
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: high blood pressure; FDA: baxdrostat, lorundrostat and aprocitentan labels
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025); [Baxdrostat medical review, NDA 219878](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219878Orig1s000MedR.pdf) (2026); [Lorundrostat Gains FDA Approval for Hypertension Treatment](https://www.tctmd.com/news/lorundrostat-gains-fda-approval-hypertension-treatment) (2026)
+- <sub>`cardio-275`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment next when blood pressure stays high on three drugs?**
+
+- *When:* Choose treatment
+- *Options:* Confirm readings, adherence and secondary causes first / Add spironolactone / Add an aldosterone synthase inhibitor or aprocitentan / Renal denervation referral
+- *It depends on:* home or 24-hour readings, missed doses, aldosterone testing, potassium and eGFR, pregnancy potential, kidney artery anatomy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: high blood pressure; FDA: baxdrostat and aprocitentan labels
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025); [Renal Denervation for the Treatment of Hypertension: A Scientific Statement From the American…](https://doi.org/10.1161/hyp.0000000000000240) (2024); [Baxdrostat medical review, NDA 219878](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219878Orig1s000MedR.pdf) (2026)
+- <sub>`cardio-090`, reviewed by an AI specialist</sub>
 
 **🟡 Lower systolic pressure further in coronary disease when diastolic pressure is already low?**
 
 - *When:* Dose and deliver
 - *Options:* Intensify treatment / Hold at current pressure / Reduce drugs / Change drug class
 - *It depends on:* diastolic pressure, angina, age, dizziness on standing, kidney function, prior stroke
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: high blood pressure; ACC/AHA: chronic coronary disease
-- <sub>`cardio-091`, challenged by a second AI</sub>
+- *Documents:* [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention,…](https://doi.org/10.1161/cir.0000000000001356) (2025); [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023)
+- <sub>`cardio-091`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>High cholesterol</b> (4)</summary>
+<summary><b>High cholesterol</b> (13)</summary>
 
 **🟡 Start a statin after a chest CT done for another reason happens to show coronary calcium?**
 
@@ -985,7 +2397,8 @@
 - *It depends on:* extent of calcium, age, 10-year risk estimate, LDL cholesterol, statin history, life expectancy
 - *AI today:* Authorized product, such as Bunkerhill iCAC
 - *Guidance to check:* ACC/AHA: dyslipidemia; SCCT: coronary calcium reporting on chest CT
-- <sub>`cardio-092`, challenged by a second AI</sub>
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-092`, reviewed by an AI specialist</sub>
 
 **🟡 Start a statin in a child with suspected familial hypercholesterolemia or try diet first?**
 
@@ -994,39 +2407,154 @@
 - *It depends on:* age, repeated LDL cholesterol, family history of early disease, gene result, secondary causes, other risk factors
 - *AI today:* Validated tools
 - *Guidance to check:* AAP: lipid screening in children; AHA: familial hypercholesterolemia
-- <sub>`cardio-093`, challenged by a second AI</sub>
+- *Documents:* [Update on familial hypercholesterolemia: An expert clinical consensus from the National Lipid…](https://doi.org/10.1016/j.jacl.2026.01.011) (2026)
+- <sub>`cardio-093`, reviewed by an AI specialist</sub>
 
-**🟡 Which drug to add when LDL cholesterol stays above goal on the highest tolerated statin?**
+**🟡 Test close relatives when a patient has high lipoprotein(a)?**
+
+- *When:* Prevent and screen
+- *Options:* Test all first-degree relatives once / Test adult relatives only / Check relatives' cholesterol and risk without this test
+- *It depends on:* patient level, early heart disease in the family, relatives' ages, relatives' LDL cholesterol, willingness to act on results
+- *AI today:* Early research
+- *Guidance to check:* NLA: lipoprotein(a); ACC/AHA: dyslipidemia
+- *Documents:* [A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical…](https://doi.org/10.1016/j.jacl.2024.03.001) (2024)
+- <sub>`cardio-276`, reviewed by an AI specialist</sub>
+
+**🟡 Set the LDL cholesterol goal under 55 or under 70 after a heart attack or stroke?**
+
+- *When:* Judge risk and stage
+- *Options:* Aim under 55 / Aim under 70 / Keep the current statin without a tighter goal
+- *It depends on:* number and date of vascular events, diabetes, kidney disease, disease in several arteries, frailty and life expectancy, drug burden
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-277`, reviewed by an AI specialist</sub>
+
+**🟡 Add icosapent ethyl when triglycerides stay raised on a statin?**
 
 - *When:* Choose treatment
-- *Options:* Ezetimibe / PCSK9-targeting drug / Bempedoic acid / Fix adherence first
-- *It depends on:* gap from LDL goal, recent heart event, familial hypercholesterolemia, adherence, pregnancy plans, coverage
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: dyslipidemia; ACC: nonstatin therapy expert consensus
-- <sub>`cardio-010`, reviewed by an AI specialist</sub>
+- *Options:* Add icosapent ethyl / Lower LDL cholesterol further first / Work on diet, alcohol and glucose first
+- *It depends on:* established artery disease or diabetes, LDL cholesterol at goal, atrial fibrillation history, bleeding risk, fish allergy, alcohol and glucose control
+- *AI today:* Early research
+- *Guidance to check:* NLA: icosapent ethyl; ACC/AHA: dyslipidemia
+- *Documents:* [National Lipid Association Scientific Statement on the use of icosapent ethyl in…](https://doi.org/10.1016/j.jacl.2019.10.014) (2019); [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-278`, reviewed by an AI specialist</sub>
 
 **🟡 Intensify LDL cholesterol lowering because lipoprotein(a) is high?**
 
 - *When:* Choose treatment
 - *Options:* Start or intensify statin / Add nonstatin drug / Order coronary calcium scan first / Lifestyle and usual follow-up
 - *It depends on:* lipoprotein(a) level, LDL cholesterol, 10-year and 30-year risk estimates, prior heart attack or stroke, family history of early heart disease, coronary calcium
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: dyslipidemia; NLA: lipoprotein(a)
-- <sub>`cardio-094`, challenged by a second AI</sub>
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical…](https://doi.org/10.1016/j.jacl.2024.03.001) (2024)
+- <sub>`cardio-094`, reviewed by an AI specialist</sub>
+
+**🟡 Start a statin in a patient already on dialysis?**
+
+- *When:* Choose treatment
+- *Options:* Do not start / Continue one already taken / Start after a recent heart event or for a transplant candidate
+- *It depends on:* recent heart attack or stent, statin use before dialysis, transplant candidacy, life expectancy, pill burden, liver disease
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-279`, reviewed by an AI specialist</sub>
+
+**🟡 Stop or continue the statin when a patient plans pregnancy, is pregnant or breastfeeds?**
+
+- *When:* Choose treatment
+- *Options:* Stop and restart later / Continue after specialist review / Switch to a bile acid binder / Apheresis for severe inherited disease
+- *It depends on:* past heart attack or stroke, familial hypercholesterolemia, LDL cholesterol, weeks pregnant, breastfeeding plans, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia; FDA: statin labeling in pregnancy
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [Update on familial hypercholesterolemia: An expert clinical consensus from the National Lipid…](https://doi.org/10.1016/j.jacl.2026.01.011) (2026)
+- <sub>`cardio-280`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug next when a patient could not tolerate two statins, one at the lowest dose?**
+
+- *When:* Choose treatment
+- *Options:* Another statin at low or alternate-day dose / Ezetimibe, bempedoic acid or both / PCSK9-targeting injection or tablet
+- *It depends on:* symptoms after rechallenge, creatine kinase, thyroid function, interacting drugs, gout or tendon problems, gap from LDL goal
+- *AI today:* Early research
+- *Guidance to check:* NLA: statin intolerance; ACC/AHA: dyslipidemia
+- *Documents:* [NLA scientific statement on statin intolerance: a new definition and key considerations for…](https://doi.org/10.1016/j.jacl.2022.05.068) (2022)
+- <sub>`cardio-281`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug to add when LDL cholesterol stays above goal on the highest tolerated statin?**
+
+- *When:* Choose treatment
+- *Options:* Ezetimibe / PCSK9-targeting injection or tablet / Bempedoic acid / Fix adherence first
+- *It depends on:* gap from LDL goal, recent heart event, familial hypercholesterolemia, adherence, pregnancy plans, coverage
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia; FDA: enlicitide label
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [FDA Approves First Oral PCSK9 Inhibitor to Lower LDL Cholesterol in Adults with High…](https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol) (2026)
+- <sub>`cardio-010`, reviewed by an AI specialist</sub>
+
+**🟡 Which step first for fasting triglycerides over 500 without pancreatitis?**
+
+- *When:* Choose treatment
+- *Options:* Treat the cause and cut dietary fat and alcohol / Add a fibrate or high-dose omega-3 / Add olezarsen / Refer for inherited chylomicron disease
+- *It depends on:* triglyceride level, past pancreatitis, alcohol, A1c, estrogen or other causative drug, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia; FDA: olezarsen label
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [FDA approves Tryngolza to reduce triglycerides, pancreatitis risk in hypertriglyceridemia](https://www.healio.com/news/gastroenterology/20260625/fda-approves-tryngolza-to-reduce-triglycerides-pancreatitis-risk-in-hypertriglyceridemia) (2026)
+- *Also faced in:* [Nutrition and obesity medicine](nutrition-and-obesity-medicine.md)
+- <sub>`cardio-282`, reviewed by an AI specialist</sub>
+
+**🟡 Which treatment to add in homozygous familial hypercholesterolemia, child or adult?**
+
+- *When:* Choose treatment
+- *Options:* PCSK9 antibody trial / Evinacumab / Regular apheresis / Lomitapide, or liver transplant evaluation if all fail
+- *It depends on:* age, LDL cholesterol on current drugs, response to PCSK9 drug, liver disease, pregnancy plans, distance to an apheresis center
+- *AI today:* Early research
+- *Guidance to check:* NLA: familial hypercholesterolemia; ACC/AHA: dyslipidemia
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [Update on familial hypercholesterolemia: An expert clinical consensus from the National Lipid…](https://doi.org/10.1016/j.jacl.2026.01.011) (2026)
+- <sub>`cardio-283`, reviewed by an AI specialist</sub>
+
+**🟡 Stop the statin when liver enzymes rise on treatment?**
+
+- *When:* Monitor
+- *Options:* Continue and recheck / Lower the dose or change statin / Stop and investigate the liver
+- *It depends on:* size of the rise, bilirubin, symptoms, alcohol, fatty or viral liver disease, other new drugs
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia; FDA: statin labeling
+- *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
+- <sub>`cardio-284`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Hypertrophic cardiomyopathy</b> (3)</summary>
+<summary><b>Hypertrophic cardiomyopathy</b> (13)</summary>
 
 **🟡 Offer genetic testing and heart screening to relatives of someone with hypertrophic cardiomyopathy?**
 
 - *When:* Prevent and screen
 - *Options:* Targeted gene test / Repeated ECG and echocardiogram / Release from follow-up
 - *It depends on:* gene result in affected relative, relative's age, symptoms, athletic participation, pregnancy plans
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
-- <sub>`cardio-095`, challenged by a second AI</sub>
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-095`, reviewed by an AI specialist</sub>
+
+**🔺 Which treatment first when blood pressure collapses in outflow obstruction?**
+
+- *When:* Triage
+- *Options:* Fluids and leg raise / Pure vasoconstrictor / Vasoconstrictor plus beta blocker / Cardiovert atrial fibrillation
+- *It depends on:* murmur and echo gradient, volume loss or bleeding, new atrial fibrillation, recent vasodilator or inotrope, lung fluid, sepsis or anesthesia
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-285`, reviewed by an AI specialist</sub>
+
+**🟡 Test for a look-alike disease before calling thick heart walls hypertrophic cardiomyopathy?**
+
+- *When:* Diagnose
+- *Options:* Gene panel with storage disease tests / Amyloid tests / Treat pressure or stop training and re-image / Accept the diagnosis
+- *It depends on:* age at onset, ECG voltage and PR interval, kidney, skin or nerve signs, family pattern, long-standing hypertension or athletic training, MRI scar pattern
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-286`, reviewed by an AI specialist</sub>
 
 **🔺 Is sudden death risk high enough to offer a defibrillator in hypertrophic cardiomyopathy?**
 
@@ -1035,31 +2563,123 @@
 - *It depends on:* wall thickness, unexplained fainting, family sudden death, nonsustained ventricular tachycardia on monitor, ejection fraction and apical aneurysm, MRI scar extent
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
 - <sub>`cardio-011`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a defibrillator to a child with hypertrophic cardiomyopathy and no prior arrest?**
+
+- *When:* Judge risk and stage
+- *Options:* Implant defibrillator / Repeat risk review in 1 to 2 years / Loop recorder for unexplained fainting
+- *It depends on:* child risk score, wall thickness for body size, fainting, nonsustained ventricular tachycardia, family sudden death, gene result
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; PACES: pediatric cardiac implantable devices
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024); [2021 PACES Expert Consensus Statement on the Indications and Management of Cardiovascular…](https://doi.org/10.1016/j.hrthm.2021.07.038) (2021)
+- <sub>`cardio-287`, reviewed by an AI specialist</sub>
+
+**🔺 Anticoagulate brief device-detected atrial fibrillation in hypertrophic cardiomyopathy?**
+
+- *When:* Choose treatment
+- *Options:* Direct oral anticoagulant / Extend monitoring / No anticoagulant
+- *It depends on:* longest episode, true rhythm on tracing, left atrial size, bleeding risk, age, prior stroke
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-288`, reviewed by an AI specialist</sub>
+
+**🔺 Choose surgical myectomy or alcohol septal ablation for drug-resistant obstruction?**
+
+- *When:* Choose treatment
+- *Options:* Surgical myectomy / Alcohol septal ablation / Stay on drugs or try a myosin inhibitor
+- *It depends on:* age, septal thickness and shape, mitral valve or papillary muscle abnormality, coronary artery to the septum, conduction disease, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-289`, reviewed by an AI specialist</sub>
 
 **🔺 Start a cardiac myosin inhibitor or refer for septal reduction when outflow obstruction symptoms persist?**
 
 - *When:* Choose treatment
 - *Options:* Myosin inhibitor / Septal reduction referral / Add disopyramide
-- *It depends on:* outflow gradient, ejection fraction, drug interactions, pregnancy potential, beta blocker response, septal anatomy
+- *It depends on:* outflow gradient, ejection fraction, age and weight if under 18, pregnancy potential or interacting drugs, response to beta blocker, septal anatomy
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; FDA: cardiac myosin inhibitor safety programs
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; FDA: cardiac myosin inhibitor labeling
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024); [Camzyos (mavacamten) supplemental approval letter, NDA 214998 S-013](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214998Orig1s013ltr.pdf) (2026); [Aficamten risk review, NDA 219083](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219083Orig1s000RiskR.pdf) (2026)
 - <sub>`cardio-012`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug to change or start first for symptoms from outflow obstruction?**
+
+- *When:* Choose treatment
+- *Options:* Stop the vasodilator first / Beta blocker, or verapamil or diltiazem / Myosin inhibitor / Disopyramide / Refer for septal reduction
+- *It depends on:* resting and provoked gradient, ejection fraction, blood pressure, heart rate and conduction, asthma, vasodilator or high-dose diuretic use
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; FDA: cardiac myosin inhibitor labeling
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-290`, reviewed by an AI specialist</sub>
+
+**🟡 Which next step for symptoms in hypertrophic cardiomyopathy without obstruction at rest?**
+
+- *When:* Choose treatment
+- *Options:* Exercise echo to unmask obstruction / Beta blocker or calcium channel blocker / Add a diuretic / Transplant or trial center referral
+- *It depends on:* exercise echo gradient, ejection fraction, congestion, coronary disease, rhythm, exercise test oxygen use
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024); [Aficamten shows potential to be first FDA-approved treatment for nonobstructive HCM](https://cardiovascularbusiness.com/topics/clinical/hypertrophic-cardiomyopathy-hcm/aficamten-shows-potential-be-first-fda-approved-treatment-nonobstructive-hcm) (2026)
+- <sub>`cardio-291`, reviewed by an AI specialist</sub>
+
+**🔺 Change heart drugs when a patient with hypertrophic cardiomyopathy plans pregnancy?**
+
+- *When:* Dose and deliver
+- *Options:* Continue beta blocker with growth scans / Stop myosin inhibitor before conception / Switch anticoagulant / Septal reduction before conception
+- *It depends on:* drugs taken now, outflow gradient, symptoms, atrial fibrillation, arrhythmia history, weeks pregnant
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; ACOG: pregnancy and heart disease
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-292`, reviewed by an AI specialist</sub>
+
+**🔺 Pause, lower or continue a myosin inhibitor when ejection fraction falls?**
+
+- *When:* Monitor
+- *Options:* Pause and repeat echo / Lower dose / Continue with early echo / Stop for good and refer
+- *It depends on:* ejection fraction value, new heart failure symptoms, outflow gradient, new atrial fibrillation or infection, interacting drugs, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* FDA: cardiac myosin inhibitor labeling; ACC/AHA: hypertrophic cardiomyopathy
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-293`, reviewed by an AI specialist</sub>
+
+**🔺 Support competitive or vigorous sport for someone with hypertrophic cardiomyopathy?**
+
+- *When:* Hand over and follow up
+- *Options:* Support after yearly expert review / Moderate exercise only / Hold until risk review is complete
+- *It depends on:* sudden death risk markers, outflow gradient, exercise test response, symptoms, sport type and intensity, patient's values
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: hypertrophic cardiomyopathy; ACC/AHA: competitive athletes with cardiovascular abnormalities
+- *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
+- <sub>`cardio-294`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Implanted cardiac devices</b> (5)</summary>
+<summary><b>Implanted cardiac devices</b> (12)</summary>
 
-**🔺 Remove the whole device system when a patient with a pacemaker has a bloodstream infection?**
+**🔺 What first when a pacemaker stops capturing in a patient who depends on it?**
 
-- *When:* Choose treatment
-- *Options:* Extract whole system / Antibiotics and repeat cultures with imaging / Leave in place
-- *It depends on:* organism, pocket signs, lead vegetation, pacing dependence, lead age, alternative infection source
-- *AI today:* Validated tools
-- *Guidance to check:* HRS: lead management and extraction; AHA: cardiovascular implantable device infections
-- *Also faced in:* [Infectious disease](infectious-disease.md)
-- <sub>`cardio-013`, reviewed by an AI specialist</sub>
+- *When:* Triage
+- *Options:* Raise output with the programmer / Pace through the skin or a temporary wire / Correct potassium or drug toxicity / Urgent lead revision
+- *It depends on:* escape rhythm, potassium and acidosis, antiarrhythmic drug toxicity, days since implant, lead position on X-ray, battery status
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: bradycardia and conduction delay
+- *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
+- <sub>`cardio-295`, reviewed by an AI specialist</sub>
+
+**🔺 Is a swollen or red new device pocket a blood collection or an infection?**
+
+- *When:* Diagnose
+- *Options:* Pressure, blood thinner review and early recheck / Surgical washout of a tense blood collection / Remove the whole system for pocket infection / Short antibiotic course for skin-only redness
+- *It depends on:* days since surgery, tense skin or wound opening, fever and blood cultures, blood thinners taken, skin erosion, superficial stitch redness only
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiovascular implantable device infections; HRS: lead management and extraction
+- *Documents:* [Update on Cardiovascular Implantable Electronic Device Infections and Their Prevention,…](https://doi.org/10.1161/cir.0000000000001187) (2024); [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026)
+- <sub>`cardio-296`, reviewed by an AI specialist</sub>
 
 **🔺 Choose a defibrillator without leads in the veins or a transvenous one?**
 
@@ -1068,7 +2688,39 @@
 - *It depends on:* need for pacing, ventricular tachycardia suited to painless pacing, age, infection risk, vein access, ECG screening result
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; CMS: implantable defibrillator coverage
-- <sub>`cardio-096`, challenged by a second AI</sub>
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-096`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the whole device system when a patient with a pacemaker has a bloodstream infection?**
+
+- *When:* Choose treatment
+- *Options:* Extract the whole system / Transesophageal echo or PET and repeat cultures first / Treat the other source and recheck cultures / Long-term suppressive antibiotic when removal is too risky
+- *It depends on:* organism, pocket signs, lead vegetation, pacing dependence, lead age and frailty, other infection source
+- *AI today:* Early research
+- *Guidance to check:* HRS: lead management and extraction; AHA: cardiovascular implantable device infections
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026); [Update on Cardiovascular Implantable Electronic Device Infections and Their Prevention,…](https://doi.org/10.1161/cir.0000000000001187) (2024)
+- *Also faced in:* [Infectious disease](infectious-disease.md)
+- <sub>`cardio-013`, reviewed by an AI specialist</sub>
+
+**🟡 Move the device, monitor closely or go ahead before radiotherapy near it?**
+
+- *When:* Dose and deliver
+- *Options:* Go ahead with weekly checks / Replan the beam / Move the device first / Monitor every session with a magnet or reprogramming
+- *It depends on:* beam distance and planned dose to device, beam energy, pacing dependence, defibrillator or pacemaker, cancer urgency, tumor behind the device
+- *AI today:* Early research
+- *Guidance to check:* HRS: MRI and radiation exposure with cardiac devices
+- *Documents:* [Management of radiotherapy patients with implanted cardiac pacemakers and defibrillators: A…](https://doi.org/10.1002/mp.13838) (2019)
+- <sub>`cardio-297`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or leave an unused lead during a device change?**
+
+- *When:* Dose and deliver
+- *Options:* Extract the lead / Cap and leave the lead / Refer to an extraction center first
+- *It depends on:* lead age, patient age, number of leads and open veins, future MRI need, infection, extraction expertise on site
+- *AI today:* Early research
+- *Guidance to check:* HRS: lead management and extraction; HRS: device upgrades and downgrades
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026); [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement…](https://doi.org/10.1093/europace/euaf252) (2025)
+- <sub>`cardio-298`, reviewed by an AI specialist</sub>
 
 **🟡 Act on a loop recorder alert for atrial fibrillation or a pause, or dismiss it as false?**
 
@@ -1077,7 +2729,37 @@
 - *It depends on:* alert type, tracing quality, symptoms, known atrial fibrillation, anticoagulant status, reason for implant
 - *AI today:* Authorized product, such as Medtronic AccuRhythm AI
 - *Guidance to check:* HRS: remote monitoring of cardiovascular implantable devices
-- <sub>`cardio-097`, challenged by a second AI</sub>
+- <sub>`cardio-097`, reviewed by an AI specialist</sub>
+
+**🔺 Replace early or only monitor a pacemaker, defibrillator or lead under a safety recall?**
+
+- *When:* Monitor
+- *Options:* Software update and closer remote checks / Replace the generator or lead early / Add a new lead and leave the old one / Extract and replace the lead
+- *It depends on:* pacing dependence, past shocks, FDA and maker instructions, software fix available, early failure signs, infection risk and frailty
+- *AI today:* Early research
+- *Guidance to check:* FDA: cardiac device recalls; HRS: lead management and extraction
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026); [Boston Scientific pacemakers recalled again: software update now available](https://cardiovascularbusiness.com/node/307706) (2026)
+- <sub>`cardio-299`, reviewed by an AI specialist</sub>
+
+**🔺 Replace, downgrade or not replace a defibrillator when its battery runs out?**
+
+- *When:* Monitor
+- *Options:* Replace with a defibrillator / Downgrade to a pacemaker / Do not replace / Upgrade to resynchronization
+- *It depends on:* shocks since implant, ejection fraction now, pacing need, life expectancy and frailty, patient goals, infection risk
+- *AI today:* Early research
+- *Guidance to check:* HRS: device upgrades and downgrades; ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement…](https://doi.org/10.1093/europace/euaf252) (2025); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-300`, reviewed by an AI specialist</sub>
+
+**🔺 Reprogram, treat the rhythm or repair the lead after shocks given in error?**
+
+- *When:* Monitor
+- *Options:* Reprogram detection / Treat the atrial arrhythmia / Turn off shocks under monitoring and repair the lead / Avoid the interference source
+- *It depends on:* stored tracing, lead impedance and noise, atrial fibrillation rate, T-wave sensing, electrical interference, pacing dependence
+- *AI today:* Early research
+- *Guidance to check:* HRS: electrical storm; ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-301`, reviewed by an AI specialist</sub>
 
 **🔺 Upgrade the pacemaker when ejection fraction falls with heavy right ventricular pacing?**
 
@@ -1086,7 +2768,8 @@
 - *It depends on:* pacing percentage, drop in ejection fraction, other causes, symptoms, vein patency, battery life
 - *AI today:* Early research
 - *Guidance to check:* HRS: cardiac physiologic pacing; ACC/AHA/HRS: bradycardia and conduction delay
-- <sub>`cardio-098`, challenged by a second AI</sub>
+- *Documents:* [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation…](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023); [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement…](https://doi.org/10.1093/europace/euaf252) (2025)
+- <sub>`cardio-098`, reviewed by an AI specialist</sub>
 
 **🔺 Turn off defibrillator shocks near the end of life?**
 
@@ -1096,21 +2779,32 @@
 - *AI today:* Human judgment
 - *Guidance to check:* HRS: management of implantable devices near end of life
 - *Also faced in:* [Geriatrics and palliative care](geriatrics-and-palliative-care.md)
-- <sub>`cardio-099`, challenged by a second AI</sub>
+- <sub>`cardio-099`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Inherited arrhythmia</b> (5)</summary>
+<summary><b>Inherited arrhythmia</b> (11)</summary>
 
 **🟡 Screen close relatives with heart tests after an unexplained sudden death in a young person?**
 
 - *When:* Prevent and screen
-- *Options:* ECG, exercise test and echocardiogram for relatives / Gene test the deceased first / Reassure without testing
+- *Options:* ECG, exercise test and echocardiogram for relatives now / Same tests plus gene test of the deceased / Wait for the full autopsy when a cause is likely
 - *It depends on:* autopsy findings, stored tissue for gene testing, activity at death, relatives' symptoms, relatives' ECGs, relatives' ages
 - *AI today:* Early research
-- *Guidance to check:* HRS: inherited primary arrhythmia syndromes; APHRS/HRS: investigation of sudden unexplained death
+- *Guidance to check:* APHRS/HRS: investigation of sudden unexplained death; HRS: inherited primary arrhythmia syndromes
+- *Documents:* [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden…](https://doi.org/10.1016/j.hrthm.2020.10.010) (2021); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
 - <sub>`cardio-014`, reviewed by an AI specialist</sub>
+
+**🔺 Bring in a person with Brugada syndrome who has a fever?**
+
+- *When:* Triage
+- *Options:* Fever medicine at home with clear return advice / Emergency ECG / Monitored bed until the fever settles
+- *It depends on:* temperature and response to medicine, fainting or palpitations, past ECG and arrests, defibrillator in place, drugs taken, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* HRS: inherited primary arrhythmia syndromes; HRS: electrical storm
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-302`, reviewed by an AI specialist</sub>
 
 **🔺 Do a sodium channel blocker challenge when Brugada syndrome is suspected but the ECG is not diagnostic?**
 
@@ -1119,7 +2813,8 @@
 - *It depends on:* resting ECG pattern, high-lead ECG, fainting type, family sudden death, conduction disease, fever or drug trigger
 - *AI today:* Early research
 - *Guidance to check:* HRS: inherited primary arrhythmia syndromes
-- <sub>`cardio-100`, challenged by a second AI</sub>
+- *Documents:* [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden…](https://doi.org/10.1016/j.hrthm.2020.10.010) (2021); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-100`, reviewed by an AI specialist</sub>
 
 **🟡 Diagnose long QT syndrome from a borderline QT interval on a young person's ECG?**
 
@@ -1128,7 +2823,8 @@
 - *It depends on:* repeat QT measurements, fainting history, family sudden death, drugs taken, potassium level, sex
 - *AI today:* Validated tools
 - *Guidance to check:* HRS: inherited primary arrhythmia syndromes
-- <sub>`cardio-101`, challenged by a second AI</sub>
+- *Documents:* [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-101`, reviewed by an AI specialist</sub>
 
 **🔺 Is risk high enough to offer a defibrillator in Brugada syndrome without cardiac arrest?**
 
@@ -1137,7 +2833,28 @@
 - *It depends on:* spontaneous or induced ECG pattern, type of fainting, family history, inducible arrhythmia, age and sex, fever history
 - *AI today:* Validated tools
 - *Guidance to check:* HRS: inherited primary arrhythmia syndromes; ACC/AHA/HRS: ventricular arrhythmias
-- <sub>`cardio-102`, challenged by a second AI</sub>
+- *Documents:* [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-102`, reviewed by an AI specialist</sub>
+
+**🔺 Add nerve surgery or a defibrillator when long QT syndrome breaks through a beta blocker?**
+
+- *When:* Choose treatment
+- *Options:* Restore or change drug treatment / Sympathetic nerve surgery / Defibrillator / Nerve surgery plus defibrillator
+- *It depends on:* cardiac arrest or faint, doses missed, QT length, genetic type, age and size, patient and family preference
+- *AI today:* Early research
+- *Guidance to check:* PACES/HRS: implanted devices in children; HRS: inherited primary arrhythmia syndromes
+- *Documents:* [2021 PACES Expert Consensus Statement on the Indications and Management of Cardiovascular…](https://doi.org/10.1016/j.hrthm.2021.07.038) (2021); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-303`, reviewed by an AI specialist</sub>
+
+**🔺 Add quinidine or ablation when Brugada syndrome keeps causing shocks?**
+
+- *When:* Choose treatment
+- *Options:* Quinidine / Ablation on the outer right ventricle / Both / Remove triggers and reprogram
+- *It depends on:* number of shocks, fever or drug triggers, quinidine tolerance and supply, QT interval, defibrillator accepted or refused, expert center access
+- *AI today:* Early research
+- *Guidance to check:* HRS: inherited primary arrhythmia syndromes; HRS: electrical storm
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-304`, reviewed by an AI specialist</sub>
 
 **🔺 What to add when exercise arrhythmias persist on a beta blocker in catecholaminergic ventricular tachycardia?**
 
@@ -1146,12 +2863,43 @@
 - *It depends on:* exercise test result, drug adherence, prior arrest or fainting, current beta blocker, age, defibrillator shock history
 - *AI today:* Early research
 - *Guidance to check:* HRS: inherited primary arrhythmia syndromes; PACES/HRS: ventricular arrhythmias in children
-- <sub>`cardio-103`, challenged by a second AI</sub>
+- *Documents:* [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013); [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024)
+- <sub>`cardio-103`, reviewed by an AI specialist</sub>
+
+**🟡 Which beta blocker for long QT syndrome, and add mexiletine or not?**
+
+- *When:* Choose treatment
+- *Options:* Nadolol / Propranolol / Add mexiletine to a beta blocker
+- *It depends on:* genetic type, QT length, age including newborn, past fainting, asthma, missed doses
+- *AI today:* Early research
+- *Guidance to check:* HRS: inherited primary arrhythmia syndromes; ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-305`, reviewed by an AI specialist</sub>
+
+**🔺 Keep, change or start a beta blocker through pregnancy and after birth in long QT syndrome?**
+
+- *When:* Dose and deliver
+- *Options:* Continue the same drug through and after birth / Change to nadolol or propranolol / Start one before delivery
+- *It depends on:* genetic type, past fainting or arrest, drug now taken, breastfeeding plan, fetal growth, sleep loss after birth
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmias in pregnancy; HRS: inherited primary arrhythmia syndromes
+- *Documents:* [2023 HRS expert consensus statement on the management of arrhythmias during pregnancy](https://doi.org/10.1016/j.hrthm.2023.05.017) (2023); [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with…](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013)
+- <sub>`cardio-306`, reviewed by an AI specialist</sub>
+
+**🔺 Return to competitive sport with long QT or exercise-triggered ventricular tachycardia?**
+
+- *When:* Hand over and follow up
+- *Options:* Return with treatment and emergency plan / Lower-intensity sport / Stop competition until controlled
+- *It depends on:* past arrest or faint, control on exercise test, drug adherence, emergency plan and defibrillator on site, swimming, athlete and family values
+- *AI today:* Human judgment
+- *Guidance to check:* AHA/ACC: competitive athletes with cardiovascular abnormalities
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025)
+- <sub>`cardio-307`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Mitral regurgitation</b> (3)</summary>
+<summary><b>Mitral regurgitation</b> (7)</summary>
 
 **🟡 Is the leak truly severe when echocardiogram measures disagree?**
 
@@ -1160,7 +2908,17 @@
 - *It depends on:* jet direction, blood pressure at study, ventricular size, image quality, leak duration in the beat, symptoms
 - *AI today:* Validated tools
 - *Guidance to check:* ASE: native valvular regurgitation; ACC/AHA: valvular heart disease
-- <sub>`cardio-104`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-104`, reviewed by an AI specialist</sub>
+
+**🔺 Look further for dangerous arrhythmia in a person with mitral valve prolapse?**
+
+- *When:* Judge risk and stage
+- *Options:* routine valve follow-up only / extended rhythm monitor plus cardiac MRI / refer to rhythm specialist about a defibrillator
+- *It depends on:* fainting, complex extra beats, inverted T waves in lower leads, ring detachment on echo, family sudden death, scar on MRI
+- *AI today:* Early research
+- *Guidance to check:* HRS: mitral valve prolapse and arrhythmia
+- <sub>`cardio-308`, reviewed by an AI specialist</sub>
 
 **🔺 Offer transcatheter edge-to-edge repair for mitral regurgitation caused by a weak ventricle?**
 
@@ -1169,7 +2927,18 @@
 - *It depends on:* response to optimized drugs, ejection fraction, ventricular size, leak severity, valve anatomy, pulmonary pressure
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: valvular heart disease; CMS: transcatheter edge-to-edge repair coverage
-- <sub>`cardio-105`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-105`, reviewed by an AI specialist</sub>
+
+**🔺 Operate at once for sudden severe mitral regurgitation, or support the circulation first?**
+
+- *When:* Choose treatment
+- *Options:* emergency surgery / vasodilator or balloon pump while moving to surgery / transcatheter repair if surgery is prohibitive
+- *It depends on:* torn chord, torn muscle or infection, blood pressure, lung fluid and oxygen need, aortic leak, recent heart attack, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA: cardiogenic shock
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-309`, reviewed by an AI specialist</sub>
 
 **🔺 Repair severe degenerative mitral regurgitation before symptoms appear?**
 
@@ -1178,26 +2947,181 @@
 - *It depends on:* ejection fraction, ventricular size trend, chance of durable repair, atrial fibrillation, lung pressure, surgical risk
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: valvular heart disease; ACC: mitral regurgitation expert consensus
-- <sub>`cardio-106`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-106`, reviewed by an AI specialist</sub>
+
+**🔺 Treat mitral regurgitation from long-standing atrial fibrillation by rhythm control, clip or surgery?**
+
+- *When:* Choose treatment
+- *Options:* restore rhythm and diuretics then re-image / surgical ring repair with rhythm surgery / transcatheter clip
+- *It depends on:* time in atrial fibrillation, left atrial size, ring size, ejection fraction, symptoms after diuretics, tricuspid leak, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-310`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a mitral leak that remains or returns after a transcatheter clip?**
+
+- *When:* Monitor
+- *Options:* heart failure drugs and repeat echo / another clip or plug / surgical valve replacement / transcatheter mitral valve
+- *It depends on:* symptoms, leak grade and site, gradient across the valve, clip detachment or infection, ventricular function, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025)
+- <sub>`cardio-311`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Myocarditis</b> (1)</summary>
+<summary><b>Mitral stenosis and rheumatic disease</b> (7)</summary>
+
+**🟡 Offer a screening echocardiogram for rheumatic disease to a child from a high-risk community?**
+
+- *When:* Prevent and screen
+- *Options:* screen with handheld echo and confirm / echo only for murmur or past rheumatic fever / no screening
+- *It depends on:* community rate of rheumatic fever, age, past rheumatic fever, murmur, family history, access to confirmatory echo and penicillin
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: rheumatic heart disease
+- *Documents:* [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the…](https://doi.org/10.1161/cir.0000000000000921) (2020)
+- <sub>`cardio-312`, reviewed by an AI specialist</sub>
+
+**🔺 Choose balloon valvotomy or surgery for severe rheumatic mitral stenosis?**
+
+- *When:* Choose treatment
+- *Options:* balloon valvotomy / surgical repair or replacement / anticoagulate until clot clears then balloon / drugs and surveillance
+- *It depends on:* valve thickness and calcium, mitral leak grade, clot in the left atrium, other valve disease, symptoms, surgical risk
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA: rheumatic heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the…](https://doi.org/10.1161/cir.0000000000000921) (2020)
+- <sub>`cardio-313`, reviewed by an AI specialist</sub>
+
+**🔺 Intervene for severe mitral stenosis caused by calcium in an older adult?**
+
+- *When:* Choose treatment
+- *Options:* drugs only / transcatheter mitral valve / surgery at expert center / palliative care
+- *It depends on:* symptoms despite rate control and diuretics, calcium extent, outflow blockage risk on CT, frailty, lung pressure, leak grade
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Surgical…](https://doi.org/10.1016/j.jtcvs.2025.04.003) (2025); [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025)
+- <sub>`cardio-314`, reviewed by an AI specialist</sub>
+
+**🔺 Relieve severe mitral stenosis during pregnancy with a balloon, or control it with drugs until birth?**
+
+- *When:* Choose treatment
+- *Options:* beta blocker, diuretic and rest / balloon valvotomy at expert center / early planned birth once the baby is mature
+- *It depends on:* symptoms on beta blocker and diuretic, weeks of pregnancy, lung pressure, valve shape, clot in the left atrium, heart rhythm
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; ACOG: pregnancy and heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-315`, reviewed by an AI specialist</sub>
+
+**🟡 Use warfarin or a direct oral anticoagulant for atrial fibrillation with mitral stenosis?**
+
+- *When:* Choose treatment
+- *Options:* warfarin / direct oral anticoagulant when stenosis is mild or not rheumatic / improve INR support before any change
+- *It depends on:* rheumatic or calcium-related cause, stenosis severity, INR control, bleeding risk, kidney function, access to INR checks
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; ACC/AHA: atrial fibrillation
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-316`, reviewed by an AI specialist</sub>
+
+**🟡 Give preventive penicillin by injection or by mouth when rheumatic valve disease is severe?**
+
+- *When:* Dose and deliver
+- *Options:* injection with fainting precautions / daily oral penicillin / other oral antibiotic if allergic
+- *It depends on:* stenosis or leak severity, ejection fraction, symptoms, past faint after injection, penicillin allergy, ability to take daily tablets
+- *AI today:* Early research
+- *Guidance to check:* AHA: penicillin reactions in rheumatic heart disease
+- *Documents:* [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the…](https://doi.org/10.1161/cir.0000000000000921) (2020)
+- <sub>`cardio-317`, reviewed by an AI specialist</sub>
+
+**🟡 Stop long-term penicillin prevention after rheumatic fever?**
+
+- *When:* Monitor
+- *Options:* stop / continue until the next review / continue for life
+- *It depends on:* age, years since last attack, lasting valve damage, contact with children or crowded housing, past valve surgery, missed doses
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA: rheumatic heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the…](https://doi.org/10.1161/cir.0000000000000921) (2020)
+- <sub>`cardio-318`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Myocarditis</b> (6)</summary>
+
+**🔺 Admit to a monitored bed or send home a stable adult with likely myocarditis?**
+
+- *When:* Triage
+- *Options:* Monitored bed / Transfer to advanced heart center / Home with early MRI and cardiology visit
+- *It depends on:* troponin trend, ejection fraction, ECG conduction change, arrhythmia or fainting, blood pressure, access to MRI and follow-up
+- *AI today:* Early research
+- *Guidance to check:* ACC: myocarditis expert consensus
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-319`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy the heart in suspected myocarditis, or rely on MRI?**
+
+- *When:* Choose tests
+- *Options:* MRI only / Urgent biopsy / MRI, then biopsy if no recovery
+- *It depends on:* shock or rapid decline, heart block or ventricular arrhythmia, checkpoint inhibitor use, eosinophil count, response to usual care, time since onset
+- *AI today:* Early research
+- *Guidance to check:* ACC: myocarditis expert consensus; AHA: fulminant myocarditis
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-320`, reviewed by an AI specialist</sub>
+
+**🔺 Give high-dose steroids for fulminant myocarditis before the biopsy result is back?**
+
+- *When:* Choose treatment
+- *Options:* Steroids now with biopsy planned / Biopsy first / Support without steroids
+- *It depends on:* shock stage, fast decline, heart block or ventricular tachycardia, autoimmune disease or checkpoint inhibitor, active infection, biopsy access
+- *AI today:* Early research
+- *Guidance to check:* ACC: myocarditis expert consensus; AHA: fulminant myocarditis
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-321`, reviewed by an AI specialist</sub>
+
+**🔺 Give immunoglobulin, steroids or neither to a child with acute myocarditis?**
+
+- *When:* Choose treatment
+- *Options:* Supportive care alone / Immunoglobulin / Steroids / Both
+- *It depends on:* ejection fraction, shock or arrhythmia, features of multisystem inflammatory syndrome or Kawasaki disease, viral test, fluid tolerance, biopsy result
+- *AI today:* Early research
+- *Guidance to check:* AHA: myocarditis in children
+- <sub>`cardio-322`, reviewed by an AI specialist</sub>
+
+**🔺 Give another mRNA COVID-19 vaccine dose after vaccine-related myocarditis?**
+
+- *When:* Hand over and follow up
+- *Options:* No further mRNA dose / Different vaccine type after recovery / Delay and review each season
+- *It depends on:* proof and severity of the first episode, time since recovery, age and sex, current COVID-19 risk, other vaccine type, patient preference
+- *AI today:* Human judgment
+- *Guidance to check:* CDC: COVID-19 vaccine clinical considerations; FDA: mRNA COVID-19 vaccine labeling
+- <sub>`cardio-323`, reviewed by an AI specialist</sub>
 
 **🔺 When can an athlete return to sport after myocarditis?**
 
-- *When:* Monitor
+- *When:* Hand over and follow up
 - *Options:* Return in stages / Extend restriction and retest / Restrict from competition
 - *It depends on:* time since illness, troponin, ejection fraction, MRI scar, exercise test arrhythmia, symptoms
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: competitive athletes with cardiovascular abnormalities; ACC: myocarditis expert consensus
-- <sub>`cardio-107`, challenged by a second AI</sub>
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025); [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and…](https://doi.org/10.1016/j.jacc.2024.10.080) (2025)
+- <sub>`cardio-107`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Pericardial disease</b> (3)</summary>
+<summary><b>Pericardial disease</b> (10)</summary>
+
+**🔺 Admit a first episode of pericarditis or treat at home?**
+
+- *When:* Triage
+- *Options:* treat at home with early recheck / admit for monitoring and cause search / observe overnight with repeat echo
+- *It depends on:* fever, large effusion or tamponade signs, anticoagulant use, troponin rise, weak immunity or injury, response to first week of treatment
+- *AI today:* Early research
+- *Guidance to check:* ACC: pericarditis
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and…](https://doi.org/10.1016/j.jacc.2025.05.023) (2025)
+- <sub>`cardio-324`, reviewed by an AI specialist</sub>
 
 **🔺 Is it constriction or restrictive heart muscle disease in unexplained right heart failure?**
 
@@ -1206,16 +3130,17 @@
 - *It depends on:* prior surgery or radiation, septal bounce, respiratory flow variation, pericardial thickness, natriuretic peptide
 - *AI today:* Early research
 - *Guidance to check:* ACC: pericardial disease; ASE: multimodality imaging of pericardial disease
-- <sub>`cardio-108`, challenged by a second AI</sub>
+- <sub>`cardio-108`, reviewed by an AI specialist</sub>
 
 **🟡 Add an interleukin-1 blocker or steroids when pericarditis keeps returning despite colchicine?**
 
 - *When:* Choose treatment
-- *Options:* Interleukin-1 blocker / Low-dose steroid / Optimize NSAID and colchicine first
+- *Options:* Interleukin-1 blocker / Low-dose steroid / Optimize NSAID and colchicine first / Pericardium removal at expert center
 - *It depends on:* number of recurrences, C-reactive protein, MRI inflammation, steroid dependence, infection risk, underlying cause
 - *AI today:* Early research
-- *Guidance to check:* ACC: pericardial disease; FDA: rilonacept labeling
-- <sub>`cardio-109`, challenged by a second AI</sub>
+- *Guidance to check:* ACC: pericarditis; FDA: rilonacept labeling
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and…](https://doi.org/10.1016/j.jacc.2025.05.023) (2025)
+- <sub>`cardio-109`, reviewed by an AI specialist</sub>
 
 **🔺 Drain a large pericardial effusion now or observe?**
 
@@ -1224,12 +3149,99 @@
 - *It depends on:* blood pressure and pulse, chamber collapse on echo, growth rate, suspected infection or cancer, anticoagulation, aortic dissection signs
 - *AI today:* Validated tools
 - *Guidance to check:* ACC: pericardial disease; ASE: multimodality imaging of pericardial disease
-- <sub>`cardio-110`, challenged by a second AI</sub>
+- <sub>`cardio-110`, reviewed by an AI specialist</sub>
+
+**🔺 Drain cardiac tamponade by needle or in the operating room?**
+
+- *When:* Choose treatment
+- *Options:* echo-guided needle drain / surgical window / emergency chest opening / small needle removal while moving to surgery
+- *It depends on:* aortic dissection or heart rupture, clotted or walled-off fluid, pus, fluid position on echo, blood pressure, INR and platelets
+- *AI today:* Early research
+- *Guidance to check:* ASE: multimodality imaging of pericardial disease
+- <sub>`cardio-325`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for constrictive pericarditis, or try anti-inflammatory drugs first?**
+
+- *When:* Choose treatment
+- *Options:* trial of anti-inflammatory drugs then re-image / complete pericardium removal at expert center / diuretics and palliative care
+- *It depends on:* C-reactive protein and MRI inflammation, months of symptoms, calcium, past radiation, liver and kidney function, heart muscle function
+- *AI today:* Early research
+- *Guidance to check:* ACC: pericarditis; ASE: multimodality imaging of pericardial disease
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and…](https://doi.org/10.1016/j.jacc.2025.05.023) (2025)
+- <sub>`cardio-326`, reviewed by an AI specialist</sub>
+
+**🔺 Prevent return of a cancer-related effusion with a longer drain, a window or drug treatment?**
+
+- *When:* Choose treatment
+- *Options:* leave drain for several days / surgical window / drug placed in the sac / cancer treatment and comfort care
+- *It depends on:* expected survival, tumor type and treatment options, how fast fluid returns, fitness for surgery, anticoagulant use, patient goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`cardio-327`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug to pair with colchicine for a first episode of pericarditis?**
+
+- *When:* Choose treatment
+- *Options:* NSAID with stomach protection / aspirin / low-dose steroid / colchicine alone
+- *It depends on:* kidney function, recent heart attack, stomach bleeding, pregnancy weeks, anticoagulant use, autoimmune cause, interacting drugs
+- *AI today:* Early research
+- *Guidance to check:* ACC: pericarditis
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and…](https://doi.org/10.1016/j.jacc.2025.05.023) (2025)
+- <sub>`cardio-328`, reviewed by an AI specialist</sub>
+
+**🔺 Pause or keep an anticoagulant when pericarditis or a new effusion is found?**
+
+- *When:* Monitor
+- *Options:* continue with repeat echo / change to intravenous heparin in hospital / pause until the effusion is stable
+- *It depends on:* reason for the anticoagulant, effusion size and growth, tamponade signs, recent heart surgery or procedure, mechanical valve, INR
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`cardio-329`, reviewed by an AI specialist</sub>
+
+**🟡 Allow return to sport or heavy work after pericarditis?**
+
+- *When:* Hand over and follow up
+- *Options:* return in steps now / wait and retest / longer rest with exercise test and monitor if heart muscle was involved
+- *It depends on:* weeks since onset, chest pain, C-reactive protein, effusion on echo, troponin rise or MRI heart muscle damage, sport intensity
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: competitive sports with cardiovascular abnormalities
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1161/cir.0000000000001297) (2025)
+- <sub>`cardio-330`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Peripartum cardiomyopathy</b> (1)</summary>
+<summary><b>Peripartum cardiomyopathy</b> (4)</summary>
+
+**🔺 Add bromocriptine to heart failure drugs in new peripartum cardiomyopathy?**
+
+- *When:* Choose treatment
+- *Options:* Do not add / Add with anticoagulant after shared decision / Enroll in a trial
+- *It depends on:* ejection fraction, days since birth, wish to breastfeed, clot risk and anticoagulant, blood pressure, trial availability
+- *AI today:* Early research
+- *Guidance to check:* AHA: specific dilated cardiomyopathies; ACOG: pregnancy and heart disease
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019)
+- <sub>`cardio-331`, reviewed by an AI specialist</sub>
+
+**🔺 Deliver now or stabilize first when peripartum cardiomyopathy causes shock before birth?**
+
+- *When:* Choose treatment
+- *Options:* Stabilize on drugs, then deliver / Emergency cesarean / Temporary pump or ECMO first, then deliver
+- *It depends on:* weeks of pregnancy, fetal heart tracing, lactate and drug needs, ejection fraction and right heart function, labor, pump team access
+- *AI today:* Early research
+- *Guidance to check:* ACOG: pregnancy and heart disease; AHA: cardiovascular considerations in pregnancy
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019); [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025)
+- <sub>`cardio-332`, reviewed by an AI specialist</sub>
+
+**🔺 Start an anticoagulant for low ejection fraction around birth when no clot is seen?**
+
+- *When:* Choose treatment
+- *Options:* Low-molecular-weight heparin / Warfarin after birth / No anticoagulant, repeat echo
+- *It depends on:* ejection fraction, time before or after birth, bleeding or recent cesarean, atrial fibrillation, bromocriptine use, contrast echo quality
+- *AI today:* Early research
+- *Guidance to check:* AHA: specific dilated cardiomyopathies; ACOG: pregnancy and heart disease
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019)
+- <sub>`cardio-333`, reviewed by an AI specialist</sub>
 
 **🔺 Advise for or against another pregnancy after peripartum cardiomyopathy?**
 
@@ -1238,35 +3250,68 @@
 - *It depends on:* current ejection fraction, lowest ejection fraction, time since recovery, current heart drugs, patient wishes, access to specialist care
 - *AI today:* Early research
 - *Guidance to check:* ACOG: pregnancy and heart disease; AHA: cardiovascular considerations in pregnancy
-- <sub>`cardio-111`, challenged by a second AI</sub>
+- *Documents:* [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019)
+- <sub>`cardio-111`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Peripheral artery disease</b> (2)</summary>
+<summary><b>Peripheral artery disease</b> (5)</summary>
 
 **🔺 Is this cold painful leg viable enough for clot removal, and how fast?**
 
 - *When:* Triage
-- *Options:* Emergency revascularization / Heparin and urgent CT angiography / Primary amputation
+- *Options:* Heparin and emergency surgery or catheter clot removal / Heparin and urgent CT angiography first / Heparin and close watch / Primary amputation
 - *It depends on:* sensory loss, muscle weakness, Doppler signals, symptom duration, atrial fibrillation, previous bypass graft
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: peripheral artery disease
-- <sub>`cardio-112`, challenged by a second AI</sub>
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`cardio-112`, reviewed by an AI specialist</sub>
+
+**🟡 Which test next when ankle pressures are too stiff to read, or normal despite walking pain?**
+
+- *When:* Choose tests
+- *Options:* Toe pressure / Ankle test after exercise / Artery ultrasound / Look for spine or vein cause
+- *It depends on:* ankle-brachial value, foot wound or rest pain, diabetes or kidney disease, pulses, spine symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
+- <sub>`cardio-334`, reviewed by an AI specialist</sub>
 
 **🟡 Add low-dose rivaroxaban to aspirin in peripheral artery disease?**
 
 - *When:* Choose treatment
 - *Options:* Aspirin plus low-dose rivaroxaban / Single antiplatelet drug / Short dual antiplatelet course
 - *It depends on:* recent leg revascularization, bleeding history, kidney function, prior stroke, other antiplatelet drugs, amputation risk
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: peripheral artery disease; FDA: rivaroxaban labeling
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
 - <sub>`cardio-015`, reviewed by an AI specialist</sub>
+
+**🟡 Give cilostazol, exercise or a procedure referral for leg pain on walking?**
+
+- *When:* Choose treatment
+- *Options:* Supervised or structured home exercise / Exercise plus cilostazol / Vascular referral for a procedure
+- *It depends on:* walking distance and work limits, heart failure history, access to supervised exercise, antiplatelet drugs, rest pain or wound, drug interactions
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease; FDA: cilostazol label
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024); [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
+- <sub>`cardio-335`, reviewed by an AI specialist</sub>
+
+**🟡 Which blood thinners after a leg artery stent or bypass, and for how long?**
+
+- *When:* Dose and deliver
+- *Options:* Aspirin plus low-dose rivaroxaban / Two antiplatelet drugs for a set period / One antiplatelet drug / Full-dose anticoagulant with a separate reason
+- *It depends on:* stent, vein graft or synthetic graft, bleeding risk, prior stroke, kidney function, another reason for an anticoagulant
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: peripheral artery disease; FDA: rivaroxaban labeling
+- *Documents:* [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower…](https://doi.org/10.1161/cir.0000000000001251) (2024)
+- <sub>`cardio-336`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Preoperative heart assessment</b> (2)</summary>
+<summary><b>Preoperative heart assessment</b> (6)</summary>
 
 **🟡 Order a stress test before major noncardiac surgery?**
 
@@ -1275,42 +3320,85 @@
 - *It depends on:* functional capacity, surgical risk, known coronary disease, new symptoms, urgency, whether the result would change the plan
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; CCS: perioperative cardiac risk
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [Canadian Cardiovascular Society Guidelines on Perioperative Cardiac Risk Assessment and…](https://doi.org/10.1016/j.cjca.2016.09.008) (2017)
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
-- <sub>`cardio-113`, challenged by a second AI</sub>
+- <sub>`cardio-113`, reviewed by an AI specialist</sub>
+
+**🟡 Start a beta blocker before major noncardiac surgery?**
+
+- *When:* Choose treatment
+- *Options:* Do not start / Start well ahead and adjust before surgery / Continue one already taken
+- *It depends on:* days until surgery, angina or arrhythmia that needs one anyway, stress test ischemia, resting pulse and blood pressure, prior stroke
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; CCS: perioperative cardiac risk
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [Canadian Cardiovascular Society Guidelines on Perioperative Cardiac Risk Assessment and…](https://doi.org/10.1016/j.cjca.2016.09.008) (2017)
+- <sub>`cardio-337`, reviewed by an AI specialist</sub>
+
+**🔺 Start full-dose heparin for a heart attack in the days after surgery?**
+
+- *When:* Choose treatment
+- *Options:* Correct bleeding, rate and pressure first / Aspirin alone / Heparin plus aspirin / Urgent angiography
+- *It depends on:* ST elevation or shock, bleeding or anemia, wound site such as brain or spine, fast heart rate or low pressure as cause, surgeon view
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; ACC/AHA: acute coronary syndromes
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [Diagnosis and Management of Patients With Myocardial Injury After Noncardiac Surgery: A…](https://doi.org/10.1161/cir.0000000000001024) (2021)
+- <sub>`cardio-338`, reviewed by an AI specialist</sub>
+
+**🔺 Treat severe aortic stenosis before urgent noncardiac surgery, or go ahead with close monitoring?**
+
+- *When:* Choose treatment
+- *Options:* Go ahead with invasive monitoring / Transcatheter valve first / Balloon opening as a bridge / Smaller or no operation
+- *It depends on:* symptoms, ejection fraction, how many days surgery can wait, bleeding risk of surgery, valve anatomy, frailty
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; ACC/AHA: valvular heart disease
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-339`, reviewed by an AI specialist</sub>
 
 **🔺 Delay noncardiac surgery because of a recent coronary stent?**
 
 - *When:* Dose and deliver
 - *Options:* Delay surgery / Proceed on aspirin / Proceed on dual therapy / Bridge with intravenous antiplatelet drug
 - *It depends on:* months since stent, reason for stent, harm from waiting, surgical bleeding risk, stent complexity, antiplatelet drugs
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; ACC/AHA: dual antiplatelet therapy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: perioperative management for noncardiac surgery; ACC: antiplatelet therapy in atherosclerotic disease
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026)
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md)
-- <sub>`cardio-114`, challenged by a second AI</sub>
+- <sub>`cardio-114`, reviewed by an AI specialist</sub>
+
+**🟡 Check troponin daily after major surgery in a patient without symptoms?**
+
+- *When:* Monitor
+- *Options:* Daily troponin for two or three days / Test only if symptoms or unstable / No testing
+- *It depends on:* age, known vascular disease, natriuretic peptide before surgery, type of surgery, baseline troponin, plan for a raised result
+- *AI today:* Early research
+- *Guidance to check:* AHA: myocardial injury after noncardiac surgery; CCS: perioperative cardiac risk
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026); [Diagnosis and Management of Patients With Myocardial Injury After Noncardiac Surgery: A…](https://doi.org/10.1161/cir.0000000000001024) (2021); [Canadian Cardiovascular Society Guidelines on Perioperative Cardiac Risk Assessment and…](https://doi.org/10.1016/j.cjca.2016.09.008) (2017)
+- <sub>`cardio-340`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Prosthetic heart valve</b> (5)</summary>
+<summary><b>Prosthetic heart valve</b> (11)</summary>
 
 **🔺 Is a rising gradient across a tissue valve from clot, wear, infection or a valve that is too small?**
 
 - *When:* Diagnose
 - *Options:* Cardiac CT / Transesophageal echocardiogram / Trial of anticoagulant / Repeat echocardiogram
 - *It depends on:* gradient at baseline, time since implant, CT leaflet motion, fever and cultures, anticoagulant use, body size
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ASE: prosthetic valve evaluation; ACC/AHA: valvular heart disease
-- <sub>`cardio-115`, challenged by a second AI</sub>
+- *Documents:* [Cardiac Computed Tomography for Prosthetic Heart Valve Assessment: An Expert Consensus…](https://doi.org/10.1016/j.jacc.2025.05.035) (2025); [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-115`, reviewed by an AI specialist</sub>
 
-**🔺 Choose a mechanical or tissue valve in a middle-aged adult needing valve replacement?**
+**🔺 Close a leak beside a replacement valve that is causing red cell breakdown or heart failure?**
 
 - *When:* Choose treatment
-- *Options:* Mechanical valve / Tissue valve / Valve repair or pulmonary autograft at expert center
-- *It depends on:* age, valve position, ability to take warfarin, pregnancy plans, bleeding risk, feasibility of later valve-in-valve
-- *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: valvular heart disease; STS: aortic valve surgery
-- *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
-- <sub>`cardio-116`, challenged by a second AI</sub>
+- *Options:* catheter plug / repeat surgery / iron, folate and transfusion with follow-up
+- *It depends on:* blood need and hemolysis tests, heart failure symptoms, active infection, leak size and site, valve rocking, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-341`, reviewed by an AI specialist</sub>
 
 **🔺 Give clot-dissolving drugs or operate for a blocked mechanical valve?**
 
@@ -1319,25 +3407,104 @@
 - *It depends on:* shock or heart failure severity, clot size, valve side, stroke or bleeding history, INR history, surgical access
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; ASE: prosthetic valve evaluation
-- <sub>`cardio-117`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-117`, reviewed by an AI specialist</sub>
+
+**🟡 Give warfarin, a direct oral anticoagulant or aspirin in the first months after a tissue valve?**
+
+- *When:* Choose treatment
+- *Options:* aspirin alone / warfarin for the first months / direct oral anticoagulant for atrial fibrillation
+- *It depends on:* surgical or transcatheter valve, valve position, atrial fibrillation, bleeding risk, recent stent, past clot
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-342`, reviewed by an AI specialist</sub>
+
+**🟡 Start an anticoagulant for thickened leaflets seen on CT after a transcatheter valve?**
+
+- *When:* Choose treatment
+- *Options:* start warfarin or a direct oral anticoagulant and rescan / keep aspirin and repeat echo / repeat CT before deciding
+- *It depends on:* gradient rise, leaflet movement on CT, stroke or mini-stroke, atrial fibrillation, bleeding risk, present blood thinner
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; SCCT: CT of prosthetic heart valves
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [Cardiac Computed Tomography for Prosthetic Heart Valve Assessment: An Expert Consensus…](https://doi.org/10.1016/j.jacc.2025.05.035) (2025)
+- <sub>`cardio-343`, reviewed by an AI specialist</sub>
+
+**🔺 Treat a worn-out tissue valve with a new valve inside it, or by repeat surgery?**
+
+- *When:* Choose treatment
+- *Options:* transcatheter valve inside the old one / repeat surgery / drugs and palliative care
+- *It depends on:* valve size and position, coronary blockage risk on CT, infection or leak beside the valve, surgical risk, life expectancy
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: valvular heart disease; SCCT: CT of prosthetic heart valves
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [Cardiac Computed Tomography for Prosthetic Heart Valve Assessment: An Expert Consensus…](https://doi.org/10.1016/j.jacc.2025.05.035) (2025)
+- <sub>`cardio-344`, reviewed by an AI specialist</sub>
 
 **🔺 Bridge with heparin when warfarin is stopped for surgery in a mechanical valve patient?**
 
 - *When:* Dose and deliver
-- *Options:* Bridge / Stop without bridging / Operate without stopping warfarin
-- *It depends on:* valve position and type, atrial fibrillation, prior clot, procedure bleeding risk, kidney function, INR
-- *AI today:* Validated tools
+- *Options:* Bridge before and after / Stop without bridging / Operate without stopping warfarin / Heparin after surgery only
+- *It depends on:* valve position and type, atrial fibrillation, prior clot, ejection fraction, procedure bleeding risk, kidney function
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; CHEST: perioperative antithrombotic management
-- <sub>`cardio-118`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021); [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026)
+- <sub>`cardio-118`, reviewed by an AI specialist</sub>
 
 **🔺 Continue warfarin or change to heparin in early pregnancy with a mechanical valve?**
 
 - *When:* Dose and deliver
-- *Options:* Continue warfarin / Monitored low-molecular-weight heparin / Intravenous heparin in hospital
+- *Options:* Continue low-dose warfarin / Monitored low-molecular-weight heparin early then warfarin / Monitored low-molecular-weight heparin throughout / Intravenous heparin in hospital
 - *It depends on:* gestational age, warfarin dose needed, valve position, access to anti-Xa testing, prior valve clot, patient preference
-- *AI today:* Human judgment
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA: valvular heart disease; ACOG: pregnancy and heart disease
-- <sub>`cardio-119`, challenged by a second AI</sub>
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-119`, reviewed by an AI specialist</sub>
+
+**🟡 Which INR range, with or without aspirin, for this mechanical valve?**
+
+- *When:* Dose and deliver
+- *Options:* standard range alone / higher range / standard range plus low-dose aspirin / lower range for an approved aortic model
+- *It depends on:* valve position and model, atrial fibrillation, past clot, ejection fraction, bleeding history, separate reason for aspirin
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-345`, reviewed by an AI specialist</sub>
+
+**🔺 Reverse warfarin fully in a mechanical valve patient with life-threatening bleeding?**
+
+- *When:* Monitor
+- *Options:* clotting factor concentrate plus low-dose vitamin K / clotting factor concentrate alone / hold warfarin and control the bleeding site
+- *It depends on:* bleeding site and speed, INR, valve position, past valve clot, planned surgery or endoscopy, time since last dose
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; ACC: bleeding on oral anticoagulants
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-346`, reviewed by an AI specialist</sub>
+
+**🔺 When to restart anticoagulation after a brain or gut bleed with a mechanical valve?**
+
+- *When:* Monitor
+- *Options:* restart intravenous heparin within days / wait one to two weeks and rescan / wait longer with team review
+- *It depends on:* bleed site and cause treated or not, repeat brain scan, valve position, atrial fibrillation, past clot, blood pressure control
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: valvular heart disease; AHA/ASA: intracerebral hemorrhage
+- *Documents:* [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021)
+- <sub>`cardio-347`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Pulmonary embolism</b> (1)</summary>
+
+**🔺 Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulant alone with monitoring / Catheter-directed treatment / Full-dose clot-dissolving drug / Surgical or heart-lung support team call
+- *It depends on:* blood pressure and lactate, right ventricle size, troponin, oxygen need, bleeding risk, clot location on CT
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: acute pulmonary embolism
+- *Documents:* [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1016/j.jacc.2025.11.005) (2026); [Top Things to Know: 2026 Guideline for the Evaluation and Management of Acute Pulmonary…](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know) (2026); [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC…](https://doi.org/10.1016/j.jacadv.2026.102957) (2026); [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management…](https://doi.org/10.1161/cir.0000000000001415) (2026); [ACR Appropriateness Criteria® Management of Acute Pulmonary Embolism](https://doi.org/10.1016/j.jacr.2025.08.039) (2025)
+- *Also faced in:* [Critical care](critical-care.md), [Hematology and transfusion](hematology-and-transfusion.md), [Pulmonology and sleep](pulmonology-and-sleep.md), [Radiology](radiology.md)
+- <sub>`cardio-348`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1352,7 +3519,7 @@
 - *AI today:* Validated tools
 - *Guidance to check:* CHEST: pulmonary arterial hypertension; AHA: right-sided heart failure
 - *Also faced in:* [Pulmonology and sleep](pulmonology-and-sleep.md)
-- <sub>`cardio-120`, challenged by a second AI</sub>
+- <sub>`cardio-120`, reviewed by an AI specialist</sub>
 
 **🔺 Is pulmonary hypertension due to left heart or lung vessel disease when wedge pressure is borderline?**
 
@@ -1361,7 +3528,7 @@
 - *It depends on:* wedge pressure tracing, recent diuretics, left atrial size, obesity and diabetes, atrial fibrillation, pulmonary vascular resistance
 - *AI today:* Early research
 - *Guidance to check:* CHEST: pulmonary arterial hypertension; ACC: heart failure with preserved ejection fraction pathway
-- <sub>`cardio-121`, challenged by a second AI</sub>
+- <sub>`cardio-121`, reviewed by an AI specialist</sub>
 
 **🔺 Use pulmonary arterial hypertension drugs when left heart disease is also present?**
 
@@ -1370,27 +3537,78 @@
 - *It depends on:* wedge pressure, pulmonary vascular resistance, right heart function, response to diuretics, lung clot scan, risk factors for left heart disease
 - *AI today:* Early research
 - *Guidance to check:* CHEST: pulmonary arterial hypertension; ACC: heart failure with preserved ejection fraction pathway
-- <sub>`cardio-122`, challenged by a second AI</sub>
+- <sub>`cardio-122`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>QT prolongation</b> (1)</summary>
+<summary><b>QT prolongation</b> (3)</summary>
 
-**🟡 Continue, change or stop a QT-prolonging drug when the corrected QT interval lengthens?**
+**🟡 Get an ECG before adding a QT-lengthening antibiotic, antifungal or cancer drug?**
+
+- *When:* Choose tests
+- *Options:* ECG before the first dose / Start now and ECG soon after / Choose another drug / No ECG
+- *It depends on:* other QT drugs, age and sex, potassium and magnesium, heart failure or slow pulse, kidney or liver disease, past QT value
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: drug-induced arrhythmias
+- *Documents:* [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020)
+- <sub>`cardio-349`, reviewed by an AI specialist</sub>
+
+**🔺 What next when torsades keeps returning after intravenous magnesium?**
+
+- *When:* Choose treatment
+- *Options:* Faster temporary pacing / Isoproterenol for drug-caused cases / Raise potassium and repeat magnesium / Beta blocker for inherited cases
+- *It depends on:* heart rate and pauses, potassium, drug-caused or inherited long QT, drug still in the body, pacemaker in place, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* AHA: drug-induced arrhythmias; HRS: electrical storm
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020)
+- <sub>`cardio-350`, reviewed by an AI specialist</sub>
+
+**🔺 Continue, change or stop a QT-prolonging drug when the corrected QT interval lengthens?**
 
 - *When:* Monitor
 - *Options:* Continue with repeat ECG / Correct electrolytes and reduce dose / Stop and switch drug / Move to telemetry
 - *It depends on:* QT value and change, potassium and magnesium, heart rate and pauses, other QT drugs, need for the drug, bundle branch block
 - *AI today:* Validated tools
-- *Guidance to check:* AHA: prevention of torsade de pointes in hospital settings; FDA: drug labeling
+- *Guidance to check:* AHA: drug-induced arrhythmias; FDA: drug labeling
+- *Documents:* [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020)
 - *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
-- <sub>`cardio-142`, draft</sub>
+- <sub>`cardio-142`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Right heart failure</b> (1)</summary>
+<summary><b>Right heart failure</b> (4)</summary>
+
+**🔺 Intubate or avoid intubation in a tiring patient with acute right heart failure?**
+
+- *When:* Triage
+- *Options:* High-flow oxygen and vasopressor first / Intubate with vasopressor running / Awake ECMO
+- *It depends on:* oxygen and carbon dioxide level, blood pressure on vasopressor, cause such as lung clot, alertness, right ventricle size, ECMO team access
+- *AI today:* Early research
+- *Guidance to check:* AHA: right-sided heart failure; HFSA: right heart failure
+- *Documents:* [HFSA Scientific Statement on Right Heart Failure](https://doi.org/10.1016/j.cardfail.2026.04.026) (2026)
+- <sub>`cardio-351`, reviewed by an AI specialist</sub>
+
+**🔺 Add a right-sided pump when drugs fail in acute right heart failure?**
+
+- *When:* Choose treatment
+- *Options:* Catheter right-sided pump / Venoarterial ECMO / Pumps for both sides / Continue drugs and inhaled vasodilator
+- *It depends on:* cause and chance of recovery, left heart function, oxygenation, lung artery pressure, leg and neck vein access, exit plan
+- *AI today:* Early research
+- *Guidance to check:* HFSA: right heart failure; AHA: right-sided heart failure
+- *Documents:* [HFSA Scientific Statement on Right Heart Failure](https://doi.org/10.1016/j.cardfail.2026.04.026) (2026)
+- <sub>`cardio-352`, reviewed by an AI specialist</sub>
+
+**🟡 Which step next for leg swelling and ascites that persist in chronic right heart failure?**
+
+- *When:* Choose treatment
+- *Options:* Combine loop and other diuretics / Drain ascites / Right heart catheterization to find the cause / Refer for tricuspid treatment or palliative care
+- *It depends on:* severe tricuspid leak, kidney function, potassium, liver scarring, constriction or left heart disease, diuretic absorption
+- *AI today:* Early research
+- *Guidance to check:* HFSA: right heart failure; AHA: right-sided heart failure
+- *Documents:* [HFSA Scientific Statement on Right Heart Failure](https://doi.org/10.1016/j.cardfail.2026.04.026) (2026)
+- <sub>`cardio-353`, reviewed by an AI specialist</sub>
 
 **🔺 Give fluid, diuretic or vasopressor first in acute right heart failure with low blood pressure?**
 
@@ -1399,12 +3617,33 @@
 - *It depends on:* neck vein pressure, right ventricle size on echo, lactate, cause, oxygen level, urine output
 - *AI today:* Early research
 - *Guidance to check:* AHA: right-sided heart failure; ACC/AHA/HFSA: heart failure
-- <sub>`cardio-123`, challenged by a second AI</sub>
+- *Documents:* [HFSA Scientific Statement on Right Heart Failure](https://doi.org/10.1016/j.cardfail.2026.04.026) (2026)
+- <sub>`cardio-123`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Spontaneous coronary dissection</b> (2)</summary>
+<summary><b>Spontaneous coronary dissection</b> (6)</summary>
+
+**🔺 Repeat the angiogram when chest pain returns after a spontaneous coronary artery tear?**
+
+- *When:* Choose tests
+- *Options:* Urgent repeat angiogram / CT coronary angiography / Stress imaging / Treat spasm or small-vessel pain with drugs
+- *It depends on:* days since the tear, ECG and troponin change, artery involved, pain at rest or on effort, wall motion, pain with periods
+- *AI today:* Early research
+- *Guidance to check:* AHA: spontaneous coronary artery dissection
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-354`, reviewed by an AI specialist</sub>
+
+**🟡 Scan other arteries from head to pelvis after a spontaneous coronary artery tear?**
+
+- *When:* Choose tests
+- *Options:* CT angiography head to pelvis / MR angiography / Scan only areas with symptoms / No scan
+- *It depends on:* headache or pulsing ear noise, high blood pressure, neck or belly bruit, family aneurysm or tears, kidney function, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* AHA: spontaneous coronary artery dissection; AHA: fibromuscular dysplasia
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-355`, reviewed by an AI specialist</sub>
 
 **🔺 Treat a spontaneous coronary artery tear with drugs alone or try to reopen the artery?**
 
@@ -1413,7 +3652,28 @@
 - *It depends on:* ongoing pain, blood flow in the artery, left main involvement, shock, arrhythmia, recent childbirth
 - *AI today:* Early research
 - *Guidance to check:* AHA: spontaneous coronary artery dissection; ACC/AHA: acute coronary syndromes
-- <sub>`cardio-124`, challenged by a second AI</sub>
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-124`, reviewed by an AI specialist</sub>
+
+**🟡 Give one or two antiplatelet drugs after a spontaneous coronary artery tear treated without a stent?**
+
+- *When:* Dose and deliver
+- *Options:* Aspirin alone / Two drugs briefly then aspirin / Two drugs for a year / No long-term antiplatelet drug
+- *It depends on:* stent or no stent, heavy periods, blood in the artery wall, bleeding risk, recurrence, pregnancy or breastfeeding
+- *AI today:* Early research
+- *Guidance to check:* AHA: spontaneous coronary artery dissection
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-356`, reviewed by an AI specialist</sub>
+
+**🟡 Stop or keep hormonal contraception or menopause hormones after a spontaneous coronary artery tear?**
+
+- *When:* Monitor
+- *Options:* Change to a non-hormonal option / Hormone-releasing device in the uterus / Keep hormones after shared review
+- *It depends on:* type and dose of hormone, pregnancy risk, severity of menopause symptoms, heavy periods on antiplatelet drugs, past recurrence, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AHA: spontaneous coronary artery dissection
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-357`, reviewed by an AI specialist</sub>
 
 **🔺 Advise against future pregnancy after a spontaneous coronary artery tear?**
 
@@ -1422,35 +3682,133 @@
 - *It depends on:* ejection fraction, recurrence history, link to earlier pregnancy, time since event, current drugs, patient wishes
 - *AI today:* Human judgment
 - *Guidance to check:* AHA: spontaneous coronary artery dissection; ACOG: pregnancy and heart disease
-- <sub>`cardio-125`, challenged by a second AI</sub>
+- *Documents:* [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000000564) (2018)
+- <sub>`cardio-125`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Supraventricular tachycardia</b> (2)</summary>
+<summary><b>Supraventricular tachycardia</b> (6)</summary>
 
 **🔺 Test pathway risk in a young person with ventricular pre-excitation on ECG but no symptoms?**
 
 - *When:* Judge risk and stage
 - *Options:* Exercise test first / Invasive electrophysiology study with possible ablation / Observe with symptom advice
 - *It depends on:* intermittent pre-excitation, loss of pre-excitation on exercise, age, sport or job, structural heart disease, pathway location
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* PACES/HRS: asymptomatic pre-excitation in the young; ACC/AHA/HRS: supraventricular tachycardia
-- <sub>`cardio-126`, challenged by a second AI</sub>
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025); [PACES/HRS expert consensus statement on the management of the asymptomatic young patient with…](https://doi.org/10.1016/j.hrthm.2012.03.050) (2012)
+- <sub>`cardio-126`, reviewed by an AI specialist</sub>
 
-**🔺 Offer ablation, daily drugs or pill-as-needed for recurrent supraventricular tachycardia?**
+**🟡 Ablate or use drugs for atrial tachycardia that keeps returning or weakens the heart?**
 
 - *When:* Choose treatment
-- *Options:* Catheter ablation / Daily preventive drug / Pill when needed / Vagal maneuvers only
-- *It depends on:* episode frequency, mechanism, pre-excitation, pregnancy plans, occupation, heart block risk
-- *AI today:* Validated tools
+- *Options:* Catheter ablation / Beta blocker or calcium channel blocker / Antiarrhythmic drug / Observe brief episodes
+- *It depends on:* ejection fraction, constant or brief episodes, structural or congenital heart disease, drugs tried, likely site of origin, child or adult
+- *AI today:* Early research
+- *Guidance to check:* HRS: atrial tachycardia; ACC/AHA/HRS: supraventricular tachycardia
+- *Documents:* [Management of patients with atrial tachycardia: a clinical consensus statement of the European…](https://doi.org/10.1093/europace/euaf324) (2025); [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1016/j.jacc.2015.08.856) (2016)
+- <sub>`cardio-358`, reviewed by an AI specialist</sub>
+
+**🔺 Offer ablation, daily drugs or self-treatment for recurrent supraventricular tachycardia?**
+
+- *When:* Choose treatment
+- *Options:* Catheter ablation / Daily preventive drug / Pill or etripamil nasal spray when needed / Vagal maneuvers only
+- *It depends on:* episode frequency, mechanism, pre-excitation, heart failure or faintness, pregnancy plans, occupation
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: supraventricular tachycardia; FDA: etripamil label
+- *Documents:* [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1016/j.jacc.2015.08.856) (2016); [FDA Update: Agency Approves Etripamil Nasal Spray to Treat Paroxysmal Supraventricular…](https://www.acc.org/Latest-in-Cardiology/Articles/2025/12/16/14/46/FDA-Update-Agency-Approves-Etripamil-Nasal-Spray) (2025)
+- <sub>`cardio-127`, reviewed by an AI specialist</sub>
+
+**🔺 Prevent repeated supraventricular tachycardia in pregnancy with a drug, ablation or treat attacks only?**
+
+- *When:* Choose treatment
+- *Options:* Treat attacks only / Daily beta blocker / Flecainide or another specialist drug / Ablation with little or no X-ray
+- *It depends on:* trimester, attack frequency and faintness, pre-excitation, heart disease, fetal growth, response to earlier treatment
+- *AI today:* Early research
+- *Guidance to check:* HRS: arrhythmias in pregnancy; ACC/AHA/HRS: supraventricular tachycardia
+- *Documents:* [2023 HRS expert consensus statement on the management of arrhythmias during pregnancy](https://doi.org/10.1016/j.hrthm.2023.05.017) (2023); [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1016/j.jacc.2015.08.856) (2016)
+- <sub>`cardio-359`, reviewed by an AI specialist</sub>
+
+**🟡 Slow the rate or only treat the lung illness in multifocal atrial tachycardia?**
+
+- *When:* Choose treatment
+- *Options:* Treat the lung illness and electrolytes only / Add verapamil or diltiazem / Add cautious beta blocker
+- *It depends on:* oxygen level, theophylline or bronchodilator use, potassium and magnesium, blood pressure, wheeze, ejection fraction
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: supraventricular tachycardia
-- <sub>`cardio-127`, challenged by a second AI</sub>
+- *Documents:* [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1016/j.jacc.2015.08.856) (2016)
+- <sub>`cardio-360`, reviewed by an AI specialist</sub>
+
+**🔺 Start a preventive drug after an infant's first supraventricular tachycardia, or teach and watch?**
+
+- *When:* Monitor
+- *Options:* Propranolol / Another drug such as flecainide or sotalol, started in hospital / No drug, teach pulse checks and watch
+- *It depends on:* age and prematurity, heart failure at presentation, pre-excitation, heart function and structure, blood sugar and feeding, family able to check the pulse
+- *AI today:* Early research
+- *Guidance to check:* AHA: arrhythmia drugs in the fetus and newborn
+- *Documents:* [Correction to: Pharmacological Management of Cardiac Arrhythmias in the Fetal and Neonatal…](https://doi.org/10.1161/cir.0000000000001226) (2024)
+- <sub>`cardio-361`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Thoracic aortic aneurysm</b> (1)</summary>
+<summary><b>Takotsubo cardiomyopathy</b> (3)</summary>
+
+**🔺 Go to angiography when chest pain after a severe stress looks like takotsubo?**
+
+- *When:* Diagnose
+- *Options:* Emergency angiography / CT coronary angiography / Bedside echo and defer angiography
+- *It depends on:* ST elevation, troponin compared with wall motion loss, wall motion beyond one artery, bleeding or brain injury, age and sex, ongoing pain
+- *AI today:* Validated tools
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; ACC/AHA: evaluation of chest pain
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-362`, reviewed by an AI specialist</sub>
+
+**🔺 Start a short anticoagulant course for takotsubo with a still apex and no visible clot?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulate until motion recovers / Repeat contrast echo in days / No anticoagulant
+- *It depends on:* ejection fraction, apical motion, troponin level, contrast echo or MRI, bleeding or recent brain bleed, prior clot
+- *AI today:* Early research
+- *Guidance to check:* AHA: left ventricular thrombus
+- *Documents:* [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001092) (2022)
+- <sub>`cardio-363`, reviewed by an AI specialist</sub>
+
+**🔺 Which support for low blood pressure in takotsubo when the outflow tract may be blocked?**
+
+- *When:* Choose treatment
+- *Options:* Fluids with vasoconstrictor or short beta blocker / Inotrope only once echo excludes obstruction / Temporary pump
+- *It depends on:* outflow gradient on echo, mitral leak, congestion, right ventricle involvement, lactate, inotrope already running
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiogenic shock; ACC: cardiogenic shock clinical guidance
+- *Documents:* [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and…](https://doi.org/10.1016/j.jacc.2025.02.018) (2025)
+- <sub>`cardio-364`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Thoracic aortic aneurysm</b> (3)</summary>
+
+**🔺 Refer a thoracic aortic aneurysm for planned repair, or keep watching it?**
+
+- *When:* Choose treatment
+- *Options:* Surgical referral now / Imaging at shorter intervals / Blood pressure control and usual imaging
+- *It depends on:* aortic width for body size, growth rate, gene or connective tissue disorder, bicuspid valve, family dissection, surgical risk
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`cardio-365`, reviewed by an AI specialist</sub>
+
+**🟡 How often to image the aorta in an adult with a bicuspid aortic valve?**
+
+- *When:* Monitor
+- *Options:* repeat yearly / repeat every few years / one CT or MRI then echo follow-up / no routine imaging if width is normal
+- *It depends on:* aortic width and place, growth since last scan, family dissection, coarctation, valve disease severity, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; ACC/AHA: valvular heart disease
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`cardio-366`, reviewed by an AI specialist</sub>
 
 **🟡 Is apparent aneurysm growth between two scans real or a measurement difference?**
 
@@ -1459,26 +3817,59 @@
 - *It depends on:* scan type, ECG gating, measurement level and plane, interval, size of change, reader
 - *AI today:* Authorized product, such as RapidAI Rapid Aortic
 - *Guidance to check:* ACC/AHA: aortic disease; SCCT: thoracic aorta CT
-- <sub>`cardio-128`, challenged by a second AI</sub>
+- *Documents:* [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the…](https://doi.org/10.1161/cir.0000000000001106) (2022)
+- <sub>`cardio-128`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Tricuspid regurgitation</b> (1)</summary>
+<summary><b>Tricuspid regurgitation</b> (3)</summary>
 
 **🔺 Refer for transcatheter tricuspid treatment when severe leak causes symptoms despite diuretics?**
 
 - *When:* Choose treatment
-- *Options:* Edge-to-edge repair / Transcatheter replacement / Surgery / Continue diuretics
+- *Options:* Edge-to-edge repair / Transcatheter replacement / Surgery / Continue diuretics with palliative care
 - *It depends on:* right ventricular function, lung pressure, pacing lead across valve, valve anatomy, kidney and liver function, frailty
 - *AI today:* Validated tools
-- *Guidance to check:* ACC/AHA: valvular heart disease; CMS: transcatheter tricuspid valve coverage
+- *Guidance to check:* ACC: tricuspid regurgitation decision pathway; CMS: transcatheter tricuspid valve coverage
+- *Documents:* [10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC…](https://doi.org/10.1016/j.jacc.2025.07.002) (2026)
 - <sub>`cardio-016`, reviewed by an AI specialist</sub>
+
+**🔺 Remove or move a pacing lead that is making the tricuspid valve leak badly?**
+
+- *When:* Choose treatment
+- *Options:* extract and place a lead that avoids the valve / keep the lead and treat with diuretics / valve surgery / transcatheter valve after lead planning
+- *It depends on:* proof on 3D echo that the lead pins the leaflet, age of the lead, pacing dependence, right heart function, extraction risk, infection
+- *AI today:* Early research
+- *Guidance to check:* HRS: lead management and extraction; ACC: tricuspid regurgitation decision pathway
+- *Documents:* [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on…](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026); [10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC…](https://doi.org/10.1016/j.jacc.2025.07.002) (2026)
+- <sub>`cardio-367`, reviewed by an AI specialist</sub>
+
+**🔺 Replace damaged valves in carcinoid heart disease, and before or after tumor treatment?**
+
+- *When:* Choose treatment
+- *Options:* valve surgery first with hormone cover / control tumor and hormones first / transcatheter valve at expert center / diuretics and palliative care
+- *It depends on:* right heart failure symptoms, right ventricular size, tumor control and expected survival, hormone level, liver function, planned liver surgery
+- *AI today:* Early research
+- *Guidance to check:* ASCO: symptom management of neuroendocrine tumors; NANETS: small bowel neuroendocrine tumors
+- *Documents:* [Symptom Management for Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO…](https://doi.org/10.1200/op-25-00133) (2026)
+- *Also faced in:* [Oncology](oncology.md)
+- <sub>`cardio-368`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Ventricular arrhythmia</b> (3)</summary>
+<summary><b>Ventricular arrhythmia</b> (9)</summary>
+
+**🔺 Which tests after a first sustained ventricular tachycardia when the echocardiogram looks normal?**
+
+- *When:* Choose tests
+- *Options:* Cardiac MRI plus coronary imaging / Add PET for sarcoidosis / Add gene test and electrophysiology study / Treat as benign outflow type without more tests
+- *It depends on:* ECG shape of the tachycardia, age, family history, heart block or lung disease, coronary risk factors, exercise trigger
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-369`, reviewed by an AI specialist</sub>
 
 **🔺 Treat a regular wide-complex tachycardia as ventricular or as a supraventricular rhythm?**
 
@@ -1487,16 +3878,68 @@
 - *It depends on:* blood pressure, prior heart attack, baseline bundle branch block, ECG morphology, accessory pathway history
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/HRS: supraventricular tachycardia; ACC/AHA/HRS: ventricular arrhythmias
-- <sub>`cardio-129`, challenged by a second AI</sub>
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018); [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular…](https://doi.org/10.1016/j.jacc.2015.08.856) (2016)
+- <sub>`cardio-129`, reviewed by an AI specialist</sub>
 
-**🔺 Ablate, change drugs or sedate for repeated defibrillator shocks from ventricular tachycardia?**
+**🔺 Ablate or start a drug after the first defibrillator shock for scar-related ventricular tachycardia?**
 
 - *When:* Choose treatment
-- *Options:* Antiarrhythmic and beta blockade / Urgent ablation / Sedation and circulatory support / Device reprogramming
-- *It depends on:* hemodynamic stability, ischemia, potassium and magnesium, current antiarrhythmic, scar cause, QT interval
+- *Options:* Catheter ablation / Amiodarone / Sotalol / Reprogram the device and raise the beta blocker
+- *It depends on:* scar cause, ejection fraction, current antiarrhythmic, thyroid and lung disease, kidney function and QT interval, frailty
 - *AI today:* Early research
-- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: electrical storm
-- <sub>`cardio-130`, challenged by a second AI</sub>
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: catheter ablation of ventricular arrhythmias
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-370`, reviewed by an AI specialist</sub>
+
+**🔺 Ablate, change drugs or block nerves for repeated defibrillator shocks from ventricular tachycardia?**
+
+- *When:* Choose treatment
+- *Options:* Sedation, beta blocker and antiarrhythmic with reprogramming / Urgent ablation / Nerve block in the neck / Circulatory support as a bridge
+- *It depends on:* blood pressure and shock, ischemia, potassium and magnesium, current antiarrhythmic and thyroid state, scar cause, QT interval
+- *AI today:* Early research
+- *Guidance to check:* HRS: electrical storm; ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-130`, reviewed by an AI specialist</sub>
+
+**🔺 Give verapamil or shock for ventricular tachycardia from the left bundle fibers in a young adult?**
+
+- *When:* Choose treatment
+- *Options:* Verapamil in a monitored bed / Synchronized shock / Another antiarrhythmic drug / Ablation referral after conversion
+- *It depends on:* blood pressure, ECG pattern confirmed by an expert, known heart disease, past verapamil response, pre-excitation, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-371`, reviewed by an AI specialist</sub>
+
+**🔺 Implant a defibrillator after cardiac arrest when a reversible cause was found?**
+
+- *When:* Choose treatment
+- *Options:* Defibrillator before discharge / Fix the cause and recheck ejection fraction / Wearable defibrillator while waiting / No device
+- *It depends on:* cause and how certain it is, hours since heart attack onset, completeness of artery repair, ejection fraction, scar on MRI, brain recovery
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-372`, reviewed by an AI specialist</sub>
+
+**🔺 Treat polymorphic ventricular tachycardia as ischemia, long QT or a primary electrical disease?**
+
+- *When:* Choose treatment
+- *Options:* Shock, beta blocker or amiodarone, urgent angiogram / Magnesium and faster pacing / Isoproterenol then quinidine
+- *It depends on:* QT interval between episodes, pause or early beat before onset, chest pain or ST change, potassium and magnesium, drugs taken, fever or family history
+- *AI today:* Early research
+- *Guidance to check:* HRS: electrical storm; ACC/AHA/HRS: ventricular arrhythmias
+- *Documents:* [Management of patients with an electrical storm or clustered ventricular arrhythmias: a…](https://doi.org/10.1093/europace/euae049) (2024); [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-373`, reviewed by an AI specialist</sub>
+
+**🟡 Keep or stop amiodarone when the thyroid becomes overactive or underactive?**
+
+- *When:* Monitor
+- *Options:* Continue and replace thyroid hormone / Continue and treat overactivity with antithyroid drug or steroid / Stop and switch / Stop and refer for ablation or thyroid surgery
+- *It depends on:* thyroid hormone and antibody results, arrhythmia being treated, heart rate and heart failure, months on the drug, goiter or nodules, other rhythm options
+- *AI today:* Early research
+- *Guidance to check:* ATA: hyperthyroidism; FDA: amiodarone label
+- *Documents:* [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism…](https://doi.org/10.1089/thy.2016.0229) (2016)
+- <sub>`cardio-374`, reviewed by an AI specialist</sub>
 
 **🔺 When may a patient drive again after a defibrillator shock or arrhythmic faint?**
 
@@ -1505,12 +3948,13 @@
 - *It depends on:* shock appropriateness, loss of consciousness, time since event, commercial license, state rules, treatment change
 - *AI today:* Human judgment
 - *Guidance to check:* AHA/HRS: driving with arrhythmia; CCS: fitness to drive
-- <sub>`cardio-131`, challenged by a second AI</sub>
+- *Documents:* [Canadian Cardiovascular Society 2023 Guidelines on the Fitness to Drive](https://doi.org/10.1016/j.cjca.2023.09.033) (2024)
+- <sub>`cardio-131`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Ventricular ectopy</b> (2)</summary>
+<summary><b>Ventricular ectopy</b> (4)</summary>
 
 **🟡 Order cardiac MRI for frequent ventricular extra beats when the echocardiogram is normal?**
 
@@ -1519,16 +3963,171 @@
 - *It depends on:* daily beat burden, number of beat shapes, effect of exercise, fainting, family sudden death, ECG repolarization changes
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: arrhythmogenic cardiomyopathy
-- <sub>`cardio-132`, challenged by a second AI</sub>
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018); [2019 HRS expert consensus statement on evaluation, risk stratification, and management of…](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019)
+- <sub>`cardio-132`, reviewed by an AI specialist</sub>
+
+**🔺 Let a child or athlete with frequent extra beats keep competing?**
+
+- *When:* Judge risk and stage
+- *Options:* Continue sport with follow-up / Exercise test, monitor and imaging before clearing / Pause sport and refer
+- *It depends on:* beats lessen or increase on exercise, beat shape and origin, fainting, family sudden death, echocardiogram or MRI, daily burden
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: competitive athletes with cardiovascular abnormalities
+- *Documents:* [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular…](https://doi.org/10.1016/j.jacc.2024.12.025) (2025)
+- <sub>`cardio-375`, reviewed by an AI specialist</sub>
 
 **🔺 Ablate or use drugs for frequent ventricular extra beats with a falling ejection fraction?**
 
 - *When:* Choose treatment
 - *Options:* Catheter ablation / Antiarrhythmic drug / Beta blocker and heart failure drugs with re-imaging
 - *It depends on:* daily beat burden, likely site of origin, scar on MRI, ejection fraction, symptoms, beta blocker response
-- *AI today:* Validated tools
+- *AI today:* Early research
 - *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: catheter ablation of ventricular arrhythmias
-- <sub>`cardio-133`, challenged by a second AI</sub>
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-133`, reviewed by an AI specialist</sub>
+
+**🟡 Reassure, give a drug or ablate for bothersome extra beats in a normal heart?**
+
+- *When:* Choose treatment
+- *Options:* Reassure and remove triggers / Beta blocker or calcium channel blocker / Flecainide or another class I drug / Catheter ablation
+- *It depends on:* symptoms, daily beat burden, likely site of origin, MRI and exercise test results, caffeine, stimulants and thyroid, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: ventricular arrhythmias; HRS: catheter ablation of ventricular arrhythmias
+- *Documents:* [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the…](https://doi.org/10.1016/j.jacc.2017.10.054) (2018)
+- <sub>`cardio-376`, reviewed by an AI specialist</sub>
+
+</details>
+
+## Documents behind this page
+
+332 of 375 decisions name a document. When one of these changes, the decisions that use it need another look.
+
+<details>
+<summary>See all 121 documents</summary>
+
+| Document | From | Decisions | How far AI read it |
+| :--- | :--- | ---: | :--- |
+| [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021) | ACC/AHA | 37 | AI opened the full text |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 27 | AI opened the full text |
+| [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2017.10.054) (2018) | AHA/ACC/HRS | 21 | AI saw it only in search results |
+| [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001309) (2025) | ACC/AHA | 19 | AI read the summary |
+| [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: slide set](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024) | AHA/ACC | 13 | AI opened the full text |
+| [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001402) (2026) | ACC/AHA/HRS/ISACHD/SCAI | 13 | AI read the summary |
+| [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001168) (2023) | AHA/ACC | 12 | AI read the summary |
+| [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001423) (2026) | ACC/AHA | 12 | AI read the summary |
+| [HRS/EHRA/APHRS expert consensus statement on the diagnosis and management of patients with inherited primary arrhythmia syndromes: document endorsed by HRS, EHRA, and APHRS in May 2013 and by ACCF, AHA, PACES, and AEPC in June 2013](https://doi.org/10.1016/j.hrthm.2013.05.014) (2013) | HRS/EHRA/APHRS | 10 | AI saw it only in search results |
+| [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2018.10.044) (2019) | ACC/AHA/HRS | 9 | AI saw it only in search results |
+| [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Evaluation and Management of Cardiogenic Shock: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.02.018) (2025) | ACC | 8 | AI saw it only in search results |
+| [2019 HRS expert consensus statement on evaluation, risk stratification, and management of arrhythmogenic cardiomyopathy](https://doi.org/10.1016/j.hrthm.2019.05.007) (2019) | HRS | 7 | AI read the summary |
+| [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001472) (2026) | AHA/ACC | 7 | AI read the summary |
+| [2026 HRS/AHA/APHRS/EHRA/IDSA/LAHRS/PACES/STS expert consensus statement update on cardiovascular implantable electronic device lead management and extraction](https://doi.org/10.1016/j.hrthm.2026.04.015) (2026) | HRS/AHA/IDSA/PACES/STS | 7 | AI read the summary |
+| [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular Abnormalities: A Scientific Statement From the American Heart Association and American College of Cardiology](https://doi.org/10.1016/j.jacc.2024.12.025) (2025) | AHA/ACC | 7 | AI opened the full text |
+| [Management of patients with an electrical storm or clustered ventricular arrhythmias: a clinical consensus statement of the European Heart Rhythm Association of the ESC-endorsed by the Asia-Pacific Heart Rhythm Society, Heart Rhythm Society, and Latin-American Heart Rhythm Society](https://doi.org/10.1093/europace/euae049) (2024) | EHRA/HRS | 7 | AI opened the full text |
+| [2015 heart rhythm society expert consensus statement on the diagnosis and treatment of postural tachycardia syndrome, inappropriate sinus tachycardia, and vasovagal syncope](https://doi.org/10.1016/j.hrthm.2015.03.029) (2015) | HRS | 6 | AI opened the full text |
+| [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000498) (2017) | ACC/AHA/HRS | 6 | AI saw it only in search results |
+| [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001038) (2022) | ACC/AHA/SCAI | 6 | AI saw it only in search results |
+| [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2022.11.022) (2023) | ACC | 6 | AI saw it only in search results |
+| [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and Management of Myocarditis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.10.080) (2025) | ACC | 6 | AI saw it only in search results |
+| [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019) | ACOG | 6 | AI read the summary |
+| [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common Presentations and Emergencies: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001479) (2026) | AHA | 6 | AI opened the full text |
+| [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000564) (2018) | AHA | 6 | AI opened the full text |
+| [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2015.08.856) (2016) | ACC/AHA/HRS | 5 | AI saw it only in search results |
+| [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001251) (2024) | ACC/AHA | 5 | AI opened the full text |
+| [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001356) (2025) | AHA/ACC | 5 | AI read the summary |
+| [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and Management of Pericarditis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.05.023) (2025) | ACC | 5 | AI saw it only in search results |
+| [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement: A Report of the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.05.037) (2026) | ACC | 5 | AI read the summary |
+| [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001240) (2024) | AHA | 5 | AI read the summary |
+| [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001466) (2026) | AHA | 5 | AI read the summary |
+| [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2026.06.018) (2026) | ACC | 5 | AI saw it only in search results |
+| [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001092) (2022) | AHA | 5 | AI read the summary |
+| [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical Circulatory Support: A 10- Year Update](https://doi.org/10.1016/j.healun.2022.12.004) (2023) | ISHLT | 5 | AI saw it only in search results |
+| [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure with Preserved Ejection Fraction: Implications for Cardiothoracic and Vascular Anesthesia](https://doi.org/10.1053/j.jvca.2026.08.160) (2027) | JCVA | 5 | AI read the summary |
+| [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the Gap: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000921) (2020) | AHA | 4 | AI read the summary |
+| [HFSA Scientific Statement on Right Heart Failure](https://doi.org/10.1016/j.cardfail.2026.04.026) (2026) | HFSA | 4 | AI read the summary |
+| [ISHLT Guidelines for the Care of Heart Transplant Recipients](https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients) (2022) | ISHLT | 4 | AI saw it only in search results |
+| [Prevention and Monitoring of Cardiac Dysfunction in Survivors of Adult Cancers: American Society of Clinical Oncology Clinical Practice Guideline](https://doi.org/10.1200/jco.2016.70.5400) (2017) | ASCO | 4 | AI read the summary |
+| [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 3 | AI read the summary |
+| [2021 PACES Expert Consensus Statement on the Indications and Management of Cardiovascular Implantable Electronic Devices in Pediatric Patients](https://doi.org/10.1016/j.hrthm.2021.07.038) (2021) | PACES | 3 | AI opened the full text |
+| [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 3 | AI opened the full text |
+| [2023 HRS expert consensus statement on the management of arrhythmias during pregnancy](https://doi.org/10.1016/j.hrthm.2023.05.017) (2023) | HRS | 3 | AI read the summary |
+| [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation of heart failure](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023) | HRS/APHRS/LAHRS | 3 | AI opened the full text |
+| [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory of Patients Hospitalized With Heart Failure Focused Update: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.06.002) (2024) | ACC | 3 | AI saw it only in search results |
+| [2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation](https://doi.org/10.1016/j.hrthm.2024.03.017) (2024) | EHRA/HRS | 3 | AI read the summary |
+| [Canadian Cardiovascular Society Guidelines on Perioperative Cardiac Risk Assessment and Management for Patients Who Undergo Noncardiac Surgery](https://doi.org/10.1016/j.cjca.2016.09.008) (2017) | CCS | 3 | AI read the summary |
+| [Cardiac Computed Tomography for Prosthetic Heart Valve Assessment: An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the European Society of Cardiovascular Radiology (ESCR), the North American Society of Cardiovascular Imaging (NASCI), the Radiological Society of North America (RSNA), the Society for Cardiovascular Angiography &amp; Interventions (SCAI) and Society of Thoracic Surgeons (STS)](https://doi.org/10.1016/j.jacc.2025.05.035) (2025) | SCCT/ACC and partners | 3 | AI read the summary |
+| [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement of the European Heart Rhythm Association (EHRA) of the ESC, the Asia Pacific Heart Rhythm Association (APHRS), Canadian Heart Rhythm Society (CHRS), Heart Rhythm Society (HRS), and the Latin American Heart Rhythm Society (LAHRS)](https://doi.org/10.1093/europace/euaf252) (2025) | EHRA/HRS/CHRS | 3 | AI opened the full text |
+| [Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular Abnormalities: A Scientific Statement From the American Heart Association and American College of Cardiology](https://doi.org/10.1161/cir.0000000000001297) (2025) | AHA/ACC | 3 | AI opened the full text |
+| [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020) | AHA | 3 | AI read the summary |
+| [State of the Art: Evaluation and Medical Management of Nonobstructive Coronary Artery Disease in Patients With Chest Pain: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001394) (2025) | AHA | 3 | AI read the summary |
+| [Update on familial hypercholesterolemia: An expert clinical consensus from the National Lipid Association](https://doi.org/10.1016/j.jacl.2026.01.011) (2026) | NLA | 3 | AI read the summary |
+| [10 Issues for the Clinician in Tricuspid Regurgitation Evaluation and Management: 2025 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.07.002) (2026) | ACC | 2 | AI saw it only in search results |
+| [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: Executive Summary: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000000932) (2021) | ACC/AHA | 2 | AI saw it only in search results |
+| [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden unexplained death and patients with sudden cardiac arrest, and of their families](https://doi.org/10.1016/j.hrthm.2020.10.010) (2021) | APHRS/HRS | 2 | AI opened the full text |
+| [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2025.11.005) (2026) | AHA/ACC and partners | 2 | AI read the summary |
+| [A focused update to the 2019 NLA scientific statement on use of lipoprotein(a) in clinical practice](https://doi.org/10.1016/j.jacl.2024.03.001) (2024) | NLA | 2 | AI read the summary |
+| [Baxdrostat medical review, NDA 219878](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219878Orig1s000MedR.pdf) (2026) | FDA | 2 | AI saw it only in search results |
+| [Diagnosis and Management of Patients With Myocardial Injury After Noncardiac Surgery: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001024) (2021) | AHA | 2 | AI read the summary |
+| [European Society of Cardiology (ESC) clinical consensus statement on indications for conduction system pacing, with special contribution of the European Heart Rhythm Association of the ESC and endorsed by the Asia Pacific Heart Rhythm Society, the Canadian Heart Rhythm Society, the Heart Rhythm Society, and the Latin American Heart Rhythm Society](https://doi.org/10.1093/europace/euaf050) (2025) | ESC/HRS/CHRS | 2 | AI opened the full text |
+| [International Society for Heart and Lung Transplantation Guidelines for the Evaluation and Care of Cardiac Transplant Candidates-2024](https://doi.org/10.1016/j.healun.2024.05.010) (2024) | ISHLT | 2 | AI read the summary |
+| [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC Guidelines](https://doi.org/10.1016/j.jacadv.2026.102957) (2026) | JACC Advances authors | 2 | AI opened the full text |
+| [Management of patients with atrial tachycardia: a clinical consensus statement of the European Heart Rhythm Association (EHRA) of the ESC, endorsed by the Heart Rhythm Society (HRS), the Asia Pacific Heart Rhythm Society (APHRS), the Latin American Heart Rhythm Society (LAHRS), and the Association for European Paediatric and Congenital Cardiology (AEPC)](https://doi.org/10.1093/europace/euaf324) (2025) | EHRA/HRS | 2 | AI opened the full text |
+| [Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001478) (2026) | AHA | 2 | AI read the summary |
+| [SAPIEN M3 Transcatheter Mitral Valve Replacement System premarket approval P250019](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250019B.pdf) (2025) | FDA | 2 | AI saw it only in search results |
+| [Update on Cardiovascular Implantable Electronic Device Infections and Their Prevention, Diagnosis, and Management: A Scientific Statement From the American Heart Association: Endorsed by the International Society for Cardiovascular Infectious Diseases](https://doi.org/10.1161/cir.0000000000001187) (2024) | AHA | 2 | AI read the summary |
+| [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis](https://doi.org/10.1089/thy.2016.0229) (2016) | ATA | 1 | AI read the summary |
+| [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2021.09.006) (2022) | ACC/AHA/SCAI | 1 | AI read the summary |
+| [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 1 | AI read the summary |
+| [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 1 | AI read the summary |
+| [ACR Appropriateness Criteria® Management of Acute Pulmonary Embolism](https://doi.org/10.1016/j.jacr.2025.08.039) (2025) | ACR | 1 | AI read the summary |
+| [Acute Coronary Syndromes in Premenopausal Women: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001416) (2026) | AHA | 1 | AI read the summary |
+| [Advances and unmet needs in pharmacologic therapy for pediatric heart failure: Insights from the 2025 International Society for Heart and Lung Transplantation Guidelines](https://doi.org/10.4103/apc.apc_85_26) (2026) | Ann Pediatr Cardiol | 1 | AI read the summary |
+| [Aficamten risk review, NDA 219083](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219083Orig1s000RiskR.pdf) (2026) | FDA | 1 | AI saw it only in search results |
+| [Aficamten shows potential to be first FDA-approved treatment for nonobstructive HCM](https://cardiovascularbusiness.com/topics/clinical/hypertrophic-cardiomyopathy-hcm/aficamten-shows-potential-be-first-fda-approved-treatment-nonobstructive-hcm) (2026) | Cardiovascular Business | 1 | AI saw it only in search results |
+| [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001133) (2023) | AHA | 1 | AI read the summary |
+| [Boston Scientific pacemakers recalled again: software update now available](https://cardiovascularbusiness.com/node/307706) (2026) | FDA (reported by Cardiovascular Business) | 1 | AI saw it only in search results |
+| [CAD-RADS™ 2.0 - 2022 Coronary Artery Disease-Reporting and Data System: An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the American College of Radiology (ACR), and the North America Society of Cardiovascular Imaging (NASCI)](https://doi.org/10.1016/j.jcct.2022.07.002) (2022) | SCCT/ACC/ACR/NASCI | 1 | AI read the summary |
+| [Camzyos (mavacamten) supplemental approval letter, NDA 214998 S-013](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214998Orig1s013ltr.pdf) (2026) | FDA | 1 | AI saw it only in search results |
+| [Canadian Cardiovascular Society 2023 Guidelines on the Fitness to Drive](https://doi.org/10.1016/j.cjca.2023.09.033) (2024) | CCS | 1 | AI read the summary |
+| [Canadian Cardiovascular Society Position Statement on Postural Orthostatic Tachycardia Syndrome (POTS) and Related Disorders of Chronic Orthostatic Intolerance](https://doi.org/10.1016/j.cjca.2019.12.024) (2020) | CCS | 1 | AI read the summary |
+| [Cardiac treatment for Duchenne muscular dystrophy: consensus recommendations from the ACTION muscular dystrophy committee](https://doi.org/10.1017/s1047951125000587) (2025) | ACTION network | 1 | AI read the summary |
+| [Chagas Cardiomyopathy: An Update of Current Clinical Knowledge and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000599) (2018) | AHA | 1 | AI read the summary |
+| [Coronary Artery Revascularization in the Older Adult Population: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001387) (2025) | AHA | 1 | AI opened the full text |
+| [Coronary Atherosclerosis in Patients With Cancer and Survivors: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001391) (2026) | AHA | 1 | AI read the summary |
+| [Correction to: Cardioneuroablation for the treatment of reflex syncope and functional bradyarrhythmias: A Scientific Statement of the European Heart Rhythm Association (EHRA) of the ESC, the Heart Rhythm Society (HRS), the Asia Pacific Heart Rhythm Society (APHRS) and the Latin American Heart Rhythm Society (LAHRS)](https://doi.org/10.1093/europace/euaf023) (2025) | EHRA/HRS | 1 | AI saw it only in search results |
+| [Correction to: Pharmacological Management of Cardiac Arrhythmias in the Fetal and Neonatal Periods: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001226) (2024) | AHA | 1 | AI saw it only in search results |
+| [Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone health, and orthopaedic management](https://doi.org/10.1016/s1474-4422%2818%2930025-5) (2018) | DMD Care Considerations Working Group | 1 | AI read the summary |
+| [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025) | ELSO | 1 | AI saw it only in search results |
+| [Evaluation and Management of Chronic Heart Failure in Children and Adolescents With Congenital Heart Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001245) (2024) | AHA | 1 | AI read the summary |
+| [FDA Approves First Oral PCSK9 Inhibitor to Lower LDL Cholesterol in Adults with High Cholesterol](https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol) (2026) | FDA | 1 | AI saw it only in search results |
+| [FDA Update: Agency Approves Etripamil Nasal Spray to Treat Paroxysmal Supraventricular Tachycardia](https://www.acc.org/Latest-in-Cardiology/Articles/2025/12/16/14/46/FDA-Update-Agency-Approves-Etripamil-Nasal-Spray) (2025) | FDA (reported by ACC) | 1 | AI saw it only in search results |
+| [FDA approves Tryngolza to reduce triglycerides, pancreatitis risk in hypertriglyceridemia](https://www.healio.com/news/gastroenterology/20260625/fda-approves-tryngolza-to-reduce-triglycerides-pancreatitis-risk-in-hypertriglyceridemia) (2026) | Healio | 1 | AI saw it only in search results |
+| [ISHLT 2024 Infection Definitions for Durable and Acute Mechanical Circulatory Support Devices](https://ishlt.org/list-pages/standards-guidelines) (2024) | ISHLT | 1 | AI saw it only in search results |
+| [Integration of Palliative Care into Heart Failure Care: Consensus-Based Recommendations from the Heart Failure Society of America](https://doi.org/10.1016/j.cardfail.2024.10.435) (2025) | HFSA | 1 | AI read the summary |
+| [Left Atrial Appendage Closure Noninferior to Blood Thinners for Lowering Stroke Risk, Death in Some Patients with AFib](https://www.acc.org/about-acc/press-releases/2026/03/28/14/32/left-atrial-appendage-closure-noninferior-to-blood-thinners-for-lowering-stroke-risk-death-in-some-patients-with-afib) (2026) | ACC | 1 | AI saw it only in search results |
+| [Lorundrostat Gains FDA Approval for Hypertension Treatment](https://www.tctmd.com/news/lorundrostat-gains-fda-approval-hypertension-treatment) (2026) | TCTMD | 1 | AI saw it only in search results |
+| [Management of radiotherapy patients with implanted cardiac pacemakers and defibrillators: A Report of the AAPM TG-203†](https://doi.org/10.1002/mp.13838) (2019) | AAPM | 1 | AI saw it only in search results |
+| [Masters Athletes With Abnormal Cardiovascular Findings: A Clinical Consensus Statement of the European Association of Preventive Cardiology of the ESC and the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.03.025) (2026) | EAPC/ACC | 1 | AI opened the full text |
+| [Medication Adherence and Blood Pressure Control: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hyp.0000000000000203) (2022) | AHA | 1 | AI read the summary |
+| [NLA scientific statement on statin intolerance: a new definition and key considerations for ASCVD risk reduction in the statin intolerant patient](https://doi.org/10.1016/j.jacl.2022.05.068) (2022) | NLA | 1 | AI read the summary |
+| [National Lipid Association Scientific Statement on the use of icosapent ethyl in statin-treated patients with elevated triglycerides and high or very-high ASCVD risk](https://doi.org/10.1016/j.jacl.2019.10.014) (2019) | NLA | 1 | AI read the summary |
+| [Obesity and Cardiovascular Disease: An Obesity Medicine Association (OMA) Clinical Practice Statement (CPS) 2026](https://doi.org/10.1016/j.obpill.2026.100283) (2026) | OMA | 1 | AI read the summary |
+| [PACES/HRS expert consensus statement on the management of the asymptomatic young patient with a Wolff-Parkinson-White (WPW, ventricular preexcitation) electrocardiographic pattern: developed in partnership between the Pediatric and Congenital Electrophysiology Society (PACES) and the Heart Rhythm Society (HRS). Endorsed by the governing bodies of PACES, HRS, the American College of Cardiology Foundation (ACCF), the American Heart Association (AHA), the American Academy of Pediatrics (AAP), and the Canadian Heart Rhythm Society (CHRS)](https://doi.org/10.1016/j.hrthm.2012.03.050) (2012) | PACES/HRS | 1 | AI saw it only in search results |
+| [Palliative Pharmacotherapy for Cardiovascular Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hcq.0000000000000131) (2024) | AHA | 1 | AI read the summary |
+| [Perioperative Considerations for Pediatric Patients With Congenital Heart Disease Presenting for Noncardiac Procedures: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hcq.0000000000000113) (2023) | AHA | 1 | AI read the summary |
+| [Postural orthostatic tachycardia syndrome (POTS) and dysautonomia: International multidisciplinary expert consensus](https://doi.org/10.1016/j.amjmed.2026.08.012) (2027) | International panel | 1 | AI read the summary |
+| [Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000969) (2021) | AHA | 1 | AI read the summary |
+| [Pulmonary Hypertension in Congenital Heart Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hhf.0000000000000080) (2023) | AHA | 1 | AI read the summary |
+| [Pulsed field ablation for the interventional treatment of atrial fibrillation: a scientific statement of the European Heart Rhythm Association of the European Society of Cardiology, the Heart Rhythm Society, the Asia Pacific Heart Rhythm Society, the Latin American Heart Rhythm Society, and the Canadian Heart Rhythm Society](https://doi.org/10.1093/europace/euag080) (2026) | EHRA/HRS/CHRS | 1 | AI read the summary |
+| [Renal Denervation for the Treatment of Hypertension: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hyp.0000000000000240) (2024) | AHA | 1 | AI read the summary |
+| [SCCT, SCAI release consensus document on FFR-CT for coronary disease](https://www.auntminnie.com/clinical-news/ct/news/15826874/scct-scai-release-consensus-document-on-ffrct-for-coronary-disease) | SCCT/SCAI (news report) | 1 | AI saw it only in search results |
+| [Surviving Pediatric Cardiogenic Shock: Clinical Approach, Improving Outcomes, and Future Directions: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001461) (2026) | AHA | 1 | AI read the summary |
+| [Symptom Management for Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/op-25-00133) (2026) | ASCO | 1 | AI read the summary |
+| [The 2020 Canadian Cardiovascular Society/Canadian Heart Rhythm Society Comprehensive Guidelines for the Management of Atrial Fibrillation](https://doi.org/10.1016/j.cjca.2020.09.001) (2020) | CCS/CHRS | 1 | AI read the summary |
+| [The American Association for Thoracic Surgery (AATS) 2025 Expert Consensus Document: Surgical management of mitral annular calcification](https://doi.org/10.1016/j.jtcvs.2025.04.003) (2025) | AATS | 1 | AI read the summary |
+| [The International Society for Heart and Lung Transplantation Guidelines for the Management of Pediatric Heart Failure (Update From 2014)](https://doi.org/10.1016/j.healun.2025.06.003) (2025) | ISHLT | 1 | AI read the summary |
+| [Top Things to Know: 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know) (2026) | AHA | 1 | AI saw it only in search results |
+| [Trilogy Transcatheter Heart Valve System premarket approval P250024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P250024) (2026) | FDA | 1 | AI saw it only in search results |
+| [Trilogy Transcatheter Heart Valve System, P250024, summary of safety and effectiveness](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250024B.pdf) (2026) | FDA | 1 | AI saw it only in search results |
 
 </details>
 
@@ -1536,15 +4135,28 @@
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Activate the cath lab for an ECG that suggests a blocked artery without classic ST elevation? ([Emergency medicine](emergency-medicine.md))
 - Discharge, observe or admit after a faint with no clear cause? ([Emergency medicine](emergency-medicine.md))
 - Order CT angiography of the aorta in chest or back pain with a normal chest X-ray? ([Emergency medicine](emergency-medicine.md))
+- Add insulin or plasma exchange for pancreatitis caused by very high triglycerides? ([Gastroenterology and liver](gastroenterology-and-liver.md))
+- Choose a mechanical or a tissue valve for an adult having surgical valve replacement? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Offer a procedure for leg pain on walking, or continue exercise and drug therapy? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Operate on this ascending aneurysm now or keep scanning? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
+- Repair a leaking tricuspid valve while operating on the left-sided heart valves? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
+- Change the BTK inhibitor when new atrial fibrillation or troublesome bruising appears? ([Hematology and transfusion](hematology-and-transfusion.md))
+- How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital? ([Infectious disease](infectious-disease.md))
+- Which tests when endocarditis looks likely but blood cultures stay negative? ([Infectious disease](infectious-disease.md))
+- Give an extra drug for high blood pressure without symptoms on the ward? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
+- Open a narrowed kidney artery with a stent, or treat with drugs alone? ([Nephrology](nephrology.md))
 - Close a patent foramen ovale after a stroke with no other cause? ([Neurology and stroke](neurology-and-stroke.md))
+- What to change when a stroke happens on an anticoagulant for atrial fibrillation? ([Neurology and stroke](neurology-and-stroke.md))
 - Get same-day heart tests for breathlessness late in pregnancy or after birth? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Plan vaginal birth with an epidural or cesarean when the mother has heart disease? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Give fluorouracil or capecitabine again after chest pain during treatment? ([Oncology](oncology.md))
+- Diagnose acute rheumatic fever in a child with joint pain weeks after a sore throat? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Start prostaglandin before an echo in a blue or shocked newborn? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Order a coronary calcium scan when cardiovascular risk leaves the statin decision unclear? ([Primary care and prevention](primary-care-and-prevention.md))
 - Start tablets now for stage 1 hypertension, or try lifestyle change first? ([Primary care and prevention](primary-care-and-prevention.md))
 - Stop, switch or rechallenge the statin when a patient reports muscle pain? ([Primary care and prevention](primary-care-and-prevention.md))
 - Test for primary aldosteronism or another secondary cause of hypertension? ([Primary care and prevention](primary-care-and-prevention.md))
-- Escalate beyond anticoagulation for a normotensive pulmonary embolism with right heart strain? ([Pulmonology and sleep](pulmonology-and-sleep.md))
+- Continue a pregnancy in a patient with pulmonary arterial hypertension? ([Pulmonology and sleep](pulmonology-and-sleep.md))

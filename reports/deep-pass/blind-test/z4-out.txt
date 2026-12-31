@@ -1,0 +1,25 @@
+z4-01|Right|Real AUA/SUFU decision; urodynamics, hand function and upper-tract risk drive the choice; options span conservative to surgical.|
+z4-02|Right|Matches PES guidance and the diazoxide pulmonary hypertension warning; echo, diuretic, octreotide and referral are all present; no newer approved drug.|
+z4-03|Right|Real geriatric referral; cataract surgery lowers falls, multifocal glasses raise them; options and oversight are reasonable.|
+z4-04|Right|Matches USPSTF 2024 and AAP 2023; intensive program from age 6, medicine from 12, surgery review from 13.|
+z4-05|Right|Urine mycotoxin testing is unvalidated; options correctly steer to damp repair, allergy testing and usual fatigue work-up.|
+z4-06|Right|Follows AAAAI criteria: episodic multisystem symptoms, mediator rise during an episode, response to treatment, exclusion of other causes.|
+z4-07|Right|Real ED disposition; troponin delta, timing, ECG and risk score drive it; validated pathways exist; clinician decides.|
+z4-08|Needs a fix|Decision and day 3 and 5 scoring are right, but a drug label is not the guidance for this rule.|Change source to ECCO/ESPGHAN: paediatric acute severe ulcerative colitis (2018), keep FDA infliximab label as second source.
+z4-09|Needs a fix|Real dacryocystocele airway decision, but redness or fever is an input and no option treats dacryocystitis.|Add option "Admit for IV antibiotics then probing when infected"; keep the other three.
+z4-10|Needs a fix|Decision and options match ACEP 2023, but it is an ED observation decision, not follow-up.|Change stage from 9 to 8; add antiplatelet use and neurological exam (GCS) to inputs.
+z4-11|Right|Real decision; current parameters favour continuing cardiac drugs when indicated; options and inputs are sound.|
+z4-12|Needs a fix|Real dilemma, but herpes-virus retinitis and toxoplasmosis are missing and the CDC STI source covers only syphilis.|Add input "herpes virus or toxoplasma risk and eye fluid PCR"; add option "Start antiviral or antimicrobial cover with steroid together"; source AAO: uveitis plus CDC.
+z4-13|Right|Real neonatal ENT decision; laterality, CHARGE defects and feeding drive timing; IPOG consensus is the right body.|
+z4-14|Needs a fix|Options and inputs for carotid blowout are sound, but choosing embolization, stent, ligation or comfort care is treatment, not triage.|Change stage from 2 to 6.
+z4-15|Needs a fix|Matches CDC 90-day partner rule and options are right, but presumptive treatment is a treatment choice, not triage.|Change stage from 2 to 6; add penicillin allergy to inputs.
+z4-16|Right|Matches CDC paediatric chemoprophylaxis; weight, resistance, G6PD and seizure history drive the choice; doxycycline rightly omitted for young children.|
+z4-17|Right|Matches consensus second-line choices and FDA labels; zorevunersen remains unapproved; echo and clobazam interaction inputs are correct.|
+z4-18|Right|Current: olezarsen now labelled for severe hypertriglyceridemia (June 2026), plozasiran still chylomicronemia only; options match.|
+z4-19|Right|Standard Ponseti relapse ladder; age, brace adherence, stiffness and dynamic supination drive the choice; no single guideline exists.|
+z4-20|Right|Matches ACR criteria; aspiration for infection, metal-reduction MRI for metal-on-metal, CT for loosening, ultrasound for tendon pain.|
+z4-21|Right|Real decision under ATA 2025; risk category, nodes and post-operative thyroglobulin drive selective use; options complete.|
+z4-22|Right|Real bedside decision; tube position, haemodynamics and oxygen gain drive it; no national guideline, clinician decides.|
+z4-23|Right|Real type 1 versus type 2 versus injury classification; inputs fit; minor: universal definition is joint ESC/ACC/AHA/WHF.|
+z4-24|Right|Matches CNS guidance; fracture pattern, transverse ligament integrity, displacement and halo tolerance drive collar, halo or fusion.|
+z4-25|Right|Real diagnosis; anaesthetic drop response, prior surgery and comorbid pain separate neuropathic from surface pain; options adequate.|

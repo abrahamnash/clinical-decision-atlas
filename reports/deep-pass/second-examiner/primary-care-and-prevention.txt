@@ -1,0 +1,65 @@
+primar-083	guideline id	Which flu vaccine to give an older adult, or one with a past reaction to a flu shot?
+primar-084	guideline id	Which vaccines before or after losing the spleen, and when?
+primar-002	guideline id	Withhold a live vaccine because of immune suppression or pregnancy?
+primar-086	Scan without symptoms is screening; stage 1	Order a carotid scan for a neck bruit or risk factors without symptoms?
+primar-087	No validated score decides whether to screen; maturity 1	Offer an anxiety questionnaire to an adult aged 65 or older who reports no symptoms?
+primar-089	guideline id	Refer to mental health when anxiety has not settled on first treatment, or keep managing in clinic?
+primar-053	guideline id	Start a blood thinner for newly found atrial fibrillation?
+primar-099	guideline id	Image and refer, test hormones or reassure for nipple discharge?
+primar-101	guideline id	Which first imaging test for a new breast lump?
+primar-102	guideline id	Refer a woman with a worrying breast lump when mammogram and ultrasound are clear?
+primar-103	guideline id	Treat a red, swollen breast as infection, or look for abscess or inflammatory cancer?
+primar-005	guideline id	Stop daily aspirin in an older adult who has never had a heart attack or stroke?
+primar-106	guideline id	Which first tests for loose stools lasting over four weeks in an adult under 45?
+primar-006	guideline id	Send a clinic patient with new chest pain to the emergency department by ambulance?
+primar-055	guideline id	Start a stimulant for a school-age child with ADHD, or behavior therapy first?
+primar-056	guideline id	Refer a toddler with a positive autism screen for evaluation, or rescreen?
+primar-007	guideline id	Watch and wait instead of giving antibiotics to a child with acute ear infection?
+primar-057	guideline id	Report suspected abuse when a young child has unexplained bruising?
+primar-107	No validated score decides whether to screen; maturity 1	Use an anxiety questionnaire for a school-age child at a routine visit, or wait for signs?
+primar-113	guideline id	Which pain reliever for arthritis or back pain in a patient with kidney disease?
+primar-115	No validated score for this opioid decision; maturity 1	Start an opioid trial for chronic noncancer pain when other treatments have not helped enough?
+primar-009	No validated score for this opioid decision; maturity 1	Taper long-term opioids, or keep the current dose?
+primar-122	guideline id	Prescribe contraception to a teenager who asks that parents not be told?
+primar-123	guideline id	Prescribe the combined pill by phone or portal without a clinic blood pressure reading?
+primar-124	Emergency contraception option missing after recent unprotected sex	Start a new contraceptive today, or wait for the next period?
+primar-127	guideline id	Stop contraception around age 50, or continue until menopause is clear?
+primar-129	guideline id	Start one or two long-acting inhalers for newly confirmed COPD?
+primar-131	No validated score decides whether to screen; maturity 1	Give every adult a depression questionnaire, or ask only when clues appear?
+primar-012	guideline id	Allow a patient with suicidal thoughts to go home with a safety plan?
+primar-143	guideline id	Sign a driver's medical form after a faint, seizure or severe low glucose?
+primar-145	guideline id	Send a pregnant clinic patient with a new or changed headache to hospital today?
+primar-150	Natriuretic peptide level missing; it splits the answer	Start heart failure drugs in the clinic while waiting for the echocardiogram?
+primar-015	guideline id	Order an echocardiogram for a newly heard murmur?
+primar-152	guideline id	Test every adult once for hepatitis B, or only those at risk?
+primar-153	guideline id	What next for a positive hepatitis C antibody with no virus found?
+primar-161	guideline id	Switch an ACE inhibitor before trying for pregnancy, or at the first positive test?
+primar-028	guideline id	Follow up, refer or ignore an incidental lung nodule on a scan done for another reason?
+primar-030	guideline id	Order a D-dimer or go straight to leg ultrasound for suspected deep vein clot?
+primar-189	guideline id	Give a diuretic, compression or neither for leg swelling caused by leaky veins?
+primar-201	guideline id	Do a short memory test today when a patient or relative reports forgetfulness, or recheck later?
+primar-202	guideline id	Order a brain MRI or CT for slowly worsening memory, or skip imaging?
+primar-061	guideline id	Order an Alzheimer blood test or refer when memory loss is confirmed on testing?
+primar-034	guideline id	Start a GLP-1 weight loss drug, or refer for bariatric surgery?
+primar-208	guideline id	Which fallback when cost or a shortage ends a weekly weight-loss injection?
+primar-063	guideline id	Start buprenorphine in the clinic for opioid use disorder, or refer?
+primar-209	guideline id	Restart buprenorphine at the previous dose after several missed days, or build up again?
+primar-210	guideline id	Keep prescribing buprenorphine when visits are missed or other drugs show in the urine?
+primar-213	guideline id	Which first osteoporosis drug when kidneys, gullet or planned dental surgery limit the usual tablet?
+primar-218	guideline id	Act tonight on a portal message or questionnaire that hints at suicidal thoughts?
+primar-232	guideline id	Which medicine to stop first at an older adult's yearly review?
+primar-238	guideline id	See today, or send in, a new mother whose home blood pressure is high?
+primar-239	guideline id	Treat a pregnant patient with fever and cough at home, or send to hospital?
+primar-241	guideline id	Act on a PSA that looks normal in a man taking finasteride or dutasteride?
+primar-242	Rests on values, so clinician decides	Agree to a whole-body MRI scan for a healthy adult who asks for one?
+primar-246	guideline id	What to do with a coronary calcium score the patient paid for privately?
+primar-259	guideline id	Freeze a rough scaly sun spot in the clinic, or biopsy it first?
+primar-260	No validated score decides whether to screen; maturity 1	Ask every patient about running short of food, or only when clues appear?
+primar-267	guideline id	Start levothyroxine for a mildly raised TSH in a patient trying to conceive?
+primar-274	guideline id	Which next step when a teenager at a routine visit has lost weight and is skipping meals?
+primar-282	guideline id	Treat poor sleep as insomnia, or test for sleep apnea, restless legs or low mood first?
+primar-048	guideline id	Refer to an eye specialist after a retinal photo taken in clinic?
+primar-294	guideline id	Which steroid cream strength suits this rash, body site and age?
+primar-297	guideline id	Stop a medicine that blunts appetite before testing further in an older adult losing weight?
+primar-301	ASAM guideline covers withdrawal; APA covers these medicines	Start a medicine for alcohol use disorder at this clinic visit, or refer to a program first?
+primar-309	guideline id	What next when vaginal itch goes on but the swabs are normal?

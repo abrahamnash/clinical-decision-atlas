@@ -1,0 +1,44 @@
+neurology-and-stroke: review notes
+
+COUNTS
+308 rows read. 227 accepted as they stand, 71 fixed (F), 0 dropped (D), 10 added (A).
+Of the 71 fixes: 59 only attach a guideline id already on file; 12 change content
+(3 unsafe options: rows 17, 290, 293; 2 missing newest product: 213, 303; 1 missing deciding fact: 262;
+1 maturity overstated: 113; 5 source body: 144, 155, 156, 158, 217).
+No row dropped: near pairs (71/72, 228/230, 26/28) ask different things.
+Added: emergency migraine injection, vaccines before B-cell drug, plasma exchange for steroid-resistant relapse,
+sudden-death-in-epilepsy talk, contraception with antiseizure drugs, blood pressure before thrombolysis,
+platelets or desmopressin in brain bleed, adult botulism antitoxin, lecanemab versus donanemab, apitegromab add-on.
+
+FACTS LOOKED UP (11 lookups)
+1. Andexanet alfa: US sales ended 22 Dec 2025, FDA judged risk above benefit. Row 166 rightly omits it.
+   https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication
+2. Asundexian (Sunharbo) approved 9 Nov 2026 with antiplatelet therapy after noncardioembolic stroke or high-risk TIA; more major bleeding over 75 and in first 90 days; not for atrial fibrillation. Rows 262, 268 stand; 262 and 303 fixed.
+   https://www.ajmc.com/view/fda-approves-asundexian-first-fxia-inhibitor-to-prevent-repeat-stroke
+3. MOG antibody disease: no approved drug yet; satralizumab under priority review, decision due 10 Jan 2027. Row 193 stands; recheck after that date.
+   https://practicalneurology.com/news/fda-grants-priority-review-to-enspryng-for-mogad/2488525/
+4. Lecanemab under-the-skin starting dose approved 13 Jul 2026; label says test APOE before starting. Rows 76, 84 stand.
+   https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-home-starting-dose-alzheimers-disease-treatment
+5. 2026 FDA decisions list: tavapadon approved 28 Sep 2026 (row 232 stands); cemdisiran approved 18 Nov 2026 for AChR-positive myasthenia (row 213 fixed); apitegromab approved 11 Sep 2026 as add-on in spinal muscular atrophy, fracture warning (row added); efgartigimod widened to seronegative disease; intravenous nimodipine refused; Alzheimer agitation drug approved (owned by geriatrics).
+   https://www.neurologylive.com/view/year-in-review-2026-most-impactful-fda-decisions
+6. 2026 firsts: two Alzheimer blood tests cleared, blood neurofilament assay authorized for relapsing multiple sclerosis (not AI products; no maturity change).
+   https://www.neurologylive.com/view/2026-year-in-review-firsts-in-neurology
+7. Delandistrogene gene therapy: indication limited to walking patients aged four and over, boxed liver warning, Nov 2025. Row 88 stands.
+   https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-takes-action-new-boxed-warning-acute-serious-liver-injury-and-acute-liver-failure-following
+8. Cemdisiran label: boxed meningococcal warning, restricted program.
+   https://www.neurologylive.com/view/fda-approves-cemdisiran-as-new-treatment-generalized-myasthenia-gravis
+9. 2026 AHA/ASA stroke guideline: intensive systolic lowering below 140 after successful thrombectomy rated harmful. Row 17 fixed.
+   https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know
+10. autoSCORE: FDA 510(k) K231068 (Jan 2024) and K243743 (Apr 2025). Row 106 maturity 3 stands.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243743.pdf
+11. Year-in-review search (tolebrutinib refused in US, approved in Europe; fenebrutinib and ecopipam still under review). Rows 200, 299 stand.
+   https://www.neurologylive.com/view/2026-year-review-month-month-neurology
+Not looked up, taken from my own knowledge: Viz LVO, Viz ICH, Rapid ASPECTS, Rapid CTP, Ceribell Clarity and icobrain aria clearances; glucose and sodium points behind rows 290 and 293.
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Rows 17, 290, 293: I reworded options I judged unsafe; confirm the new wording matches local stroke and neurocritical practice.
+2. Rows 155, 156, 158, 144: source changed to "Local policy" because only a trial or patient site was named; say if a North American body should be cited instead.
+3. Maturity 3 rows (4, 6, 9, 85, 106, 164, 281): confirm each product's cleared use matches the question; five were not re-verified this pass.
+4. Infantile spasms rows 159-162 cite only drug labels; the retired AAN guideline has no US successor on file.
+5. Rows 110 (infant first drug order) and 237 (trimethobenzamide supply) rest on the writers' reading; I left them.
+6. New rows for asundexian (303), cemdisiran (213) and apitegromab rest on news of the approvals, not on the labels themselves.

@@ -1,0 +1,76 @@
+emerge-149	Choosing which drug is stage 6, not dosing	Which antibiotic is safe for an infection in a patient with myasthenia gravis?
+emerge-023	No validated score for observation time; not a probability	Observe how long after anaphylaxis symptoms resolve before discharge?
+emerge-024	Vaccine-only option for the previously vaccinated missing; no validated score	Start rabies prevention now or wait for animal observation or testing?
+emerge-002	No validated score for this mixed-picture question	Treat as heart failure, airway disease or pneumonia when the picture is mixed?
+emerge-125	No validated model for this bundled treatment choice	Start blood pressure lowering, reversal and a neurosurgery call together for bleeding in the brain?
+emerge-038	No validated bronchiolitis admission score	Admit or send home an infant with bronchiolitis who is feeding less than usual?
+emerge-041	No validated cellulitis admission score	Treat cellulitis at home with tablets or admit for intravenous antibiotics?
+emerge-051	Missed normal-glucose ketoacidosis can kill; oversight C	Diagnose ketoacidosis when glucose is near normal but the patient is vomiting or acidotic?
+emerge-057	No validated score for orbital CT in children	Order orbital CT for a child with a red, swollen eyelid and fever?
+emerge-128	Time thresholds, not a validated score	Give a clot-dissolving drug or transfer for emergency angioplasty from a hospital without a cath lab?
+emerge-067	No score or model for offering HIV test	Offer an HIV test during an emergency visit for an unrelated problem?
+emerge-062	ASSH has no hand infection guideline; joint consultation guideline exists	Send a swollen, painful finger for emergency hand surgery or treat with antibiotics?
+emerge-251	Cited ASSH statement does not exist; joint consultation guideline does	Explore, scan or refer for a hidden tendon cut when the finger still moves?
+emerge-252	Cited ASSH nail bed statement does not exist	Drain blood under a nail, remove the nail and repair the bed, or leave it?
+emerge-253	Cited ASSH statement does not exist; joint consultation guideline does	Dress, trim and close, or call a hand surgeon for a fingertip with lost tissue?
+emerge-285	Choosing Wisely campaign closed in 2023	Send a child with a buckle fracture of the wrist home in a removable splint without clinic visits?
+emerge-056	AAO has no open globe guideline	Treat as a ruptured eyeball after injury when the exam is limited by swelling?
+emerge-129	No validated score for whole-body CT selection	Order whole-body CT or targeted imaging after blunt trauma?
+emerge-081	Guideline criteria, not a validated score	Give antibiotics now or watch and wait for a child's middle ear infection?
+emerge-083	No validated score for delayed bleed on anticoagulants	Observe or repeat CT after a normal first scan in a patient on an anticoagulant?
+emerge-090	No validated score for starting magnesium	Start magnesium for headache and high blood pressure in late pregnancy or after birth?
+emerge-093	No validated model for treating subsegmental clot	Is this small or single branch filling defect on CT a real clot that needs treatment?
+emerge-098	No validated score for antibiotic timing	Give broad antibiotics immediately or finish a rapid workup first when shock is absent?
+emerge-114	CDC table is a rule, not a validated score	Add tetanus immune globulin to the vaccine for this wound?
+emerge-143	Cardiogenic shock guidance is the 2025 ACC document	Give a vasopressor, inotrope or small fluid trial for heart failure with cold limbs and low pressure?
+emerge-170	ATS guideline on steroid-containing relievers was missing	Which inhaler plan to start at discharge alongside steroid tablets after an adult asthma attack?
+emerge-124	Site-of-care choice is stage 5, as in sibling rows	Treat alcohol withdrawal at home, in observation, on a ward or in ICU?
+emerge-030	Adding a drug is stage 6; pediatric guideline attached	Add intravenous magnesium when a severe asthma attack persists after initial inhaled treatment and steroids?
+emerge-066	Choosing block over opioid is stage 6; guideline attached	Give a nerve block instead of relying on opioids for hip fracture pain?
+emerge-320	Measuring pressure is a test, kind info; guideline attached	Measure muscle compartment pressure in a drowsy patient found lying on a swollen limb?
+emerge-113	Age and family history of sudden death missing from inputs	Discharge, observe or admit after a faint with no clear cause?
+emerge-123	guideline id	Start acetylcysteine before the drug level is back or when the time of ingestion is unknown?
+emerge-145	guideline id	Call the health department about possible botulism before any test is back?
+emerge-146	guideline id	Which breathing checks, and how often, for spreading weakness when oxygen still looks normal?
+emerge-154	guideline id	Is confusion in a patient on cancer immunotherapy a drug effect, infection or spread to the brain?
+emerge-166	guideline id	Offer HIV or hepatitis B prevention after a human bite that broke the skin?
+emerge-028	guideline id	Use ultrasound, CT, MRI or observation for a child with possible appendicitis?
+emerge-029	guideline id	Act on or observe when ultrasound does not show the appendix?
+emerge-035	guideline id	Give antibiotics before lumbar puncture in suspected bacterial meningitis?
+emerge-156	guideline id	Drive past the nearest hospital to a cath lab when the ambulance ECG shows a blocked artery?
+emerge-017	guideline id	Order emergency spine MRI for possible cord or nerve root compression or infection?
+emerge-020	guideline id	Treat as conjunctivitis or send a painful red eye for same-day eye care?
+emerge-050	guideline id	Rehydrate by mouth, feeding tube or vein in a vomiting child with dehydration?
+emerge-212	guideline id	Which cause to treat first when blood pressure stays low after dialysis?
+emerge-213	guideline id	Give antibiotics at once for fever in a patient with a dialysis catheter and no other source?
+emerge-231	guideline id	Send home a toddler with a mouth burn from biting an electric cord?
+emerge-126	guideline id	Use rapid sequence intubation, an awake technique or a surgical airway when a hard airway is predicted?
+emerge-237	guideline id	Which rescue step after a first intubation attempt fails but oxygen level is holding?
+emerge-235	guideline id	Which front-of-neck route when a small child cannot be ventilated or intubated?
+emerge-242	guideline id	Which site for an urgent central line: neck, below the collarbone or groin?
+emerge-258	guideline id	Let a patient go home tonight when a partner has been violent?
+emerge-280	guideline id	Admit a pregnant patient with a kidney infection who looks well?
+emerge-009	guideline id	Call urology for urgent drainage when a blocking stone comes with possible infection?
+emerge-073	guideline id	Replant a knocked-out tooth in the emergency department?
+emerge-283	guideline id	Reduce a displaced wrist fracture in a frail older adult, or splint it as it lies?
+emerge-011	guideline id	Aspirate the hip or observe when a limping child might have a joint infection?
+emerge-078	guideline id	Give concentrated saline for low sodium with confusion or a seizure?
+emerge-079	guideline id	Actively re-lower sodium when it has risen faster than planned in the emergency department?
+emerge-294	guideline id	Accept new psychosis in an older adult as psychiatric, or search for a medical cause first?
+emerge-295	guideline id	Order more tests because the psychiatric hospital asks for them before accepting?
+emerge-298	guideline id	Scan an intoxicated person with a head injury now, or watch until sober?
+emerge-082	guideline id	Scan or observe a young child after a fall with a normal exam?
+emerge-086	guideline id	Pack the nose or keep trying pressure, cautery and topical medicine?
+emerge-112	guideline id	Remove a swallowed button battery or magnet that has already reached the stomach?
+emerge-088	guideline id	Does this injury in a child or dependent older adult warrant a protective services report?
+emerge-316	guideline id	Treat a child's fast pulse with normal blood pressure as early shock, or as fever and distress?
+emerge-240	guideline id	Place a bone needle at once or try for a vein in a child in shock?
+emerge-322	guideline id	Send home a fit adult with muscle breakdown after exercise?
+emerge-100	guideline id	Is this patient responding to initial treatment, or is ICU care needed despite improved blood pressure?
+emerge-332	guideline id	Image the neck arteries for new headache and neck pain after minor strain or neck manipulation?
+emerge-111	guideline id	Activate a stroke pathway for sudden painless loss of vision in one eye?
+emerge-116	guideline id	Extend fetal monitoring or discharge after minor abdominal trauma in later pregnancy?
+emerge-135	guideline id	Look for chest syndrome, stroke or infection while treating a sickle cell pain crisis?
+emerge-341	guideline id	Admit for antibiotic by vein when new heart block may be from Lyme disease?
+emerge-120	guideline id	Intubate before endoscopy when a patient with cirrhosis is vomiting blood?
+emerge-365	guideline id	Suction, change or remove a blocked tracheostomy tube in a patient who cannot breathe?

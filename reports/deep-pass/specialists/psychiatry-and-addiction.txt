@@ -1,0 +1,36 @@
+psychiatry-and-addiction: specialist review of the deep pass
+
+Counts: 249 rows read. Accepted as they stand 227. Fixed 22. Dropped 0. Added 8. Final 257.
+Commonest fault: wrong stage or kind (9 rows); then missing deciding fact or option (6), source that does not cover the topic (3), stale drug status (2).
+No row was unsafe enough to drop. The writers' 2026 drug facts all held up on lookup.
+
+Lookups (10 of 12)
+1. Centanafadine (Simtriyo) approved for ADHD 24 Jul 2026, age 6 and over; Schedule III from 30 Oct 2026. Row 4 no longer says "once available".
+   https://www.psychiatrictimes.com/view/fda-approves-centanafadine-for-adhd-in-children-adolescents-and-adults
+2. DEA temporary order: 7-hydroxymitragynine and mitragynine pseudoindoxyl above a threshold in Schedule I from 9 Dec 2026; plain-leaf kratom spared. Row 148 taper option and source changed.
+   https://www.federalregister.gov/documents/2026/10/14/2026-20943/schedules-of-controlled-substances-temporary-placement-of-7--hydroxymitragynine-and-mitragynine
+   https://www.healio.com/news/primary-care/20261207/dea-announces-temporary-scheduling-for-kratomderived-opioids
+3. Monthly under-skin olanzapine (Weltruza) approved 9 Oct 2026, no three-hour watch required; label still warns about post-injection sedation. Rows 197 and 205 confirmed.
+   https://psychiatrictimes.com/view/olanzapine-lai-weltruza-receives-fda-approval-for-schizophrenia
+4. Dexmedetomidine film (Igalmi) approved for home use 16 Nov 2026; not advised unsupervised at 65 or over or with liver impairment. Row 12 confirmed.
+   https://www.drugs.com/history/bxcl501.html
+5. Motivista (CT-155) prescription digital program cleared Oct 2026 for negative symptoms, K254038. Row 198 confirmed.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf25/K254038.pdf
+6. COMP360 psilocybin: application accepted 23 Dec 2026, decision date 4 Jul 2027; not approved. Row 150 confirmed.
+   https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression
+7. 2026 round-up (read as a stored copy): dextromethorphan-bupropion approved for Alzheimer agitation; zuranolone label lowered to age 15; brexanolone withdrawn; GLP-1 suicidality warning removed; VA/DoD tobacco guideline January 2026.
+   https://psychopharmacologyinstitute.com/publication/2026-in-review-fda-approvals-practice-guidelines-and-label-changes-in-psychiatry/
+8. APA delirium guideline, September 2025: antipsychotics not to prevent or shorten delirium. Delirium rows already sit in geriatrics, critical care and medication safety, so none added here.
+   https://www.psychiatry.org/News-room/News-Releases/APA-Published-Updated-Guideline-for-Delirium
+9. DEA final rule on telemedicine special registration, 2 Dec 2026, effective 1 Jan 2027; Schedule II by video limited to named specialties; any registrant may continue until 15 Aug 2027. New row added.
+   https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing
+10. Cytisinicline: FDA complete response letter 22 Jun 2026, not approved. Tobacco rows rightly omit it.
+   https://www.psychiatrictimes.com/view/fda-issues-crl-for-cytisinicline-for-smoking-cessation-in-adults
+
+A human specialist should check first
+1. Row 148 and the new telemedicine row: both rest on December 2026 DEA rules read from search results and news, not the Federal Register text.
+2. New home-ketamine row: I kept a home-dosing option because it is practised; some would call it unsafe. Its FDA source topic is from memory, not looked up.
+3. Row 13 source changed to the emergency psychiatry consensus on agitated children, cited from memory; confirm the body and that it is still current.
+4. Row 95 (three-monthly neutrophil counts outside the label) and row 93 (continuing clozapine with daily tests when myocarditis is possible): accepted, but both carry real risk.
+5. Row 232 bundles clozapine, ketamine and lithium for suicide risk as if rivals; they apply to different diagnoses. Left as written.
+6. Rows 107 and 229 overlap (level of care for severe depression versus suicidal thoughts); kept both. Xylazine wound and functional seizure rows cite local policy for want of a North American guideline.

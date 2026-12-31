@@ -1,0 +1,30 @@
+t1-01|Right|Real legal gate; matches DEA special-registration final rule of late 2026; schedule, registration, state law and monitoring record all change the answer.|
+t1-02|Right|Standard abdominal versus perineal choice; fitness, frailty, bowel function and incarceration drive it; surgeon decides.|
+t1-03|Needs a fix|Real decision, but in several states the clinician may petition directly; that option is absent despite the "who may apply" input.|Add option "Clinician files the petition where state law allows"; name the source as state extreme risk protection order law rather than Local policy.
+t1-04|Right|Episode count, residual symptoms and prior discontinuation trouble drive maintenance; taper with relapse-prevention therapy is evidence based.|
+t1-05|Needs a fix|Sound decision, but no APSA pyloric stenosis guideline was found; timing is set by corrected chemistry, not a fixed next day.|Change source to hospital pathway or published consensus on preoperative care; reword option one to "Correct fluids and operate once chloride and bicarbonate are corrected".
+t1-06|Right|Matches 2025 joint ASAM benzodiazepine tapering guideline; liver disease, age and interdose withdrawal change the choice.|
+t1-07|Needs a fix|Current ASCO 2025 topic, but omission applies only with breast-conserving surgery; surgery type and HER2 status are not explicit inputs.|Add inputs "breast-conserving surgery or mastectomy" and "HER2 status"; set stage to 6.
+t1-08|Right|Mirrors APSA graded enterocolitis care: outpatient oral, inpatient irrigations with IV antibiotics, diversion for severe disease.|
+t1-09|Right|Inferior changes, anterior ST depression and hypotension properly trigger posterior or right-sided leads; guidelines current.|
+t1-10|Right|Current: FDA approved at-home use in November 2026; listed cautions match label warnings; clinician confirms.|
+t1-11|Right|Standstill alone should not end resuscitation; rhythm, end-tidal CO2, downtime and scan quality properly modify; clinician decides.|
+t1-12|Right|Real dilemma; electrolytes, other QT drugs and urgency change the plan; options realistic; clinician decides.|
+t1-13|Right|Both strategies accepted for stable ventricular tachycardia; heart function, QT and sedation risk steer choice.|
+t1-14|Right|SOGC trauma guideline covers electrical shock; viability, current path and symptoms determine length of monitoring.|
+t1-15|Needs a fix|Decision and options are right, but national guidance exists; "Local policy" is the wrong source.|Change source to Choosing Wisely (AAP orthopaedics section / POSNA) buckle fracture recommendation, with the home-management trial evidence.
+t1-16|Right|Staged work-up is standard; age, fever, bruising and eye redness change testing; clinician decides.|
+t1-17|Right|Early analgesia is standard; kidney function, bleeding and breathing risk steer drug choice; options complete enough.|
+t1-18|Right|Extended prophylaxis after abdominal cancer surgery is guideline based; oral option now recognized; risk score is validated.|
+t1-19|Right|Follows difficult airway algorithms: limit attempts, change something, supraglottic rescue, early front-of-neck readiness.|
+t1-20|Needs a fix|Real decision, but nonoperative observation without drainage, common in stable children and delayed presentations, is missing.|Add option "Nonoperative care with bowel rest, nutrition and repeat imaging"; add input "pancreatic head involvement near bile duct or duodenum".
+t1-21|Right|Switch, metformin, GLP-1 drug and lifestyle are the real choices; relapse history properly weighs against switching.|
+t1-22|Right|Severity, psychosis, timing and bipolar history decide between stopping alone, antimanic drug or admission.|
+t1-23|Right|Current individualized approach; complicated disease, persistent symptoms and immune suppression favor resection; attack count alone does not.|
+t1-24|Right|Therapy, serotonin antidepressant, both, or regular single-physician visits are the accepted options; no national guideline exists.|
+t1-25|Right|Relapse and suicide risk against kidney decline; slow taper essential; clinician-led with patient.|
+t1-26|Right|Medical causes, pain, seizures and catatonia must be excluded first; options and sources fit.|
+t1-27|Right|Timing after surfacing, ear symptoms and focal weakness separate the three; expert dive consult is standard.|
+t1-28|Right|Tension, airway pressure, packs and bowel discontinuity decide closure; options match damage control practice.|
+t1-29|Right|Age, rib count, vital capacity and oxygenation drive disposition; validated scores exist; ACS 2025 guideline current.|
+t1-30|Right|Matches EAST 2021 and WTA algorithm: early thoracoscopy preferred, lytics when unfit, observe small volumes.|

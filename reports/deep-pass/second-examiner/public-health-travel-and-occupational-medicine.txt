@@ -1,0 +1,20 @@
+public-096	No validated model for the alert decision; maturity 1	Send a public alert when overdose calls suddenly rise?
+public-013	Shared family decision means values decide; oversight C	Give a COVID-19 vaccine this season to a child over 2 with no risk condition?
+public-155	Screening is stage 1; no validated model for whether to screen	Screen a newly arrived refugee for trauma and depression at the first visit?
+public-172	Question asks for an action, not detection; no validated model	How to respond when HIV gene sequences show a fast-growing cluster?
+public-053	No validated score for return to modified duty	Return a worker with back pain to modified duty now?
+public-001	guideline id	Give live vaccines before starting immune-suppressing treatment, or start treatment now?
+public-077	guideline id	Offer yearly low-dose CT to an asbestos-exposed worker who falls outside the smoking rules?
+public-078	guideline id	Call lung scarring in a former asbestos worker asbestosis, or look for another cause?
+public-081	guideline id	Test the source patient's blood for HIV when they refuse or can't consent?
+public-087	guideline id	Tighten nonmedical school vaccine exemptions when coverage falls?
+public-124	guideline id	Clear a worker to go back to hot work after heat stroke?
+public-026	guideline id	Advise a pregnant patient to put off travel to a malaria or Zika area?
+public-147	guideline id	Which support for staff in the days after an assault or death at work?
+public-035	guideline id	Treat a newly arrived refugee for intestinal worms without testing first?
+public-036	guideline id	Give flu antivirals to every nursing home resident after two flu cases?
+public-189	guideline id	Continue, change or restart rabies treatment begun abroad?
+public-206	guideline id	Add a wake-promoting drug for a sleepy night worker, or change sleep and schedule first?
+public-217	guideline id	Offer doxycycline after sex to prevent syphilis and other infections?
+public-050	guideline id	Treat collapse, hives or wheeze minutes after a vaccine as anaphylaxis?
+public-247	guideline id	Continue opioids for an injured worker still in pain after the first weeks?

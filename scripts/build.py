@@ -1,7 +1,9 @@
 """Check every decision and write decision_points.json and .csv.
 
-Source files are data/deep/*.txt, one per specialty, one decision per line, 10 fields split by |
-    stage|kind|problem|question|inputs|options|ai_task|maturity|oversight|source
+Source files are data/deep/*.txt, one per specialty, one decision per line, 11 fields split by |
+    stage|kind|problem|question|inputs|options|ai_task|maturity|oversight|source|guidelines
+The last field holds ids from data/guidelines.csv, split by commas, or - when none was found. It may be left out.
+IDs are permanent: data/ids.csv ties each one to its question. If you reword a question, reword it there too.
 A line starting with "# " names the specialty for the lines below it. A line starting with "! " gives
 the checking so far for the lines below it: draft, challenged (a second AI agent tried to prove it wrong)
 or specialist (an AI acting as a senior specialist reviewed it). None of these is a clinician's review.
@@ -13,6 +15,10 @@ KINDS = {"info":"Gathering additional information","eval":"Evaluating test resul
 TASKS = {"recommend","predict","classify","detect","segment","optimise","extract","retrieve"}
 def load():
     rows, errs, n = [], [], collections.Counter()
+    ids = {(r["specialty"], r["question"]): r["id"] for r in csv.DictReader(open(ROOT/"data/ids.csv", encoding="utf-8"))}
+    gl = ROOT/"data/guidelines.csv"; G = {r["id"]: r for r in csv.DictReader(open(gl, encoding="utf-8"))} if gl.exists() else {}
+    for i in list(ids.values()):
+        k, m = i.rsplit("-", 1); n[k] = max(n[k], int(m))
     files = sorted((ROOT/"data/deep").glob("*.txt"))
     for path in files:
         spec, deep, status = None, path.parent.name == "deep", "draft"
@@ -23,6 +29,9 @@ def load():
             if line.startswith("! "): status = line[2:]; continue
             at = f"{path.name} line {ln}"
             p = [x.strip() for x in line.split("|")]
+            gd = [g.strip() for g in p.pop().split(",") if g.strip() not in ("", "-")] if deep and len(p) == 11 else []
+            for g in gd:
+                if g not in G: errs.append(f"{at}: guideline {g} is not in data/guidelines.csv")
             if len(p) != (10 if deep else 8): errs.append(f"{at}: {len(p)} fields"); continue
             if deep: st, kind, prob, q, inp, opt, task, mat, ov, src = p
             else: (st, kind, q, inp, task, mat, ov, src), prob, opt = p, "", ""
@@ -37,8 +46,9 @@ def load():
             if ov not in "ABC" or mat not in "0123" or not 1 <= int(st) <= 9: errs.append(f"{at}: code out of range")
             if not q.endswith("?"): errs.append(f"{at}: question must end with ?")
             if deep and mat == "3" and not fda: errs.append(f"{at}: readiness 3 needs a named FDA product")
-            slug = re.sub(r"[^a-z]+", "-", spec.lower()).strip("-").split("-")[0][:6]; n[slug] += 1
-            rows.append({"id": f"{slug}-{n[slug]:03d}", "specialty": spec, "problem": prob, "stage": int(st), "stage_name": STAGES[int(st)-1], "kind": kind, "kind_name": KINDS[kind], "question": q, "inputs": [i.strip() for i in inp.split(",")], "options": [o.strip() for o in opt.split(" / ")] if opt else [], "ai_task": task, "maturity": int(mat), "oversight": ov, "sources": srcs, "fda_example": fda, "jurisdiction": ["US"], "status": status, "reviewed_by": None})
+            slug = re.sub(r"[^a-z]+", "-", spec.lower()).strip("-").split("-")[0][:6]
+            if (spec, q) not in ids: n[slug] += 1; ids[spec, q] = f"{slug}-{n[slug]:03d}"
+            rows.append({"id": ids[spec, q], "specialty": spec, "problem": prob, "stage": int(st), "stage_name": STAGES[int(st)-1], "kind": kind, "kind_name": KINDS[kind], "question": q, "inputs": [i.strip() for i in inp.split(",")], "options": [o.strip() for o in opt.split(" / ")] if opt else [], "ai_task": task, "maturity": int(mat), "oversight": ov, "sources": srcs, "guidelines": gd, "fda_example": fda, "jurisdiction": ["US"], "status": status, "reviewed_by": None})
     dup = [k for k, c in collections.Counter(r["question"].lower() for r in rows).items() if c > 1]
     if dup: errs.append(f"duplicate questions: {dup}")
     return rows, errs
@@ -51,10 +61,13 @@ def link(key, table):
 if __name__ == "__main__":
     rows, errs = load()
     if errs: print("\n".join(errs)); sys.exit(1)
+    with open(ROOT/"data/ids.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\n"); w.writerow(["id", "specialty", "question"]);
+        w.writerows(sorted([r["id"], r["specialty"], r["question"]] for r in rows))
     json.dump(rows, open(ROOT/"data/decision_points.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     with open(ROOT/"data/decision_points.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow([k for k in rows[0]])
-        for r in rows: w.writerow([" / ".join(v) if k == "options" else "; ".join(v) if k in ("inputs","jurisdiction") else "; ".join((s["key"]+": " if s["key"] else "")+s["topic"] for s in v) if k == "sources" else v for k, v in r.items()])
+        for r in rows: w.writerow([" / ".join(v) if k == "options" else "; ".join(v) if k in ("inputs","jurisdiction","guidelines") else "; ".join((s["key"]+": " if s["key"] else "")+s["topic"] for s in v) if k == "sources" else v for k, v in r.items()])
     c = lambda k: dict(sorted(collections.Counter(r[k] for r in rows).items()))
     print(len(rows), "decision points in", len({r["specialty"] for r in rows}), "specialties;", len({(r["specialty"], r["problem"]) for r in rows if r["problem"]}), "clinical problems")
     for k in ("status","stage","kind","ai_task","maturity","oversight"): print(k, c(k))

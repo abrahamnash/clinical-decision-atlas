@@ -1,0 +1,43 @@
+pulmonology-and-sleep: specialist review notes
+
+COUNTS
+243 rows reviewed. Accepted unchanged 208. Fixed 35. Dropped 0. Added 9.
+Of the 35 fixes: 29 only attach a guideline already on file (id column was "-"); 6 are substantive:
+ row 2 (wrong body for valve referral), 60 (source body did not match attached guideline), 67 (maturity 2 without a score),
+ 83 (oversight B on a values-led pregnancy drug decision), 143 (inhaled amikacin shown as a first-treatment option), 173 (Local policy where CHEST guidance exists).
+Added: first COPD maintenance inhaler; REM sleep behavior disorder (treatment; disclosure of Parkinson risk); part-solid nodule;
+ persistent air leak; malignant central airway obstruction; vaping lung injury; lymph node staging by ultrasound bronchoscopy; heart imaging in sarcoidosis.
+Not added because another specialty already holds the row in all.txt: first spontaneous pneumothorax (emergency medicine, chest surgery),
+ low-risk pulmonary embolism treated at home (emergency medicine, hematology), smoking cessation drug (primary care), acute mask ventilation in COPD (emergency medicine),
+ biologic choice and switching in severe asthma (allergy), scleroderma lung disease (rheumatology), incidental solid nodule (radiology, primary care).
+Local policy rows left as they are (no North American guidance found): 86, 117, 128, 174, 180, 183, 193, 242.
+
+LOOKUPS (10 searches, results read from search summaries only; no page opened in full)
+1. AD109 (aroxybutynin/atomoxetine) for sleep apnea: NDA accepted, FDA goal date 28 Feb 2027, NOT approved. Rows 161/164 correctly omit it.
+   https://www.drugs.com/nda/ad109_260714.html
+2. Inhaled treprostinil for idiopathic pulmonary fibrosis: sNDA accepted Sept 2026, decision expected late April 2027, NOT approved. Row 109 correctly omits it; row 221 (pulmonary hypertension with lung scarring) stands.
+   https://www.hcplive.com/view/fda-accepts-nebulized-treprostinil-snda-for-idiopathic-pulmonary-fibrosis
+3. COPD biologics: dupilumab and mepolizumab approved; tezepelumab missed its endpoint; tozorakimab positive phase 3, not approved; depemokimab approved for asthma only, COPD filing under review. Row 62 current.
+   https://www.hcplive.com/view/pulmonology-in-2025-year-in-review  https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-october
+4. Optellum Virtual Nodule Clinic: FDA 510(k) cleared, cancer-prediction score for nodules. Radiology already holds the incidental solid nodule row, so no maturity-3 row was added here.
+   https://www.businesswire.com/news/home/20210323005236/en
+5. Ralinepag (pulmonary arterial hypertension): NDA accepted, goal date 24 June 2027, not approved. Rows 215/217 current.
+   https://www.hcplive.com/view/7-pulmonology-headlines-you-missed-in-august-2026
+6. Oveporexton (Orzeyful) approved 5 Aug 2026 for narcolepsy type 1 in adults only. Rows 137, 142 current; row 139 (children) correctly omits it.
+   https://aasm.org/fda-approves-orzeyful-for-narcolepsy-type-1-in-adults/
+7. Chylothorax: only a 2024 international consensus statement in the European Respiratory Journal; no North American society guideline. Row 180 stays Local policy.
+   https://publications.ersnet.org/content/erj/64/5/2400470
+8. Spontaneous pneumothorax: current guideline is ERS/EACTS/ESTS 2024; no recent ATS or CHEST guideline found (the CHEST citation on the added air-leak row is the older consensus statement, from memory, not opened).
+   https://publications.ersnet.org/lookup/doi/10.1183/13993003.00797-2023
+9. Inhaled liposomal amikacin (Arikayce): still labeled for refractory disease; sNDA for newly diagnosed disease under priority review, goal date 28 Jan 2027. Row 143 corrected; row 146 stands.
+   https://www.hcplive.com/view/fda-grants-priority-review-insmed-arikayce-snda-mac-lung-disease
+10. Chronic cough: gefapixant refused twice by FDA; camlipixant development ended by GSK in 2026. No approved drug; row 39 current.
+   https://fiercebiotech.com/biotech/gsk-axes-key-cough-drug-candidate-after-phase-3-data-disappoint
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Four FDA decisions fall in Jan to June 2027 (Arikayce first-line, AD109, inhaled treprostinil for fibrosis, ralinepag) plus a COPD biologic in Q1; rows 143, 146, 161, 164, 109, 215, 217, 62 need a recheck after each.
+2. Sources on the 9 added rows were written from memory, not opened: CHEST central airway obstruction, CHEST lung cancer staging, CHEST spontaneous pneumothorax, CDC vaping injury, HRS cardiac sarcoidosis, GOLD initial treatment.
+3. Row 173: confirm the CHEST lung cancer diagnosis guideline is an acceptable source for a suspected (not only lung) malignant effusion.
+4. Maturity 2 claims rest on named scores I did not re-verify for each row (for example rows 61, 151, 174, 176, 200, 213); confirm the score answers that exact question.
+5. Several sources are European or global bodies (ERS, GOLD, KDIGO, World Symposium) kept from the deep pass; decide whether the Atlas allows them.
+6. Guideline ids C27 (ESOT, on a row sourced to ISHLT, row 132) and C29 (home sleep test statement on the scoring row 160) are loose fits left unchanged.

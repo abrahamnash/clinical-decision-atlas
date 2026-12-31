@@ -21,6 +21,11 @@ esc = lambda s: s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"
 also = collections.defaultdict(list); here = collections.defaultdict(list)
 for r in csv.DictReader(open(ROOT/"data/shared.csv", encoding="utf-8")):
     also[r["specialty"], r["question"]].append(r["also_specialty"]); here[r["also_specialty"]].append((r["specialty"], r["question"]))
+G = {g["id"]: g for g in csv.DictReader(open(ROOT/"data/guidelines.csv", encoding="utf-8"))}
+def doc(i, cut=0):
+    g = G[i]; t = g["title"]; t = t if not cut or len(t) <= cut else t[:cut].rsplit(" ", 1)[0] + "…"
+    return f"[{esc(t).replace('[', '(').replace(']', ')')}]({g['link'].replace(' ', '%20').replace('(', '%28').replace(')', '%29')})" + (f" ({g['year']})" if g["year"] else "") + (f" ⚠️ {g['flag']}" if g["flag"] else "")
+OPEN = {"full": "AI opened the full text", "abstract": "AI read the summary", "no": "AI saw it only in search results"}
 out = ROOT/"specialties"; out.mkdir(exist_ok=True)
 for f in out.glob("*.md"): f.unlink()
 for n, s in enumerate(listed):
@@ -38,9 +43,14 @@ for n, s in enumerate(listed):
             src = "; ".join((x["key"] + ": " if x["key"] else "") + x["topic"] for x in r["sources"])
             L += [f"**{MARK[r['oversight']]} {esc(r['question'])}**", "", f"- *When:* {r['stage_name']}", f"- *Options:* {esc(' / '.join(r['options']))}", f"- *It depends on:* {esc(', '.join(r['inputs']))}",
                   f"- *AI today:* {READY[r['maturity']]}" + (f", such as {esc(r['fda_example'])}" if r["fda_example"] else ""), f"- *Guidance to check:* {esc(src)}"]
+            if r["guidelines"]: L.append("- *Documents:* " + "; ".join(doc(i, 95) for i in r["guidelines"]))
             if also[s, r["question"]]: L.append("- *Also faced in:* " + ", ".join(f"[{a}]({slug(a)}.md)" for a in sorted(set(also[s, r["question"]]))))
             L += [f"- <sub>`{r['id']}`, {CHECK[r['status']]}</sub>", ""]
         L += ["</details>", ""]
+    use = collections.Counter(i for r in R for i in r["guidelines"])
+    if use:
+        L += ["## Documents behind this page", "", f"{sum(bool(r['guidelines']) for r in R)} of {len(R)} decisions name a document. When one of these changes, the decisions that use it need another look.", "", "<details>", f"<summary>See all {len(use)} documents</summary>", "", "| Document | From | Decisions | How far AI read it |", "| :--- | :--- | ---: | :--- |"]
+        L += [f"| {doc(i)} | {esc(G[i]['body'])} | {n} | {OPEN.get(G[i]['opened'], '')} |" for i, n in sorted(use.items(), key=lambda x: (-x[1], G[x[0]]["title"]))] + ["", "</details>", ""]
     if here[s]:
         L += ["## Shared with other specialties", "", "These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.", ""]
         L += [f"- {esc(q)} ([{o}]({slug(o)}.md))" for o, q in sorted(set(here[s]))] + [""]
@@ -68,7 +78,8 @@ for icon, name, ss in GROUPS:
     g += ["<details open>" if name == GROUPS[0][1] else "<details>", f"<summary>{icon} <b>{name}</b> ({sum(len(by[s]) for s in ss):,} decisions)</summary>", "", "| Specialty | Decisions | 🟦 | 🟡 | 🔺 |", "| :--- | ---: | ---: | ---: | ---: |"]
     g += [f"| [{s}](specialties/{slug(s)}.md) | {len(by[s])} | " + " | ".join(str(sum(r["oversight"] == k for r in by[s]) or "") for k in "ABC") + " |" for s in ss] + ["", "</details>", ""]
 B["specialties"] = "\n".join(g).strip()
-B["status"] = "| Checking so far | Decisions |\n| :--- | ---: |\n" + "\n".join(f"| {a} | {st[k]:,} |" for k, a in [("specialist", "An AI acting as a senior specialist reviewed it"), ("challenged", "A second AI challenged it (first three specialties)"), ("draft", "Draft only"), ("reviewed", "**A clinician reviewed it**")])
+ng = sum(bool(r["guidelines"]) for r in rows); nd = len({i for r in rows for i in r["guidelines"]})
+B["status"] = "| Checking so far | Decisions |\n| :--- | ---: |\n" + "\n".join(f"| {a} | {n:,} |" for a, n in [("Reviewed by an AI acting as a senior specialist", st["specialist"]), (f"Tied to a named document, mostly guidelines ({nd:,} documents)", ng), ("Draft or challenged only", st["draft"] + st["challenged"]), ("**Reviewed by a clinician**", st["reviewed"])] if n or "clinician" in a)
 R = (ROOT/"README.md").read_text(encoding="utf-8")
 for k, v in B.items():
     a, b = f"<!-- auto:{k} -->", f"<!-- /auto:{k} -->"

@@ -1,0 +1,28 @@
+medica-004	guideline id	Resume clozapine at the usual dose, or retitrate, after missed days?
+medica-007	guideline id	Remove an epidural catheter now, or wait after the last anticoagulant dose?
+medica-076	guideline id	Use a full-dose direct oral anticoagulant in a person of very low body weight?
+medica-080	Local policy though ADLM guidance covers this test choice	Which test guides a heparin infusion soon after apixaban or rivaroxaban?
+medica-010	Current CHEST reversal guideline missing; Andexxa notice is not guidance	Give prothrombin complex for major bleeding on apixaban or rivaroxaban?
+medica-086	guideline id	Restart the anticoagulant now or later after a major gut bleed has been controlled?
+medica-095	ACR line-selection criteria cover this choice and were unattached	Give tissue-damaging chemotherapy through an arm vein, or place a central line first?
+medica-059	guideline id	Query a child's dose that falls outside the usual range for weight?
+medica-101	AAP inpatient error statement does not cover home dosing devices	Send a child's liquid medicine home with a marked syringe or in premeasured doses?
+medica-116	guideline id	Stop an acid blocker started in hospital before the patient goes home?
+medica-119	guideline id	Remove or rewrite an allergy label that sounds like a side effect or was tolerated since?
+medica-028	guideline id	Give a cephalosporin despite a recorded penicillin allergy?
+medica-027	guideline id	Give epinephrine for a sudden reaction during an infusion?
+medica-123	guideline id	Change paroxetine, fluoxetine or bupropion in a patient taking tamoxifen?
+medica-132	guideline id	Order a head CT after an unwitnessed ward fall, or observe with timed checks?
+medica-134	Choosing imaging is stage 3, as in the head CT row	Let a patient walk again after a ward fall, or image the hip and spine first?
+medica-138	Shortage guidance does not address stopping adult maintenance fluid	Stop maintenance fluid by vein in a ward adult who has started to drink?
+medica-164	guideline id	Start, continue or stop a statin in a patient with cirrhosis?
+medica-165	guideline id	Which anticoagulant for a clot or atrial fibrillation in a patient with cirrhosis?
+medica-047	guideline id	Give methadone tonight when the clinic dose cannot be confirmed?
+medica-200	guideline id	Change a man's long-term drug before he and his partner try for a baby?
+medica-202	guideline id	Start isotretinoin, mycophenolate or valproate in a patient who could become pregnant?
+medica-204	guideline id	Which antibiotic for a bladder infection in pregnancy?
+medica-065	guideline id	Stop a magnesium infusion and give calcium when a pregnant patient becomes drowsy?
+medica-054	guideline id	Order an HLA gene test before starting carbamazepine or allopurinol?
+medica-214	No validated score picks the culprit drug; maturity 1	Which drugs to stop first when several could have caused a rash with fever and organ damage?
+medica-234	guideline id	Which step first for a new rise in oxygen need on the ward?
+medica-208	CMS payment rule gives no alert guidance; after discharge is stage 9	Act tonight on a home monitor alert for low oxygen or a fast pulse after discharge?

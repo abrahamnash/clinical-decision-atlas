@@ -1,0 +1,14 @@
+allerg-073	tranexamic acid prevention option and clot risk missing	Which drug trial for repeated swelling without hives when C1 inhibitor is normal?
+allerg-090	guideline id	Advise dust mite covers, pet removal or mold repair for nasal allergy or asthma?
+allerg-008	guideline id	Stop a sedating antihistamine in an older adult with chronic allergy symptoms?
+allerg-113	guideline id	Stop immunoglobulin after a year in an adult whose low IgG came from a drug or blood cancer?
+allerg-064	guideline id	Which treatment for a child with periodic fever, mouth ulcers and tonsillitis syndrome?
+allerg-107	Choosing Wisely campaign is retired; AAAAI immunoglobulin report covers this	Give immunoglobulin for an isolated low IgG subclass with frequent sinus infections?
+allerg-123	Choosing Wisely campaign is retired; parameter covers testing	Order blood tests for chronic hives when the history and exam are otherwise normal?
+allerg-122	first bout of hives is acute, not chronic urticaria	Order allergy tests for a child with a first bout of hives?
+allerg-032	challenge report is AAAAI alone, not the joint task force	Do an oral food challenge now for a child with a falling food IgE level?
+allerg-161	guideline id	Take a food away when a child tests positive but eats it without symptoms?
+allerg-190	guideline id	Test the home or workplace when no cause is found for hypersensitivity pneumonitis?
+allerg-205	imaging and cancer radiotherapy folded into one question	Use CT in a person with ataxia telangiectasia or a similar repair defect, or image another way?
+allerg-224	NCCN covers adults; child skin mastocytosis is not addressed	Order blood tests and prescribe epinephrine for a child with skin mastocytosis?
+allerg-061	vaccine reaction is allergy, not an immune disorder problem	Give the next vaccine dose after an immediate reaction to an earlier dose?

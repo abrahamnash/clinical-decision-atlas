@@ -1,0 +1,24 @@
+Ear, nose and throat: specialist review of the deep pass
+
+Counts: 251 rows read. Accepted as they stand 216. Fixed 35. Dropped 0. Added 3. check.py review: OK (one NOTE: "TSH" in row 138, left as a common abbreviation).
+Of the 35 fixes, 28 attach a guideline id already on file to a row whose source named that guideline; 7 change content (stage of earwax row, oversight of unknown-primary search, readiness 2 to 1 on sinus surgery and thyroid lobectomy rows, wrong body on adult laryngeal separation row, stimulator row narrowed so it no longer repeats the adult sleep surgery row).
+Added: scan choice for pulsatile tinnitus; drops or oral antibiotics for a draining ear tube; surgery or watchful waiting for a child's mild sleep apnea.
+
+Facts looked up (9 searches, none changed a row's clinical content; all confirmed the writers):
+1. Tyto Insights for Eardrum Bulging Detection: FDA De Novo DEN250014, granted 17 March 2026, over-the-counter AI software, age 6 months and up, bulging only. Row 2 readiness 3 stands. https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN250014.pdf
+2. Otarmeni (lunsotogene parvec-cwha): FDA accelerated approval 23 April 2026, children and adults, hearing loss over 90 dB with two OTOF variants. Rows 54 and 57 stand. https://www.fda.gov/media/192364/download
+3. Dupilumab for allergic fungal rhinosinusitis: FDA approved 24 February 2026, age 6 and up with past sinus surgery. Row 77 stands. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-adult-and-pediatric-patients-aged-6-and-older-allergic-fungal-rhinosinusitis
+4. Depemokimab (Exdensur) for nasal polyps: approved in the UK, EU and Australia; no FDA nasal polyp approval found, so it is rightly absent from row 73. https://www.gov.uk/government/news/uk-approves-the-first-twice-yearly-biological-medicine-for-asthma-and-severe-chronic-rhinosinusitis-with-nasal-polyps
+5. Petosemtamab: breakthrough designations and phase 3 trials only; no FDA approval found. Row 102 stands. https://www.onclive.com/view/fda-grants-breakthrough-therapy-designation-to-petosemtamab-plus-pembrolizumab-for-pd-l1-hnscc
+6. Amivantamab and hyaluronidase (Rybrevant Faspro): FDA accelerated approval 5 November 2026 after platinum and PD-1 drug; not for HPV-related throat cancer. Row 102 stands. https://ascopost.com/news/november-2026/fda-grants-accelerated-approval-to-amivantamab-and-hyaluronidase-for-previously-treated-hnscc/
+7. AAO-HNS guideline list: Tinnitus update published 12 October 2026 (on file as A1); Bell's palsy update, pediatric hearing loss and adult sleep surgery guidelines still in development. https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/
+8. HPV vaccine: federal schedule moved to one dose on 5 January 2026; AAP kept its own schedule; a court order stayed the federal change in March 2026. Row 127 already carries both schedules as an input. https://www.aafp.org/afp/2026/0800/editorials-practice-alert-child-adolescent-immunization-schedule
+9. Inspire stimulator label: apnea index 15 to 100, body mass index warning up to 40, Down syndrome ages 13 to 18 with index 10 to 50. Rows 182, 184, 185 stand. https://www.fda.gov/medical-devices/recently-approved-devices/inspire-upper-airway-stimulation-p130008s090
+
+What a human specialist should check first:
+1. Row 127 (HPV vaccine schedule): federal and pediatric schedules disagree and the federal one is under a court stay; recheck before any use.
+2. Rows 54 and 57 (otoferlin gene therapy against cochlear implant): accelerated approval on a small single-arm trial; confirm the label's age and prior-implant limits from the full prescribing text, which I did not open.
+3. Row 185 and guides B23, B24 (two-sided Genio and aura6000 stimulators): I confirmed only the Inspire label; the other two labels' collapse-pattern and index limits need reading.
+4. 68 rows are "Local policy" after this review (mastoiditis, deep neck infection, cholesteatoma, airway emergencies, salivary surgery). I found no North American guideline for them, but an otologist and a laryngologist should confirm.
+5. Rows 14 and 222 keep readiness 2 on the strength of the 60/60 referral rule and the Paradise criteria; decide whether criteria count as a "validated score".
+6. Bell's palsy rows 85 to 87 rest on the 2013 guideline; an update is in development and may change antiviral and child steroid advice.

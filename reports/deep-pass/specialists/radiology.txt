@@ -1,0 +1,34 @@
+RADIOLOGY - specialist review of the deep pass
+
+COUNTS
+244 rows read. 195 accepted as they stand, 48 fixed, 1 dropped, 15 added. Final list: 258 rows.
+Of the 48 fixes, 42 attach a guideline id that was already on file and named in the row's own source;
+6 change content: row 30 (readiness 1 to 3), 59 (options), 118, 169, 170 (oversight B to C), 201 (unsafe stop option, missing D-dimer).
+Dropped: 133 (same question as 142).
+"Local policy" rows: one (222, patient over the scanner's size limit). Kept: no North American body covers it.
+"predict" rows: one (228), backed by liver severity scores. Kept.
+
+FACTS LOOKED UP (7 searches, no pages opened)
+1. BoneXpert (row 70): FDA 510(k) K262390, bone age, ages 2 to 21. Confirmed.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?id=K262390
+2. Synapse Lung Nodule AI (row 164): FDA 510(k) K254075, cleared 27 May 2026, lung CT detection aid. Confirmed.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K254075
+3. RevealAI-Lung (row 168): FDA 510(k) K251769, cleared 30 Jan 2026, similarity score for incidental nodules in adults. Confirmed.
+   https://510k.innolitics.com/device/K251769
+4. Rapid NCCT Stroke (row 30 and new worklist row): FDA 510(k), April 2023, flags suspected brain bleed and large vessel blockage on plain head CT. Row 30 raised to readiness 3.
+   https://www.businesswire.com/news/home/20230418005344/en
+5. Prostate MR AI (row 198): Siemens, FDA 510(k) K241770, 5 March 2025, detection and diagnosis aid, concurrent reading. Confirmed.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241770
+6. Lecanemab MRI monitoring (new row): FDA safety communication 28 Aug 2025 adds an MRI before the 3rd infusion.
+   https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab
+7. icobrain aria (new row): FDA 510(k) K240712, Nov 2024, detects and grades the swelling and bleeding linked to amyloid drugs.
+   https://www.accessdata.fda.gov/cdrh_docs/pdf24/K240712.pdf
+Not looked up, taken on the writers' word: VisAble.IO (152), iCAC (134), Rho (135), Koios DS (44), Lunit INSIGHT DBT (43), Annalise (215), BriefCase (214, 216), BoneView (19).
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Ids C29, C30, C31, C22, B22 and B28 point to documents the writers never opened (title or chapter list only). The match is by title; someone should open them.
+2. New rows with no document on file: thyroid nodule on ultrasound, incidental pancreatic cyst, lung clot test in pregnancy, small kidney tumor ablation. Sources are from memory.
+3. Rapid NCCT Stroke now backs two rows (30 and the new head CT worklist row). Check its cleared wording covers a radiologist's choice to add CT angiography, not only team notification.
+4. Row 152 (VisAble.IO) and rows 51 and 121 (readiness 2 without a named score) were not verified.
+5. Guides A24 (CT-derived coronary flow) still has no row; appendicitis imaging in pregnancy and children, nipple discharge (A2) and leaks after aortic stent grafts were left out at the 15-row cap.
+6. Rows 169, 171 and 173 all deal with growing subsolid lung nodules; kept as distinct, but a chest radiologist may merge two.

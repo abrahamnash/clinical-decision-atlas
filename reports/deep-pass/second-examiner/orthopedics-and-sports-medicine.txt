@@ -1,0 +1,43 @@
+orthop-070	Imaging criteria do not address revision choice	Revise a replaced hip that has dislocated again, or brace it and strengthen?
+orthop-002	guideline id	Use aspirin or a stronger blood thinner to prevent clots after hip or knee replacement?
+orthop-071	guideline id	Order blood metal levels or a special MRI for a hip with metal parts that rub?
+orthop-073	guideline id	Scan the leg for a clot when the calf swells after joint replacement?
+orthop-078	Imaging criteria do not address fusion choice	Fuse painful midfoot or hindfoot arthritis, or keep to insoles and injections?
+orthop-082	Treatment choice after fluid results; recommend, not classify	Wash out a hot, swollen knee tonight in the weeks after ligament reconstruction?
+orthop-005	Growth plates belong to the separate child row	Reconstruct the ligament early, or start rehabilitation and decide later?
+orthop-094	guideline id	Pin a femoral neck stress fracture tonight, or protect it on crutches?
+orthop-096	guideline id	Send tissue for amyloid testing at carpal tunnel surgery?
+orthop-011	guideline id	Start a child abuse evaluation for a fracture in a child under three?
+orthop-109	guideline id	Place a vena cava filter in an injured patient without a clot who cannot have heparin?
+orthop-017	guideline id	Use aspirin or injected heparin to prevent clots after surgery for a limb or pelvic fracture?
+orthop-110	guideline id	Stop clot prevention at about two weeks after fracture surgery, or go on to five weeks?
+orthop-117	guideline id	Which test to separate bone infection from Charcot change under a foot ulcer?
+orthop-123	Stage: treatment timing after X-ray, not triage	Reduce or operate tonight on a dislocated lunate or wrist?
+orthop-136	Stage: treatment timing after X-ray, not triage	Operate tonight on a heel fracture that is stretching the skin over the Achilles?
+orthop-154	Stage: treatment choice after X-ray; guideline id added	Wash out a knuckle cut from a punch to the mouth in surgery, or clean it and give antibiotics?
+orthop-058	guideline id	Transfer a patient with an amputated finger or thumb to a replantation center tonight?
+orthop-023	guideline id	Order bone density testing when a hip or pelvis X-ray taken for another reason suggests weak bone?
+orthop-024	guideline id	X-ray both whole femurs for thigh pain in someone on long-term bone medicine?
+orthop-152	guideline id	Treat for osteoporosis on the fracture alone, or wait for a bone density scan?
+orthop-181	AAOS trauma infection guideline also covers duration; id added	Stop preventive antibiotics soon after surgery for an open fracture, or continue?
+orthop-205	guideline id	Cancel tomorrow's joint replacement for a skin sore or bacteria found in the urine?
+orthop-040	guideline id	Hold the biologic or other immune drug before joint replacement?
+orthop-041	guideline id	Hold antibiotics until joint fluid is taken from a suspected infected joint replacement?
+orthop-210	guideline id	Put the new joint in now, or wait longer with the antibiotic spacer?
+orthop-043	guideline id	Exchange an infected joint replacement in one operation, or in two?
+orthop-212	guideline id	Wash out again or remove the implant when infection continues after a first washout?
+orthop-215	Capsule reconstruction option missing; guideline ids added	Which treatment for a cuff tear that cannot be repaired when arthritis is absent?
+orthop-226	No validated score for the biopsy decision itself	Biopsy a painful shoulder replacement for a slow skin germ when blood tests look normal?
+orthop-230	guideline id	Scan early for a tendon tear when an arm stays weak after dislocation in someone over 40?
+orthop-048	guideline id	Admit tonight and stop all weight-bearing for a teenager with a slipped hip growth plate?
+orthop-051	guideline id	Get an early MRI for wrist pain over the scaphoid when the first X-ray is normal?
+orthop-052	guideline id	Act on this limb X-ray as a fracture, or as negative, in a patient aged two or older?
+orthop-241	Two choices in one question; every option was already urgent	Which urgent operation for a slipped hip when the child cannot walk even with crutches?
+orthop-245	Tendon overuse condition filed under arthritis	Splint, inject or operate for thumb-side wrist tendon pain in a new mother?
+orthop-030	guideline id	Give a steroid injection for a knee flare, or avoid it because replacement is planned soon?
+orthop-173	guideline id	Offer a nerve or artery procedure for knee arthritis pain when replacement is unsafe or unwanted?
+orthop-174	guideline id	Realign the leg instead of replacing the joint in a younger, active adult with one-sided knee arthritis?
+orthop-246	guideline id	Which first treatment for arthritis at the base of the thumb?
+orthop-163	guideline id	Give a steroid injection into an arthritic hip, or avoid it?
+orthop-213	guideline id	Which scan to confirm a suspected rotator cuff tear?
+orthop-195	guideline id	Order CT or MRI of the pelvis when X-rays miss, or show only part of, a low-energy break?

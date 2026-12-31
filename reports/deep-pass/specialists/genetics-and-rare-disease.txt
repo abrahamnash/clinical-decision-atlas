@@ -1,0 +1,27 @@
+genetics-and-rare-disease: specialist review notes
+
+COUNTS: 334 rows read. Accepted as they stand 244. Fixed 85. Dropped 5. Added 4. check.py review: OK.
+Fix breakdown (rows can have more than one): guideline id on file attached 39; "predict" or maturity 2 without a validated score changed to recommend 33; ai_task not matching a choice of action 7; patient foundation cited as the body 5; stage or kind 4; unsafe option 1 (row 195); oversight raised to C 1 (row 240); missing deciding input 1 (row 262); near-duplicate options 1 (row 267).
+Dropped: Gaucher rows 99, 107, 122, 128, 136 (scanner or densitometry technique, or the same as rows 120, 129, 110). Gaucher still holds 35 rows, far more than any other problem.
+Added: trofinetide in Rett syndrome; CDH1 gastrectomy versus endoscopy; omaveloxolone in Friedreich ataxia; everolimus versus surgery or embolization in tuberous sclerosis. Not added because another specialty already holds them: achondroplasia growth drug (orthopedics), Duchenne gene therapy and first SMA treatment (neurology), BRCA ovary removal (obstetrics and gynecology), angioedema prevention (allergy).
+
+LOOKUPS (9 web searches, search results only, no pages opened)
+1. Venglustat (Infilbray) approved by FDA 18 Nov 2026 for neurologic signs of type 3 Gaucher disease, adults and children of at least 15 kg. Row 118 is current. https://www.drugs.com/history/infilbray.html ; https://content.govdelivery.com/accounts/USFDA/bulletins/4335049
+2. Pegvaliase (Palynziq) label extended to ages 12 to 17 on 27 Feb 2026, for phenylalanine above 600. Row 262 age is right; phenylalanine level added to its inputs. https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761079Orig1s031correctedltr.pdf
+3. Bitopertin for protoporphyria: complete response letter Feb 2026, resubmitted Dec 2026, not approved; afamelanotide remains the only approved drug. Row 288 "trial of an oral drug" stands. https://www.dermatologytimes.com/view/bitopertin-returns-to-fda-with-phase-3-data-in-epp-and-xlp
+4. Elevidys: indication limited to walking patients aged 4 and older, boxed warning for liver failure (Nov 2025); antibody test added to label Aug 2026. Row 278 wording stands. https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal ; https://www.fda.gov/media/194345/download
+5. Infigratinib for achondroplasia: not approved, FDA target date 4 Feb 2027. https://globalgenes.org/raredaily/fda-grants-priority-review-to-bridgebios-infigratinib/
+6. Navepegritide (Yuviwel) weekly injection: accelerated approval 27 Feb 2026, age 2 and older with open growth plates. https://www.hcplive.com/view/fda-accelerated-approval-navepegritide-achondroplasia-2-years-and-older
+7. Fabry gene therapy ST-920: application filed under accelerated approval; no approval found. Fabry rows left without it. https://www.barchart.com/story/news/36689004/sangamo-therapeutics-initiates-rolling-submission-of-bla-to-u-s-fda-for-st-920-in-fabry-disease
+8. Skysona: since Aug 2025 only for boys without an available HLA-matched donor; blood cancer in 10 of 67 trial patients. Row 22 option matches. https://www.fda.gov/vaccines-blood-biologics/fda-approves-required-labeling-changes-increased-risk-hematologic-malignancy-following-treatment ; https://fda.gov/vaccines-blood-biologics/skysona
+9. Omaveloxolone (Skyclarys): US label still age 16 and older; no younger US approval found. Used for the added row. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-friedreichs-ataxia
+
+NOT CHECKED BY LOOKUP: garetosmab, zilurgisertib, zilganersen, apitegromab, tividenofusp (rows 139, 176, 185, 216), the type Ia glycogen and Sanfilippo gene therapies (rows 143, 219) and Kygevvi (row 214) rest on the writers' search extracts B4, B23, B24, C12. The hereditary angioedema drugs in my own reasoning were from memory, and no row was added for them.
+
+A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Rows 139, 143, 176, 185, 216, 219: confirm each 2026 approval and its age or weight limit against the FDA label; none was opened in full.
+2. Gaucher disease (rows 97 to 135): 35 rows, many on imaging and bone density; decide how many belong in a planning map, and whether GeneReviews is an acceptable source for them.
+3. Row 195: I replaced "Standard anesthesia" with a regional or local option; confirm with anesthesia.
+4. Row 197: "No tumor checks" for an SDHD variant from the mother; confirm against the current AACR and Endocrine Society text.
+5. The 33 rows moved from predict to recommend, and the seven lowered from maturity 2 to 1 (10, 36, 63, 168, 266, 282, 293): reverse any where a validated score does exist.
+6. NCCN (A38) was never opened; every hereditary cancer row citing it (for example 147 to 149, 178, 186 to 192) needs a check against the current version.

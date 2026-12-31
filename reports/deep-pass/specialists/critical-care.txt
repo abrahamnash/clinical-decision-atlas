@@ -1,0 +1,23 @@
+critical-care review notes
+
+Counts: 246 rows read. Accepted as they stand 217, fixed 26, dropped 3, added 13. After review: 256 rows.
+Fixes: 21 attach a guideline id already on file; 5 change content (row 32 options, row 67 options, row 100 oversight B to C, row 244 predict/2 to recommend/1, row 79 id). Drops: 97 (same as 67), 189 (same as 28), 246 (same as 136).
+All 10 "Local policy" rows were checked (7, 23, 81, 126, 187, 190, 212, 235, 236, 237); none has North American guidance on the exact question, so they stand.
+
+Facts looked up (10 lookups)
+1. Andexanet (Andexxa): FDA safety communication 18 Dec 2025; US sales ended 22 Dec 2025. Row 45 wording is correct. https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa
+2. HI-PEITHO (NEJM, Mar 2026): catheter-directed fibrinolysis beat anticoagulation alone in intermediate-risk lung clot (primary outcome 4.0% vs 10.3%). New row added. https://pubmed.ncbi.nlm.nih.gov/41910345/
+3. FDA cleared Bayesian Health Sepsis Flagging Device (TREWS), K250680, letter dated 30 Apr 2026: adults, ED through ICU, "Sepsis Risk High" flag, not sole basis for diagnosis. New maturity 3 row added. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250680.pdf
+4. BICARICU-2 (JAMA, Dec 2025): bicarbonate gave no survival gain in severe acidemia with kidney injury; less dialysis use (35% vs 50%). New row added. https://pubmed.ncbi.nlm.nih.gov/41159812/
+5. Surviving Sepsis Campaign 2026: 129 statements, 46 new; suggests peripheral vasopressor start; initial pressure target 65; at least the weight-based first fluid volume within three hours. Rows 183, 184 current; first-fluid row added. https://www.sccm.org/survivingsepsiscampaign/guidelines/adult-patients
+6. Inhaled isoflurane (Sedaconda): FDA accepted the application for review Aug 2026; NOT approved. Rows 164 and 197 left without it as a labelled option. https://www.inderes.dk/en/releases/sedana-medical-announces-fda-acceptance-for-review-of-its-new-drug-application-in-the-us
+7. AHA 2025 post-arrest care: CT after return of pulse may be reasonable; emergency angiography only for ST elevation, shock or instability; multimodal outlook judgment at 72 hours or later. Row 49 linked; outlook row added. https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care
+8. Cardiogenic shock: ACC 2025 statement names norepinephrine first; 2025 ACC/AHA coronary guideline rates the microaxial pump 2a and advises against routine balloon pump or ECMO. Two rows added. https://www.acc.org/latest-in-cardiology/articles/2026/08/03/15/28/cardiogenic-shock-and-mechanical-circulatory-support
+
+What a human specialist should check first
+1. Row 235 (Acumen Hypotension Prediction Index): confirm the cleared intended use covers non-surgical ICU patients before leaving it at maturity 3.
+2. New sepsis-flag row: K250680 summary table was ambiguous on exclusions (surgery within 90 minutes, unstabilized trauma, maternity); read the full labelling.
+3. New brain-death row cites the 2023 AAN/AAP/CNS/SCCM guideline from memory; no document is on file (id "-").
+4. New bicarbonate row cites the sepsis campaign, but its 2026 bicarbonate statement was not opened (id "-").
+5. Rows 100 and 101 (atrial fibrillation in sepsis: strategy, then drug) stay as two rows; merge if you read them as one decision.
+6. Many guideline ids rest on abstracts or search excerpts only (B1, B5, C2, C3, C7-C12); the attached ids mean "topic covered", not "statement read".

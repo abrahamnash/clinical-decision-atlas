@@ -1,0 +1,29 @@
+dental-002	guideline id	Give an antibiotic before dental work because of a hip or knee replacement?
+dental-078	guideline id	Which preventive antibiotic when a high-risk heart patient is already taking one?
+dental-090	Choice of treatment setting is stage 6, not prevention	Extract a tooth in the office or at a treatment center in hemophilia or von Willebrand disease?
+dental-091	guideline id	Order clotting tests or go straight to extraction in a patient with cirrhosis?
+dental-092	guideline id	Extract now, give platelets first or wait when platelets are low?
+dental-007	guideline id	Report a child's untreated decay or mouth injury to child protection?
+dental-101	Poisoning triage filed under tooth decay	Send a young child who swallowed fluoride toothpaste, rinse or tablets to hospital?
+dental-106	Grinding filed under tooth decay	Reassure, make a guard or refer for sleep testing when a child grinds the teeth?
+dental-107	Behavior and sedation choice filed under decay; stage is 6	Use practice visits, protective support or anesthesia for a child who cannot accept dental care?
+dental-014	guideline id	Graft bone into a child's cleft gum ridge now or wait?
+dental-013	guideline id	Repair an infant's cleft lip now or wait?
+dental-017	guideline id	Secure the airway before CT when floor-of-mouth swelling is spreading?
+dental-128	Source confused dental and diabetes associations	Go ahead, correct first or postpone when glucose is very high or low before dental surgery?
+dental-130	Choosing tests is stage 3; guideline id added	Test, switch drugs or go ahead when a patient reports a local anesthetic allergy?
+dental-131	guideline id	Do or postpone dental surgery soon after a heart attack or stroke?
+dental-134	guideline id	Call an ambulance for chest pain in the dental chair, or give nitroglycerin and wait?
+dental-137	Third option did not answer the question	Inject a long-acting numbing drug before an adult goes home after surgical extraction?
+dental-029	Missing option: separate anesthesia provider in the office	Sedate this dental patient in the office or refer to a hospital?
+dental-068	guideline id	Send a patient with unexplained jaw pain for urgent heart evaluation?
+dental-069	guideline id	Send an older adult with jaw ache on chewing and a new headache for same-day care?
+dental-166	guideline id	Treat an aching upper back tooth as a dental, sinus or migraine problem?
+dental-170	Source named the wrong ADA; guideline id added	Order a diabetes blood test from the dental office for severe gum disease?
+dental-175	Heart surgery clearance filed under gum disease	Extract infected teeth before heart valve surgery or operate on the heart first?
+dental-191	Diagnostic question labelled as drug treatment	Treat long-lasting jaw bone pain and swelling as infection or as sterile bone inflammation?
+dental-209	guideline id	Test for syphilis or tuberculosis when a mouth sore has no clear cause?
+dental-233	guideline id	X-ray the lip, chest or both when tooth pieces are missing after a mouth injury?
+dental-057	guideline id	Act on a dark area at a root tip on cone-beam CT in an adult?
+dental-243	guideline id	Extract a root-filled tooth for a suspected split root, or confirm the split first?
+dental-249	guideline id	Reopen the tooth, drain or use pain medicine alone when pain flares after a root canal visit?

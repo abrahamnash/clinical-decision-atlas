@@ -1,0 +1,26 @@
+Review notes: orthopedics-and-sports-medicine
+
+COUNTS
+Rows reviewed 246. Accepted as they stand 195. Fixed 51. Dropped 0. Added 10.
+Of the 51 fixes: 28 attach a guideline id already on file; 10 change the source (Local policy or wrong body where real guidance exists); 3 remove an unsupported "predict"; 2 add a missing option or deciding fact; 2 remove overlap between rows; 2 move mislabelled problems; 2 question wording (must start with a verb or Which); 1 stage; 1 ambiguous body name.
+Additions: adult native joint infection, frozen shoulder, outer elbow tendon pain, child buckle wrist fracture, return to sport after mononucleosis, knuckle bite wound, biceps tendon tear at the elbow, antibiotics before dental work after joint replacement (guide B10 had no row), little finger knuckle fracture, collarbone joint separation.
+Lookups used: 9 of 12.
+
+FACTS LOOKED UP
+1. Navepegritide (Yuviwel) FDA accelerated approval 27 Feb 2026, weekly, age 2 and over with open growth plates. Row 2 is current. https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-pediatric-patients-most-common-form-dwarfism
+2. Pimicotinib (Pimjetmi) FDA approved 10 Nov 2026 for symptomatic tenosynovial giant cell tumor; pexidartinib and vimseltinib are still listed as approved alongside it. Row 236 is current. https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor ; https://www.ajmc.com/view/fda-approves-pimicotinib-for-symptomatic-tenosynovial-giant-cell-tumor
+3. Pexidartinib (Turalio): search found no US withdrawal; only the old European refusal. https://www.ema.europa.eu/fr/medicines/human/EPAR/turalio
+4. OsteoSight Hip (K251408) cleared Sept 2025: opportunistic flag of possible low bone density on hip or pelvis X-rays, age 50 and over. Supports maturity 3 on row 112. https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251408.pdf
+5. MEDO ARIA (K200356) cleared June 2020: measures alpha angle and coverage on infant hip ultrasound, age 0 to 12 months. Supports maturity 3 on row 138. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K200356
+6. AAOS issued its first ankle osteoarthritis guideline in July 2026 (advises against hyaluronic acid and platelet-rich plasma injections). Row 17 source changed. No AAOS ankle fracture guideline was found, so rows 13 to 16 stay Local policy. https://www.aaos.org/aaos-home/newsroom/press-releases/aaos-releases-clinical-practice-guideline-for-management-of-ankle-osteoarthritis/
+7. AAOS endorsed the ARCO guideline on nontraumatic osteonecrosis of the femoral head on 4 June 2026; AAOS also approved rotator cuff appropriate use criteria. Rows 133 to 135 source changed. https://www.aaos.org/aaosnow/2026/jul/research/research04/
+8. AOFAS position statement on acute Achilles ruptures (Nov 2024) notes the AAOS guideline has not been updated since 2010. Row 1 source changed, AOFAS first. https://aofas.org/docs/default-source/research-and-policy/position-statements/positionstatement_acuteachillesruptures_nov2024.pdf
+9. AAOS pediatric femur shaft fracture guideline was updated 24 Aug 2026; the supracondylar guideline (2011) is still posted. Rows 53, 54, 56 sources stand. https://new.aaos.org/globalassets/quality-and-practice-resources/pdff/pdff-2026-guideline.pdf
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Rows 133 to 135 and 17: I cited the 2026 osteonecrosis and ankle arthritis guidelines from search excerpts only; read the recommendations and confirm options (marrow cells with core decompression, injections for ankle arthritis) match them. Neither is in the guides files, so no id is attached.
+2. Maturity 2 with "predict" kept on rows 12, 47, 61, 133, 154, 204, 220, 229: confirm each named score (outpatient arthroplasty risk score, Kocher criteria, cast clot score, Kerboul angle, Mirels, brace outcome calculator, instability severity index, modified Oxford) is validated enough for that exact question.
+3. About 60 rows remain Local policy (most fracture fixation choices, pediatric elbow, foot trauma, nonunion). I found no North American guidance, but OTA, POSNA and ASSH statements were not searched one by one.
+4. Rows 60 and 6 (aspirin versus heparin): option order and wording against the newest trial evidence and any ASH or AAOS update.
+5. Overlap with other specialties: knee dislocation artery imaging, pelvic bleeding, concussion, Dupuytren and cerebral palsy hips sit elsewhere in the Atlas and were deliberately not added here; the dental antibiotic row now exists in both this file and Dental.
+6. Several ids point to non-North American consensus papers (C8, C9, C15, C18, C20, B9) on rows whose source stays Local policy; decide whether that pairing is acceptable.

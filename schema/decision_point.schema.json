@@ -20,7 +20,8 @@
     "reviewed_by",
     "problem",
     "options",
-    "fda_example"
+    "fda_example",
+    "guidelines"
   ],
   "properties": {
     "id": {
@@ -167,6 +168,14 @@
       "items": {
         "type": "string"
       }
+    },
+    "guidelines": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^doc-[0-9]{4}$"
+      },
+      "description": "Ids from data/guidelines.csv. Empty when no document was found."
     }
   }
 }

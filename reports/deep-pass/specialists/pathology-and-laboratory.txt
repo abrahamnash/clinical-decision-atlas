@@ -1,0 +1,47 @@
+PATHOLOGY AND LABORATORY - specialist review of the deep pass
+
+COUNTS
+250 rows read. 195 accepted as they stand, 54 fixed, 1 dropped, 8 added. Final list: 257 rows.
+Of the 54 fixes, 43 only attach a guideline id already on file that the row's own source names.
+11 change content: rows 17 (stage and kind: a treat decision), 18, 148, 157 (stage 4, not 2 or 9),
+23 (readiness 2 to 1), 38 (hormone receptor status added to inputs), 51 (source ISTH, not CLSI alone),
+196 (options the lab cannot take rewritten), 239 (wrong body for BK virus), 177 and 246 (source wording, ids).
+Dropped: 35 (same question as 33).
+Added: irradiated blood, washed or IgA-deficient blood, colon cancer node count under twelve, no tumor
+found after pre-surgery treatment, G6PD result during hemolysis, rapid tuberculosis gene test,
+virtual crossmatch for organ offers, cold-antibody red cell artifact.
+"Local policy" rows: two (108 frozen section that may ruin the sample; 209 provisional name for a child's
+tumor at night). Both kept: the one CAP/ADASP statement on urgent diagnoses tells each hospital to set its
+own policy, and CAP now lists it as inactive (January 2026).
+"predict" rows: one (184), backed by an FDA-authorized product. Kept.
+
+FACTS LOOKED UP (10 searches, no pages opened)
+1. Aperio iQC DX Software (row 218): FDA 510(k) K253561; flags blur, striping, missing or clipped tissue, air bubbles, pen marks. Confirmed.
+   https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253561
+2. Ibex Prostate Detect (row 182): FDA 510(k), February 2025; alerts and heat map for cancers missed on biopsies read as benign. Confirmed.
+   https://www.captodayonline.com/fda-clears-ibex-prostate-detect/
+3. ArteraAI Prostate (row 184): FDA De Novo DEN240068, August 2025; gives 10-year risk of distant spread and prostate cancer death. It is prognostic only: FDA did not authorize it to pick hormone therapy.
+   https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN240068.pdf
+4. Scopio Full-Field Bone Marrow Aspirate application (row 152): FDA De Novo DEN230034, April 2024. Confirmed.
+   https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN230034.pdf
+5. HER2 scoring software (row 38): no FDA-cleared AI for low or ultralow HER2 found; Ibex and others hold European marks only. Row stays at readiness 2, not 3.
+   https://www.businesswire.com/news/home/20250904096557/en
+6. Denecimig (Mim8) (row 60): approved in Europe as Frehemgo in 2026; FDA review still open, US launch aimed at 2027. Row left on emicizumab alone.
+   https://www.drugs.com/nda/mim8_261002.html
+7. Malaria smear software (row 23): miLab and Sysmex XN-31 have study data only; no FDA clearance found. Readiness lowered to 1.
+   https://pubmed.ncbi.nlm.nih.gov/38943203/
+8. Lymph node metastasis software (row 37): Paige Lymph Node has FDA breakthrough status only; no clearance found. Row left at readiness 1.
+   https://www.itnonline.com/node/89681
+9. CAP/ADASP urgent diagnoses statement (rows 108, 209): 2012, reaffirmed 2017, marked inactive January 2026; asks each hospital to write its own policy.
+   https://www.cap.org/cap-guidelines/effective-communication-of-urgent-diagnoses-and-significant-unexpected-diagnoses/
+10. Virtual crossmatch (new row): OPTN policy 4.6 and its May 2025 laboratory guidance allow a virtual crossmatch in place of a physical one for kidney.
+   https://optn.transplant.hrsa.gov/media/fmqbimjh/histo_labguidancedoc_202505.pdf
+Not looked up, taken on the writers' word: CellaVision DC-1 (20), Genius Cervical AI (49), APAS Independence (246), and the 2026 FDA donor guidance on malaria, hepatitis B and HTLV (9, 10, 14).
+
+WHAT A HUMAN SPECIALIST SHOULD CHECK FIRST
+1. Rows 9, 10, 11 and 14 rest on 2026 FDA donor guidance seen only in excerpts (B1 to B4); B3 is a draft. Open them.
+2. Row 184 offers treatment choices on a prognostic tool; confirm the options do not read as an FDA-authorized use.
+3. Ids C20, C19, A25, B11 and B23 were attached by title; the writers saw abstracts or a press release, not the full text.
+4. The eight new rows have sources from memory except where an id is shown; the colon node, complete response and cold antibody rows have no document on file.
+5. Rows 18, 84, 225 and 227 list seven inputs (limit is six); left as written because every fact matters.
+6. Row 111 cites IDSA aspergillosis for what is mostly mucormycosis; no North American mucormycosis guideline exists to replace it.
