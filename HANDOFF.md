@@ -54,5 +54,5 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 
 ## Sister projects
 
-- `ai-cdss-toolkit`: the general method, with working code on made-up patients. Its `landscape/` folder is active: it lists the hospitals, code and datasets for each specialty. Its plan is to tag them with the decision IDs used here.
-- `gaucher-cdss`: a plan for measuring Gaucher bone disease on MRI. Its next step is a free research tool.
+- `ai-cdss-toolkit`: the general designs. `explore/` sorts every decision here into an action, `methods/` says what works, `open-data/` lists datasets, and `landscape/` lists hospitals and code by specialty.
+- `gaucher-cdss`: the first tool, a working prototype on example patients. Each tool has its own repo.

@@ -59,12 +59,21 @@ flowchart LR
 
 Doctors made **13.4 decisions per hospital encounter** in [one study of 372 encounters](https://doi.org/10.1136/bmjopen-2017-018042). Yet about 86% of the decisions we mapped are about *choosing* a test or treatment, while most shared AI code is about *seeing* something, such as a tumor on a scan. The [landscape study](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals, open code and open data for each specialty.
 
+## From a decision to a tool
+
+Nine in ten decisions end in one of **four actions**: choose a treatment, set how much and when, order another test, or decide where and how fast. So a few good designs could serve most of them.
+
+<a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into a few kinds of action" width="100%"></a>
+
+- **The designs:** [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) has the ten configurations, five principles, what works and open data. It also gives [the action for each decision here](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/explore/actions.csv).
+- **The tools:** each lives in its own repo. The first is [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss), for bone disease in Gaucher disease.
+
 **Where we are**
 
 - [x] **Breadth:** a first pass across every specialty
 - [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
 - [ ] **People:** clinicians review their own specialty
-- [ ] **Tools:** pick the decisions where a tool could help patients most, then build and test one
+- [ ] **Tools:** one working prototype so far. None has been tested on patients
 
 ## How far should AI go?
 
