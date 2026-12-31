@@ -1,0 +1,26 @@
+"""Write map/index.html from the template and the decision data."""
+import csv, json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from build import ROOT, STAGES, load, link
+rows, errs = load()
+if errs: sys.exit("\n".join(errs))
+table = {r["key"]: [r["name"], r["url"]] for r in csv.DictReader(open(ROOT/"data/sources.csv", encoding="utf-8"))}
+used = sorted({s["key"] for r in rows for s in r["sources"] if s["key"]})
+src = {k: link(k, table) or [k, ""] for k in used}
+nolink = [k for k in used if not src[k][1]]
+also = {}
+for r in csv.DictReader(open(ROOT/"data/shared.csv", encoding="utf-8")): also.setdefault((r["specialty"], r["question"]), []).append(r["also_specialty"])
+lost = set(also) - {(r["specialty"], r["question"]) for r in rows}
+if lost: sys.exit(f"shared.csv names a decision that does not exist: {sorted(lost)[:3]}")
+data = [dict(q=r["question"], sp=r["specialty"], pr=r["problem"], op=r["options"], st=r["stage"], m=r["maturity"], o=r["oversight"], t=r["ai_task"], k=r["kind_name"], inp=r["inputs"], src=[[s["key"], s["topic"]] for s in r["sources"]], c={"draft": 0, "challenged": 1}.get(r["status"], 2), fda=r["fda_example"], al=sorted(set(also.get((r["specialty"], r["question"]), [])))) for r in rows]
+have = {(r["specialty"], r["problem"]) for r in rows}
+links = [[r["specialty_a"], r["problem_a"], r["specialty_b"], r["problem_b"], r["why"]] for r in csv.DictReader(open(ROOT/"data/links.csv", encoding="utf-8"))]
+bad = [l for l in links if (l[0], l[1]) not in have or (l[2], l[3]) not in have]
+if bad: sys.exit(f"links.csv names a problem that does not exist: {bad}")
+js = lambda x: json.dumps(x, ensure_ascii=False).replace("</", "<\\/")
+one = "[\n" + ",\n".join(js(d) for d in data) + "]"
+nspec = len({r["specialty"] for r in rows})
+note = f"{nspec} specialties. AI agents drafted every decision, and AI agents acting as senior specialists corrected most of them. In a blind test, another AI panel wanted changes to 27 of 68, and called none of them wrong."
+t = (ROOT/"map/template.html").read_text(encoding="utf-8")
+(ROOT/"map/index.html").write_text(t.replace("/*DATA*/", one).replace("/*SRC*/", js(src)).replace("/*LINKS*/", js(links)).replace("/*STAGES*/", js(STAGES)).replace("<!--DEPTH-->", note).replace("<!--NSPEC-->", str(nspec)), encoding="utf-8")
+print("map/index.html written,", len(rows), "decisions"); print("bodies with no link yet:", nolink)

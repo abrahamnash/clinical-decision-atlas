@@ -1,0 +1,204 @@
+key,name,country,url,reuse
+USPSTF,US Preventive Services Task Force,US,https://www.uspreventiveservicestaskforce.org,open_verbatim
+CDC,Centers for Disease Control and Prevention,US,https://www.cdc.gov,us_government
+CDC/ACIP,CDC Advisory Committee on Immunization Practices,US,https://www.cdc.gov/acip,us_government
+VA/DoD,VA/DoD Clinical Practice Guidelines,US,https://www.healthquality.va.gov,us_government
+NIH,National Institutes of Health clinical guidelines,US,https://clinicalinfo.hiv.gov,us_government
+NIH/NHLBI,National Heart Lung and Blood Institute,US,https://www.nhlbi.nih.gov,us_government
+FDA,US Food and Drug Administration,US,https://www.fda.gov,us_government
+CMS,Centers for Medicare & Medicaid Services,US,https://www.cms.gov,us_government
+AHRQ,Agency for Healthcare Research and Quality,US,https://www.ahrq.gov,us_government
+ClinicalTrials.gov,ClinicalTrials.gov registry,US,https://clinicaltrials.gov,us_government
+ACC/AHA,American College of Cardiology and American Heart Association,US,https://professional.heart.org,copyright
+AHA/ASA,American Stroke Association,US,https://professional.heart.org,copyright
+ASE,American Society of Echocardiography,US,https://www.asecho.org,copyright
+AAN,American Academy of Neurology,US,https://www.aan.com,copyright
+AAN/AES,American Academy of Neurology and American Epilepsy Society,US,https://www.aan.com,copyright
+ACNS,American Clinical Neurophysiology Society,US,https://www.acns.org,copyright
+Alzheimer's Association,Alzheimer's Association,US,https://www.alz.org,copyright
+ACEP,American College of Emergency Physicians,US,https://www.acep.org,copyright
+ACEP/ENA,ACEP and Emergency Nurses Association,US,https://www.ena.org,copyright
+SCCM,Society of Critical Care Medicine,US,https://www.sccm.org,copyright
+ATS,American Thoracic Society,US,https://www.thoracic.org,copyright
+ATS/IDSA,ATS and Infectious Diseases Society of America,US,https://www.idsociety.org,copyright
+ATS/ACCP,ATS and American College of Chest Physicians,US,https://www.thoracic.org,copyright
+ATS/SCCM,ATS and Society of Critical Care Medicine,US,https://www.thoracic.org,copyright
+ACCP,American College of Chest Physicians,US,https://www.chestnet.org,copyright
+GOLD,Global Initiative for Chronic Obstructive Lung Disease,International,https://goldcopd.org,copyright
+GINA,Global Initiative for Asthma,International,https://ginasthma.org,copyright
+Fleischner Society,Fleischner Society,International,https://fleischnersociety.org,copyright
+AASM,American Academy of Sleep Medicine,US,https://aasm.org,copyright
+ADA,American Diabetes Association,US,https://diabetes.org,copyright
+Diabetes Canada,Diabetes Canada,Canada,https://guidelines.diabetes.ca,copyright
+ATA,American Thyroid Association,US,https://www.thyroid.org,copyright
+Endocrine Society,Endocrine Society,US,https://www.endocrine.org,copyright
+KDIGO,Kidney Disease: Improving Global Outcomes,International,https://kdigo.org,copyright
+AUA,American Urological Association,US,https://www.auanet.org,copyright
+ASGE,American Society for Gastrointestinal Endoscopy,US,https://www.asge.org,copyright
+ASGE/ACG,ASGE and American College of Gastroenterology,US,https://www.asge.org,copyright
+ACG,American College of Gastroenterology,US,https://gi.org,copyright
+AGA,American Gastroenterological Association,US,https://gastro.org,copyright
+AASLD,American Association for the Study of Liver Diseases,US,https://www.aasld.org,copyright
+US Multi-Society Task Force,US Multi-Society Task Force on Colorectal Cancer,US,https://gi.org,copyright
+OPTN,Organ Procurement and Transplantation Network,US,https://optn.transplant.hrsa.gov,check_terms
+SAGES,Society of American Gastrointestinal and Endoscopic Surgeons,US,https://www.sages.org,copyright
+IDSA,Infectious Diseases Society of America,US,https://www.idsociety.org,copyright
+IDSA/SHEA,IDSA and Society for Healthcare Epidemiology of America,US,https://www.idsociety.org,copyright
+NCCN,National Comprehensive Cancer Network,US,https://www.nccn.org,copyright
+ASCO,American Society of Clinical Oncology,US,https://www.asco.org,copyright
+ASTRO,American Society for Radiation Oncology,US,https://www.astro.org,copyright
+AJCC,American Joint Committee on Cancer,US,https://www.facs.org,copyright
+RECIST,RECIST Working Group,International,https://recist.eortc.org,copyright
+CAP,College of American Pathologists,US,https://www.cap.org,copyright
+CAP/ASH,CAP and American Society of Hematology,US,https://www.cap.org,copyright
+CAP/ASCCP,CAP and ASCCP,US,https://www.asccp.org,copyright
+ASH,American Society of Hematology,US,https://www.hematology.org,copyright
+AABB,Association for the Advancement of Blood and Biotherapies,US,https://www.aabb.org,copyright
+ASTCT,American Society for Transplantation and Cellular Therapy,US,https://www.astct.org,copyright
+ACMG,American College of Medical Genetics and Genomics,US,https://www.acmg.net,copyright
+ACMG/AMP,ACMG and Association for Molecular Pathology,US,https://www.acmg.net,copyright
+ACR,American College of Radiology,US,https://www.acr.org,copyright
+ACR-Rheum,American College of Rheumatology,US,https://rheumatology.org,copyright
+ACOG,American College of Obstetricians and Gynecologists,US,https://www.acog.org,copyright
+ACOG/AIUM,ACOG and American Institute of Ultrasound in Medicine,US,https://www.aium.org,copyright
+AAP,American Academy of Pediatrics,US,https://www.aap.org,copyright
+AAP/CDC,CDC pediatric guideline endorsed by AAP,US,https://www.cdc.gov,check_terms
+AAP/AAO,AAP and American Academy of Ophthalmology,US,https://www.aap.org,copyright
+ASAM,American Society of Addiction Medicine,US,https://www.asam.org,copyright
+ACS,American College of Surgeons,US,https://www.facs.org,copyright
+EAST/ACS,EAST and American College of Surgeons,US,https://www.east.org,copyright
+ERAS,ERAS Society,International,https://erassociety.org,copyright
+ASA,American Society of Anesthesiologists,US,https://www.asahq.org,copyright
+ASRA,American Society of Regional Anesthesia and Pain Medicine,US,https://www.asra.com,copyright
+AAOS,American Academy of Orthopaedic Surgeons,US,https://www.aaos.org,copyright
+NASS,North American Spine Society,US,https://www.spine.org,copyright
+AAD,American Academy of Dermatology,US,https://www.aad.org,copyright
+WOCN,Wound Ostomy and Continence Nurses Society,US,https://www.wocn.org,copyright
+AAO,American Academy of Ophthalmology,US,https://www.aao.org,copyright
+AAO-HNS,American Academy of Otolaryngology-Head and Neck Surgery,US,https://www.entnet.org,copyright
+CLSI,Clinical and Laboratory Standards Institute,US,https://clsi.org,copyright
+AGS,American Geriatrics Society,US,https://www.americangeriatrics.org,copyright
+NCP,National Consensus Project for Quality Palliative Care,US,https://www.nationalcoalitionhpc.org,copyright
+CPIC,Clinical Pharmacogenetics Implementation Consortium,US,https://cpicpgx.org,check_terms
+Joint Commission,The Joint Commission,US,https://www.jointcommission.org,copyright
+CTFPHC,Canadian Task Force on Preventive Health Care,Canada,https://canadiantaskforce.ca,check_terms
+CCS,Canadian Cardiovascular Society,Canada,https://ccs.ca,copyright
+SOGC,Society of Obstetricians and Gynaecologists of Canada,Canada,https://www.sogc.org,copyright
+CPS,Canadian Paediatric Society,Canada,https://cps.ca,copyright
+Thrombosis Canada,Thrombosis Canada,Canada,https://thrombosiscanada.ca,copyright
+Choosing Wisely Canada,Choosing Wisely Canada,Canada,https://choosingwiselycanada.org,check_terms
+AHA,American Heart Association,US,https://professional.heart.org,copyright
+ACC,American College of Cardiology,US,https://www.acc.org,copyright
+HRS,Heart Rhythm Society,US,https://www.hrsonline.org,copyright
+SCAI,Society for Cardiovascular Angiography and Interventions,US,https://scai.org,copyright
+SCCT,Society of Cardiovascular Computed Tomography,US,https://scct.org,copyright
+SCMR,Society for Cardiovascular Magnetic Resonance,US,https://scmr.org,copyright
+ISHLT,International Society for Heart and Lung Transplantation,International,https://www.ishlt.org,copyright
+HFSA,Heart Failure Society of America,US,https://hfsa.org,copyright
+STS,Society of Thoracic Surgeons,US,https://www.sts.org,copyright
+NLA,National Lipid Association,US,https://www.lipid.org,copyright
+PACES/HRS,Pediatric and Congenital Electrophysiology Society and HRS,US,https://www.hrsonline.org,copyright
+CHEST,American College of Chest Physicians,US,https://www.chestnet.org,copyright
+ENA,Emergency Nurses Association,US,https://www.ena.org,copyright
+CAEP,Canadian Association of Emergency Physicians,Canada,https://caep.ca,copyright
+SAEM,Society for Academic Emergency Medicine,US,https://www.saem.org,copyright
+AAAAI,American Academy of Allergy Asthma and Immunology,US,https://www.aaaai.org,copyright
+AAFP,American Academy of Family Physicians,US,https://www.aafp.org,copyright
+ACP,American College of Physicians,US,https://www.acponline.org,copyright
+AES,American Epilepsy Society,US,https://www.aesnet.org,copyright
+ACMT,American College of Medical Toxicology,US,https://www.acmt.net,copyright
+ABA,American Burn Association,US,https://ameriburn.org,copyright
+EAST,Eastern Association for the Surgery of Trauma,US,https://www.east.org,copyright
+HRSA,Health Resources and Services Administration,US,https://www.hrsa.gov,us_government
+NSGC,National Society of Genetic Counselors,US,https://www.nsgc.org,copyright
+ClinGen,Clinical Genome Resource,US,https://clinicalgenome.org,check_terms
+ASRM,American Society for Reproductive Medicine,US,https://www.asrm.org,copyright
+ASHG,American Society of Human Genetics,US,https://www.ashg.org,copyright
+AACR,American Association for Cancer Research,US,https://www.aacr.org,copyright
+MHAUS,Malignant Hyperthermia Association of the United States,US,https://www.mhaus.org,copyright
+Cure SMA,Cure SMA,US,https://www.curesma.org,copyright
+ICGG,International Collaborative Gaucher Group,International,,check_terms
+Cystic Fibrosis Foundation,Cystic Fibrosis Foundation,US,https://www.cff.org,copyright
+Canada's Drug Agency,Canada's Drug Agency,Canada,https://www.cda-amc.ca,check_terms
+Wilderness Medical Society,Wilderness Medical Society,US,https://wms.org,copyright
+NKF,National Kidney Foundation,US,https://www.kidney.org,check_terms
+APA,American Psychiatric Association,US,https://www.psychiatry.org,check_terms
+ASPEN,American Society for Parenteral and Enteral Nutrition,US,https://www.nutritioncare.org,check_terms
+SVS,Society for Vascular Surgery,US,https://vascular.org,check_terms
+SMFM,Society for Maternal-Fetal Medicine,US,https://www.smfm.org,check_terms
+AAOMS,American Association of Oral and Maxillofacial Surgeons,US,https://www.aaoms.org,check_terms
+CNS,Congress of Neurological Surgeons,US,https://www.cns.org,check_terms
+SIR,Society of Interventional Radiology,US,https://www.sirweb.org,check_terms
+AAPD,American Academy of Pediatric Dentistry,US,https://www.aapd.org,check_terms
+NCS,Neurocritical Care Society,US,https://www.neurocriticalcare.org,check_terms
+ASCRS,American Society of Colon and Rectal Surgeons,US,https://fascrs.org,check_terms
+ASMBS,American Society for Metabolic and Bariatric Surgery,US,https://asmbs.org,check_terms
+AATS,American Association for Thoracic Surgery,US,https://www.aats.org,check_terms
+HHS,US Department of Health and Human Services,US,https://www.hhs.gov,check_terms
+WTA,Western Trauma Association,US,https://www.westerntrauma.org,check_terms
+ACOEM,American College of Occupational and Environmental Medicine,US,https://acoem.org,check_terms
+America's Poison Centers,America's Poison Centers,US,https://poisoncenters.org,check_terms
+CANMAT,Canadian Network for Mood and Anxiety Treatments,Canada,https://www.canmat.org,check_terms
+OSHA,Occupational Safety and Health Administration,US,https://www.osha.gov,check_terms
+NASPGHAN,"North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",US,https://naspghan.org,check_terms
+ASHP,American Society of Health-System Pharmacists,US,https://www.ashp.org,check_terms
+BTF,Brain Trauma Foundation,US,https://braintrauma.org,check_terms
+SAHM,Society for Adolescent Health and Medicine,US,https://www.adolescenthealth.org,check_terms
+ATSDR,Agency for Toxic Substances and Disease Registry,US,https://www.atsdr.cdc.gov,check_terms
+CUA,Canadian Urological Association,Canada,https://www.cua.org,check_terms
+US HAEA,US Hereditary Angioedema Association,US,https://www.haea.org,check_terms
+AAE,American Association of Endodontists,US,https://www.aae.org,check_terms
+DoD Joint Trauma System,DoD Joint Trauma System,US,https://jts.health.mil,check_terms
+ASPS,American Society of Plastic Surgeons,US,https://www.plasticsurgery.org,check_terms
+NHLBI,"National Heart, Lung, and Blood Institute",US,https://www.nhlbi.nih.gov,check_terms
+ELSO,Extracorporeal Life Support Organization,International,https://www.elso.org,check_terms
+SIS,Surgical Infection Society,US,https://www.sisna.org,check_terms
+AAHPM,American Academy of Hospice and Palliative Medicine,US,https://aahpm.org,check_terms
+ISMP,Institute for Safe Medication Practices,US,https://www.ismp.org,check_terms
+ACR (rheumatology),American College of Rheumatology,US,https://rheumatology.org,check_terms
+AACE,American Association of Clinical Endocrinology,US,https://www.aace.com,check_terms
+NCI,National Cancer Institute,US,https://www.cancer.gov,check_terms
+AACAP,American Academy of Child and Adolescent Psychiatry,US,https://www.aacap.org,check_terms
+EXTRIP,Extracorporeal Treatments in Poisoning workgroup,International,https://www.extrip-workgroup.org,check_terms
+AACT,American Academy of Clinical Toxicology,US,https://www.clintox.org,check_terms
+NPIAP,National Pressure Injury Advisory Panel,US,https://npiap.com,check_terms
+SAMHSA,Substance Abuse and Mental Health Services Administration,US,https://www.samhsa.gov,check_terms
+NIOSH,National Institute for Occupational Safety and Health,US,https://www.cdc.gov/niosh,check_terms
+EPA,Environmental Protection Agency,US,https://www.epa.gov,check_terms
+American Cancer Society,American Cancer Society,US,https://www.cancer.org,check_terms
+CAG,Canadian Association of Gastroenterology,Canada,https://www.cag-acg.org,check_terms
+ISCD,International Society for Clinical Densitometry,International,https://iscd.org,check_terms
+National Bleeding Disorders Foundation,National Bleeding Disorders Foundation,US,https://www.bleeding.org,check_terms
+ASFA,American Society for Apheresis,US,https://www.apheresis.org,check_terms
+ASCCP,ASCCP,US,https://www.asccp.org,check_terms
+SGO,Society of Gynecologic Oncology,US,https://www.sgo.org,check_terms
+ACSM,American College of Sports Medicine,US,https://www.acsm.org,check_terms
+ACRM,American Congress of Rehabilitation Medicine,US,https://acrm.org,check_terms
+AANEM,American Association of Neuromuscular and Electrodiagnostic Medicine,US,https://www.aanem.org,check_terms
+SHEA,Society for Healthcare Epidemiology of America,US,https://shea-online.org,check_terms
+The Menopause Society,The Menopause Society,US,https://menopause.org,check_terms
+ASHA,American Speech-Language-Hearing Association,US,https://www.asha.org,check_terms
+AST,American Society of Transplantation,US,https://www.myast.org,check_terms
+AMA,American Medical Association,US,https://www.ama-assn.org,check_terms
+APTA,American Physical Therapy Association,US,https://www.apta.org,check_terms
+AACPDM,American Academy for Cerebral Palsy and Developmental Medicine,US,https://www.aacpdm.org,check_terms
+APSA,American Pediatric Surgical Association,US,https://apsapedsurg.org,check_terms
+ACIP,Advisory Committee on Immunization Practices,US,https://www.cdc.gov/acip,check_terms
+SNMMI,Society of Nuclear Medicine and Molecular Imaging,US,https://www.snmmi.org,check_terms
+Nuclear Regulatory Commission,Nuclear Regulatory Commission,US,https://www.nrc.gov,check_terms
+FMCSA,Federal Motor Carrier Safety Administration,US,https://www.fmcsa.dot.gov,check_terms
+DOT,Department of Transportation,US,https://www.transportation.gov,check_terms
+Osteoporosis Canada,Osteoporosis Canada,Canada,https://osteoporosis.ca,check_terms
+Hypertension Canada,Hypertension Canada,Canada,https://hypertension.ca,check_terms
+Canadian Stroke Best Practices,Canadian Stroke Best Practices,Canada,https://www.strokebestpractices.ca,check_terms
+Canadian Blood Services,Canadian Blood Services,Canada,https://www.blood.ca,check_terms
+Scoliosis Research Society,Scoliosis Research Society,US,https://www.srs.org,check_terms
+AAHKS,American Association of Hip and Knee Surgeons,US,https://www.aahks.org,check_terms
+AOFAS,American Orthopaedic Foot and Ankle Society,US,https://www.aofas.org,check_terms
+NHTSA,National Highway Traffic Safety Administration,US,https://www.nhtsa.gov,check_terms
+NWS,National Weather Service,US,https://www.weather.gov,check_terms
+CARRA,Childhood Arthritis and Rheumatology Research Alliance,US,https://carragroup.org,check_terms
+WMS,Wilderness Medical Society,US,https://wms.org,check_terms
+CTS,Canadian Thoracic Society,Canada,https://cts-sct.ca,check_terms
+AAST,American Association for the Surgery of Trauma,US,https://www.aast.org,check_terms
+COG,Children's Oncology Group,US,https://www.childrensoncologygroup.org,check_terms

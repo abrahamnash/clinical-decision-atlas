@@ -1,0 +1,16 @@
+T53|Right|Real organ-preservation decision; inputs and options match NCCN and ASCRS practice; clinician-decides oversight is appropriate.|
+T54|Right|Real neonatal surgery decision; drain versus laparotomy options and inputs reflect trial evidence; clinician decides.|
+T55|Right|Real intraoperative crisis decision; inputs match MHAUS criteria, options include treating and excluding mimics; clinician decides.|
+T56|Right|Real selection decision; ASRA 2023 guideline and CMS coverage exist; psychological screening, surgical review and MRI needs covered.|
+T57|Right|Real decision; displacement, function, cognition and arthritis drive AAOS 2021 choices; three options realistic.|
+T58|Needs a fix|Real decision, but no validated model predicts safe return; AAOS rates functional testing as limited evidence.|Change maturity from 2 to 1 and oversight from B to C; add reinjury history and sport level to inputs.
+T59|Right|Real decision; PHASES-type inputs, AHA/ASA 2015 guideline still current; options and clinician-decides oversight sound.|
+T60|Needs a fix|Real decision and SQUID approval (Jan 2026) is real, but combined drainage plus embolization and antithrombotic management are missing.|Add option "Burr hole drainage plus embolization" (Onyx label is adjunct to surgery); add stopping or reversing blood thinners; note SQUID label needs thickness 10 mm or more; add a clinical guideline source beside the FDA approval.
+T61|Needs a fix|Real decision with sound inputs and options, but it is a treatment choice at revascularization, not monitoring.|Change stage from 8 to 6; say "prophylactic fasciotomy at revascularization" in the first option; add Society for Vascular Surgery as source.
+T62|Needs a fix|Real triage decision, but oxygen saturation, chest pain, fainting and fever are missing; these separate tamponade, embolism and effusion.|Add oxygen saturation, breathing rate, chest pain or fainting, temperature to inputs; change stage 9 to 2 or keep 9 with kind triage; cite STS or ERAS Cardiac guidance beside local policy.
+T63|Needs a fix|Real decision, but severity testing is missing and AAOS 2024 found steroid injection gives no long-term benefit.|Add thenar wasting and nerve conduction severity to inputs; label injection as short-term relief only (AAOS 2024); change oversight from B to C for an operative choice.
+T64|Right|Real empiric decision; lactate, collapse and soot guide hydroxocobalamin use per label; options realistic; clinician decides.|
+T65|Right|Real prognostic counselling decision; validated ambulation prediction rule exists; PVA guideline has a current second edition.|
+T66|Right|Real first-line choice; VA/DoD guideline updated 2025; options span imagery, drugs, stimulation and nerve surgery.|
+T67|Right|Real reporting decision; PI-RADS inputs correct; ProstatID is FDA-cleared for lesion detection; radiologist confirms.|
+T68|Right|Real disposition decision; infection, solitary kidney, renal function and pain control are the true drivers; AUA guideline updated 2026.|

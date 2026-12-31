@@ -1,0 +1,26 @@
+kept 55, fixed 6, dropped 9, added 14
+DROPPED: Check phosphate before repeating a ferric carboxymaltose infusion? - too narrow for this map; made room for thin areas
+DROPPED: Admit as an inpatient, or place in observation? - billing status rule, not a clinical decision
+DROPPED: Remove a current drug before testing or treating a new symptom in an older adult? - too vague; no single decision point
+DROPPED: Move a borderline patient to closer monitoring before the night handover? - overlaps the rapid response row; no guidance body covers it
+DROPPED: Give ritonavir-boosted COVID-19 pills to a patient on interacting medicines? - belongs to infection list; interaction alert row covers the pharmacy decision
+DROPPED: Raise hospice or palliative care after repeated admissions for the same illness? - palliative care list owns it
+DROPPED: Which vein access for more than a few days of intravenous treatment? - device choice, not medication safety; made room
+DROPPED: Give digoxin antibody for a high digoxin level, or just hold the drug? - cardiology and toxicology lists own it
+DROPPED: Set the first injected insulin dose from drip rate, weight or home dose when stopping a drip? - endocrine and critical care lists own it; was readiness 2 with no validated model
+FIXED (readiness 2 to 1, no validated score): start long-acting insulin; which medicine to cut first after falls. FIXED (kind/stage): phenytoin row is a dosing decision, now drug at stage 8. FIXED (sources): antibiotic dose in kidney injury; fentanyl patch tolerance check. FIXED (abbreviation): EEG spelled out.
+LOOKUP: eCARTv5 Clinical Deterioration Suite is FDA 510(k) cleared (K233253) for risk of deterioration in adult ward patients - confirmed, tag fits the rapid response row - https://510k.innolitics.com/device/K233253
+LOOKUP: Bayesian Health Sepsis Flagging Device is FDA cleared (K250680, 30 April 2026) for adults from emergency presentation through the stay, flags "Sepsis Risk High" - confirmed, tag fits - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K250680
+LOOKUP: Andexxa withdrawn from US sale 22 December 2025 after FDA safety communication - confirmed; bleeding row correctly offers prothrombin complex and not andexanet - https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication
+LOOKUP: Clozapine REMS removed 13 June 2025, neutrophil monitoring still in the label - confirmed; clozapine row unchanged - https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine
+LOOKUP: Acute Hospital Care at Home waiver extended to 30 September 2030 - confirmed; hospital-at-home option stays - https://www.ama-assn.org/public-health/population-health/lawmakers-extend-cms-hospital-home-waiver-five-years
+LOOKUP: ACC/AHA perioperative guideline (September 2024) says stop SGLT2 inhibitors 3 to 4 days before surgery - confirmed; new row added - https://www.acc.org/Latest-in-Cardiology/Articles/2024/09/24/13/19/ACC-AHA-Release-New-Perioperative-Guideline-For-Patients-Undergoing-Noncardiac-Surgery
+LOOKUP: ASHP publishes guidelines on managing drug product shortages and a fluid shortage conservation sheet (updated October 2024) - confirmed; three shortage rows added - https://www.ashp.org/Drug-Shortages/Shortage-Resources/Publications/fluid-shortages-suggestions-for-management-and-conservation
+LOOKUP: After Andexxa withdrawal, prothrombin complex concentrate is the main factor Xa reversal option; no replacement ACC pathway found - partly confirmed (secondary sources only) - https://www.medschool.umaryland.edu/em/cme/umem-educational-pearls/?id=5010
+LOOKUP: ONS/ASCO joint guideline on antineoplastic extravasation exists (October 2025) - confirmed; source on leak row stands - https://ascopubs.org/doi/10.1200/OP-25-00579
+LOOKUP: Endocrine Society joint guideline on glucocorticoid-induced adrenal insufficiency (2024) covers steroid cover for surgery - confirmed; new row added - https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
+NOT CHECKED: sources on new rows written from memory: CHEST perioperative antithrombotic, ASAM buprenorphine around surgery, ASH heparin-induced thrombocytopenia, AAP isotonic fluids, AAP pediatric inpatient medication errors, ACOG magnesium toxicity, AAN epilepsy in pregnancy, ISMP shortage guidance.
+NOT CHECKED: suzetrigine approval, multi-society GLP-1 guidance and the latest ASRA edition; taken as current from memory.
+HUMAN FIRST: bleeding on apixaban or rivaroxaban row; the ACC pathway it cites predates the Andexxa withdrawal and still lists andexanet.
+HUMAN FIRST: children and pregnancy remain thin at 4 rows each; neonatal dosing, liquid medicine errors at discharge and anticoagulant timing around delivery are not covered.
+HUMAN FIRST: nine rows were dropped as owned by other lists; confirm those lists really carry them (digoxin toxicity, insulin drip transition, observation status, hospice after repeat admissions).

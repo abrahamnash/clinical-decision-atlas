@@ -1,0 +1,32 @@
+kept 47, fixed 10, dropped 13, added 18
+DROPPED: Refer for colposcopy now, or repeat testing in a year? - gynecology decision, not the laboratory's; HPV follow-up test row kept
+DROPPED: Send an indeterminate thyroid needle sample for gene testing? - endocrine/surgery decision, made room for missing lab topics
+DROPPED: Repeat the biopsy, or use a blood test, when lung tumor gene testing fails? - oncology decision; overlaps the tissue-priority row
+DROPPED: Does a cancer found in a removed colon polyp need bowel surgery? - surgical decision; "predict" with action options and readiness 2 with no validated score
+DROPPED: Add an HPV-specific test when p16 supports HPV in head and neck cancer? - narrow, low stakes
+DROPPED: Does this case need a second pathologist's review before sign-out? - too generic; specific second-review rows kept (Barrett, frozen, melanocytic, breast)
+DROPPED: Give platelets to a preterm baby with a low count? - neonatology decision
+DROPPED: Add a toxin test when the C. difficile gene test is positive? - lab-wide algorithm choice more than a per-patient decision
+DROPPED: Run blood tests at the bedside or main lab when Ebola is possible? - very rare, set by hospital plan
+DROPPED: Confirm a child's raised fingerstick lead level? - pediatrics decision; cited recall is older than 24 months
+DROPPED: Act on a high ammonia in a sick newborn, or repeat? - neonatal/metabolic decision
+DROPPED: Recontact a patient when an uncertain gene change is reclassified? - belongs to genetics
+DROPPED: Use the lab's own test instead of the FDA-approved one? - lab policy, patient facts do not change it
+LOOKUP: FDA final guidance "Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus", November 2026; surface antigen testing may stop when anti-core and HBV DNA tests are run (not source plasma); includes donor requalification - confirmed; new donor re-entry row added - https://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reducing-risk-transfusion-transmitted-hepatitis-b-virus and https://www.aabb.org/news-resources/news/article/2026/11/04/regulatory-update--fda-finalizes-hbv-guidance--allows-blood-establishments-to-discontinue-hbsag-testing
+LOOKUP: FDA final malaria guidance, 23 December 2026: gene test on each donation, pathogen reduction as alternative for platelets and plasma, 12-month implementation (draft had proposed selective testing) - confirmed; malaria row reworded - https://www.aabb.org/news-resources/news/article/2026/12/23/regulatory-update--fda-releases-final-guidance-on-recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria
+LOOKUP: FDA expanded caplacizumab label 22 December 2026: adults may be treated with immune suppression with or without plasma exchange (MAYARI) - confirmed from news reports only, label itself not read; added as an option in the plasma exchange row - https://www.pharmacytimes.com/view/fda-expands-caplacizumab-use-in-attp-without-plasma-exchange
+LOOKUP: ArteraAI Breast FDA 510(k) K254115, cleared May 2026, risk of distant metastasis in early HR-positive HER2-negative breast cancer - confirmed; row kept at 3 - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K254115
+LOOKUP: ArteraAI Prostate De Novo, August 2025, prognosis in non-metastatic prostate cancer - confirmed (company release) - https://www.businesswire.com/news/home/20250813857439/en
+LOOKUP: "Galen Second Read" tag - cleared as K241232 but marketed in the US as Ibex Prostate Detect; intended to flag cancers missed by the pathologist - confirmed, tag renamed - https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241232.pdf
+LOOKUP: Aperio iQC DX Software K253561, cleared August 2026, detects focus, striping, missing or clipped tissue, air bubbles, pen marks - confirmed - https://www.accessdata.fda.gov/cdrh_docs/reviews/K253561.pdf
+LOOKUP: Genius Digital Diagnostics System with Genius Cervical AI, DEN210035, aid in cervical screening on ThinPrep slides - confirmed - https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN210035.pdf
+LOOKUP: APAS Independence with Urine Analysis Module K183648, growth or no growth on urine plates - confirmed - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K183648
+LOOKUP: CellaVision DC-1 K200595, pre-classifies white cells for operator verification - confirmed - https://www.accessdata.fda.gov/cdrh_docs/reviews/K200595.pdf
+LOOKUP: FDA-authorized AI for HER2 zero versus ultralow - not found; OptraSCAN HER2 image analysis (K260755, July 2026) is a general scoring aid, so the HER2 row stays at 2 with no product tag - https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260755.pdf
+LOOKUP: American Society for Apheresis guideline, tenth special issue, 2026 - found only on a secondary listing, not on the society's site - https://www.medsci.cn/guideline/show_article.do?id=653e61c005a8807e
+LOOKUP: CDC lenacapavir prevention recommendation 2025 and CDC data on RNA testing with injectable prevention drugs - confirmed; whether CDC still advises routine RNA testing is under review, so row is readiness 1 - https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a1.htm
+CHECK FIRST: the two transplant biopsy rows cite "Local policy" because the grading scheme (Banff) is international; readiness 2 on the kidney row rests on Banff criteria - a transplant pathologist should confirm.
+CHECK FIRST: the plasma exchange row now lists caplacizumab without exchange for adults; I did not read the revised label or see whether the apheresis society's 2026 edition agrees.
+NOT CHECKED: source bodies for new coagulation rows (CLSI topics named in plain words), CAP monoclonal gammopathy guideline, APHL HIV testing, ASH sickle cell transfusion - from memory, not looked up.
+NOT CHECKED: HER2 row readiness 2 rests on the ASCO/CAP scoring rules and the drug label's ultralow definition; reader agreement at zero versus ultralow is poor, so some would score it 1.
+STILL THIN: massive transfusion and viscoelastic testing, forensic pathology, cytology adequacy at the bedside, tuberculosis and fungal testing, pharmacogenomics.

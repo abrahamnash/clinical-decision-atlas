@@ -1,0 +1,60 @@
+"""Check every decision and write decision_points.json and .csv.
+
+Source files are data/deep/*.txt, one per specialty, one decision per line, 10 fields split by |
+    stage|kind|problem|question|inputs|options|ai_task|maturity|oversight|source
+A line starting with "# " names the specialty for the lines below it. A line starting with "! " gives
+the checking so far for the lines below it: draft, challenged (a second AI agent tried to prove it wrong)
+or specialist (an AI acting as a senior specialist reviewed it). None of these is a clinician's review.
+"""
+import csv, json, pathlib, re, sys, collections
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+STAGES = ["Prevent and screen","Triage","Choose tests","Diagnose","Judge risk and stage","Choose treatment","Dose and deliver","Monitor","Hand over and follow up"]
+KINDS = {"info":"Gathering additional information","eval":"Evaluating test result","prob":"Defining problem","drug":"Drug related","proc":"Therapeutic procedure related","legal":"Legal and insurance related","contact":"Contact related","advice":"Advice and precaution","goal":"Treatment goal","defer":"Deferment"}
+TASKS = {"recommend","predict","classify","detect","segment","optimise","extract","retrieve"}
+def load():
+    rows, errs, n = [], [], collections.Counter()
+    files = sorted((ROOT/"data/deep").glob("*.txt"))
+    for path in files:
+        spec, deep, status = None, path.parent.name == "deep", "draft"
+        for ln, line in enumerate(open(path, encoding="utf-8"), 1):
+            line = line.strip()
+            if not line: continue
+            if line.startswith("# "): spec = line[2:]; continue
+            if line.startswith("! "): status = line[2:]; continue
+            at = f"{path.name} line {ln}"
+            p = [x.strip() for x in line.split("|")]
+            if len(p) != (10 if deep else 8): errs.append(f"{at}: {len(p)} fields"); continue
+            if deep: st, kind, prob, q, inp, opt, task, mat, ov, src = p
+            else: (st, kind, q, inp, task, mat, ov, src), prob, opt = p, "", ""
+            m = re.search(r"\s*\[FDA: (.+?)\]\s*$", src); fda = m.group(1) if m else None
+            if m: src = src[:m.start()]
+            srcs = []
+            for s in src.split("; "):
+                k, _, topic = s.partition(": ")
+                srcs.append({"key": k, "topic": topic} if topic else {"key": None, "topic": k})
+            if kind not in KINDS: errs.append(f"{at}: kind {kind}")
+            if task not in TASKS: errs.append(f"{at}: task {task}")
+            if ov not in "ABC" or mat not in "0123" or not 1 <= int(st) <= 9: errs.append(f"{at}: code out of range")
+            if not q.endswith("?"): errs.append(f"{at}: question must end with ?")
+            if deep and mat == "3" and not fda: errs.append(f"{at}: readiness 3 needs a named FDA product")
+            slug = re.sub(r"[^a-z]+", "-", spec.lower()).strip("-").split("-")[0][:6]; n[slug] += 1
+            rows.append({"id": f"{slug}-{n[slug]:03d}", "specialty": spec, "problem": prob, "stage": int(st), "stage_name": STAGES[int(st)-1], "kind": kind, "kind_name": KINDS[kind], "question": q, "inputs": [i.strip() for i in inp.split(",")], "options": [o.strip() for o in opt.split(" / ")] if opt else [], "ai_task": task, "maturity": int(mat), "oversight": ov, "sources": srcs, "fda_example": fda, "jurisdiction": ["US"], "status": status, "reviewed_by": None})
+    dup = [k for k, c in collections.Counter(r["question"].lower() for r in rows).items() if c > 1]
+    if dup: errs.append(f"duplicate questions: {dup}")
+    return rows, errs
+def link(key, table):
+    """Body name and website. A joint body such as A/B falls back to the first part that is known."""
+    if key in table: return table[key]
+    for part in (key or "").split("/"):
+        if part in table: return [key, table[part][1]]
+    return None
+if __name__ == "__main__":
+    rows, errs = load()
+    if errs: print("\n".join(errs)); sys.exit(1)
+    json.dump(rows, open(ROOT/"data/decision_points.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    with open(ROOT/"data/decision_points.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow([k for k in rows[0]])
+        for r in rows: w.writerow([" / ".join(v) if k == "options" else "; ".join(v) if k in ("inputs","jurisdiction") else "; ".join((s["key"]+": " if s["key"] else "")+s["topic"] for s in v) if k == "sources" else v for k, v in r.items()])
+    c = lambda k: dict(sorted(collections.Counter(r[k] for r in rows).items()))
+    print(len(rows), "decision points in", len({r["specialty"] for r in rows}), "specialties;", len({(r["specialty"], r["problem"]) for r in rows if r["problem"]}), "clinical problems")
+    for k in ("status","stage","kind","ai_task","maturity","oversight"): print(k, c(k))

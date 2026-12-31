@@ -1,0 +1,196 @@
+# Primary care and prevention
+1|info|Offer colorectal cancer screening, and by which test?|age, family history, past results, preference|recommend|2|A|USPSTF: Colorectal cancer screening
+1|info|Offer low-dose CT lung cancer screening?|age, pack-years, years since quitting|recommend|2|A|USPSTF: Lung cancer screening
+1|drug|Start a statin for primary prevention?|age, lipids, blood pressure, diabetes, 10-year risk|predict|2|B|USPSTF: Statin use; ACC/AHA: Cholesterol management
+1|drug|Which vaccines are due today?|age, vaccine record, pregnancy, immune status|recommend|2|A|CDC/ACIP: Immunization schedules
+2|contact|Same-day visit, routine visit, virtual visit or self-care?|symptoms, age, red flags|classify|2|B|Local triage protocol
+3|info|Does this back pain need imaging now?|red flags, duration, neurological signs|recommend|2|B|ACR: Appropriateness Criteria, low back pain
+4|prob|Is this high blood pressure confirmed?|repeat, home or 24-hour readings|classify|2|A|ACC/AHA: High blood pressure
+6|drug|Does this sore throat need an antibiotic?|Centor features, rapid strep test|classify|2|B|IDSA: Group A strep pharyngitis
+9|contact|Refer to a specialist, or manage here?|diagnosis, response so far, local capacity|recommend|1|B|Local referral criteria
+# Neurology and stroke
+2|contact|Is this a large-vessel stroke that needs a thrombectomy centre?|stroke scale, onset time, CT angiogram|detect|3|B|AHA/ASA: Acute ischemic stroke
+4|eval|Is there bleeding on this head CT?|non-contrast head CT|detect|3|B|AHA/ASA: Intracerebral hemorrhage
+6|drug|Give a clot-dissolving drug?|onset time, imaging, blood pressure, bleeding risk|recommend|1|C|AHA/ASA: Acute ischemic stroke
+6|proc|Offer thrombectomy in the late window?|perfusion mismatch, core volume, baseline function|segment|3|C|AHA/ASA: Acute ischemic stroke
+4|prob|Is this a seizure on EEG?|EEG trace|detect|3|B|ACNS: Critical care EEG terminology
+6|drug|Which first antiseizure medication?|seizure type, age, pregnancy potential, other drugs|recommend|1|B|AAN/AES: New-onset epilepsy
+4|prob|Is this cognitive decline Alzheimer disease?|cognitive tests, MRI, PET or blood biomarkers|classify|2|C|Alzheimer's Association: Diagnostic criteria
+6|drug|Is this patient eligible for anti-amyloid therapy?|stage, amyloid status, APOE, MRI microbleeds|recommend|1|C|FDA: Drug label; AAN: Position statement
+8|eval|Are there brain changes from anti-amyloid therapy (ARIA)?|serial MRI|detect|3|B|FDA: Drug label
+# Pulmonology and sleep
+3|info|How should this lung nodule be followed up?|size, density, growth, smoking history|predict|3|B|Fleischner Society: Pulmonary nodules
+4|prob|Is this COPD or asthma?|spirometry, history, eosinophils|classify|2|B|GOLD: COPD report; GINA: Asthma report
+4|prob|Is there a pulmonary embolism?|Wells-type score, D-dimer, CT angiogram|detect|3|B|ACEP: Acute venous thromboembolism
+5|prob|How severe is this pneumonia, and where should it be treated?|age, vital signs, urea, comorbidity|predict|2|B|ATS/IDSA: Community-acquired pneumonia
+6|drug|Step asthma treatment up or down?|symptom control, flare-ups, inhaler technique|recommend|1|B|NIH/NHLBI: Asthma focused updates
+6|drug|Is this patient eligible for a biologic in severe asthma?|eosinophils, IgE, FeNO, flare-ups|recommend|1|C|GINA: Asthma report
+4|eval|Does this sleep study show obstructive sleep apnea?|sleep signals or home test|classify|3|B|AASM: Scoring manual
+8|eval|Is lung fibrosis progressing?|serial lung function, CT|predict|2|B|ATS: Idiopathic pulmonary fibrosis
+# Critical care
+2|prob|Is this ward patient about to deteriorate?|vital sign trends, labs, nursing notes|predict|3|B|SCCM: Recognizing clinical deterioration
+7|proc|How should the ventilator be set?|blood gas, lung mechanics, ARDS severity|optimise|1|C|ATS: ARDS management
+8|proc|Is this patient ready to come off the ventilator?|breathing trial, secretions, alertness|predict|2|C|ATS/ACCP: Liberation from ventilation
+7|drug|How deep should sedation be today?|sedation score, delirium, ventilator needs|optimise|1|B|SCCM: PADIS guidelines
+5|prob|What is the risk of dying in the ICU?|severity scores, trajectory|predict|2|C|SCCM: ICU admission and triage
+8|eval|Will this patient develop kidney injury in the next 48 hours?|creatinine trend, urine output, drugs|predict|2|B|KDIGO: Acute kidney injury
+9|contact|Can this patient leave the ICU?|organ support, trajectory, ward capacity|predict|1|C|SCCM: ICU admission and triage
+6|goal|Continue, limit or withdraw life support?|prognosis, patient values, family|retrieve|0|C|ATS/SCCM: Goals of care policy
+# Endocrinology and diabetes
+1|info|Screen this adult for prediabetes and type 2 diabetes?|age, weight, risk factors|recommend|2|A|USPSTF: Prediabetes and type 2 diabetes
+4|prob|Is this type 1, type 2 or another form of diabetes?|age, antibodies, C-peptide, course|classify|1|B|ADA: Standards of Care
+6|drug|Which glucose-lowering drug next?|A1c, heart, kidney, weight, cost|recommend|1|B|ADA: Standards of Care; Diabetes Canada: Guidelines
+7|drug|What insulin dose right now?|continuous glucose, meals, activity|optimise|3|A|ADA: Standards of Care; FDA: Automated insulin dosing
+6|goal|What A1c target suits this patient?|age, low-sugar risk, comorbidity, preference|recommend|1|C|ADA: Standards of Care
+3|info|Does this thyroid nodule need a needle biopsy?|ultrasound features, size|classify|3|B|ACR: TI-RADS; ATA: Thyroid nodules
+6|drug|Treat osteoporosis, and with what?|bone density, fracture history, FRAX|predict|2|B|Endocrine Society: Osteoporosis
+# Nephrology and urology
+4|prob|What stage is this chronic kidney disease?|eGFR, urine albumin, duration|classify|2|A|KDIGO: Chronic kidney disease
+5|prob|What is the risk of kidney failure in 2 and 5 years?|eGFR, urine albumin, age, sex|predict|2|A|KDIGO: Chronic kidney disease
+7|drug|Which drug doses need changing for kidney function?|eGFR, drug list|recommend|2|A|FDA: Drug labels
+6|proc|When should dialysis start?|symptoms, potassium, fluid, eGFR|predict|1|C|KDIGO: Chronic kidney disease
+1|info|Offer PSA screening for prostate cancer?|age, family history, ancestry, preference|recommend|1|C|USPSTF: Prostate cancer screening
+3|info|MRI or biopsy after a raised PSA?|PSA density, exam, prior biopsy|predict|2|B|AUA: Early detection of prostate cancer
+6|proc|How should this kidney stone be managed?|size, position, infection, pain|predict|1|B|AUA: Surgical management of stones
+8|eval|Is this transplanted kidney being rejected?|creatinine, antibodies, biopsy, cell-free DNA|predict|2|C|KDIGO: Kidney transplant recipient
+# Gastroenterology and liver
+3|info|Is there a polyp in this colonoscopy view?|live video|detect|3|B|ASGE/ACG: Colonoscopy quality
+4|eval|Is this polyp precancerous?|close-up endoscopy image|classify|2|B|ASGE: PIVI thresholds
+8|contact|When is the next colonoscopy due?|polyp number, size, pathology|extract|2|A|US Multi-Society Task Force: Polyp follow-up
+5|prob|Can this patient with an upper GI bleed go home?|Glasgow-Blatchford factors|predict|2|B|ACG: Upper GI bleeding
+4|prob|Does this fatty liver have advanced scarring?|FIB-4, elastography|predict|2|A|AASLD: Fatty liver disease
+6|drug|Which biologic for inflammatory bowel disease?|severity, prior drugs, infections, preference|recommend|1|C|AGA: IBD guidelines
+5|prob|Who gets priority for a liver transplant?|MELD components, exceptions|predict|2|A|OPTN: Liver allocation policy
+6|proc|Does this gallstone need surgery, and how soon?|symptoms, ultrasound, inflammation|recommend|1|C|SAGES: Gallbladder disease
+# Infectious disease
+6|drug|Which first antibiotic, before cultures return?|site, severity, local resistance, allergy|recommend|1|B|IDSA: Infection-specific guidelines
+7|drug|Narrow, switch to tablets, or stop the antibiotic?|cultures, trajectory, days given|recommend|2|B|IDSA/SHEA: Antibiotic stewardship
+1|drug|Offer HIV prevention medication (PrEP)?|exposure risk, HIV test, kidney function|predict|2|B|USPSTF: HIV PrEP; CDC: PrEP guideline
+6|drug|Which HIV treatment to start?|resistance test, hepatitis B, interactions|recommend|1|C|NIH: HIV treatment guidelines
+3|info|Test for latent tuberculosis?|birthplace, exposure, immune status|recommend|2|A|USPSTF: Latent TB screening; CDC: TB testing
+2|legal|Isolate, notify public health, or both?|suspected organism, setting|classify|1|B|CDC: Isolation precautions
+8|eval|Is a hospital infection cluster under way?|cultures, genomes, ward moves|detect|2|B|CDC: Healthcare-associated infection
+# Oncology
+4|prob|What is the primary site and type of this cancer?|pathology, imaging, molecular profile|classify|2|C|CAP: Cancer protocols
+5|prob|What stage is this cancer?|scans, pathology, nodes|extract|2|B|AJCC: Staging system
+3|info|Which molecular tests to order?|tumour type, stage, tissue available|recommend|2|B|ASCO: Biomarker guidelines
+6|drug|Which first systemic treatment?|stage, biomarkers, fitness, organ function|recommend|1|C|NCCN: Tumour-type guidelines; ASCO: Guidelines
+6|drug|Does this early breast cancer need chemotherapy?|genomic score or digital slide, nodes, menopausal status|predict|3|C|ASCO: Breast biomarkers
+7|proc|Where exactly should radiation go?|planning CT, organs at risk|segment|3|B|ASTRO: Radiation guidelines
+7|drug|Give, delay or reduce this chemotherapy cycle?|blood counts, side effects, organ function|recommend|1|C|ASCO: Supportive care
+8|eval|Is the tumour responding?|serial scans, RECIST measures|segment|2|B|RECIST: Response criteria
+6|contact|Is there a clinical trial for this patient?|full record, trial criteria|retrieve|2|B|ClinicalTrials.gov: Trial records
+9|goal|Is it time to move from cancer treatment to comfort care?|trajectory, fitness, patient goals|predict|1|C|ASCO: Palliative care
+# Hematology and transfusion
+4|prob|What type of anemia is this?|blood count, iron studies, smear|classify|2|B|ASH: Anemia resources
+7|drug|Transfuse red cells, and how many units?|hemoglobin, symptoms, heart disease|recommend|2|B|AABB: Red cell transfusion
+6|drug|Which blood thinner for this clot, and for how long?|provoked or not, cancer, bleeding risk, kidneys|recommend|1|B|ASH: Venous thromboembolism
+1|drug|Does this inpatient need clot prevention?|mobility, surgery, cancer, bleeding risk|predict|2|A|ASH: Venous thromboembolism
+4|eval|Are there leukemia cells in this smear or marrow?|cell images, flow cytometry|classify|3|B|CAP/ASH: Acute leukemia workup
+7|drug|What warfarin dose?|INR trend, diet, interactions, genotype|optimise|2|A|ACCP: Antithrombotic therapy
+6|proc|Proceed to stem cell transplant?|disease risk, donor, fitness|predict|1|C|ASTCT: Transplant indications
+# Rheumatology
+4|prob|Is this rheumatoid arthritis?|joint pattern, antibodies, inflammation markers|classify|2|B|ACR-Rheum: RA classification
+6|drug|Escalate rheumatoid arthritis treatment?|disease activity score, prior drugs|recommend|1|B|ACR-Rheum: RA treatment
+8|goal|Is this patient at their disease activity target?|joint counts, CRP, patient score|classify|2|A|ACR-Rheum: RA treatment
+4|prob|Is this gout, and is joint fluid needed?|joint, urate, ultrasound or CT|classify|2|B|ACR-Rheum: Gout
+7|drug|Taper steroids now, and how fast?|activity, dose, time, adrenal risk|optimise|1|B|ACR-Rheum: Disease guidelines
+5|prob|Is this lupus patient heading for kidney involvement?|urine protein, complement, antibodies|predict|1|C|ACR-Rheum: Lupus nephritis
+# Obstetrics and gynecology
+1|drug|Offer low-dose aspirin to prevent pre-eclampsia?|risk factors, gestation|predict|2|A|USPSTF: Aspirin in pregnancy; ACOG: Guidance
+3|eval|Is this fetal anatomy scan normal?|ultrasound views|detect|3|B|ACOG/AIUM: Obstetric ultrasound
+4|prob|Is this pre-eclampsia, and is it severe?|blood pressure, urine protein, labs, symptoms|classify|2|B|ACOG: Preeclampsia
+8|eval|Is this fetal heart trace reassuring?|heart rate and contraction trace|classify|2|C|ACOG: Fetal heart rate monitoring
+6|proc|Induce, wait or deliver by cesarean?|gestation, fetal status, cervix, history|recommend|1|C|ACOG: Practice guidance
+1|info|Which cervical screening test, and when?|age, HPV result, history|recommend|2|A|USPSTF: Cervical cancer screening
+4|eval|Is there cancer on this mammogram?|mammogram, prior images|detect|3|B|ACR: BI-RADS; USPSTF: Breast cancer screening
+2|prob|Is this mother at risk of severe bleeding at birth?|history, placenta, blood count, labour|predict|2|B|ACOG: Postpartum hemorrhage
+6|drug|Which contraceptive is safe for this patient?|migraine, clots, smoking, preference|recommend|2|B|CDC: Contraceptive eligibility criteria
+# Pediatrics and newborn care
+2|prob|Does this feverish infant need a full sepsis workup?|age in days, inflammatory markers, urine|classify|2|C|AAP: Febrile infants 8 to 60 days
+7|proc|Does this jaundiced newborn need light therapy?|bilirubin, hours of age, gestation, risks|classify|2|A|AAP: Neonatal hyperbilirubinemia
+1|info|Does this child need a developmental or autism evaluation?|questionnaire, video, caregiver report|classify|3|B|AAP: Autism identification
+3|eval|What is this child's bone age?|hand X-ray|predict|3|A|ACR: Pediatric imaging
+6|drug|Antibiotics or watchful waiting for this ear infection?|age, severity, one or both ears|recommend|2|B|AAP: Acute otitis media
+1|eval|Does this preterm baby have eye disease needing treatment?|retinal images|classify|2|C|AAP/AAO: Retinopathy of prematurity
+7|drug|What is the correct weight-based dose?|weight, age, kidney function|recommend|2|B|FDA: Drug labels
+2|legal|Is there a safeguarding concern to report?|injury pattern, history, past visits|predict|1|C|AAP: Suspected physical abuse
+# Psychiatry and addiction
+1|info|Screen for depression, and act on the result?|PHQ-type score, history|classify|2|B|USPSTF: Depression screening
+2|prob|How should a disclosed suicide risk be handled right now?|clinical interview, supports, history|predict|1|C|VA/DoD: Suicide risk assessment
+4|prob|Is this depression bipolar or unipolar?|course, family history, past episodes|classify|1|C|VA/DoD: Bipolar disorder
+6|drug|Which antidepressant or therapy first?|past response, side effects, preference|recommend|1|B|VA/DoD: Major depressive disorder
+8|drug|Is it time to switch or add treatment?|symptom scores, adherence, time|predict|1|B|VA/DoD: Major depressive disorder
+7|drug|Start buprenorphine or methadone for opioid use disorder?|use pattern, setting, access|recommend|1|C|ASAM: Opioid use disorder
+6|legal|Does this patient meet the criteria for involuntary care?|risk, capacity, state or provincial law|retrieve|0|C|State or provincial mental health law
+# Surgery and trauma
+2|contact|Does this injured patient need a trauma centre?|physiology, anatomy, mechanism|classify|2|B|ACS: Field triage of injured patients
+4|prob|Is this appendicitis?|exam, white cells, ultrasound or CT|classify|2|B|ACR: Appropriateness Criteria, right lower quadrant pain
+6|proc|Operate, or treat appendicitis with antibiotics?|appendicolith, perforation, preference|recommend|1|C|EAST/ACS: Appendicitis
+5|prob|What is this patient's surgical risk?|procedure, age, function, comorbidity|predict|2|B|ACS: NSQIP risk calculator
+7|proc|What structure is this, and is it safe to cut?|live surgical video|segment|1|C|SAGES: Safe cholecystectomy
+8|eval|Is this wound infected?|photo, temperature, wound description|classify|2|B|CDC: Surgical site infection
+9|contact|Is this patient ready for discharge after surgery?|pain, eating, mobility, vital signs|predict|1|B|ERAS: Recovery pathways
+# Anesthesia and pain
+5|prob|How fit is this patient for anesthesia?|history, function, labs|classify|2|B|ASA: Physical status classification
+2|prob|Is this going to be a difficult airway?|mouth opening, neck, face image|predict|2|C|ASA: Difficult airway
+8|drug|Will blood pressure drop in the next few minutes?|arterial waveform|predict|3|B|ASA: Basic monitoring standards
+7|drug|How deep is the anesthetic, and what dose now?|processed EEG, vital signs|optimise|2|B|ASA: Basic monitoring standards
+6|proc|Can this ultrasound view guide the nerve block safely?|live ultrasound|segment|3|C|ASRA: Regional anesthesia
+6|drug|Opioid or non-opioid plan for this pain?|pain type, risk factors, other drugs|recommend|1|B|CDC: Opioid prescribing
+# Orthopedics and musculoskeletal
+4|eval|Is there a fracture on this X-ray?|X-ray|detect|3|B|ACR: Musculoskeletal imaging
+3|info|Does this ankle or knee injury need an X-ray?|bone tenderness, weight-bearing|classify|2|A|ACR: Appropriateness Criteria, acute trauma
+5|eval|How severe is this knee arthritis?|knee X-ray|classify|3|B|AAOS: Knee osteoarthritis
+6|proc|Is this patient likely to benefit from joint replacement?|pain, function, imaging, comorbidity|predict|1|C|AAOS: Knee osteoarthritis
+7|proc|What implant size and position?|planning CT or X-ray|segment|3|C|AAOS: Surgical guidance
+6|proc|Surgery or rehabilitation for this disc problem?|weakness, pain duration, MRI|recommend|1|C|NASS: Lumbar disc herniation
+# Dermatology
+2|contact|How urgently should this skin lesion be seen?|photo, change, history|classify|2|B|AAD: Melanoma care
+3|info|Does this skin lesion need a biopsy?|dermoscopy or spectroscopy, history|classify|3|B|AAD: Melanoma care
+4|eval|Is this melanoma under the microscope?|biopsy slide|classify|2|C|CAP: Melanoma protocol
+6|drug|Is this patient eligible for a systemic psoriasis drug?|body area, joints, infections|recommend|1|B|AAD: Psoriasis
+8|eval|Is this wound or ulcer healing?|serial photos, area|segment|2|A|WOCN: Wound guidelines
+# Ophthalmology
+1|eval|Does this patient have diabetic eye disease?|retinal photo|classify|3|A|ADA: Standards of Care; AAO: Diabetic retinopathy
+4|prob|Is this glaucoma, or only a suspicious nerve?|nerve photo, scan, visual field, pressure|classify|2|B|AAO: Glaucoma
+8|drug|Is another eye injection due for macular degeneration?|retinal scan, vision|segment|2|B|AAO: Macular degeneration
+2|contact|Is this red eye an emergency?|vision, pain, light sensitivity, contact lens use|classify|1|B|AAO: Emergency eye care
+6|proc|When should this cataract be removed?|vision, glare, function|recommend|1|C|AAO: Cataract
+# Ear, nose and throat
+4|eval|Is this eardrum infected?|ear image or video|classify|2|B|AAP: Acute otitis media
+6|proc|Does this child need ear tubes or tonsil surgery?|number of infections, hearing, sleep|recommend|1|C|AAO-HNS: Tympanostomy tubes; Tonsillectomy
+3|info|Does this neck mass need urgent workup?|duration, age, smoking, exam|classify|1|B|AAO-HNS: Adult neck mass
+6|drug|Is sudden hearing loss being treated in time?|hearing test, onset|classify|1|B|AAO-HNS: Sudden hearing loss
+# Radiology
+3|info|Is this the right scan for the question?|request text, history, prior scans|recommend|2|A|ACR: Appropriateness Criteria
+2|prob|Which scan should be read first?|incoming images|detect|3|A|ACR: Practice parameters
+7|proc|What scan protocol and radiation dose?|size, question, kidney function|optimise|2|A|ACR: Practice parameters
+4|eval|Is there a collapsed lung on this chest X-ray?|chest X-ray|detect|3|B|ACR: Practice parameters
+5|eval|How large is this organ or lesion?|CT or MRI|segment|3|B|ACR: Reporting and data systems
+4|eval|What should the report say?|images, history, prior reports|extract|2|B|ACR: Communication of findings
+9|contact|Who follows up this incidental finding?|report text, patient record|extract|2|A|ACR: Incidental findings
+# Pathology and laboratory
+4|eval|Is there cancer in this prostate biopsy?|digital slide|detect|3|B|CAP: Prostate protocol
+5|eval|What grade is this tumour?|digital slide|classify|2|C|CAP: Cancer protocols
+4|eval|Are there abnormal cells in this cervical sample?|digital cytology|detect|3|B|CAP/ASCCP: Cervical cytology
+3|info|Which extra stains or tests are needed?|slide, first impression, tissue left|recommend|1|B|CAP: Biomarker guidelines
+2|eval|Is this lab result critical enough to phone now?|value, trend, patient context|classify|2|A|CAP: Critical results
+4|eval|Is this lab result real or a sample error?|value, past values, sample quality|detect|2|A|CLSI: Laboratory standards
+5|prob|Does this slide predict treatment benefit?|digital slide, clinical data|predict|3|C|ASCO: Biomarker guidelines
+# Geriatrics and palliative care
+5|prob|How frail is this patient?|function, falls, records|predict|2|A|AGS: Geriatric assessment
+1|advice|How should this person's fall risk be lowered?|gait, drugs, vision, home|predict|2|B|CDC: STEADI; USPSTF: Falls prevention
+7|drug|Which medicines can be stopped?|drug list, goals, kidney function|recommend|2|B|AGS: Beers Criteria
+4|prob|Is this delirium?|sudden change, attention test, drugs|detect|1|B|AGS: Postoperative delirium
+6|legal|Does this patient have capacity for this decision?|clinical interview|retrieve|0|C|State or provincial consent law
+9|goal|What matters most to this patient from here?|conversation, values|retrieve|0|C|NCP: Quality palliative care
+9|contact|Is it time to refer to hospice?|trajectory, function, admissions|predict|1|C|CMS: Hospice eligibility
+# Medication safety and care transitions
+6|drug|Is there a dangerous drug interaction?|drug list, genes, organ function|detect|2|A|FDA: Drug labels
+3|info|Would a gene test change this prescription?|drug, genotype|recommend|2|B|CPIC: Gene-drug guidelines
+4|drug|What is this patient actually taking?|lists from clinic, pharmacy, patient|extract|2|B|Joint Commission: Medication reconciliation
+8|eval|Is this symptom a drug side effect?|timing, drug, alternatives|classify|1|B|FDA: MedWatch
+9|contact|Who is likely to be readmitted within 30 days?|diagnosis, past admissions, support|predict|2|A|CMS: Readmissions program
+9|advice|What must this patient know before going home?|summary, reading level, language|extract|2|B|AHRQ: Re-Engineered Discharge
+6|legal|Will the insurer cover this, and what evidence is needed?|policy, record|extract|2|A|CMS: Coverage determinations

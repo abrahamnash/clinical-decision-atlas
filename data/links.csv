@@ -1,0 +1,242 @@
+specialty_a,problem_a,specialty_b,problem_b,why
+Allergy and immunology,Chronic urticaria,Dermatology,Chronic hives,"same condition, different hives type"
+Allergy and immunology,Drug allergy,Anesthesia and pain,Allergy during anesthesia,same decision
+Allergy and immunology,Drug allergy,Dermatology,Severe drug rash,same decision
+Allergy and immunology,Drug allergy,General surgery and trauma,Wound infection,same decision
+Allergy and immunology,Drug allergy,Radiology,Contrast reaction,same decision
+Allergy and immunology,Vaccines in immune disorders,"Public health, travel and occupational medicine",Vaccine safety,allergy step after vaccine reaction
+Anesthesia and pain,Cancer pain,Geriatrics and palliative care,Pain in serious illness,same decision
+Anesthesia and pain,Children's anesthesia,"Ear, nose and throat",Sleep apnea surgery,same decision
+Anesthesia and pain,Delirium after surgery,Medication safety and care transitions,Delirium in hospital,"same problem, ward patients"
+Anesthesia and pain,General anesthesia,Critical care,Acute respiratory failure,"same drugs, different setting"
+Anesthesia and pain,Heart surgery anesthesia,"Heart, chest and vascular surgery",Coronary artery surgery,same decision
+Anesthesia and pain,Heart surgery anesthesia,"Heart, chest and vascular surgery",Mechanical heart support,"same crisis, which pump"
+Anesthesia and pain,Heart surgery anesthesia,Hematology and transfusion,Heparin-induced thrombocytopenia,"same disease, surgery versus ward"
+Anesthesia and pain,Labor pain relief,Hematology and transfusion,Immune thrombocytopenia,"same platelet question, before labor"
+Anesthesia and pain,Long-term opioid treatment,Primary care and prevention,Chronic pain,"same treatment, different change"
+Anesthesia and pain,Lung surgery anesthesia,"Heart, chest and vascular surgery",Lung cancer surgery,same decision
+Anesthesia and pain,Opioid use disorder and surgery,Medication safety and care transitions,Medicines around surgery,same decision
+Anesthesia and pain,Pain after surgery,General surgery and trauma,Going home after surgery,same decision
+Anesthesia and pain,Pain after surgery,Medication safety and care transitions,Opioid safety,same decision
+Anesthesia and pain,Pain after surgery,Orthopedics and sports medicine,Pain after fracture or surgery,"same pain, overlapping drug choices"
+Anesthesia and pain,Preoperative medicines,Medication safety and care transitions,Medicines around surgery,same decision
+Anesthesia and pain,Preoperative risk,Cardiology,Preoperative heart assessment,same decision
+Anesthesia and pain,Recovery room problems,Medication safety and care transitions,Opioid safety,same decision
+Anesthesia and pain,Sleep apnea and surgery,"Ear, nose and throat",Sleep apnea surgery,adult versus child
+Anesthesia and pain,Sleep apnea and surgery,Pulmonology and sleep,Obstructive sleep apnea,"same disease, surgery versus diagnosis"
+Anesthesia and pain,Surgical bleeding,Critical care,Anticoagulant bleeding,"same drug reversal, different reason"
+Cardiology,Aortic regurgitation,"Heart, chest and vascular surgery",Aortic valve disease,same valve disease
+Cardiology,Aortic stenosis,"Heart, chest and vascular surgery",Aortic valve disease,same decision
+Cardiology,Atrial fibrillation,"Heart, chest and vascular surgery",Complications after heart surgery,"same condition, after heart surgery"
+Cardiology,Atrial fibrillation,Hematology and transfusion,Anticoagulant bleeding,"same question, atrial fibrillation specific"
+Cardiology,Atrial fibrillation,Nephrology,Dialysis,"same disease, dialysis patients"
+Cardiology,Atrial fibrillation,Neurology and stroke,Intracerebral hemorrhage,brain bleed is special case
+Cardiology,Cardiac arrest,Critical care,Cardiac arrest aftercare,same decision
+Cardiology,Cardiac disease in pregnancy,Obstetrics and gynecology,Heart disease in pregnancy,before versus during pregnancy
+Cardiology,Cardiovascular prevention,Primary care and prevention,High cholesterol,same decision
+Cardiology,Congenital heart disease,Neurology and stroke,Patent foramen ovale stroke,same decision
+Cardiology,Congenital heart disease,Primary care and prevention,Heart murmur,child versus general murmur
+Cardiology,Durable heart pump,"Heart, chest and vascular surgery",Mechanical heart support,same decision
+Cardiology,Endocarditis,Infectious disease,Infective endocarditis,same decision
+Cardiology,Heart failure,Hematology and transfusion,Iron deficiency anemia,both treat iron deficiency
+Cardiology,Heart failure,Primary care and prevention,Hypertension,"same drug effect, different disease"
+Cardiology,High blood pressure,Endocrinology and diabetes,Primary aldosteronism,same decision
+Cardiology,High blood pressure,Primary care and prevention,Hypertension,same decision
+Cardiology,High cholesterol,Genetics and rare disease,Familial hypercholesterolemia,may be the cause
+Cardiology,Hypertrophic cardiomyopathy,Genetics and rare disease,Fabry disease,may be the cause
+Cardiology,Implanted cardiac devices,Geriatrics and palliative care,Last days of life,same decision
+Cardiology,Inherited arrhythmia,Genetics and rare disease,Sudden death in the young,shared pathway
+Cardiology,Peripartum cardiomyopathy,Obstetrics and gynecology,Heart disease in pregnancy,same decision
+Cardiology,Peripheral artery disease,"Heart, chest and vascular surgery",Leg artery disease,same decision
+Cardiology,Prosthetic heart valve,"Heart, chest and vascular surgery",Aortic valve disease,same decision
+Cardiology,Thoracic aortic aneurysm,Genetics and rare disease,Inherited aortic disease,may be the cause
+Critical care,Acute kidney injury,Medication safety and care transitions,Kidney dosing,same decision
+Critical care,Acute respiratory failure,Emergency medicine,Bronchiolitis,"same disease, different severity"
+Critical care,Acute respiratory failure,Emergency medicine,Emergency airway,same decision
+Critical care,Acute respiratory failure,Emergency medicine,Respiratory failure,same decision
+Critical care,Cardiac arrest aftercare,Emergency medicine,Cardiac arrest,same decision
+Critical care,Central lines,Infectious disease,Central line infection,"same infection, before culture result"
+Critical care,Clot prevention,Medication safety and care transitions,Clot prevention in hospital,ICU version of same prevention
+Critical care,Hemorrhagic shock,Hematology and transfusion,Massive bleeding,same decision
+Critical care,ICU arrhythmia,Emergency medicine,Atrial fibrillation,"same rhythm, different setting"
+Critical care,ICU entry and exit,General surgery and trauma,Acute abdominal pain,treatment limits in frail patients
+Critical care,ICU infection,Infectious disease,Community-acquired pneumonia,same resistant-germ cover question
+Critical care,ICU infection,Infectious disease,Invasive candidiasis,same decision
+Critical care,Limits of treatment,Neurology and stroke,Brain death,same decision
+Critical care,Limits of treatment,Pediatrics and newborn care,Parents refusing treatment,parents and team disagree
+Critical care,Poisoning,Toxicology and poisoning,Heart drug poisoning,same decision
+Critical care,Severe alcohol withdrawal,Emergency medicine,Alcohol withdrawal,"same condition, different severity"
+Critical care,Severe alcohol withdrawal,Medication safety and care transitions,Alcohol withdrawal,"same disease, different severity"
+Critical care,Severe alcohol withdrawal,Psychiatry and addiction,Alcohol use disorder,"same disease, different severity"
+Critical care,Severe alcohol withdrawal,Toxicology and poisoning,Alcohol withdrawal,"same disease, different severity"
+Critical care,Severe pneumonia,Infectious disease,Community-acquired pneumonia,same disease
+Critical care,Severe pneumonia,Pulmonology and sleep,Pneumonia,same decision
+Dental and oral health,Antibiotics before dental work,Orthopedics and sports medicine,After joint replacement,same decision
+Dental and oral health,Facial fractures,Plastic surgery and burns,Facial injury,same decision
+Dental and oral health,Jaw bone death from drugs,"Ear, nose and throat",Jaw radiation injury,"same jaw damage, different cause"
+Dental and oral health,Tooth injury,Emergency medicine,Knocked-out tooth,"same injury, phone versus hospital"
+Dermatology,Cutaneous lupus,Rheumatology,Lupus,"related disease, shared drugs"
+Dermatology,Melanoma,Oncology,Skin melanoma,same decision
+Dermatology,Melanoma,Pathology and laboratory,Ambiguous pigmented skin lesion,"same lesion, pathologist's side"
+Dermatology,Pyoderma gangrenosum,Plastic surgery and burns,Chronic leg wound,same decision
+Dermatology,Severe drug rash,Medication safety and care transitions,Severe drug reaction,same decision
+Dermatology,Suspicious skin lesion,Oncology,Skin melanoma,same decision
+Dermatology,Suspicious skin lesion,Primary care and prevention,Skin lesion,same decision
+"Ear, nose and throat",Adult hearing loss,Geriatrics and palliative care,Hearing and vision loss,"same condition, with cognitive decline"
+"Ear, nose and throat",Childhood hearing loss,Pediatrics and newborn care,Newborn hearing loss,same failed hearing screen
+"Ear, nose and throat",Salivary gland disease,Rheumatology,Sjogren disease,"parotid swelling, different setting"
+"Ear, nose and throat",Sleep apnea surgery,Pulmonology and sleep,Obstructive sleep apnea,"same disease, surgery versus diagnosis"
+"Ear, nose and throat",Swallowing problems,Rehabilitation medicine,Poststroke dysphagia,"same tests, stroke patients"
+"Ear, nose and throat",Thyroid surgery,Endocrinology and diabetes,Thyroid cancer,"same cancer, smaller tumor"
+"Ear, nose and throat",Thyroid surgery,General surgery and trauma,Neck swelling after surgery,same decision
+"Ear, nose and throat",Vertigo,Emergency medicine,Acute dizziness,same decision
+Emergency medicine,Abdominal pain,Genetics and rare disease,Acute porphyria,may be the cause
+Emergency medicine,Acetaminophen overdose,Toxicology and poisoning,Acetaminophen poisoning,same decision
+Emergency medicine,Acute heart failure,Cardiology,Heart failure,same disease
+Emergency medicine,Alcohol withdrawal,Psychiatry and addiction,Alcohol use disorder,"same disease, home versus hospital"
+Emergency medicine,Altered mental state,Genetics and rare disease,Urea cycle disorder,may be the cause
+Emergency medicine,Anaphylaxis,Genetics and rare disease,Hereditary angioedema,can look alike
+Emergency medicine,Animal bite,"Public health, travel and occupational medicine",Rabies exposure,same decision
+Emergency medicine,Aortic dissection,Cardiology,Thoracic aortic aneurysm,shared pathway
+Emergency medicine,Aortic dissection,Genetics and rare disease,Inherited aortic disease,may be the cause
+Emergency medicine,Asthma attack,Pulmonology and sleep,Asthma,same decision
+Emergency medicine,Bleeding on blood thinners,General surgery and trauma,Bleeding after trauma,"same reversal, trauma patients"
+Emergency medicine,Bleeding on blood thinners,Hematology and transfusion,Anticoagulant bleeding,same decision
+Emergency medicine,Bleeding on blood thinners,Neurology and stroke,Intracerebral hemorrhage,"same reversal, brain bleed"
+Emergency medicine,Blunt abdominal trauma,General surgery and trauma,Blunt abdominal injury,same decision
+Emergency medicine,COPD attack,Pulmonology and sleep,COPD,same decision
+Emergency medicine,Cardiac arrest,General surgery and trauma,Bleeding after trauma,"same emergency, injury as cause"
+Emergency medicine,Chest pain,Cardiology,Acute coronary syndrome,may be the cause
+Emergency medicine,Community-acquired pneumonia,Critical care,Severe pneumonia,same disease
+Emergency medicine,Community-acquired pneumonia,Pulmonology and sleep,Pneumonia,same decision
+Emergency medicine,Defibrillator shock,Cardiology,Implanted cardiac devices,same device
+Emergency medicine,Fever in young infants,Pediatrics and newborn care,Febrile young infant,"same illness, different choice"
+Emergency medicine,Fever in young infants,Primary care and prevention,Infant fever,"same illness, earlier referral step"
+Emergency medicine,High potassium,Nephrology,Acute kidney injury,may be the reason
+Emergency medicine,High potassium,Nephrology,Hyperkalemia,"same emergency, different trigger"
+Emergency medicine,Hot swollen joint,Rheumatology,Acute hot joint,same decision
+Emergency medicine,Low blood sugar,Endocrinology and diabetes,Severe hypoglycemia,"same problem, drug cause"
+Emergency medicine,Low sodium,Nephrology,Hyponatremia,same decision
+Emergency medicine,Opioid use disorder,Toxicology and poisoning,Opioid overdose,"same drug, after overdose"
+Emergency medicine,Possible abuse,Genetics and rare disease,Osteogenesis imperfecta,can look alike
+Emergency medicine,Sepsis,Pediatrics and newborn care,Childhood sepsis,general versus child
+Emergency medicine,Severe high blood pressure,Cardiology,High blood pressure,same disease
+Emergency medicine,Shock,Cardiology,Cardiogenic shock,may be the cause
+Emergency medicine,Slow heart rate,Cardiology,Bradycardia,same disease
+Emergency medicine,Stroke symptoms,Neurology and stroke,Acute ischemic stroke,"overlaps, adds unclear onset"
+Emergency medicine,Suicide risk,Psychiatry and addiction,Capacity and involuntary care,next step if refused
+Emergency medicine,Swallowed object,Gastroenterology and liver,Swallowed foreign body,"same object, different location"
+Emergency medicine,Syncope,Cardiology,Inherited arrhythmia,may be the cause
+Emergency medicine,Thunderclap headache,Neurology and stroke,Subarachnoid hemorrhage,same decision
+Endocrinology and diabetes,Adrenal mass found by chance,Radiology,Incidental findings,same decision
+Endocrinology and diabetes,Checkpoint inhibitor hormone toxicity,Gastroenterology and liver,Immunotherapy colitis,"same drug, different side effect"
+Endocrinology and diabetes,Hypothyroidism,Primary care and prevention,Subclinical hypothyroidism,same decision
+Endocrinology and diabetes,Inpatient diabetes,Medication safety and care transitions,Blood sugar in hospital,"same problem, steroids the cause"
+Endocrinology and diabetes,Pituitary apoplexy,Neurosurgery and spine,Benign brain tumors,same decision
+Endocrinology and diabetes,Primary aldosteronism,Primary care and prevention,Hypertension,same decision
+Gastroenterology and liver,Abnormal liver tests,Medication safety and care transitions,Liver dosing,"same injury, stop versus biopsy"
+Gastroenterology and liver,Acute liver failure,Toxicology and poisoning,Acetaminophen poisoning,acetaminophen may be the cause
+Gastroenterology and liver,Acute pancreatitis,General surgery and trauma,Gallbladder disease,same decision
+Gastroenterology and liver,Swallowed foreign body,Pediatrics and newborn care,Childhood poisoning,same decision
+Gastroenterology and liver,Upper GI bleeding,Emergency medicine,Bleeding on blood thinners,general rule for reversal
+Gastroenterology and liver,Upper GI bleeding,General surgery and trauma,Bleeding after trauma,"same reversal, different bleeding"
+Gastroenterology and liver,Upper GI bleeding,Hematology and transfusion,Anticoagulant bleeding,ulcer bleed is special case
+Gastroenterology and liver,Upper GI bleeding,Neurology and stroke,Intracerebral hemorrhage,"same reversal, different bleed site"
+General surgery and trauma,Acute abdominal pain,Radiology,Reading worklist,both prioritize possible free air
+General surgery and trauma,Bleeding after trauma,Hematology and transfusion,Anticoagulant bleeding,"same reversal, injury versus general"
+General surgery and trauma,Bowel emergencies in children,Radiology,Childhood imaging,same decision
+General surgery and trauma,Bowel obstruction,Nutrition and obesity medicine,Late problems after weight-loss surgery,"same pain, before CT"
+General surgery and trauma,Colon and rectal cancer,Oncology,Colorectal cancer,same decision
+General surgery and trauma,Going home after surgery,Medication safety and care transitions,Opioid safety,same decision
+General surgery and trauma,Neck injury,Neurosurgery and spine,Cervical spine injury,same decision
+General surgery and trauma,Severe limb injury,"Heart, chest and vascular surgery",Limb artery injury,same decision
+Genetics and rare disease,Drug-gene interaction,Oncology,Chemotherapy side effects,"same gene test, urgent treatment"
+Genetics and rare disease,Gaucher disease,Orthopedics and sports medicine,Hip osteonecrosis,Gaucher may be the cause
+Genetics and rare disease,Gene therapy,Neurology and stroke,Spinal muscular atrophy,"same disease, after gene therapy"
+Genetics and rare disease,Hereditary breast and ovarian cancer,Obstetrics and gynecology,Inherited gynecologic cancer risk,same decision
+Genetics and rare disease,Hereditary breast and ovarian cancer,Oncology,Breast cancer,"same scan, gene carriers"
+Genetics and rare disease,Inherited aortic disease,"Heart, chest and vascular surgery",Thoracic aortic aneurysm,same decision
+Genetics and rare disease,Preimplantation genetic testing,Obstetrics and gynecology,Infertility,embryo choice in IVF
+Genetics and rare disease,RNA therapy,Neurology and stroke,Duchenne muscular dystrophy,"same disease, different therapy"
+Genetics and rare disease,Tumor sequencing result,Urology,Advanced prostate cancer,inherited cancer gene testing
+Geriatrics and palliative care,Eating and swallowing problems,Nutrition and obesity medicine,Nutrition near the end of life,same decision
+Geriatrics and palliative care,Frailty,Medication safety and care transitions,Discharge planning,same decision
+Geriatrics and palliative care,Nursing home care,"Public health, travel and occupational medicine",Outbreak control,same decision
+Geriatrics and palliative care,Pain in serious illness,Medication safety and care transitions,Opioid safety,"same problem, serious illness"
+"Heart, chest and vascular surgery",Heart and lung transplant,Cardiology,Durable heart pump,"same heart failure, alternative treatment"
+"Heart, chest and vascular surgery",Infective endocarditis,Cardiology,Endocarditis,"same disease, stroke complicates surgery"
+"Heart, chest and vascular surgery",Lung cancer surgery,Oncology,Lung cancer,same decision
+Hematology and transfusion,Acute leukemia,Pathology and laboratory,Leukemia and lymphoma workup,"same emergency, laboratory side"
+Hematology and transfusion,Anticoagulant bleeding,Medication safety and care transitions,Bleeding on anticoagulants,same decision
+Hematology and transfusion,Heparin-induced thrombocytopenia,Medication safety and care transitions,Anticoagulant safety,same decision
+Hematology and transfusion,Iron deficiency anemia,Nephrology,Anemia of kidney disease,"same iron choice, kidney disease"
+Hematology and transfusion,Lymphoma,Pathology and laboratory,Leukemia and lymphoma workup,same decision
+Hematology and transfusion,Sickle cell disease,Pathology and laboratory,Therapeutic apheresis,same decision
+Hematology and transfusion,Thrombotic microangiopathy,Pathology and laboratory,Therapeutic apheresis,same decision
+Hematology and transfusion,Venous thromboembolism,Oncology,Cancer blood clots,same decision
+Infectious disease,Active tuberculosis,Medication safety and care transitions,Liver dosing,"same problem, any drug"
+Infectious disease,Central line infection,Nutrition and obesity medicine,Intestinal failure,"same infection, home nutrition patients"
+Infectious disease,Community-acquired pneumonia,Primary care and prevention,Pneumonia,same disease
+Infectious disease,Community-acquired pneumonia,Pulmonology and sleep,Pneumonia,same decision
+Infectious disease,Intravenous to oral switch,Orthopedics and sports medicine,Child bone and joint infection,"same switch, child bone infection"
+Infectious disease,Neutropenic fever,Oncology,Febrile neutropenia,same decision
+Infectious disease,Syphilis,Pediatrics and newborn care,Congenital syphilis,same decision
+Medication safety and care transitions,Discharge planning,Rehabilitation medicine,Stroke rehabilitation,"same discharge choice, stroke specific"
+Medication safety and care transitions,Drug interactions,Psychiatry and addiction,Severe drug reaction,same decision
+Medication safety and care transitions,Kidney dosing,Nephrology,Acute kidney injury,same decision
+Medication safety and care transitions,Opioid safety,Toxicology and poisoning,Opioid overdose,"same problem, next step"
+Nephrology,Chronic kidney disease,Primary care and prevention,Hypertension,same decision
+Nephrology,Dialysis,Primary care and prevention,Atrial fibrillation,"same condition, dialysis patients"
+Nephrology,Lupus nephritis,Rheumatology,Lupus,"same disease, kidney involvement"
+Neurology and stroke,Acute myelopathy,Urology,Advanced prostate cancer,possible spinal cord compression
+Neurology and stroke,Intracerebral hemorrhage,Primary care and prevention,Atrial fibrillation,"same condition, after brain bleed"
+Neurology and stroke,Pediatric concussion,Pediatrics and newborn care,Concussion,"same injury, different recovery stage"
+Neurology and stroke,Pediatric concussion,Rehabilitation medicine,Concussion,"same injury, child versus athlete"
+Neurosurgery and spine,Cauda equina syndrome,Radiology,Spinal nerve compression,"same emergency, scan then surgery"
+Neurosurgery and spine,Spinal metastases,Oncology,Spinal cord compression,same decision
+Nutrition and obesity medicine,Eating disorder medical care,Pediatrics and newborn care,Eating disorder,"same disease, earlier stage"
+Nutrition and obesity medicine,Eating disorder medical care,Psychiatry and addiction,Eating disorders,"same disease, different stage"
+Nutrition and obesity medicine,Obesity medicines,Pediatrics and newborn care,Childhood obesity,adult versus adolescent
+Nutrition and obesity medicine,Preterm nutrition,Pediatrics and newborn care,Necrotizing enterocolitis,same decision
+Obstetrics and gynecology,Cervical cancer screening,Pathology and laboratory,Cervical cytology and HPV,same decision
+Obstetrics and gynecology,Preeclampsia,Primary care and prevention,Pregnancy,same decision
+Oncology,Breast cancer,Pathology and laboratory,Breast biopsy and biomarkers,same decision
+Oncology,Breast cancer,Radiology,Breast imaging,"same scan, higher-risk women"
+Oncology,Lung cancer,Radiology,Lung nodule,same decision
+Oncology,Prostate cancer,Pathology and laboratory,Prostate biopsy,"same cancer, risk guides treatment"
+Oncology,Prostate cancer,Radiology,Radioligand therapy,same decision
+Oncology,Prostate cancer,Urology,Advanced prostate cancer,same decision
+Orthopedics and sports medicine,Carpal tunnel syndrome,Rehabilitation medicine,Nerve entrapment and radiculopathy,same decision
+Orthopedics and sports medicine,Finger amputation,Plastic surgery and burns,Hand trauma,"same injury, transfer comes first"
+Orthopedics and sports medicine,Finger tendon sheath infection,Plastic surgery and burns,Hand infection,same decision
+Pathology and laboratory,Prostate biopsy,Urology,Prostate cancer,"same cancer, risk guides treatment"
+Pediatrics and newborn care,ADHD,Primary care and prevention,Child ADHD,preschool versus school age
+Pediatrics and newborn care,Childhood asthma attack,Pulmonology and sleep,Asthma,"same disease, child versus adult"
+Pediatrics and newborn care,Childhood head injury,Rehabilitation medicine,Concussion,child versus adult
+Pediatrics and newborn care,Childhood poisoning,Emergency medicine,Acetaminophen overdose,"same poisoning, different timing"
+Pediatrics and newborn care,Eating disorder,Psychiatry and addiction,Eating disorders,"same disease, teenager versus anyone"
+Pediatrics and newborn care,Febrile young infant,Primary care and prevention,Infant fever,"same illness, earlier referral step"
+Pediatrics and newborn care,Green vomiting in a newborn,General surgery and trauma,Bowel emergencies in children,"same emergency, surgeon versus scan"
+Pediatrics and newborn care,Infant RSV prevention,"Public health, travel and occupational medicine",RSV protection,same decision
+Pediatrics and newborn care,Lead exposure,Toxicology and poisoning,Lead poisoning,same decision
+Pediatrics and newborn care,Measles exposure,"Public health, travel and occupational medicine",Measles,"same exposure, baby versus anyone"
+Pediatrics and newborn care,Teen substance use,Primary care and prevention,Opioid use disorder,teenager versus adult
+Plastic surgery and burns,Burn scar and keloid,Rehabilitation medicine,Burn rehabilitation,same decision
+Plastic surgery and burns,Carpal tunnel syndrome,Rehabilitation medicine,Nerve entrapment and radiculopathy,same decision
+Primary care and prevention,Adult vaccination,Pediatrics and newborn care,Infant RSV prevention,"same infection, mother versus baby"
+Primary care and prevention,Adult vaccination,"Public health, travel and occupational medicine",RSV protection,same decision
+Primary care and prevention,Depression,Psychiatry and addiction,Suicide risk,"same risk, specialist step"
+Primary care and prevention,Incidental finding,Pulmonology and sleep,Lung nodule,same decision
+Primary care and prevention,Obesity,Pediatrics and newborn care,Childhood obesity,adult versus adolescent
+Primary care and prevention,Pneumonia,Critical care,Severe pneumonia,"same disease, different severity"
+Primary care and prevention,Pneumonia,Emergency medicine,Community-acquired pneumonia,"same disease, different care setting"
+Primary care and prevention,Type 2 diabetes,Nephrology,Chronic kidney disease,"same drug, with/without diabetes"
+Psychiatry and addiction,Alcohol use disorder,Toxicology and poisoning,Alcohol withdrawal,"same disease, after first-line failure"
+Psychiatry and addiction,Opioid use disorder,Toxicology and poisoning,Medetomidine withdrawal,same decision
+"Public health, travel and occupational medicine",Lead exposure,Toxicology and poisoning,Lead poisoning,same decision
+Pulmonology and sleep,Chronic respiratory failure,Emergency medicine,COPD attack,"same disease, home versus acute"
+Pulmonology and sleep,Chronic respiratory failure,Rehabilitation medicine,Neuromuscular breathing weakness,adult versus child
+Pulmonology and sleep,Pulmonary embolism,Radiology,Imaging in pregnancy,same decision
+Radiology,PET scanning,Urology,Prostate cancer,same decision
+Radiology,Prostate MRI,Urology,Raised PSA,"same scan, report versus biopsy"
+Rehabilitation medicine,Spina bifida,Urology,Neurogenic bladder,same condition

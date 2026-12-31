@@ -1,0 +1,29 @@
+kept 61, fixed 3, dropped 6, added 11
+DROPPED: Test for hereditary angioedema when swelling recurs without hives? - allergy and immunology decision, not dermatology; room needed for missing skin topics
+DROPPED: Order blood tests or a skin biopsy for hives lasting over six weeks? - mainly allergy; the hives drug-choice row is kept
+DROPPED: Place amniotic membrane on the eyes in the first days of Stevens-Johnson syndrome? - ophthalmology decides; the other three Stevens-Johnson rows are kept
+DROPPED: Accept a home pregnancy test before the next month of isotretinoin? - program administration rather than a clinical decision; lowest value row
+DROPPED: Change treatment after several months on a biologic for hidradenitis? - same shape as the psoriasis loss-of-response row; readiness 2 rested on a trial response measure, not a validated decision model
+DROPPED: Is this leg ulcer shrinking fast enough to keep the same treatment? - wound-care decision; "segment, readiness 2" had no named validated model
+FIXED: tuberculosis row - "start without testing" contradicts the drug labels; reframed as the real decision, yearly retesting on interleukin-17 or -23 blockers
+FIXED: hidradenitis first systemic row - removed "Oral JAK inhibitor": none is FDA-approved for hidradenitis (povorcitinib approved in the EU only)
+FIXED: T-cell lymphoma row - "blood flow test" corrected to "blood flow cytometry"
+ADDED: Merkel cell carcinoma (2), melanoma adjuvant for node-negative disease, melanoma after anti-PD-1 failure, advanced basal or squamous cancer, rosacea, cutaneous lupus (2), scalp ringworm in a child, syphilis rash (2)
+LOOKUP: Nevisense is an AI product - confirmed: PMA P150046 (June 2017) is on FDA's AI-enabled device list; indication is for a dermatologist considering biopsy of a lesion with melanoma features, which matches the row; class reclassified to "software-aided adjunctive diagnostic device" in March 2026 - https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices ; https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150046B.pdf
+LOOKUP: DermaSensor authorized for non-dermatologist referral decisions, age 40 and over - confirmed (DEN230008), still sold in 2026 - https://fda.innolitics.com/device/DEN230008
+LOOKUP: DeepView AI System authorized for burn depth - confirmed: De Novo DEN250028 granted 21 May 2026, detects deep burn unlikely to heal in 21 days; matches the row - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN250028
+LOOKUP: icotrokinra approved for psoriasis - confirmed, March 2026, age 12 and over - https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220149Orig1s000ltr.pdf
+LOOKUP: upadacitinib approved for vitiligo - confirmed, 23 November 2026, nonsegmental, age 12 and over - https://www.dermatologytimes.com/view/fda-approves-upadacitinib-first-systemic-option-nonsegmental-vitiligo
+LOOKUP: oral JAK inhibitor approved for hidradenitis in the US - NOT confirmed: povorcitinib EU-approved November 2026, US decision expected early 2027; new joint AAD and HS Foundation guideline confirmed - https://www.dermatologytimes.com/view/hidradenitis-suppurativa-in-2026-new-guidelines-emerging-therapies-and-a-shift-toward-earlier-intervention
+LOOKUP: adjuvant cemiplimab approved for high-risk squamous skin cancer - confirmed, 8 October 2025 - https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-cemiplimab-rwlc-adjuvant-treatment-cutaneous-squamous-cell-carcinoma
+LOOKUP: aminolevulinic acid gel labeled for superficial basal cell cancer - confirmed, approved 14 September 2026 - https://ascopost.com/articles/2026/09-september/fda-approves-topical-photodynamic-therapy-for-superficial-bcc/
+LOOKUP: baricitinib labeled for teenagers with alopecia areata - confirmed, 25 September 2026, age 12 and over - https://investor.lilly.com/node/54961
+LOOKUP: a drug approved for cutaneous lupus - NOT confirmed: none approved; anifrolumab (labeled for systemic lupus) met its phase 3 skin-lupus endpoint in December 2026; litifilimab still in trials - https://hcplive.com/view/anifrolumab-meets-primary-end-point-phase-3-lavender-trial-cutaneous-lupus
+LOOKUP: adjuvant immunotherapy approved for Merkel cell carcinoma - NOT confirmed: STAMP trial of pembrolizumab missed its recurrence endpoint but cut distant spread; listed as "adjuvant immunotherapy or trial" - https://ascopost.com/articles/2025/10-october/adjuvant-pembrolizumab-in-merkel-cell-carcinoma/
+LOOKUP: new option for melanoma after anti-PD-1 failure - confirmed: vusolimogene oderparepvec plus nivolumab, accelerated approval 6 August 2026 - https://www.onclive.com/view/fda-grants-accelerated-approval-to-rp1-plus-nivolumab-for-advanced-melanoma-after-anti-pd-1-therapy
+LOOKUP: benzathine penicillin shortage ongoing, doxycycline the CDC alternative outside pregnancy - confirmed, recovery expected late 2027 - https://cdc.gov/nchhstp/whats-new/bicillin-updates.html
+NOT CHECKED: National Psoriasis Foundation position on yearly tuberculosis retesting (row rewritten from memory of it); National Rosacea Society and AAP as source bodies for rosacea and tinea capitis; lifileucel's current label.
+HUMAN FIRST: the thermal burn row is kept because its FDA tag is verified, but burns are surgical in North America - decide whether it belongs in the surgery list instead.
+HUMAN FIRST: the 75-row cap left out prurigo nodularis and chronic itch (two new drugs), skin lymphoma treatment choice, methotrexate and isotretinoin lab monitoring, lichen sclerosus, and erythema migrans.
+HUMAN FIRST: Nevisense readiness 3 - FDA lists it as AI-enabled, but it is a 2017 impedance classifier with low specificity and little US use; a planner may prefer to treat it as 2.
+HUMAN FIRST: cutaneous lupus drug row lists anifrolumab, which is off-label for skin-only disease.

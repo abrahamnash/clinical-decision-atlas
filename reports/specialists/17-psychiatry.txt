@@ -1,0 +1,25 @@
+kept 59, fixed 6, dropped 5, added 10
+DROPPED: Which follow-up should be set up for the first week after a suicidal crisis? - overlaps the outreach row and the admit-or-home row; options were not true rivals.
+DROPPED: Is this critically ill adult delirious when the bedside screen is unclear? - ICU question already owned by critical care (which carries the EEG alert row); I did not confirm the Ceribell product's intended use, so readiness 3 could not stand here.
+DROPPED: Use an antipsychotic for distress in ward delirium when non-drug care falls short? - duplicated in geriatrics and critical care lists.
+DROPPED: Taper an antipsychotic in dementia once behavior has settled? - duplicated in geriatrics list.
+DROPPED: Give high-dose intravenous thiamine for possible Wernicke encephalopathy? - duplicated in toxicology list; two options that are doses of the same action.
+FIXED: catatonia lorazepam test readiness 2 to 1 (rating scale does not validate the test-dose decision); obsessive-compulsive source CANMAT to APA (CANMAT has no such guideline); teen early-psychosis source NIH to AACAP; first-psychosis work-up source adds VA/DoD; dexmedetomidine home-use inputs now lead with label risks (sedative or opioid use); zuranolone source to the ACOG update.
+ADDED: adult anxiety (2), tardive dyskinesia, tobacco (2), opioid use in pregnancy, gambling (2), somatic symptoms, lamotrigine rash.
+LOOKUP: centanafadine FDA-approved for ADHD, age 6 and over, July 24 2026 (labelled a stimulant, boxed warnings) - confirmed - https://www.psychiatrictimes.com/view/fda-approves-centanafadine-for-adhd-in-children-adolescents-and-adults
+LOOKUP: dexmedetomidine film approved for at-home use Nov 16 2026 (higher strength stays supervised only) - confirmed - https://www.ajmc.com/view/fda-approves-dexmedetomidine-sublingual-film-as-at-home-agitation-therapy
+LOOKUP: dextromethorphan-bupropion approved for Alzheimer agitation April 30 2026 - confirmed - https://fda.gov/news-events/press-announcements/fda-approves-first-non-antipsychotic-drug-treat-agitation-associated-dementia
+LOOKUP: cytisinicline approved for smoking cessation - NOT confirmed, FDA complete response letter June 2026; left out of tobacco options - https://www.psychiatrictimes.com/view/fda-issues-crl-for-cytisinicline-for-smoking-cessation-in-adults
+LOOKUP: ASAM publishes medetomidine intoxication and withdrawal guidance (Nov 10 2026, clinical considerations, consensus-based) - confirmed - https://psychiatrictimes.com/view/new-national-guidance-for-managing-medetomidine-intoxication-and-withdrawal
+LOOKUP: Canvas Dx is FDA-authorized as an aid to autism diagnosis, ages 18 to 72 months (De Novo 2021, 510(k) K243558 April 2025) - confirmed - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K243558
+LOOKUP: clozapine REMS removed June 13 2025; neutrophil monitoring still advised per label, so clozapine rows stand - confirmed - https://www.fda.gov/drugs/drug-safety-and-availability/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine
+LOOKUP: 2026 approvals and label changes (milsaperidone, monthly olanzapine injection, GLP-1 suicidality warning removed) - confirmed, none requires a row change - https://psychopharmacologyinstitute.com/publication/2026-in-review-fda-approvals-practice-guidelines-and-label-changes-in-psychiatry/
+LOOKUP: US adult ADHD guideline (APSARD) published - NOT confirmed, still in final review autumn 2026; CADDRA kept as source - https://www.psychiatrictimes.com/view/insights-on-the-new-adult-adhd-guidelines-a-conversation-with-the-president-of-apsard
+LOOKUP: VA/DoD first-episode psychosis and schizophrenia guideline exists - confirmed - https://www.aafp.org/afp/2024/0500/practice-guidelines-first-episode-psychosis-and-schizophrenia
+LOOKUP: ACOG 2026 clinical practice update on zuranolone; brexanolone withdrawn Jan 2025; zuranolone label revised Nov 2026 - confirmed - https://publications.smfm.org/publications/576-acog-clinical-practice-update-zuranolone-for-the-treatment/
+LOOKUP: SAMHSA advisory on gambling problems exists (2014, old) - confirmed - https://hhs.iowa.gov/media/11231/download
+HUMAN CHECK 1: zuranolone label "Indications and Usage" changed Nov 2026; I did not read the new wording - check the postpartum depression row still matches.
+HUMAN CHECK 2: readiness 2 rows rest on scores I named from memory, not lookups (suicide record model, bipolar screen, psychosis risk calculator, withdrawal scales, naloxone discharge rule).
+HUMAN CHECK 3: sources not looked up: AAN tardive syndromes, ATS tobacco dependence, APA panic disorder (old, covers panic only, used for generalized anxiety too), AACAP schizophrenia for the teen early-psychosis row.
+HUMAN CHECK 4: left out for the 75-row cap: medicine over objection, methadone take-home doses and split dosing in pregnancy, akathisia versus worsening psychosis, long QT on psychiatric drugs, insomnia.
+HUMAN CHECK 5: gambling and somatic symptom rows have no current North American guideline; options reflect usual practice only.

@@ -1,0 +1,27 @@
+kept 57, fixed 5, dropped 8, added 13
+DROPPED: Deliver the baby early when a pregnant patient has a very large burn? - rare, obstetric-led; room needed for missing core topics
+DROPPED: Skip skin grafting for a small deep burn in a frail older person? - low yield, no source; goals of care kept in the comfort-care row
+DROPPED: Step up from calcium gel to injected calcium for a hydrofluoric acid hand burn? - rare, toxicology-led
+DROPPED: Amputate the limb rather than keep cutting back necrotizing infection? - general surgery owns it; the explore-now row is kept
+DROPPED: Which therapy plan after flexor tendon repair: early active or passive motion? - hand therapy protocol, no source
+DROPPED: Cut the outer eyelid corner now for a tense, bulging injured eye? - emergency medicine and ophthalmology own it
+DROPPED: Upgrade the mattress for a patient with intact but at-risk skin? - nursing decision; "predict" was wrong for a risk scale
+DROPPED: Which treatment for a large chronic wound in recessive epidermolysis bullosa? - dermatology owns it; options listed as rivals are combined in practice
+LOOKUP: DeepView AI System has FDA De Novo (DEN250028, May 2026) to detect deep burn tissue unlikely to heal in 21 days - confirmed, tag kept - https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250028.pdf
+LOOKUP: Rayvolve is cleared for fracture detection in adults and children 2 years and over, hand and wrist included; dislocation added May 2026 (K260378) - confirmed, tag kept - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K260378
+LOOKUP: ASPS position statement (Feb 2026) recommends delaying gender-related surgery until at least 19; ASPS says it is not a practice guideline - confirmed - https://www.plasticsurgery.org/documents/health-policy/positions/2026-gender-surgery-children-adolescents.pdf
+LOOKUP: Avance now has a label (BLA approved 3 Dec 2025; motor, mixed and long sensory gaps under accelerated approval) - confirmed, source kept - https://www.fda.gov/vaccines-blood-biologics/avance
+LOOKUP: CMS skin substitutes - the diabetic foot and venous ulcer coverage policies due 1 Jan 2026 were withdrawn; flat-rate payment as supplies stands - confirmed, source still valid for payment only - https://cms.gov/newsroom/fact-sheets/upcoming-update-final-local-coverage-determinations-lcds-certain-skin-substitutes
+LOOKUP: StrataGraft is for adult deep partial-thickness burns, not for full-thickness burns with scarce donor skin - draft source wrong, removed from that row - https://www.fda.gov/media/150129/download
+LOOKUP: NexoBrid covers children since Aug 2024 - confirmed, row kept - https://www.healio.com/news/dermatology/20240820/fda-approves-pediatric-indication-for-nexobrid-for-treatment-of-thermal-burns
+LOOKUP: Burn Navigator is FDA-cleared (510(k), 2013) fluid decision support but rule-based, not AI - fluid-rate row left at readiness 2, not 3 - https://www.army.mil/article/103579/usaisr_burn_center_receives_fda_clearance_for_burn_resuscitation_technology
+LOOKUP: Lymphedema surgery guidance is a consensus conference of the American Association of Plastic Surgeons, not an ASPS guideline - source worded to match - https://synapse.mskcc.org/synapse/works/181735
+LOOKUP: ASPS and partner societies advise buttock fat only above the muscle fascia, with ultrasound - confirmed, used as source - https://www.plasticsurgery.org/documents/Patient-Safety/BBL/Gluteal-Fat-Grafting-Safety-Advisory_Aug22.pdf
+LOOKUP: AAP clinical report on craniosynostosis and Congress of Neurological Surgeons guideline on positional plagiocephaly exist - confirmed - https://www.cns.org/guidelines/management-positional-plagiocephaly/5-role-of-cranial-molding-orthosis-helmet-therapy
+LOOKUP: Medicinal leeches are FDA-cleared (K040187) for venous congestion in graft tissue - confirmed - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfTPLC/tplc.cfm?id=NRN
+LOOKUP: FDA breast implant pages - no new action found beyond the 2023 capsule cancer update - rows kept - https://www.fda.gov/medical-devices/implants-and-prosthetics/breast-implants
+HUMAN: Gender surgery under 19 row follows ASPS alone; other bodies differ and both options defer surgery. Decide whether the row stays as written.
+HUMAN: Readiness 2 on three rows rests on tools I did not look up this session: bioimpedance trigger for early lymphedema, body dysmorphic disorder questionnaire, burn abuse screening tool (UK-derived).
+HUMAN: Not checked: cleft palate timing trial details, ASPS ambulatory surgery advisory and ASA office anesthesia titles, APTA lymphedema guideline, same-day mastectomy evidence.
+HUMAN: DeepView also reports burn size; the burn-size re-mapping row was left at readiness 1 because the device maps only imaged areas. Burn Navigator could justify 3 on the fluid row if rule-based software counts as AI.
+HUMAN: Still thin: alveolar bone graft, ear moulding, prepectoral versus subpectoral implants, mesh in breast reconstruction, open tibia flap timing, drain removal, opioids at discharge, CT angiography before perforator flaps.

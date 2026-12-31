@@ -1,0 +1,29 @@
+kept 58, fixed 4, dropped 8, added 13
+DROPPED: Leave the bone flap out after removing an acute subdural hematoma? - narrow intraoperative choice; made room for missing topics
+DROPPED: Brace a growing child with scoliosis, or watch? - covered twice in orthopedics; USPSTF source is about screening, not bracing
+DROPPED: Watch, radiate or remove a small vestibular schwannoma? - covered in ENT
+DROPPED: Place a brain pressure monitor in a comatose adult after head injury? - same question already in the final critical care and surgery lists
+DROPPED: Correct a fused skull suture early by endoscope, or later by open surgery? - covered in the final plastics list
+DROPPED: Choose focused ultrasound over deep brain stimulation for disabling tremor? - covered in the final neurology list
+DROPPED: Get an urgent CT for a patient slow to wake after a craniotomy? - weakest Local policy row; overlaps the postoperative decline row kept
+DROPPED: Start high-potency steroids before MRI when cancer patients develop leg weakness? - covered by oncology and myeloma rows
+LOOKUP: a2z-Head-Triage is FDA cleared - confirmed as a device (K262771, cleared 4 Dec 2026, triage software), but the FDA record shows no indications; the obstructive hydrocephalus finding still rests on company and trade press only. Tag replaced. https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K262771
+LOOKUP: Annalise Enterprise CTB Triage-OH is FDA cleared for triage of obstructive hydrocephalus on non-contrast head CT - confirmed (K231094); now the tag on the hydrocephalus row. https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231094.pdf
+LOOKUP: Rapid SDH is FDA cleared for triage and notification of hemispheric subdural hematoma on non-contrast head CT - confirmed (K232436). https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232436.pdf
+LOOKUP: CINA-CSpine is FDA cleared for triage of acute cervical spine fracture on CT - confirmed (K240942, Sep 2024); FDA letter itself not opened, read via device listing and 510(k) mirror. https://accessgudid.nlm.nih.gov/devices/B826CINACSPINE100
+LOOKUP: Onyx approved for middle meningeal artery embolization - confirmed, 8 Dec 2025, as an adjunct to surgery for symptomatic subacute or chronic subdural hematoma. https://www.accessdata.fda.gov/cdrh_docs/pdf3/P030004S035B.pdf
+LOOKUP: SQUID approved for middle meningeal artery embolization - confirmed, 30 Jan 2026, as an adjunct to usual care for symptomatic chronic subdural hematoma 10 mm or thicker; used as source for the operate-or-watch row. https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250009B.pdf
+LOOKUP: dordaviprone approved for H3 K27M diffuse midline glioma, age 1 and over, progressive after prior therapy - confirmed (accelerated, 6 Aug 2025). https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-dordaviprone-diffuse-midline-glioma
+LOOKUP: mirdametinib approved for symptomatic NF1 plexiform neurofibroma not amenable to complete resection, adults and children 2 and over - confirmed (11 Feb 2025). https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-mirdametinib-adult-and-pediatric-patients-neurofibromatosis-type-1-who-have-symptomatic
+LOOKUP: BTF penetrating brain injury guideline replaced - confirmed, second edition March 2026; reported to advise against relying on the SPIN score, so the gunshot row stays at readiness 1. https://www.eurekalert.org/news-releases/1116852
+LOOKUP: AHA/ASA intracerebral hemorrhage guideline replaced - confirmed, new guideline 17 Dec 2026 replaces the 2022 one; source topic unchanged, full text not read. https://professional.heart.org/en/guidelines-statements/2026-guideline-for-the-management-of-spontaneous-intracerebral-hemorrhage-astrd2600024full
+LOOKUP: AAN normal pressure hydrocephalus guideline still listed - confirmed on aan.com (December 2015); reaffirmation status not shown. https://www.aan.com/Guidelines/Home/GuidelineDetail/725
+LOOKUP: AAN trigeminal neuralgia guideline current - not confirmed; source changed to Local policy.
+LOOKUP: CNS guideline on tethered cord or occult dysraphism - not found (only the myelomeningocele set); tethered cord treatment row uses Local policy. https://www.cns.org/guidelines/browse-guidelines-detail/1-introduction-methods-2
+LOOKUP: new glioma or meningioma drug approvals in 2026 - none found beyond vorasidenib, tovorafenib and dordaviprone. https://www.fda.gov/media/194049/download
+LOOKUP: epidural abscess row had readiness 2 with no validated score I could name - lowered to 1, source changed to IDSA vertebral osteomyelitis (not looked up).
+HUMAN CHECK: sources on the new epilepsy, tethered cord and moyamoya rows (AAN epilepsy surgery and vagus nerve stimulation, AAP skin markers, ACR neonatal spine ultrasound, AHA/ASA moyamoya) were written from memory, not looked up.
+HUMAN CHECK: the 17 Dec 2026 intracerebral hemorrhage guideline was not read; check the two bleed-surgery rows and anticoagulant reversal (andexanet is off the US market per the critical care list; no reversal row here).
+HUMAN CHECK: a chronic subdural hematoma guideline surfaced in search but I could not identify its body; the three chronic subdural rows may deserve a named source.
+HUMAN CHECK: still thin - children's epilepsy surgery (hemispherectomy, callosotomy), birth brachial plexus (left to plastics), nerve entrapment (left to orthopedics), spasticity surgery, tovorafenib for childhood low-grade glioma, selumetinib age limits.
+HUMAN CHECK: readiness 2 kept on the arteriovenous malformation, clot-prevention heparin and incidental meningioma rows on the strength of surgical-risk or criteria scores; a specialist may prefer 1.

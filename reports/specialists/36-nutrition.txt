@@ -1,0 +1,31 @@
+kept 47, fixed 11, dropped 12, added 17
+DROPPED: Treat as obesity when body mass index is borderline but the waist is large? - lowest-yield obesity row; no North American body sets the rule; room needed for thin areas
+DROPPED: Scope for an ulcer or narrowing when pain or vomiting follows gastric bypass? - belongs to gastroenterology and surgery; replaced by the more dangerous internal hernia row
+DROPPED: Place a gastrostomy in a child who has needed nose tube feeding for months? - pediatric surgery and gastroenterology decision; source was weak
+DROPPED: Order a contrast x-ray after changing a child's gastrostomy before feeding again? - merged into the fallen-out gastrostomy row (confirmation is now one of its options)
+DROPPED: Which central line should carry long-term intravenous nutrition? - vascular access decision, low priority for this list
+DROPPED: Which patients should get scarce ingredients during an intravenous nutrition shortage? - a pharmacy policy matter, not a per-patient clinical decision
+DROPPED: Scan the abdomen now for sudden pain after a binge or early refeeding? - rare; source (ACR) does not address it
+DROPPED: Admit a patient with type 1 diabetes who skips insulin to lose weight? - endocrine and psychiatry decision; eating disorder block was over-weighted
+DROPPED: Add olanzapine when weight gain stalls in anorexia? - psychiatry decision
+DROPPED: Give hormone treatment for bone loss in a young woman with anorexia? - endocrine decision
+DROPPED: Start tube feeding for severe pregnancy vomiting with weight loss? - obstetrics decision under ACOG
+DROPPED: Start tube feeding in a patient with cirrhosis who cannot meet nutrition needs by mouth? - hepatology decision under AASLD
+LOOKUP: Semaglutide with cagrilintide is FDA approved for obesity - confirmed (Glemway, approved 17 Dec 2026, adults) - https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity
+LOOKUP: Orforglipron is FDA approved for obesity - confirmed (Foundayo, 1 Apr 2026, adults only) - https://epocrates.com/online/article/fda-approves-oral-glp-1-foundayo-for-weight-loss
+LOOKUP: Higher approved semaglutide dose exists (row on stalled weight loss) - confirmed (Wegovy HD 7.2 mg, 19 Mar 2026) - https://epocrates.com/online/article/fda-oks-higher-dose-wegovy-injection-for-weight-loss
+LOOKUP: [FDA: Critical Care Suite with Enteric Tube Positioning AI Algorithm] exists and matches the question - confirmed (GE, K253502, detects enteric tube tip and side port on chest and abdominal x-ray, adults and children; runs only on GE mobile x-ray) - https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253502.pdf
+LOOKUP: Setmelanotide indications - widened: acquired hypothalamic obesity added 19 Mar 2026, age 4 and up; row reworded to cover it - https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/213793Orig1s009ltr.pdf
+LOOKUP: A second GLP-2 drug (glepaglutide or apraglutide) is US approved for short bowel - not confirmed; glepaglutide has only an EU positive opinion (Sept 2026); row left with teduglutide alone - https://www.ema.europa.eu/en/node/286927
+LOOKUP: Teen obesity drugs - semaglutide and liraglutide approved from age 12; tirzepatide not approved for teens but has a positive phase 3 trial (Nov 2026), so added as an off-label option - https://www.healio.com/news/endocrinology/20261116/tirzepatide-confers-robust-weight-loss-for-adolescents-with-obesity
+LOOKUP: ASPEN publishes guidance on balloon gastrostomy replacement in children - confirmed (2026 guideline and emergency department tool; confirmation by ultrasound or contrast) - https://nutritioncare.org/news/new-guidelines-balloon-gastrostomy-tube-replacement-in-pediatrics/
+LOOKUP: FDA position on probiotics for preterm infants - confirmed warning (Sept 2023), no approved product found - https://www.fda.gov/news-events/press-announcements/fda-raises-concerns-about-probiotic-products-sold-use-hospitalized-preterm-infants
+LOOKUP: Obesity drug guidelines replaced in last 24 months - ADA Obesity Association pharmacologic section published Jan 2026 (current); Endocrine Society update was in public comment July 2026, final publication not confirmed; topic wording still valid - https://www.guidelinecentral.com/insights/jul-2026-endocrinesociety-pharmacologicmanagementobesity-guideline-preview/
+LOOKUP: ASPEN/SCCM adult critical care or refeeding guidance replaced since 2022 - no replacement found - search only, no single URL
+LOOKUP: ASCO recommends low-dose olanzapine for cancer cachexia - confirmed (rapid update, guideline status current) - https://ace.asco.org/guidelines/143853
+LOOKUP: Retatrutide FDA approval - none found; not listed as an option - search only, no single URL
+HUMAN: Sources I wrote from memory and did not look up: ASPEN parenteral nutrition in preterm infants, AAP human milk for very low birth weight infants, AAP hospital discharge of the high-risk neonate, AAP probiotics in preterm infants, AGS feeding tubes in advanced dementia, ASAM alcohol withdrawal, BC Guidelines B12, AAP rickets, ASPEN trace elements, Endocrine Society vitamin D. Check these first.
+HUMAN: The scurvy and vitamin A row for children on narrow diets has no North American guideline; it is marked Local policy.
+HUMAN: Internal hernia after bypass cites only ACR; I could not confirm an ASMBS statement on that exact topic.
+HUMAN: Readiness 2 kept on three rows (malnutrition screen, choice of operation, clot prevention after surgery) on the strength of screening tools, the Individualized Metabolic Surgery score and BariClot; I did not re-verify the last two by lookup. Refeeding and eating disorder admission were lowered from 2 to 1.
+HUMAN: Twelve valid rows were dropped to make room for preterm, ARFID and vitamin rows under the 75 cap; five were handed to other specialties (endocrine, psychiatry, obstetrics, hepatology). Confirm those lists carry them.

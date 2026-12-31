@@ -1,0 +1,31 @@
+kept 37, fixed 23, dropped 10, added 15
+DROP: Treat aortic stenosis as severe when valve area is small but the gradient is low? - echo classification owned by cardiology, not a surgeon's decision; freed a row for a thin area
+DROP: Enlarge a small aortic root during valve replacement? - niche intra-operative choice; source body ("AATS and STS: small aortic root") could not be stood behind
+DROP: Go ahead with urgent heart surgery in a patient who just took apixaban or rivaroxaban? - generic perioperative anticoagulant question covered in hematology and anesthesia; overlaps the antiplatelet timing row
+DROP: Refer and list a patient with pulmonary fibrosis for lung transplant now? - duplicate of the pulmonology row; replaced by a donor lung acceptance row
+DROP: Does this mid-pregnancy scan show heart signs that need a fetal echocardiogram? - duplicate of the obstetrics row (fetal heart defects); FDA tag not re-verified
+DROP: Is this incidental 6 to 15 millimeter lung nodule suspicious enough for biopsy or removal? - asked at least four times in pulmonology, radiology and primary care; FDA tag not re-verified
+DROP: Operate on a narrowed carotid within days of a stroke, or wait? - duplicate of the neurology row; the other carotid row was rewritten as the surgeon's choice of procedure
+DROP: Order CT angiography for severe belly pain with a soft abdomen despite poor kidney function? - duplicate of rows in general surgery and emergency lists
+DROP: Which dialysis access for an older patient nearing kidney failure? - duplicate of the nephrology row
+DROP: Close or revise a fistula when the hand becomes cold, painful or weak? - niche; dropped to stay at 75 once thin areas were filled
+LOOKUP: Viz AAA is FDA-cleared (K223443, March 2023) to flag suspected infrarenal fusiform aneurysm on abdominal CT angiograms for vascular specialists - confirmed - https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223443.pdf
+LOOKUP: Aidoc BriefCase-Triage is FDA-cleared to flag suspected aortic dissection on contrast CT (K222329; again K251406, May 2025) - confirmed - https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251406.pdf
+LOOKUP: JenaValve Trilogy has FDA approval for native aortic regurgitation at high surgical risk - confirmed, PMA March 2026, three-leaflet valves only (input added) - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?ID=P250024
+LOOKUP: SAPIEN M3 catheter mitral valve is FDA-approved - confirmed, December 2025, for patients unsuitable for surgery or clip repair - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P250019
+LOOKUP: SAPIEN 3 is approved for severe aortic stenosis without symptoms - confirmed, May 2025 - https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S182A.pdf
+LOOKUP: Symvess is approved for extremity arterial injury only when vein graft is not feasible, with a boxed warning for graft failure - confirmed, December 2024 - https://fda.gov/media/184625/download
+LOOKUP: Gore thoracoabdominal branch stent graft is FDA-approved for thoracoabdominal and high-risk pararenal aneurysms - confirmed, January 2024; source wording made specific - https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P230023
+LOOKUP: ACC/AHA valvular heart disease guideline has been replaced in the last 24 months - not confirmed; the 2020 guideline is still the current full US document (Europe updated in 2025) - https://www.acc.org/guidelines/guidelines/2020/12/17/14/24/valvular-heart-disease
+LOOKUP: CREST-2 changed the evidence for carotid narrowing without symptoms - confirmed, stenting but not endarterectomy beat drug therapy alone (published November 2025); row rewritten as choice of procedure because neurology owns the treat-or-not question - https://pubmed.ncbi.nlm.nih.gov/41269206/
+LOOKUP: SVS abdominal aortic aneurysm guideline has been replaced - not confirmed; the 2018 SVS guideline remains current and names the VQI mortality risk score (supports readiness 2 on the open-versus-stent row) - https://pubmed.ncbi.nlm.nih.gov/29268916/
+LOOKUP: Active surveillance after complete response to chemoradiation in esophageal cancer has trial support (SANO, 2025) - confirmed; row added at readiness 1 - https://pubmed.ncbi.nlm.nih.gov/40112851/
+LOOKUP: OPTN policy allows incompatible blood group heart offers for children - confirmed; eligibility widened in 2023 with antibody level limits kept - https://optn.transplant.hrsa.gov/media/5vtdvjo1/optn-heart_aboi-offers_bp_june2023.pdf
+LOOKUP: AAN has guidance on thymectomy for myasthenia without thymoma - confirmed, practice advisory 2020, reaffirmed April 2026 - https://www.aan.com/Guidelines/Home/GuidelineDetail/994
+LOOKUP: HeartMate 3 label no longer calls for routine aspirin - confirmed, August 2024; FDA label added as source on the pump bleeding row - https://abbott.mediaroom.com/2024-08-21-Abbott-Advances-Heart-Failure-Management-with-Aspirin-Free-Regimen-for-Patients-Receiving-the-HeartMate-3-TM-Heart-Pump
+LOOKUP: SVS, American Venous Forum and AVLS varicose vein guideline is current (2022 to 2023) and covers compression versus ablation - confirmed - https://www.pubmed.gov/37652254/
+UNCHECKED: Berlin Heart EXCOR labeling, cited from memory on the pediatric pump row; a human should confirm its current FDA status and weight range.
+UNCHECKED: Source bodies written from memory and not looked up: AATS tetralogy and injection-drug endocarditis documents, STS perioperative care, AGA perforation and early cancer updates, SVS claudication and early clot removal, ISHLT pediatric documents.
+REVIEW FIRST: Readiness scores. Ten rows were cut from 2 to 1 because no named validated score answers that question; the rows left at 2 rest on scores a surgeon should confirm (SYNTAX, STS risk, VQI, Penn class, RAPID, WIfI, Rutherford, SCAI stage).
+REVIEW FIRST: The two discharge rows and the esophagectomy leak row cite "Local policy" or a broad STS topic; no North American guideline fits exactly.
+STILL THIN: No rows on tricuspid catheter devices, early repair of mitral leakage, surgical ablation of atrial fibrillation, bypass graft choice, chest trauma or high-risk lung clot surgery; cardiology, trauma and pulmonology lists should be checked for them.

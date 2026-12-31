@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clinical Decision Atlas</title>
+<meta name="claude:search" content="An interactive 3D network of the decisions doctors make. Medicine sits at the centre like a galaxy, joined to specialties, then clinical problems, then individual decisions. Tap a dot to fly to it, filter by specialty, AI readiness or clinician oversight, and open a decision to see its options, inputs and guideline source. Also has layered 3D, grid and list views. Dark map on a pale page with red, blue and ochre markers.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12151a);--ink:light-dark(#1b1a18,#efece5);--soft:light-dark(#5c5850,#aeb0b3);--line:light-dark(#d9d4c8,#343a43);--panel:light-dark(#f1ede4,#1b2027);--A:light-dark(#2a78d6,#4b93e0);--B:light-dark(#b88300,#b98d10);--C:light-dark(#c2392b,#d9486a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:0 12px}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--A);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-block:22px 12px}h1{font-size:clamp(32px,5vw,48px)}header p{margin-top:8px;font-size:17px;max-width:none}
+.note{margin-top:12px;font-size:15px;color:var(--soft)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding-block:8px 12px}.bar input{flex:1 1 180px}.bar select{flex:1 1 170px;max-width:260px}
+.tabs{display:flex}.tabs button{border-radius:0;margin-left:-1px}.tabs button:first-child{border-radius:6px 0 0 6px;margin:0}.tabs button:last-child{border-radius:0 6px 6px 0}
+[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<header class="wrap"><h1>Clinical Decision Atlas</h1>
+<p><span id="total">199</span> decisions doctors make, linked to the specialty and clinical problem they belong to.</p>
+<p class="note">Version 0.3, North America first. <!--DEPTH--> No clinician has checked it, so don't use it for patient care.</p></header>
+<div class="wrap bar">
+<div class="tabs" role="group" aria-label="View"><button id="v-net" aria-pressed="true">Network</button><button id="v-map" aria-pressed="false">Layers</button><button id="v-grid" aria-pressed="false">Grid</button><button id="v-list" aria-pressed="false">List</button></div>
+<input id="q" type="search" placeholder="Search, such as sepsis or MRI" aria-label="Search decisions">
+<select id="f-spec" aria-label="Specialty"><option value="">All specialties</option></select>
+<select id="f-mat" aria-label="AI readiness"><option value="">Any AI readiness</option></select>
+<button id="reset">Reset</button></div>
+<style>
+.key{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:12px}.key button{display:flex;align-items:center;gap:8px;text-align:left;font-size:15px}.key button[aria-pressed=false]{opacity:.5;text-decoration:line-through}
+.key button[aria-pressed=true]{background:var(--bg);color:var(--ink);border-color:var(--ink)}svg.m{width:16px;height:16px;flex:none}
+.stage{border-block:1px solid var(--line);background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 350px;max-width:1500px;margin:auto}
+#view{position:relative;height:clamp(460px,68vh,720px)}#cv{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}#cv:active{cursor:grabbing}
+.zoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}.zoom button{width:44px;padding:0;font-size:20px}
+#net{position:relative;height:100%;background:#0d1117;color:#efece5;color-scheme:dark}#net:fullscreen{height:100vh}#nv{width:100%;height:100%;display:block;touch-action:none;cursor:grab}#nv:active{cursor:grabbing}#net button{background:#1b2027;border-color:#343a43}
+#crumb{position:absolute;left:10px;top:10px;right:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px;pointer-events:none}#crumb button{pointer-events:auto;min-height:36px;padding:0 10px}#crumb span{padding:0 4px}
+.pick{list-style:none;padding:0!important}.pick button{width:100%;text-align:left;display:flex;gap:8px;align-items:center;margin-bottom:6px;padding:8px 12px;line-height:1.35}.pick b{margin-left:auto;font-weight:400;color:var(--soft);font-size:14px;flex:none}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:14px;line-height:1.35;max-width:260px;display:none}
+#count{position:absolute;left:14px;top:10px;font-size:14px;color:var(--soft)}
+#d{background:var(--bg);padding:22px;border-left:1px solid var(--line);overflow:auto;max-height:clamp(460px,68vh,720px)}
+#d h2{font-size:25px;margin:6px 0 16px}#d h3{font:600 14px/1.4 "Public Sans",sans-serif;margin:16px 0 4px;color:var(--soft)}#d p,#d li{font-size:15px}#d ul{margin:0;padding-left:18px}
+.where{font-size:14px;color:var(--soft)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:6px 0}.steps i{height:8px;background:var(--line)}.steps i.on{background:var(--ink)}
+.ov{display:flex;gap:8px;align-items:center}.nav{display:flex;gap:8px;margin-top:20px}.nav button{flex:1}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}#d{border-left:0;border-top:1px solid var(--line);max-height:none}#view{height:min(72vh,560px)}}
+#grid,#list{overflow:auto;background:var(--bg);height:100%}#grid table,#list table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;padding:8px;border-bottom:1px solid var(--ink);background:var(--bg);position:sticky;top:0;z-index:1;line-height:1.25;vertical-align:bottom}td{padding:4px 8px;border-bottom:1px solid var(--line)}
+#grid table{min-width:860px}#grid td:first-child{font-weight:600;width:190px}#grid td button{border:0;background:none;padding:0;min-height:26px;width:24px;display:inline-grid;place-items:center;border-radius:4px}#grid td button.sel{background:var(--line)}
+#list td button{border:0;background:none;padding:6px 0;text-align:left;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);min-height:0}
+@media(max-width:600px){#list thead{display:none}#list tr{display:grid;padding:8px 14px;border-bottom:1px solid var(--line)}#list td{border:0;padding:0}#list td+td{color:var(--soft)}}
+[hidden]{display:none!important}
+</style>
+<div class="wrap key" id="key" role="group" aria-label="Clinician oversight"></div>
+<section class="stage"><div class="two"><div id="view">
+<div id="net"><canvas id="nv" role="img" aria-label="3D network. Medicine sits at the centre, joined to specialties, then clinical problems, then decisions. The panel, grid and list hold the same content as text."></canvas><nav id="crumb" aria-label="Where you are"></nav><div class="zoom"><button id="nf" aria-label="Full screen" title="Full screen">⛶</button><button id="no" aria-label="Zoom out">−</button><button id="ni" aria-label="Zoom in">+</button></div></div>
+<div id="map" style="height:100%" hidden><canvas id="cv" role="img" aria-label="3D model of clinical decisions. The grid and list views hold the same content as text."></canvas><div id="count" aria-live="polite"></div><div class="zoom"><button id="zo" aria-label="Zoom out">−</button><button id="zi" aria-label="Zoom in">+</button></div></div>
+<div id="grid" hidden></div><div id="list" hidden></div><div id="tip"></div></div>
+<aside id="d" aria-live="polite"></aside></div></section>
+<style>.how{padding-block:36px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px}.how h2{font-size:25px;margin-bottom:10px}.how li{margin-bottom:8px}.how ul{padding-left:18px;margin:0}.src{padding-block:12px 48px}.src h2{font-size:25px;margin-bottom:10px}</style>
+<div class="wrap how">
+<section><h2>Reading the network</h2><ul><li><b>Large dots</b> are specialties, <b>pale dots</b> are clinical problems, and <b>coloured shapes</b> are decisions.</li><li><b>Tap a dot</b> to fly to it. Use the trail at the top left to come back out.</li><li><b>Dashed lines</b> link the same or related problems in different specialties. They brighten when you open one.</li></ul><h2 style="margin-top:22px">Reading the layers</h2><ul><li><b>Around the circle:</b> <!--NSPEC--> specialties.</li><li><b>Top to bottom:</b> the patient's journey, from screening to follow-up.</li><li><b>Distance from the centre:</b> AI readiness. The closer in, the more ready.</li><li><b>Colour and shape:</b> how much a clinician stays in charge.</li></ul></section>
+<section><h2>AI readiness</h2><ul id="matkey"></ul></section>
+<section><h2>Where the names come from</h2><p>Each decision is tagged with one of the ten types in DICTUM, a published list of medical decision types. Its authors studied 372 hospital encounters and counted 13.4 decisions in each, on average.</p><p style="margin-top:10px"><a href="https://doi.org/10.1136/bmjopen-2017-018042">Ofstad and colleagues, BMJ Open, 2018</a></p></section></div>
+<section class="wrap src"><h2>About the guideline sources</h2><p>Each decision names the body whose guidance should be checked, not a confirmed quotation or version. Links go to that body's website. The next version pins each one to a specific document and date.</p><p style="margin-top:14px"><button id="copy">Copy the decisions shown as CSV</button></p></section>
+<script>
+{
+const R=/*DATA*/,SRC=/*SRC*/,ST=/*STAGES*/,LK=/*LINKS*/;
+const SHORT={"Primary care and prevention":"Primary care","Emergency medicine":"Emergency","Neurology and stroke":"Neurology","Pulmonology and sleep":"Lungs and sleep","Endocrinology and diabetes":"Endocrine","Nephrology":"Kidney","Gastroenterology and liver":"Gut and liver","Infectious disease":"Infection","Hematology and transfusion":"Hematology","Genetics and rare disease":"Rare disease","Obstetrics and gynecology":"Ob-gyn","Pediatrics and newborn care":"Pediatrics","Psychiatry and addiction":"Psychiatry","General surgery and trauma":"Surgery","Anesthesia and pain":"Anesthesia","Orthopedics and sports medicine":"Orthopedics","Ear, nose and throat":"Ear, nose, throat","Pathology and laboratory":"Pathology","Geriatrics and palliative care":"Older adults","Medication safety and care transitions":"Medication safety","Allergy and immunology":"Allergy","Neurosurgery and spine":"Neurosurgery","Heart, chest and vascular surgery":"Heart surgery","Plastic surgery and burns":"Plastics, burns","Rehabilitation medicine":"Rehab","Toxicology and poisoning":"Poisoning","Dental and oral health":"Dental","Public health, travel and occupational medicine":"Public health","Nutrition and obesity medicine":"Nutrition"};
+const MAT=[["Human judgment","AI can fetch or summarize facts, but the decision rests on values, law or conversation."],["Early research","Models exist in studies, with little proof in everyday care."],["Validated tools","Scores or models have been tested on patients, and some are in use."],["Authorized products","The FDA has authorized at least one AI product for this kind of task."]];
+const OV={A:["AI acts, clinician audits","AI could act within set limits. A clinician checks samples and exceptions."],B:["AI suggests, clinician confirms","AI makes a suggestion. A clinician accepts, changes or rejects each one."],C:["Clinician decides","The clinician decides with the patient. AI only supplies information."]};
+const TASK={recommend:"Recommend an option",predict:"Predict a risk or outcome",classify:"Sort into a category",detect:"Spot a finding",segment:"Outline and measure",optimise:"Tune a dose or setting",extract:"Pull facts from records",retrieve:"Find relevant information"};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mark=o=>`<svg class="m" viewBox="0 0 16 16" aria-hidden="true" fill="var(--${o})">${o=="A"?'<rect x="2.5" y="2.5" width="11" height="11"/>':o=="B"?'<circle cx="8" cy="8" r="6"/>':'<path d="M8 1.5 15 14H1z"/>'}</svg>`;
+const SP=[...new Set(R.map(r=>r.sp))];
+const S={view:"net",mode:"all",fs:"",fp:"",q:"",spec:"",mat:"",ov:{A:1,B:1,C:1},sel:Math.max(0,R.findIndex(r=>/^Test for Gaucher disease before/.test(r.q))),yaw:0,pitch:.4,zoom:1,spin:!matchMedia("(prefers-reduced-motion:reduce)").matches};
+/* positions */
+const RAD=[1,.77,.54,.31],cell={};
+R.forEach((r,i)=>{r.i=i;r.s=SP.indexOf(r.sp);const k=r.s+"-"+r.st+"-"+r.m;(cell[k]=cell[k]||[]).push(r)});
+Object.values(cell).forEach(c=>c.forEach((r,j)=>{const n=c.length,o=n>3?.4*Math.sqrt(j/n)*Math.cos(j*2.4):(j-(n-1)/2)*.42/Math.max(1,n/2),a=(r.s+o)/SP.length*Math.PI*2,q=RAD[r.m]+(n>3?.09*Math.sqrt(j/n)*Math.sin(j*2.4):0);r.x=Math.sin(a)*q;r.z=Math.cos(a)*q;r.y=(r.st-5)/4+(n>3?.085*Math.sin(j*1.7):n>1?(j%2?.03:-.03):0)}));
+S.yaw=-R[S.sel].s/SP.length*Math.PI*2+.25;
+const words=r=>(r.q+" "+r.sp+" "+r.al.join(" ")+" "+r.inp.join(" ")+" "+r.src.map(s=>s[0]+" "+s[1]).join(" ")+" "+r.k+" "+r.pr+" "+r.op.join(" ")).toLowerCase();
+R.forEach(r=>r.w=words(r));
+const ok=r=>S.ov[r.o]&&(!S.spec||r.sp==S.spec||r.al.includes(S.spec))&&(S.mat===""||r.m==S.mat)&&(!S.q||S.q.toLowerCase().split(/\s+/).every(t=>r.w.includes(t)));
+/* static bits */
+$("total").textContent=R.length.toLocaleString("en-US");
+$("f-spec").insertAdjacentHTML("beforeend",SP.map(s=>`<option>${esc(s)}</option>`).join(""));
+$("f-mat").insertAdjacentHTML("beforeend",MAT.map((m,i)=>`<option value="${i}">${i}: ${m[0]}</option>`).join(""));
+$("matkey").innerHTML=MAT.map((m,i)=>`<li><b>${i}, ${m[0].toLowerCase()}:</b> ${m[1]}</li>`).join("");
+const key=()=>$("key").innerHTML=Object.keys(OV).map(o=>`<button id="ov-${o}" data-o="${o}" aria-pressed="${!!S.ov[o]}">${mark(o)}${OV[o][0]} (${R.filter(r=>r.o==o).length})</button>`).join("");
+/* detail */
+function detail(){if(S.view=="net"&&S.mode!="dec")return hubPanel();const r=R[S.sel],path=R.filter(x=>x.sp==r.sp&&(!r.pr||S.view!="net"||x.pr==r.pr)).sort((a,b)=>a.st-b.st||a.i-b.i),p=path.indexOf(r);
+$("d").innerHTML=`<div class="where">${esc(r.sp)}${r.pr?" · "+esc(r.pr):""} · ${esc(ST[r.st-1])}</div><h2>${esc(r.q)}</h2>${r.op.length?`<h3>The realistic options</h3><ul>${r.op.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}<h3>Clinician oversight</h3><p class="ov">${mark(r.o)}<b>${OV[r.o][0]}</b></p><p>${OV[r.o][1]}</p><h3>AI readiness: ${r.m} of 3, ${MAT[r.m][0].toLowerCase()}</h3><div class="steps">${[1,2,3].map(i=>`<i class="${i<=r.m?"on":""}"></i>`).join("")}</div><p>${MAT[r.m][1]}${r.fda?` Example: ${esc(r.fda)}.`:""}</p><h3>What the AI would do</h3><p>${TASK[r.t]}</p><h3>What it needs to know</h3><ul>${r.inp.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${r.al.length?`<h3>Also faced in</h3><p>${r.al.map(esc).join(", ")}</p>`:""}<h3>Decision type</h3><p>${esc(r.k)}</p><h3>Guidance to check</h3><ul>${r.src.map(s=>{const o=SRC[s[0]];return`<li>${o?(o[1]?`<a href="${esc(o[1])}">${esc(o[0])}</a>`:esc(o[0]))+": ":""}${esc(s[1])}</li>`}).join("")}</ul><h3>Checking so far</h3><p>${["First draft only. Nothing has challenged it, and no clinician has checked it.","A second AI agent challenged this one. No clinician has checked it.","An AI acting as a specialist reviewed this one. No clinician has checked it."][r.c]}</p><div class="nav"><button id="prev" ${p?"":"disabled"}>Earlier step</button><button id="next" ${p<path.length-1?"":"disabled"}>Later step</button></div>`;
+$("prev").onclick=()=>pick(path[p-1].i,"prev");$("next").onclick=()=>pick(path[p+1].i,"next")}
+function pick(i,f){S.sel=i;S.spin=false;S.mode="dec";S.fs=R[i].sp;S.fp=R[i].pr;detail();$("d").scrollTop=0;if(S.view=="net")fly();else{if(S.view!="map")other();draw()}if(f){const b=$(f);(b.disabled?$(f=="next"?"prev":"next"):b).focus()}}
+/* grid and list */
+function other(){const v=R.filter(ok);
+if(S.view=="grid")$("grid").innerHTML=`<table><thead><tr><th>Specialty</th>${ST.map(s=>`<th>${s}</th>`).join("")}</tr></thead><tbody>${SP.filter(s=>v.some(r=>r.sp==s)).map(s=>`<tr><td>${esc(s)}</td>${ST.map((_,k)=>`<td>${v.filter(r=>r.sp==s&&r.st==k+1).map(r=>`<button data-i="${r.i}" class="${r.i==S.sel?"sel":""}" aria-label="${esc(r.q)}">${mark(r.o)}</button>`).join("")}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+if(S.view=="list")$("list").innerHTML=`<table><thead><tr><th>Decision</th><th>Specialty</th><th>Stage</th><th>AI readiness</th><th>Oversight</th></tr></thead><tbody>${v.map(r=>`<tr><td><button data-i="${r.i}">${esc(r.q)}</button></td><td>${esc(r.sp)}</td><td>${ST[r.st-1]}</td><td>${r.m}: ${MAT[r.m][0]}</td><td>${OV[r.o][0]}</td></tr>`).join("")}</tbody></table>`;
+if(!v.length&&(S.view=="grid"||S.view=="list"))$(S.view).innerHTML='<p style="padding:24px">No decisions match. Clear a filter or press Reset.</p>'}
+/* 3D */
+const cv=$("cv"),cx=cv.getContext("2d");let W=0,H=0,C={},hit=[],hov=-1;
+const cols=()=>{const e=document.createElement("i");document.body.append(e);for(const k of["bg","ink","soft","line","panel","A","B","C"]){e.style.color=`var(--${k})`;C[k]=getComputedStyle(e).color}e.remove()};
+function pr(x,y,z){const c=Math.cos(S.yaw),s=Math.sin(S.yaw),X=x*c+z*s,Z=-x*s+z*c,cp=Math.cos(S.pitch),sp=Math.sin(S.pitch),h=.86,Y=y*h*cp+Z*sp*.5,D=Z*cp-y*sp*.5,f=7/(7-D),narrow=W<560,u=Math.min(W*(narrow?.4:.36),H*.42)*S.zoom;return[W*(narrow?.56:.55)+X*u*f*1.12,H*.56+Y*u*f*(H*.42/Math.max(1,Math.min(W*(narrow?.4:.36),H*.42)))**.6,D,f]}
+function shape(o,x,y,r){cx.beginPath();if(o=="A")cx.rect(x-r*.88,y-r*.88,r*1.76,r*1.76);else if(o=="B")cx.arc(x,y,r,0,7);else{cx.moveTo(x,y-r*1.2);cx.lineTo(x+r*1.12,y+r*.84);cx.lineTo(x-r*1.12,y+r*.84);cx.closePath()}}
+function ring(y,rad,a,w){cx.beginPath();for(let i=0;i<=72;i++){const t=i/72*6.2832,p=pr(Math.sin(t)*rad,y,Math.cos(t)*rad);i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])}cx.globalAlpha=a;cx.lineWidth=w;cx.strokeStyle=C.soft;cx.stroke();cx.globalAlpha=1}
+function draw(){if(S.view!="map"||!W)return;cx.clearRect(0,0,W,H);const fnt='"Public Sans",system-ui,sans-serif',sel=R[S.sel];
+ST.forEach((s,k)=>ring((k-4)/4,1.06,k==sel.st-1?.75:.22,k==sel.st-1?1.6:1));RAD.forEach(r=>ring(1,r,.3,1));
+{const a=pr(0,-1,0),b=pr(0,1,0);cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.globalAlpha=.4;cx.strokeStyle=C.soft;cx.stroke();cx.globalAlpha=1}
+/* stage names at the left edge */
+cx.textBaseline="middle";const small=W<560;ST.forEach((s,k)=>{let m=[1e9,0];for(let i=0;i<48;i++){const t=i/48*6.2832,p=pr(Math.sin(t)*1.06,(k-4)/4,Math.cos(t)*1.06);if(p[0]<m[0])m=p}cx.font=`${k==sel.st-1?600:400} ${small?12:14}px ${fnt}`;cx.fillStyle=k==sel.st-1?C.ink:C.soft;cx.textAlign="right";const t=small?["Screen","Triage","Tests","Diagnose","Risk","Treat","Dose","Monitor","Follow up"][k]:s;cx.fillText(t,Math.max(m[0]-10,cx.measureText(t).width+6),m[1])});
+/* pathway of the chosen specialty */
+const vis=new Set(R.filter(ok).map(r=>r.i)),path=R.filter(r=>r.sp==sel.sp&&vis.has(r.i)).sort((a,b)=>a.st-b.st||a.i-b.i);
+cx.beginPath();path.forEach((r,i)=>{const p=pr(r.x,r.y,r.z);i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])});cx.strokeStyle=C.ink;cx.lineWidth=1.6;cx.globalAlpha=.65;cx.stroke();cx.globalAlpha=1;
+/* specialty names around the top */
+let last=-1e9;SP.map((s,i)=>{const t=i/SP.length*6.2832,p=pr(Math.sin(t)*1.08,-1,Math.cos(t)*1.08);return{s,p}}).filter(o=>o.p[2]>-.05||o.s==sel.sp).sort((a,b)=>(b.s==sel.sp)-(a.s==sel.sp)||a.p[0]-b.p[0]).forEach((o,i,arr)=>{const me=o.s==sel.sp,sx=arr[0].s==sel.sp?arr[0].p[0]:-1e9;cx.font=`13px ${fnt}`;if(!me){if(o.p[0]+cx.measureText(SHORT[o.s]||o.s).width*.75+8>W)return;if(o.p[0]-last<20||Math.abs(o.p[0]-sx)<22)return;last=o.p[0]}
+const top=pr(1.08*Math.sin(S.yaw),-1,-1.08*Math.cos(S.yaw))[1]-16;cx.save();cx.translate(o.p[0],Math.min(o.p[1],top+4));cx.beginPath();cx.moveTo(0,0);cx.lineTo(0,o.p[1]-Math.min(o.p[1],top+4));cx.strokeStyle=me?C.ink:C.line;cx.lineWidth=1;cx.stroke();cx.translate(3,-6);cx.rotate(-.75);cx.font=`${me?600:400} ${small?12:13}px ${fnt}`;cx.fillStyle=me?C.ink:C.soft;cx.textAlign="left";cx.fillText(SHORT[o.s]||o.s,0,0);cx.restore()});
+/* decisions, far to near */
+hit=R.map(r=>{const p=pr(r.x,r.y,r.z);return{r,x:p[0],y:p[1],d:p[2],f:p[3]}}).sort((a,b)=>(a.r.i==S.sel)-(b.r.i==S.sel)||(a.r.sp==sel.sp)-(b.r.sp==sel.sp)||a.d-b.d);
+for(const h of hit){const on=vis.has(h.r.i),me=h.r.i==S.sel,own=h.r.sp==sel.sp,z=(small?4.4:6)*(R.length>1500?own?.85:.55:1)*h.f*Math.sqrt(S.zoom)*(me?1.6:h.r.i==hov?1.35:1);h.s=z;h.on=on;cx.globalAlpha=on||me?Math.min(1,.62+.38*(h.d+1)/1.6)*(R.length>1500&&!own&&!S.spec&&!S.q?.4:1):.05;shape(h.r.o,h.x,h.y,z+1.6);cx.fillStyle=C.panel;if(on||me)cx.fill();shape(h.r.o,h.x,h.y,z);cx.fillStyle=C[h.r.o];cx.fill();if(me){cx.globalAlpha=1;cx.beginPath();cx.arc(h.x,h.y,z+6,0,7);cx.strokeStyle=C.ink;cx.lineWidth=2;cx.stroke()}}
+cx.globalAlpha=1;$("count").textContent=vis.size==R.length?"Drag to turn, tap a shape to open it":vis.size+" of "+R.length+" shown"}
+const near=(x,y)=>{let b=null,bd=18;for(const h of hit){if(!h.on)continue;const d=Math.hypot(h.x-x,h.y-y)-h.d*3;if(d<bd){bd=d;b=h}}return b};
+const ro=new ResizeObserver(()=>{const b=cv.getBoundingClientRect(),k=Math.min(2,devicePixelRatio||1);if(!b.width)return;W=b.width;H=b.height;cv.width=W*k;cv.height=H*k;cx.setTransform(k,0,0,k,0,0);draw()});ro.observe(cv);
+const pts=new Map();let moved=0,pd=0;
+cv.addEventListener("pointerdown",e=>{S.spin=false;moved=0;pts.set(e.pointerId,[e.clientX,e.clientY]);cv.setPointerCapture(e.pointerId);if(pts.size==2){const[a,b]=[...pts.values()];pd=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+cv.addEventListener("pointermove",e=>{const b=cv.getBoundingClientRect(),q=pts.get(e.pointerId);if(!q){const h=near(e.clientX-b.left,e.clientY-b.top),n=h?h.r.i:-1;if(n!=hov){hov=n;draw()}const t=$("tip");if(h){t.textContent=h.r.q;t.style.display="block";t.style.left=Math.min(h.x+14,W-270)+"px";t.style.top=Math.max(4,h.y-46)+"px"}else t.style.display="none";return}
+const dx=e.clientX-q[0],dy=e.clientY-q[1];moved+=Math.abs(dx)+Math.abs(dy);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size==1){S.yaw+=dx*.006;if(e.pointerType=="mouse")S.pitch=Math.max(.05,Math.min(1.1,S.pitch+dy*.004))}else{const[a,c]=[...pts.values()],d=Math.hypot(a[0]-c[0],a[1]-c[1]);zoom(d/pd);pd=d}draw()});
+const up=e=>{const was=pts.delete(e.pointerId);if(was&&e.type=="pointerup"&&moved<8){const b=cv.getBoundingClientRect(),h=near(e.clientX-b.left,e.clientY-b.top);if(h)pick(h.r.i)}};
+cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);cv.addEventListener("pointerleave",()=>{$("tip").style.display="none";if(hov>=0){hov=-1;draw()}});
+const zoom=f=>{S.zoom=Math.max(.7,Math.min(3,S.zoom*f));S.spin=false;draw()};$("zi").onclick=()=>zoom(1.25);$("zo").onclick=()=>zoom(.8);
+cv.addEventListener("wheel",e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();zoom(e.deltaY<0?1.08:.93)}},{passive:false});
+(function spin(){if(S.spin&&S.view=="map"&&!document.hidden){S.yaw+=.0012;draw()}if(S.spin)requestAnimationFrame(spin)})();
+/* controls */
+function show(v){S.view=v;for(const k of["net","map","grid","list"]){$(k).hidden=k!=v;$("v-"+k).setAttribute("aria-pressed",k==v)}$("tip").style.display="none";detail();other();draw();if(v=="net")fly()}
+for(const k of["net","map","grid","list"])$("v-"+k).onclick=()=>{show(k);location.hash=k};
+const route=()=>{const h=location.hash.slice(1);if(["net","map","grid","list"].includes(h)&&h!=S.view)show(h)};addEventListener("hashchange",route);
+const upd=()=>{S.spin=false;const v=R.filter(ok);if(v.length&&!ok(R[S.sel])){S.sel=v[0].i;detail()}if(S.spec)S.yaw=-SP.indexOf(S.spec)/SP.length*6.2832+.25;if(S.view=="net"){if(S.spec){S.mode="spec";S.fs=S.spec;S.fp=""}detail();fly()}other();draw()};
+$("q").oninput=e=>{S.q=e.target.value.trim();upd()};$("f-spec").onchange=e=>{S.spec=e.target.value;upd()};$("f-mat").onchange=e=>{S.mat=e.target.value;upd()};
+$("key").onclick=e=>{const b=e.target.closest("[data-o]");if(!b)return;const o=b.dataset.o;S.ov[o]=!S.ov[o];if(!Object.values(S.ov).some(Boolean))S.ov={A:1,B:1,C:1};key();$("ov-"+o).focus();upd()};
+$("reset").onclick=()=>{S.q=S.spec=S.mat="";S.mode="all";S.fs=S.fp="";S.ov={A:1,B:1,C:1};S.zoom=1;S.pitch=.4;$("q").value=$("f-spec").value=$("f-mat").value="";key();upd()};
+for(const k of["grid","list"])$(k).onclick=e=>{const b=e.target.closest("[data-i]");if(b){const i=+b.dataset.i;pick(i);const n=$(k).querySelector(`[data-i="${i}"]`);n&&n.focus()}};
+$("copy").onclick=async e=>{const q=s=>'"'+String(s).replace(/"/g,'""')+'"',t=[["decision","specialty","stage","ai_readiness","oversight","inputs","guidance"].join(","),...R.filter(ok).map(r=>[r.q,r.sp,ST[r.st-1],r.m,OV[r.o][0],r.inp.join("; "),r.src.map(s=>(s[0]?s[0]+": ":"")+s[1]).join("; ")].map(q).join(","))].join("\n");try{await navigator.clipboard.writeText(t);e.target.textContent="Copied"}catch{e.target.textContent="Copying was blocked here"}setTimeout(()=>e.target.textContent="Copy the decisions shown as CSV",2500)};
+
+/* network view: medicine, specialties, problems, decisions */
+const nc=$("nv").getContext("2d"),DK={ink:"#efece5",soft:"#aeb0b3",A:"#4b93e0",B:"#b98d10",C:"#d9486a",hub:"#efece5",prob:"#8d97a5",bg:"#0d1117"};
+const fib=(i,n)=>{const y=1-2*(i+.5)/n,t=i*2.39996,q=Math.sqrt(1-y*y);return[Math.cos(t)*q,y,Math.sin(t)*q]};
+const N=[],HUB={},PRB={},CORE={t:"core",p:[0,0,0],n:"Medicine"};N.push(CORE);
+{const cnt=s=>R.filter(r=>r.sp==s).length,big=SP.filter(s=>cnt(s)>40),free=[...SP.keys()],spot={};
+/* spread the deep specialties apart, then fill the rest in order */
+big.forEach((s,k)=>{const want=Math.round((k+.5)*SP.length/big.length)-1;spot[s]=want;free.splice(free.indexOf(want),1)});SP.forEach(s=>{if(spot[s]===undefined)spot[s]=free.shift()});
+SP.forEach(s=>{const d=fib(spot[s],SP.length),deep=big.includes(s),q=SP.length>30?2.55:deep?1.62:1.22,h={t:"spec",n:s,sp:s,c:cnt(s),deep,p:d.map(v=>v*q)};HUB[s]=h;N.push(h);
+const rs=R.filter(r=>r.sp==s),ps=[...new Set(rs.map(r=>r.pr).filter(Boolean))],lone=rs.filter(r=>!r.pr);
+ps.forEach((pr,i)=>{const e=fib(i,ps.length),L=.3+.022*Math.sqrt(ps.length),w=i%2?1:.74,o={t:"prob",n:pr,sp:s,h,p:h.p.map((v,k)=>v+(e[k]*w+d[k]*.25)*L*1.35)};PRB[s+"|"+pr]=o;N.push(o);const ds=rs.filter(r=>r.pr==pr);o.c=ds.length;ds.forEach((r,j)=>{const g=fib(j,ds.length);N.push(r.nd={t:"dec",r,n:r.q,sp:s,h:o,p:o.p.map((v,k)=>v+g[k]*(.055+.008*Math.sqrt(ds.length)))})})});
+lone.forEach((r,j)=>{const g=fib(j,lone.length),L=ps.length?.2:.2;N.push(r.nd={t:"dec",r,n:r.q,sp:s,h,p:h.p.map((v,k)=>v+(g[k]+d[k]*.4)*L)})})})}
+const BR=[];{const by={};Object.values(PRB).forEach(o=>(by[o.n.toLowerCase()]=by[o.n.toLowerCase()]||[]).push(o));Object.values(by).forEach(l=>{for(let i=1;i<l.length;i++)BR.push([l[i-1],l[i],"same problem"])});LK.forEach(l=>BR.push([PRB[l[0]+"|"+l[1]],PRB[l[2]+"|"+l[3]],l[4]]))}
+const V={yaw:.5,pitch:.25,d:8,t:[0,0,0],spin:S.spin};let NW=0,NH=0,nh=[],nhov=null,anim=0;
+const goal=()=>S.mode=="all"?[[0,0,0],NW<560?10.8:9.3]:S.mode=="spec"?[HUB[S.fs].p,HUB[S.fs].deep?2.3:1.25]:S.fp&&PRB[S.fs+"|"+S.fp]?[PRB[S.fs+"|"+S.fp].p,.72]:[HUB[S.fs].p,1.1];
+function fly(now){if(S.view!="net")return;crumb();const[t,d]=goal(),t0=[...V.t],d0=V.d,calm=matchMedia("(prefers-reduced-motion:reduce)").matches,st=performance.now(),id=++anim;V.spin=V.spin&&S.mode=="all";
+if(now||calm){V.t=[...t];V.d=d;return nd()}(function f(n){if(id!=anim)return;const k=Math.min(1,(n-st)/800),e=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;V.t=t0.map((v,i)=>v+(t[i]-v)*e);V.d=d0*Math.pow(d/d0,e);nd();k<1&&requestAnimationFrame(f)})(st)}
+function np(p){const x=p[0]-V.t[0],y=p[1]-V.t[1],z=p[2]-V.t[2],c=Math.cos(V.yaw),s=Math.sin(V.yaw),X=x*c+z*s,Z=-x*s+z*c,cp=Math.cos(V.pitch),sp=Math.sin(V.pitch),Y=y*cp+Z*sp,D=Z*cp-y*sp,w=V.d-D,f=w>.08?Math.min(NW,NH)*1.25/w:0;return[NW/2+X*f,NH/2+Y*f,w,f]}
+const inF=n=>S.mode=="all"||n.sp==S.fs&&(S.mode=="spec"||!S.fp||n.t=="spec"||n.n==S.fp||n.h&&n.h.n==S.fp);
+function nd(){if(S.view!="net"||!NW)return;const g=nc,fn='"Public Sans",system-ui,sans-serif';g.clearRect(0,0,NW,NH);
+for(const n of N){const q=np(n.p);n.x=q[0];n.y=q[1];n.w=q[2];n.f=q[3];n.on=n.t=="dec"?ok(n.r):true;n.fo=inF(n)}
+const near=w=>Math.max(.12,Math.min(1,1.25-(w-V.d+.9)*.34));
+g.lineWidth=1;for(const n of N){const h=n.t=="spec"?CORE:n.h;if(!h||!n.f||!h.f)continue;const sel=n.t=="dec"&&S.mode=="dec"&&n.r.i==S.sel;g.globalAlpha=(n.t=="dec"&&!n.on?.03:n.fo?n.t=="spec"?.3:.42:.09)*near(n.w);g.strokeStyle=sel?DK.ink:n.t=="dec"?DK[n.r.o]:DK.prob;g.lineWidth=sel?2:n.t=="dec"?.8:1;g.beginPath();g.moveTo(h.x,h.y);g.lineTo(n.x,n.y);g.stroke()}
+g.setLineDash([5,5]);g.lineWidth=1.5;g.strokeStyle=DK.ink;for(const[a,b]of BR){if(!a.f||!b.f)continue;const hot=S.mode!="all"&&(a.sp==S.fs||b.sp==S.fs)&&(!S.fp||a.n==S.fp||b.n==S.fp);g.globalAlpha=hot?(S.mode=="spec"?.3:.75):S.mode=="all"?.13:.04;const mx=(a.x+b.x)/2+(b.y-a.y)*.12,my=(a.y+b.y)/2-(b.x-a.x)*.12;g.beginPath();g.moveTo(a.x,a.y);g.quadraticCurveTo(mx,my,b.x,b.y);g.stroke()}g.setLineDash([]);
+nh=N.filter(n=>n.f&&n.x>-60&&n.x<NW+60&&n.y>-60&&n.y<NH+60).sort((a,b)=>b.w-a.w);if(S.mode=="dec"){const i=nh.findIndex(n=>n.t=="dec"&&n.r.i==S.sel);i>=0&&nh.push(...nh.splice(i,1))}
+const lab=[];for(const n of nh){const k=Math.pow(n.f/150,.62);let z=n.t=="core"?9*k:n.t=="spec"?(n.deep?8:5.5)*k:n.t=="prob"?2.8*k:2.9*k;z=Math.max(n.t=="dec"?1.5:2,Math.min(n.t=="dec"?11:20,z));const sel=n.t=="dec"&&S.mode=="dec"&&n.r.i==S.sel;if(sel)z*=1.5;if(n==nhov)z*=1.3;n.z=z;g.globalAlpha=n.t=="dec"&&!n.on?.06:n.fo?near(n.w):.2*near(n.w);g.fillStyle=n.t=="dec"?DK[n.r.o]:n.t=="prob"?DK.prob:DK.hub;
+if(n.t=="dec"){const o=n.r.o;g.beginPath();if(o=="A")g.rect(n.x-z*.88,n.y-z*.88,z*1.76,z*1.76);else if(o=="B")g.arc(n.x,n.y,z,0,7);else{g.moveTo(n.x,n.y-z*1.2);g.lineTo(n.x+z*1.12,n.y+z*.84);g.lineTo(n.x-z*1.12,n.y+z*.84);g.closePath()}g.fill()}else{g.beginPath();g.arc(n.x,n.y,z,0,7);g.fill()}
+if(sel){g.globalAlpha=1;g.strokeStyle=DK.ink;g.lineWidth=2;g.beginPath();g.arc(n.x,n.y,z+5,0,7);g.stroke()}
+const want=n.t=="core"?S.mode=="all":n.t=="spec"?n.fo||S.mode=="all":n.t=="prob"?S.mode!="all"&&n.fo:n.fo&&n.on&&S.fp&&S.mode!="spec"&&n.h.n==S.fp;if(want||n==nhov)lab.push(n)}
+/* labels, most important first, skipping any that would collide */
+const rk={core:0,spec:1,prob:2,dec:3},box=[];lab.sort((a,b)=>(b==nhov)-(a==nhov)||(b.t=="prob"&&b.n==S.fp)-(a.t=="prob"&&a.n==S.fp)||rk[a.t]-rk[b.t]||(b.deep?1:0)-(a.deep?1:0)||a.w-b.w);
+for(const n of lab){const big=n.t=="core"||n.t=="spec",px=n.t=="spec"&&n.deep||n.t=="core"?16:big?13:13;let t=n.t=="spec"?(NW<560?SHORT[n.n]||n.n:n.n):n.n;if(n.t=="dec"&&t.length>46)t=t.slice(0,44).replace(/\s\S*$/,"")+"…";g.font=`${big&&(n.deep||n.t=="core")||n.n==S.fp?600:400} ${px}px ${fn}`;const w=g.measureText(t).width;let x=n.x+n.z+6;if(x+w>NW-6)x=n.x-n.z-6-w;const b=[x-3,n.y-px*.75,x+w+3,n.y+px*.75];if(b[0]<0||b[1]<(S.mode=="all"?4:52)||b[3]>NH-4||n!=nhov&&box.some(c=>b[0]<c[2]&&b[2]>c[0]&&b[1]<c[3]&&b[3]>c[1]))continue;box.push(b);g.globalAlpha=.72;g.fillStyle=DK.bg;g.fillRect(b[0],b[1],b[2]-b[0],b[3]-b[1]);g.globalAlpha=n.fo?Math.max(.6,near(n.w)):.5;g.fillStyle=big||n==nhov||n.n==S.fp?DK.ink:DK.soft;g.textBaseline="middle";g.textAlign="left";g.fillText(t,x,n.y)}
+g.globalAlpha=1}
+function crumb(){const c=[["all","Medicine"]];if(S.mode!="all"){c.push(["spec",S.fs]);if(S.fp)c.push(["prob",S.fp])}$("crumb").innerHTML=c.map((x,i)=>i==c.length-1&&S.mode!="dec"?`<span>${esc(x[1])}</span>`:`<button data-m="${x[0]}">${esc(x[1])}</button>`).join("<i aria-hidden=true>›</i>")}
+function go(m,sp,pr){S.mode=m;S.fs=sp||"";S.fp=pr||"";V.spin=false;detail();$("d").scrollTop=0;fly()}
+$("crumb").onclick=e=>{const b=e.target.closest("[data-m]");if(b){const m=b.dataset.m;go(m,m=="all"?"":S.fs,m=="prob"?S.fp:"")}};
+function hubPanel(){const v=R.filter(ok),li=(a,n,x,m)=>`<li><button ${a}>${m||""}${esc(n)}<b>${x}</b></button></li>`;let h;
+if(S.mode=="all")h=`<div class="where">Start here</div><h2>Medicine</h2><p>Pick a specialty, or tap its dot. The number is how many decisions it holds.</p><ul class="pick" style="margin-top:14px">${SP.map(s=>li(`data-s="${esc(s)}"`,s,v.filter(r=>r.sp==s).length)).join("")}</ul>`;
+else if(S.mode=="spec"){const rs=v.filter(r=>r.sp==S.fs),al=v.filter(r=>r.al.includes(S.fs)),ps=[...new Set(rs.map(r=>r.pr).filter(Boolean))].sort((a,b)=>a.localeCompare(b)),lone=rs.filter(r=>!r.pr);h=`<div class="where">Specialty</div><h2>${esc(S.fs)}</h2><p>${rs.length} decisions${ps.length?` across ${ps.length} clinical problems`:", a first sketch"}.</p>${ps.length?`<h3>Clinical problems</h3><ul class="pick">${ps.map(p=>li(`data-p="${esc(p)}"`,p,rs.filter(r=>r.pr==p).length)).join("")}</ul>`:""}${lone.length?`<h3>${ps.length?"General decisions":"Decisions"}</h3><ul class="pick">${lone.map(r=>li(`data-i="${r.i}"`,r.q,"",mark(r.o))).join("")}</ul>`:""}${al.length?`<h3>Shared, kept under another specialty</h3><ul class="pick">${al.map(r=>li(`data-i="${r.i}"`,r.q,"",mark(r.o))).join("")}</ul>`:""}`}
+else{const rs=v.filter(r=>r.sp==S.fs&&r.pr==S.fp).sort((a,b)=>a.st-b.st),sh=BR.filter(b=>b.slice(0,2).some(o=>o.sp==S.fs&&o.n==S.fp)).map(b=>[b[0].sp==S.fs&&b[0].n==S.fp?b[1]:b[0],b[2]]);h=`<div class="where">${esc(S.fs)}</div><h2>${esc(S.fp)}</h2><h3>Decisions, in order of care</h3><ul class="pick">${rs.map(r=>li(`data-i="${r.i}"`,r.q,"",mark(r.o))).join("")}</ul>${sh.length?`<h3>Linked problems elsewhere</h3><ul class="pick">${sh.map(([o,w])=>li(`data-s="${esc(o.sp)}" data-p="${esc(o.n)}"`,`${o.n} (${SHORT[o.sp]||o.sp}): ${w}`,o.c)).join("")}</ul>`:""}`}
+$("d").innerHTML=h}
+$("d").addEventListener("click",e=>{const b=e.target.closest(".pick button");if(!b)return;const D=b.dataset;D.i!==undefined?pick(+D.i):D.p!==undefined?go("prob",D.s||S.fs,D.p):go("spec",D.s)});
+const no=new ResizeObserver(()=>{const b=$("nv").getBoundingClientRect(),k=Math.min(2,devicePixelRatio||1);if(!b.width)return;const first=!NW;NW=b.width;NH=b.height;$("nv").width=NW*k;$("nv").height=NH*k;nc.setTransform(k,0,0,k,0,0);first?fly(1):nd()});no.observe($("nv"));
+{const el=$("nv"),P=new Map();let mv=0,pd=0;const at=(x,y)=>{let b=null,bd=14;for(const n of nh){if(n.t=="dec"&&!n.on)continue;const d=Math.hypot(n.x-x,n.y-y)-n.z-(n.fo?3:0)-(n.t=="spec"?4:0);if(d<bd){bd=d;b=n}}return b},zm=f=>{anim++;V.spin=false;V.d=Math.max(.35,Math.min(13,V.d*f));nd()};
+el.addEventListener("pointerdown",e=>{V.spin=false;anim++;mv=0;P.set(e.pointerId,[e.clientX,e.clientY]);el.setPointerCapture(e.pointerId);if(P.size==2){const[a,b]=[...P.values()];pd=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+el.addEventListener("pointermove",e=>{const b=el.getBoundingClientRect(),q=P.get(e.pointerId);if(!q){const h=at(e.clientX-b.left,e.clientY-b.top);el.style.cursor=h?"pointer":"";if(h!=nhov){nhov=h;V.spin||nd()}const t=$("tip");if(h&&h.t=="dec"){t.textContent=h.n;t.style.display="block";t.style.left=Math.max(4,Math.min(h.x+14,NW-270))+"px";t.style.top=Math.max(4,h.y-52)+"px"}else t.style.display="none";return}
+const dx=e.clientX-q[0],dy=e.clientY-q[1];mv+=Math.abs(dx)+Math.abs(dy);P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size==1){V.yaw+=dx*.006;V.pitch=Math.max(-1.4,Math.min(1.4,V.pitch+dy*.005));nd()}else{const[a,c]=[...P.values()],d=Math.hypot(a[0]-c[0],a[1]-c[1]);if(d)zm(pd/d);pd=d}});
+const up=e=>{const w=P.delete(e.pointerId);if(w&&e.type=="pointerup"&&mv<8){const b=el.getBoundingClientRect(),h=at(e.clientX-b.left,e.clientY-b.top);if(!h)return;$("tip").style.display="none";h.t=="core"?go("all"):h.t=="spec"?go("spec",h.sp):h.t=="prob"?go("prob",h.sp,h.n):pick(h.r.i)}};el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);el.addEventListener("pointerleave",()=>{$("tip").style.display="none";nhov=null;nd()});
+el.addEventListener("wheel",e=>{e.preventDefault();zm(Math.exp(Math.max(-60,Math.min(60,e.deltaY))*.004))},{passive:false});$("ni").onclick=()=>zm(.75);$("no").onclick=()=>zm(1.33);
+$("nf").onclick=()=>{const x=document.fullscreenElement?document.exitFullscreen():$("net").requestFullscreen&&$("net").requestFullscreen();x&&x.catch&&x.catch(()=>{$("nf").hidden=true})}}
+(function sp(){if(V.spin&&S.view=="net"&&!document.hidden){V.yaw+=.0011;nd()}if(V.spin)requestAnimationFrame(sp)})();
+
+const mo=new MutationObserver(()=>{cols();draw()});mo.observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});matchMedia("(prefers-color-scheme:dark)").addEventListener("change",()=>{cols();draw()});
+cols();key();detail();route();draw();fly(1);document.fonts&&document.fonts.ready.then(draw);
+}
+</script></body></html>

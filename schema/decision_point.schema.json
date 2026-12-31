@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clinical decision point",
+  "type": "object",
+  "required": [
+    "id",
+    "specialty",
+    "stage",
+    "stage_name",
+    "kind",
+    "kind_name",
+    "question",
+    "inputs",
+    "ai_task",
+    "maturity",
+    "oversight",
+    "sources",
+    "jurisdiction",
+    "status",
+    "reviewed_by",
+    "problem",
+    "options",
+    "fda_example"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]+-[0-9]{3,}$"
+    },
+    "specialty": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9
+    },
+    "stage_name": {
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "info",
+        "eval",
+        "prob",
+        "drug",
+        "proc",
+        "legal",
+        "contact",
+        "advice",
+        "goal",
+        "defer"
+      ]
+    },
+    "kind_name": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\?$"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "ai_task": {
+      "enum": [
+        "recommend",
+        "predict",
+        "classify",
+        "detect",
+        "segment",
+        "optimise",
+        "extract",
+        "retrieve"
+      ]
+    },
+    "maturity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "oversight": {
+      "enum": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "topic"
+        ],
+        "properties": {
+          "key": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "topic": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "url": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "stale": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "jurisdiction": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "US",
+          "CA"
+        ]
+      }
+    },
+    "jurisdiction_note": {
+      "type": "string"
+    },
+    "fda_example": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "challenged",
+        "specialist",
+        "sourced",
+        "reviewed"
+      ]
+    },
+    "reviewed_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "problem": {
+      "type": "string"
+    },
+    "options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
