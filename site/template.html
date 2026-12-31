@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clinical Decision Atlas</title>
+<meta name="claude:search" content="Landing page for the Clinical Decision Atlas, a map of the choices doctors make. It opens on thousands of dots that fly between four pictures: a network, a layered cylinder, three groups by who should decide, and a world map of hospitals. Below are the full interactive maps, a guess-who-decides quiz, the vision, and how far to trust it. Dark opening, then paper or night sections.">
+<meta name="description" content="A map of the decisions doctors make, so we can build the right tool for each one.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12151a);--ink:light-dark(#1b1a18,#efece5);--soft:light-dark(#5c5850,#aeb0b3);--line:light-dark(#d9d4c8,#343a43);--panel:light-dark(#f1ede4,#1b2027);--A:light-dark(#2a78d6,#4b93e0);--B:light-dark(#b88300,#c89a1c);--C:light-dark(#c2392b,#e25577)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.012em}
+h2{font-size:clamp(32px,4.2vw,52px)}h3{font-size:25px;line-height:1.15}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px}
+:focus-visible{outline:3px solid var(--A);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(16px,4vw)}.in{max-width:1240px;margin:auto}.soft{color:var(--soft)}
+svg.m{width:1em;height:1em;flex:none;vertical-align:-.12em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{--soft:#a9adb3;--line:#30363e;--A:#4b93e0;--B:#c89a1c;--C:#e25577;color-scheme:dark;position:relative;background:#0b0e12;color:#f3f0e9;overflow:hidden}
+#sky{position:absolute;inset:0;width:100%;height:100%;cursor:default}
+.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);column-gap:40px;grid-template-rows:auto 1fr;min-height:min(100vh,860px);padding:0 max(16px,4vw);max-width:1500px;pointer-events:none}.hero .in>*{pointer-events:auto}
+.hero nav{grid-column:1/-1;display:flex;align-items:center;gap:26px;padding:18px 0;font-size:15px}.hero nav a{text-decoration:none;padding:10px 0}.hero nav a:hover{text-decoration:underline}
+.logo{display:flex;align-items:center;gap:9px;font:500 20px Newsreader,Georgia,serif;margin-right:auto}.logo svg{width:13px;height:13px}
+.say{align-self:center;padding:12px 0 56px}.say h1{font-size:clamp(38px,4.05vw,60px)}.say>p{margin:18px 0 24px;font-size:18px;color:#d5d2cb;max-width:44ch}
+.win{pointer-events:none!important;min-height:420px}
+.tour{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.tour li{border-bottom:1px solid var(--line);position:relative}
+.tour button{display:block;width:100%;border:0;border-radius:0;text-align:left;padding:13px 0;color:var(--soft)}.tour b{font-weight:600;display:block}.tour span{display:none;font-size:16px;line-height:1.45;margin-top:3px;color:#d5d2cb}
+.tour [aria-pressed=true]{color:#fff}.tour [aria-pressed=true] span{display:block}.tour i{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#f3f0e9}.tour .go i{width:100%;transition:width var(--t,6s) linear}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid #59606a}.cta a:first-child{background:#f3f0e9;color:#0b0e12;border-color:#f3f0e9}
+#tip{position:absolute;pointer-events:none;background:#f3f0e9;color:#0b0e12;font-size:14px;padding:5px 11px;border-radius:6px;white-space:nowrap}[hidden]{display:none!important}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;min-height:0}.hero nav a:not(.logo){display:none}.hero nav a.keep{display:block}.say{display:contents}.say h1{order:1;padding-top:14px}.say>p{order:2;margin:14px 0 0;font-size:17px}.win{order:3;height:min(96vw,54vh);min-height:300px;margin-top:10px}.tour{order:4;margin:8px calc(-1*max(16px,4vw)) 0;padding:0 max(16px,4vw) 6px;border:0;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity}.tour li{flex:0 0 72%;max-width:320px;border:0;border-top:2px solid var(--line);scroll-snap-align:center}.tour i{top:-2px;bottom:auto}.tour span,.tour button span{display:block;opacity:.75}.tour [aria-pressed=true]{box-shadow:0 -2px 0 #f3f0e9}.cta{order:5;margin:22px 0 44px}.hero nav{order:0}}
+</style>
+<header class="hero"><canvas id="sky" role="img" aria-label="Every decision in the Atlas drawn as a dot. The dots rearrange into a network, layers, three groups by who should decide, and a world map of hospitals. The text beside it says what each picture shows."></canvas>
+<div class="in">
+<nav aria-label="Page"><a class="logo keep" href="#top"><svg viewBox="0 0 16 16" fill="var(--A)" aria-hidden="true"><path d="M1 1h14v14H1z"/></svg><svg viewBox="0 0 16 16" fill="var(--B)" aria-hidden="true"><circle cx="8" cy="8" r="7.5"/></svg><svg viewBox="0 0 16 16" fill="var(--C)" aria-hidden="true"><path d="M8 .5 16 15H0z"/></svg>&nbsp;Clinical Decision Atlas</a><a href="#explore">Maps</a><a href="#vision">Vision</a><a href="#decide">Try one</a><a href="#trust">How sure are we?</a><a class="keep" href="https://github.com/abrahamnash/clinical-decision-atlas">GitHub</a></nav>
+<div class="say"><h1>Medicine is a chain of decisions. We’re mapping all of them.</h1>
+<p>Scan or wait? Operate or treat with drugs? Send home or keep in? Find each choice first, and you can see where AI could help and where it shouldn’t decide.</p>
+<ol class="tour" id="tour">
+<li><button aria-pressed="true" data-k="0"><b>By specialty</b><span>Each dot is one decision, gathered around its clinical problem and specialty. There are <!--N--> so far.</span></button><i></i></li>
+<li><button aria-pressed="false" data-k="1"><b>Through the patient’s journey</b><span>The same decisions in layers, from screening at the top to follow-up at the bottom.</span></button><i></i></li>
+<li><button aria-pressed="false" data-k="2"><b>By who should decide</b><span>Our first estimate: a clinician should make <!--NC--> of these choices. AI could act alone, with checks, on <!--NA-->.</span></button><i></i></li>
+<li><button aria-pressed="false" data-k="3"><b>Around the world</b><span>Now each dot is a study of clinical AI in one city. <!--NS--> are running, in <!--NCITY--> cities.</span></button><i></i></li>
+</ol>
+<div class="cta"><a href="#explore">Open the maps</a><a href="#vision">Read the vision</a></div></div>
+<div class="win" id="win"></div></div><div id="tip" hidden></div></header>
+<main id="top">
+
+<style>
+.ex .band{padding-top:clamp(44px,5vw,72px)}.ex .top{padding-bottom:26px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}.ex p{margin-top:14px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.frame{position:relative;height:min(900px,94vh);border-block:1px solid var(--line);background:var(--panel)}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.frame p{position:absolute;inset:40% 0 auto;text-align:center;max-width:none;color:var(--soft)}
+.foot{padding:12px max(16px,4vw);display:flex;gap:10px 26px;flex-wrap:wrap;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.frame{height:86vh}}
+</style>
+<section class="ex" id="explore"><div class="band" style="padding-bottom:0"><div class="in top"><div><h2>Open the maps</h2><p class="soft">Tap a dot to fly in. Each decision shows its options, what it depends on, and the documents behind it.</p></div>
+<div class="tabs" id="tabs" role="group" aria-label="Which map"><button data-v="net" aria-pressed="true">Network</button><button data-v="map" aria-pressed="false">Layers</button><button data-v="grid" aria-pressed="false">Grid</button><button data-v="list" aria-pressed="false">List</button><button data-v="hosp" aria-pressed="false">Hospitals</button></div></div></div>
+<div class="frame" id="frame"><p id="wait">Loading the map</p><iframe id="f-atlas" name="embed" title="The Atlas: every decision, as a network, layers, grid or list"></iframe><iframe id="f-hosp" name="embed" title="World map of hospitals testing clinical AI" hidden></iframe></div>
+<div class="foot"><span id="hint">Hold Ctrl or ⌘ and scroll to zoom.</span><button id="full" style="min-height:0;border:0;padding:0;text-decoration:underline;text-underline-offset:4px">Fill the screen</button></div></section>
+
+<style>
+.vis{background:var(--panel)}.vis .lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:28px 72px;align-items:end}.vis .lead p{font-size:20px;line-height:1.5}
+.path{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.path li{padding:26px 26px 0 0;border-top:2px solid var(--line);position:relative}.path li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--panel);border:2px solid var(--soft)}
+.path .done{border-color:var(--ink)}.path .done::before{background:var(--ink);border-color:var(--ink)}.path p{margin-top:8px;font-size:16px;color:var(--soft)}.path small{display:block;margin-top:10px;font-size:15px;font-weight:600}
+@media(max-width:860px){.vis .lead,.path{grid-template-columns:minmax(0,1fr)}.path li{border-top:0;border-left:2px solid var(--line);padding:0 0 28px 24px}.path li::before{left:-8px;top:4px}.path .done{border-color:var(--ink)}}
+</style>
+<section class="band vis" id="vision"><div class="in"><div class="lead"><h2>Most medical AI starts with a model. We start with the decision.</h2>
+<p>A model that reads a scan well still has to change what happens next. So we list the choices first, see what each one turns on, and ask who should make it. Only then is it worth building a tool.</p></div>
+<ol class="path"><li class="done"><h3>Map</h3><p>Find every decision, its options and what it depends on.</p><small>First drafts done in 37 specialties</small></li><li><h3>Choose</h3><p>Ask clinicians where patients are harmed or delayed.</p><small>Next: clinicians review the map</small></li><li><h3>Build</h3><p>Make one tool for one decision, and explain it in words a clinician can use.</p><small>Not started</small></li><li><h3>Prove</h3><p>Test whether patients do better, then correct the map.</p><small>Not started</small></li></ol></div></section>
+
+<style>
+.quiz{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px 80px}.quiz>div>p{margin-top:16px}.score{margin-top:22px;font-weight:600}
+.card h3{font-size:clamp(27px,3vw,38px);line-height:1.12;min-height:3.4em}.pick{display:grid;gap:10px;margin-top:22px}.pick button{display:flex;align-items:center;gap:14px;text-align:left;min-height:60px;border-radius:12px;padding:8px 20px;font-size:18px}.pick svg{width:20px;height:20px}.pick button:not(:disabled):hover{border-color:var(--ink)}.pick button:disabled{cursor:default;color:var(--soft)}.pick .is{color:var(--ink)!important;border:2px solid var(--ink);background:var(--panel)}.pick em{margin-left:auto;font-style:normal;font-size:15px}
+.ans{margin-top:20px;font-size:16px;min-height:200px}.ans dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px}.ans dt{color:var(--soft)}.ans dd{margin:0}.ans button{margin-top:20px;background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+@media(max-width:860px){.quiz{grid-template-columns:minmax(0,1fr)}.card h3{min-height:0}.pick em{font-size:14px}}
+</style>
+<section class="band" id="decide"><div class="in quiz"><div><h2>Would you let AI decide?</h2><p class="soft">Real decisions from the Atlas. Make your call, then see ours. Ours is an estimate by AI agents, and the part most worth arguing about.</p><p class="score" id="score" aria-live="polite"></p></div>
+<div class="card"><h3 id="q"></h3><div class="pick" id="pick"></div><div class="ans" id="ans" aria-live="polite"></div></div></div></section>
+
+<style>
+.gap{background:#0b0e12;color:#f3f0e9;--soft:#a9adb3;color-scheme:dark}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 72px;margin-top:44px}.big{font:400 clamp(84px,13vw,176px)/.86 Newsreader,Georgia,serif;letter-spacing:-.04em;display:block}.bar{height:12px;background:#2a3038;margin:22px 0 14px}.bar i{display:block;height:100%;background:#f3f0e9}.two .c .bar i{background:#e25577}.gap .end{margin-top:44px;color:var(--soft)}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gap"><div class="in"><h2>Doctors choose. Most shared AI code only sees.</h2><div class="two"><div><b class="big"><!--PCH-->%</b><div class="bar"><i style="width:<!--PCH-->%"></i></div><p>of the decisions we mapped are about choosing a test or a treatment.</p></div><div class="c"><b class="big">2%</b><div class="bar"><i style="width:2%"></i></div><p>of the open code projects we found (22 of 1,294) come from a paper whose title is about choosing. Most spot something, such as a tumor on a scan.</p></div></div><p class="end">Both counts come from computer sorting of titles and labels, so read them as rough. The method is in the <a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape">landscape study</a>.</p></div></section>
+
+<style>
+.sure{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px 80px}.sure>div>p{margin-top:16px}.rows{display:grid;gap:22px;align-content:start;position:relative}.rows div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}.rows b{font:500 28px/1 Newsreader,Georgia,serif}.rows u{grid-column:1/-1;height:14px;background:var(--panel);text-decoration:none;position:relative}.rows u i{position:absolute;inset:0 auto 0 0;background:var(--ink)}.rows u::after{content:"";position:absolute;left:90%;top:-5px;bottom:-5px;border-left:2px solid var(--C)}.rows .old i{background:var(--soft)}.rows p{font-size:15px;color:var(--soft)}
+.warn{margin-top:26px;padding:18px 22px;border:2px solid var(--C);border-radius:12px;font-weight:600}
+@media(max-width:860px){.sure{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="trust"><div class="in sure"><div><h2>How sure are we?</h2><p>Trust it for which decisions exist. Don’t rely on the details yet. AI agents wrote and checked everything here, and about one decision in six probably needs a change, usually a missing option.</p><p class="warn">No clinician has reviewed it. Don’t use it for patient care.</p></div>
+<div class="rows"><div class="old"><span>First version, 68 decisions judged blind</span><b>60%</b><u><i style="width:60%"></i></u></div><div><span>Now, 148 decisions judged blind</span><b>82%</b><u><i style="width:82%"></i></u></div><div><span>Reviewed by a clinician</span><b>0%</b><u><i style="width:0"></i></u></div><p>The first two bars show the share that fresh AI judges called right. They called none wrong; the rest needed a change. The red line is our bar, 90%.</p></div></div></section>
+
+<style>
+.join{background:var(--panel)}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 56px;margin-top:40px}.three p{margin:10px 0 14px;font-size:16px;color:var(--soft)}
+footer{padding:28px max(16px,4vw);font-size:15px;color:var(--soft);background:var(--panel);border-top:1px solid var(--line)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band join"><div class="in"><h2>Help us get it right</h2><div class="three"><div><h3>You’re a clinician</h3><p>Open your specialty and find one decision that is wrong or missing. Ten minutes of yours beats another AI agent.</p><a href="https://github.com/abrahamnash/clinical-decision-atlas/issues/new">Report a decision</a></div><div><h3>You build AI</h3><p>Pick a decision and check whether a tool exists. If it doesn’t, that may be your project.</p><a href="https://github.com/abrahamnash/ai-cdss-toolkit">See the toolkit</a></div><div><h3>You study AI</h3><p>Take the data. Every decision has a permanent ID, so your work can point to the choice it helps.</p><a href="https://github.com/abrahamnash/clinical-decision-atlas/tree/main/data">Get the data</a></div></div></div></section>
+</main><footer><div class="in"><span>Clinical Decision Atlas, version 0.4</span><span>Data: CC BY 4.0. Code: MIT</span><span>US guidance first, then Canadian</span></div></footer>
+
+<script>
+{
+const D=/*SITE*/null;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),fmt=n=>n.toLocaleString("en-US");
+const slug=s=>s.toLowerCase().replace(/[^a-z]+/g,"-").replace(/^-|-$/g,""),calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const mark=o=>`<svg class="m" viewBox="0 0 16 16" aria-hidden="true" fill="var(--${o})">${o=="A"?'<path d="M2 2h12v12H2z"/>':o=="B"?'<circle cx="8" cy="8" r="7"/>':'<path d="M8 1 15.5 14.5H.5z"/>'}</svg>`;
+
+/* ---------- the flying dots ---------- */
+/* D.p: four characters a decision: specialty (base 36, two), stage, readiness*3+oversight */
+const n=D.p.length/4,sp=new Uint8Array(n),st=new Uint8Array(n),rd=new Uint8Array(n),ov=new Uint8Array(n);
+for(let i=0;i<n;i++){sp[i]=parseInt(D.p.substr(i*4,2),36);st[i]=+D.p[i*4+2];const v=parseInt(D.p[i*4+3],36);rd[i]=v/3|0;ov[i]=v%3}
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const S=D.s.length,fib=(i,m)=>{const y=1-2*(i+.5)/m,t=i*2.39996,q=Math.sqrt(1-y*y);return[Math.cos(t)*q,y,Math.sin(t)*q]};
+const A3=new Float32Array(n*3),L3=new Float32Array(n*3),DC=new Float32Array(n*2),GO=new Float32Array(n*2),late=new Float32Array(n),cnt=new Array(S).fill(0),oc=[0,0,0];
+for(let i=0;i<n;i++){cnt[sp[i]]++;oc[ov[i]]++;late[i]=rnd()}
+/* the network, built as in the full map: medicine, specialties, clinical problems, decisions */
+const hub=D.s.map((_,i)=>fib(i,S).map(v=>v*.76)),PB=[],PS=[],own=new Uint16Array(n);
+{const np=new Array(S).fill(0),k=new Array(S).fill(0),first=[];let i=0;for(const r of D.r){np[sp[i]]++;first.push(i);i+=r}
+D.r.forEach((r,q)=>{const f=first[q],s=sp[f],e=fib(k[s]++,np[s]),L=(.3+.022*Math.sqrt(np[s]))*1.35/3.35,w=k[s]%2?1:.74,c=hub[s].map((v,a)=>v+(e[a]*w+v/.76*.25)*L);PB.push(c);PS.push(s);for(let j=0;j<r;j++){const g=fib(j,r);own[f+j]=q;for(let a=0;a<3;a++)A3[(f+j)*3+a]=c[a]+g[a]*(.02+.0045*Math.sqrt(r))}})}
+{const cell={},RAD=[1,.77,.54,.31];for(let i=0;i<n;i++){const s=sp[i];
+const c=cell[s+"|"+st[i]+"|"+rd[i]]=(cell[s+"|"+st[i]+"|"+rd[i]]||0)+1,u=Math.sqrt(rnd()),a=(s+.42*u*Math.cos(c*2.4))/S*6.2832,q=RAD[rd[i]]+.09*u*Math.sin(c*2.4);L3[i*3]=Math.sin(a)*q;L3[i*3+2]=Math.cos(a)*q;L3[i*3+1]=(st[i]-5)/4+.085*Math.sin(c*1.7)}}
+/* who decides: three discs, equal space for each dot */
+{const k=[0,0,0];for(let i=0;i<n;i++){const j=k[ov[i]]++,r=Math.sqrt(j+.5),t=j*2.39996;DC[i*2]=Math.cos(t)*r;DC[i*2+1]=Math.sin(t)*r}}
+/* the world: one dot for each study at each city */
+const pin=new Int16Array(n).fill(-1);{let i=0;const ord=[...Array(n).keys()].sort((a,b)=>late[a]-late[b]);D.h.cities.forEach((c,ci)=>{for(let j=0;j<c[2]&&i<n;j++,i++){const k=ord[i],r=Math.sqrt(j)*.62,t=j*2.39996;pin[k]=ci;GO[k*2]=Math.cos(t)*r;GO[k*2+1]=Math.sin(t)*r}})}
+const mer=y=>Math.log(Math.tan(Math.PI/4+Math.max(-56,Math.min(76,y))*Math.PI/360))*180/Math.PI,M0=mer(-56),M1=mer(76);
+const cv=$("sky"),g=cv.getContext("2d"),COL=["#4b93e0","#c89a1c","#e25577"],RGB=[[75,147,224],[200,154,28],[226,85,119]],STG=["Prevent and screen","Triage","Choose tests","Diagnose","Judge risk and stage","Choose treatment","Dose and deliver","Monitor","Follow up"];
+let W=0,H=0,X=0,Y=0,w=0,h=0,yaw=.4,now=0,from=0,to=0,t0=-1e9,seen=true,labs=[],raf=0;const DUR=1700,sx=new Float32Array(n),sy=new Float32Array(n),sa=new Float32Array(n);
+function size(){const b=cv.parentNode.getBoundingClientRect(),r=$("win").getBoundingClientRect(),k=Math.min(2,devicePixelRatio||1);W=b.width;H=b.height;X=r.left-b.left;Y=r.top-b.top;w=r.width;h=r.height;cv.width=W*k;cv.height=H*k;g.setTransform(k,0,0,k,0,0);draw()}
+/* where dot i sits in picture k: x, y, brightness */
+const o3=[0,0,0];
+function at(k,i){if(k==0){const c=Math.cos(yaw),s=Math.sin(yaw),x=A3[i*3]*c+A3[i*3+2]*s,z=-A3[i*3]*s+A3[i*3+2]*c,y=A3[i*3+1]*.97+z*.24,d=z*.97-A3[i*3+1]*.24,f=4/(4-d),u=Math.min(w*.47,h*.45);o3[0]=X+w/2+x*u*f;o3[1]=Y+h/2+y*u*f;o3[2]=.28+.72*(d+1)/2}
+else if(k==1){const c=Math.cos(yaw),s=Math.sin(yaw),x=L3[i*3]*c+L3[i*3+2]*s,z=-L3[i*3]*s+L3[i*3+2]*c,y=L3[i*3+1]*.93+z*.27,f=6/(6-z),u=Math.min(w*(w<560?.37:.36),h*.62),v=h*.38;o3[0]=X+w*(w<560?.58:.62)+x*u*f;o3[1]=Y+h/2+y*v*f;o3[2]=.3+.7*(z+1)/2}
+else if(k==2){const q=disc(),o=ov[i];o3[0]=q.x[o]+DC[i*2]*q.s;o3[1]=q.y+DC[i*2+1]*q.s;o3[2]=.9}
+else{const p=pin[i];if(p<0){o3[0]=X+w/2+(A3[i*3])*w*.7;o3[1]=Y+h/2+A3[i*3+1]*h*.7;o3[2]=0}else{const q=globe(),c=D.h.cities[p];o3[0]=q.x+(c[1]+170)*q.s+GO[i*2]*q.r;o3[1]=q.y+(M1-mer(c[0]))*q.s+GO[i*2+1]*q.r;o3[2]=1}}}
+function disc(){const r=oc.map(Math.sqrt),gap=Math.max(16,w*.04),s=Math.min((w-gap*2-16)/(2*(r[0]+r[1]+r[2])),h*.4/r[2]),tot=2*s*(r[0]+r[1]+r[2])+gap*2,x0=X+(w-tot)/2,a=x0+r[0]*s,b=x0+2*r[0]*s+gap+r[1]*s,c=x0+2*(r[0]+r[1])*s+gap*2+r[2]*s;return{x:[a,b,c],y:Y+h*.47,s,r}}
+function globe(){const s=Math.min(w/350,h*.94/(M1-M0));return{s,x:X+(w-350*s)/2,y:Y+(h-(M1-M0)*s)/2,r:Math.max(.9,s*.95)}}
+const ease=k=>k<0?0:k>1?1:k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,vis=k=>{const e=ease((now-t0)/DUR);return(k==to?e:0)+(k==from&&from!=to?1-e:0)||(from==to&&k==to?1:0)};
+function draw(){if(!w)return;now=performance.now();g.clearRect(0,0,W,H);const go=from!=to&&now-t0<DUR*1.45,land=vis(3),lay=vis(1);
+if(land>.02){const q=globe();g.globalAlpha=land;g.fillStyle="#1c222a";g.beginPath();for(const r of D.h.land)for(let i=0;i<r.length;i+=2){const x=q.x+(r[i]+170)*q.s,y=q.y+(M1-mer(r[i+1]))*q.s;i?g.lineTo(x,y):g.moveTo(x,y)}g.fill()}
+if(lay>.02){g.strokeStyle="#59606a";g.lineWidth=1;g.globalAlpha=lay*.55;for(let k=0;k<9;k++){g.beginPath();for(let a=0;a<=60;a++){const t=a/60*6.2832,f=6/(6-Math.cos(t)*1.06),u=Math.min(w*(w<560?.37:.36),h*.62);g[a?"lineTo":"moveTo"](X+w*(w<560?.58:.62)+Math.sin(t)*1.06*u*f,Y+h/2+((k-4)/4*.93+Math.cos(t)*1.06*.27)*h*.38*f)}g.stroke()}}
+const net=vis(0);if(net>.05){const c=Math.cos(yaw),q=Math.sin(yaw),u=Math.min(w*.47,h*.45),P=v=>{const x=v[0]*c+v[2]*q,z=-v[0]*q+v[2]*c,y=v[1]*.97+z*.24,d=z*.97-v[1]*.24,f=4/(4-d);return[X+w/2+x*u*f,Y+h/2+y*u*f,d]},H=hub.map(P),O=PB.map(P);g.lineWidth=1;g.strokeStyle="#8d97a5";g.globalAlpha=net*.3;g.beginPath();for(const p of H){g.moveTo(X+w/2,Y+h/2);g.lineTo(p[0],p[1])}g.stroke();g.globalAlpha=net*.22;g.beginPath();O.forEach((p,i)=>{const k=H[PS[i]];g.moveTo(k[0],k[1]);g.lineTo(p[0],p[1])});g.stroke();
+g.fillStyle="#aab2bd";g.globalAlpha=net*.75;g.beginPath();for(const p of O)if(p[2]>-.3){const r=1.7+p[2];g.moveTo(p[0]+r,p[1]);g.arc(p[0],p[1],r,0,6.3)}g.fill();g.fillStyle="#f3f0e9";for(const p of H){g.globalAlpha=net*(.35+.6*(p[2]+1)/2);g.beginPath();g.arc(p[0],p[1],3.4+2*p[2],0,6.3);g.fill()}}
+const mix=o=>{const v=land,a=RGB[o];return`rgb(${a.map((q,j)=>Math.round(q+([111,176,245][j]-q)*v))})`},B={};for(let i=0;i<n;i++){at(to,i);let x=o3[0],y=o3[1],a=o3[2];if(go){const k=ease((now-t0)/DUR-late[i]*.42);if(k<1){const x1=x,y1=y,a1=a;at(from,i);const b=Math.sin(k*3.1416)*26*(late[i]-.5);x=o3[0]+(x1-o3[0])*k+b;y=o3[1]+(y1-o3[1])*k-b;a=o3[2]+(a1-o3[2])*k}}sx[i]=x;sy[i]=y;sa[i]=a;if(a<.04)continue;const b=ov[i]*10+Math.max(1,Math.min(8,Math.round(a*8)));(B[b]=B[b]||[]).push(i)}
+const base=Math.max(1,Math.min(2.3,Math.min(w,h)/310)),ds=disc().s;const z=[base,base,Math.max(.8,ds*.47),Math.max(1.1,globe().s*.62)],e=ease((now-t0)/DUR),r=from==to?z[to]:z[from]+(z[to]-z[from])*e;
+for(const k in B){const o=k/10|0,l=k%10;g.globalAlpha=l/8;g.fillStyle=mix(o);g.beginPath();const q=r*(.7+l/20);for(const i of B[k]){const x=sx[i],y=sy[i];if(o==1&&q>1.3){g.moveTo(x+q,y);g.arc(x,y,q,0,6.3)}else if(o==2&&q>1.3){g.moveTo(x,y-q*1.2);g.lineTo(x+q*1.12,y+q*.84);g.lineTo(x-q*1.12,y+q*.84);g.closePath()}else g.rect(x-q*.88,y-q*.88,q*1.76,q*1.76)}g.fill()}
+label();g.globalAlpha=1}
+function text(t,x,y,a,al,px,c){g.font=`600 ${px||14}px "Public Sans",system-ui,sans-serif`;g.textAlign=al||"left";g.textBaseline="middle";g.globalAlpha=a;g.lineWidth=4;g.strokeStyle="#0b0e12";g.lineJoin="round";g.strokeText(t,x,y);g.fillStyle=c||"#f3f0e9";g.fillText(t,x,y)}
+function label(){labs=[];const small=w<560,a0=vis(0),a1=vis(1),a2=vis(2),a3=vis(3);
+if(a0>.3){const c=Math.cos(yaw),s=Math.sin(yaw),u=Math.min(w*.47,h*.45),box=[];hub.map((p,i)=>{const x=p[0]*c+p[2]*s,z=-p[0]*s+p[2]*c,y=p[1]*.97+z*.24,d=z*.97-p[1]*.24,f=4/(4-d);return{i,x:X+w/2+x*u*f+9,y:Y+h/2+y*u*f,d}}).sort((p,q)=>q.d-p.d).forEach(p=>{if(p.d<-.12)return;const t=D.s[p.i][1],px=small?12:14.5;g.font=`600 ${px}px "Public Sans",sans-serif`;const tw=g.measureText(t).width;let x=p.x;if(x+tw>W-8)x=p.x-18-tw;const b=[x-3,p.y-10,x+tw+4,p.y+10];if(b[0]<4||box.length>(small?8:15)||box.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))return;box.push(b);labs.push([b[0]-14,b[1],b[2],b[3],p.i]);const a=(a0-.3)/.7;g.globalAlpha=a*.72;g.fillStyle="#0b0e12";g.fillRect(b[0],b[1],b[2]-b[0],20);text(t,x,p.y,a*Math.min(1,.55+p.d),"left",px)})}
+if(a1>.3)STG.forEach((t,k)=>text(small?["Screen","Triage","Tests","Diagnose","Risk","Treat","Dose","Monitor","Follow up"][k]:t,X+w*(small?.58:.62)-1.06*Math.min(w*(small?.37:.36),h*.62)-(small?4:14),Y+h/2+(k-4)/4*.93*h*.38,(a1-.3)/.7,"right",small?12:14,"#c9c7c1"));
+if(a2>.3){const q=disc(),a=(a2-.3)/.7,y=Math.min(H-52,q.y+q.r[2]*q.s+30);[["AI acts,","with checks"],["AI suggests,","clinician confirms"],["Clinician","decides"]].forEach((t,k)=>{const x=k?q.x[k]:Math.max(X+(small?28:44),q.x[k]);g.font=`500 ${small?24:40}px Newsreader,Georgia,serif`;g.textAlign="center";g.globalAlpha=a;g.fillStyle=COL[k];g.fillText(fmt(oc[k]),x,y+6);if(small)text(["AI acts","AI suggests","Clinician decides"][k],x,y+27,a,"center",12);else{text(t[0],x,y+40,a,"center",15);text(t[1],x,y+60,a,"center",15)}})}
+if(a3>.3){const q=globe();const used=[];let m=0;for(const c of D.h.cities){if(m>(small?5:12))break;const x=q.x+(c[1]+170)*q.s+Math.sqrt(c[2])*q.r*.7+5,y=q.y+(M1-mer(c[0]))*q.s;g.font=`600 13px "Public Sans",sans-serif`;const tw=g.measureText(c[3]).width;if(x+tw>X+w||used.some(u=>x<u[0]+u[2]+6&&x+tw+6>u[0]&&Math.abs(y-u[1])<17))continue;used.push([x,y,tw]);m++;text(c[3],x,y,(a3-.3)/.7,"left",13)}}}
+function loop(t){raf=0;const moving=from!=to&&now-t0<DUR*1.45,turn=!calm&&(to<2||(moving&&from<2));if(turn)yaw+=.0022;draw();if(from!=to&&!moving)from=to;if((moving||turn)&&seen&&!document.hidden)raf=requestAnimationFrame(loop)}
+const wake=()=>{if(!raf)raf=requestAnimationFrame(loop)};
+let auto=!calm,timer=0;const TB=[...$("tour").querySelectorAll("button")];
+function step(k){TB.forEach((b,i)=>{b.setAttribute("aria-pressed",i==k);b.parentNode.classList.remove("go")});const ol=$("tour");if(ol.scrollWidth>ol.clientWidth+4){const li=TB[k].parentNode;ol.scrollTo({left:li.offsetLeft-(ol.clientWidth-li.offsetWidth)/2,behavior:calm?"auto":"smooth"})}if(k!=to){from=to;to=k;t0=calm?-1e9:performance.now();if(calm)from=to}$("tip").hidden=true;wake();clearTimeout(timer);if(auto){const li=TB[k].parentNode;requestAnimationFrame(()=>requestAnimationFrame(()=>auto&&li.classList.add("go")));timer=setTimeout(()=>{if(k==3){auto=false;step(0)}else step(k+1)},6500)}}
+$("tour").onclick=e=>{const b=e.target.closest("button");if(b){auto=false;step(+b.dataset.k)}};
+cv.onpointermove=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,t=$("tip");let m="";const l=to==0&&labs.find(l=>x>l[0]&&x<l[2]&&y>l[1]&&y<l[3]);if(l)m="Open "+D.s[l[4]][0];else if(to==3&&from==to){let d=12;for(let i=0;i<n;i++)if(pin[i]>=0){const q=Math.hypot(sx[i]-x,sy[i]-y);if(q<d){d=q;const c=D.h.cities[pin[i]];m=c[3]+": "+c[2]+(c[2]==1?" study":" studies")}}}cv.style.cursor=l?"pointer":"";t.hidden=!m;if(m){t.textContent=m;t.style.left=Math.max(6,Math.min(W-t.offsetWidth-6,x+12))+"px";t.style.top=y+16+"px"}};
+cv.onpointerleave=()=>$("tip").hidden=true;
+cv.onclick=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,l=to==0&&labs.find(l=>x>l[0]-4&&x<l[2]+4&&y>l[1]-6&&y<l[3]+6);if(l){auto=false;spec=l[4];open("net");$("explore").scrollIntoView()}else if(to==3){auto=false;open("hosp");$("explore").scrollIntoView()}};
+
+/* ---------- the full maps ---------- */
+let view="net",spec=-1;const SRC={atlas:"map/index.html",hosp:"map/hospitals.html"},live={};
+function load(k){const s=spec>=0?slug(D.s[spec][0]):"",hash=k=="hosp"?s:"show-"+view+(s?"-"+s:"");const u=SRC[k]+(hash?"#"+hash:"");if(live[k]!=u){live[k]=u;$("f-"+k).src=u}}
+function open(v){view=v;const k=v=="hosp"?"hosp":"atlas";for(const b of $("tabs").children)b.setAttribute("aria-pressed",b.dataset.v==v);$("f-atlas").hidden=k!="atlas";$("f-hosp").hidden=k!="hosp";$("hint").hidden=v=="grid"||v=="list";load(k)}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b)open(b.dataset.v)};
+$("full").onclick=()=>{const p=$("frame").requestFullscreen&&$("frame").requestFullscreen();if(p)p.catch(()=>$("full").hidden=true);else $("full").hidden=true};
+const near=new IntersectionObserver(e=>{if(e[0].isIntersecting){near.disconnect();if(!live.atlas&&!live.hosp)open(view)}},{rootMargin:"0px"});near.observe($("frame"));
+
+/* ---------- quiz ---------- */
+const WHO={A:["AI acts","a clinician checks samples"],B:["AI suggests","a clinician confirms"],C:["The clinician decides","AI only informs"]},AI=["None should. The choice rests on values.","Early research only.","Tested scores or models exist.","An FDA-authorized product exists"];
+let qi=0,same=0,done=0;function ask(){const q=D.q[qi];$("q").textContent=q[0];$("ans").innerHTML="";$("pick").innerHTML="ABC".split("").map(o=>`<button data-o="${o}">${mark(o)}<span>${WHO[o][0]}</span><em class="soft">${WHO[o][1]}</em></button>`).join("");$("score").textContent=done?`You agreed with the Atlas on ${same} of ${done}.`:""}
+$("pick").onclick=e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const q=D.q[qi],o=b.dataset.o;done++;if(o==q[1])same++;for(const x of $("pick").children){x.disabled=true;const me=x==b,it=x.dataset.o==q[1];if(it)x.classList.add("is");x.querySelector("em").textContent=me&&it?"You and the Atlas agree":it?"The Atlas":me?"You":""}
+$("ans").innerHTML=`<dl><dt>Options</dt><dd>${esc(q[2])}</dd><dt>Depends on</dt><dd>${esc(q[3])}</dd><dt>AI today</dt><dd>${AI[q[4]]}${q[4]==3?`, such as ${esc(q[5])}.`:""}</dd></dl><button id="next">${qi==D.q.length-1?"Start again":"Next decision"}</button>`;$("score").textContent=`You agreed with the Atlas on ${same} of ${done}.`;$("next").onclick=()=>{qi=(qi+1)%D.q.length;if(!qi)same=done=0;ask()};$("next").focus({preventScroll:true})};
+ask();
+
+const ro=new ResizeObserver(size);ro.observe(cv.parentNode);const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)wake()});io.observe(cv);document.addEventListener("visibilitychange",()=>{if(!document.hidden)wake()});
+if(document.fonts)document.fonts.ready.then(size);size();step(0);
+}
+</script></body></html>

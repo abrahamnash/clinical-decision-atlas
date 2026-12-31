@@ -55,6 +55,9 @@ th{text-align:left;font-weight:600;padding:8px;border-bottom:1px solid var(--ink
 #list td button{border:0;background:none;padding:6px 0;text-align:left;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);min-height:0}
 @media(max-width:600px){#list thead{display:none}#list tr{display:grid;padding:8px 14px;border-bottom:1px solid var(--line)}#list td{border:0;padding:0}#list td+td{color:var(--soft)}}
 [hidden]{display:none!important}
+/* inside the landing page: only the filters and the map */
+.embed header,.embed .tabs,.embed .how,.embed .src{display:none!important}.embed .bar{padding-block:14px 10px}.embed .wrap{max-width:none}.embed .two{max-width:none}.embed .stage{border-bottom:0}.embed #nv{touch-action:pan-y}
+@media(min-width:861px){html.embed,.embed body{height:100%}.embed body{display:flex;flex-direction:column}.embed .bar,.embed .key{width:100%}.embed .stage{flex:1;min-height:0}.embed .two,.embed #view,.embed #d{height:100%;max-height:none}}
 </style>
 <div class="wrap key" id="key" role="group" aria-label="Clinician oversight"></div>
 <section class="stage"><div class="two"><div id="view">
@@ -10065,11 +10068,11 @@ cx.textBaseline="middle";const small=W<560;ST.forEach((s,k)=>{let m=[1e9,0];for(
 const vis=new Set(R.filter(ok).map(r=>r.i)),path=R.filter(r=>r.sp==sel.sp&&vis.has(r.i)).sort((a,b)=>a.st-b.st||a.i-b.i);
 cx.beginPath();path.forEach((r,i)=>{const p=pr(r.x,r.y,r.z);i?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1])});cx.strokeStyle=C.ink;cx.lineWidth=1.6;cx.globalAlpha=.65;cx.stroke();cx.globalAlpha=1;
 /* every specialty is named around the top: names keep their order and are nudged apart, with a line back to the true spot */
-{const fs=small?11:12.5,gap=small?13.5:16,lo=small?74:96,hi=W-(small?52:74);let a=SP.map((n,i)=>{const t=i/SP.length*6.2832,p=pr(Math.sin(t)*1.08,-1,Math.cos(t)*1.08);return{s:n,p,back:p[2]<-.28}});
+{const fs=small?11:12.5,gap=small?13.5:16,e0=pr(-1.1*Math.cos(S.yaw),-1,-1.1*Math.sin(S.yaw))[0],e1=pr(1.1*Math.cos(S.yaw),-1,1.1*Math.sin(S.yaw))[0],lo=small?74:Math.max(96,Math.min(e0,e1)-6),hi=Math.min(W-(small?52:74),small?W:Math.max(e0,e1)+6);let a=SP.map((n,i)=>{const t=i/SP.length*6.2832,p=pr(Math.sin(t)*1.08,-1,Math.cos(t)*1.08);return{s:n,p,back:p[2]<-.28}});
 if(small)a=a.filter(o=>o.p[2]>.02||o.s==sel.sp);a.sort((x,y)=>x.p[0]-y.p[0]);const g=Math.min(gap,(hi-lo)/Math.max(1,a.length-1));
 a.forEach((o,i)=>o.x=Math.max(o.p[0],i?a[i-1].x+g:lo));for(let i=a.length-1;i>=0;i--)a[i].x=Math.min(a[i].x,i==a.length-1?hi:a[i+1].x-g);
 {const sh=a.reduce((t,o)=>t+o.p[0]-o.x,0)/a.length,k=Math.max(lo-a[0].x,Math.min(hi-a[a.length-1].x,sh));a.forEach(o=>o.x+=k)}
-const top=pr(1.08*Math.sin(S.yaw),-1,-1.08*Math.cos(S.yaw))[1]-20;labs=[];
+const top=Math.min(pr(1.08*Math.sin(S.yaw),-1,-1.08*Math.cos(S.yaw))[1]-20,pr(0,-1,0)[1]-H*.075-14);labs=[];
 a.forEach(o=>{const me=o.s==sel.sp,n=SHORT[o.s]||o.s;cx.globalAlpha=me?1:o.back?.72:1;cx.strokeStyle=me?C.ink:C.line;cx.lineWidth=me?1.4:1;cx.beginPath();cx.moveTo(o.x,top);cx.lineTo(o.x,top+5);cx.lineTo(o.p[0],Math.max(top+8,o.p[1]));cx.stroke();
 cx.save();cx.translate(o.x+2,top-3);cx.rotate(-.95);cx.font=`${me?600:400} ${me?fs+1:fs}px ${fnt}`;cx.fillStyle=me?C.ink:C.soft;cx.textAlign="left";cx.fillText(n,0,0);const w=cx.measureText(n).width;cx.restore();labs.push({s:o.s,x:o.x+2,y:top-3,w,back:o.back})});cx.globalAlpha=1}
 /* decisions, far to near */
@@ -10094,7 +10097,10 @@ cv.addEventListener("wheel",e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();zoom
 /* controls */
 function show(v){S.view=v;for(const k of["net","map","grid","list"]){$(k).hidden=k!=v;$("v-"+k).setAttribute("aria-pressed",k==v)}$("tip").style.display="none";detail();other();draw();if(v=="net")fly()}
 for(const k of["net","map","grid","list"])$("v-"+k).onclick=()=>{show(k);location.hash=k};
-const route=()=>{const h=location.hash.slice(1);if(["net","map","grid","list"].includes(h)&&h!=S.view)show(h)};addEventListener("hashchange",route);
+const EMB=window.name=="embed";if(EMB)document.documentElement.classList.add("embed");
+const slug=s=>s.toLowerCase().replace(/[^a-z]+/g,"-").replace(/^-|-$/g,"");
+/* #net, #map, #grid, #list, #cardiology or #map-cardiology. A leading show- stops the browser scrolling to an element of that name */
+const route=()=>{const m=location.hash.slice(1).match(/^(?:show-)?(net|map|grid|list)?-?(.*)$/);if(m[1]&&m[1]!=S.view)show(m[1]);const s=m[2]&&SP.find(s=>slug(s)==m[2]);if(!s)return;if(S.view=="net")go("spec",s);else if(S.view=="map")turn(s);else{S.spec=s;$("f-spec").value=s;upd()}};addEventListener("hashchange",route);
 const upd=()=>{S.spin=false;const v=R.filter(ok);if(v.length&&!ok(R[S.sel])){S.sel=v[0].i;detail()}if(S.spec)S.yaw=-SP.indexOf(S.spec)/SP.length*6.2832+.25;if(S.view=="net"){if(S.spec){S.mode="spec";S.fs=S.spec;S.fp=""}detail();fly()}other();draw()};
 $("q").oninput=e=>{S.more=0;S.q=e.target.value.trim();upd()};$("f-spec").onchange=e=>{S.spec=e.target.value;upd()};$("f-mat").onchange=e=>{S.mat=e.target.value;upd()};
 $("key").onclick=e=>{const b=e.target.closest("[data-o]");if(!b)return;const o=b.dataset.o;S.ov[o]=!S.ov[o];if(!Object.values(S.ov).some(Boolean))S.ov={A:1,B:1,C:1};key();$("ov-"+o).focus();upd()};
@@ -10152,7 +10158,7 @@ el.addEventListener("pointerdown",e=>{V.spin=false;anim++;mv=0;P.set(e.pointerId
 el.addEventListener("pointermove",e=>{const b=el.getBoundingClientRect(),q=P.get(e.pointerId);if(!q){const h=at(e.clientX-b.left,e.clientY-b.top);el.style.cursor=h?"pointer":"";if(h!=nhov){nhov=h;V.spin||nd()}const t=$("tip");if(h&&h.t=="dec"){t.textContent=h.n;t.style.display="block";t.style.left=Math.max(4,Math.min(h.x+14,NW-270))+"px";t.style.top=Math.max(4,h.y-52)+"px"}else t.style.display="none";return}
 const dx=e.clientX-q[0],dy=e.clientY-q[1];mv+=Math.abs(dx)+Math.abs(dy);P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size==1){V.yaw+=dx*.006;V.pitch=Math.max(-1.4,Math.min(1.4,V.pitch+dy*.005));nd()}else{const[a,c]=[...P.values()],d=Math.hypot(a[0]-c[0],a[1]-c[1]);if(d)zm(pd/d);pd=d}});
 const up=e=>{const w=P.delete(e.pointerId);if(w&&e.type=="pointerup"&&mv<8){const b=el.getBoundingClientRect(),h=at(e.clientX-b.left,e.clientY-b.top);if(!h)return;$("tip").style.display="none";h.t=="core"?go("all"):h.t=="spec"?go("spec",h.sp):h.t=="prob"?go("prob",h.sp,h.n):pick(h.r.i)}};el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);el.addEventListener("pointerleave",()=>{$("tip").style.display="none";nhov=null;nd()});
-el.addEventListener("wheel",e=>{e.preventDefault();zm(Math.exp(Math.max(-60,Math.min(60,e.deltaY))*.004))},{passive:false});$("ni").onclick=()=>zm(.75);$("no").onclick=()=>zm(1.33);
+el.addEventListener("wheel",e=>{if(EMB&&!e.ctrlKey&&!e.metaKey)return;e.preventDefault();zm(Math.exp(Math.max(-60,Math.min(60,e.deltaY))*.004))},{passive:false});$("ni").onclick=()=>zm(.75);$("no").onclick=()=>zm(1.33);
 $("nf").onclick=()=>{const x=document.fullscreenElement?document.exitFullscreen():$("net").requestFullscreen&&$("net").requestFullscreen();x&&x.catch&&x.catch(()=>{$("nf").hidden=true})}}
 /* slow device: while the network turns, leave out the hair-thin lines to single decisions */
 var lite=0,slow=0,last=0;(function sp(t){if(V.spin&&S.view=="net"&&!document.hidden){const k=t-last;last=t;if(k>0&&k<400)slow=slow*.9+k*.1;if(slow>30)lite=1;V.yaw+=.0011*Math.min(3,Math.max(1,(k||16)/16.7));nd()}if(V.spin)requestAnimationFrame(sp);else if(lite){lite=0;nd()}})(0);

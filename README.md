@@ -1,12 +1,8 @@
 <div align="center">
 
-# Clinical Decision Atlas
+<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them. Thousands of dots move between four pictures: a network of specialties, layers of the patient's journey, three groups by who should decide, and a world map of hospitals testing clinical AI." width="100%"></a>
 
-### Mapping every decision in medicine and surgery, so we can build the right tool for each one.
-
-<a href="#see-it-move"><img src="assets/atlas.gif" alt="The Atlas turning in 3D. It flies from medicine into cardiology, then heart attack, then one decision with its options." width="840"></a>
-
-[**Explore the specialties**](#explore-the-37-specialties) · [**Test yourself**](#would-you-let-ai-decide) · [**Open the 3D map**](#see-it-move) · [**Help build it**](#help-build-it)
+[**Open the live Atlas**](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP) &nbsp;·&nbsp; [Vision](#the-vision) &nbsp;·&nbsp; [Specialties](#explore-the-37-specialties) &nbsp;·&nbsp; [Would you let AI decide?](#would-you-let-ai-decide) &nbsp;·&nbsp; [Can you trust it?](#how-far-can-you-trust-it)
 
 <!-- auto:numbers -->
 | **9,945** | **37** | **1,954** | **9** |
@@ -19,16 +15,38 @@
 > [!WARNING]
 > AI agents drafted and checked everything here. **No clinician has reviewed it yet.** It is for planning research and tools, not for patient care.
 
-## Why map decisions?
+## Three ways in
 
-Care is a chain of decisions. Scan or wait? Operate or treat with drugs? Send home or keep in? Doctors made **13.4 decisions per hospital encounter** in [one study of 372 encounters](https://doi.org/10.1136/bmjopen-2017-018042).
+**The network.** Medicine at the center, then 37 specialties, then clinical problems, then single decisions. Tap a dot to fly to it.
 
-Most medical AI starts with a model and then looks for a use. We start from the other end: **find the decision, then ask what would make it better.**
+<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/atlas.gif" alt="The network turning in 3D. It flies from medicine into cardiology, then heart attack, then one decision with its options." width="100%"></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/layers.gif" alt="The Layers view turning. Specialties sit around a cylinder, and nine rings run from prevention at the top to follow-up at the bottom." width="100%"></a>
+<br/><b>The layers.</b> The same decisions in the order a patient meets them, from screening down to follow-up. Nearer the middle means AI is more ready.
+</td>
+<td width="50%" valign="top">
+<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hospitals.gif" alt="A world map of cities where hospitals are studying clinical AI. It zooms in to Boston and lists the studies at one hospital." width="100%"></a>
+<br/><b>The hospitals.</b> Who is testing clinical AI, and where: 1,294 studies running in 862 cities. Tap a city to see its hospitals and their studies.
+</td>
+</tr>
+</table>
+
+> [!TIP]
+> GitHub can't run these inside a readme. The pictures above open the [live page](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP), which is private for now. To run it yourself: press **Code**, then **Download ZIP**, unzip, and open `index.html`.
+
+## The vision
+
+**Most medical AI starts with a model and then looks for a use. We start with the decision.**
+
+A model that reads a scan well still has to change what happens next. So we list the choices first, see what each one turns on, and ask who should make it. Only then is it worth building a tool.
 
 ```mermaid
 flowchart LR
-    A["<b>1. Map</b><br/>Find every decision<br/>in every pathway"] --> B["<b>2. Choose</b><br/>Where are patients<br/>harmed or delayed?"]
-    B --> C["<b>3. Build</b><br/>One targeted tool<br/>for one decision"]
+    A["<b>1. Map</b><br/>Find every decision,<br/>its options and<br/>what it depends on"] --> B["<b>2. Choose</b><br/>Where are patients<br/>harmed or delayed?"]
+    B --> C["<b>3. Build</b><br/>One tool for one<br/>decision, explained in<br/>words clinicians use"]
     C --> D["<b>4. Prove</b><br/>Do patients<br/>do better?"]
     D -->|what we learn| A
     style A fill:#0b4a94,color:#fff,stroke:#0b4a94
@@ -39,24 +57,14 @@ flowchart LR
 
 Some decisions may be safe to automate. Some need a second opinion from AI. Some should always stay between a doctor and a patient. The Atlas is how we tell them apart.
 
-## One pathway, five decisions
+Doctors made **13.4 decisions per hospital encounter** in [one study of 372 encounters](https://doi.org/10.1136/bmjopen-2017-018042). Yet about 86% of the decisions we mapped are about *choosing* a test or treatment, while most shared AI code is about *seeing* something, such as a tumor on a scan. The [landscape study](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals, open code and open data for each specialty.
 
-A person arrives with a sore belly. Even a common problem like appendicitis is a string of real choices, and each could be helped by a different tool.
+**Where we are**
 
-```mermaid
-flowchart TD
-    S(["Pain in the lower right belly"]) --> Q1["🟡 <b>Scan, observe or send home?</b>"]
-    Q1 -->|scan unclear in a child| Q2["🟡 <b>Which test next?</b>"]
-    Q1 -->|simple appendicitis| Q3["🔺 <b>Operate, or treat with antibiotics?</b>"]
-    Q2 --> Q3
-    Q3 -->|operate| Q4["🔺 <b>Tonight, or in the morning?</b>"]
-    Q3 -->|antibiotics| W(["Watch closely, with surgery as a rescue"])
-    Q4 -->|it had burst| Q5["🟡 <b>After surgery: stop antibiotics or continue?</b>"]
-```
-
-🟦 AI acts, clinician audits  ·  🟡 AI suggests, clinician confirms  ·  🔺 Clinician decides
-
-These come from the [general surgery page](specialties/general-surgery-and-trauma.md), where you can see the options and what each depends on.
+- [x] **Breadth:** a first pass across every specialty
+- [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
+- [ ] **People:** clinicians review their own specialty
+- [ ] **Tools:** pick the decisions where a tool could help patients most, then build and test one
 
 ## Would you let AI decide?
 
@@ -195,6 +203,25 @@ Pick any specialty to open its page. Each clinical problem unfolds into its deci
 </details>
 <!-- /auto:specialties -->
 
+## One pathway, five decisions
+
+A person arrives with a sore belly. Even a common problem like appendicitis is a string of real choices, and each could be helped by a different tool.
+
+```mermaid
+flowchart TD
+    S(["Pain in the lower right belly"]) --> Q1["🟡 <b>Scan, observe or send home?</b>"]
+    Q1 -->|scan unclear in a child| Q2["🟡 <b>Which test next?</b>"]
+    Q1 -->|simple appendicitis| Q3["🔺 <b>Operate, or treat with antibiotics?</b>"]
+    Q2 --> Q3
+    Q3 -->|operate| Q4["🔺 <b>Tonight, or in the morning?</b>"]
+    Q3 -->|antibiotics| W(["Watch closely, with surgery as a rescue"])
+    Q4 -->|it had burst| Q5["🟡 <b>After surgery: stop antibiotics or continue?</b>"]
+```
+
+🟦 AI acts, clinician audits  ·  🟡 AI suggests, clinician confirms  ·  🔺 Clinician decides
+
+These come from the [general surgery page](specialties/general-surgery-and-trauma.md), where you can see the options and what each depends on.
+
 ## Where AI stands today
 
 <picture>
@@ -203,30 +230,6 @@ Pick any specialty to open its page. Each clinical problem unfolds into its deci
 </picture>
 
 These ratings are a first estimate by AI agents, and the part most worth arguing about.
-
-## Who is already working on this?
-
-The companion [landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals running studies, the open code and the open datasets for each specialty. It shows a mismatch: about 86% of these decisions are about *choosing* a test or treatment, but most shared code is about *seeing* something, such as a tumor on a scan.
-
-## See it move
-
-GitHub can't run the 3D map inside this page, but it is one file and needs no installation:
-
-1. Press the green **Code** button, then **Download ZIP**, and unzip it.
-2. Open **`map/index.html`** in your browser.
-
-Tap a dot to fly to it. Search for "sepsis" or "MRI". Filter by specialty, by how ready AI is, or by who should decide.
-
-<details>
-<summary><b>See the Layers view: all 37 specialties around the circle, and the patient's journey from top to bottom</b></summary>
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/layers-dark.png">
-  <img src="assets/layers-light.png" alt="The Layers view. Specialties sit around a cylinder, and nine rings run from prevention at the top to follow-up at the bottom." width="840">
-</picture>
-
-</details>
 
 ## How far can you trust it?
 
@@ -254,13 +257,6 @@ Two more limits:
 
 - **Most documents were read only as summaries.** Of the 2,961 linked, AI opened the full text of about one in ten. A computer check matched 2,351 links to the same title in PubMed or Crossref, two public indexes of papers. The other 610 are mostly web pages it couldn't check.
 - **It isn't complete.** Our rough guess for all of medicine is 15,000 to 25,000 decisions.
-
-## What comes next
-
-- [x] **Breadth:** a first pass across every specialty
-- [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
-- [ ] **People:** clinicians review their own specialty
-- [ ] **Tools:** pick the decisions where a tool could help patients most, then build and test one
 
 ## Help build it
 
@@ -301,6 +297,8 @@ Everything is generated from the plain text files in `data/deep/`, one line per 
 python scripts/build.py         # check every row, write JSON and CSV
 python scripts/build_map.py     # rebuild the 3D map
 python scripts/build_pages.py   # rebuild the specialty pages and this page's tables
+python scripts/build_site.py    # rebuild the landing page, index.html
+python scripts/build_hero.py    # redraw the moving picture above
 ```
 
 They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](data/decision_points.json) and [`.csv`](data/decision_points.csv).

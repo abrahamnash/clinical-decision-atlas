@@ -6,7 +6,7 @@ Last updated 31 December 2026. Start here to pick up the work in a new chat.
 
 - **Active project.** Version 0.4: 9,945 decisions, 37 specialties, about 1,950 clinical problems. The deep pass is finished.
 - 6,799 decisions (68%) name at least one of 2,961 documents. The rest name only a body, or "Local policy".
-- The 3D map is `map/index.html`. Every specialty has a page in `specialties/`.
+- The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
 - **It does not meet its own bar.** In the last blind test, 122 of 148 decisions were right (82%), 26 needed a change and none were wrong. The bar is 90%.
 - No clinician has reviewed anything.
 
@@ -25,11 +25,12 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 ## Waiting on Abraham
 
 - Which two or three clinicians could review their own specialty?
-- When should this repo go public? Once it is, GitHub Pages can serve the 3D map as a live link.
+- When should this repo go public? Once it is, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
 
 ## How the data fits together
 
-- `data/deep/*.txt` is the source. The three scripts in the README build everything else.
+- `data/deep/*.txt` is the source. The five scripts in the README build everything else.
+- The hospital map is a copy from `ai-cdss-toolkit`. After it changes there, run `python scripts/update_hospitals.py ../ai-cdss-toolkit`.
 - `data/ids.csv` holds permanent IDs. Never reuse one. `data/retired_ids.csv` says where old ones went.
 - `data/guidelines.csv` lists the documents. `opened` says how far AI read each one. `checked` says whether PubMed or Crossref has the same title for that link. `flag` marks a document that is retired, replaced or under question.
 - `data/shared.csv` and `data/links.csv` join specialties.
@@ -45,7 +46,7 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 
 ## Rules to keep
 
-- After any edit, run the three scripts in the README. The automatic check fails if the generated files are out of date.
+- After any edit, run the five scripts in the README. The automatic check fails if the generated files are out of date.
 - Name guidelines and link to them. Never copy their text. No NICE content.
 - Only a clinician sets `reviewed`. No patient data.
 
