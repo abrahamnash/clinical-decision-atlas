@@ -61,11 +61,11 @@ Doctors made **13.4 decisions per hospital encounter** in [one study of 372 enco
 
 ## From a decision to a tool
 
-Nine in ten decisions end in one of **four actions**: choose a treatment, set how much and when, order another test, or decide where and how fast. So a few good designs could serve most of them.
+Almost every decision is one of **five kinds**: what is wrong, which treatment, how much and when, is another test worth it, or where and how fast. So a few good designs could serve most of them.
 
-<a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into a few kinds of action" width="100%"></a>
+<a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into five kinds of decision" width="100%"></a>
 
-- **The designs:** [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) has the ten configurations, five principles, what works and open data. It also gives [the action for each decision here](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/explore/actions.csv).
+- **AI-CDSS, explained:** [the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y), with open data and hospitals beside it. The [toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) explains what an AI-CDSS is, how its layers fit together, and how to build one well. It also gives [the kind of each decision here](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/explore/actions.csv).
 - **The tools:** each lives in its own repo. The first is [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss), for bone disease in Gaucher disease.
 
 **Where we are**
