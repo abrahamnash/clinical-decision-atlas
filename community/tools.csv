@@ -1,0 +1,3 @@
+decision_id,tool,who,stage,repo,help_wanted
+infect-027,Drip to tablet: who could switch from antibiotics by drip to tablets today?,Abraham Nash,run on 50 real anonymous records,https://github.com/abrahamnash/iv-to-oral-cdss,An infection doctor and a pharmacist to check the cards
+not in the Atlas yet,Gaucher bone disease on MRI,Abraham Nash,working prototype on examples,https://github.com/abrahamnash/gaucher-cdss,A radiologist to check the outlines

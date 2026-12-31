@@ -61,6 +61,17 @@ Doctors made **13.4 decisions per hospital encounter** in [one study of 372 enco
 
 ## From a decision to a tool
 
+**Pick any decision, and one command turns it into a small working tool:**
+
+```
+python -m cdss find "sepsis fluids"     # search all 9,945 decisions
+python -m cdss new infect-027           # make a kit for one of them
+```
+
+You get a folder with one file for each layer: **works it out, shows why, puts it in words**. It runs at once, on invented numbers that are clearly marked. Your job is to make it real. It needs the [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit).
+
+**See what others are building, or add yours:** [`community/tools.csv`](community/tools.csv). [How to help](CONTRIBUTING.md).
+
 Almost every decision is one of **five kinds**: what is wrong, which treatment, how much and when, is another test worth it, or where and how fast. So a few good designs could serve most of them.
 
 <a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into five kinds of decision" width="100%"></a>
@@ -73,7 +84,8 @@ Almost every decision is one of **five kinds**: what is wrong, which treatment, 
 - [x] **Breadth:** a first pass across every specialty
 - [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
 - [ ] **People:** clinicians review their own specialty
-- [ ] **Tools:** two working prototypes so far. None has been tested on patients
+- [x] **A way in:** any decision becomes a runnable starting point
+- [ ] **Tools:** two working prototypes so far. One has been run on 50 real, anonymous records. Neither has been used for a patient
 
 ## How far should AI go?
 

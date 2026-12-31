@@ -1,0 +1,17 @@
+name: Correct a decision
+description: Something in the Atlas is wrong, missing or out of date
+labels: [decision]
+body:
+  - type: input
+    attributes: {label: "Decision id", description: "Such as infect-027. Leave blank if it is missing from the Atlas"}
+  - type: textarea
+    attributes: {label: "What is wrong, and what should it say?"}
+    validations: {required: true}
+  - type: input
+    attributes: {label: "Link to the guidance", description: "The document, its year, and a link. Don't paste its text"}
+  - type: input
+    attributes: {label: "Your specialty and country"}
+  - type: checkboxes
+    attributes:
+      label: "Before you send"
+      options: [{label: "There is no patient information here", required: true}]

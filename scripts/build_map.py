@@ -12,7 +12,7 @@ also = {}
 for r in csv.DictReader(open(ROOT/"data/shared.csv", encoding="utf-8")): also.setdefault((r["specialty"], r["question"]), []).append(r["also_specialty"])
 lost = set(also) - {(r["specialty"], r["question"]) for r in rows}
 if lost: sys.exit(f"shared.csv names a decision that does not exist: {sorted(lost)[:3]}")
-data = [dict(q=r["question"], sp=r["specialty"], pr=r["problem"], op=r["options"], st=r["stage"], m=r["maturity"], o=r["oversight"], t=r["ai_task"], k=r["kind_name"], inp=r["inputs"], src=[[s["key"], s["topic"]] for s in r["sources"]], c={"draft": 0, "challenged": 1}.get(r["status"], 2), fda=r["fda_example"], g=r["guidelines"], al=sorted(set(also.get((r["specialty"], r["question"]), [])))) for r in rows]
+data = [dict(id=r["id"], q=r["question"], sp=r["specialty"], pr=r["problem"], op=r["options"], st=r["stage"], m=r["maturity"], o=r["oversight"], t=r["ai_task"], k=r["kind_name"], inp=r["inputs"], src=[[s["key"], s["topic"]] for s in r["sources"]], c={"draft": 0, "challenged": 1}.get(r["status"], 2), fda=r["fda_example"], g=r["guidelines"], al=sorted(set(also.get((r["specialty"], r["question"]), [])))) for r in rows]
 have = {(r["specialty"], r["problem"]) for r in rows}
 links = [[r["specialty_a"], r["problem_a"], r["specialty_b"], r["problem_b"], r["why"]] for r in csv.DictReader(open(ROOT/"data/links.csv", encoding="utf-8"))]
 bad = [l for l in links if (l[0], l[1]) not in have or (l[2], l[3]) not in have]

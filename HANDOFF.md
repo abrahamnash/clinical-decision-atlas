@@ -24,10 +24,14 @@ Put one specialty in front of a clinician. Pick the smallest useful piece: 25 de
 
 If more AI checking is wanted, have one agent judge 25 decisions at a time with [`prompts/blind_test.md`](prompts/blind_test.md), and apply its fixes. That is about 400 agents for the whole Atlas, so start with one specialty.
 
+## New: from a decision to code
+
+`python -m cdss new <id>`, in `ai-cdss-toolkit`, turns any decision here into a runnable three-layer kit. It uses a copy of this data, `cdss/starter/atlas.csv.gz`. After the decisions change, rebuild that copy with `python scripts/update_starter.py ../clinical-decision-atlas` in the toolkit. The map shows the command on every decision. `community/tools.csv` lists who is building what.
+
 ## Waiting on Abraham
 
 - Which two or three clinicians could review their own specialty?
-- When should this repo go public? Once it is, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
+- **When should this repo and the toolkit go public?** Nobody can join in until they do. Both already carry the MIT licence. Once it is, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
 
 ## How the data fits together
 
