@@ -54,5 +54,5 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 
 ## Sister projects
 
-- `ai-cdss-toolkit`: the general designs. `explore/` sorts every decision here into an action, `methods/` says what works, `open-data/` lists datasets, and `landscape/` lists hospitals and code by specialty.
+- `ai-cdss-toolkit`: the general designs. `explore/` sorts every decision here into an action, `library/` says what works, `open-data/` lists datasets, and `landscape/` lists hospitals and code by specialty.
 - `gaucher-cdss`: the first tool, a working prototype on example patients. Each tool has its own repo.

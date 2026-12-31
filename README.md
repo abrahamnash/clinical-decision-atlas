@@ -66,14 +66,14 @@ Almost every decision is one of **five kinds**: what is wrong, which treatment, 
 <a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into five kinds of decision" width="100%"></a>
 
 - **AI-CDSS, explained:** [the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y), with open data and hospitals beside it. The [toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) explains what an AI-CDSS is, how its layers fit together, and how to build one well. It also gives [the kind of each decision here](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/explore/actions.csv).
-- **The tools:** each lives in its own repo. The first is [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss), for bone disease in Gaucher disease.
+- **The tools:** each lives in its own repo. So far: [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss), for bone disease in Gaucher disease, and [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss), for switching antibiotics from a drip to tablets.
 
 **Where we are**
 
 - [x] **Breadth:** a first pass across every specialty
 - [x] **Depth:** a second pass that more than tripled it, looking up current guidance *before* writing
 - [ ] **People:** clinicians review their own specialty
-- [ ] **Tools:** one working prototype so far. None has been tested on patients
+- [ ] **Tools:** two working prototypes so far. None has been tested on patients
 
 ## How far should AI go?
 
