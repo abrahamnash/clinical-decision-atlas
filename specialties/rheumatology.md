@@ -6,7 +6,9 @@
 
 **252 decisions across 37 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician audits: 0 · 🟡 AI suggests, clinician confirms: 165 · 🔺 Clinician decides: 87
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 165 · 🔺 AI informs, physician decides: 87
+
+AI could help a physician with 248 of these. The other 4 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 

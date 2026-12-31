@@ -9,6 +9,8 @@ Last updated 31 December 2026. Start here to pick up the work in a new chat.
 - The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
 - **It does not meet its own bar.** In the last blind test, 122 of 148 decisions were right (82%), 26 needed a change and none were wrong. The bar is 90%.
 - No clinician has reviewed anything.
+- **Aim, from Abraham:** mostly find where AI can help a physician decide, and map the rest too. The map opens on those 9,587 decisions (AI readiness above 0); **All** shows every one.
+- The three oversight levels are named by what AI does: A acts, B recommends, C informs. In B and C the physician decides. The codes and ratings did not change.
 
 ## What the deep pass taught us
 

@@ -13,7 +13,7 @@ by = collections.defaultdict(list)
 for r in rows: by[r["specialty"]].append(r)
 listed = [s for g in GROUPS for s in g[2]]
 if sorted(listed) != sorted(by): sys.exit(f"GROUPS doesn't match the data: {set(listed) ^ set(by)}")
-MARK = {"A": "🟦", "B": "🟡", "C": "🔺"}; WHO = {"A": "AI acts, clinician audits", "B": "AI suggests, clinician confirms", "C": "Clinician decides"}
+MARK = {"A": "🟦", "B": "🟡", "C": "🔺"}; WHO = {"A": "AI acts, clinician checks", "B": "AI recommends, physician decides", "C": "AI informs, physician decides"}
 READY = ["Human judgment", "Early research", "Validated tools", "Authorized product"]
 CHECK = {"draft": "draft", "challenged": "challenged by a second AI", "specialist": "reviewed by an AI specialist", "sourced": "sourced", "reviewed": "reviewed by a clinician"}
 slug = lambda s: re.sub(r"[^a-z]+", "-", s.lower()).strip("-")
@@ -36,6 +36,7 @@ for n, s in enumerate(listed):
          f"[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/{slug(s)}.md)", "",
          f"**{len(R)} decisions across {len(P)} clinical problems.** Open a problem to see its decisions, in order of care.", "",
          " · ".join(f"{MARK[k]} {WHO[k]}: {sum(r['oversight'] == k for r in R)}" for k in "ABC"), "",
+         f"AI could help a physician with {sum(r['maturity'] > 0 for r in R)} of these. The other {sum(r['maturity'] == 0 for r in R)} rest on human judgment.", "",
          "> Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.", ""]
     for p in sorted(P, key=str.lower):
         L += ["<details>", f"<summary><b>{esc(p)}</b> ({len(P[p])})</summary>", ""]

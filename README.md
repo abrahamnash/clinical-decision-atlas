@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them. Thousands of dots move between four pictures: a network of specialties, layers of the patient's journey, three groups by who should decide, and a world map of hospitals testing clinical AI." width="100%"></a>
+<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them. Thousands of dots move between four pictures: a network of specialties, layers of the patient's journey, three groups by how far AI should go, and a world map of hospitals testing clinical AI." width="100%"></a>
 
-[**Open the live Atlas**](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP) &nbsp;·&nbsp; [Vision](#the-vision) &nbsp;·&nbsp; [Specialties](#explore-the-37-specialties) &nbsp;·&nbsp; [Would you let AI decide?](#would-you-let-ai-decide) &nbsp;·&nbsp; [Can you trust it?](#how-far-can-you-trust-it)
+[**Open the live Atlas**](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP) &nbsp;·&nbsp; [Vision](#the-vision) &nbsp;·&nbsp; [Specialties](#explore-the-37-specialties) &nbsp;·&nbsp; [How far should AI go?](#how-far-should-ai-go) &nbsp;·&nbsp; [Can you trust it?](#how-far-can-you-trust-it)
 
 <!-- auto:numbers -->
 | **9,945** | **37** | **1,954** | **9** |
@@ -41,7 +41,7 @@
 
 **Most medical AI starts with a model and then looks for a use. We start with the decision.**
 
-A model that reads a scan well still has to change what happens next. So we list the choices first, see what each one turns on, and ask who should make it. Only then is it worth building a tool.
+A model that reads a scan well still has to change what happens next. So we list the choices first, see what each one turns on, and ask how far AI should go. Only then is it worth building a tool.
 
 ```mermaid
 flowchart LR
@@ -55,7 +55,7 @@ flowchart LR
     style D fill:#1f6fb8,color:#fff,stroke:#1f6fb8
 ```
 
-Some decisions may be safe to automate. Some need a second opinion from AI. Some should always stay between a doctor and a patient. The Atlas is how we tell them apart.
+**What we most want to find is where AI can help a physician decide.** That is about 96% of what we have mapped. The other 4% rest on values, law or conversation, and we map those too, so the edges are clear. The live map opens on the first group, and **All** adds the rest.
 
 Doctors made **13.4 decisions per hospital encounter** in [one study of 372 encounters](https://doi.org/10.1136/bmjopen-2017-018042). Yet about 86% of the decisions we mapped are about *choosing* a test or treatment, while most shared AI code is about *seeing* something, such as a tumor on a scan. The [landscape study](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) lists the hospitals, open code and open data for each specialty.
 
@@ -66,7 +66,15 @@ Doctors made **13.4 decisions per hospital encounter** in [one study of 372 enco
 - [ ] **People:** clinicians review their own specialty
 - [ ] **Tools:** pick the decisions where a tool could help patients most, then build and test one
 
-## Would you let AI decide?
+## How far should AI go?
+
+For most decisions the physician stays in charge. What changes is how much AI should say.
+
+| | AI’s role | Used for |
+| :---: | :--- | :--- |
+| 🟦 | **AI acts**, a clinician checks samples | Only where a missed error does no serious harm |
+| 🟡 | **AI recommends**, the physician accepts or rejects it | Most tests, drugs and doses |
+| 🔺 | **AI informs**, the physician weighs it up | Major surgery, personal values, or where delay can kill |
 
 Make your own call, then open the answer.
 
@@ -86,7 +94,7 @@ Make your own call, then open the answer.
 <summary><b>2. An eye photo from someone with diabetes: is there more than mild damage?</b></summary>
 <br/>
 
-**🟡 AI suggests, a clinician confirms.**
+**🟡 AI recommends, the physician decides.**
 
 - **Options:** rescreen as usual, refer, refer urgently, or take better pictures
 - **It depends on:** image quality, bleeding or new vessels, swelling, symptoms and pregnancy
@@ -98,7 +106,7 @@ Make your own call, then open the answer.
 <summary><b>3. A scan suggests a blocked brain artery: call in the clot-removal team?</b></summary>
 <br/>
 
-**🔺 The clinician decides, with AI raising the alarm.**
+**🔺 AI informs by raising the alarm. The physician decides.**
 
 - **Options:** activate now, have a radiologist read it first, or don't activate
 - **It depends on:** where the blockage is, how severe the stroke is, time since last well and earlier disability
@@ -110,7 +118,7 @@ Make your own call, then open the answer.
 <summary><b>4. Recovery looks unlikely in intensive care: keep going, or move to comfort care?</b></summary>
 <br/>
 
-**🔺 The clinician decides, with the patient and family.**
+**🔺 The physician decides, with the patient and family.**
 
 - **Options:** continue, set a time-limited trial, or withdraw treatment and give comfort care
 - **It depends on:** what the patient values, the outlook, how many organs are failing and what the family understands
@@ -122,7 +130,7 @@ Make your own call, then open the answer.
 
 Pick any specialty to open its page. Each clinical problem unfolds into its decisions.
 
-🟦 AI acts, clinician audits  ·  🟡 AI suggests, clinician confirms  ·  🔺 Clinician decides
+🟦 AI acts, clinician checks  ·  🟡 AI recommends, physician decides  ·  🔺 AI informs, physician decides
 
 <!-- auto:specialties -->
 <details open>
@@ -218,7 +226,7 @@ flowchart TD
     Q4 -->|it had burst| Q5["🟡 <b>After surgery: stop antibiotics or continue?</b>"]
 ```
 
-🟦 AI acts, clinician audits  ·  🟡 AI suggests, clinician confirms  ·  🔺 Clinician decides
+🟦 AI acts, clinician checks  ·  🟡 AI recommends, physician decides  ·  🔺 AI informs, physician decides
 
 These come from the [general surgery page](specialties/general-surgery-and-trauma.md), where you can see the options and what each depends on.
 
@@ -311,7 +319,7 @@ They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](da
 | `kind` | One of ten decision types from [DICTUM](https://doi.org/10.1136/bmjopen-2015-010098) |
 | `ai_task` | What an AI would do, such as predict, detect or recommend |
 | `maturity` | How ready AI is, from 0 (human judgment) to 3 (an FDA-authorized product) |
-| `oversight` | A: AI acts, clinician audits. B: AI suggests, clinician confirms. C: clinician decides |
+| `oversight` | A: AI acts, clinician checks. B: AI recommends, physician decides. C: AI informs, physician decides |
 | `sources` | The body whose guidance should be checked |
 | `guidelines` | The documents it rests on, listed in [`guidelines.csv`](data/guidelines.csv). Empty when none was found |
 | `status` | How far it has been checked. Only a clinician can set `reviewed` |

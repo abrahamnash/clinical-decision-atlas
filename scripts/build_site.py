@@ -17,6 +17,6 @@ hosp = json.load(open(ROOT/"data/hospital_dots.json", encoding="utf-8"))
 site = {"s": [[s, SHORT.get(s, s)] for s in names], "p": pack, "r": runs, "q": quiz, "h": hosp}
 o = collections.Counter(r["oversight"] for r in rows); f = lambda n: f"{n:,}"
 t = (ROOT/"site/template.html").read_text(encoding="utf-8")
-for k, v in {"N": f(len(rows)), "NC": f(o["C"]), "NA": f(o["A"]), "NS": f(hosp["studies"]), "NCITY": f(len(hosp["cities"])), "PCH": str(round(100*sum(r["ai_task"] in ("recommend", "optimise") for r in rows)/len(rows)))}.items(): t = t.replace(f"<!--{k}-->", v)
+for k, v in {"N": f(len(rows)), "NC": f(o["C"]), "NB": f(o["B"]), "NH": f(sum(r["maturity"] > 0 for r in rows)), "NA": f(o["A"]), "NS": f(hosp["studies"]), "NCITY": f(len(hosp["cities"])), "PCH": str(round(100*sum(r["ai_task"] in ("recommend", "optimise") for r in rows)/len(rows)))}.items(): t = t.replace(f"<!--{k}-->", v)
 (ROOT/"index.html").write_text(t.replace("/*SITE*/null", json.dumps(site, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
 print("index.html written")

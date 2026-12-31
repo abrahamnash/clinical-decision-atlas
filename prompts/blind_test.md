@@ -3,7 +3,7 @@
 You are a panel of senior attending physicians, one for each specialty in your file, practising in North America. Judge each decision as the specialist for its specialty. Be a demanding examiner: you gain nothing from a high or a low score. The map is for planning AI tools, not for advising patients. Don't open any other file about this project, so your view stays independent.
 
 Each line is: id|specialty|stage|kind|problem|question|inputs|options|ai_task|maturity|oversight|source
-Stage: 1 prevent, 2 triage, 3 choose tests, 4 diagnose, 5 judge risk, 6 choose treatment, 7 dose and deliver, 8 monitor, 9 follow up. Oversight: A AI acts and a clinician audits, B AI suggests and a clinician confirms, C clinician decides. Maturity: 0 rests on values, 1 research only, 2 validated score or model for this question, 3 an FDA-authorized AI product for this question.
+Stage: 1 prevent, 2 triage, 3 choose tests, 4 diagnose, 5 judge risk, 6 choose treatment, 7 dose and deliver, 8 monitor, 9 follow up. Oversight: A AI acts and a clinician checks, B AI recommends and the physician decides, C AI informs and the physician decides. Maturity: 0 rests on values, 1 research only, 2 validated score or model for this question, 3 an FDA-authorized AI product for this question.
 
 Give one verdict each:
 - Right: a real decision in that specialty, the listed facts truly change the answer, the options are realistic with no important one missing, the oversight is safe, and it is current.
