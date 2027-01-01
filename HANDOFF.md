@@ -31,7 +31,7 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 ## Waiting on Abraham
 
 - Which two or three clinicians could review their own specialty?
-- **When should this repo and the toolkit go public?** Nobody can join in until they do. Both already carry the MIT licence. Once it is, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
+- **Switch on GitHub Pages?** This repo and the toolkit have been public since 1 January 2027, at Abraham's request. GitHub Pages can now serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
 
 ## How the data fits together
 
@@ -59,4 +59,4 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 ## Sister projects
 
 - `ai-cdss-toolkit`: the general designs. `explore/` sorts every decision here into an action, `library/` says what works, `open-data/` lists datasets, and `landscape/` lists hospitals and code by specialty.
-- `gaucher-cdss`: the first tool, a working prototype on example patients. Each tool has its own repo.
+- `gaucher-cdss`: the first tool, a working prototype, in a private repo for now, on example patients. Each tool has its own repo.
