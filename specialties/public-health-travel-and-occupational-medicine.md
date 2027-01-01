@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/public-health-travel-and-occupational-medicine.md)
 
-**251 decisions across 64 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 65 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 134 · 🔺 AI informs, physician decides: 117
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 144 · 🔺 AI informs, physician decides: 129
 
-AI could help a physician with 227 of these. The other 24 rest on human judgment.
+AI could help a physician with 245 of these. The other 28 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -121,6 +121,20 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Animal-borne infection at work</b> (1)</summary>
+
+**🟡 Start doxycycline for suspected Q fever in a farm or slaughter worker before blood tests return?**
+
+- *When:* Choose treatment
+- *Options:* Doxycycline now with paired blood samples / Sample first because mild and the exposure is doubtful / Specialist-led treatment for pregnancy or valve disease
+- *It depends on:* animal births or slaughter contact, days of fever, pneumonia or raised liver enzymes, heart valve or vessel graft disease, pregnancy, coworkers ill
+- *AI today:* Early research
+- *Guidance to check:* CDC: Q fever
+- <sub>`public-269`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Asbestos exposure and disease</b> (4)</summary>
 
 **🟡 Arrange medical tests after a family disturbs old insulation in a home renovation?**
@@ -187,7 +201,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Biologic and nuclear threats</b> (2)</summary>
+<summary><b>Biologic and nuclear threats</b> (4)</summary>
 
 **🔺 Give potassium iodide after a nuclear reactor release?**
 
@@ -208,10 +222,29 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Documents:* [CDC Guidelines for the Prevention and Treatment of Anthrax, 2023](https://doi.org/10.15585/mmwr.rr7206a1) (2023)
 - <sub>`public-005`, reviewed by an AI specialist</sub>
 
+**🔺 Vaccinate close contacts of a suspected smallpox case before laboratory proof?**
+
+- *When:* Prevent and screen
+- *Options:* Isolate, trace and wait for urgent reference tests / Nonreplicating vaccine for close contacts now / Replicating vaccine for the highest exposures / Extend to contacts of contacts
+- *It depends on:* rash pattern and fever before it, credible threat, type and days since contact, eczema or weak immunity, pregnancy, heart disease
+- *AI today:* Early research
+- *Guidance to check:* CDC: smallpox vaccination; FDA: ACAM2000 label
+- <sub>`public-264`, draft</sub>
+
+**🔺 Add antitoxin to antibiotics for suspected inhaled anthrax before blood cultures return?**
+
+- *When:* Choose treatment
+- *Options:* Combined antibiotics plus antitoxin now / Combined antibiotics now with antitoxin if proven or worsening / Treat usual pneumonia because exposure is unlikely
+- *It depends on:* known release or hide and wool work, widened chest center or chest fluid on CT, shock, signs of meningitis, blood culture and gene test status, antitoxin supply
+- *AI today:* Early research
+- *Guidance to check:* CDC: anthrax prevention and treatment
+- *Documents:* [CDC Guidelines for the Prevention and Treatment of Anthrax, 2023](https://doi.org/10.15585/mmwr.rr7206a1) (2023)
+- <sub>`public-265`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Bird flu exposure</b> (2)</summary>
+<summary><b>Bird flu exposure</b> (3)</summary>
 
 **🟡 Give flu antivirals to a worker exposed to infected birds or cattle?**
 
@@ -222,6 +255,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: novel influenza A exposure
 - *Documents:* [Interim Guidance on Influenza Antiviral Post-exposure Prophylaxis of Persons Exposed to Birds…](https://cdc.gov/bird-flu/hcp/clinicians-evaluating-patients/interim-guidance-post-exposure.html)
 - <sub>`public-008`, reviewed by an AI specialist</sub>
+
+**🟡 Offer bird flu vaccine to farm, culling or laboratory workers before it spreads between people?**
+
+- *When:* Prevent and screen
+- *Options:* Seasonal flu vaccine and protective gear only / Offer to the highest-exposure workers / Offer to all animal and laboratory workers at risk
+- *It depends on:* licensed and stocked vaccine, virus match, animal outbreaks nearby, frequency and type of contact, protective gear used, past vaccine reaction
+- *AI today:* Early research
+- *Guidance to check:* PHAC: avian influenza vaccination
+- <sub>`public-271`, draft</sub>
 
 **🟡 Test a well worker after unprotected contact with infected birds or cattle?**
 
@@ -389,16 +431,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Confined space and gas emergencies</b> (2)</summary>
-
-**🔺 Send someone in now for a worker collapsed in a tank, or wait for the rescue team?**
-
-- *When:* Triage
-- *Options:* Pull out from outside by lifeline / Ventilate and wait for the equipped team / Trained entry with supplied air
-- *It depends on:* air test result, lifeline attached, breathing-air sets on site, trained rescuer, minutes to team arrival, number down
-- *AI today:* Early research
-- *Guidance to check:* NIOSH: confined spaces; OSHA: permit-required confined spaces
-- <sub>`public-091`, reviewed by an AI specialist</sub>
+<summary><b>Confined space and gas emergencies</b> (1)</summary>
 
 **🔺 Send home or admit a worker revived after low oxygen or fumes in a confined space?**
 
@@ -427,7 +460,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Drinking water safety</b> (1)</summary>
+<summary><b>Drinking water safety</b> (3)</summary>
 
 **🔺 Issue a boil-water notice after a pressure loss or a positive coliform test?**
 
@@ -438,10 +471,28 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* EPA: drinking water public notification; CDC: drinking water advisories
 - <sub>`public-061`, reviewed by an AI specialist</sub>
 
+**🟡 Close a beach or lake for high germ counts or an algae bloom?**
+
+- *When:* Prevent and screen
+- *Options:* Post a warning and resample / Close now until tests are clean / Close one area and keep the rest open
+- *It depends on:* bacteria count, visible scum or toxin result, sewage spill or heavy rain, ill swimmers or dogs, children's event planned, hours until the next result
+- *AI today:* Validated tools
+- *Guidance to check:* EPA: recreational water quality criteria; CDC: harmful algal blooms
+- <sub>`public-275`, draft</sub>
+
+**🔺 Lift a boil-water notice now, or wait for more clean samples?**
+
+- *When:* Monitor
+- *Options:* Lift for the whole area with flushing advice / Wait for another clean set / Lift by zone as results clear
+- *It depends on:* clean samples in a row, pressure and disinfectant level restored, cause found and fixed, hospitals and dialysis units served, state rule, area affected
+- *AI today:* Early research
+- *Guidance to check:* EPA: drinking water public notification; CDC: drinking water advisories
+- <sub>`public-273`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Drug overdose cluster</b> (4)</summary>
+<summary><b>Drug overdose cluster</b> (5)</summary>
 
 **🔺 Which patients to reach first when a pain or addiction clinic suddenly closes?**
 
@@ -461,6 +512,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: medetomidine and illegal opioids
 - *Documents:* [Overdoses Involving Medetomidine Mixed with Opioids - Chicago, Illinois, May 2024](https://doi.org/10.15585/mmwr.mm7415a1) (2025)
 - <sub>`public-095`, reviewed by an AI specialist</sub>
+
+**🔺 Send an outreach team to a person's home soon after an overdose they survived?**
+
+- *When:* Risk and prognosis
+- *Options:* Home visit with naloxone and a treatment offer / Phone or text contact first / Supplies and treatment link before leaving care only
+- *It depends on:* overdoses in the past year, recent jail release or treatment stop, uses alone, housing and contact details, consent and privacy law, others at home
+- *AI today:* Early research
+- *Guidance to check:* CDC: evidence-based overdose prevention
+- <sub>`public-263`, draft</sub>
 
 **🔺 Send a public alert when overdose calls suddenly rise?**
 
@@ -483,7 +543,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Dust lung disease</b> (6)</summary>
+<summary><b>Dust lung disease</b> (8)</summary>
 
 **🟡 Call in the whole workshop for testing after one worker has silicosis?**
 
@@ -504,6 +564,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDPH: silicosis in countertop workers; OSHA: respirable crystalline silica
 - *Documents:* [Guidance for California Clinicians Performing Silicosis Medical Surveillance Exams Per…](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/Pages/siliclinicianguid.aspx); [Silicosis in Countertop Fabrication Workers: What Providers Need to Know](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/CDPH%20Document%20Library/SilicosisinCountertopFabricationWorkersWhatProvidersNeedtoKnow.pdf)
 - <sub>`public-014`, reviewed by an AI specialist</sub>
+
+**🟡 Set closer check-ups for a worker whose silicosis is likely to worsen fast, or keep the usual interval?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual interval with exposure ended / Lung function and CT at short intervals / Short intervals plus early lung team and transplant center contact
+- *It depends on:* engineered or natural stone, massive scarring on CT, rate of lung function loss, X-ray stage at diagnosis, still exposed, autoimmune signs
+- *AI today:* Early research
+- *Guidance to check:* CDPH: silicosis in countertop workers; NYC Health: engineered stone silicosis
+- *Documents:* [2026 Health Advisory 24: Acute and Accelerated Silicosis in Engineered Stone Workers](https://www.nyc.gov/assets/doh/downloads/pdf/han/advisory/2026/han-advisory-24-engineered-stone-silicosis.pdf) (2026); [Risk Factors of Silicosis Progression: A Retrospective Cohort Study in China](https://doi.org/10.3389/fmed.2022.832052) (2022)
+- <sub>`public-258`, draft</sub>
 
 **🔺 Refer a young stone worker with silicosis for lung transplant evaluation now?**
 
@@ -543,10 +613,19 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* OSHA: respirable crystalline silica; ACOEM: silica medical surveillance
 - <sub>`public-015`, reviewed by an AI specialist</sub>
 
+**🟡 Keep checking a retired miner or stone worker whose chest X-rays have stayed normal?**
+
+- *When:* Monitor
+- *Options:* Stop routine checks and return if symptoms / Repeat X-ray and lung function every few years / One CT now, then decide
+- *It depends on:* dust type and total years, years since last exposure, breathlessness, lung function trend, smoking, tuberculosis test result
+- *AI today:* Early research
+- *Guidance to check:* NIOSH: coal workers' health surveillance; ACOEM: silica medical surveillance
+- <sub>`public-274`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Ebola and similar fevers</b> (3)</summary>
+<summary><b>Ebola and similar fevers</b> (5)</summary>
 
 **🔺 Give Ebola vaccine before a responder travels to an outbreak?**
 
@@ -577,6 +656,24 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: Ebola disease evaluation
 - <sub>`public-017`, reviewed by an AI specialist</sub>
 
+**🔺 Move a patient with proven Ebola or a similar infection to a regional special treatment center?**
+
+- *When:* Choose treatment
+- *Options:* Transfer by specialist team now / Treat here with expert remote support / Stabilize here then transfer
+- *It depends on:* stability for transport, trained staff and isolation room here, laboratory and waste capacity, bed at the regional center, travel time, pregnancy or child
+- *AI today:* Early research
+- *Guidance to check:* ASPR: special pathogen system; CDC: Ebola disease evaluation
+- <sub>`public-266`, draft</sub>
+
+**🔺 Let family visit a patient dying in strict isolation with a dangerous infection?**
+
+- *When:* Choose treatment
+- *Options:* Video or window visit only / One trained visitor in protective gear at the bedside / Staff stay with the patient and relay messages
+- *It depends on:* how the germ spreads, hours or days left, patient's and family's wishes, trained helper for protective gear, visitor pregnancy or illness, video access
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`public-267`, draft</sub>
+
 </details>
 
 <details>
@@ -600,11 +697,11 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: heat and health; NWS: HeatRisk
 - <sub>`public-063`, reviewed by an AI specialist</sub>
 
-**🔺 Move a home ventilator patient before a forecast power cut?**
+**🔺 Which home patients on powered breathing or other devices to call or move first before a forecast power cut?**
 
 - *When:* Prevent and screen
-- *Options:* Stay with batteries and priority power listing / Medical-needs shelter / Planned hospital stay
-- *It depends on:* hours able to breathe unaided, battery and generator hours, outage forecast, caregiver, transport, bed availability
+- *Options:* Move ventilator patients without backup first / Call everyone on the registry and send batteries / Open a medical-needs shelter and let households choose
+- *It depends on:* hours able to breathe unaided, battery and generator hours, lives alone, outage area and length, transport needed, hospital and shelter beds
 - *AI today:* Early research
 - *Guidance to check:* ASPR: electricity-dependent patients
 - <sub>`public-103`, reviewed by an AI specialist</sub>
@@ -657,7 +754,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Fitness for duty</b> (11)</summary>
+<summary><b>Fitness for duty</b> (13)</summary>
 
 **🔺 Limit lifting, standing or infection contact for a pregnant worker?**
 
@@ -689,7 +786,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Certify a commercial driver who has had a seizure?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Certify after a provoked, low-risk event / Decline certification / Support a federal seizure exemption request
 - *It depends on:* provoked or unprovoked, years seizure-free, seizure drug changes, epilepsy diagnosis, brain scan and EEG, interstate or in-state work
 - *AI today:* Early research
@@ -699,7 +796,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Certify a commercial driver who uses insulin for the full year?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Certify for up to a year / Short or delayed certificate until records are complete / Decline after a severe low or advanced eye disease
 - *It depends on:* months of glucose records, severe lows, eye disease, treating clinician's form, A1c trend, insulin changes
 - *AI today:* Early research
@@ -709,7 +806,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a commercial driver or pilot who has a pacemaker or defibrillator?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Certify with regular device checks / Decline certification / Request a federal exemption or special issuance
 - *It depends on:* device type, reason for it, shocks or fainting, heart pumping strength, device check, driver or pilot class
 - *AI today:* Early research
@@ -719,7 +816,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a worker for driving or heights after a stroke or mini-stroke?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Return on a graded plan with tests passed / Wait the set period, then full evaluation / Permanent other duties
 - *It depends on:* months since event, cause treated, vision field, attention and neglect, seizure, blood thinner use, job rules
 - *AI today:* Early research
@@ -729,7 +826,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🟡 Clear a worker to wear a tight-fitting respirator?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Clear without limits / Clear with a powered or loose-fitting type / Examine and test before clearing
 - *It depends on:* heart or lung disease, respirator type and weight, work effort, heat, claustrophobia, seizure or fainting history
 - *AI today:* Early research
@@ -738,7 +835,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear, accommodate or turn down a job applicant when the exam finds a health limit?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Clear without limits / Clear with adjustments / Hold for specialist report / Not fit because danger can't be reduced
 - *It depends on:* essential job tasks, objective test result, direct danger to self or others, possible adjustments, state law, treatment outlook
 - *AI today:* Human judgment
@@ -747,7 +844,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Restrict safety-critical work while a worker takes opioids or sedatives?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* No restriction / Restrict safety-critical tasks / Change the drug with the prescriber first
 - *It depends on:* job hazards, drug and timing, dose change, alertness, other sedatives, treatment for addiction
 - *AI today:* Early research
@@ -756,13 +853,32 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🟡 Which certificate length for a commercial driver with high blood pressure today?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Certify for one year / One-time short certificate while treatment starts / Disqualify until pressure is controlled
 - *It depends on:* blood pressure stage on repeat reading, earlier short certificate, treatment and side effects, heart, kidney or eye damage, symptoms now
 - *AI today:* Early research
 - *Guidance to check:* FMCSA: driver medical examination
 - *Documents:* [Medical Examiner's Handbook 2024 Edition](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2024-01/Medical%20Examiner%27s%20Handbook%202024%20Edition_0.pdf) (2024)
 - <sub>`public-113`, reviewed by an AI specialist</sub>
+
+**🔺 Clear a driver, pilot or firefighter for duty after a heart attack or stent?**
+
+- *When:* Risk and prognosis
+- *Options:* Stay off duty until the wait and tests are complete / Full duty after the set wait and tests / Restricted duty with repeat testing, or a special review by the regulator / Permanent other duties
+- *It depends on:* weeks since the event, ejection fraction, exercise test result, leftover blocked arteries, dangerous rhythms, job class and physical demand
+- *AI today:* Early research
+- *Guidance to check:* FMCSA: cardiovascular driver standard; FAA: aviation medical examiner guide; NFPA: firefighter medical standard
+- *Documents:* [Medical Examiner's Handbook 2024 Edition](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2024-01/Medical%20Examiner%27s%20Handbook%202024%20Edition_0.pdf) (2024); [Guide for Aviation Medical Examiners](https://www.faa.gov/go/ameguide) (2026)
+- <sub>`public-259`, draft</sub>
+
+**🔺 Which health details to give the employer after a fitness exam?**
+
+- *When:* Hand over and follow up
+- *Options:* Work limits only / Limits plus a diagnosis the worker agrees to share / Wider disclosure because the law requires it
+- *It depends on:* worker's written consent, job hazards, work limits needed, danger to others, workplace exposure finding, state and disability law
+- *AI today:* Human judgment
+- *Guidance to check:* EEOC: disability-related inquiries and medical exams; ACOEM: confidentiality of medical information
+- <sub>`public-278`, draft</sub>
 
 </details>
 
@@ -780,7 +896,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a patient to fly after recent surgery, heart attack or collapsed lung?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Fly / Fly with oxygen or escort / Delay travel
 - *It depends on:* days since event, resting oxygen level, trapped gas, anemia, flight length, escort
 - *AI today:* Early research
@@ -790,7 +906,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a patient to fly soon after a stroke or with severe anemia?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Fly / Fly with oxygen or a medical escort / Treat or transfuse first / Delay travel
 - *It depends on:* days since stroke, swallowing and confusion, hemoglobin and speed of fall, oxygen level, sickle cell disease, escort and flight length
 - *AI today:* Early research
@@ -799,7 +915,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear this pregnant patient to fly?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Fly with seat belt, walking and fluids / Fly with stockings or clot prevention / Do not fly
 - *It depends on:* weeks of pregnancy, twins, bleeding or early labor signs, blood pressure, clot risk, flight length and airline rule, care at destination
 - *AI today:* Early research
@@ -855,7 +971,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Heat illness at work</b> (5)</summary>
+<summary><b>Heat illness at work</b> (6)</summary>
 
 **🟡 Change a diuretic, psychiatric or heart drug before a season of hot work?**
 
@@ -893,6 +1009,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* OSHA: heat exposure; NIOSH: occupational heat stress
 - *Documents:* [Consensus Statement- Prehospital Care of Exertional Heat Stroke](https://doi.org/10.1080/10903127.2017.1392666) (2018)
 - <sub>`public-123`, reviewed by an AI specialist</sub>
+
+**🟡 Require a medical review before hot work for a worker at raised risk of heat illness?**
+
+- *When:* Risk and prognosis
+- *Options:* Training and gradual build-up only / Medical review before the season / Work with heart rate or body temperature monitoring / Cooler duties until reviewed
+- *It depends on:* past heat illness, heart or kidney disease, weight and fitness, medicines, protective clothing and workload, days used to heat
+- *AI today:* Early research
+- *Guidance to check:* NIOSH: occupational heat stress
+- <sub>`public-260`, draft</sub>
 
 **🔺 Clear a worker to go back to hot work after heat stroke?**
 
@@ -942,7 +1067,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Illness after travel</b> (3)</summary>
+<summary><b>Illness after travel</b> (4)</summary>
 
 **🔺 Fly an ill traveler home now, or treat abroad until stable?**
 
@@ -970,6 +1095,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CDC: schistosomiasis
 - <sub>`public-130`, reviewed by an AI specialist</sub>
+
+**🔺 Bring home a traveler who is dying abroad, or arrange comfort care there?**
+
+- *When:* Choose treatment
+- *Options:* Comfort care where they are with family brought over / Air ambulance home / Airline flight with medical escort
+- *It depends on:* expected time left, patient's wishes, oxygen and stability in flight, strong pain medicine available locally, cost and insurance, family able to travel
+- *AI today:* Human judgment
+- *Guidance to check:* CDC: medical evacuation of travelers
+- <sub>`public-268`, draft</sub>
 
 </details>
 
@@ -1052,7 +1186,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Lead exposure</b> (1)</summary>
+<summary><b>Lead exposure</b> (2)</summary>
+
+**🔺 Chelate a lead worker with a high blood level, or stop the exposure and retest?**
+
+- *When:* Choose treatment
+- *Options:* Stop the exposure and retest / Oral chelation once exposure has ended / Hospital treatment for severe symptoms or brain signs
+- *It depends on:* blood lead level and trend, headache, confusion or belly pain, kidney function and anemia, pregnancy, exposure ended, retained lead fragments
+- *AI today:* Early research
+- *Guidance to check:* ACOEM: workplace lead exposure; CSTE: adult blood lead management
+- <sub>`public-270`, draft</sub>
 
 **🟡 Remove a worker from lead work at this blood lead level?**
 
@@ -1153,7 +1296,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Measles</b> (4)</summary>
+<summary><b>Measles</b> (5)</summary>
 
 **🟡 Give an early extra measles vaccine dose to a baby aged 6 to 11 months?**
 
@@ -1195,6 +1338,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Documents:* [Health Alert Network CDCHAN-00534: Ongoing Measles Transmission in the United States](https://www.cdc.gov/han/php/notices/han00534.html) (2026)
 - <sub>`public-030`, reviewed by an AI specialist</sub>
 
+**🟡 Run catch-up vaccine clinics in an under-vaccinated community before measles arrives?**
+
+- *When:* Risk and prognosis
+- *Options:* Routine reminders only / School and community clinics now / Check records and call families first
+- *It depends on:* vaccine coverage by school, cases in linked areas, travel and visitor links, number of infants too young for vaccine, clinic access, community trust
+- *AI today:* Early research
+- *Guidance to check:* CDC: measles outbreak control; AAP: measles
+- *Documents:* [Health Alert Network CDCHAN-00534: Ongoing Measles Transmission in the United States](https://www.cdc.gov/han/php/notices/han00534.html) (2026)
+- <sub>`public-262`, draft</sub>
+
 </details>
 
 <details>
@@ -1230,11 +1383,11 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Mental health at work</b> (4)</summary>
+<summary><b>Mental health at work</b> (5)</summary>
 
 **🔺 Handle a worker's threat of violence on site, or send for emergency evaluation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Threat assessment team review with work leave / Emergency psychiatric evaluation / Call police and secure the site
 - *It depends on:* named target or plan, weapon access, psychosis or intoxication, past violence, suicidal thoughts, recent dismissal
 - *AI today:* Early research
@@ -1243,7 +1396,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Report a colleague who may be impaired to a health program or the licensing board?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Private talk and self-referral / Tell the department chief or medical staff wellness committee / Refer to the physician health program / Remove from care now and report to the board
 - *It depends on:* patient danger now, signs seen and by whom, state reporting law, substance or illness, insight, earlier warnings
 - *AI today:* Human judgment
@@ -1253,7 +1406,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 **🔺 Sign a worker with depression off work, or keep them working with adjustments?**
 
 - *When:* Choose treatment
-- *Options:* Stay at work with treatment / Adjusted duties or hours / Short leave with a set review date
+- *Options:* Stay at work with treatment / Adjusted duties or hours / Short leave with a set review date / Same-day psychiatric assessment before any work plan
 - *It depends on:* suicide risk, safety-critical job, concentration, conflict or bullying at work, worker wishes, pay during leave
 - *AI today:* Early research
 - *Guidance to check:* ACOEM: workplace mental health
@@ -1268,6 +1421,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* VA/DoD: posttraumatic stress disorder
 - *Documents:* [The Management of Posttraumatic Stress Disorder and Acute Stress Disorder: Synopsis of the…](https://doi.org/10.7326/m23-2757) (2024)
 - <sub>`public-147`, reviewed by an AI specialist</sub>
+
+**🔺 Change workload first or offer counseling when a clinic team shows burnout?**
+
+- *When:* Choose treatment
+- *Options:* Cut workload and change schedules / Add confidential counseling and peer support / Both, with same-day care for anyone at risk of suicide
+- *It depends on:* survey scores, hours and after-hours charting, staff leaving, recent violence or deaths, suicidal thoughts, control over schedules
+- *AI today:* Early research
+- *Guidance to check:* NIOSH: health worker mental health
+- <sub>`public-276`, draft</sub>
 
 </details>
 
@@ -1660,7 +1822,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🟡 Add extra screening tests when a patient's PFAS blood level is high?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Usual age-based care only / Lipid check plus exposure reduction / Add thyroid, kidney and testicular checks
 - *It depends on:* summed PFAS level, age, pregnancy, lipid results, thyroid symptoms, kidney or testicular symptoms
 - *AI today:* Early research
@@ -1873,7 +2035,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Respiratory season and pandemic response</b> (5)</summary>
+<summary><b>Respiratory season and pandemic response</b> (6)</summary>
 
 **🟡 Require masks for everyone in clinics and hospitals this month?**
 
@@ -1893,6 +2055,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: novel influenza A investigations
 - *Documents:* [Highly Pathogenic Avian Influenza A(H5N1) Virus: Interim Recommendations for Prevention,…](https://www.cdc.gov/bird-flu/prevention/hpai-interim-recommendations.html)
 - <sub>`public-195`, reviewed by an AI specialist</sub>
+
+**🔺 Open surge beds or postpone planned operations when forecasts show a heavy respiratory virus wave?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep the schedule and review the forecast weekly / Open surge beds and flex staff / Postpone selected operations
+- *It depends on:* forecast admissions and error range, staffed beds free, staff sickness, share of children or frail elders, transfer options, harm of delayed operations
+- *AI today:* Early research
+- *Guidance to check:* CDC: respiratory disease season outlook; ASPR: medical surge
+- <sub>`public-261`, draft</sub>
 
 **🔺 Close schools during a severe flu or new-virus wave?**
 
@@ -1957,7 +2128,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 **🟡 Treat a whole shelter or jail unit after several scabies cases?**
 
 - *When:* Choose treatment
-- *Options:* Ivermectin for the whole unit / Skin cream for cases and close contacts / Treat cases only and recheck the unit
+- *Options:* Ivermectin for the whole unit, with skin cream for those who can't take it / Treat cases and close contacts only / Skin-check the whole unit first, then treat cases and contacts
 - *It depends on:* number and spread of cases, crusted case, pregnancy, small children, bed turnover, laundry capacity
 - *AI today:* Early research
 - *Guidance to check:* CDC: scabies
@@ -1990,7 +2161,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Stop a worker driving or running machines after a sleepy near-miss?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Safe ride home and rest before the next shift / Off safety-critical work until assessed / Continue with a fatigue plan
 - *It depends on:* hours awake, recent shift length, sleep disorder signs, sedating medicines, job hazard, way home
 - *AI today:* Early research
@@ -2158,7 +2329,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Travel vaccines</b> (2)</summary>
+<summary><b>Travel vaccines</b> (3)</summary>
 
 **🟡 Give chikungunya vaccine before this trip?**
 
@@ -2178,6 +2349,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CDC: meningococcal vaccination for travelers
 - <sub>`public-221`, reviewed by an AI specialist</sub>
+
+**🟡 Which hepatitis B vaccine schedule for a traveler leaving within a month?**
+
+- *When:* Dose and deliver
+- *Options:* Two-dose vaccine finished before departure / Fast combined hepatitis A and B schedule with a later booster / Start the usual series and finish after return
+- *It depends on:* days to departure, age, pregnancy, past doses, care or blood contact expected abroad, hepatitis A vaccine also due
+- *AI today:* Early research
+- *Guidance to check:* CDC: hepatitis B vaccination; CDC: last-minute travelers
+- *Documents:* [CDC Yellow Book: Last-Minute Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/last-minute-travelers.html) (2026)
+- <sub>`public-272`, draft</sub>
 
 </details>
 
@@ -2205,7 +2386,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a person with a long-term illness for a remote expedition?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Clear with a written care plan / Further tests before deciding / Advise a shorter or supported trip / Advise against going
 - *It depends on:* condition and last flare, exercise ability, hours to rescue and hospital, altitude or cold, medicine supply, team medical skill
 - *AI today:* Early research
@@ -2215,8 +2396,8 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 **🔺 Clear a traveler with asthma, heart disease or diabetes to scuba dive?**
 
-- *When:* Judge risk and stage
-- *Options:* Clear to dive / Refer to a dive medicine doctor first / Advise against diving
+- *When:* Risk and prognosis
+- *Options:* Clear to dive within agreed limits / Hold until control is proven, then retest / Refer to a dive medicine doctor first / Advise against diving
 - *It depends on:* lung function and recent attacks, exercise capacity, low sugars or seizures, hole in the heart or past decompression illness, medicines, dive depth and remoteness
 - *AI today:* Early research
 - *Guidance to check:* CDC: scuba diving; UHMS: diver medical screening
@@ -2305,7 +2486,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Tuberculosis contacts</b> (5)</summary>
+<summary><b>Tuberculosis contacts</b> (6)</summary>
 
 **🟡 Give full preventive treatment to a contact with HIV whose tuberculosis tests are negative?**
 
@@ -2355,6 +2536,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *Guidance to check:* CDC: tuberculosis contact investigation
 - *Documents:* [Essential Components of a Public Health Tuberculosis Prevention, Control, and Elimination…](https://doi.org/10.15585/mmwr.rr6907a1) (2020)
 - <sub>`public-047`, reviewed by an AI specialist</sub>
+
+**🟡 Which newcomers with a positive tuberculosis blood test get nurse-supported preventive treatment first?**
+
+- *When:* Risk and prognosis
+- *Options:* Nurse case management and observed doses now / Clinic referral with reminder calls / Yearly symptom check when risk is low or liver harm is likely
+- *It depends on:* five-year risk score, strength of the test result, years since arrival and birth country, known contact or X-ray scarring, HIV or weak immunity, liver risk
+- *AI today:* Validated tools
+- *Guidance to check:* CDC: latent tuberculosis infection; NTCA: latent tuberculosis treatment
+- *Documents:* [Guidelines for the Treatment of Latent Tuberculosis Infection: Recommendations from the…](https://doi.org/10.15585/mmwr.rr6901a1) (2020); [Discovery and validation of a personalized risk predictor for incident tuberculosis in low…](https://doi.org/10.1038/s41591-020-1076-0) (2020)
+- <sub>`public-256`, draft</sub>
 
 </details>
 
@@ -2538,7 +2729,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Work injury recovery</b> (5)</summary>
+<summary><b>Work injury recovery</b> (7)</summary>
 
 **🟡 Order a functional capacity test before return to heavy work?**
 
@@ -2557,6 +2748,16 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *AI today:* Human judgment
 - *Guidance to check:* ACOEM: work-relatedness; NIOSH: work-relatedness of disease
 - <sub>`public-052`, reviewed by an AI specialist</sub>
+
+**🟡 Add a return-to-work coordinator early when an injured worker looks likely to stay off for long?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual care with a set review date / Coordinator and workplace meeting now / Coordinator plus early rehabilitation with talking therapy
+- *It depends on:* short screening score in the first weeks, worker's own expectation of return, pain and low mood, job conflict, modified work offered, warning signs of missed injury
+- *AI today:* Validated tools
+- *Guidance to check:* ACOEM: screening injured workers for long absence
+- *Documents:* [Screening Injured Workers for Risk of Extended Work Absence and Work Disability: Understanding…](https://doi.org/10.1097/JOM.0000000000003773) (2026); [Predicting Return to Work in a Heterogeneous Sample of Recently Injured Workers Using the…](https://doi.org/10.1007/s10926-018-9784-8) (2019)
+- <sub>`public-257`, draft</sub>
 
 **🟡 Continue opioids for an injured worker still in pain after the first weeks?**
 
@@ -2585,6 +2786,15 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ACOEM: low back disorders
 - <sub>`public-053`, reviewed by an AI specialist</sub>
+
+**🔺 Declare an injured worker fully recovered as far as possible and rate lasting impairment, or treat further?**
+
+- *When:* Hand over and follow up
+- *Options:* Declare stable and rate now / Delay while a planned treatment is tried / Ask for an independent exam
+- *It depends on:* months since injury, change in function over recent visits, planned surgery or rehabilitation, missed diagnosis signs, state rating rules, worker's goals
+- *AI today:* Human judgment
+- *Guidance to check:* AMA: evaluation of permanent impairment; ACOEM: independent medical exams
+- <sub>`public-277`, draft</sub>
 
 </details>
 
@@ -2718,44 +2928,46 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 
 ## Documents behind this page
 
-121 of 251 decisions name a document. When one of these changes, the decisions that use it need another look.
+128 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 92 documents</summary>
+<summary>See all 96 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
+| [Medical Examiner's Handbook 2024 Edition](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2024-01/Medical%20Examiner%27s%20Handbook%202024%20Edition_0.pdf) (2024) | FMCSA | 6 | AI saw it only in search results |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 6 | AI opened the full text |
 | [Wilderness Medical Society Clinical Practice Guidelines for the Prevention, Diagnosis, and Treatment of Acute Altitude Illness: 2024 Update](https://doi.org/10.1016/j.wem.2023.05.013) (2024) | WMS | 6 | AI read the summary |
 | [CDC Yellow Book: Immunocompromised Travelers](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/immunocompromised-travelers.html) (2026) | CDC | 5 | AI saw it only in search results |
-| [Medical Examiner's Handbook 2024 Edition](https://www.fmcsa.dot.gov/sites/fmcsa.dot.gov/files/2024-01/Medical%20Examiner%27s%20Handbook%202024%20Edition_0.pdf) (2024) | FMCSA | 5 | AI saw it only in search results |
+| [Health Alert Network CDCHAN-00534: Ongoing Measles Transmission in the United States](https://www.cdc.gov/han/php/notices/han00534.html) (2026) | CDC | 5 | AI saw it only in search results |
 | [CDC Yellow Book: Malaria](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html) (2026) | CDC | 4 | AI saw it only in search results |
 | [Changes to CDC Vaccine Recommendations in 2025 and 2026](https://www.everycrsreport.com/files/2026-12-11_IN12684_d36d9b7b3d570de4f1810db6126a6b93fa773bc3.html) (2026) | CRS | 4 | AI opened the full text |
 | [Essential Components of a Public Health Tuberculosis Prevention, Control, and Elimination Program: Recommendations of the Advisory Council for the Elimination of Tuberculosis and the National Tuberculosis Controllers Association](https://doi.org/10.15585/mmwr.rr6907a1) (2020) | ACET/NTCA | 4 | AI opened the full text |
-| [Health Alert Network CDCHAN-00534: Ongoing Measles Transmission in the United States](https://www.cdc.gov/han/php/notices/han00534.html) (2026) | CDC | 4 | AI saw it only in search results |
+| [Guidelines for the Treatment of Latent Tuberculosis Infection: Recommendations from the National Tuberculosis Controllers Association and CDC, 2020](https://doi.org/10.15585/mmwr.rr6901a1) (2020) | NTCA/CDC | 4 | AI opened the full text |
 | [Prevention of Hepatitis A Virus Infection in the United States: Recommendations of the Advisory Committee on Immunization Practices, 2020](https://doi.org/10.15585/mmwr.rr6905a1) (2020) | ACIP/CDC | 4 | AI opened the full text |
 | [CDC Yellow Book: Travelers with Chronic Illnesses](https://www.cdc.gov/yellow-book/hcp/travelers-with-additional-considerations/travelers-with-chronic-illnesses.html) (2026) | CDC | 3 | AI saw it only in search results |
 | [CDC Yellow Book: Yellow Fever](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/yellow-fever.html) (2026) | CDC | 3 | AI saw it only in search results |
 | [General Best Practice Guidelines for Immunization](https://www.cdc.gov/vaccines/hcp/acip-recs/general-recs/downloads/general-recs.pdf) (2022) | ACIP | 3 | AI saw it only in search results |
-| [Guidelines for the Treatment of Latent Tuberculosis Infection: Recommendations from the National Tuberculosis Controllers Association and CDC, 2020](https://doi.org/10.15585/mmwr.rr6901a1) (2020) | NTCA/CDC | 3 | AI opened the full text |
+| [Guide for Aviation Medical Examiners](https://www.faa.gov/go/ameguide) (2026) | FAA | 3 | AI saw it only in search results |
 | [Guidelines for the prevention and treatment of travelers' diarrhea: a graded expert panel report](https://doi.org/10.1093/jtm/tax026) (2017) | ISTM | 3 | AI read the summary |
 | [Health Alert Network CDCHAN-00533: increase in rabies exposures and post-exposure prophylaxis errors](https://www.cdc.gov/han/php/notices/han00533.html) (2026) | CDC | 3 | AI saw it only in search results |
 | [2025 US Public Health Service Guidelines for the Management of Occupational Exposures to Human Immunodeficiency Virus and Recommendations for Post-exposure Prophylaxis in Healthcare Settings](https://stacks.cdc.gov/view/cdc/258795) (2025) | PHS and CDC | 2 | AI saw it only in search results |
+| [2026 Health Advisory 24: Acute and Accelerated Silicosis in Engineered Stone Workers](https://www.nyc.gov/assets/doh/downloads/pdf/han/advisory/2026/han-advisory-24-engineered-stone-silicosis.pdf) (2026) | NYC Health | 2 | AI saw it only in search results |
+| [CDC Guidelines for the Prevention and Treatment of Anthrax, 2023](https://doi.org/10.15585/mmwr.rr7206a1) (2023) | CDC | 2 | AI opened the full text |
 | [CDC Yellow Book: Air Travel](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/air-travel.html) (2026) | CDC | 2 | AI saw it only in search results |
+| [CDC Yellow Book: Last-Minute Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/last-minute-travelers.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [CDC Yellow Book: Long-Term Travelers and Expatriates](https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/long-term-travelers-and-expatriates.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [CDC Yellow Book: Motion Sickness](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [CDC Yellow Book: Travel Vaccine Recommendations for Infants and Children](https://www.cdc.gov/yellow-book/hcp/family-travel/travel-vaccine-recommendations-for-infants-and-children.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [CDC Yellow Book: Traveling Safely with Infants and Children](https://www.cdc.gov/yellow-book/hcp/family-travel/traveling-safely-with-infants-and-children.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [Clinical Guidance for Diphtheria](https://www.cdc.gov/diphtheria/hcp/clinical-guidance/index.html) | CDC | 2 | AI saw it only in search results |
 | [Contraindications and Precautions, General Best Practices for Immunization](https://www.cdc.gov/vaccines/hcp/imz-best-practices/contraindications-precautions.html) (2024) | CDC | 2 | AI saw it only in search results |
-| [Guide for Aviation Medical Examiners](https://www.faa.gov/go/ameguide) (2026) | FAA | 2 | AI saw it only in search results |
 | [Pink Book Chapter 2: General Best Practice Guidance for Immunization](https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-2-general-best-practice-guidance.html) (2026) | CDC | 2 | AI saw it only in search results |
 | [Rabies Post-exposure Prophylaxis Guidance](https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html) (2026) | CDC | 2 | AI opened the full text |
 | [Recommended Childhood and Adolescent Immunization Schedule: United States, 2026: Policy Statement](https://doi.org/10.1542/peds.2025-075754) (2026) | AAP | 2 | AI saw it only in search results |
 | [Where We Stand: Testing of Well Water](https://www.healthychildren.org/english/safety-prevention/all-around/pages/where-we-stand-testing-of-well-water.aspx) | AAP | 2 | AI saw it only in search results |
 | [2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenza](https://www.idsociety.org/globalassets/idsa/practice-guidelines/2018-seasonal-influenza.pdf) (2018) | IDSA | 1 | AI saw it only in search results |
 | [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/art.42386) (2023) | ACR (rheumatology) | 1 | AI opened the full text |
-| [2026 Health Advisory 24: Acute and Accelerated Silicosis in Engineered Stone Workers](https://www.nyc.gov/assets/doh/downloads/pdf/han/advisory/2026/han-advisory-24-engineered-stone-silicosis.pdf) (2026) | NYC Health | 1 | AI saw it only in search results |
 | [49 CFR 391.46 Physical qualification standards for an individual with diabetes mellitus treated with insulin for control](https://www.govinfo.gov/link/cfr/49/391?sectionnum=45) | FMCSA | 1 | AI saw it only in search results |
 | [ACOEM Position Statement: Workplace Health and Safety Necessitates an Update to Occupational Lead Standard Provisions for Medical Removal Protection, Medical Surveillance Triggers, and the Action Level and Permissible Exposure Level for Lead in Workplace Air: ACOEM Response to OSHA](https://doi.org/10.1097/jom.0000000000002774) (2023) | ACOEM | 1 | AI saw it only in search results |
 | [Active Surveillance of Engineered Stone Workers Facilitates Early Identification of Silicosis](https://stacks.cdc.gov/view/cdc/159408/cdc_159408_DS1.pdf) | UCSF and CDPH | 1 | AI saw it only in search results |
@@ -2763,12 +2975,10 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 | [Arsenic Exposure, Assessment, Toxicity, Diagnosis, and Management: Guidance for Occupational and Environmental Physicians](https://doi.org/10.1097/jom.0000000000001485) (2018) | ACOEM | 1 | AI read the summary |
 | [CDC Clinical Guidelines on the Use of Doxycycline Postexposure Prophylaxis for Bacterial Sexually Transmitted Infection Prevention, United States, 2024](https://doi.org/10.15585/mmwr.rr7302a1) (2024) | CDC | 1 | AI opened the full text |
 | [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 1 | AI opened the full text |
-| [CDC Guidelines for the Prevention and Treatment of Anthrax, 2023](https://doi.org/10.15585/mmwr.rr7206a1) (2023) | CDC | 1 | AI opened the full text |
 | [CDC Operational Guidance for Investigating Locally Acquired Mosquito-Transmitted Malaria - United States, 2026](https://doi.org/10.15585/mmwr.rr7501a1) (2026) | CDC | 1 | AI opened the full text |
 | [CDC Yellow Book: Adventure Travel](https://www.cdc.gov/yellow-book/hcp/travel-for-work-other/adventure-travel.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CDC Yellow Book: China](https://www.cdc.gov/yellow-book/hcp/asia/china.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CDC Yellow Book: Jet Lag Disorder](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html) (2026) | CDC | 1 | AI saw it only in search results |
-| [CDC Yellow Book: Last-Minute Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/last-minute-travelers.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CDC Yellow Book: The Pre-Travel Consultation](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/the-pre-travel-consultation.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CDC Yellow Book: Travel Health Advice for Resource-Limited Travelers](https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/travel-health-advice-for-resource-limited-travelers.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CDC Yellow Book: Travel and Breastfeeding](https://www.cdc.gov/yellow-book/hcp/family-travel/travel-and-breastfeeding.html) (2026) | CDC | 1 | AI saw it only in search results |
@@ -2780,6 +2990,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 | [Choosing a Drug to Prevent Malaria](https://www.cdc.gov/malaria/hcp/drug-malaria/index.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [Consensus Statement- Prehospital Care of Exertional Heat Stroke](https://doi.org/10.1080/10903127.2017.1392666) (2018) | Prehospital Emergency Care consensus group | 1 | AI read the summary |
 | [Diphtheria: epidemiology and control in healthcare personnel](https://cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/diphtheria.html) | CDC | 1 | AI saw it only in search results |
+| [Discovery and validation of a personalized risk predictor for incident tuberculosis in low transmission settings](https://doi.org/10.1038/s41591-020-1076-0) (2020) | Nature Medicine study | 1 | AI read the summary |
 | [FDA Update on the Safety of Ixchiq (Chikungunya Vaccine, Live)](https://www.fda.gov/safety/medical-product-safety-information/fda-update-safety-ixchiq-chikungunya-vaccine-live-fda-suspends-biologics-license-fda-safety) (2025) | FDA | 1 | AI saw it only in search results |
 | [Guidance for California Clinicians Performing Silicosis Medical Surveillance Exams Per Cal/OSHA's Silica Regulation for General Industry](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/Pages/siliclinicianguid.aspx) | CDPH | 1 | AI saw it only in search results |
 | [Hantavirus Outbreak Caused by Andes Virus Linked to International Cruise Ship Travel - United States, 2026](https://doi.org/10.15585/mmwr.mm7543a1) (2026) | CDC | 1 | AI read the summary |
@@ -2803,11 +3014,14 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 | [Norovirus, COVID-19, and Influenza Outbreaks Among Residents and Staff Members at the Eaton Wildfire Evacuation Shelter - Pasadena, California, January-February 2025](https://doi.org/10.15585/mmwr.mm7526a2) (2026) | CDC | 1 | AI opened the full text |
 | [Oropouche Virus Disease Among U.S. Travelers - United States, 2024](https://doi.org/10.15585/mmwr.mm7335e1) (2024) | CDC | 1 | AI read the summary |
 | [Overdoses Involving Medetomidine Mixed with Opioids - Chicago, Illinois, May 2024](https://doi.org/10.15585/mmwr.mm7415a1) (2025) | CDC | 1 | AI opened the full text |
+| [Predicting Return to Work in a Heterogeneous Sample of Recently Injured Workers Using the Brief ÖMPSQ-SF](https://doi.org/10.1007/s10926-018-9784-8) (2019) | Journal of Occupational Rehabilitation study | 1 | AI read the summary |
 | [Private Wells and Drinking Water Safety and Infants](https://www.epa.gov/node/290481) | EPA | 1 | AI saw it only in search results |
 | [Promoting Healthy Environments](https://downloads.aap.org/AAP/PDF/PromotingHealthyEnvironments.pdf) | AAP | 1 | AI saw it only in search results |
 | [Protecting farm workers from bird flu (spotlight page)](https://www.cdc.gov/bird-flu/spotlights/protect-farm-workers-bird-flu.html) | CDC | 1 | AI saw it only in search results |
 | [Qualification of Drivers; Exemption Applications; Epilepsy and Seizure Disorders](https://www.federalregister.gov/documents/2026/06/18/2026-12323/qualification-of-drivers-exemption-applications-epilepsy-and-seizure-disorders) (2026) | FMCSA | 1 | AI saw it only in search results |
 | [Recommended Adult Immunization Schedule for ages 19 years or older; 2025 U.S.](https://www.cdc.gov/vaccines/hcp/imz-schedules/downloads/adult/adult-combined-schedule.pdf) (2025) | CDC | 1 | AI saw it only in search results |
+| [Risk Factors of Silicosis Progression: A Retrospective Cohort Study in China](https://doi.org/10.3389/fmed.2022.832052) (2022) | Frontiers in Medicine study | 1 | AI read the summary |
+| [Screening Injured Workers for Risk of Extended Work Absence and Work Disability: Understanding the Evidence](https://doi.org/10.1097/JOM.0000000000003773) (2026) | ACOEM | 1 | AI read the summary |
 | [Screening for Lung Cancer: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2021.1117) (2021) | USPSTF | 1 | AI read the summary |
 | [Silicosis in Countertop Fabrication Workers: What Providers Need to Know](https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/CDPH%20Document%20Library/SilicosisinCountertopFabricationWorkersWhatProvidersNeedtoKnow.pdf) | CDPH | 1 | AI saw it only in search results |
 | [Testing and Clinical Management of Health Care Personnel Potentially Exposed to Hepatitis C Virus - CDC Guidance, United States, 2020](https://doi.org/10.15585/mmwr.rr6906a1) (2020) | CDC | 1 | AI read the summary |
@@ -2825,7 +3039,7 @@ AI could help a physician with 227 of these. The other 24 rest on human judgment
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
 - Start rabies prevention now or wait for animal observation or testing? ([Emergency medicine](emergency-medicine.md))
-- Order same-day malaria testing for fever after travel to an endemic area? ([Infectious disease](infectious-disease.md))
+- Test for malaria here today, or send elsewhere tonight, for fever after travel to a malaria area? ([Infectious disease](infectious-disease.md))
 - Which preventive tuberculosis regimen for this person? ([Infectious disease](infectious-disease.md))
 - Give the RSV vaccine in late pregnancy, or rely on the antibody shot for the baby? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
 - Cool a collapsed athlete on site before transport, or leave at once for hospital? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
@@ -2836,3 +3050,4 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Give an RSV vaccine to an adult aged 50 to 74, or wait until 75? ([Primary care and prevention](primary-care-and-prevention.md))
 - Offer a pneumococcal vaccine now, and which product given past doses? ([Primary care and prevention](primary-care-and-prevention.md))
 - Request botulism antitoxin before laboratory confirmation? ([Toxicology and poisoning](toxicology-and-poisoning.md))
+- Tell callers to pull a collapsed worker from a pit or tank, or stay out? ([Toxicology and poisoning](toxicology-and-poisoning.md))

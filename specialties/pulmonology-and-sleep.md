@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pulmonology-and-sleep.md)
 
-**249 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
+**272 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 124 · 🔺 AI informs, physician decides: 125
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 132 · 🔺 AI informs, physician decides: 140
 
-AI could help a physician with 242 of these. The other 7 rest on human judgment.
+AI could help a physician with 265 of these. The other 7 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -17,7 +17,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Accept CT fissure analysis to pick the target lobe for valves, or measure collateral airflow?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed on CT analysis / Add catheter measurement of collateral airflow / Choose a different lobe / Do not place valves
 - *It depends on:* fissure completeness score, lobar emphysema destruction, lobar volumes, CT slice thickness and quality, planned target lobe, sedation risk
 - *AI today:* Authorized product, such as Thirona LungQ
@@ -75,7 +75,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Asthma</b> (16)</summary>
+<summary><b>Asthma</b> (17)</summary>
 
 **🔺 Admit an adult whose asthma attack has only partly improved after initial emergency treatment?**
 
@@ -112,6 +112,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* CTS: asthma diagnosis; ATS: methacholine challenge testing
 - <sub>`pulmon-069`, reviewed by an AI specialist</sub>
+
+**🟡 Is attack risk high enough to step up treatment when asthma feels controlled?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep treatment and recheck / Change to a steroid-formoterol inhaler for control and relief / Raise the inhaled steroid / Fix adherence and triggers first
+- *It depends on:* attacks in past year, blood eosinophils, exhaled nitric oxide, FEV1, reliever use, smoking
+- *AI today:* Validated tools
+- *Guidance to check:* NHLBI: asthma management; VA/DoD: asthma
+- <sub>`pulmon-257`, draft</sub>
 
 **🟡 Add a long-acting muscarinic drug or raise the inhaled steroid when a combination inhaler falls short?**
 
@@ -318,6 +327,20 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Bronchiolitis obliterans</b> (1)</summary>
+
+**🔺 Treat as bronchiolitis obliterans when spirometry falls after donor stem cell transplant?**
+
+- *When:* Diagnose
+- *Options:* Test for infection first, then repeat in two weeks / Start inhaled steroid and long-acting bronchodilator / Step up graft-versus-host treatment / Bronchoscopy
+- *It depends on:* size and speed of the FEV1 fall, air trapping on CT, virus tests, graft-versus-host disease elsewhere, steroid dose now, cancer relapse risk
+- *AI today:* Early research
+- *Guidance to check:* ATS: bronchiolitis obliterans after childhood stem cell transplant; NIH: chronic graft-versus-host disease
+- <sub>`pulmon-269`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Central airway obstruction</b> (1)</summary>
 
 **🔺 Open a windpipe or main airway blocked by tumor before cancer treatment starts?**
@@ -339,10 +362,10 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 **🔺 Look for a brainstem cause in an infant with central breathing pauses during sleep?**
 
 - *When:* Choose tests
-- *Options:* Sleep study plus brain MRI / Sleep study first / Admit for monitoring and infection tests / Monitor with early review
+- *Options:* Sleep study plus brain MRI / Sleep study with carbon dioxide first / Hypoventilation gene test when carbon dioxide is high / Admit for monitoring and infection tests
 - *It depends on:* corrected age, share of central events, carbon dioxide in sleep, weak cry or noisy breathing, low tone or poor swallowing, spina bifida or large head
 - *AI today:* Early research
-- *Guidance to check:* AASM: breathing indications for sleep studies in children
+- *Guidance to check:* AASM: breathing indications for sleep studies in children; ATS: congenital central hypoventilation syndrome
 - *Documents:* [Practice parameters for the respiratory indications for polysomnography in children](https://doi.org/10.1093/sleep/34.3.379) (2011)
 - <sub>`pulmon-085`, reviewed by an AI specialist</sub>
 
@@ -456,7 +479,39 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Chronic respiratory failure</b> (11)</summary>
+<summary><b>Chronic lung aspergillosis</b> (3)</summary>
+
+**🔺 Is a slowly growing lung cavity chronic aspergillosis, mycobacterial or other fungal infection, or cancer?**
+
+- *When:* Diagnose
+- *Options:* Aspergillus antibody, regional fungal tests and sputum cultures / Bronchoscopy with lavage / Needle or surgical biopsy / Isolate and test for tuberculosis first
+- *It depends on:* months of weight loss or cough, past tuberculosis or emphysema, home or travel in areas with histoplasmosis or coccidioidomycosis or blastomycosis, fungal ball or thick wall on CT, aspergillus antibody, mycobacterial cultures, smoking
+- *AI today:* Early research
+- *Guidance to check:* IDSA: aspergillosis
+- <sub>`pulmon-266`, draft</sub>
+
+**🔺 Operate, give antifungal drugs or watch a fungal ball in an old lung cavity?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat CT / Long oral antifungal course / Surgical removal / Embolization first when bleeding
+- *It depends on:* coughing blood, one cavity or several, change over months, lung function and fitness, mycobacterial infection, interacting drugs such as rifampin
+- *AI today:* Early research
+- *Guidance to check:* IDSA: aspergillosis
+- <sub>`pulmon-267`, draft</sub>
+
+**🟡 Stop, continue or switch the antifungal after months of treatment for chronic lung aspergillosis?**
+
+- *When:* Monitor
+- *Options:* Stop and watch / Continue long term / Switch to another azole / Short IV course for resistance or failure
+- *It depends on:* weight and symptoms, CT change, drug level, azole resistance, liver tests, nerve or heart side effects, past relapse
+- *AI today:* Early research
+- *Guidance to check:* IDSA: aspergillosis
+- <sub>`pulmon-268`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Chronic respiratory failure</b> (12)</summary>
 
 **🔺 Send to hospital when a home ventilator fails or keeps alarming at night?**
 
@@ -556,6 +611,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Documents:* [Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic…](https://doi.org/10.1164/rccm.202009-3608st) (2020)
 - <sub>`pulmon-101`, reviewed by an AI specialist</sub>
 
+**🟡 Wean a child off home oxygen by day first, or test overnight before stopping?**
+
+- *When:* Monitor
+- *Options:* Lower daytime flow in clinic first / Overnight oxygen recording on lower flow / Lab sleep study / Keep oxygen until after the winter virus season
+- *It depends on:* underlying lung disease, age and growth, current flow, oxygen level awake and asleep, high lung artery pressure, recent illness
+- *AI today:* Early research
+- *Guidance to check:* ATS: home oxygen therapy for children
+- *Documents:* [Home Oxygen Therapy for Children. An Official American Thoracic Society Clinical Practice…](https://doi.org/10.1164/rccm.201812-2276st) (2019)
+- <sub>`pulmon-273`, draft</sub>
+
 **🔺 Stop long-term ventilation at home, in hospice or in hospital when the patient asks?**
 
 - *When:* Hand over and follow up
@@ -613,7 +678,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>COPD</b> (19)</summary>
+<summary><b>COPD</b> (21)</summary>
 
 **🔺 Scan for a lung clot when a COPD flare-up has no clear trigger?**
 
@@ -645,13 +710,32 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Admit a person with a COPD flare-up, or treat at home?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Home with review in a few days / Hospital-at-home program / Admit to the ward / Admit to a unit with ventilation
-- *It depends on:* oxygen level against usual, breathing rate and drowsiness, carbon dioxide and pH, response to first treatment, heart disease or pneumonia, help at home
-- *AI today:* Early research
+- *It depends on:* breathlessness before the flare-up, oxygen level against usual, carbon dioxide and pH, pneumonia on X-ray, blood eosinophils, atrial fibrillation, help at home
+- *AI today:* Validated tools
 - *Guidance to check:* GOLD: assessment of COPD flare-ups; VA/DoD: COPD
-- *Documents:* [2026 REPORT Global Strategy for the Diagnosis, Management, and Prevention of (COPD; title cut…](https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf) (2026)
+- *Documents:* [2026 REPORT Global Strategy for the Diagnosis, Management, and Prevention of (COPD; title cut…](https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf) (2026); [Home treatment of COPD exacerbation selected by DECAF score: a non-inferiority, randomised…](https://doi.org/10.1136/thoraxjnl-2017-211197) (2018); [Validation of the DECAF score to predict hospital mortality in acute exacerbations of COPD.](https://doi.org/10.1136/thoraxjnl-2015-207775) (2016)
 - <sub>`pulmon-109`, reviewed by an AI specialist</sub>
+
+**🟡 Is readmission likely enough after a COPD flare-up to arrange extra home support before discharge?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual clinic visit within weeks / Home respiratory therapist plus a visit within days / Recheck carbon dioxide and plan home ventilation / Delay discharge
+- *It depends on:* admissions in past year, breathlessness when stable, daytime carbon dioxide, inhaler technique, right or left heart failure, help at home
+- *AI today:* Validated tools
+- *Guidance to check:* GOLD: care after a COPD flare-up
+- *Documents:* [The Impact of a Home Respiratory Therapist to Reduce 30-Day Readmission Rates for Exacerbation…](https://doi.org/10.4187/respcare.08125) (2022)
+- <sub>`pulmon-251`, draft</sub>
+
+**🔺 Is lung risk high enough to delay or change planned non-lung surgery in a person with COPD?**
+
+- *When:* Risk and prognosis
+- *Options:* Go ahead with lung care around surgery / Delay to treat the flare-up, stop smoking and train breathing / Smaller operation or regional anesthesia / No operation
+- *It depends on:* site and length of surgery, oxygen level, recent chest infection or flare-up, lung function and carbon dioxide, anemia, current smoking
+- *AI today:* Validated tools
+- *Guidance to check:* GOLD: surgery in people with COPD
+- <sub>`pulmon-259`, draft</sub>
 
 **🟡 Add a biologic when COPD flare-ups continue on triple inhaled therapy?**
 
@@ -935,7 +1019,21 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hemoptysis</b> (5)</summary>
+<summary><b>Floppy central airway</b> (1)</summary>
+
+**🔺 Which treatment for an adult's windpipe that collapses on breathing out?**
+
+- *When:* Choose treatment
+- *Options:* Treat lung disease and clear mucus / CPAP trial / Short stent trial to test benefit / Surgical support of the windpipe
+- *It depends on:* degree and length of collapse on CT or scope, COPD or asthma control, repeated infections, body weight, past tube or stent, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`pulmon-271`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hemoptysis</b> (6)</summary>
 
 **🔺 Go straight to airway control and embolization in a patient coughing up large amounts of blood?**
 
@@ -955,6 +1053,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR: hemoptysis
 - <sub>`pulmon-130`, reviewed by an AI specialist</sub>
+
+**🔺 Is a bigger bleed likely enough to admit a patient coughing up small amounts of blood?**
+
+- *When:* Risk and prognosis
+- *Options:* Home with urgent clinic review / Overnight observation / Admit where embolization is available / Transfer before the bleed grows
+- *It depends on:* amount and trend over a day, oxygen level, cavity, fungal ball or cancer on CT, enlarged bronchial arteries, anticoagulant use, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* ACR: hemoptysis
+- <sub>`pulmon-261`, draft</sub>
 
 **🔺 Give tranexamic acid to a patient coughing up modest amounts of blood?**
 
@@ -984,6 +1091,21 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR: hemoptysis
 - <sub>`pulmon-133`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hepatopulmonary syndrome</b> (1)</summary>
+
+**🔺 Refer for liver transplant because liver disease is causing low blood oxygen?**
+
+- *When:* Choose treatment
+- *Options:* Refer now for transplant with priority points / Home oxygen and repeat blood gas in months / Treat other lung disease first / Oxygen and palliative care if not a candidate
+- *It depends on:* arterial oxygen level sitting up, bubble echo result, other lung disease, liver disease severity, age and frailty, lung artery pressure
+- *AI today:* Early research
+- *Guidance to check:* AASLD: liver transplant evaluation
+- *Documents:* [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026)
+- <sub>`pulmon-270`, draft</sub>
 
 </details>
 
@@ -1062,7 +1184,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Interstitial lung disease</b> (21)</summary>
+<summary><b>Interstitial lung disease</b> (25)</summary>
+
+**🟡 Scan a well relative of a person with familial pulmonary fibrosis?**
+
+- *When:* Prevent and screen
+- *Options:* Chest CT and lung function now / Lung function and exam only / Gene counseling first / No tests, return if symptoms appear
+- *It depends on:* number of affected relatives, age, known family gene change or short telomeres, smoking, breathlessness or crackles, wish to know
+- *AI today:* Early research
+- *Guidance to check:* Pulmonary Fibrosis Foundation: genetic testing in pulmonary fibrosis
+- <sub>`pulmon-262`, draft</sub>
 
 **🟡 Order a wide autoimmune antibody panel in new lung scarring without joint or skin symptoms?**
 
@@ -1112,16 +1243,6 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Documents:* [Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An…](https://doi.org/10.1164/rccm.202202-0399st) (2022)
 - <sub>`pulmon-024`, reviewed by an AI specialist</sub>
 
-**🔺 Stop amiodarone, methotrexate or immunotherapy when new lung infiltrates appear?**
-
-- *When:* Diagnose
-- *Options:* Stop drug and test / Stop drug and give steroid / Continue while testing / Bronchoscopy first
-- *It depends on:* drug and duration, timing of symptoms, CT pattern, infection tests, oxygen need, alternatives for the original disease
-- *AI today:* Early research
-- *Guidance to check:* ASCO: immune-related adverse events; FDA: amiodarone label
-- *Documents:* [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint…](https://doi.org/10.1200/jco.21.01440) (2021)
-- <sub>`pulmon-025`, reviewed by an AI specialist</sub>
-
 **🔺 Take lung tissue by cryobiopsy or surgery, or treat on a working diagnosis, when CT is unclear?**
 
 - *When:* Diagnose
@@ -1131,6 +1252,34 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* ATS: idiopathic pulmonary fibrosis
 - *Documents:* [Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An…](https://doi.org/10.1164/rccm.202202-0399st) (2022)
 - <sub>`pulmon-142`, reviewed by an AI specialist</sub>
+
+**🔺 Is pulmonary fibrosis advanced enough to add palliative care now?**
+
+- *When:* Risk and prognosis
+- *Options:* Palliative referral alongside treatment / Goals talk by the lung team and retest in months / Palliative care and transplant evaluation together
+- *It depends on:* age and sex, lung capacity and diffusing capacity, fall over past six months, oxygen need, recent hospital stay, breathlessness and cough burden
+- *AI today:* Validated tools
+- *Guidance to check:* ATS: palliative care in serious respiratory illness; ATS: idiopathic pulmonary fibrosis
+- *Documents:* [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness:…](https://doi.org/10.1164/rccm.202207-1262st) (2022); [A multidimensional index and staging system for idiopathic pulmonary fibrosis.](https://doi.org/10.7326/0003-4819-156-10-201205150-00004) (2012)
+- <sub>`pulmon-252`, draft</sub>
+
+**🔺 Is early lung scarring likely enough to progress to start an antifibrotic before decline is proven?**
+
+- *When:* Risk and prognosis
+- *Options:* Repeat lung function in three to four months / Start an antifibrotic now / Treat inflammation or remove the exposure first / Clinical trial
+- *It depends on:* underlying diagnosis, scar extent and honeycombing on CT, lung capacity and diffusing capacity, family history or short telomeres, active inflammation, side effect risk
+- *AI today:* Early research
+- *Guidance to check:* ATS: progressive pulmonary fibrosis
+- <sub>`pulmon-253`, draft</sub>
+
+**🔺 Is recovery likely enough in pulmonary fibrosis to offer intubation for sudden breathing failure?**
+
+- *When:* Risk and prognosis
+- *Options:* High-flow oxygen or mask as the limit / Time-limited trial of intubation / Lung bypass support as a bridge to transplant / Comfort-focused care
+- *It depends on:* cause that can be reversed, scar extent and lung capacity before, transplant listing or candidacy, frailty, oxygen used at home, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ATS: idiopathic pulmonary fibrosis; ATS: palliative care in serious respiratory illness
+- <sub>`pulmon-254`, draft</sub>
 
 **🔺 Add drug treatment for lung Langerhans cell disease when quitting smoking is not enough?**
 
@@ -1212,6 +1361,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Documents:* [Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An…](https://doi.org/10.1164/rccm.202202-0399st) (2022); [FDA approves drug to treat chronic progressive lung disease (nerandomilast)](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-chronic-progressive-lung-disease) (2025)
 - <sub>`pulmon-148`, reviewed by an AI specialist</sub>
 
+**🔺 Stop amiodarone, methotrexate or immunotherapy when new lung infiltrates appear?**
+
+- *When:* Monitor
+- *Options:* Stop drug and test / Stop drug and give steroid / Continue while testing / Bronchoscopy first
+- *It depends on:* drug and duration, timing of symptoms, CT pattern, infection tests, oxygen need, alternatives for the original disease
+- *AI today:* Early research
+- *Guidance to check:* ASCO: immune-related adverse events; FDA: amiodarone and methotrexate labels
+- *Documents:* [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint…](https://doi.org/10.1200/jco.21.01440) (2021)
+- <sub>`pulmon-025`, reviewed by an AI specialist</sub>
+
 **🟡 Lower, pause or switch an antifibrotic for diarrhea, weight loss or raised liver enzymes?**
 
 - *When:* Monitor
@@ -1275,7 +1434,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Sample chest lymph nodes by ultrasound bronchoscopy before surgery when PET shows none involved?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Straight to surgery / Ultrasound bronchoscopy node sampling first / Surgical node sampling if the needle result is negative but suspicion is high
 - *It depends on:* tumor size, central or peripheral location, node size on CT, PET uptake in nodes and tumor, tumor type, surgical plan
 - *AI today:* Early research
@@ -1287,7 +1446,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lung nodule</b> (7)</summary>
+<summary><b>Lung nodule</b> (9)</summary>
 
 **🔺 Offer yearly low-dose CT screening to a person who smokes or used to smoke?**
 
@@ -1340,7 +1499,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🟡 Add a blood test for cancer risk before deciding on biopsy of a lung nodule?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Risk calculator and CT follow-up only / Blood test then decide / PET first / Go straight to biopsy
 - *It depends on:* cancer probability from a risk calculator, nodule size and look, PET result, whether result would change the plan, cost and coverage, patient worry
 - *AI today:* Validated tools
@@ -1349,7 +1508,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Keep scanning or remove a part-solid lung nodule that persists?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat CT at set intervals / Limited surgical removal / Biopsy first / Radiation if unfit for surgery
 - *It depends on:* solid part size and growth, total size, months of follow-up, number of nodules, lung function and fitness for surgery, patient preference
 - *AI today:* Early research
@@ -1357,10 +1516,50 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Documents:* [Evaluation of individuals with pulmonary nodules: when is it lung cancer? Diagnosis and…](https://doi.org/10.1378/chest.12-2351) (2013)
 - <sub>`pulmon-159`, reviewed by an AI specialist</sub>
 
+**🔺 Is cancer likely enough in a solid lung nodule to remove it without a biopsy first?**
+
+- *When:* Risk and prognosis
+- *Options:* Surgical removal with diagnosis during the operation / Biopsy first / Repeat CT in about three months / Focused radiation after team review if unfit
+- *It depends on:* cancer probability from a risk calculator, size and edge shape, growth, PET uptake, lung function and surgical fitness, fungal infection risk by region
+- *AI today:* Validated tools
+- *Guidance to check:* CHEST: pulmonary nodule evaluation
+- *Documents:* [Evaluation of individuals with pulmonary nodules: when is it lung cancer? Diagnosis and…](https://doi.org/10.1378/chest.12-2351) (2013)
+- *Also faced in:* [Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md)
+- <sub>`pulmon-258`, draft</sub>
+
+**🟡 Chase, rebook or close a missed follow-up CT for a lung nodule?**
+
+- *When:* Hand over and follow up
+- *Options:* Nurse call and scan within weeks / Nodule clinic visit first / Letter to patient and primary care / Close after shared decision
+- *It depends on:* nodule size and type, cancer risk, months overdue, who was told and how, life expectancy and wishes, transport or insurance problems
+- *AI today:* Early research
+- *Guidance to check:* Fleischner Society: incidental pulmonary nodules; CHEST: pulmonary nodule evaluation
+- *Documents:* [Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the…](https://doi.org/10.1148/radiol.2017161659) (2017); [Incidental Pulmonary Nodule Detection and Factors Influencing Follow-Up: A Retrospective Study…](https://doi.org/10.1016/j.chpulm.2025.100187) (2026)
+- <sub>`pulmon-274`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Lung transplant aftercare</b> (6)</summary>
+<summary><b>Lung transplant aftercare</b> (8)</summary>
+
+**🟡 Give mold prevention to every new lung recipient, or only when mold is found?**
+
+- *When:* Prevent and screen
+- *Options:* Inhaled or oral antifungal for all at first / Treat only if washings or blood tests turn positive / Longer prevention for high-risk recipients
+- *It depends on:* mold grown before or after transplant, one or two lungs, airway healing problems, strength of immune drugs, liver tests, interaction with tacrolimus
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: fungal infection after heart and lung transplant; AST: fungal infection and lymphoma after transplant
+- <sub>`pulmon-263`, draft</sub>
+
+**🔺 Bring in today a lung transplant recipient whose home breathing test has dropped?**
+
+- *When:* Triage
+- *Options:* Same-day visit at the transplant center / Nearest emergency department with a call to the center / Repeat readings and tests within two days
+- *It depends on:* size of the drop and repeat reading, fever or new cough, oxygen level, months since transplant, missed doses, distance from the center
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: acute lung allograft dysfunction
+- *Documents:* [ISHLT Consensus Statement on Acute Lung Allograft Dysfunction (ALAD): Definition, Etiology,…](https://doi.org/10.1016/j.healun.2026.02.1677) (2026)
+- <sub>`pulmon-264`, draft</sub>
 
 **🔺 Scope and biopsy a transplanted lung when function drops, or treat for infection first?**
 
@@ -1427,10 +1626,10 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 **🟡 Order an overnight sleep study with daytime nap testing for suspected narcolepsy?**
 
 - *When:* Choose tests
-- *Options:* Overnight study with nap test / Treat sleep loss or apnea first / Stop interfering drugs then test / Specialist referral
-- *It depends on:* cataplexy, sleep hours and shift work, untreated sleep apnea, antidepressant use, age at onset, sedating drugs
+- *Options:* Overnight study with nap test after a sleep diary / Treat sleep loss or apnea first / Taper interfering drugs, then test / Spinal fluid orexin level when drugs cannot be stopped
+- *It depends on:* cataplexy, sleep hours and shift work, untreated sleep apnea, antidepressant use and safety of stopping it, age at onset, sedating drugs
 - *AI today:* Early research
-- *Guidance to check:* AASM: central disorders of hypersomnolence
+- *Guidance to check:* AASM: multiple sleep latency testing
 - <sub>`pulmon-031`, reviewed by an AI specialist</sub>
 
 **🟡 Which test next when narcolepsy seems likely but the daytime nap test is negative?**
@@ -1631,7 +1830,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Obstructive sleep apnea</b> (17)</summary>
+<summary><b>Obstructive sleep apnea</b> (19)</summary>
 
 **🟡 Order a sleep study in a young child with Down syndrome whose parents report no snoring?**
 
@@ -1642,6 +1841,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AAP: health supervision in Down syndrome
 - *Documents:* [Health Supervision for Children and Adolescents With Down Syndrome](https://doi.org/10.1542/peds.2022-057010) (2022)
 - <sub>`pulmon-182`, reviewed by an AI specialist</sub>
+
+**🔺 Fast-track a sleep test for a sleepy patient with a near-miss crash or safety-critical job?**
+
+- *When:* Triage
+- *Options:* Test within days and no driving until treated / Start self-adjusting CPAP while waiting / Routine referral / Fix sleep loss or sedatives first
+- *It depends on:* recent crash or dozing at the wheel, type of job, witnessed breathing pauses, sleep length and shifts, sedatives or alcohol, test waiting time
+- *AI today:* Early research
+- *Guidance to check:* ATS: sleep apnea and driving risk
+- <sub>`pulmon-265`, draft</sub>
 
 **🟡 Test a frail older adult who snores but is not bothered by it?**
 
@@ -1691,6 +1899,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AASM: scoring of sleep and associated events
 - *Documents:* [Clinical Use of a Home Sleep Apnea Test: An American Academy of Sleep Medicine Position…](https://doi.org/10.5664/jcsm.6774) (2017)
 - <sub>`pulmon-034`, reviewed by an AI specialist</sub>
+
+**🟡 Is heart or stroke risk high enough to treat moderate or severe sleep apnea without sleepiness?**
+
+- *When:* Risk and prognosis
+- *Options:* CPAP trial / Oral appliance / Weight-loss treatment with a repeat test / No treatment with yearly review
+- *It depends on:* apnea severity and depth of oxygen dips, body mass index, resistant high blood pressure, past stroke or heart disease, atrial fibrillation, driving job, willingness to use a mask
+- *AI today:* Early research
+- *Guidance to check:* AASM: positive airway pressure for sleep apnea; VA/DoD: chronic insomnia and obstructive sleep apnea
+- *Documents:* [Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy…](https://doi.org/10.5664/jcsm.7640) (2019); [Clinical Practice Guideline for the Management of Chronic Insomnia Disorder and Obstructive…](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf) (2025)
+- <sub>`pulmon-260`, draft</sub>
 
 **🔺 Offer an oral device, weight-loss drug or nerve stimulator when CPAP is not tolerated?**
 
@@ -1802,7 +2020,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pleural effusion</b> (12)</summary>
+<summary><b>Pleural effusion</b> (13)</summary>
 
 **🟡 Tap a new pleural effusion, or treat the likely cause first?**
 
@@ -1840,6 +2058,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* ATS/CDC/IDSA: tuberculosis diagnosis
 - *Documents:* [Official American Thoracic Society/Infectious Diseases Society of America/Centers for Disease…](https://doi.org/10.1093/cid/ciw694) (2017)
 - <sub>`pulmon-196`, reviewed by an AI specialist</sub>
+
+**🔺 Is death risk from pleural infection high enough for step-down care and an early surgical opinion?**
+
+- *When:* Risk and prognosis
+- *Options:* Ward care with a tube and daily review / Step-down bed plus same-day surgical opinion / Transfer to a chest surgery center / Goals talk if too frail for surgery
+- *It depends on:* age, blood urea, albumin, pus in the fluid, caught in hospital or outside, sepsis signs
+- *AI today:* Validated tools
+- *Guidance to check:* AATS: empyema
+- *Documents:* [A clinical score (RAPID) to identify those at risk for poor outcome at presentation in…](https://doi.org/10.1378/chest.13-1558) (2014)
+- <sub>`pulmon-255`, draft</sub>
 
 **🔺 Choose an indwelling catheter or pleurodesis for a recurrent malignant effusion?**
 
@@ -2078,7 +2306,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pulmonary embolism</b> (14)</summary>
+<summary><b>Pulmonary embolism</b> (13)</summary>
 
 **🔺 Start anticoagulation before the scan when pulmonary embolism is suspected?**
 
@@ -2112,7 +2340,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Rule out pulmonary embolism without imaging in a low-to-moderate risk patient?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Stop without a D-dimer / Order D-dimer / Order CT pulmonary angiogram
 - *It depends on:* clinical probability score, D-dimer, age, pregnancy, symptom duration, active cancer
 - *AI today:* Validated tools
@@ -2122,7 +2350,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 **🔺 Watch a patient with a lung clot and stable blood pressure in ICU, step-down or the ward?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Ward with telemetry / Step-down with set call triggers / ICU / Transfer to a center with catheter or surgical rescue
 - *It depends on:* oxygen need and breathing rate, right heart strain on scan or echo, troponin and natriuretic peptide, lactate and brief blood pressure dips, bleeding risk, response team on site
 - *AI today:* Validated tools
@@ -2169,16 +2397,6 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* FDA: apixaban and rivaroxaban labels
 - <sub>`pulmon-216`, reviewed by an AI specialist</sub>
 
-**🔺 Which treatment for a clot seen floating in the right heart on echo?**
-
-- *When:* Choose treatment
-- *Options:* Surgical removal / Catheter suction / Systemic clot-dissolving drug / Heparin alone with close watch
-- *It depends on:* blood pressure and lung clot size, clot shape and size, clot caught across a hole in the heart, bleeding risk, surgical fitness, distance to a surgical center
-- *AI today:* Early research
-- *Guidance to check:* AHA/ACC: acute pulmonary embolism
-- *Documents:* [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC…](https://doi.org/10.1016/j.jacadv.2026.102957) (2026)
-- <sub>`pulmon-217`, reviewed by an AI specialist</sub>
-
 **🔺 Suction the clot out or drip clot-dissolving drug by catheter once a procedure is chosen?**
 
 - *When:* Dose and deliver
@@ -2222,7 +2440,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pulmonary hypertension</b> (14)</summary>
+<summary><b>Pulmonary hypertension</b> (15)</summary>
 
 **🔺 Do a vasoreactivity test during right heart catheterization, and trust it for calcium blockers?**
 
@@ -2243,6 +2461,16 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AHA/ACC: acute pulmonary embolism
 - *Documents:* [Top Things to Know: 2026 Guideline for the Evaluation and Management of Acute Pulmonary…](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know) (2026)
 - <sub>`pulmon-052`, reviewed by an AI specialist</sub>
+
+**🔺 Is risk still high enough on combination drugs to refer for lung transplant evaluation now?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer now while drugs are raised / Raise drugs and reassess risk in three months / Continue drugs with palliative care if not a candidate
+- *It depends on:* functional class, walk distance, natriuretic peptide, heart output at catheterization, infused prostacyclin or sotatercept already tried, age and kidney function
+- *AI today:* Validated tools
+- *Guidance to check:* ISHLT: lung transplant candidate selection; CHEST: pulmonary arterial hypertension therapy
+- *Documents:* [Comparison Between REVEAL Lite 2 and COMPERA 2.0 for Risk Stratification in Pulmonary Arterial…](https://doi.org/10.1016/j.chest.2024.02.052) (2024)
+- <sub>`pulmon-256`, draft</sub>
 
 **🔺 Add sotatercept or an infused prostacyclin when pulmonary arterial hypertension is not at low risk?**
 
@@ -2316,8 +2544,8 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 **🔺 Start one drug, two, or two plus an infusion in newly diagnosed pulmonary arterial hypertension?**
 
 - *When:* Choose treatment
-- *Options:* One oral drug / Two oral drugs together / Two oral drugs plus infused prostacyclin / Two oral drugs then early sotatercept
-- *It depends on:* risk score with walk distance and natriuretic peptide, functional class, heart output at catheterization, heart or lung disease and age, connective tissue disease, liver disease and drug interactions
+- *Options:* One oral drug, or a calcium blocker in a proven responder / Two oral drugs together / Two oral drugs plus infused prostacyclin / Two oral drugs then early sotatercept
+- *It depends on:* risk score with walk distance and natriuretic peptide, functional class, vasoreactivity test result, heart output at catheterization, heart or lung disease and age, liver disease and drug interactions
 - *AI today:* Validated tools
 - *Guidance to check:* CHEST: pulmonary arterial hypertension therapy; FDA: sotatercept label
 - *Documents:* [Therapy for Pulmonary Arterial Hypertension in Adults: Update of the CHEST Guideline and…](https://doi.org/10.1016/j.chest.2018.11.030) (2019); [FDA updates Winrevair label to include impact in recently diagnosed PAH](https://www.healio.com/news/pulmonology/20260930/fda-updates-winrevair-label-to-include-impact-in-recently-diagnosed-pah) (2026)
@@ -2385,6 +2613,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *AI today:* Human judgment
 - *Guidance to check:* AASM: REM sleep behavior disorder
 - *Documents:* [Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical…](https://doi.org/10.5664/jcsm.10424) (2023)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
 - <sub>`pulmon-233`, reviewed by an AI specialist</sub>
 
 </details>
@@ -2455,7 +2684,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Sarcoidosis</b> (9)</summary>
+<summary><b>Sarcoidosis</b> (10)</summary>
 
 **🔺 Order heart MRI or PET in sarcoidosis with palpitations, fainting or an abnormal ECG?**
 
@@ -2547,6 +2776,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 - *Documents:* [ERS clinical practice guidelines on treatment of sarcoidosis](https://doi.org/10.1183/13993003.04079-2020) (2021)
 - <sub>`pulmon-246`, reviewed by an AI specialist</sub>
 
+**🔺 Stop, lower or keep methotrexate or infliximab when sarcoidosis has been quiet for a year?**
+
+- *When:* Monitor
+- *Options:* Keep the same dose / Lower or space doses with follow-up tests / Stop with early recheck
+- *It depends on:* organ first affected, heart or brain disease, scan activity, past relapse on taper, infections and blood counts, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* ERS: sarcoidosis treatment
+- <sub>`pulmon-272`, draft</sub>
+
 </details>
 
 <details>
@@ -2598,15 +2836,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 
 ## Documents behind this page
 
-172 of 249 decisions name a document. When one of these changes, the decisions that use it need another look.
+181 of 272 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 98 documents</summary>
+<summary>See all 107 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [2026 REPORT Global Strategy for the Diagnosis, Management, and Prevention of (COPD; title cut in search result)](https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf) (2026) | GOLD | 11 | AI saw it only in search results |
-| [Clinical Practice Guideline for the Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf) (2025) | VA/DoD | 10 | AI opened the full text |
+| [Clinical Practice Guideline for the Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf) (2025) | VA/DoD | 11 | AI opened the full text |
 | [Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2026.06.057) (2026) | CHEST | 8 | AI opened the full text |
 | [Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline](https://doi.org/10.1164/rccm.202202-0399st) (2022) | ATS/ERS/JRS/ALAT | 7 | AI opened the full text |
 | [Treatment of nontuberculous mycobacterial pulmonary disease: an official ATS/ERS/ESCMID/IDSA clinical practice guideline](https://doi.org/10.1183/13993003.00535-2020) (2020) | ATS/ERS/ESCMID/IDSA | 7 | AI saw it only in search results |
@@ -2614,38 +2852,41 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 | [Treatment of restless legs syndrome and periodic limb movement disorder: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.11390) (2025) | AASM | 6 | AI read the summary |
 | [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2021.07.055) (2021) | CHEST | 5 | AI read the summary |
 | [Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202002-0251st) (2020) | ATS | 5 | AI opened the full text |
+| [Evaluation of individuals with pulmonary nodules: when is it lung cancer? Diagnosis and management of lung cancer, 3rd ed: American College of Chest Physicians evidence-based clinical practice guidelines](https://doi.org/10.1378/chest.12-2351) (2013) | CHEST | 5 | AI read the summary |
 | [2020 Focused Updates to the Asthma Management Guidelines: A Report from the National Asthma Education and Prevention Program Coordinating Committee Expert Panel Working Group](https://doi.org/10.1016/j.jaci.2020.10.003) (2020) | NIH | 4 | AI read the summary |
 | [ERS clinical practice guidelines on treatment of sarcoidosis](https://doi.org/10.1183/13993003.04079-2020) (2021) | ERS | 4 | AI read the summary |
 | [Evaluation and Management of Obesity Hypoventilation Syndrome. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.201905-1071st) (2019) | ATS | 4 | AI saw it only in search results |
-| [Evaluation of individuals with pulmonary nodules: when is it lung cancer? Diagnosis and management of lung cancer, 3rd ed: American College of Chest Physicians evidence-based clinical practice guidelines](https://doi.org/10.1378/chest.12-2351) (2013) | CHEST | 4 | AI read the summary |
 | [Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202009-3608st) (2020) | ATS | 4 | AI opened the full text |
 | [Management of Malignant Pleural Effusions. An Official ATS/STS/STR Clinical Practice Guideline](https://doi.org/10.1164/rccm.201807-1415st) (2018) | ATS/STS/STR | 4 | AI read the summary |
 | [Therapy for Pulmonary Arterial Hypertension in Adults: Update of the CHEST Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2018.11.030) (2019) | CHEST | 4 | AI read the summary |
 | [Top Things to Know: 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know) (2026) | AHA | 4 | AI saw it only in search results |
+| [Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline](https://doi.org/10.5664/jcsm.7640) (2019) | AASM | 4 | AI read the summary |
 | [Treatment of central sleep apnea in adults: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.11858) (2025) | AASM | 4 | AI read the summary |
 | [Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline](https://doi.org/10.5664/jcsm.5100) (2015) | AASM | 3 | AI read the summary |
 | [FDA approves drug to treat chronic progressive lung disease (nerandomilast)](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-chronic-progressive-lung-disease) (2025) | FDA | 3 | AI saw it only in search results |
 | [FDA updates Winrevair label to include impact in recently diagnosed PAH](https://www.healio.com/news/pulmonology/20260930/fda-updates-winrevair-label-to-include-impact-in-recently-diagnosed-pah) (2026) | Healio (FDA label news) | 3 | AI saw it only in search results |
 | [Respiratory Management of Patients With Neuromuscular Weakness](https://journal.chestnet.org/article/S0012-3692%2823%2900353-7/pdf) (2023) | CHEST | 3 | AI saw it only in search results |
-| [Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An American Academy of Sleep Medicine Clinical Practice Guideline](https://doi.org/10.5664/jcsm.7640) (2019) | AASM | 3 | AI read the summary |
 | [Treatment of central disorders of hypersomnolence: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.9328) (2021) | AASM | 3 | AI read the summary |
 | [2025 guideline updates for community-acquired pneumonia diagnosis and management](https://doi.org/10.1016/j.ajem.2026.05.020) (2026) | ATS | 2 | AI read the summary |
 | [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 2 | AI read the summary |
 | [A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for the Primary Care Management of Asthma](https://doi.org/10.7326/annals-25-03080) (2026) | VA/DoD | 2 | AI read the summary |
+| [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026) | AASLD and AST | 2 | AI opened the full text |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: venous thromboembolism in the context of pregnancy](https://doi.org/10.1182/bloodadvances.2018024802) (2018) | ASH | 2 | AI read the summary |
 | [American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism](https://doi.org/10.1182/bloodadvances.2020001830) (2020) | ASH | 2 | AI read the summary |
 | [As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1093/ajrccm/aamag577) (2027) | ATS | 2 | AI read the summary |
 | [Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.8986) (2021) | AASM | 2 | AI read the summary |
 | [Cystic Fibrosis - GeneReviews](https://ncbi.nlm.nih.gov/books/NBK1250/?amp=) (2026) | NIH-hosted GeneReviews | 2 | AI saw it only in search results |
-| [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC Guidelines](https://doi.org/10.1016/j.jacadv.2026.102957) (2026) | JACC Advances authors | 2 | AI opened the full text |
+| [ISHLT Consensus Statement on Acute Lung Allograft Dysfunction (ALAD): Definition, Etiology, Diagnostic and Therapeutic Approaches, and Research Priorities](https://doi.org/10.1016/j.healun.2026.02.1677) (2026) | ISHLT | 2 | AI saw it only in search results |
 | [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 2 | AI read the summary |
 | [Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.10424) (2023) | AASM | 2 | AI read the summary |
 | [National Coverage Determination 240.9: Noninvasive Positive Pressure Ventilation in the Home for Chronic Respiratory Failure Consequent to COPD](https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=380) (2025) | CMS | 2 | AI saw it only in search results |
+| [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness: An Official ATS/AAHPM/HPNA/SWHPN Policy Statement](https://doi.org/10.1164/rccm.202207-1262st) (2022) | ATS/AAHPM/HPNA/SWHPN | 2 | AI read the summary |
 | [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2020.04.053) (2020) | ACC | 1 | AI saw it only in search results |
 | [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Antineutrophil Cytoplasmic Antibody-Associated Vasculitis](https://doi.org/10.1002/art.41773) (2021) | ACR-Rheum/Vasculitis Foundation | 1 | AI opened the full text |
 | [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST) Guideline for the Treatment of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases](https://doi.org/10.1002/art.42861) (2024) | American College of Rheumatology / American College of Chest Physicians | 1 | AI opened the full text |
 | [2027 REPORT Global Strategy for the Diagnosis, Management, and Prevention of (COPD; title cut in search result)](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf) (2026) | GOLD | 1 | AI saw it only in search results |
-| [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026) | AASLD and AST | 1 | AI opened the full text |
+| [A clinical score (RAPID) to identify those at risk for poor outcome at presentation in patients with pleural infection.](https://doi.org/10.1378/chest.13-1558) (2014) | CHEST journal authors | 1 | AI read the summary |
+| [A multidimensional index and staging system for idiopathic pulmonary fibrosis.](https://doi.org/10.7326/0003-4819-156-10-201205150-00004) (2012) | Annals of Internal Medicine authors | 1 | AI read the summary |
 | [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019) | ACOG | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Management of Chylothorax](https://doi.org/10.1016/j.jacr.2026.01.029) (2026) | ACR | 1 | AI read the summary |
 | [Alternative Treatments to Selected Medications in the 2023 American Geriatrics Society Beers Criteria®](https://doi.org/10.1111/jgs.19500) (2025) | AGS | 1 | AI opened the full text |
@@ -2657,6 +2898,7 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 | [Clinical Practice Guideline for the Pharmacologic Treatment of Chronic Insomnia in Adults: An American Academy of Sleep Medicine Clinical Practice Guideline](https://doi.org/10.5664/jcsm.6470) (2017) | AASM | 1 | AI read the summary |
 | [Clinical Use of a Home Sleep Apnea Test: An American Academy of Sleep Medicine Position Statement](https://doi.org/10.5664/jcsm.6774) (2017) | AASM | 1 | AI read the summary |
 | [Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.1007/s44470-025-00038-8) (2026) | AASM | 1 | AI read the summary |
+| [Comparison Between REVEAL Lite 2 and COMPERA 2.0 for Risk Stratification in Pulmonary Arterial Hypertension.](https://doi.org/10.1016/j.chest.2024.02.052) (2024) | CHEST journal authors | 1 | AI read the summary |
 | [Cone Beam CT Imaging-Guided Bronchoscopy vs CT Imaging-Guided Transthoracic Needle Biopsy for Peripheral Pulmonary Lesion Diagnosis](https://doi.org/10.1016/j.chest.2026.02.038) (2026) | CHEST journal | 1 | AI saw it only in search results |
 | [Cystic Fibrosis Foundation Evidence-Based Guideline for the Management of CRMS/CFSPID](https://doi.org/10.1542/peds.2023-064657) (2024) | Cystic Fibrosis Foundation | 1 | AI saw it only in search results |
 | [Diagnosis and management of childhood obstructive sleep apnea syndrome](https://doi.org/10.1542/peds.2012-1671) (2012) | AAP | 1 | AI saw it only in search results |
@@ -2671,11 +2913,15 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 | [FDA approves Orzeyful for narcolepsy type 1 in adults](https://aasm.org/fda-approves-orzeyful-for-narcolepsy-type-1-in-adults/) (2026) | AASM | 1 | AI saw it only in search results |
 | [FDA approves drug to treat idiopathic pulmonary fibrosis (nerandomilast)](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-treat-idiopathic-pulmonary-fibrosis) (2025) | FDA | 1 | AI saw it only in search results |
 | [First AHA/ACC acute pulmonary embolism guideline: prompt diagnosis and treatment are key](https://www.acc.org/about-acc/press-releases/2026/02/19/19/27/first-ahaacc-acute-pulmonary-embolism-guideline-prompt-diagnosis-and-treatment-are-key) (2026) | ACC | 1 | AI saw it only in search results |
+| [Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017](https://doi.org/10.1148/radiol.2017161659) (2017) | Fleischner Society | 1 | AI read the summary |
 | [Health Supervision for Children and Adolescents With Down Syndrome](https://doi.org/10.1542/peds.2022-057010) (2022) | AAP | 1 | AI saw it only in search results |
-| [ISHLT Consensus Statement on Acute Lung Allograft Dysfunction (ALAD): Definition, Etiology, Diagnostic and Therapeutic Approaches, and Research Priorities](https://doi.org/10.1016/j.healun.2026.02.1677) (2026) | ISHLT | 1 | AI saw it only in search results |
+| [Home Oxygen Therapy for Children. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.201812-2276st) (2019) | ATS | 1 | AI read the summary |
+| [Home treatment of COPD exacerbation selected by DECAF score: a non-inferiority, randomised controlled trial and economic evaluation.](https://doi.org/10.1136/thoraxjnl-2017-211197) (2018) | Thorax authors | 1 | AI read the summary |
 | [Implementing the 2023 Canadian Thoracic Society guideline on pharmacotherapy in patients with stable chronic obstructive pulmonary disease in primary care](https://doi.org/10.46747/cfp.7210610) (2026) | CTS | 1 | AI read the summary |
+| [Incidental Pulmonary Nodule Detection and Factors Influencing Follow-Up: A Retrospective Study in an Academic Medical Center.](https://doi.org/10.1016/j.chpulm.2025.100187) (2026) | CHEST Pulmonary authors | 1 | AI read the summary |
 | [International Society for Heart and Lung Transplantation Scientific Statement on pulmonary antibody-mediated rejection and proposed graft, antibody, and pathology (GAP) definition](https://doi.org/10.1016/j.healun.2026.04.019) (2026) | ISHLT | 1 | AI read the summary |
 | [International expert consensus recommendations for the diagnosis and treatment of Langerhans cell histiocytosis in adults](https://doi.org/10.1182/blood.2021014343) (2022) | Histiocyte Society | 1 | AI opened the full text |
+| [Intervention in Acute Pulmonary Embolism: A Comparison of the 2026 AHA/ACC and 2019 ESC Guidelines](https://doi.org/10.1016/j.jacadv.2026.102957) (2026) | JACC Advances authors | 1 | AI opened the full text |
 | [Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax](https://doi.org/10.1183/13993003.00797-2023) (2024) | ERS, EACTS and ESTS | 1 | AI read the summary |
 | [K223491 Critical Care Suite with Pneumothorax Detection AI Algorithm, Critical Care Suite 2.1](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K223491) (2023) | FDA | 1 | AI saw it only in search results |
 | [Long-Term Noninvasive Ventilation in Chronic Stable Hypercapnic Chronic Obstructive Pulmonary Disease. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202006-2382st) (2020) | ATS | 1 | AI saw it only in search results |
@@ -2688,7 +2934,6 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 | [Managing Chronic Cough as a Symptom in Children and Management Algorithms CHEST Guideline and Expert Panel Report](https://journal.chestnet.org/article/S0012-3692%2820%2930325-1/fulltext) (2020) | CHEST | 1 | AI saw it only in search results |
 | [Official American Thoracic Society/Infectious Diseases Society of America/Centers for Disease Control and Prevention Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children](https://doi.org/10.1093/cid/ciw694) (2017) | ATS/IDSA/CDC | 1 | AI read the summary |
 | [Official American Thoracic Society/Japanese Respiratory Society Clinical Practice Guidelines: Lymphangioleiomyomatosis Diagnosis and Management](https://doi.org/10.1164/rccm.201607-1384st) (2016) | ATS/JRS | 1 | AI read the summary |
-| [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness: An Official ATS/AAHPM/HPNA/SWHPN Policy Statement](https://doi.org/10.1164/rccm.202207-1262st) (2022) | ATS/AAHPM/HPNA/SWHPN | 1 | AI read the summary |
 | [Pneumothorax and Hemoptysis Clinical Care Guidelines (listed on Clinical Care Guidelines page)](https://www.cff.org/medical-professionals/clinical-care-guidelines) | Cystic Fibrosis Foundation | 1 | AI saw it only in search results |
 | [Practice parameters for the respiratory indications for polysomnography in children](https://doi.org/10.1093/sleep/34.3.379) (2011) | AASM | 1 | AI saw it only in search results |
 | [Respiratory Management of Patients With Neuromuscular Weakness: An American College of Chest Physicians Clinical Practice Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2023.03.011) (2023) | CHEST | 1 | AI read the summary |
@@ -2700,8 +2945,10 @@ AI could help a physician with 242 of these. The other 7 rest on human judgment.
 | [The American Association for Thoracic Surgery (AATS) 2023 Expert Consensus Document: Staging and multidisciplinary management of patients with early-stage non-small cell lung cancer](https://doi.org/10.1016/j.jtcvs.2023.04.039) (2023) | AATS | 1 | AI read the summary |
 | [The American Association for Thoracic Surgery consensus guidelines for the management of empyema](https://doi.org/10.1016/j.jtcvs.2017.01.030) (2017) | AATS | 1 | AI saw it only in search results |
 | [The Diagnosis of Primary Ciliary Dyskinesia: Putting The European Respiratory/American Thoracic Guideline Into Practice](https://doi.org/10.1002/ppul.71577) (2026) | ERS/ATS | 1 | AI read the summary |
+| [The Impact of a Home Respiratory Therapist to Reduce 30-Day Readmission Rates for Exacerbation of COPD.](https://doi.org/10.4187/respcare.08125) (2022) | Respiratory Care authors | 1 | AI read the summary |
 | [Treatment of Unexplained Chronic Cough CHEST Guideline and Expert Panel Report](https://journal.chestnet.org/article/S0012-3692%2815%2900038-0/pdf) | CHEST | 1 | AI saw it only in search results |
 | [Use of direct oral anticoagulants in patients with obesity for treatment and prevention of venous thromboembolism: Updated communication from the ISTH SSC Subcommittee on Control of Anticoagulation](https://doi.org/10.1111/jth.15358) (2021) | ISTH | 1 | AI read the summary |
+| [Validation of the DECAF score to predict hospital mortality in acute exacerbations of COPD.](https://doi.org/10.1136/thoraxjnl-2015-207775) (2016) | Thorax authors | 1 | AI read the summary |
 | [Ventilator Recall: Philips Respironics Removes Certain DreamStation Devices Due to Programming Errors That Can Result in Failed Therapy Modes](https://www.fda.gov/medical-devices/medical-device-recalls/ventilator-recall-philips-respironics-removes-certain-dreamstation-devices-due-programming-errors) (2025) | FDA | 1 | AI saw it only in search results |
 
 </details>
@@ -2712,6 +2959,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 
 - Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain? ([Cardiology](cardiology.md))
 - Go on to right heart catheterization when an echocardiogram suggests raised lung artery pressure? ([Cardiology](cardiology.md))
+- How to treat a moving clot in the right heart with lung clots? ([Cardiology](cardiology.md))
 - Give corticosteroids for severe community-acquired pneumonia needing ICU? ([Critical care](critical-care.md))
 - Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure? ([Critical care](critical-care.md))
 - Intubate or keep trying other support when a patient with severe asthma is tiring? ([Emergency medicine](emergency-medicine.md))

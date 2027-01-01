@@ -1,0 +1,271 @@
+specialty	action	id	why
+allergy-and-immunology	corrected	allerg-069	Stopping the heart drug outright is unsafe; declining shots was missing
+allergy-and-immunology	corrected	allerg-076	Overlapped allerg-069 on venom; now limited to inhaled allergens
+allergy-and-immunology	corrected	allerg-197	Question offered another lab method but no option did
+allergy-and-immunology	corrected	allerg-226	Validated prognostic scores exist, so readiness is 2; their blood markers were missing
+allergy-and-immunology	judged		22 of 25 older decisions right as they stood
+anesthesia-and-pain	corrected	anesth-012	Aspiration risk and oxygen reserve, which decide awake or asleep, were missing
+anesthesia-and-pain	corrected	anesth-136	Wrong stage: already on treatment; last option fits opioid use disorder only
+anesthesia-and-pain	corrected	anesth-245	Infected blood and lung injury missing; new unit given before the check
+anesthesia-and-pain	corrected	anesth-246	Two options were the same; planned switch after bleeding control was missing
+anesthesia-and-pain	corrected	anesth-022	Wrong stage: a change during treatment, like the taper rows
+anesthesia-and-pain	judged		21 of 25 older decisions right as they stood
+cardiology	corrected	cardio-007	Erectile drug use, which rules out nitrates, was missing
+cardiology	corrected	cardio-067	High blood pressure, a leading cause of low flow, was missing
+cardiology	corrected	cardio-081	Drug interactions, which can rule out finerenone, were missing
+cardiology	corrected	cardio-164	Balloon opening as a test of benefit was missing
+cardiology	corrected	cardio-227	Long-term heart pump option was missing
+cardiology	corrected	cardio-311	No palliative option; cited approval does not address leaks after a clip
+cardiology	corrected	cardio-290	Five options; overlapped with cardio-012 on septal reduction
+cardiology	corrected	cardio-140	Only three facts; needs the earlier value and what rests on it
+cardiology	retired	cardio-247	same as emerge-113; keep that one
+cardiology	judged		19 of 25 older decisions right as they stood
+critical-care	corrected	critic-228	doxycycline shown as an equal partner in severe disease without guideline support
+critical-care	corrected	critic-241	kind was goals; the question is whether to do a procedure
+critical-care	corrected	critic-044	silent seizures can harm the brain within hours; watching is an option, so C
+critical-care	corrected	critic-091	missed low oxygen can kill within hours; watching is an option, so C
+critical-care	corrected	critic-096	2026 ATS guideline on this exact question was missing
+critical-care	judged		23 of 25 older decisions right as they stood
+dental-and-oral-health	corrected	dental-036	Local antibiotic is an option, so "by mouth" was wrong; pregnancy limits doxycycline
+dental-and-oral-health	corrected	dental-105	Kind: it chooses a procedure, like its first-anesthetic twin
+dental-and-oral-health	corrected	dental-133	Waiting is an option and a spreading infection can kill within hours
+dental-and-oral-health	corrected	dental-167	Immune status listed but no hospital option for weak immunity or spread
+dental-and-oral-health	retired	dental-130	same as allerg-150: same question, options and document
+dental-and-oral-health	judged		21 of 25 older decisions right as they stood
+dermatology	corrected	dermat-029	Antibiotics shown as a rival to surgery; immune suppression missing
+dermatology	corrected	dermat-032	No option to stay on creams
+dermatology	corrected	dermat-116	Tamoxifen, a major eye risk factor, was missing
+dermatology	corrected	dermat-218	No option to continue with symptom care
+dermatology	corrected	dermat-236	Waiting for symptoms is unsafe: early eye damage can be silent
+dermatology	corrected	dermat-098	Face part repeated pediat-208; now lower body only
+dermatology	retired	dermat-232	same as nephro-220 (biopsy or treat calciphylaxis on clinical signs)
+dermatology	judged		20 of 25 older decisions right as they stood
+ear-nose-and-throat	corrected	ear-023	Plain watching could miss a tumor; no step for a clear first scan
+ear-nose-and-throat	corrected	ear-040	Same question as emerge-086; now asks which packing
+ear-nose-and-throat	corrected	ear-171	No emergency option for a suicide plan; first-contact triage, so stage 2
+ear-nose-and-throat	corrected	ear-011	Five options, limit is four; emergency neck opening merged
+ear-nose-and-throat	judged		22 of 25 older decisions right as they stood
+emergency-medicine	corrected	emerge-042	Reads an ECG result, so it belongs in stage 4, not before tests
+emergency-medicine	corrected	emerge-166	Giving both protections together was missing; 72-hour limit not a named fact
+emergency-medicine	corrected	emerge-222	Two decisions in one question; return to diving is the real choice
+emergency-medicine	corrected	emerge-259	Wrong insulin timing can kill, so C; potassium was missing
+emergency-medicine	corrected	emerge-334	Missed preeclampsia after birth; blood pressure and its tests were absent
+emergency-medicine	corrected	emerge-339	Pregnancy was missing, and it changes the drug
+emergency-medicine	corrected	emerge-348	Bedside ultrasound by the emergency doctor was missing
+emergency-medicine	corrected	emerge-001	Waiting is an option and dead bowel or aneurysm kills within hours
+emergency-medicine	corrected	emerge-002	Wrong first treatment can kill within hours
+emergency-medicine	corrected	emerge-012	Going home without CT is an option and brain bleeding can kill
+emergency-medicine	corrected	emerge-036	Discharge is an option and a missed organ injury can kill
+emergency-medicine	corrected	emerge-082	Going home without CT is an option and brain bleeding can kill
+emergency-medicine	corrected	emerge-083	Delayed bleeding on a blood thinner can kill within hours; facts merged
+emergency-medicine	corrected	emerge-084	Missed neck fracture can paralyze; clearing by exam is an option
+emergency-medicine	corrected	emerge-092	No testing is an option and a missed lung clot can kill
+emergency-medicine	corrected	emerge-118	Sending a sick patient to fast track can kill
+emergency-medicine	corrected	emerge-299	Skipping CT is an option and brain bleeding can kill
+emergency-medicine	judged		18 of 25 older decisions right as they stood
+endocrinology-and-diabetes	corrected	endocr-104	Long-acting insulin alone, a common middle step, was missing; metformin lacked its limit
+endocrinology-and-diabetes	corrected	endocr-164	Home fluid limit without a same-day sodium is unsafe in a patient with symptoms
+endocrinology-and-diabetes	corrected	endocr-194	Inherited benign high calcium and a drug bridge were missing
+endocrinology-and-diabetes	retired	endocr-215	same as oncolo-079
+endocrinology-and-diabetes	retired	endocr-156	same as medica-089
+endocrinology-and-diabetes	judged		21 of 25 older decisions right as they stood
+gastroenterology-and-liver	corrected	gastro-142	Albumin and banding options missing; kidney injury here can worsen fast, so C
+gastroenterology-and-liver	corrected	gastro-148	Wrong stage and kind: made after CT, and it starts a drug
+gastroenterology-and-liver	corrected	gastro-168	Wrong stage: happens on procedure day, not while monitoring
+gastroenterology-and-liver	corrected	gastro-271	Oversight too low: missed preeclampsia can kill within hours
+gastroenterology-and-liver	retired	gastro-261	same as oncolo-202
+gastroenterology-and-liver	retired	gastro-129	same as pediat-128
+gastroenterology-and-liver	judged		20 of 25 older decisions right as they stood
+gastroenterology-and-liver	retired	gastro-300	same as emerge-119
+general-surgery-and-trauma	corrected	genera-125	Watching contradicted a large leak; emergency surgery for failed ventilation was missing.
+general-surgery-and-trauma	corrected	genera-139	Cited the Task Force but lacked its malignant polyp document, already on file.
+general-surgery-and-trauma	corrected	genera-145	Abscess was a listed fact but drainage was not an option.
+general-surgery-and-trauma	corrected	genera-182	Stopping for good offered no alternative stroke protection.
+general-surgery-and-trauma	retired	genera-137	Same decision as oncolo-152 (surgery for colorectal spread to the abdominal lining). Keep one only.
+general-surgery-and-trauma	judged		21 of 25 older decisions right as they stood
+general-surgery-and-trauma	retired	genera-188	same as emerge-293
+genetics-and-rare-disease	corrected	geneti-025	Age missing: eye crystals can be absent in the youngest
+genetics-and-rare-disease	corrected	geneti-028	Listed the sequencing result as a fact for ordering sequencing
+genetics-and-rare-disease	corrected	geneti-072	Kind should be drug; infusion burden fact missing
+genetics-and-rare-disease	corrected	geneti-114	Blood screening option missing; test type decides
+genetics-and-rare-disease	corrected	geneti-165	No option when the family variant is unknown
+genetics-and-rare-disease	corrected	geneti-225	Option and fact contradicted the very high ferritin
+genetics-and-rare-disease	corrected	geneti-263	Asked before or after, but starting first is unsafe and not offered
+genetics-and-rare-disease	corrected	geneti-284	Two options lacked a child protection report
+genetics-and-rare-disease	corrected	geneti-323	Brain tumor half repeated neurol-309; narrowed to kidney
+genetics-and-rare-disease	corrected	geneti-282	Five options; four is the limit
+genetics-and-rare-disease	corrected	geneti-029	Eight facts; two merged
+genetics-and-rare-disease	corrected	geneti-144	Eight facts; C4 returns too late to guide treatment
+genetics-and-rare-disease	judged		18 of 25 older decisions right as they stood
+geriatrics-and-palliative-care	corrected	geriat-020	Trigger illness and trigger drugs missing from facts and options
+geriatrics-and-palliative-care	corrected	geriat-182	Structural brain scan, part of the usual first workup, was missing
+geriatrics-and-palliative-care	corrected	geriat-185	Antibody treatment window, which now drives recheck timing, was missing
+geriatrics-and-palliative-care	corrected	geriat-200	Comfort option missing although known wishes was a listed fact
+geriatrics-and-palliative-care	corrected	geriat-168	Watching a possible fatal drug reaction on site was unsafe; kind was wrong
+geriatrics-and-palliative-care	corrected	geriat-012	Asked only for a risk, not a choice between actions
+geriatrics-and-palliative-care	retired	geriat-104	same as neurol-058; if kept there, add its option of urgent hospital care for severe symptoms
+geriatrics-and-palliative-care	judged		20 of 25 older decisions right as they stood
+heart-chest-and-vascular-surgery	corrected	heart-007	Oversight B although open conversion is major surgery
+heart-chest-and-vascular-surgery	corrected	heart-064	Oversight B although open clot removal is major surgery
+heart-chest-and-vascular-surgery	corrected	heart-104	Near-duplicate of heart-100; offered a mechanical valve to someone avoiding warfarin
+heart-chest-and-vascular-surgery	corrected	heart-136	Ivabradine, now a used drug option, was missing
+heart-chest-and-vascular-surgery	corrected	heart-177	Options forced heparin even after a platelet fall on heparin
+heart-chest-and-vascular-surgery	corrected	heart-229	Portable valve missing; oversight B although reoperation is an option
+heart-chest-and-vascular-surgery	corrected	heart-245	Antibiotics alone shown as an equal option; usually fatal without repair
+heart-chest-and-vascular-surgery	judged		20 of 25 older decisions right as they stood
+hematology-and-transfusion	corrected	hemato-038	Steroids with early biopsy was missing; bilirubin and cytomegalovirus were missing facts
+hematology-and-transfusion	corrected	hemato-175	Heparin after birth and blood removal were missing; two interferon options overlapped
+hematology-and-transfusion	corrected	hemato-253	Combined concentrate and tranexamic acid was missing
+hematology-and-transfusion	retired	hemato-067	same as pathol-006; the document on file is also for a different product
+hematology-and-transfusion	retired	hemato-020	same as anesth-019
+hematology-and-transfusion	retired	hemato-179	same as medica-215
+hematology-and-transfusion	retired	hemato-188	same as neurol-195
+hematology-and-transfusion	judged		21 of 25 older decisions right as they stood
+infectious-disease	corrected	infect-054	Repeat smears were a later step, not a rival; no-testing option lacked a safe condition
+infectious-disease	corrected	infect-201	Testing only with symptoms was unsafe; document was a retired compassionate-use protocol
+infectious-disease	corrected	infect-043	Starting right away is unsafe in cryptococcal meningitis; time already treated was missing
+infectious-disease	retired	infect-171	same as cardio-246 (anticoagulation after an endocarditis stroke); keep one of the two
+infectious-disease	judged		23 of 25 older decisions right as they stood
+medication-safety-and-care-transitions	corrected	medica-019	No stroke call for new weakness; time last well missing
+medication-safety-and-care-transitions	corrected	medica-131	No urgent care for seizures; delay can maim, so C
+medication-safety-and-care-transitions	corrected	medica-189	Every option gave a laxative even with possible bowel obstruction
+medication-safety-and-care-transitions	corrected	medica-191	Wrong stage: a risk judgement, not first contact
+medication-safety-and-care-transitions	corrected	medica-099	Missing fact: crushing a hazardous drug harms the caregiver
+medication-safety-and-care-transitions	corrected	medica-108	Fast potassium rise can kill; oversight must be C
+medication-safety-and-care-transitions	retired	medica-063	same as hemato-005
+medication-safety-and-care-transitions	retired	medica-044	same as geriat-032
+medication-safety-and-care-transitions	retired	medica-058	same as pediat-175
+medication-safety-and-care-transitions	retired	medica-201	same as nutrit-157
+medication-safety-and-care-transitions	retired	medica-066	same as neurol-023
+medication-safety-and-care-transitions	judged		20 of 25 older decisions right as they stood
+nephrology	corrected	nephro-161	Left out iptacopan, an approved choice for this disease.
+nephrology	corrected	nephro-247	Biopsy before deciding on immune drugs was missing.
+nephrology	corrected	nephro-026	Open-ended waiting for the count is unsafe with cloudy fluid and pain.
+nephrology	judged		22 of 25 older decisions right as they stood
+neurology-and-stroke	corrected	neurol-096	Dopamine scan cannot tell parkinsonism types apart; replaced with MRI or glucose PET
+neurology-and-stroke	corrected	neurol-105	European body cited as source; brief allows North American bodies only
+neurology-and-stroke	retired	neurol-205	same as pulmon-233; keep one of the two
+neurology-and-stroke	retired	neurol-309	same as geneti-323, which also covers kidney tumors; keep one of the two
+neurology-and-stroke	judged		23 of 25 older decisions right as they stood
+neurology-and-stroke	retired	neurol-136	same as cardio-236
+neurosurgery-and-spine	corrected	neuros-040	Drain in place, blood pressure and kidney function decide the choice but were missing
+neurosurgery-and-spine	corrected	neuros-112	Combined front and back surgery and disc replacement were missing
+neurosurgery-and-spine	corrected	neuros-131	Lumbar drain unsafe without checking for mass effect; stage should be monitoring
+neurosurgery-and-spine	corrected	neuros-157	Watching and needle rupture were lumped together as one option
+neurosurgery-and-spine	corrected	neuros-043	Watching at home was offered for likely shunt failure, which can kill
+neurosurgery-and-spine	judged		21 of 25 older decisions right as they stood
+nutrition-and-obesity-medicine	corrected	nutrit-043	Stopping ongoing treatment is stage 8, not handover; trial option repeated the review-date option.
+nutrition-and-obesity-medicine	corrected	nutrit-116	Oversight A is too low: a missed eating disorder can do serious harm.
+nutrition-and-obesity-medicine	corrected	nutrit-126	Suicide risk, which can block discharge, was missing from the facts.
+nutrition-and-obesity-medicine	corrected	nutrit-172	Routine first-week fat delay is the older ICU advice, replaced by the 2022 ASPEN guideline.
+nutrition-and-obesity-medicine	corrected	nutrit-085	Agreeing goals during a visit is stage 6, not discharge or handover.
+nutrition-and-obesity-medicine	retired	nutrit-028	same as critic-159 in critical care: intravenous nutrition when tube feeds fall short in ICU week one
+nutrition-and-obesity-medicine	judged		21 of 25 older decisions right as they stood
+obstetrics-and-gynecology	corrected	obstet-040	Ultrasound offered instead of antibiotics; severity facts missing; treatment should not wait
+obstetrics-and-gynecology	corrected	obstet-084	Pregnancy test missing; waiting at 15 offered without limits
+obstetrics-and-gynecology	corrected	obstet-206	Wrong stage: weighs birth risk and place, not screening
+obstetrics-and-gynecology	corrected	obstet-138	Five options; limit is four, so the last two drug choices are joined
+obstetrics-and-gynecology	judged		22 of 25 older decisions right as they stood
+oncology	corrected	oncolo-008	Raloxifene was missing; referral stood as a rival; womb cancer risk was absent
+oncology	corrected	oncolo-086	Mismatch repair was a fact with no immunotherapy option; zanidatamab label missing
+oncology	corrected	oncolo-120	Question offered referral but no option did; therapy and drugs were false rivals
+oncology	corrected	oncolo-163	Chemotherapy then surgery was missing despite trial support; tumor stage was absent
+oncology	corrected	oncolo-250	Testosterone level, the fact that defines resistance, was missing
+oncology	corrected	oncolo-215	Five options where four is the limit
+oncology	corrected	oncolo-046	AAPM wrongly spelled out as the pain academy; it is the medical physics body
+oncology	corrected	oncolo-065	AAPM wrongly spelled out as the pain academy; it is the medical physics body
+oncology	corrected	oncolo-256	AAPM wrongly spelled out as the pain academy; it is the medical physics body
+oncology	corrected	oncolo-259	AAPM wrongly spelled out as the pain academy; it is the medical physics body
+oncology	retired	oncolo-084	same as genera-184, which keeps this decision
+oncology	judged		19 of 25 older decisions right as they stood
+ophthalmology	corrected	ophtha-141	Facial palsy exposes the eye; it was filed as a drooping eyelid
+ophthalmology	corrected	ophtha-143	An in-turned eyelid was filed as a drooping eyelid
+ophthalmology	corrected	ophtha-144	Deciding fact missing: a sudden or tiring droop needs investigation first
+ophthalmology	corrected	ophtha-212	No same-day option though sight can be lost within days; oversight too low
+ophthalmology	corrected	ophtha-253	Deciding fact missing: active infection rules out steroid in the eye
+ophthalmology	retired	ophtha-074	same as pediat-093
+ophthalmology	retired	ophtha-249	same as infect-044
+ophthalmology	judged		21 of 25 older decisions right as they stood
+orthopedics-and-sports-medicine	corrected	orthop-214	Collagen patch, a marketed option for partial tears, and injection were missing
+orthopedics-and-sports-medicine	corrected	orthop-032	Five options and eight facts, over the limits; partial replacement is already orthop-175
+orthopedics-and-sports-medicine	corrected	orthop-060	Names an AAOS guideline on osteonecrosis that is not on file
+orthopedics-and-sports-medicine	corrected	orthop-061	Names an AAOS guideline on osteonecrosis that is not on file
+orthopedics-and-sports-medicine	corrected	orthop-062	Names an AAOS guideline on osteonecrosis that is not on file
+orthopedics-and-sports-medicine	judged		24 of 25 older decisions right as they stood
+orthopedics-and-sports-medicine	retired	orthop-012	same as emerge-011
+pathology-and-laboratory	corrected	pathol-109	Family history and unusual clot site missing, though they decide whether to test
+pathology-and-laboratory	corrected	pathol-111	Question says "if any" but no option to skip testing; closure-time screen is insensitive
+pathology-and-laboratory	corrected	pathol-208	Wrong stage; results already released since last good control were ignored
+pathology-and-laboratory	corrected	pathol-252	Asked about tampering but gave no option for a tampered sample
+pathology-and-laboratory	judged		21 of 25 older decisions right as they stood
+pediatrics-and-newborn-care	corrected	pediat-109	Kind was wrong: the choice is a referral, not reading a result
+pediatrics-and-newborn-care	corrected	pediat-147	Ambulance was a rival to the home dose; an ill child needs both
+pediatrics-and-newborn-care	corrected	pediat-153	Left out sulfadiazine and checking the allergy label before giving up penicillin
+pediatrics-and-newborn-care	corrected	pediat-277	Rectal stimulation before the enema can hide Hirschsprung disease
+pediatrics-and-newborn-care	judged		21 of 25 older decisions right as they stood
+plastic-surgery-and-burns	corrected	plasti-047	Major infant nerve surgery needs C; surgery was not a clear option
+plastic-surgery-and-burns	corrected	plasti-224	Conservative care of a dead flap was missing
+plastic-surgery-and-burns	corrected	plasti-236	Main choice is a drug, not a procedure; oxygen is only an add-on
+plastic-surgery-and-burns	corrected	plasti-152	Large pupil or double vision can mean aneurysm; waiting can kill
+plastic-surgery-and-burns	corrected	plasti-039	Other injuries and organ disease missing; no score cited
+plastic-surgery-and-burns	retired	plasti-217	Unit policy, not a patient choice; the hourly fluid decision is the same as plasti-042
+plastic-surgery-and-burns	judged		21 of 25 older decisions right as they stood
+plastic-surgery-and-burns	retired	plasti-233	same as rehabi-188
+primary-care-and-prevention	corrected	primar-015	Fever listed, but no option for suspected valve infection
+primary-care-and-prevention	corrected	primar-167	Lip or tongue swelling listed, but no option to act on it
+primary-care-and-prevention	corrected	primar-199	Slow taper missing; handover alone risks abandoning the patient
+primary-care-and-prevention	corrected	primar-218	No crisis-care option; next-day visit offered without first assessing risk
+primary-care-and-prevention	corrected	primar-267	Thyroid antibodies, a deciding fact, were missing
+primary-care-and-prevention	corrected	primar-068	Jaundice or raised clotting time listed, but no same-day option
+primary-care-and-prevention	judged		20 of 25 older decisions right as they stood
+psychiatry-and-addiction	corrected	psychi-251	Higher-dose varenicline, which has trial support, was missing; kidney function absent
+psychiatry-and-addiction	corrected	psychi-016	Whether the patient is already pregnant was missing
+psychiatry-and-addiction	retired	psychi-142	same as primar-131
+psychiatry-and-addiction	judged		22 of 25 older decisions right as they stood
+public-health-travel-and-occupational-medicine	corrected	public-103	Same as geriat-151 for one patient; recast as the population decision
+public-health-travel-and-occupational-medicine	corrected	public-146	Suicide risk was a fact but no urgent option followed
+public-health-travel-and-occupational-medicine	corrected	public-202	Treating cases without contacts is unsafe; cream for pregnancy and small children was missing
+public-health-travel-and-occupational-medicine	corrected	public-225	Conditional clearance and waiting for proven control were missing
+public-health-travel-and-occupational-medicine	judged		21 of 25 older decisions right as they stood
+public-health-travel-and-occupational-medicine	retired	public-091	same as toxico-141
+pulmonology-and-sleep	corrected	pulmon-025	Stopping a current drug is stage 8 and a recommendation; methotrexate had no source
+pulmonology-and-sleep	corrected	pulmon-031	Abrupt antidepressant stop unsafe; orexin test missing; source was about treatment
+pulmonology-and-sleep	corrected	pulmon-085	Missed congenital central hypoventilation, a dangerous cause needing a gene test
+pulmonology-and-sleep	corrected	pulmon-227	Vasoreactivity result and the calcium blocker path for responders were missing
+pulmonology-and-sleep	corrected	pulmon-109	A validated score (DECAF) exists; its facts and readiness were missing
+pulmonology-and-sleep	retired	pulmon-217	Same decision as cardio-268 (moving clot in the right heart), with the same options
+pulmonology-and-sleep	judged		20 of 25 older decisions right as they stood
+radiology	corrected	radiol-016	Acute kidney injury, a main risk group for this choice, was missing
+radiology	corrected	radiol-093	Sudden headache makes waiting deadly, so oversight must be C
+radiology	corrected	radiol-151	Interprets a doubtful scan, so stage 4, not risk staging
+radiology	judged		22 of 25 older decisions right as they stood
+rehabilitation-medicine	corrected	rehabi-084	Lowering dose alone is unsafe with slow breathing; spinal fluid removal missing; kind was contact
+rehabilitation-medicine	corrected	rehabi-160	Time last known well, which decides stroke treatment, was missing
+rehabilitation-medicine	corrected	rehabi-220	Home vibration lacked a first supervised test; risk of dangerous dysreflexia
+rehabilitation-medicine	corrected	rehabi-188	Flap surgery half repeated plasti-233; narrowed to wounds healed without surgery
+rehabilitation-medicine	retired	rehabi-055	same as orthop-008; also offered continued training with a possible hip stress fracture
+rehabilitation-medicine	retired	rehabi-151	same as neurol-011
+rehabilitation-medicine	retired	rehabi-238	same as neuros-070
+rehabilitation-medicine	judged		21 of 25 older decisions right as they stood
+rheumatology	corrected	rheuma-044	Routine obstetric checks alone were missing as an option
+rheumatology	corrected	rheuma-080	Every option aspirates, so the question offered no such choice; wrong stage and kind
+rheumatology	corrected	rheuma-154	No symptoms means screening, so stage 1 like the adult row
+rheumatology	corrected	rheuma-158	Anti-inflammatory drug, the usual first step, was missing
+rheumatology	corrected	rheuma-206	JAK inhibitor shown without the FDA limit to after TNF inhibitors
+rheumatology	corrected	rheuma-236	Plain stop is unsafe after denosumab because spine fractures rebound
+rheumatology	corrected	rheuma-245	Blocked artery and calcium were facts with no matching option
+rheumatology	corrected	rheuma-205	JAK inhibitor shown without the FDA limit to after TNF inhibitors
+rheumatology	retired	rheuma-106	same as primar-191
+rheumatology	retired	rheuma-239	same as primar-196
+rheumatology	judged		18 of 25 older decisions right as they stood
+toxicology-and-poisoning	corrected	toxico-029	Workplace surveillance decision was filed as treatment; stage and kind corrected
+toxicology-and-poisoning	corrected	toxico-041	Oxygen level and lung fluid missing; bicarbonate missing from both options
+toxicology-and-poisoning	corrected	toxico-144	Every option gave shocks; none fitted a stable patient with a pulse
+toxicology-and-poisoning	corrected	toxico-056	Validated ICU Requirement Score exists; readiness, heart rate and documents updated
+toxicology-and-poisoning	judged		22 of 25 older decisions right as they stood
+urology	corrected	urolog-034	Need for MRI is dated for current stimulators; bowel leakage changes the choice
+urology	corrected	urolog-056	Watchful care and frailty missing; gel was not limited to low-grade tumors
+urology	corrected	urolog-165	Wrong stage: this judges surgical risk; tumor stage was missing
+urology	corrected	urolog-225	Question offers watching, but no option did
+urology	judged		21 of 25 older decisions right as they stood
+urology	retired	urolog-139	same as oncolo-197

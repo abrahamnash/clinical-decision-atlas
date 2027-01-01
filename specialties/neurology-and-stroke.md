@@ -4,16 +4,16 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurology-and-stroke.md)
 
-**307 decisions across 55 clinical problems.** Open a problem to see its decisions, in order of care.
+**323 decisions across 59 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 140 · 🔺 AI informs, physician decides: 167
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 146 · 🔺 AI informs, physician decides: 177
 
-AI could help a physician with 291 of these. The other 16 rest on human judgment.
+AI could help a physician with 307 of these. The other 16 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute ischemic stroke</b> (21)</summary>
+<summary><b>Acute ischemic stroke</b> (23)</summary>
 
 **🔺 Bypass the nearest stroke hospital for a thrombectomy center when a large clot is suspected?**
 
@@ -67,13 +67,23 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Is early damage on CT too extensive for thrombectomy to help?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed to thrombectomy / Add perfusion or MRI / Medical care only
 - *It depends on:* early ischemic change score, core volume, age, time last known well, prior disability, vessel site
 - *AI today:* Authorized product, such as Rapid ASPECTS
 - *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
 - *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
 - <sub>`neurol-005`, reviewed by an AI specialist</sub>
+
+**🔺 Is bleeding risk low enough to give thrombolysis after recent surgery, injury or internal bleeding?**
+
+- *When:* Risk and prognosis
+- *Options:* Thrombolysis after review with the surgical team / Thrombectomy without thrombolysis / Medical care without reperfusion
+- *It depends on:* how disabling the deficit is, site and date of surgery or bleed, whether that site can be compressed, platelet count and INR, large vessel blockage, hours since onset
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: early management of acute ischemic stroke; FDA: alteplase and tenecteplase labeling
+- *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
+- <sub>`neurol-316`, draft</sub>
 
 **🔺 Attempt clot removal when the blocked brain artery is medium-sized or distal?**
 
@@ -225,6 +235,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026); [Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline…](https://doi.org/10.1007/s12028-026-02601-4) (2026)
 - <sub>`neurol-081`, reviewed by an AI specialist</sub>
 
+**🔺 Which bed and how many checks after thrombolysis for a mild, stable stroke?**
+
+- *When:* Monitor
+- *Options:* ICU with standard checks / Stroke unit with standard checks / Stroke unit with fewer checks
+- *It depends on:* severity score, stable two hours after the drug, blood pressure control, remaining vessel blockage, airway risk, nurse staffing
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
+- *Documents:* [Safety and efficacy of low-intensity versus standard monitoring following intravenous…](https://doi.org/10.1016/S0140-6736%2825%2900549-5) (2025)
+- <sub>`neurol-322`, draft</sub>
+
 </details>
 
 <details>
@@ -318,7 +338,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Amyotrophic lateral sclerosis</b> (8)</summary>
+<summary><b>Amyotrophic lateral sclerosis</b> (9)</summary>
 
 **🟡 Offer gene testing to every patient with amyotrophic lateral sclerosis, or only with a family history?**
 
@@ -340,6 +360,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Documents:* [Evidence-based consensus guidelines for ALS genetic testing and counseling](https://doi.org/10.1002/acn3.51895) (2023)
 - <sub>`neurol-010`, reviewed by an AI specialist</sub>
 
+**🔺 Is decline likely to be fast enough to bring forward breathing, feeding and end-of-life plans?**
+
+- *When:* Risk and prognosis
+- *Options:* Full planning talk now with palliative care / Earlier breathing and nutrition checks, then talk / Usual clinic schedule
+- *It depends on:* rate of decline so far, vital capacity, speech or swallowing onset, age, signs of frontotemporal dementia, C9orf72 result, wish to know the outlook
+- *AI today:* Validated tools
+- *Guidance to check:* AAN: amyotrophic lateral sclerosis care
+- *Documents:* [Prognosis for patients with amyotrophic lateral sclerosis: development and validation of a…](https://doi.org/10.1016/S1474-4422%2818%2930089-9) (2018)
+- <sub>`neurol-313`, draft</sub>
+
 **🔺 Plan a feeding tube before breathing weakness makes the procedure unsafe?**
 
 - *When:* Choose treatment
@@ -348,6 +378,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AAN: amyotrophic lateral sclerosis care
 - *Documents:* [Practice parameter update: the care of the patient with amyotrophic lateral sclerosis: drug,…](https://doi.org/10.1212/wnl.0b013e3181bc0141) (2009); [European Academy of Neurology (EAN) guideline on the management of amyotrophic lateral…](https://doi.org/10.1111/ene.16264) (2024)
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`neurol-011`, reviewed by an AI specialist</sub>
 
 **🔺 Plan for tracheostomy ventilation, or for comfort care, before breathing fails?**
@@ -442,7 +473,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 **🟡 Order a skin or spinal fluid alpha-synuclein test when the type of parkinsonism is unclear?**
 
 - *When:* Choose tests
-- *Options:* skin biopsy / spinal fluid seeding test / dopamine transporter scan / no test and follow clinically
+- *Options:* skin biopsy / spinal fluid seeding test / brain MRI or glucose PET for a disease pattern / no test and follow clinically
 - *It depends on:* time since onset, red flags on exam, MRI findings, levodopa response, effect on treatment or trial entry, anticoagulant use
 - *AI today:* Early research
 - *Guidance to check:* Local policy
@@ -508,7 +539,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Declare death by neurologic criteria now, or wait and add an ancillary test?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Complete the clinical exam and apnea test / Wait and correct confounders / Do an ancillary blood flow study
 - *It depends on:* cause of coma, temperature and blood pressure, sedative drug levels, brainstem reflexes, apnea test feasibility, age
 - *AI today:* Human judgment
@@ -519,7 +550,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Do the apnea test when a patient is on heart-lung support or has chronic high carbon dioxide?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Modified apnea test with adjusted settings and targets / Stabilize and try later / Ancillary blood flow test
 - *It depends on:* usual carbon dioxide level, oxygen need, blood pressure support, heart-lung machine settings, high spinal cord injury, age
 - *AI today:* Human judgment
@@ -529,7 +560,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Which exams and waiting time before declaring brain death in a baby or child?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Separate exams by two physicians with a set wait / Longer wait before the first exam / Ancillary blood flow test when the exam is incomplete
 - *It depends on:* age including weeks of gestation at birth, cause of coma, time since arrest or rewarming, sedative levels, blood pressure for age, apnea test completed
 - *AI today:* Human judgment
@@ -558,7 +589,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Options:* Targeted biopsy first / Start treatment on imaging and spinal fluid / Repeat angiogram and hold treatment
 - *It depends on:* spinal fluid result, angiogram pattern, vessel-wall MRI enhancement, thunderclap headache or trigger, site safe to sample, infection or lymphoma risk, speed of decline
 - *AI today:* Early research
-- *Guidance to check:* ESO: primary angiitis of the central nervous system
+- *Guidance to check:* Local policy
 - <sub>`neurol-105`, reviewed by an AI specialist</sub>
 
 **🔺 Start steroids for beaded brain arteries, or first exclude reversible constriction?**
@@ -765,7 +796,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Is there enough evidence to predict poor recovery in coma after cardiac arrest?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Wait and re-examine / Add another test type / Discuss withdrawing life support
 - *It depends on:* days since rewarming, sedation, pupil and corneal reflexes, EEG, evoked potentials, brain imaging
 - *AI today:* Validated tools
@@ -775,7 +806,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Keep waiting beyond the first week when outcome tests disagree after cardiac arrest?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Longer observation with a set review date / Feeding tube and tracheostomy with later review / Discuss comfort care under known wishes
 - *It depends on:* number of agreeing tests, sedative clearance with kidney or liver failure, age and prior function, organ failure, prior wishes, family understanding
 - *AI today:* Human judgment
@@ -917,6 +948,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *AI today:* Authorized product, such as icobrain aria
 - *Guidance to check:* FDA: anti-amyloid antibody labeling; AD and Related Disorders Therapeutic Workgroup: anti-amyloid appropriate use
 - *Documents:* [Lecanemab: Appropriate Use Recommendations](https://doi.org/10.14283/jpad.2023.30) (2023); [Donanemab: Appropriate use recommendations](https://doi.org/10.1016/j.tjpad.2025.100150) (2025); [FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer's disease…](https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab) (2025)
+- *Also faced in:* [Geriatrics and palliative care](geriatrics-and-palliative-care.md)
 - <sub>`neurol-058`, reviewed by an AI specialist</sub>
 
 **🟡 Stop the anti-amyloid antibody after amyloid clears or dementia advances?**
@@ -943,7 +975,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Duchenne muscular dystrophy</b> (4)</summary>
+<summary><b>Duchenne muscular dystrophy</b> (3)</summary>
 
 **🟡 Add givinostat to steroids in a boy with Duchenne?**
 
@@ -964,16 +996,6 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Documents:* [Consensus recommendations and considerations for the delivery and monitoring of gene therapy…](https://doi.org/10.1016/j.nmd.2025.106208) (2025); [FDA Approves New Safety Warning and Revised Indication that Limits Use for Elevidys Following…](https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal)
 - *Also faced in:* [Genetics and rare disease](genetics-and-rare-disease.md), [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`neurol-059`, reviewed by an AI specialist</sub>
-
-**🟡 Start a heart drug in a boy with Duchenne before the heart scan shows weakness?**
-
-- *When:* Choose treatment
-- *Options:* ACE inhibitor now / Repeat heart MRI yearly and start at first change / Add a mineralocorticoid blocker or beta blocker
-- *It depends on:* age, heart MRI scarring, ejection fraction trend, blood pressure, kidney function and potassium, heart rate
-- *AI today:* Early research
-- *Guidance to check:* CDC: Duchenne muscular dystrophy care considerations; AHA: cardiac care in neuromuscular disease
-- *Documents:* [Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone…](https://doi.org/10.1016/s1474-4422%2818%2930025-5) (2018); [Cardiac treatment for Duchenne muscular dystrophy: consensus recommendations from the ACTION…](https://doi.org/10.1017/s1047951125000587) (2025)
-- <sub>`neurol-136`, reviewed by an AI specialist</sub>
 
 **🟡 Stop, lower or continue steroids when a boy with Duchenne can no longer walk?**
 
@@ -1094,7 +1116,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Epilepsy</b> (21)</summary>
+<summary><b>Epilepsy</b> (23)</summary>
 
 **🔺 Change valproate before a planned pregnancy when it is the drug controlling the seizures?**
 
@@ -1144,6 +1166,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AAN: functional seizures
 - *Documents:* [Management of Functional Seizures Practice Guideline Executive Summary: Report of the AAN…](https://doi.org/10.1212/wnl.0000000000214466) (2026); [Minimum standards for inpatient long-term video-EEG monitoring: A clinical practice guideline…](https://doi.org/10.1016/j.clinph.2021.07.016) (2022)
 - <sub>`neurol-022`, reviewed by an AI specialist</sub>
+
+**🔺 Is freedom from seizures likely enough to recommend removing the seizure focus?**
+
+- *When:* Risk and prognosis
+- *Options:* Resection or laser ablation / Electrodes inside the skull for more mapping / Nerve or brain stimulator / Continue drugs without surgery
+- *It depends on:* MRI lesion, EEG and imaging agreement, convulsions as well as focal seizures, seizure frequency, memory and language risk, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* AES/CNS: epilepsy surgery
+- *Documents:* [American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice…](https://doi.org/10.1177/15357597261465347) (2026); [Prediction tools and risk stratification in epilepsy surgery.](https://doi.org/10.1111/epi.17851) (2024)
+- <sub>`neurol-314`, draft</sub>
 
 **🟡 Prescribe a home rescue drug for seizure clusters, and by which route?**
 
@@ -1211,6 +1243,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *It depends on:* pre-pregnancy level, current level, trimester, seizure change, side effects, other drugs
 - *AI today:* Early research
 - *Guidance to check:* AAN: antiseizure medication in pregnancy
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`neurol-023`, reviewed by an AI specialist</sub>
 
 **🔺 Which way to give seizure drugs when a patient with epilepsy cannot swallow or is fasting?**
@@ -1299,6 +1332,15 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AAN/AES: sudden unexpected death in epilepsy
 - *Documents:* [Practice guideline summary: Sudden unexpected death in epilepsy incidence rates and risk…](https://doi.org/10.1212/wnl.0000000000003685) (2017)
 - <sub>`neurol-159`, reviewed by an AI specialist</sub>
+
+**🟡 Move a teenager with childhood epilepsy to adult care now, or wait?**
+
+- *When:* Hand over and follow up
+- *Options:* Joint visit, then move / Wait with a dated readiness plan / Move to primary care with neurology backup when seizure-free
+- *It depends on:* seizure control, epilepsy type and treatments, learning or behavior needs, self-care skills, driving and pregnancy plans, adult clinic access
+- *AI today:* Human judgment
+- *Guidance to check:* Child Neurology Foundation: transition to adult care
+- <sub>`neurol-326`, draft</sub>
 
 </details>
 
@@ -1444,7 +1486,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Guillain-Barre syndrome</b> (6)</summary>
+<summary><b>Guillain-Barre syndrome</b> (7)</summary>
 
 **🔺 Move to ICU before breathing fails in Guillain-Barre syndrome?**
 
@@ -1475,6 +1517,15 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* Peripheral Nerve Society: Guillain-Barre syndrome
 - *Documents:* [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of…](https://doi.org/10.1111/ene.16073) (2023)
 - <sub>`neurol-172`, reviewed by an AI specialist</sub>
+
+**🔺 Is long ventilator support likely enough in Guillain-Barre syndrome to do a tracheostomy early?**
+
+- *When:* Risk and prognosis
+- *Options:* Early tracheostomy / Keep the tube and retest breathing in days / Try extubation with mask and cough support
+- *It depends on:* days on the ventilator, arm strength after the first week, nerves that do not respond on testing, age and lung disease, cough and swallowing, blood pressure swings
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neurol-312`, draft</sub>
 
 **🔺 Treat Guillain-Barre syndrome with immune globulin or plasma exchange, or only watch?**
 
@@ -1692,6 +1743,21 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
+<summary><b>In-hospital stroke</b> (1)</summary>
+
+**🔺 Call a stroke alert for a hospital inpatient with sudden weakness, speech trouble or confusion?**
+
+- *When:* Triage
+- *Options:* Stroke alert now / Rapid response team first, with stroke alert if any focal sign / Correct glucose, oxygen or drug effect and recheck within minutes
+- *It depends on:* last known well, focal sign or confusion alone, glucose and oxygen, recent surgery or procedure, atrial fibrillation or stopped blood thinner, sedatives or infection
+- *AI today:* Early research
+- *Guidance to check:* AHA: in-hospital stroke
+- *Documents:* [Identifying Best Practices to Improve Evaluation and Management of In-Hospital Stroke: A…](https://doi.org/10.1161/STR.0000000000000402) (2022)
+- <sub>`neurol-320`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Infantile spasms</b> (4)</summary>
 
 **🔺 Use hormone therapy or vigabatrin first for infantile spasms?**
@@ -1733,7 +1799,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Intracerebral hemorrhage</b> (9)</summary>
+<summary><b>Intracerebral hemorrhage</b> (11)</summary>
 
 **🔺 Search for a vessel or tumor cause of a brain bleed, and with which scan?**
 
@@ -1757,13 +1823,23 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Hold off on new treatment limits during the first days after a severe brain bleed?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Full care for a set period then review / Follow existing directive / Limit care now
 - *It depends on:* prior directives, hematoma size and site, age, consciousness, brainstem signs, family understanding
 - *AI today:* Human judgment
 - *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
 - *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From…](https://doi.org/10.1161/str.0000000000000541) (2026)
 - <sub>`neurol-032`, reviewed by an AI specialist</sub>
+
+**🔺 Is this brain bleed likely enough to keep growing to need an ICU bed or transfer now?**
+
+- *When:* Risk and prognosis
+- *Options:* ICU bed here with early repeat CT / Transfer to a neurosurgical center / Stroke unit with close checks
+- *It depends on:* hours since onset, blood thinner use, bleed volume, contrast leak or uneven density on CT, bleed site, alertness, current blood pressure
+- *AI today:* Validated tools
+- *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [Absolute risk and predictors of the growth of acute spontaneous intracerebral haemorrhage: a…](https://doi.org/10.1016/S1474-4422%2818%2930253-9) (2018)
+- <sub>`neurol-311`, draft</sub>
 
 **🟡 Give a preventive seizure drug after a brain bleed when no seizure has occurred?**
 
@@ -1783,7 +1859,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage; NCS: antithrombotic reversal
 - *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From…](https://doi.org/10.1161/str.0000000000000541) (2026); [Treatment of Antithrombotic-Associated Intracranial Hemorrhage in Adults: A Focused Guideline…](https://doi.org/10.1007/s12028-026-02601-4) (2026)
-- *Also faced in:* [Neurosurgery and spine](neurosurgery-and-spine.md)
+- *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md), [Neurosurgery and spine](neurosurgery-and-spine.md)
 - <sub>`neurol-195`, reviewed by an AI specialist</sub>
 
 **🔺 Reverse the anticoagulant in an acute brain bleed, and with which agent?**
@@ -1825,6 +1901,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
 - *Documents:* [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From…](https://doi.org/10.1161/str.0000000000000541) (2026)
 - <sub>`neurol-197`, reviewed by an AI specialist</sub>
+
+**🟡 Continue or stop the statin after a lobar brain bleed?**
+
+- *When:* Hand over and follow up
+- *Options:* Continue the same statin / Stop the statin / Change to another cholesterol drug / Offer trial enrollment
+- *It depends on:* past heart attack or stroke, microbleeds or surface iron on MRI, cholesterol level, APOE result when known, life expectancy, patient preference
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: spontaneous intracerebral hemorrhage
+- *Documents:* [Rationale and Design of the Statin Use in Intracerebral Hemorrhage Patients (SATURN) Trial.](https://doi.org/10.1159/000538195) (2025)
+- <sub>`neurol-324`, draft</sub>
 
 </details>
 
@@ -1886,7 +1972,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Leg jerks and sleep behavior</b> (3)</summary>
+<summary><b>Leg jerks and sleep behavior</b> (2)</summary>
 
 **🔺 Are new jerks in a hospital patient from a drug, kidney failure or seizures?**
 
@@ -1905,16 +1991,6 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: botulinum toxin labels
 - <sub>`neurol-204`, reviewed by an AI specialist</sub>
-
-**🔺 Tell a person who acts out dreams about the future risk of Parkinson disease or dementia?**
-
-- *When:* Hand over and follow up
-- *Options:* ask first, then explain risk and offer trials / give full risk facts now / explain later as signs or wishes change
-- *It depends on:* wish to know, sleep study proof, antidepressant use, age, smell loss or slowed movement, anxiety, trial interest
-- *AI today:* Human judgment
-- *Guidance to check:* AASM: REM sleep behavior disorder
-- *Documents:* [Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical…](https://doi.org/10.5664/jcsm.10424) (2023)
-- <sub>`neurol-205`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1937,7 +2013,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Call neurosurgery early for a large middle cerebral artery stroke before drowsiness appears?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Early surgical consult / ICU with repeat CT / Transfer to neurosurgical center / Comfort-focused care
 - *It depends on:* infarct volume, age, severity score, midline shift, hours since onset, prior wishes
 - *AI today:* Validated tools
@@ -2387,6 +2463,20 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
+<summary><b>Neurology referral</b> (1)</summary>
+
+**🔺 Which slot suits a new neurology referral: same day, urgent, routine or advice only?**
+
+- *When:* Triage
+- *Options:* Same-day emergency assessment / Urgent clinic within weeks / Routine visit / Written advice to the referring clinician
+- *It depends on:* new weakness or vision loss, speed of change, seizures or blackouts, headache warning signs, walking or swallowing loss, tests already done
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neurol-321`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Neuromyelitis optica</b> (5)</summary>
 
 **🔺 Change drugs when the aquaporin-4 test turns positive in someone treated for multiple sclerosis?**
@@ -2442,7 +2532,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Parkinson disease</b> (14)</summary>
+<summary><b>Parkinson disease</b> (15)</summary>
 
 **🔺 Treat fever, rigidity and confusion after missed Parkinson drugs as a withdrawal crisis?**
 
@@ -2481,6 +2571,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* SNMMI: dopaminergic imaging in parkinsonian syndromes
 - *Documents:* [EANM practice guideline/SNMMI procedure standard for dopaminergic imaging in Parkinsonian…](https://doi.org/10.1007/s00259-020-04817-8) (2020)
 - <sub>`neurol-044`, reviewed by an AI specialist</sub>
+
+**🔺 Is Parkinson disease advanced enough to add palliative care or move to hospice?**
+
+- *When:* Risk and prognosis
+- *Options:* Add palliative care to neurology care / Refer to hospice / Continue usual care with a set review date
+- *It depends on:* falls and loss of walking, choking or pneumonia, weight loss, dementia or hallucinations, hospital stays, caregiver strain, patient goals
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice benefit
+- *Documents:* [Comparison of Integrated Outpatient Palliative Care With Standard Care in Patients With…](https://doi.org/10.1001/jamaneurol.2019.4992) (2020)
+- <sub>`neurol-318`, draft</sub>
 
 **🔺 Refer for deep brain stimulation or an infusion therapy when Parkinson drugs wear off?**
 
@@ -2600,7 +2700,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pediatric concussion</b> (3)</summary>
+<summary><b>Pediatric concussion</b> (4)</summary>
 
 **🔺 Order a head scan for a child whose headache worsens days after a concussion?**
 
@@ -2611,6 +2711,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* ACR: head trauma in children; CDC: mild traumatic brain injury in children
 - *Documents:* [Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild…](https://doi.org/10.1001/jamapediatrics.2018.2853) (2018)
 - <sub>`neurol-256`, reviewed by an AI specialist</sub>
+
+**🟡 Is a child's risk of lasting concussion symptoms high enough to refer to a specialist clinic early?**
+
+- *When:* Risk and prognosis
+- *Options:* Primary care follow-up with activity advice / Recheck in one to two weeks, then decide / Refer to a concussion clinic now
+- *It depends on:* age and sex, earlier concussion with slow recovery, migraine history, headache and noise sensitivity, slow answers, balance test errors
+- *AI today:* Validated tools
+- *Guidance to check:* Ontario Neurotrauma Foundation: pediatric concussion; CDC: mild traumatic brain injury in children
+- *Documents:* [Clinical Risk Score for Persistent Postconcussion Symptoms Among Children With Acute…](https://doi.org/10.1001/jama.2016.1203) (2016)
+- <sub>`neurol-317`, draft</sub>
 
 **🔺 Advise a teenager to give up contact sport after repeated concussions?**
 
@@ -2697,7 +2807,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Peripheral neuropathy</b> (4)</summary>
+<summary><b>Peripheral neuropathy</b> (5)</summary>
 
 **🔺 Send a patient with new numbness and weakness to neurology this week rather than routinely?**
 
@@ -2727,6 +2837,15 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* US expert panel: hereditary transthyretin amyloid neuropathy
 - *Documents:* [Diagnosis and treatment of hereditary transthyretin amyloidosis with polyneuropathy in the…](https://doi.org/10.1002/mus.28026) (2024)
 - <sub>`neurol-264`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy a nerve before strong immune treatment when vasculitis is suspected?**
+
+- *When:* Choose tests
+- *Options:* Nerve and muscle biopsy within days, then treat / Start steroids now and biopsy soon after / Biopsy another affected organ / Treat without biopsy when vasculitis is already proven
+- *It depends on:* painful stepwise nerve loss, foot or wrist drop, speed of worsening, ANCA, hepatitis and cryoglobulin tests, other organs affected, diabetes
+- *AI today:* Early research
+- *Guidance to check:* Peripheral Nerve Society: nonsystemic vasculitic neuropathy
+- <sub>`neurol-327`, draft</sub>
 
 **🔺 Lower, delay or stop chemotherapy when numbness begins to affect walking or hand use?**
 
@@ -2784,7 +2903,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Secondary stroke prevention</b> (10)</summary>
+<summary><b>Secondary stroke prevention</b> (12)</summary>
 
 **🟡 Order rare-cause tests in a young adult with an unexplained stroke?**
 
@@ -2804,6 +2923,15 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AHA/ASA: secondary stroke prevention
 - *Documents:* [Secondary Prevention of Ischemic Stroke: Updated Guidelines From AHA/ASA](https://www.aafp.org/pubs/afp/issues/2022/0100/p99.html) (2022)
 - <sub>`neurol-048`, reviewed by an AI specialist</sub>
+
+**🟡 Search for hidden cancer after a stroke with no cause found?**
+
+- *When:* Choose tests
+- *Options:* Routine age-based screening only / CT of chest, belly and pelvis / Whole-body PET when CT is clear and suspicion is high
+- *It depends on:* strokes in several artery territories, D-dimer, weight loss or anemia, age and smoking, routine cancer screening up to date, vein clot
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: ischemic stroke in active cancer
+- <sub>`neurol-328`, draft</sub>
 
 **🟡 Add asundexian to antiplatelet treatment after a recent stroke not caused by a heart clot?**
 
@@ -2863,6 +2991,15 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
 - *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026)
 - <sub>`neurol-049`, reviewed by an AI specialist</sub>
+
+**🟡 How low to set the long-term blood pressure goal after a stroke or brain bleed?**
+
+- *When:* Dose and deliver
+- *Options:* Standard goal reached over weeks / Stricter goal after a brain bleed / Looser goal when frail, dizzy or flow is limited
+- *It depends on:* stroke or bleed type, severe artery narrowing, pressure drop on standing, age and frailty, kidney function, home readings
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: secondary stroke prevention; AHA/ASA: spontaneous intracerebral hemorrhage
+- <sub>`neurol-325`, draft</sub>
 
 **🟡 Change the antiplatelet plan when a stroke happens on daily aspirin?**
 
@@ -2962,6 +3099,20 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
+<summary><b>Silent brain infarct</b> (1)</summary>
+
+**🟡 Start aspirin for an old silent brain infarct found by chance on a scan?**
+
+- *When:* Prevent and screen
+- *Options:* Treat vascular risk factors without aspirin / Look for atrial fibrillation and artery narrowing first / Start aspirin
+- *It depends on:* infarct site and number, atrial fibrillation, neck or brain artery narrowing, microbleeds, blood pressure and diabetes, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: silent cerebrovascular disease
+- <sub>`neurol-329`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Spinal muscular atrophy</b> (5)</summary>
 
 **🟡 Add apitegromab to nusinersen or risdiplam in a child or adult with spinal muscular atrophy?**
@@ -3017,7 +3168,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Status epilepticus</b> (5)</summary>
+<summary><b>Status epilepticus</b> (6)</summary>
 
 **🔺 Is a patient who stays confused after a convulsion still seizing on EEG?**
 
@@ -3031,12 +3182,21 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 **🔺 Treat periodic EEG discharges as seizures, or keep recording, in a confused patient?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Benzodiazepine or other drug trial during EEG / Add a non-sedating antiseizure drug / Continue EEG and treat the cause
 - *It depends on:* discharge rate and pattern, twitching in time with discharges, acute brain injury, kidney failure or cefepime, unexplained drowsiness, response to a test dose
 - *AI today:* Validated tools
 - *Guidance to check:* ACNS: critical care EEG; NCS: status epilepticus
 - <sub>`neurol-289`, reviewed by an AI specialist</sub>
+
+**🔺 Is seizure risk low enough to stop continuous EEG after a short recording without seizures?**
+
+- *When:* Risk and prognosis
+- *Options:* Stop after a short clear recording / Record for a full day / Record longer in coma or while sedation is lowered
+- *It depends on:* sharp waves or periodic discharges, past seizures, coma, sedation being lowered, acute brain injury, unexplained twitching
+- *AI today:* Validated tools
+- *Guidance to check:* ACNS: critical care EEG
+- <sub>`neurol-319`, draft</sub>
 
 **🔺 Start immune treatment before results return in new refractory status with no cause found?**
 
@@ -3071,7 +3231,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>Stroke unit complications</b> (5)</summary>
+<summary><b>Stroke unit complications</b> (6)</summary>
 
 **🟡 Use compression sleeves, low-dose heparin or both in a stroke patient who cannot walk?**
 
@@ -3082,6 +3242,16 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
 - *Documents:* [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline…](https://doi.org/10.1161/str.0000000000000513) (2026); [Addressing Systemic Complications of Acute Stroke: A Scientific Statement From the American…](https://doi.org/10.1161/str.0000000000000477) (2025)
 - <sub>`neurol-292`, reviewed by an AI specialist</sub>
+
+**🟡 Is later epilepsy likely enough to keep a seizure drug going after a first-week stroke seizure?**
+
+- *When:* Risk and prognosis
+- *Options:* Stop after a short course / Continue and review in clinic / No daily drug and a seizure action plan
+- *It depends on:* seizure day and type, status epilepticus, stroke severity, damage to the brain surface, large artery cause, drug side effects and interactions
+- *AI today:* Validated tools
+- *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
+- *Documents:* [Association of the Timing and Type of Acute Symptomatic Seizures With Poststroke Epilepsy and…](https://doi.org/10.1161/STROKEAHA.124.050045) (2025)
+- <sub>`neurol-315`, draft</sub>
 
 **🔺 Try life support for a set period, or move to comfort care, after a devastating ischemic stroke?**
 
@@ -3206,6 +3376,21 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
+<summary><b>Transient global amnesia</b> (1)</summary>
+
+**🔺 Is sudden memory loss with repeated questions a harmless spell, a stroke or a seizure?**
+
+- *When:* Diagnose
+- *Options:* Watch until clear, then reassure / Diffusion MRI, repeated in days if normal / EEG when spells are short or repeated / Treat as stroke now
+- *It depends on:* witness account, length of spell, any other focal sign, short spells or spells on waking, head injury or drug use, vascular risk factors
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Diagnostic Yield of Diffusion-Weighted Brain Magnetic Resonance Imaging in Patients with…](https://doi.org/10.3348/kjr.2020.1462) (2021)
+- <sub>`neurol-323`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Transient ischemic attack</b> (5)</summary>
 
 **🟡 Get an MRI soon after a transient attack when the first CT is normal?**
@@ -3273,7 +3458,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 </details>
 
 <details>
-<summary><b>White matter and neurocutaneous disease</b> (3)</summary>
+<summary><b>White matter and neurocutaneous disease</b> (2)</summary>
 
 **🟡 Which step for unexplained white matter spots on an adult's brain MRI?**
 
@@ -3283,16 +3468,6 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: silent cerebrovascular disease
 - <sub>`neurol-308`, reviewed by an AI specialist</sub>
-
-**🔺 Choose everolimus or surgery for a growing brain tumor in tuberous sclerosis?**
-
-- *When:* Choose treatment
-- *Options:* surgery / everolimus / repeat MRI early when growth is small and symptoms absent
-- *It depends on:* headache, vomiting or drowsiness, ventricle size, tumor growth between scans, one or both sides, kidney tumors or seizures, infection risk
-- *AI today:* Early research
-- *Guidance to check:* TSC Alliance: surveillance and management; FDA: everolimus label
-- *Documents:* [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and…](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021)
-- <sub>`neurol-309`, reviewed by an AI specialist</sub>
 
 **🟡 Continue trofinetide in Rett syndrome when diarrhea or weight loss appears?**
 
@@ -3307,14 +3482,14 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 ## Documents behind this page
 
-242 of 307 decisions name a document. When one of these changes, the decisions that use it need another look.
+250 of 323 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 140 documents</summary>
+<summary>See all 146 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 31 | AI read the summary |
+| [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 32 | AI read the summary |
 | [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000541) (2026) | AHA/ASA | 9 | AI read the summary |
 | [Secondary Prevention of Ischemic Stroke: Updated Guidelines From AHA/ASA](https://www.aafp.org/pubs/afp/issues/2022/0100/p99.html) (2022) | AHA/ASA, summarized by American Family Physician | 8 | AI saw it only in search results |
 | [Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations: Report of the AAN Guidelines Subcommittee and the American Headache Society](https://doi.org/10.1212/wnl.0000000000214881) (2026) | AAN/AHS | 7 | AI read the summary |
@@ -3341,6 +3516,7 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [Treatment and Outcomes of Cervical Artery Dissection in Adults: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000457) (2024) | AHA | 4 | AI read the summary |
 | [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000436) (2023) | AHA/ASA | 3 | AI read the summary |
 | [Addressing Systemic Complications of Acute Stroke: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000477) (2025) | AHA | 3 | AI read the summary |
+| [American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline](https://doi.org/10.1177/15357597261465347) (2026) | AES/CNS (neurosurgeons) | 3 | AI opened the full text |
 | [Diagnosis and management of cerebral amyloid angiopathy: a scientific statement from the International CAA Association and the World Stroke Organization](https://doi.org/10.1177/17474930251365861) (2025) | International CAA Association and World Stroke Organization | 3 | AI read the summary |
 | [Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society](https://doi.org/10.5698/1535-7597-16.1.48) (2016) | AES | 3 | AI read the summary |
 | [FDA Approves Asundexian, First FXIa Inhibitor to Prevent Repeat Stroke](https://www.ajmc.com/view/fda-approves-asundexian-first-fxia-inhibitor-to-prevent-repeat-stroke) (2026) | FDA (seen in trade news) | 3 | AI saw it only in search results |
@@ -3359,7 +3535,6 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026) | ACR | 2 | AI read the summary |
 | [AUSTEDO XR and AUSTEDO (deutetrabenazine) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208082s018,216354s008lbl.pdf) (2025) | FDA | 2 | AI saw it only in search results |
 | [Alzheimer's Association Clinical Practice Guideline on the use of blood-based biomarkers in the diagnostic workup of suspected Alzheimer's disease within specialized care settings](https://doi.org/10.1002/alz.70535) (2025) | Alzheimer's Association | 2 | AI read the summary |
-| [American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline](https://doi.org/10.1177/15357597261465347) (2026) | AES/CNS (neurosurgeons) | 2 | AI opened the full text |
 | [Canadian Stroke Best Practice Recommendations: Endovascular Thrombectomy for Acute Ischemic Stroke, Interim Update 2025](https://doi.org/10.1017/cjn.2025.10444) (2025) | Canadian Stroke Best Practices | 2 | AI read the summary |
 | [Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children](https://doi.org/10.1001/jamapediatrics.2018.2853) (2018) | CDC | 2 | AI saw it only in search results |
 | [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Seizures: Approved by the ACEP Board of Directors, April 17, 2024](https://doi.org/10.1016/j.annemergmed.2024.02.018) (2024) | ACEP | 2 | AI saw it only in search results |
@@ -3389,28 +3564,31 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [ACR Appropriateness Criteria® Dementia: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.031) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Dizziness and Ataxia: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.018) (2024) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Headache: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.018) (2023) | ACR | 1 | AI read the summary |
+| [Absolute risk and predictors of the growth of acute spontaneous intracerebral haemorrhage: a systematic review and meta-analysis of individual patient data.](https://doi.org/10.1016/S1474-4422%2818%2930253-9) (2018) | Individual patient data collaboration | 1 | AI read the summary |
 | [Acute flaccid myelitis: cause, diagnosis, and management](https://doi.org/10.1016/s0140-6736%2820%2932723-9) (2021) | Murphy et al. | 1 | AI read the summary |
 | [Antiseizure Medication Withdrawal in Seizure-Free Patients: Practice Advisory Update Summary: Report of the AAN Guideline Subcommittee](https://doi.org/10.1212/wnl.0000000000012944) (2021) | AAN | 1 | AI read the summary |
 | [Antiseizure medications for Lennox-Gastaut Syndrome: Comprehensive review and proposed consensus treatment algorithm](https://doi.org/10.1016/j.yebeh.2024.110261) (2025) | US expert panel | 1 | AI read the summary |
+| [Association of the Timing and Type of Acute Symptomatic Seizures With Poststroke Epilepsy and Mortality.](https://doi.org/10.1161/STROKEAHA.124.050045) (2025) | Multicenter stroke seizure cohort | 1 | AI read the summary |
 | [Autologous Hematopoietic Stem Cell Transplant in Multiple Sclerosis: Recommendations of the National Multiple Sclerosis Society](https://doi.org/10.1001/jamaneurol.2020.4025) (2021) | National MS Society | 1 | AI read the summary |
 | [Barriers to the implementation of epilepsy genetic testing and counseling guidelines](https://doi.org/10.1002/epi4.70125) (2025) | NSGC/AES | 1 | AI read the summary |
 | [CJD Diagnostic Criteria](https://www.cdc.gov/creutzfeldt-jakob/hcp/clinical-overview/diagnosis.html) | CDC | 1 | AI saw it only in search results |
 | [Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update](https://doi.org/10.1111/head.14692) (2024) | AHS | 1 | AI read the summary |
 | [Canadian Cardiovascular Society Position Statement on Postural Orthostatic Tachycardia Syndrome (POTS) and Related Disorders of Chronic Orthostatic Intolerance](https://doi.org/10.1016/j.cjca.2019.12.024) (2020) | CCS | 1 | AI read the summary |
-| [Cardiac treatment for Duchenne muscular dystrophy: consensus recommendations from the ACTION muscular dystrophy committee](https://doi.org/10.1017/s1047951125000587) (2025) | ACTION network | 1 | AI read the summary |
 | [Cerebral Amyloid Angiopathy Imaging Markers, Radiological Boston Criteria, and Thrombolysis Outcomes in Ischemic Stroke](https://doi.org/10.1161/strokeaha.125.054654) (2026) | AcT trial analysis | 1 | AI read the summary |
 | [Characteristics of Spontaneous Spinal Cord Infarction and Proposed Diagnostic Criteria](https://doi.org/10.1001/jamaneurol.2018.2734) (2019) | Zalewski et al. (Mayo Clinic) | 1 | AI read the summary |
 | [Classification and Management of Ischemic Stroke in Patients With Active Cancer: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000517) (2026) | AHA | 1 | AI read the summary |
 | [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Headache](https://doi.org/10.1016/j.annemergmed.2019.07.009) (2019) | ACEP | 1 | AI saw it only in search results |
+| [Clinical Risk Score for Persistent Postconcussion Symptoms Among Children With Acute Concussion in the ED.](https://doi.org/10.1001/jama.2016.1203) (2016) | Pediatric Emergency Research Canada | 1 | AI read the summary |
 | [Clinical management guidelines for Friedreich ataxia: best practice in rare diseases](https://doi.org/10.1186/s13023-022-02568-3) (2022) | International expert panel | 1 | AI read the summary |
+| [Comparison of Integrated Outpatient Palliative Care With Standard Care in Patients With Parkinson Disease and Related Disorders: A Randomized Clinical Trial.](https://doi.org/10.1001/jamaneurol.2019.4992) (2020) | Parkinson palliative care trial | 1 | AI read the summary |
 | [Consensus Definitions of Disease Activity and Clinical Outcomes in Patients With Chronic Inflammatory Demyelinating Polyradiculoneuropathy](https://doi.org/10.1212/wnl.0000000000218159) (2026) | GBS\|CIDP Foundation International | 1 | AI read the summary |
 | [Consensus recommendations and considerations for the delivery and monitoring of gene therapy in patients with Duchenne muscular dystrophy](https://doi.org/10.1016/j.nmd.2025.106208) (2025) | MDA/PPMD | 1 | AI read the summary |
 | [Creating Virtual Stroke Networks: Current and Future Role of Artificial Intelligence, Mobile Imaging Applications, and Telehealth in Triage and Treatment of Acute Ischemic Stroke: A Scientific Statement From the American Heart Association: The American Academy of Neurology affirms the value of this statement as an educational tool for neurologists](https://doi.org/10.1161/str.0000000000000511) (2026) | AHA | 1 | AI read the summary |
 | [Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular, rehabilitation, endocrine, and gastrointestinal and nutritional management](https://doi.org/10.1016/s1474-4422%2818%2930024-3) (2018) | DMD Care Considerations Working Group | 1 | AI read the summary |
-| [Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone health, and orthopaedic management](https://doi.org/10.1016/s1474-4422%2818%2930025-5) (2018) | DMD Care Considerations Working Group | 1 | AI read the summary |
 | [Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium](https://doi.org/10.1212/wnl.0000000000004058) (2017) | DLB Consortium | 1 | AI read the summary |
 | [Diagnosis and treatment of hereditary transthyretin amyloidosis with polyneuropathy in the United States: Recommendations from a panel of experts](https://doi.org/10.1002/mus.28026) (2024) | US expert panel | 1 | AI read the summary |
 | [Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000418) (2023) | AHA | 1 | AI read the summary |
+| [Diagnostic Yield of Diffusion-Weighted Brain Magnetic Resonance Imaging in Patients with Transient Global Amnesia: A Systematic Review and Meta-Analysis.](https://doi.org/10.3348/kjr.2020.1462) (2021) | Imaging meta-analysis | 1 | AI read the summary |
 | [Dopaminergic Therapy for Motor Symptoms in Early Parkinson Disease Practice Guideline Summary: A Report of the AAN Guideline Subcommittee](https://doi.org/10.1212/wnl.0000000000012868) (2021) | AAN | 1 | AI read the summary |
 | [Drug News and FDA Alerts](https://aesnet.org/clinical-care/treatments/fda-news-and-alerts) (2026) | AES | 1 | AI saw it only in search results |
 | [ECTRIMS/EAN consensus on vaccination in people with multiple sclerosis: Improving immunization strategies in the era of highly active immunotherapeutic drugs](https://doi.org/10.1177/13524585231168043) (2023) | ECTRIMS/EAN | 1 | AI opened the full text |
@@ -3423,11 +3601,11 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [FDA expands Vyvgart and Vyvgart Hytrulo approval in generalized myasthenia gravis](https://www.epocrates.com/online/article/fda-expands-vyvgart-and-vyvgart-hytrulo-approval-in-generalized-myasthenia-gravis) (2026) | Epocrates (news) | 1 | AI saw it only in search results |
 | [FDA to recommend additional, earlier MRI monitoring for patients with Alzheimer's disease taking Leqembi (lecanemab)](https://www.fda.gov/drugs/drug-safety-communications/fda-recommend-additional-earlier-mri-monitoring-patients-alzheimers-disease-taking-leqembi-lecanemab) (2025) | FDA | 1 | AI saw it only in search results |
 | [Guidelines for Seizure Prophylaxis in Patients with Aneurysmal Subarachnoid Hemorrhage: A Statement for Healthcare Professionals from the Neurocritical Care Society](https://doi.org/10.1007/s12028-026-02614-z) (2026) | NCS | 1 | AI read the summary |
+| [Identifying Best Practices to Improve Evaluation and Management of In-Hospital Stroke: A Scientific Statement From the American Heart Association.](https://doi.org/10.1161/STR.0000000000000402) (2022) | AHA | 1 | AI read the summary |
 | [Infection Control for CJD](https://www.cdc.gov/creutzfeldt-jakob/hcp/infection-control/index.html) | CDC | 1 | AI saw it only in search results |
 | [International consensus recommendations for management of New Onset Refractory Status Epilepticus (NORSE) including Febrile Infection-Related Epilepsy Syndrome (FIRES): Summary and Clinical Tools](https://doi.org/10.1111/epi.17391) (2022) | International Delphi panel | 1 | AI read the summary |
 | [Living Guideline for Pediatric Concussion Care (summary on the ASHA site)](https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/2216f789-723b-47ae-9218-4075dc4e704f) (2024) | Ontario Neurotrauma Foundation | 1 | AI saw it only in search results |
 | [Management of Patients at Risk of Ischemic Stroke With Left Ventricular Systolic Dysfunction in the Absence of Intracardiac Thrombus: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000528) (2026) | AHA | 1 | AI read the summary |
-| [Management of REM sleep behavior disorder: an American Academy of Sleep Medicine clinical practice guideline](https://doi.org/10.5664/jcsm.10424) (2023) | AASM | 1 | AI read the summary |
 | [Minimum standards for inpatient long-term video-EEG monitoring: A clinical practice guideline of the international league against epilepsy and international federation of clinical neurophysiology](https://doi.org/10.1016/j.clinph.2021.07.016) (2022) | ILAE/IFCN | 1 | AI read the summary |
 | [NeurologyLive Year in Review 2026: Rare Disease Breakthroughs](https://www.neurologylive.com/view/neurologylive-year-in-review-2026-rare-disease-breakthroughs-this-year) (2026) | NeurologyLive (news) | 1 | AI saw it only in search results |
 | [Optimizing polytherapy management for Dravet syndrome in the United States: A National Expert Consensus](https://doi.org/10.1002/epi4.70286) (2026) | US expert panel | 1 | AI read the summary |
@@ -3443,9 +3621,13 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [Practice guideline update summary: Acute treatment of migraine in children and adolescents: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology and the American Headache Society](https://doi.org/10.1212/wnl.0000000000008095) (2019) | AAN/AHS | 1 | AI read the summary |
 | [Practice guideline update summary: Vaccine-preventable infections and immunization in multiple sclerosis: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0000000000008157) (2019) | AAN | 1 | AI read the summary |
 | [Practice parameter update: the care of the patient with amyotrophic lateral sclerosis: multidisciplinary care, symptom management, and cognitive/behavioral impairment (an evidence-based review): report of the Quality Standards Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0b013e3181bc01a4) (2009) | AAN | 1 | AI read the summary |
+| [Prediction tools and risk stratification in epilepsy surgery.](https://doi.org/10.1111/epi.17851) (2024) | Multicenter epilepsy surgery cohort | 1 | AI read the summary |
 | [Prevention and Management of Chemotherapy-Induced Peripheral Neuropathy in Survivors of Adult Cancers: ASCO Guideline Update](https://doi.org/10.1200/jco.20.01399) (2020) | ASCO | 1 | AI read the summary |
 | [Prevention and Treatment of Maternal Stroke in Pregnancy and Postpartum: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000514) (2026) | AHA | 1 | AI read the summary |
+| [Prognosis for patients with amyotrophic lateral sclerosis: development and validation of a personalised prediction model.](https://doi.org/10.1016/S1474-4422%2818%2930089-9) (2018) | European ALS centres | 1 | AI read the summary |
+| [Rationale and Design of the Statin Use in Intracerebral Hemorrhage Patients (SATURN) Trial.](https://doi.org/10.1159/000538195) (2025) | SATURN trial | 1 | AI read the summary |
 | [Recommendations for the Management of Spontaneous Intracranial Hypotension With Spinal Longitudinal Epidural CSF Collection: A Delphi Study](https://doi.org/10.1212/wnl.0000000000218638) (2026) | International Delphi panel | 1 | AI read the summary |
+| [Safety and efficacy of low-intensity versus standard monitoring following intravenous thrombolytic treatment in patients with acute ischaemic stroke (OPTIMISTmain): an international, pragmatic, stepped-wedge, cluster-randomised, controlled non-inferiority trial.](https://doi.org/10.1016/S0140-6736%2825%2900549-5) (2025) | OPTIMISTmain trial | 1 | AI read the summary |
 | [Seizures, Driver Licensure, and Medical Reporting Update: An AAN Position Statement](https://doi.org/10.1212/wnl.0000000000213459) (2025) | AAN/AES/Epilepsy Foundation | 1 | AI read the summary |
 | [Sex-specific management of migraine a systematic review and consensus statement from the European Headache Federation (EHF)](https://doi.org/10.1186/s10194-026-02350-x) (2026) | European Headache Federation | 1 | AI read the summary |
 | [Society for Vascular Surgery clinical practice guidelines for management of extracranial cerebrovascular disease](https://doi.org/10.1016/j.jvs.2021.04.073) (2022) | SVS | 1 | AI read the summary |
@@ -3453,7 +3635,6 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 | [The radiologically isolated syndrome: revised diagnostic criteria](https://doi.org/10.1093/brain/awad073) (2023) | Lebrun-Frenay et al. | 1 | AI read the summary |
 | [Tolebrutinib Receives FDA CRL for Nonrelapsing Secondary Progressive Multiple Sclerosis](https://www.pharmacytimes.com/view/tolebrutinib-receives-fda-crl-for-nonrelapsing-secondary-progressive-multiple-sclerosis) (2026) | Pharmacy Times (news) | 1 | AI saw it only in search results |
 | [U.S. Medical Eligibility Criteria for Contraceptive Use, 2024](https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm) (2024) | CDC | 1 | AI saw it only in search results |
-| [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and Management Recommendations](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021) | International TSC Consensus Group | 1 | AI read the summary |
 
 </details>
 
@@ -3461,20 +3642,24 @@ AI could help a physician with 291 of these. The other 16 rest on human judgment
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Start heart drugs in a boy with Duchenne before ejection fraction falls? ([Cardiology](cardiology.md))
 - Which drug to add when postural tachycardia persists despite fluids, salt and reclined exercise? ([Cardiology](cardiology.md))
 - Discharge with rapid clinic follow-up or admit after stroke symptoms that fully resolved? ([Emergency medicine](emergency-medicine.md))
 - Do a lumbar puncture in a young child after a febrile seizure? ([Emergency medicine](emergency-medicine.md))
 - Do a lumbar puncture or CT angiogram after a normal early head CT? ([Emergency medicine](emergency-medicine.md))
 - Which first treatment for a severe migraine attack in the emergency department? ([Emergency medicine](emergency-medicine.md))
+- Use everolimus or embolization for a growing or bleeding kidney tumor in tuberous sclerosis? ([Genetics and rare disease](genetics-and-rare-disease.md))
 - Screen an older adult with no complaints for memory problems at a yearly visit? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))
 - Offer a procedure or drugs alone for a tight carotid narrowing with no symptoms? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Start regular transfusions after an abnormal brain artery ultrasound in a child with sickle cell disease? ([Hematology and transfusion](hematology-and-transfusion.md))
 - Get a head CT before lumbar puncture in suspected meningitis? ([Infectious disease](infectious-disease.md))
 - Stop acyclovir after one negative herpes test of the spinal fluid? ([Infectious disease](infectious-disease.md))
 - Evacuate a brain bleed above the tentorium by minimally invasive surgery? ([Neurosurgery and spine](neurosurgery-and-spine.md))
+- Is the risk of delayed brain ischemia low enough to leave ICU early after aneurysm repair? ([Neurosurgery and spine](neurosurgery-and-spine.md))
 - Repeat catheter angiography after a subarachnoid hemorrhage with a normal first angiogram? ([Neurosurgery and spine](neurosurgery-and-spine.md))
 - Which procedure for disabling essential tremor that drugs no longer control? ([Neurosurgery and spine](neurosurgery-and-spine.md))
 - Which program for a teenager whose concussion symptoms last beyond four weeks? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- Tell a patient with dream-enacting sleep about the later risk of Parkinson disease? ([Pulmonology and sleep](pulmonology-and-sleep.md))
 - Which treatment for an adult who acts out dreams and has injured a bed partner? ([Pulmonology and sleep](pulmonology-and-sleep.md))
 - Start high-dose steroids before testing for suspected giant cell arteritis? ([Rheumatology](rheumatology.md))
 - Request botulism antitoxin before laboratory confirmation? ([Toxicology and poisoning](toxicology-and-poisoning.md))

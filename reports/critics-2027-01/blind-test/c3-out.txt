@@ -1,0 +1,25 @@
+heart-274|Right|Common first-visit decision; rhythm, QT, organ toxicity and prior atrial fibrillation decide it. PubMed confirms a current 2026 STS guideline (https://doi.org/10.1016/j.athoracsur.2026.04.002).|
+hemato-263|Right|Everyday decision; clot extent, limb threat, bleeding risk, kidney function and home support settle it. Options are realistic.|
+hemato-261|Right|Inputs match known chest syndrome predictors; PubMed confirms the PRESEV score was prospectively validated in adults (https://doi.org/10.1056/EVIDoa2500074), supporting maturity 2.|
+hemato-271|Right|Helicobacter status, t(11;18), depth and transformation correctly separate antibiotics, radiation, rituximab and large-cell treatment.|
+hemato-260|Right|Risk score with genes, blasts, counts and transplant plans genuinely drive watch versus hypomethylating drug; options complete.|
+hemato-272|Right|Antibody status, donor match, graft-versus-host disease and interactions decide prophylaxis versus preemptive treatment; extended letermovir is included.|
+hemato-275|Right|Kidney function, calcium, vitamin D and dental state determine drug choice and timing; guidance bodies are correct.|
+hemato-265|Right|Genetics and residual disease drive first-remission transplant; FLT3, donor and targeted-drug options are included; physician oversight is suitable.|
+infect-314|Right|Real intensive care decision; steroid exposure, imaging, airway ulcers and bronchoscopy safety decide it. Early treatment option is present.|
+infect-322|Needs a fix|Options force blood or source cultures. Suspected sepsis, line infection, pyelonephritis or joint infection needs both before antibiotics.|Add option "two blood culture sets plus cultures of the likely source, before antibiotics when this causes no harmful delay". Change question to "Take blood cultures from a feverish ward patient now, sample the likely source, or do both?"
+infect-312|Right|Recognized high-risk discharge decision; valve history, emboli, withdrawal and housing matter. Safe options and correct guidance body.|
+infect-316|Needs a fix|Surgical options left is listed as a fact, but further revision surgery is not offered; phage is usually an adjunct to surgery.|Add option "repeat surgery (washout or staged implant exchange) with antibiotics, with or without phage". Change the phage option to "request matched phage, added to antibiotics and surgery, through a trial or FDA expanded access".
+medica-257|Right|Major interaction that lowers valproate levels; options correctly avoid relying on a higher valproate dose.|
+medica-262|Right|Practical discharge advice; dose stability, alertness, other sedatives and sleep apnea change the answer.|
+medica-259|Right|Real admission problem; covers holding, continuing and emergency unblinding, with investigator contact and physician control.|
+medica-250|Right|Past complicated withdrawal best predicts severity; validated risk scales exist and the options are realistic.|
+medica-246|Right|Inputs are established delirium risk factors, validated prediction rules exist, and a multicomponent program is the correct intervention.|
+medica-254|Needs a fix|Frames fever as drug or infection only; clots, gout, transfusion and other non-infectious causes are common and missed.|Change question to "Is lasting fever in a recovering patient from a drug, a hidden infection or another cause?" Add option "look for a non-infectious cause such as a clot, gout or a transfusion reaction". Add input "leg swelling, joint pain, recent transfusion".
+nephro-275|Needs a fix|Omits drugs that raise creatinine without kidney injury, a common false alarm; stopping tenofovir in hepatitis B risks a flare.|Add input "other HIV drugs that raise creatinine without kidney injury (dolutegravir, bictegravir, cobicistat), and cystatin C". Change option 2 to "Switch to a regimen without tenofovir, adding entecavir if hepatitis B is present".
+nephro-273|Right|Urine rate, volume status and electrolytes guide replacement; options avoid full replacement that prolongs the diuresis.|
+nephro-259|Right|Inputs match the known dialysis mortality model including the surprise question; starting the talk now is appropriately physician-led.|
+nephro-266|Right|Stability, pain, bowel symptoms and ability to give bag antibiotics decide the setting; ISPD is the correct body.|
+neurol-323|Right|Witness account, duration, focal signs and waking spells separate amnesia, stroke and seizure; delayed diffusion MRI is correctly included.|
+neurol-325|Right|Stricter goal after brain bleed is supported by TRIDENT (PubMed, https://doi.org/10.1056/NEJMoa2515043); frailty and narrowing exceptions are included.|
+neurol-321|Right|Real triage task; listed red flags change urgency, and all four referral routes are realistic.|

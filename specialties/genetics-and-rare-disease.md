@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/genetics-and-rare-disease.md)
 
-**327 decisions across 84 clinical problems.** Open a problem to see its decisions, in order of care.
+**348 decisions across 92 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 101 · 🔺 AI informs, physician decides: 225
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 107 · 🔺 AI informs, physician decides: 240
 
-AI could help a physician with 305 of these. The other 22 rest on human judgment.
+AI could help a physician with 324 of these. The other 24 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -102,7 +102,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🔺 Refer an infant with achondroplasia for neck decompression when MRI shows a narrow skull base opening?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Urgent neurosurgery referral / Sleep study and repeat MRI soon / Routine surveillance
 - *It depends on:* cord compression or signal change, central sleep apnea, reflexes and tone, age, head growth, anesthetic risk
 - *AI today:* Early research
@@ -210,7 +210,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 **🔺 Test well relatives after acute porphyria is found, and at what age?**
 
 - *When:* Hand over and follow up
-- *Options:* Gene test all adult relatives / Test children before puberty / Give drug-avoidance advice and test later
+- *Options:* Gene test all adult relatives / Test children before puberty / Measure urine porphobilinogen when no family variant is known / Give drug-avoidance advice and test later
 - *It depends on:* known family variant, age and puberty, planned drugs or surgery, relative's wishes, insurance worries
 - *AI today:* Early research
 - *Guidance to check:* NIH: GeneReviews acute intermittent porphyria; AGA: acute hepatic porphyria
@@ -449,7 +449,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 - *When:* Choose tests
 - *Options:* Send white cell cystine now / Eye slit-lamp examination first / Kidney tubule gene panel / Look for drug or toxin cause
-- *It depends on:* bicarbonate, phosphate, urine amino acids, rickets, eye crystals, eGFR
+- *It depends on:* age in months, bicarbonate, phosphate, urine amino acids, rickets, eye crystals, eGFR
 - *AI today:* Early research
 - *Guidance to check:* NIH: GeneReviews cystinosis
 - *Documents:* [Clinical practice recommendations for the diagnosis and management of nephropathic cystinosis](https://doi.org/10.1038/s41581-026-01089-7) (2026)
@@ -637,7 +637,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 - *When:* Choose tests
 - *Options:* Full dystrophin sequencing / Neuromuscular gene panel / Muscle biopsy with protein and RNA study
-- *It depends on:* creatine kinase level, age at walking, calf size, family history, sequencing result, sex
+- *It depends on:* creatine kinase level, age at walking, calf size, family history, duplication testing done, sex
 - *AI today:* Early research
 - *Guidance to check:* CDC: Duchenne muscular dystrophy care considerations; NIH: GeneReviews dystrophinopathies
 - *Documents:* [Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular,…](https://doi.org/10.1016/s1474-4422%2818%2930024-3) (2018)
@@ -647,7 +647,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 - *When:* Choose treatment
 - *Options:* Prednisone / Deflazacort / Vamorolone / Delay start until vaccines are complete
-- *It depends on:* age, motor plateau, vaccines complete, weight, behavior, bone health, growth, gene therapy plans
+- *It depends on:* age, motor plateau, vaccines complete, weight, behavior, bone health and growth, gene therapy plans
 - *AI today:* Early research
 - *Guidance to check:* CDC: Duchenne muscular dystrophy care considerations; FDA: deflazacort and vamorolone labels
 - *Documents:* [Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular,…](https://doi.org/10.1016/s1474-4422%2818%2930024-3) (2018)
@@ -723,7 +723,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🔺 Refer for a heart rhythm implant when Fabry heart scarring is found but there is no fainting?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Defibrillator referral / Pacemaker referral / Implanted rhythm monitor / Repeat monitor and MRI
 - *It depends on:* scar extent on MRI, wall thickness, short runs of ventricular tachycardia, heart rate and conduction, family sudden death
 - *AI today:* Early research
@@ -880,7 +880,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Family genetic testing</b> (6)</summary>
+<summary><b>Family genetic testing</b> (7)</summary>
 
 **🟡 Offer a cancer gene panel to an adopted healthy adult with no known family history?**
 
@@ -909,6 +909,16 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Guidance to check:* AAP/ACMG: genetic testing of children
 - *Documents:* [Update on Genetic Counselor Practice and Recommendations for Pediatric Cancer Predisposition…](https://doi.org/10.1158/1078-0432.ccr-24-1165) (2024)
 - <sub>`geneti-038`, reviewed by an AI specialist</sub>
+
+**🔺 Offer fetal testing in the next pregnancy when a child's variant was not found in either parent?**
+
+- *When:* Risk and prognosis
+- *Options:* Placental sampling or amniocentesis for the known variant / Embryo testing before pregnancy / Detailed ultrasound only / Test the baby after birth
+- *It depends on:* depth of the parents' tests, parentage confirmed, signs of mosaicism in a parent, condition severity, weeks of pregnancy, parents' wishes
+- *AI today:* Early research
+- *Guidance to check:* ACOG: prenatal diagnostic testing; ACMG: consent for exome and genome sequencing
+- *Documents:* [Practice Bulletin No. 162: Prenatal Diagnostic Testing for Genetic Disorders](https://doi.org/10.1097/aog.0000000000001405) (2016)
+- <sub>`geneti-340`, draft</sub>
 
 **🔺 Tell a family when trio testing shows unexpected parentage or that the parents are closely related?**
 
@@ -1026,7 +1036,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Fragile X, Rett and related disorders</b> (2)</summary>
+<summary><b>Fragile X, Rett and related disorders</b> (3)</summary>
 
 **🟡 Which test first when a toddler loses hand use and words?**
 
@@ -1046,6 +1056,16 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: trofinetide label; NIH: GeneReviews MECP2 disorders
 - <sub>`geneti-214`, reviewed by an AI specialist</sub>
+
+**🔺 Freeze eggs early in a woman who carries a fragile X premutation?**
+
+- *When:* Choose treatment
+- *Options:* Freeze eggs or embryos now / Try to conceive now with embryo or fetal testing offered / Recheck ovarian reserve yearly
+- *It depends on:* age, repeat length, anti-Mullerian hormone and follicle count, irregular periods, family age at menopause, plans for children
+- *AI today:* Early research
+- *Guidance to check:* ASRM: fertility preservation; ACOG: carrier screening for genetic conditions
+- *Documents:* [Ovarian reserve in patients with FMR1 gene premutation and the role of fertility preservation](https://doi.org/10.1016/j.ando.2024.04.004) (2024)
+- <sub>`geneti-339`, draft</sub>
 
 </details>
 
@@ -1142,7 +1162,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🟡 Act on a low bone density score in a child with Gaucher disease, or attribute it to small size?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Adjust for height and recheck later / Look for other causes / Change Gaucher treatment / Refer to pediatric bone clinic
 - *It depends on:* height for age, puberty stage, fracture history, pediatric reference used, vitamin D level, treatment duration
 - *AI today:* Validated tools
@@ -1151,7 +1171,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🟡 Measure spleen and liver volume by MRI or rely on ultrasound to judge severity and response?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Volumetric MRI / Volumetric CT / Ultrasound only / Use examination and blood counts
 - *It depends on:* treatment decision pending, earlier method used, body weight, age and sedation need, focal spleen lesions, MRI access
 - *AI today:* Early research
@@ -1160,7 +1180,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🟡 Read a vertebral MRI change as bone death, marrow infiltration, ordinary fracture or tumor?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Report bone death / Report marrow infiltration / Add contrast MRI or CT / Refer for biopsy
 - *It depends on:* MRI signal pattern, vertebral shape, pain timing, earlier MRI, paraprotein result, steroid use
 - *AI today:* Early research
@@ -1169,7 +1189,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🟡 Trust a standard fracture risk score in a Gaucher patient, or treat the risk as higher than it shows?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Use the score as calculated / Treat Gaucher as a secondary cause and adjust / Image the spine for silent fractures / Refer to bone clinic
 - *It depends on:* age, bone density, earlier fragility fracture, osteonecrosis, splenectomy, vertebral fracture on imaging
 - *AI today:* Validated tools
@@ -1315,7 +1335,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 - *When:* Monitor
 - *Options:* Continue with home infusion / Switch to eliglustat / Supervised pause with restart triggers / Lengthen the infusion interval
-- *It depends on:* reason for stopping, past severity, osteonecrosis, splenectomy, CYP2D6 metabolizer status, supply or insurance problem
+- *It depends on:* reason for stopping, vein access and infusion burden, past severity, osteonecrosis, splenectomy, CYP2D6 metabolizer status, supply or insurance problem
 - *AI today:* Early research
 - *Guidance to check:* FDA: eliglustat label; NIH: GeneReviews Gaucher disease
 - <sub>`geneti-072`, reviewed by an AI specialist</sub>
@@ -1448,6 +1468,34 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
+<summary><b>Genetic heart muscle disease</b> (1)</summary>
+
+**🔺 Refer for heart transplant when the heart fails as part of a genetic disease of many organs?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer for transplant assessment now / Heart pump as a bridge or long term / Heart drugs with a set review date / Comfort-focused care
+- *It depends on:* brain and muscle involvement, expected course for this gene, breathing muscle strength, metabolic crisis risk, response to heart drugs, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ISHLT: heart transplant candidate selection
+- <sub>`geneti-341`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genetics referral</b> (1)</summary>
+
+**🟡 See a new genetics referral within days, in a routine visit, or answer with written advice?**
+
+- *When:* Triage
+- *Options:* Urgent visit within days / Routine clinic visit / Written advice with a test the referring doctor orders / Counselor visit first
+- *It depends on:* current pregnancy and weeks, surgery or treatment waiting on the result, critical illness, speed of decline, gene result already in hand, end of life
+- *AI today:* Early research
+- *Guidance to check:* ACMG: indications for genetic referral
+- <sub>`geneti-345`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Glycogen storage disease</b> (4)</summary>
 
 **🔺 Send in a child with liver glycogen disease who vomits and cannot keep cornstarch down?**
@@ -1497,7 +1545,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 - *When:* Choose treatment
 - *Options:* Targeted drug now, injected or by mouth / Secure airway and give targeted drug together / Treat as allergic swelling first when diagnosis is unknown
-- *It depends on:* swelling site, voice or swallowing change, known diagnosis or family history, ACE inhibitor use, C4 level, response to epinephrine, pregnancy, drug at home
+- *It depends on:* swelling site, voice or swallowing change, known diagnosis or family history, ACE inhibitor use, response to epinephrine, pregnancy, drug at home
 - *AI today:* Early research
 - *Guidance to check:* US HAEA: hereditary angioedema management; AAAAI/ACAAI: angioedema
 - *Documents:* [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026)
@@ -1563,11 +1611,11 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 <details>
 <summary><b>Hereditary hemochromatosis</b> (3)</summary>
 
-**🟡 Biopsy the liver or use a stiffness scan when ferritin is very high in HFE disease?**
+**🟡 Biopsy the liver or use a stiffness scan when ferritin is above 1000 in HFE disease?**
 
-- *When:* Judge risk and stage
-- *Options:* Stiffness scan and blood score / Liver biopsy / MRI for iron plus stiffness / No scarring test when ferritin is low and enzymes normal
-- *It depends on:* ferritin above or below 1000, platelets and liver enzymes, stiffness result, alcohol or fatty liver, liver enlargement
+- *When:* Risk and prognosis
+- *Options:* Stiffness scan and blood score / Liver biopsy / MRI for iron plus stiffness
+- *It depends on:* ferritin level, platelets and liver enzymes, stiffness result, alcohol or fatty liver, liver enlargement
 - *AI today:* Validated tools
 - *Guidance to check:* ACG: hereditary hemochromatosis; AASLD: noninvasive liver disease assessment
 - <sub>`geneti-225`, reviewed by an AI specialist</sub>
@@ -1781,6 +1829,20 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
+<summary><b>Inherited muscle breakdown</b> (1)</summary>
+
+**🟡 Order a muscle gene panel after an attack of muscle breakdown?**
+
+- *When:* Choose tests
+- *Options:* Gene panel with acylcarnitines / Repeat creatine kinase after weeks of rest, then decide / No testing after one well-explained attack
+- *It depends on:* number of attacks, exercise, fasting or fever as trigger, creatine kinase once recovered, drugs and alcohol, family anesthetic reaction, muscle weakness between attacks
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews carnitine palmitoyltransferase II deficiency; MHAUS: malignant hyperthermia susceptibility
+- <sub>`geneti-346`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Joint hypermobility and Ehlers-Danlos types</b> (1)</summary>
 
 **🟡 Order gene testing or make a clinical diagnosis in a very flexible person with joint pain?**
@@ -1926,7 +1988,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Lynch syndrome</b> (6)</summary>
+<summary><b>Lynch syndrome</b> (7)</summary>
 
 **🟡 Add stomach scopes or urine tests to colonoscopy in a Lynch syndrome carrier?**
 
@@ -1975,6 +2037,16 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* US Multi-Society Task Force: Lynch syndrome; NCCN: genetic and familial high-risk assessment colorectal
 - <sub>`geneti-252`, reviewed by an AI specialist</sub>
+
+**🟡 Order Lynch gene testing for a person without cancer because relatives had bowel or womb cancer?**
+
+- *When:* Risk and prognosis
+- *Options:* Gene panel after counseling / Test an affected relative or their tumor first / Colonoscopy schedule by family history without a gene test
+- *It depends on:* number of relatives affected, ages at diagnosis, risk model score, tumor results in the family, living affected relative, known family variant
+- *AI today:* Validated tools
+- *Guidance to check:* ACG: hereditary gastrointestinal cancer syndromes; NCCN: genetic and familial high-risk assessment colorectal
+- *Documents:* [Development and Validation of the PREMM5 Model for Comprehensive Risk Assessment of Lynch…](https://doi.org/10.1200/JCO.2016.69.6120) (2017)
+- <sub>`geneti-338`, draft</sub>
 
 **🔺 Start long-term aspirin to prevent bowel cancer in a Lynch syndrome carrier, and at what dose level?**
 
@@ -2052,7 +2124,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Metabolic crisis</b> (3)</summary>
+<summary><b>Metabolic crisis</b> (5)</summary>
 
 **🔺 Send a vomiting child with a known metabolic disorder to hospital for glucose, or use the home sick plan?**
 
@@ -2063,6 +2135,15 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Guidance to check:* AAP: emergency care of children with special needs; NIH: GeneReviews organic acidemias
 - *Documents:* [Guidelines for the diagnosis and management of methylmalonic acidaemia and propionic…](https://doi.org/10.1002/jimd.12370) (2021)
 - <sub>`geneti-089`, reviewed by an AI specialist</sub>
+
+**🔺 Plan birth at a metabolic center when an older sibling had a severe metabolic disorder?**
+
+- *When:* Risk and prognosis
+- *Options:* Birth at a metabolic center with treatment from birth / Local birth with a written plan and same-day tests / Local birth with routine screening when the fetus is unaffected
+- *It depends on:* sibling's diagnosis and variants, fetal gene result, usual age at first crisis, local ammonia test time, distance to the center, weeks of pregnancy
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews urea cycle disorders; NIH: GeneReviews organic acidemias
+- <sub>`geneti-342`, draft</sub>
 
 **🔺 Add insulin or cut the glucose rate when blood sugar climbs during a metabolic crisis?**
 
@@ -2082,6 +2163,15 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Guidance to check:* Mitochondrial Medicine Society: anesthesia and surgery; NIH: GeneReviews organic acidemias
 - *Documents:* [Guidelines for the diagnosis and management of methylmalonic acidaemia and propionic…](https://doi.org/10.1002/jimd.12370) (2021); [Patient care standards for primary mitochondrial disease: a consensus statement from the…](https://doi.org/10.1038/gim.2017.107) (2017)
 - <sub>`geneti-259`, reviewed by an AI specialist</sub>
+
+**🔺 Send a baby home after a first metabolic crisis, or wait until the home plan is secure?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with a visit and blood tests within days / Stay until formula, drugs and training are in place / Transfer to a hospital near home first
+- *It depends on:* feeds tolerated at full protein, ammonia or glucose trend, special formula and drugs in hand, emergency letter, family able to spot illness, distance to hospital
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews organic acidemias; NIH: GeneReviews urea cycle disorders
+- <sub>`geneti-356`, draft</sub>
 
 </details>
 
@@ -2133,10 +2223,10 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Documents:* [Special Report: 2025 Neurology FDA Drug &amp; Device Approvals &amp; Clearances](https://practicalneurology.com/diseases-diagnoses/alzheimer-disease-dementias/special-report-2025-drug-device-approvals/54790/) (2025)
 - <sub>`geneti-262`, reviewed by an AI specialist</sub>
 
-**🔺 Start growth hormone before or after a sleep study in an infant with Prader-Willi syndrome?**
+**🔺 Start growth hormone in an infant with Prader-Willi syndrome now, or settle sleep breathing first?**
 
 - *When:* Choose treatment
-- *Options:* Sleep study first, then start and repeat the study / Treat airway blockage before starting / Delay until infection and weight are controlled
+- *Options:* Start once the sleep study is acceptable, then repeat it / Treat airway blockage before starting / Delay until infection and weight are controlled
 - *It depends on:* sleep apnea and oxygen dips, tonsil size, weight for length, recent chest infection, cortisol result, muscle tone
 - *AI today:* Early research
 - *Guidance to check:* FDA: somatropin label; NIH: GeneReviews Prader-Willi syndrome
@@ -2174,7 +2264,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Mitochondrial disease</b> (6)</summary>
+<summary><b>Mitochondrial disease</b> (7)</summary>
 
 **🟡 Start with blood gene testing or go to muscle biopsy when mitochondrial disease is suspected?**
 
@@ -2197,7 +2287,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🔺 Place a pacemaker early for mild heart block in Kearns-Sayre syndrome?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Pacemaker now / Longer heart monitor and early repeat ECG / Pacemaker with defibrillator assessment
 - *It depends on:* PR and QRS duration, change since last ECG, fainting or palpitations, heart function, planned anesthesia, family wishes
 - *AI today:* Early research
@@ -2234,6 +2324,16 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Guidance to check:* FDA: valproate label; NIH: GeneReviews POLG-related disorders
 - *Documents:* [Safety of drug use in patients with a primary mitochondrial disease: An international…](https://doi.org/10.1002/jimd.12196) (2020)
 - <sub>`geneti-092`, reviewed by an AI specialist</sub>
+
+**🔺 Start elamipretide in a person with Barth syndrome?**
+
+- *When:* Choose treatment
+- *Options:* Start elamipretide with set review points / Heart failure care without it / Expanded access when below the label weight
+- *It depends on:* weight against the label limit, muscle strength, ejection fraction, neutrophil count, kidney function, family goals
+- *AI today:* Early research
+- *Guidance to check:* FDA: elamipretide label; NIH: GeneReviews Barth syndrome
+- *Documents:* [Elamipretide: The first cardiolipin-directed mitochondrial therapeutic for Barth syndrome…](https://doi.org/10.5582/ddt.2025.01111) (2026)
+- <sub>`geneti-353`, draft</sub>
 
 </details>
 
@@ -2376,7 +2476,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🔺 Refer for a pacemaker or heart rhythm study when the ECG worsens without symptoms?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Pacemaker or defibrillator referral / Electrophysiology study / Longer heart monitor / Repeat ECG yearly
 - *It depends on:* PR and QRS duration, change over time, family sudden death, fainting, heart function, atrial arrhythmia
 - *AI today:* Validated tools
@@ -2429,7 +2529,17 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Neurofibromatosis type 1</b> (3)</summary>
+<summary><b>Neurofibromatosis type 1</b> (4)</summary>
+
+**🟡 Start yearly breast screening early in a woman with neurofibromatosis type 1?**
+
+- *When:* Prevent and screen
+- *Options:* Yearly mammogram from about age 30 / Mammogram with breast MRI / Average-risk screening age
+- *It depends on:* age, breast nerve tumors that hide the image, family breast cancer, other gene variants, pregnancy, MRI access and contrast safety
+- *AI today:* Early research
+- *Guidance to check:* ACMG: adults with neurofibromatosis type 1; NCCN: genetic and familial high-risk assessment
+- *Documents:* [Care of adults with neurofibromatosis type 1: a clinical practice resource of the American…](https://doi.org/10.1038/gim.2018.28) (2018)
+- <sub>`geneti-344`, draft</sub>
 
 **🟡 Send an NF1 gene test or wait and watch in a child with only cafe-au-lait spots?**
 
@@ -2465,12 +2575,40 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
+<summary><b>Newborn genome screening</b> (1)</summary>
+
+**🔺 Act on a gene finding from newborn genome screening when the baby looks well?**
+
+- *When:* Diagnose
+- *Options:* Confirm with a matching blood or enzyme test now / Start safe prevention while confirming / Follow with set triggers / Review the variant evidence first
+- *It depends on:* variant class, usual age at onset, matching blood or enzyme test, treatment that works before symptoms, family history, parents' consent and wishes
+- *AI today:* Early research
+- *Guidance to check:* ACMG/AMP: sequence variant interpretation; HRSA: Recommended Uniform Screening Panel
+- <sub>`geneti-354`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Newborn screening follow-up</b> (1)</summary>
+
+**🔺 Which step when a family cannot be reached after an urgent abnormal newborn screen?**
+
+- *When:* Hand over and follow up
+- *Options:* Call every contact again with an interpreter / Same-day home visit by public health staff / Ask police for a welfare check tonight
+- *It depends on:* condition flagged, baby's age, hours since first call, birth hospital and doctor contacts, language needs, home address known
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`geneti-355`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>NF2-related schwannomatosis</b> (1)</summary>
 
 **🔺 Try bevacizumab, surgery or watching when hearing fades from both-side ear nerve tumors?**
 
 - *When:* Choose treatment
-- *Options:* Bevacizumab / Watch with hearing tests and MRI / Hearing-sparing surgery or decompression / Radiosurgery for a growing tumor / Refer to a drug trial
+- *Options:* Bevacizumab or a drug trial / Watch with hearing tests and MRI / Hearing-sparing surgery or decompression / Radiosurgery for a growing tumor
 - *It depends on:* word recognition score, tumor growth and size, brainstem pressure, other ear's hearing, kidney function and blood pressure, pregnancy plans
 - *AI today:* Early research
 - *Guidance to check:* CNS: vestibular schwannoma
@@ -2515,6 +2653,30 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
+<summary><b>Noonan syndrome</b> (2)</summary>
+
+**🟡 Which bleeding tests before surgery in a person with Noonan syndrome?**
+
+- *When:* Choose tests
+- *Options:* Blood count and clotting times only / Add clotting factor levels and platelet function / Hematology review before a booking date
+- *It depends on:* past bruising or bleeding, size of operation, platelet count, clotting times, aspirin or valproate use, earlier surgery without bleeding
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews Noonan syndrome
+- <sub>`geneti-347`, draft</sub>
+
+**🔺 Try trametinib for severe heart muscle thickening in an infant with Noonan syndrome?**
+
+- *When:* Choose treatment
+- *Options:* Beta blocker and close follow-up / Off-label trametinib at an expert center / Surgery to relieve blockage / Transplant assessment
+- *It depends on:* gene variant, outflow blockage and heart failure, lung pressure, response to a beta blocker, age, transplant or surgery options
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews Noonan syndrome
+- *Documents:* [Rapid haemodynamic improvement with trametinib in Noonan syndrome-associated hypertrophic…](https://doi.org/10.1017/S1047951126123889) (2026)
+- <sub>`geneti-348`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Organic acid disorder</b> (6)</summary>
 
 **🔺 Read a high propionylcarnitine newborn screen as an organic acid disorder or as low vitamin B12?**
@@ -2530,7 +2692,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 **🔺 Read bleeding over the brain as glutaric aciduria or possible abuse in a baby?**
 
 - *When:* Diagnose
-- *Options:* Report to child protection and send metabolic and gene tests together / Full injury workup first, metabolic tests added if the scan pattern fits / Child protection team review once the disorder is proven
+- *Options:* Report to child protection and send metabolic and gene tests together / Report and do the full injury workup, adding metabolic tests if the scan pattern fits / Report and hold the final opinion until metabolic results return
 - *It depends on:* newborn screen result, head size and brain MRI pattern, retinal bleeding, other fractures or bruises, injury history, movement disorder
 - *AI today:* Early research
 - *Guidance to check:* AAP: evaluation of suspected child physical abuse; NIH: GeneReviews glutaric acidemia type I
@@ -2862,8 +3024,8 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 **🔺 Confirm the embryo test result with placental sampling or amniocentesis once pregnant?**
 
 - *When:* Choose tests
-- *Options:* Placental sampling / Amniocentesis / Ultrasound only / Test the baby after birth
-- *It depends on:* condition tested, laboratory error rate, weeks of pregnancy, ultrasound findings, miscarriage fear, treatment needed at birth
+- *Options:* Placental sampling / Amniocentesis / Fetal DNA blood screen and ultrasound / Test the baby after birth
+- *It depends on:* single gene or chromosome number test, laboratory error rate, weeks of pregnancy, ultrasound findings, miscarriage fear, treatment needed at birth
 - *AI today:* Early research
 - *Guidance to check:* ACOG: preimplantation genetic testing; ASRM: preimplantation genetic testing for monogenic disorders
 - <sub>`geneti-114`, reviewed by an AI specialist</sub>
@@ -2905,6 +3067,20 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Guidance to check:* ASRM: embryo testing for polygenic disorders; ACMG: polygenic risk scores
 - *Documents:* [Use of preimplantation genetic testing for polygenic disorders (PGT-P): an Ethics Committee…](https://doi.org/10.1016/j.fertnstert.2025.10.023) (2026)
 - <sub>`geneti-304`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Progressive genetic disease</b> (1)</summary>
+
+**🔺 Start care planning while a young person with a progressive genetic disease is still stable?**
+
+- *When:* Risk and prognosis
+- *Options:* Start now with a palliative care team / Agree a milestone that starts the talk / Follow the patient's lead and ask at each visit
+- *It depends on:* expected course for this gene, heart and lung trend, recent hospital stays, ability to take part in decisions, planned surgery, family readiness
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: pediatric palliative care
+- <sub>`geneti-343`, draft</sub>
 
 </details>
 
@@ -2953,7 +3129,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 **🟡 Use a polygenic risk score to change screening or treatment in a healthy adult?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Use standard risk factors only / Combine the score with a validated risk model / Refer for genetic counseling and single-gene testing
 - *It depends on:* disease scored, match between the person's ancestry and the score's data, standard risk estimate, family history, single-gene test result, action planned
 - *AI today:* Validated tools
@@ -3176,6 +3352,49 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
+<summary><b>Treatable brain metabolic disease</b> (4)</summary>
+
+**🟡 Test cholestanol in a young person with early cataracts, lasting diarrhea or tendon lumps?**
+
+- *When:* Choose tests
+- *Options:* Blood cholestanol now / CYP27A1 gene test or wider panel / Look for commoner causes of each problem first
+- *It depends on:* age at cataract, diarrhea since infancy, tendon lumps with normal cholesterol, learning or walking decline, newborn jaundice, relatives affected
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews cerebrotendinous xanthomatosis
+- <sub>`geneti-349`, draft</sub>
+
+**🔺 Give biotin and thiamine at once to a child with sudden confusion and deep brain changes on MRI?**
+
+- *When:* Choose treatment
+- *Options:* Give both vitamins now and send the SLC19A3 test / Vitamins with brain infection treatment until excluded / Wait for the gene result
+- *It depends on:* MRI pattern in the deep brain on both sides, seizures or stiffness, recent fever, lactate, related parents or affected sibling, infection signs
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews biotin-thiamine-responsive basal ganglia disease
+- <sub>`geneti-350`, draft</sub>
+
+**🔺 Start copper histidinate before gene results in a baby boy with possible Menkes disease?**
+
+- *When:* Choose treatment
+- *Options:* Start now while the gene test runs / Urgent catecholamine and gene tests first / Supportive care when brain damage is advanced
+- *It depends on:* age in weeks, affected male relative, blood catecholamine pattern, copper and ceruloplasmin for age, seizures, kinked hair or low tone
+- *AI today:* Early research
+- *Guidance to check:* FDA: copper histidinate label; NIH: GeneReviews ATP7A-related copper transport disorders
+- *Documents:* [FDA approval of copper histidinate (Zycubo) for Menkes disease: a therapeutic breakthrough in…](https://doi.org/10.1097/MS9.0000000000005071) (2026)
+- <sub>`geneti-351`, draft</sub>
+
+**🔺 Offer gene therapy into the brain to a child with AADC deficiency?**
+
+- *When:* Choose treatment
+- *Options:* Gene therapy at an approved center / Dopamine-type drugs and vitamin B6 / Wait until the skull is mature enough / Supportive care
+- *It depends on:* gene and enzyme result, age and skull maturity, movement level, vector antibody level, anesthetic risk, response to dopamine-type drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: eladocagene exuparvovec label; NIH: GeneReviews aromatic L-amino acid decarboxylase deficiency
+- *Documents:* [Long-term efficacy and safety of eladocagene exuparvovec in patients with AADC deficiency](https://doi.org/10.1016/j.ymthe.2021.11.005) (2022)
+- <sub>`geneti-352`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Treatable infant seizures</b> (2)</summary>
 
 **🟡 Do a fasting spinal tap or gene test first when a glucose transport disorder is suspected?**
@@ -3247,14 +3466,15 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *Documents:* [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and…](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021)
 - <sub>`geneti-322`, reviewed by an AI specialist</sub>
 
-**🔺 Use everolimus, surgery or embolization for a growing brain or kidney tumor in tuberous sclerosis?**
+**🔺 Use everolimus or embolization for a growing or bleeding kidney tumor in tuberous sclerosis?**
 
 - *When:* Choose treatment
-- *Options:* mTOR drug with level checks / Surgery for acute brain fluid build-up / Embolization then mTOR drug for a bleeding kidney tumor / Repeat MRI on schedule
-- *It depends on:* tumor type and size, growth rate, brain fluid build-up or kidney bleeding, kidney function, infection risk, age
+- *Options:* mTOR drug with level checks / Embolization, then steroids for a bleeding tumor / Kidney-sparing surgery when cancer is suspected / Repeat MRI on schedule
+- *It depends on:* tumor size, growth rate, bleeding or blood pressure, small aneurysms in the tumor, kidney function, infection risk
 - *AI today:* Early research
 - *Guidance to check:* International TSC Consensus Group: surveillance and management; FDA: everolimus label
 - *Documents:* [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and…](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
 - <sub>`geneti-323`, reviewed by an AI specialist</sub>
 
 </details>
@@ -3428,7 +3648,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 </details>
 
 <details>
-<summary><b>Vascular Ehlers-Danlos syndrome</b> (3)</summary>
+<summary><b>Vascular Ehlers-Danlos syndrome</b> (5)</summary>
 
 **🔺 Get urgent CT angiography for new chest, belly or flank pain in vascular Ehlers-Danlos syndrome?**
 
@@ -3438,6 +3658,25 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: aortic disease; NIH: GeneReviews vascular Ehlers-Danlos syndrome
 - <sub>`geneti-016`, reviewed by an AI specialist</sub>
+
+**🔺 Repair an enlarging artery aneurysm before it ruptures in vascular Ehlers-Danlos syndrome?**
+
+- *When:* Risk and prognosis
+- *Options:* Blood pressure control with repeat imaging / Embolization or stent / Planned open repair at an expert center
+- *It depends on:* artery involved, size and growth, pain or leak, COL3A1 variant type, past rupture or dissection, surgical team experience
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: aortic disease; NIH: GeneReviews vascular Ehlers-Danlos syndrome
+- *Documents:* [A multi-institutional experience in the aortic and arterial pathology in individuals with…](https://doi.org/10.1016/j.jvs.2019.01.069) (2019)
+- <sub>`geneti-336`, draft</sub>
+
+**🔺 Advise for or against pregnancy in a woman with vascular Ehlers-Danlos syndrome?**
+
+- *When:* Risk and prognosis
+- *Options:* Advise against and discuss surrogacy or adoption / Scan arteries first, then decide together / Go ahead with a specialist team and planned early birth
+- *It depends on:* COL3A1 variant type, past artery, bowel or uterine rupture, current artery scans, already pregnant or not, access to a specialist team, her wishes
+- *AI today:* Early research
+- *Guidance to check:* NIH: GeneReviews vascular Ehlers-Danlos syndrome
+- <sub>`geneti-337`, draft</sub>
 
 **🔺 Rejoin the bowel, form a stoma or remove the colon after a rupture in vascular Ehlers-Danlos syndrome?**
 
@@ -3579,18 +3818,18 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 
 ## Documents behind this page
 
-198 of 327 decisions name a document. When one of these changes, the decisions that use it need another look.
+207 of 348 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 126 documents</summary>
+<summary>See all 133 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Guidelines for the management of acute porphyria: recommendations from the International Porphyria Network](https://doi.org/10.1016/s2352-3026%2826%2900044-x) (2026) | International Porphyria Network | 7 | AI read the summary |
+| [Practice Bulletin No. 162: Prenatal Diagnostic Testing for Genetic Disorders](https://doi.org/10.1097/aog.0000000000001405) (2016) | ACOG | 7 | AI read the summary |
 | [A multidisciplinary approach to the diagnosis and management of Wilson disease: 2022 Practice Guidance on Wilson disease from the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.32801) (2025) | AASLD | 6 | AI saw it only in search results |
 | [ACG Clinical Guideline: Diagnosis and Management of Adenomatous Colorectal Polyposis Syndromes](https://doi.org/10.14309/ajg.0000000000004105) (2026) | ACG | 6 | AI read the summary |
 | [Guidelines for the diagnosis and management of methylmalonic acidaemia and propionic acidaemia: First revision](https://doi.org/10.1002/jimd.12370) (2021) | European expert group | 6 | AI opened the full text |
-| [Practice Bulletin No. 162: Prenatal Diagnostic Testing for Genetic Disorders](https://doi.org/10.1097/aog.0000000000001405) (2016) | ACOG | 6 | AI read the summary |
 | [Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia](https://doi.org/10.7326/m20-1443) (2020) | International HHT Guidelines panel | 6 | AI read the summary |
 | [International Recommendations for the Diagnosis and Management of Patients With Adrenoleukodystrophy: A Consensus-Based Approach](https://doi.org/10.1212/wnl.0000000000201374) (2022) | International ALD expert panel | 5 | AI opened the full text |
 | [Society for Maternal-Fetal Medicine Consult Series #74: Cell-free DNA screening for aneuploidies: Updated guidance](https://doi.org/10.1002/pmf2.70139) (2025) | SMFM | 5 | AI read the summary |
@@ -3610,6 +3849,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and Management Recommendations](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021) | International TSC Consensus Group | 3 | AI read the summary |
 | [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 2 | AI opened the full text |
 | [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019) | ACOG | 2 | AI read the summary |
+| [Care of adults with neurofibromatosis type 1: a clinical practice resource of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1038/gim.2018.28) (2018) | ACMG | 2 | AI read the summary |
 | [Consensus guidelines for the monitoring and management of metachromatic leukodystrophy in the United States](https://doi.org/10.1016/j.jcyt.2024.03.487) (2024) | US MLD expert panel | 2 | AI read the summary |
 | [Consensus-based care recommendations for adults with myotonic dystrophy type 1](https://doi.org/10.1212/cpj.0000000000000531) (2018) | Myotonic Dystrophy Foundation | 2 | AI read the summary |
 | [Diagnosis and management of Duchenne muscular dystrophy, part 2: respiratory, cardiac, bone health, and orthopaedic management](https://doi.org/10.1016/s1474-4422%2818%2930025-5) (2018) | DMD Care Considerations Working Group | 2 | AI read the summary |
@@ -3642,6 +3882,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000628) (2019) | ACC/AHA/HRS | 1 | AI saw it only in search results |
 | [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden unexplained death and patients with sudden cardiac arrest, and of their families](https://doi.org/10.1016/j.hrthm.2020.10.010) (2021) | APHRS/HRS | 1 | AI opened the full text |
 | [40+ years of the Huntington disease predictive genetic testing protocol: Recommendations for an update](https://doi.org/10.1002/jgc4.70226) (2026) | NSGC journal authors | 1 | AI read the summary |
+| [A multi-institutional experience in the aortic and arterial pathology in individuals with genetically confirmed vascular Ehlers-Danlos syndrome](https://doi.org/10.1016/j.jvs.2019.01.069) (2019) | J Vasc Surg, multicenter cohort | 1 | AI read the summary |
 | [ACG Clinical Guideline: Focal Liver Lesions](https://doi.org/10.14309/ajg.0000000000002857) (2024) | ACG | 1 | AI read the summary |
 | [ACMG SF v3.3 list for reporting of secondary findings in clinical exome and genome sequencing: A policy statement of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2025.101454) (2025) | ACMG | 1 | AI saw it only in search results |
 | [ACR Appropriateness Criteria® Breast Imaging During Lactation](https://doi.org/10.1016/j.jacr.2026.03.002) (2026) | ACR | 1 | AI read the summary |
@@ -3649,7 +3890,6 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [American Association of Clinical Endocrinology Consensus Statement on Management of Multiple Endocrine Neoplasia Type 1](https://doi.org/10.1016/j.eprac.2025.02.001) (2025) | AACE | 1 | AI opened the full text |
 | [Assessment and Diagnosis of Down Syndrome Regression Disorder: International Expert Consensus](https://doi.org/10.3389/fneur.2022.940175) (2022) | International expert panel | 1 | AI read the summary |
 | [Canadian College of Medical Geneticists: clinical practice advisory document - responsibility to recontact for reinterpretation of clinical genetic testing](https://doi.org/10.1136/jmg-2024-110330) (2024) | CCMG | 1 | AI read the summary |
-| [Care of adults with neurofibromatosis type 1: a clinical practice resource of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1038/gim.2018.28) (2018) | ACMG | 1 | AI read the summary |
 | [Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and Tamoxifen Therapy](https://doi.org/10.1002/cpt.1007) (2018) | CPIC | 1 | AI read the summary |
 | [Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for Thiopurine Dosing Based on TPMT and NUDT15 Genotypes: 2025 Update](https://doi.org/10.1002/cpt.70209) (2026) | CPIC | 1 | AI opened the full text |
 | [Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update](https://doi.org/10.1002/cpt.2526) (2022) | CPIC | 1 | AI opened the full text |
@@ -3661,13 +3901,16 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [Consensus guidelines for the diagnosis and management of pyridoxine-dependent epilepsy due to α-aminoadipic semialdehyde dehydrogenase deficiency](https://doi.org/10.1002/jimd.12332) (2021) | International PDE Consortium | 1 | AI read the summary |
 | [Consensus recommendations for an integrated diagnostic approach to peripheral nerve sheath tumors arising in the setting of Neurofibromatosis Type 1](https://doi.org/10.1093/neuonc/noae235) (2025) | Expert pathology group | 1 | AI read the summary |
 | [Delphi expert consensus on phlebotomy limitations and treatment challenges in HFE-related hemochromatosis](https://doi.org/10.46989/001c.166769) (2026) | International Delphi panel with US members | 1 | AI read the summary |
+| [Development and Validation of the PREMM5 Model for Comprehensive Risk Assessment of Lynch Syndrome](https://doi.org/10.1200/JCO.2016.69.6120) (2017) | J Clin Oncol, development and validation study | 1 | AI read the summary |
 | [Diagnosis and treatment of hereditary transthyretin amyloidosis with polyneuropathy in the United States: Recommendations from a panel of experts](https://doi.org/10.1002/mus.28026) (2024) | US expert panel | 1 | AI read the summary |
+| [Elamipretide: The first cardiolipin-directed mitochondrial therapeutic for Barth syndrome approved under accelerated approval](https://doi.org/10.5582/ddt.2025.01111) (2026) | Drug Discov Ther, review | 1 | AI read the summary |
 | [European academy of andrology guidelines on Klinefelter Syndrome Endorsing Organization: European Society of Endocrinology](https://doi.org/10.1111/andr.12909) (2021) | European Academy of Andrology | 1 | AI read the summary |
 | [Evaluating Young Children With Fractures for Child Abuse: Clinical Report](https://doi.org/10.1542/peds.2024-070074) (2025) | AAP | 1 | AI read the summary |
 | [Expert Consensus on Genetic Diagnostic Approaches for Patients With Limb-Girdle Muscular Dystrophy](https://doi.org/10.1212/wnl.0000000000214291) (2025) | Expert consensus (Neurology) | 1 | AI read the summary |
 | [Expert Recommendations for Rapid Response to Positive Newborn Screen for Infantile Krabbe Disease](https://doi.org/10.1212/nxg.0000000000200383) (2026) | US leukodystrophy network experts | 1 | AI opened the full text |
 | [FDA Accepts sNDAs to Review Traditional Approval for AMONDYS 45 and VYONDYS 53](https://www.parentprojectmd.org/?p=28112) (2026) | PPMD | 1 | AI saw it only in search results |
 | [FDA Approves Gene Therapy for Pediatric Patients With Sanfilippo Syndrome Type A](https://www.aabb.org/news-resources/news/article/2026/09/18/fda-approves-gene-therapy-for-pediatric-patients-with-sanfilippo-syndrome-type-a) (2026) | AABB | 1 | AI saw it only in search results |
+| [FDA approval of copper histidinate (Zycubo) for Menkes disease: a therapeutic breakthrough in a rare pediatric neurodegenerative disorder](https://doi.org/10.1097/MS9.0000000000005071) (2026) | Ann Med Surg (Lond), review | 1 | AI read the summary |
 | [Gallbladder involvement in metachromatic leukodystrophy: a systematic review and comparison of American and European surveillance recommendations](https://doi.org/10.1016/j.ymgme.2026.110283) (2026) | Review (Mol Genet Metab) | 1 | AI read the summary |
 | [Gamete and embryo donation guidance](https://doi.org/10.1016/j.fertnstert.2024.06.004) (2024) | ASRM | 1 | AI read the summary |
 | [Genetic Evaluation of the Child With Intellectual Disability or Global Developmental Delay: Clinical Report](https://doi.org/10.1542/peds.2025-072219) (2025) | AAP | 1 | AI read the summary |
@@ -3677,6 +3920,7 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [Health Supervision for Children and Adolescents With Down Syndrome](https://doi.org/10.1542/peds.2022-057010) (2022) | AAP | 1 | AI saw it only in search results |
 | [Immune response to enzyme replacement therapy in Fabry disease: current challenges and practical recommendations](https://doi.org/10.1016/j.eclinm.2026.104375) (2026) | Expert review (eClinicalMedicine) | 1 | AI read the summary |
 | [Isolated lateralized overgrowth and the need for tumor screening: A clinical practice resource of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2025.101480) (2025) | ACMG | 1 | AI read the summary |
+| [Long-term efficacy and safety of eladocagene exuparvovec in patients with AADC deficiency](https://doi.org/10.1016/j.ymthe.2021.11.005) (2022) | Mol Ther, trial follow-up | 1 | AI read the summary |
 | [Management of individuals with germline pathogenic/likely pathogenic variants in CHEK2: A clinical practice resource of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2023.100870) (2023) | ACMG | 1 | AI read the summary |
 | [Management of individuals with heterozygous germline pathogenic variants in RAD51C, RAD51D, and BRIP1: A clinical practice resource of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2025.101557) (2025) | ACMG | 1 | AI read the summary |
 | [Medical guidelines for fibrodysplasia ossificans progressiva](https://doi.org/10.1093/jbmrpl/ziaf150) (2025) | International Clinical Council on FOP | 1 | AI read the summary |
@@ -3685,11 +3929,13 @@ AI could help a physician with 305 of these. The other 22 rest on human judgment
 | [Noninvasive prenatal screening (NIPS) for fetal chromosome abnormalities in a general-risk population: An evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2022.11.004) (2023) | ACMG | 1 | AI read the summary |
 | [Novel Drug Approvals for 2025](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025) (2025) | FDA | 1 | AI saw it only in search results |
 | [Nutrition management guideline for maple syrup urine disease: an evidence- and consensus-based approach](https://doi.org/10.1016/j.ymgme.2014.05.006) (2014) | GMDI/SERC | 1 | AI saw it only in search results |
+| [Ovarian reserve in patients with FMR1 gene premutation and the role of fertility preservation](https://doi.org/10.1016/j.ando.2024.04.004) (2024) | Ann Endocrinol (Paris), cohort study | 1 | AI read the summary |
 | [Overview of pediatric and adult lysosomal acid lipase deficiency: expert recommendations from a Gulf cooperation council working group](https://doi.org/10.1186/s13023-025-04158-5) (2025) | Gulf expert group | 1 | AI read the summary |
 | [Peri-anesthetic management of children and young adults with mucopolysaccharidosis: French national consensus endorsed by the national reference center for inherited metabolic diseases](https://doi.org/10.1016/j.ymgme.2026.110762) (2026) | French reference network | 1 | AI read the summary |
 | [Points to consider for reporting of germline variation in patients undergoing tumor testing: a statement of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1038/s41436-020-0783-8) (2020) | ACMG | 1 | AI saw it only in search results |
 | [Points to consider for the reporting of variants of uncertain significance in germline genetic and genomic testing: A statement of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2026.102583) (2026) | ACMG | 1 | AI saw it only in search results |
 | [Preemptive treatment in children with classic Fabry disease: recommendations from the Italian E-TREAT Delphi consensus](https://doi.org/10.1016/j.ymgme.2026.110322) (2026) | Italian E-TREAT group | 1 | AI read the summary |
+| [Rapid haemodynamic improvement with trametinib in Noonan syndrome-associated hypertrophic obstructive cardiomyopathy: a report of two cases with distinct genotypes](https://doi.org/10.1017/S1047951126123889) (2026) | Cardiol Young, case report | 1 | AI read the summary |
 | [Recommendations for diagnosing and managing individuals with glutaric aciduria type 1: Third revision](https://doi.org/10.1002/jimd.12566) (2023) | International expert group | 1 | AI read the summary |
 | [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline: Part I](https://doi.org/10.1097/ju.0000000000001911) (2021) | AUA | 1 | AI read the summary |
 | [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline: Part II](https://doi.org/10.1097/ju.0000000000001912) (2021) | AUA | 1 | AI read the summary |
@@ -3730,3 +3976,4 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Which treatment should an infant with spinal muscular atrophy found on newborn screening start? ([Neurology and stroke](neurology-and-stroke.md))
 - Offer preventive hysterectomy and ovary removal to a patient with Lynch syndrome? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
 - When should a BRCA carrier have the tubes and ovaries removed? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Treat an optic pathway tumor in a child, or watch? ([Ophthalmology](ophthalmology.md))

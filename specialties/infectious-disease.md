@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/infectious-disease.md)
 
-**303 decisions across 66 clinical problems.** Open a problem to see its decisions, in order of care.
+**324 decisions across 68 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 179 · 🔺 AI informs, physician decides: 124
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 186 · 🔺 AI informs, physician decides: 138
 
-AI could help a physician with 301 of these. The other 2 rest on human judgment.
+AI could help a physician with 321 of these. The other 3 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -128,7 +128,17 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Acute febrile illness</b> (1)</summary>
+<summary><b>Acute febrile illness</b> (2)</summary>
+
+**🔺 Take blood cultures from a feverish ward patient now, sample the likely source, or do both?**
+
+- *When:* Choose tests
+- *Options:* two blood culture sets now / two blood culture sets plus the likely source, before antibiotics when this causes no harmful delay / culture the likely source only / no cultures, examine and recheck soon
+- *It depends on:* shaking chills or low blood pressure, likely infection site, central line or heart device, weak immunity, cultures already taken, antibiotics about to start
+- *AI today:* Validated tools
+- *Guidance to check:* IDSA/ASM: Microbiology laboratory use
+- *Documents:* [Does This Patient Need Blood Cultures? A Scoping Review of Indications for Blood Cultures in…](https://doi.org/10.1093/cid/ciaa039) (2020); [A Diagnostic Stewardship Intervention To Improve Blood Culture Use among Adult Nonneutropenic…](https://doi.org/10.1128/JCM.01053-20) (2020)
+- <sub>`infect-322`, draft</sub>
 
 **🔺 Is this emergency department adult with suspected acute infection bacterial, viral or neither?**
 
@@ -204,7 +214,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Antibiotic narrowing</b> (3)</summary>
+<summary><b>Antibiotic narrowing</b> (4)</summary>
 
 **🔺 Restart antibiotics in an ICU patient when fever returns soon after they were stopped?**
 
@@ -234,6 +244,16 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* IDSA/SHEA: antibiotic stewardship programs; SIS: intra-abdominal infection
 - <sub>`infect-076`, reviewed by an AI specialist</sub>
+
+**🔺 Call the prescriber about this antibiotic order today, or leave it alone?**
+
+- *When:* Monitor
+- *Options:* call now to change a drug that misses the organism / advise narrowing or stopping on rounds / suggest a specialist consult / leave it and recheck tomorrow
+- *It depends on:* culture and rapid test results, organism not covered by current drug, days of treatment, infection site, kidney function, specialist already involved
+- *AI today:* Early research
+- *Guidance to check:* CDC: hospital antibiotic stewardship core elements; IDSA/SHEA: antibiotic stewardship programs
+- *Documents:* [Mixed methods evaluation of handshake antimicrobial stewardship on adult inpatient medicine…](https://doi.org/10.1017/ash.2023.465) (2023)
+- <sub>`infect-323`, draft</sub>
 
 </details>
 
@@ -479,7 +499,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Clostridioides difficile infection</b> (8)</summary>
+<summary><b>Clostridioides difficile infection</b> (9)</summary>
 
 **🟡 Give oral vancomycin to prevent C. difficile relapse during a new antibiotic course?**
 
@@ -510,6 +530,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* IDSA/SHEA: Clostridioides difficile infection; AAP: Red Book
 - *Documents:* [Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017…](https://doi.org/10.1093/cid/cix1085) (2018)
 - <sub>`infect-093`, reviewed by an AI specialist</sub>
+
+**🟡 Is relapse likely enough after a first C. difficile infection to choose the longer fidaxomicin plan?**
+
+- *When:* Risk and prognosis
+- *Options:* standard course with relapse advice / extended-pulsed fidaxomicin / standard course plus a planned review in the weeks after
+- *It depends on:* age over 65, weak immunity, severity, other antibiotics that must continue, kidney disease, cost and coverage
+- *AI today:* Early research
+- *Guidance to check:* IDSA/SHEA: Clostridioides difficile infection
+- <sub>`infect-311`, draft</sub>
 
 **🟡 Add microbiome therapy after repeat C. difficile infection?**
 
@@ -753,7 +782,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Encephalitis</b> (4)</summary>
+<summary><b>Encephalitis</b> (6)</summary>
 
 **🔺 Start acyclovir before spinal fluid results in suspected viral encephalitis?**
 
@@ -765,6 +794,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Documents:* [The management of encephalitis: clinical practice guidelines by the Infectious Diseases…](https://doi.org/10.1086/589747) (2008)
 - <sub>`infect-049`, reviewed by an AI specialist</sub>
 
+**🔺 Start treatment for brain-eating ameba before proof in fast-worsening meningitis?**
+
+- *When:* Triage
+- *Options:* ameba drugs including miltefosine plus bacterial cover now, and call CDC / bacterial cover now and fresh spinal fluid exam within the hour / bacterial cover alone when no water exposure
+- *It depends on:* warm fresh water or nose rinsing in the past two weeks, speed of decline, fresh spinal fluid under the microscope, bacterial stain and gene tests, raised pressure signs, miltefosine supply
+- *AI today:* Early research
+- *Guidance to check:* CDC: Naegleria fowleri infection
+- <sub>`infect-321`, draft</sub>
+
 **🟡 Which insect-borne virus tests to add for encephalitis, by place and season?**
 
 - *When:* Choose tests
@@ -774,6 +812,16 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* CDC: West Nile virus; IDSA: Encephalitis
 - *Documents:* [The management of encephalitis: clinical practice guidelines by the Infectious Diseases…](https://doi.org/10.1086/589747) (2008); [CSF Testing for Neuroinvasive West Nile Virus and Measures to Improve Guideline Adherence](https://doi.org/10.1212/cpj.0000000000200634) (2026)
 - <sub>`infect-109`, reviewed by an AI specialist</sub>
+
+**🔺 Is recovery from severe infectious encephalitis likely enough to continue long intensive care?**
+
+- *When:* Risk and prognosis
+- *Options:* continue full care with tracheostomy and rehabilitation / time-limited trial with a set review date / change to comfort-focused care
+- *It depends on:* organism found, days before acyclovir started, consciousness off sedation, extent of damage on MRI, immune status, age, known wishes
+- *AI today:* Early research
+- *Guidance to check:* SCCM: family-centered care
+- *Documents:* [Characteristics, management, and outcomes of patients with infectious encephalitis requiring…](https://doi.org/10.1016/j.jcrc.2023.154300) (2023)
+- <sub>`infect-310`, draft</sub>
 
 **🔺 Start steroids or immune globulin for possible autoimmune encephalitis before infection tests are back?**
 
@@ -812,7 +860,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 
 **🔺 Admit or send home a patient with suspected dengue?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* home with daily checks and return advice / admit for observation / intensive care for shock or bleeding
 - *It depends on:* warning signs, day of illness, hematocrit and platelet trend, pregnancy or infancy, drinking and urine output, home distance and support
 - *AI today:* Early research
@@ -861,7 +909,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Fever of unknown origin</b> (1)</summary>
+<summary><b>Fever of unknown origin</b> (2)</summary>
 
 **🟡 Which next test when fever has lasted three weeks and first tests are unrevealing?**
 
@@ -871,6 +919,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`infect-118`, reviewed by an AI specialist</sub>
+
+**🔺 Try a steroid or tuberculosis drugs for fever of unknown origin before a diagnosis is made?**
+
+- *When:* Choose treatment
+- *Options:* keep looking without drugs while stable / steroid for suspected giant cell arteritis or Still disease / trial of tuberculosis drugs after cultures / repeat PET scan or biopsy first
+- *It depends on:* pace of decline, vision loss or jaw pain, tuberculosis exposure, biopsy done or planned, lymphoma risk, endocarditis excluded
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`infect-318`, draft</sub>
 
 </details>
 
@@ -1213,7 +1270,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>HIV treatment change</b> (6)</summary>
+<summary><b>HIV treatment change</b> (7)</summary>
 
 **🟡 Start a statin in a person with HIV aged 40 to 75 whose calculated heart risk is low?**
 
@@ -1275,6 +1332,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Documents:* [Antiretroviral Drugs for Treatment and Prevention of HIV in Adults: 2024 Recommendations of…](https://doi.org/10.1001/jama.2024.24543) (2025)
 - <sub>`infect-147`, reviewed by an AI specialist</sub>
 
+**🔺 Keep, simplify or stop HIV drugs when a person with HIV enters hospice?**
+
+- *When:* Monitor
+- *Options:* continue while tablets are easy to take / simplify to one pill / stop and treat symptoms
+- *It depends on:* days or weeks expected, swallowing, pill burden and side effects, hepatitis B status, interactions with comfort drugs, person's wishes
+- *AI today:* Human judgment
+- *Guidance to check:* HHS: antiretroviral guidelines
+- <sub>`infect-326`, draft</sub>
+
 </details>
 
 <details>
@@ -1329,7 +1395,17 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Home intravenous antibiotics</b> (3)</summary>
+<summary><b>Home intravenous antibiotics</b> (4)</summary>
+
+**🟡 Is return to hospital likely enough on home antibiotics to plan closer follow-up or another setting?**
+
+- *When:* Risk and prognosis
+- *Options:* weekly blood tests and usual clinic visit / early clinic or video visit plus nurse calls / nursing facility or infusion center / change to an oral drug
+- *It depends on:* hospital stays in the past year, resistant organism, aminoglycoside or vancomycin use, age, kidney function, home support and drug use
+- *AI today:* Validated tools
+- *Guidance to check:* IDSA: outpatient parenteral antimicrobial therapy
+- *Documents:* [2018 Infectious Diseases Society of America Clinical Practice Guideline for the Management of…](https://doi.org/10.1093/cid/ciy745) (2019); [Prediction model for 30-day hospital readmissions among patients discharged receiving…](https://doi.org/10.1093/cid/cit920) (2014); [Utility of a risk assessment model in predicting 30 day unplanned hospital readmission in…](https://doi.org/10.1093/jacamr/dlad019) (2023)
+- <sub>`infect-306`, draft</sub>
 
 **🟡 Place an arm long line (PICC) for weeks of antibiotics in advanced kidney disease?**
 
@@ -1550,6 +1626,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Also faced in:* [Cardiology](cardiology.md)
 - <sub>`infect-168`, reviewed by an AI specialist</sub>
 
+**🔺 Admit a person who injects drugs with fever and no clear source, or send home?**
+
+- *When:* Risk and prognosis
+- *Options:* admit until blood cultures are read / observe overnight with opioid treatment started / home after repeat blood culture sets with review next day
+- *It depends on:* murmur or signs of emboli, chest imaging, back pain or weakness, past endocarditis or prosthetic valve, opioid withdrawal, phone and housing
+- *AI today:* Early research
+- *Guidance to check:* AHA: Infective endocarditis in people who inject drugs
+- <sub>`infect-312`, draft</sub>
+
 **🟡 Add gentamicin, rifampin or both for staph infection of a prosthetic valve?**
 
 - *When:* Choose treatment
@@ -1579,16 +1664,6 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* AHA: infective endocarditis
 - *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
 - <sub>`infect-025`, reviewed by an AI specialist</sub>
-
-**🔺 Pause the anticoagulant after a brain embolus from endocarditis?**
-
-- *When:* Monitor
-- *Options:* pause and rescan the brain / change to heparin infusion that can be stopped / continue with daily neurologic checks
-- *It depends on:* mechanical valve, stroke size, bleeding on brain scan, infected brain aneurysm, days since stroke, surgery date
-- *AI today:* Early research
-- *Guidance to check:* AHA: Infective endocarditis
-- *Documents:* [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001466) (2026)
-- <sub>`infect-171`, reviewed by an AI specialist</sub>
 
 **🔺 How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital?**
 
@@ -1748,7 +1823,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Invasive mold infection</b> (7)</summary>
+<summary><b>Invasive mold infection</b> (9)</summary>
 
 **🟡 Which antifungal prevention during acute leukemia, donor stem cell transplant or graft-versus-host disease?**
 
@@ -1759,6 +1834,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ASCO/IDSA: antimicrobial prophylaxis in cancer; POGO: antibacterial and antifungal prophylaxis in children
 - *Documents:* [Clinical Practice Guideline for Systemic Antibacterial and Antifungal Prophylaxis in Pediatric…](https://doi.org/10.1200/jco-26-00720) (2027); [Antimicrobial Prophylaxis for Adult Patients With Cancer-Related Immunosuppression: ASCO and…](https://doi.org/10.1200/jco.18.00374) (2018)
 - <sub>`infect-183`, reviewed by an AI specialist</sub>
+
+**🔺 Scope the lungs for mold when a ventilated patient with flu or COVID-19 gets worse?**
+
+- *When:* Choose tests
+- *Options:* bronchoscopy with galactomannan and culture now / start mold treatment now and sample when safe / tracheal sample and CT first / treat bacterial pneumonia and watch
+- *It depends on:* days on ventilator, steroid or tocilizumab use, new nodules or cavities on CT, oxygen need and safety of bronchoscopy, airway ulcers, blood galactomannan
+- *AI today:* Early research
+- *Guidance to check:* ATS: diagnosis of fungal infections
+- <sub>`infect-314`, draft</sub>
 
 **🔺 Does a positive galactomannan or beta-glucan blood test mean this patient needs mold treatment?**
 
@@ -1806,6 +1890,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* IDSA: aspergillosis; ASTCT: non-Aspergillus mold infection
 - <sub>`infect-187`, reviewed by an AI specialist</sub>
+
+**🟡 Change the voriconazole dose or the drug after the first blood level?**
+
+- *When:* Dose and deliver
+- *Options:* keep the dose and repeat the level / raise or lower the dose / change to isavuconazole or posaconazole
+- *It depends on:* level and time since last dose, liver tests, hallucinations or vision change, CYP2C19 result, interacting drugs, response on CT
+- *AI today:* Early research
+- *Guidance to check:* IDSA: aspergillosis
+- <sub>`infect-325`, draft</sub>
 
 **🔺 Stop mold treatment now, or keep an antifungal going through the next chemotherapy or transplant?**
 
@@ -1907,13 +2000,13 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Malaria</b> (7)</summary>
+<summary><b>Malaria</b> (8)</summary>
 
-**🔺 Order same-day malaria testing for fever after travel to an endemic area?**
+**🔺 Test for malaria here today, or send elsewhere tonight, for fever after travel to a malaria area?**
 
 - *When:* Triage
-- *Options:* same-day smear and rapid test / repeat smears over 2 to 3 days / no malaria testing
-- *It depends on:* travel destination and dates, preventive drug use, fever pattern, platelet count, pregnancy, confusion
+- *Options:* same-day smear and rapid test here / transfer now to a hospital with same-day testing / no malaria test when travel area and timing rule it out
+- *It depends on:* travel area and dates, confusion, jaundice or fast breathing, smear or rapid test available on site, pregnancy or young child, preventive drug use, hours to a hospital that can test
 - *AI today:* Early research
 - *Guidance to check:* CDC: malaria diagnosis and treatment
 - *Documents:* [Treatment of Malaria: Guidelines for Clinicians (United States)](https://stacks.cdc.gov/view/cdc/131221/cdc_131221_DS1.pdf); [CDC Yellow Book: Malaria](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html) (2026)
@@ -1929,6 +2022,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* CDC: malaria diagnosis and treatment
 - *Documents:* [Treatment of Severe Malaria](https://www.cdc.gov/malaria/hcp/clinical-guidance/treatment-of-severe-malaria-1.html) (2026)
 - <sub>`infect-197`, reviewed by an AI specialist</sub>
+
+**🔺 Admit a patient with falciparum malaria who looks well, or treat at home?**
+
+- *When:* Risk and prognosis
+- *Options:* admit for supervised tablets and daily smears / observe until doses stay down, then daily review / treat at home with a smear next day / intensive care when danger signs appear
+- *It depends on:* parasite percentage, keeping tablets down, pregnancy or young child, weak immunity or no spleen, next-day smear possible, adult at home and distance to hospital
+- *AI today:* Early research
+- *Guidance to check:* CDC: malaria diagnosis and treatment
+- <sub>`infect-305`, draft</sub>
 
 **🔺 Treat this malaria with IV artesunate or with oral tablets?**
 
@@ -1973,11 +2075,10 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 **🟡 How closely to follow blood counts after IV artesunate?**
 
 - *When:* Hand over and follow up
-- *Options:* weekly blood tests for four weeks / one check at one to two weeks / test only with symptoms after low parasite counts
+- *Options:* weekly blood tests for four weeks / more frequent tests when counts are falling / same-day hospital review for dark urine, paleness or breathlessness
 - *It depends on:* peak parasite count, hemoglobin at discharge, transfusion given, urine color, age, access to a laboratory
 - *AI today:* Early research
 - *Guidance to check:* CDC: malaria diagnosis and treatment; FDA: artesunate label
-- *Documents:* [Protocol for Compassionate Use of Intravenous Artesunate for Severe Malaria](https://stacks.cdc.gov/view/cdc/152650/cdc_152650_DS1.pdf)
 - <sub>`infect-201`, reviewed by an AI specialist</sub>
 
 </details>
@@ -2115,7 +2216,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Other infection after transplant</b> (5)</summary>
+<summary><b>Other infection after transplant</b> (7)</summary>
 
 **🔺 Give a live measles or chickenpox vaccine to a child who already has a transplant?**
 
@@ -2146,6 +2247,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* AST: fever and infection after solid organ transplant
 - <sub>`infect-215`, reviewed by an AI specialist</sub>
 
+**🔺 Is a rising adenovirus level after stem cell transplant risky enough to start cidofovir?**
+
+- *When:* Risk and prognosis
+- *Options:* repeat weekly and lower immune suppression / cidofovir with kidney protection / virus-specific T cells through a trial or expanded access
+- *It depends on:* viral load height and pace, lymphocyte count, stool virus level, T-cell depletion, graft-versus-host disease, eGFR
+- *AI today:* Early research
+- *Guidance to check:* AST: adenovirus in solid organ transplant; Local policy
+- <sub>`infect-313`, draft</sub>
+
 **🔺 Accept an organ from a donor with a bloodstream infection or meningitis?**
 
 - *When:* Choose treatment
@@ -2155,6 +2265,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* AST: donor-derived infection; OPTN: donor-derived disease transmission
 - *Documents:* [Updates on management of pretransplant and peritransplant infections: Guidance from the…](https://doi.org/10.1016/j.ajt.2026.10.019) (2027)
 - <sub>`infect-216`, reviewed by an AI specialist</sub>
+
+**🔺 Accept a kidney or liver from a donor with HIV for a candidate who has HIV?**
+
+- *When:* Choose treatment
+- *Options:* accept after resistance review and a drug plan / decline and wait for a donor without HIV / list for both kinds of donor
+- *It depends on:* candidate's viral suppression, donor's treatment and resistance history, expected wait and illness severity, past serious HIV infections, drug options without a booster, candidate's wishes
+- *AI today:* Early research
+- *Guidance to check:* OPTN: HIV Organ Policy Equity Act; HHS: antiretroviral guidelines
+- <sub>`infect-315`, draft</sub>
 
 **🔺 Does a rising Epstein-Barr virus level after transplant need action before a lump or fever appears?**
 
@@ -2180,6 +2299,21 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* CDC: sexually transmitted infections treatment
 - *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
 - <sub>`infect-032`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Phage therapy</b> (1)</summary>
+
+**🔺 Seek phage therapy for an implant infection that antibiotics and surgery have not cured?**
+
+- *When:* Choose treatment
+- *Options:* request matched phage, added to antibiotics and surgery, through a trial or FDA expanded access / repeat surgery (washout or staged exchange) with antibiotics / continue suppressive antibiotics / remove the implant or limb, or comfort-focused care
+- *It depends on:* stored organism for matching, surgical options left, active antibiotics left, severity and time available, immune status, trial or expanded access route
+- *AI today:* Early research
+- *Guidance to check:* FDA: expanded access; Local policy
+- *Documents:* [Considerations for the Use of Phage Therapy in Clinical Practice](https://doi.org/10.1128/AAC.02071-21) (2022)
+- <sub>`infect-316`, draft</sub>
 
 </details>
 
@@ -2361,7 +2495,41 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Resistant gram-negative infection</b> (7)</summary>
+<summary><b>Q fever and brucellosis</b> (2)</summary>
+
+**🟡 Is the risk of heart infection after acute Q fever high enough to treat for about a year?**
+
+- *When:* Risk and prognosis
+- *Options:* short doxycycline course with repeat antibody tests / doxycycline plus hydroxychloroquine for about a year / echo first, then decide
+- *It depends on:* valve disease on echo, artificial valve or vessel graft, age, antibody titer trend, pregnancy, eye disease and G6PD level
+- *AI today:* Early research
+- *Guidance to check:* CDC: Q fever
+- *Documents:* [Diagnosis and management of Q fever--United States, 2013: recommendations from CDC and the Q…](https://pubmed.ncbi.nlm.nih.gov/23535757/) (2013); [Evolution from acute Q fever to endocarditis is associated with underlying valvulopathy and…](https://doi.org/10.1093/cid/cit419) (2013)
+- <sub>`infect-309`, draft</sub>
+
+**🟡 Which drug combination for brucellosis, and for how long?**
+
+- *When:* Choose treatment
+- *Options:* doxycycline plus rifampin / doxycycline plus an aminoglycoside / three drugs for months for spine, heart or brain disease / trimethoprim-sulfamethoxazole based plan when doxycycline is unsuitable
+- *It depends on:* spine or joint disease, heart valve or brain disease, pregnancy, age under 8, kidney function and hearing, past relapse
+- *AI today:* Early research
+- *Guidance to check:* CDC: brucellosis
+- <sub>`infect-319`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Resistant gram-negative infection</b> (8)</summary>
+
+**🔺 Is a carrier of carbapenem-resistant bacteria at high enough risk to start a newer drug before cultures?**
+
+- *When:* Risk and prognosis
+- *Options:* newer drug matched to the carried strain now / usual broad drug plus a rapid gene test / no antibiotic while another cause is sought when stable
+- *It depends on:* number of body sites carrying it, intensive care stay, recent abdominal procedure, chemotherapy or radiation, shock, resistance enzyme of the carried strain
+- *AI today:* Validated tools
+- *Guidance to check:* IDSA: antimicrobial-resistant gram-negative infections
+- *Documents:* [Risk factors for carbapenem-resistant Klebsiella pneumoniae bloodstream infection among rectal…](https://doi.org/10.1111/1469-0691.12747) (2014)
+- <sub>`infect-307`, draft</sub>
 
 **🟡 Change ceftriaxone when Enterobacter or a similar organism grows but tests sensitive?**
 
@@ -2628,7 +2796,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 
 **🔺 Is this emergency patient with a blood culture ordered at high risk of sepsis within 24 hours?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* antibiotics now and ICU review / rapid assessment then antibiotics within 3 hours / monitor without antibiotics
 - *It depends on:* sepsis risk score, vital signs, lactate, white cell and platelet counts, likely source, immune status
 - *AI today:* Authorized product, such as Sepsis ImmunoScore
@@ -2753,7 +2921,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Staph aureus bloodstream infection</b> (9)</summary>
+<summary><b>Staph aureus bloodstream infection</b> (10)</summary>
 
 **🟡 Is an echo through the esophagus needed in Staph aureus bloodstream infection?**
 
@@ -2794,7 +2962,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 
 **🔺 Is this Staph aureus bloodstream infection low risk enough for a 2-week course?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* treat for 2 weeks / treat for 4 to 6 weeks / whole-body imaging before deciding
 - *It depends on:* follow-up culture clearance, echo result, implants or grafts, deep or spread focus, fever at 72 hours, dialysis
 - *AI today:* Early research
@@ -2820,6 +2988,16 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Documents:* [Benzylpenicillin versus flucloxacillin or cloxacillin for the treatment of…](https://doi.org/10.1016/s0140-6736%2826%2900761-0) (2026); [Effectiveness and safety of cefazolin vs antistaphylococcal penicillins for…](https://doi.org/10.1128/aac.01765-25) (2026)
 - <sub>`infect-264`, reviewed by an AI specialist</sub>
 
+**🔺 Use a video infection specialist or transfer the patient for Staph aureus in the blood at a small hospital?**
+
+- *When:* Choose treatment
+- *Options:* bedside specialist visit here / video specialist plus a care checklist / transfer to a larger hospital
+- *It depends on:* specialist on site, esophageal echo and MRI on site, valve or implant, days of positive cultures, surgery likely, patient and family wishes
+- *AI today:* Early research
+- *Guidance to check:* IDSA: telehealth in infectious diseases
+- *Documents:* [Successful Use of Telemedicine Infectious Diseases Consultation With an Antimicrobial…](https://doi.org/10.1093/ofid/ofab229) (2021)
+- <sub>`infect-317`, draft</sub>
+
 **🟡 Finish Staph aureus bloodstream treatment with dalbavancin, tablets or daily intravenous drug?**
 
 - *When:* Dose and deliver
@@ -2842,13 +3020,23 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Starting HIV treatment</b> (5)</summary>
+<summary><b>Starting HIV treatment</b> (7)</summary>
+
+**🟡 Is the risk of an immune flare high enough to add prednisone when HIV drugs start during tuberculosis?**
+
+- *When:* Risk and prognosis
+- *Options:* add a short preventive prednisone course / start HIV drugs without a steroid and review early / use the separate steroid plan for brain disease
+- *It depends on:* CD4 count, weeks of tuberculosis treatment, rifampin resistance, brain involvement, Kaposi sarcoma, hepatitis B or strongyloides risk
+- *AI today:* Early research
+- *Guidance to check:* HHS: opportunistic infections in adults with HIV
+- *Documents:* [Prednisone for the Prevention of Paradoxical Tuberculosis-Associated IRIS](https://doi.org/10.1056/NEJMoa1800762) (2018)
+- <sub>`infect-308`, draft</sub>
 
 **🔺 Delay HIV treatment when tuberculosis or cryptococcal meningitis is present?**
 
 - *When:* Choose treatment
-- *Options:* start HIV drugs right away / start within weeks / delay until brain infection controlled
-- *It depends on:* CD4 count, infection site, brain involvement, response to infection treatment, drug interactions
+- *Options:* start HIV drugs within two weeks / start later, within about two months / hold until brain infection is controlled
+- *It depends on:* CD4 count, infection site, brain involvement, weeks of infection treatment so far, response to infection treatment, drug interactions
 - *AI today:* Early research
 - *Guidance to check:* HHS: opportunistic infections in adults with HIV; HHS: antiretroviral guidelines
 - <sub>`infect-043`, reviewed by an AI specialist</sub>
@@ -2892,6 +3080,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Documents:* [What's New in the Guidelines (adult and adolescent antiretroviral guidelines)](https://clinicalinfo.hiv.gov/en/guidelines/adult-and-adolescent-arv/) (2026)
 - <sub>`infect-268`, reviewed by an AI specialist</sub>
 
+**🔺 Restart HIV drugs today, or test first, when a person returns after months without treatment?**
+
+- *When:* Choose treatment
+- *Options:* restart the last regimen today and send tests / start a high-barrier regimen today / wait for resistance results / rule out brain or lung infection first
+- *It depends on:* last regimen and why it stopped, past resistance, headache or cough or vision change, last CD4 count, hepatitis B status, barriers to staying in care
+- *AI today:* Early research
+- *Guidance to check:* HHS: antiretroviral guidelines
+- <sub>`infect-324`, draft</sub>
+
 </details>
 
 <details>
@@ -2905,6 +3102,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* CDC: sexually transmitted infections treatment
 - *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
+- *Also faced in:* [Ophthalmology](ophthalmology.md)
 - <sub>`infect-044`, reviewed by an AI specialist</sub>
 
 **🔺 Add a second penicillin dose a week later for early syphilis in pregnancy?**
@@ -2980,7 +3178,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Tick-borne infection</b> (8)</summary>
+<summary><b>Tick-borne infection</b> (9)</summary>
 
 **🟡 Give one preventive dose of doxycycline after this tick bite?**
 
@@ -3014,7 +3212,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 
 **🔺 Admit a patient with Lyme disease and a slow or blocked heartbeat for monitoring?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* oral doxycycline at home for mild delay without symptoms / admit with continuous ECG and IV ceftriaxone / temporary pacing, not a permanent pacemaker
 - *It depends on:* PR interval on ECG, degree of heart block, fainting or breathlessness or chest pain, age, tick area and rash, troponin or heart function
 - *AI today:* Early research
@@ -3041,6 +3239,16 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 - *Guidance to check:* IDSA/AAN/ACR: Lyme disease
 - *Documents:* [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American…](https://doi.org/10.1093/cid/ciaa1215) (2021)
 - <sub>`infect-280`, reviewed by an AI specialist</sub>
+
+**🟡 Extend babesiosis treatment beyond the usual course in a person with weak immunity?**
+
+- *When:* Dose and deliver
+- *Options:* stop at the usual end and watch / continue for weeks until smears stay clear / change the drug pair when parasites persist
+- *It depends on:* B-cell drug use or lymphoma, no spleen, parasites on repeat smears, symptoms, past relapse, QT interval
+- *AI today:* Early research
+- *Guidance to check:* IDSA: babesiosis
+- *Documents:* [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA): 2020…](https://doi.org/10.1093/cid/ciaa1216) (2021)
+- <sub>`infect-320`, draft</sub>
 
 **🟡 Give more antibiotics for fatigue and pain months after treated Lyme disease?**
 
@@ -3326,15 +3534,15 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 
 ## Documents behind this page
 
-236 of 303 decisions name a document. When one of these changes, the decisions that use it need another look.
+244 of 324 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 120 documents</summary>
+<summary>See all 132 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 23 | AI opened the full text |
-| [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001466) (2026) | AHA | 10 | AI read the summary |
+| [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001466) (2026) | AHA | 9 | AI read the summary |
 | [Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections](https://doi.org/10.1093/cid/ciag481) (2026) | IDSA | 8 | AI read the summary |
 | [Aug 2026 IDSA Treatment of Antimicrobial Resistant Gram-Negative Infections guideline spotlight](https://www.guidelinecentral.com/insights/aug-2026-idsa-treatmentamrgramnegitiveinfection-guideline-spotlight/) (2026) | Guideline Central (summary of IDSA) | 7 | AI opened the full text |
 | [What's New in the Guidelines (adult and adolescent antiretroviral guidelines)](https://clinicalinfo.hiv.gov/en/guidelines/adult-and-adolescent-arv/) (2026) | HHS | 7 | AI read the summary |
@@ -3377,6 +3585,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 | [Clinical Practice Guideline for Systemic Antibacterial and Antifungal Prophylaxis in Pediatric Patients With Cancer and Hematopoietic Cell Transplant Recipients: 2026 Update](https://doi.org/10.1200/jco-26-00720) (2027) | POGO | 2 | AI read the summary |
 | [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciy1121) (2019) | IDSA | 2 | AI read the summary |
 | [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI](https://doi.org/10.1093/cid/ciaf462) (2026) | IDSA | 2 | AI read the summary |
+| [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA): 2020 Guideline on Diagnosis and Management of Babesiosis](https://doi.org/10.1093/cid/ciaa1216) (2021) | IDSA | 2 | AI read the summary |
 | [Delphi consensus recommendations for preventing and treating cardiac implantable electronic device infections beyond current guidelines](https://doi.org/10.1038/s41598-026-49515-x) (2026) | Delphi panel | 2 | AI read the summary |
 | [Dengue Case Management (pocket guide)](https://www.cdc.gov/dengue/media/pdfs/342849-A_Dengue_PocketGuide_UPDATE_2024.pdf) (2024) | CDC | 2 | AI saw it only in search results |
 | [Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update](https://doi.org/10.1200/jco.22.02224) (2023) | International Pediatric Fever and Neutropenia Guideline Panel | 2 | AI read the summary |
@@ -3391,9 +3600,11 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 | [Update on Cardiovascular Implantable Electronic Device Infections and Their Prevention, Diagnosis, and Management: A Scientific Statement From the American Heart Association: Endorsed by the International Society for Cardiovascular Infectious Diseases](https://doi.org/10.1161/cir.0000000000001187) (2024) | AHA | 2 | AI read the summary |
 | [Update to the Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV](https://www.hiv.gov/blog/update-to-the-guidelines-for-the-prevention-and-treatment-of-opportunistic-infections-in-adults-and-adolescents-with-hiv-071625) (2025) | HHS | 2 | AI saw it only in search results |
 | [What's New in the Guidelines (adult and adolescent opportunistic infections, May 27, 2026)](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/whats-new) (2026) | HHS | 2 | AI read the summary |
+| [2018 Infectious Diseases Society of America Clinical Practice Guideline for the Management of Outpatient Parenteral Antimicrobial Therapy](https://doi.org/10.1093/cid/ciy745) (2019) | IDSA | 1 | AI read the summary |
 | [2024 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Complicated Intra-abdominal Infections: Diagnostic Imaging of Suspected Acute Intra-abdominal Abscess in Adults, Children, and Pregnant People](https://doi.org/10.1093/cid/ciae351) (2024) | IDSA | 1 | AI read the summary |
 | [2024 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Complicated Intra-abdominal Infections: Utility of Intra-abdominal Fluid Cultures in Adults, Children, and Pregnant People](https://doi.org/10.1093/cid/ciae353) (2024) | IDSA | 1 | AI read the summary |
 | [2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Baricitinib vs. Tocilizumab](https://doi.org/10.1093/cid/ciaf681) (2026) | IDSA | 1 | AI read the summary |
+| [A Diagnostic Stewardship Intervention To Improve Blood Culture Use among Adult Nonneutropenic Inpatients: the DISTRIBUTE Study](https://doi.org/10.1128/JCM.01053-20) (2020) | DISTRIBUTE study | 1 | AI read the summary |
 | [AGA Clinical Practice Guideline on the Prevention and Treatment of Hepatitis B Virus Reactivation in At-Risk Individuals](https://doi.org/10.1053/j.gastro.2024.11.008) (2025) | AGA | 1 | AI read the summary |
 | [AST guideline on post-transplant lymphoproliferative disorders and Epstein-Barr virus (full title not shown in the search extract)](https://typeset.io/journals/clinical-transplantation-3k9686au/2019) (2019) | AST | 1 | AI saw it only in search results |
 | [Adjunctive Dexamethasone for Tuberculous Meningitis in HIV-Positive Adults](https://doi.org/10.1056/nejmoa2216218) (2023) | NEJM trial (ACT HIV) | 1 | AI read the summary |
@@ -3403,23 +3614,27 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 | [CDC Yellow Book: Malaria](https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [CSF Testing for Neuroinvasive West Nile Virus and Measures to Improve Guideline Adherence](https://doi.org/10.1212/cpj.0000000000200634) (2026) | Boston cohort | 1 | AI read the summary |
 | [Candida infections in solid organ transplantation: Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13623) (2019) | AST | 1 | AI read the summary |
+| [Characteristics, management, and outcomes of patients with infectious encephalitis requiring intensive care: A prospective multicentre observational study](https://doi.org/10.1016/j.jcrc.2023.154300) (2023) | ENCEIF cohort (France) | 1 | AI read the summary |
 | [Clinical Care of Chagas Disease](https://www.cdc.gov/chagas/hcp/clinical-care/index.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [Clinical Care of Dengue](https://www.cdc.gov/dengue/hcp/clinical-care/index.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections-Selection of Antibiotic Therapy for Complicated Urinary Tract Infections](https://doi.org/10.1093/cid/ciaf460) (2026) | IDSA | 1 | AI read the summary |
 | [Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections - Timing of Intravenous to Oral Antibiotics Transition for Complicated Urinary Tract Infections](https://doi.org/10.1093/cid/ciaf461) (2026) | IDSA | 1 | AI read the summary |
-| [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA): 2020 Guideline on Diagnosis and Management of Babesiosis](https://doi.org/10.1093/cid/ciaa1216) (2021) | IDSA | 1 | AI read the summary |
 | [Clinical Recommendation for the Use of Injectable Lenacapavir as HIV Preexposure Prophylaxis - United States, 2025](https://doi.org/10.15585/mmwr.mm7435a1) (2025) | CDC | 1 | AI opened the full text |
 | [Comparing different methods for analysing hierarchical composite endpoints: two illustrative case studies with post hoc analyses of the BALANCE (Bacteraemia Antibiotic Length Actually Needed for Clinical Effectiveness) and CAMERA2 (Combination Antibiotics for methicillin-resistant Staphylococcus aureus) randomized clinical trials](https://doi.org/10.1016/j.cmi.2025.11.027) (2026) | BALANCE and CAMERA2 reanalysis | 1 | AI read the summary |
+| [Considerations for the Use of Phage Therapy in Clinical Practice](https://doi.org/10.1128/AAC.02071-21) (2022) | Antibacterial Resistance Leadership Group | 1 | AI read the summary |
 | [DEN230036 Sepsis ImmunoScore](https://www.accessdata.fda.gov/cdrh_docs/pdf23/DEN230036.pdf) (2024) | FDA | 1 | AI saw it only in search results |
 | [Dalbavancin for Treatment of Staphylococcus aureus Bacteremia: The DOTS Randomized Clinical Trial](https://doi.org/10.1001/jama.2025.12543) (2025) | DOTS trial | 1 | AI read the summary |
 | [Dear Colleague letter: new gonorrhea treatment options, April 13, 2026](https://www.nyc.gov/assets/doh/downloads/pdf/std/new-gonorrhea-treatment-options.pdf) (2026) | New York City Health Department | 1 | AI saw it only in search results |
 | [Diagnosis and Management of Tickborne Rickettsial Diseases: Rocky Mountain Spotted Fever and Other Spotted Fever Group Rickettsioses, Ehrlichioses, and Anaplasmosis - United States](https://doi.org/10.15585/mmwr.rr6502a1) (2016) | CDC | 1 | AI read the summary |
 | [Diagnosis and Treatment of Leishmaniasis: Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH)](https://doi.org/10.1093/cid/ciw670) (2016) | IDSA/ASTMH | 1 | AI read the summary |
 | [Diagnosis and Treatment of Neurocysticercosis: 2017 Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA) and the American Society of Tropical Medicine and Hygiene (ASTMH)](https://doi.org/10.1093/cid/cix1084) (2018) | IDSA/ASTMH | 1 | AI saw it only in search results |
+| [Diagnosis and management of Q fever--United States, 2013: recommendations from CDC and the Q Fever Working Group](https://pubmed.ncbi.nlm.nih.gov/23535757/) (2013) | CDC | 1 | AI read the summary |
+| [Does This Patient Need Blood Cultures? A Scoping Review of Indications for Blood Cultures in Adult Nonneutropenic Inpatients](https://doi.org/10.1093/cid/ciaa039) (2020) | Scoping review (Clin Infect Dis) | 1 | AI read the summary |
 | [Effectiveness and safety of cefazolin vs antistaphylococcal penicillins for methicillin-susceptible Staphylococcus aureus bacteremia: a multicenter real-world evaluation using the international TriNetX database](https://doi.org/10.1128/aac.01765-25) (2026) | TriNetX cohort | 1 | AI read the summary |
 | [Emerging fungal infections in solid organ transplant recipients: Guidelines of the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13525) (2019) | AST | 1 | AI read the summary |
 | [Endemic fungal infections in solid organ transplant recipients-Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13553) (2019) | AST | 1 | AI read the summary |
 | [Evidentiary Standards for Newly Approved Antibiotics for Uncomplicated Urinary Tract Infections](https://www.mdpi.com/2079-6382/15/3/238) (2026) | Antibiotics (journal) | 1 | AI saw it only in search results |
+| [Evolution from acute Q fever to endocarditis is associated with underlying valvulopathy and age and can be prevented by prolonged antibiotic treatment](https://doi.org/10.1093/cid/cit419) (2013) | French Q fever reference center cohort | 1 | AI read the summary |
 | [Executive Summary: State-of-the-Art Review: Evaluation and Management of Pelvic Osteomyelitis in Stage IV Pressure Injuries: A Multidisciplinary Collaborative Approach](https://doi.org/10.1093/cid/ciae397) (2024) | Clinical Infectious Diseases authors | 1 | AI read the summary |
 | [FDA Approves Two Oral Therapies to Treat Gonorrhea](https://www.fda.gov/news-events/press-announcements/fda-approves-two-oral-therapies-treat-gonorrhea) (2025) | FDA | 1 | AI saw it only in search results |
 | [FDA Drug Safety Communication: Serious CNS reactions possible when linezolid (Zyvox) is given to patients taking certain psychiatric medications](https://www.fda.gov/Drugs/DrugSafety/ucm265305.htm) (2011) | FDA | 1 | AI saw it only in search results |
@@ -3434,13 +3649,17 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 | [Interim Guidance for a Public Health Response to Contain Novel or Targeted Multidrug-resistant Organisms (MDROs)](https://www.cdc.gov/hai/containment/guidelines.html) (2022) | CDC | 1 | AI saw it only in search results |
 | [Management of Infective Endocarditis in People Who Inject Drugs: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001090) (2022) | AHA | 1 | AI read the summary |
 | [Management of infections due to nontuberculous mycobacteria in solid organ transplant recipients-Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13588) (2019) | AST | 1 | AI read the summary |
+| [Mixed methods evaluation of handshake antimicrobial stewardship on adult inpatient medicine floors](https://doi.org/10.1017/ash.2023.465) (2023) | Single-center study (stewardship rounds) | 1 | AI read the summary |
 | [NTCA Guidelines for Respiratory Isolation and Restrictions to Reduce Transmission of Pulmonary Tuberculosis in Community Settings](https://doi.org/10.1093/cid/ciae199) (2024) | NTCA | 1 | AI saw it only in search results |
 | [Official American Thoracic Society/Infectious Diseases Society of America/Centers for Disease Control and Prevention Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children](https://doi.org/10.1093/cid/ciw694) (2017) | ATS/IDSA/CDC | 1 | AI read the summary |
 | [Oral Stepdown Therapy for Gram-Negative Bloodstream Infections: A Systematic Review and Meta-Analysis](https://doi.org/10.1111/eci.70244) (2026) | Systematic review | 1 | AI read the summary |
 | [Practice bulletin no. 151: Cytomegalovirus, parvovirus B19, varicella zoster, and toxoplasmosis in pregnancy](https://doi.org/10.1097/01.aog.0000466430.19823.53) (2015) | ACOG | 1 | AI saw it only in search results |
-| [Protocol for Compassionate Use of Intravenous Artesunate for Severe Malaria](https://stacks.cdc.gov/view/cdc/152650/cdc_152650_DS1.pdf) | CDC | 1 | AI saw it only in search results |
+| [Prediction model for 30-day hospital readmissions among patients discharged receiving outpatient parenteral antibiotic therapy](https://doi.org/10.1093/cid/cit920) (2014) | Single-center cohort (Clin Infect Dis) | 1 | AI read the summary |
+| [Prednisone for the Prevention of Paradoxical Tuberculosis-Associated IRIS](https://doi.org/10.1056/NEJMoa1800762) (2018) | PredART trial (NEJM) | 1 | AI read the summary |
 | [Recommendations for Screening and Diagnosis of Chagas Disease in the United States](https://doi.org/10.1093/infdis/jiab513) (2022) | US Chagas working group | 1 | AI opened the full text |
+| [Risk factors for carbapenem-resistant Klebsiella pneumoniae bloodstream infection among rectal carriers: a prospective observational multicentre study](https://doi.org/10.1111/1469-0691.12747) (2014) | Italian multicenter cohort | 1 | AI read the summary |
 | [Society of Critical Care Medicine and the Infectious Diseases Society of America Guidelines for Evaluating New Fever in Adult Patients in the ICU](https://doi.org/10.1097/ccm.0000000000006022) (2023) | SCCM/IDSA | 1 | AI opened the full text |
+| [Successful Use of Telemedicine Infectious Diseases Consultation With an Antimicrobial Stewardship-Led Staphylococcus aureus Bacteremia Care Bundle](https://doi.org/10.1093/ofid/ofab229) (2021) | Atrium Health cohort | 1 | AI read the summary |
 | [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://doi.org/10.1097/ccm.0000000000007075) (2026) | SCCM/ESICM | 1 | AI saw it only in search results |
 | [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical Circulatory Support: A 10- Year Update](https://doi.org/10.1016/j.healun.2022.12.004) (2023) | ISHLT | 1 | AI saw it only in search results |
 | [The Fourth International Consensus Guidelines on the Management of Cytomegalovirus in Solid Organ Transplantation](https://doi.org/10.1097/tp.0000000000005374) (2025) | Transplantation Society consensus group | 1 | AI saw it only in search results |
@@ -3451,6 +3670,7 @@ AI could help a physician with 301 of these. The other 2 rest on human judgment.
 | [Update to the Guidelines for the Use of Antiretroviral Agents in Pediatric HIV Infection](https://www.hiv.gov/blog/update-to-the-guidelines-for-the-use-of-antiretroviral-agents-in-pediatric-hiv-infection-062926) (2026) | HHS | 1 | AI saw it only in search results |
 | [Updated recommendations for use of VariZIG--United States, 2013](https://pubmed.ncbi.nlm.nih.gov/23863705/) (2013) | CDC | 1 | AI read the summary |
 | [Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1016/j.ajt.2026.10.019) (2027) | AST | 1 | AI read the summary |
+| [Utility of a risk assessment model in predicting 30 day unplanned hospital readmission in adult patients receiving outpatient parenteral antimicrobial therapy](https://doi.org/10.1093/jacamr/dlad019) (2023) | Duke cohort (JAC Antimicrob Resist) | 1 | AI read the summary |
 | [Vaccination and safe living strategies for solid organ transplant candidates and recipients: Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1016/j.ajt.2026.07.033) (2027) | AST | 1 | AI read the summary |
 | [(Antimicrobial therapy of periprosthetic joint infection : Summary of AE guidelines (2026))](https://doi.org/10.1007/s00132-026-04851-8) (2026) | German Society for Arthroplasty | 1 | AI read the summary |
 
@@ -3463,6 +3683,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Give an oral penicillin challenge without skin testing first? ([Allergy and immunology](allergy-and-immunology.md))
 - Refer for early valve surgery during antibiotic treatment of endocarditis? ([Cardiology](cardiology.md))
 - Remove the whole device system when a patient with a pacemaker has a bloodstream infection? ([Cardiology](cardiology.md))
+- Stop or keep anticoagulation when endocarditis causes a stroke in a mechanical valve patient? ([Cardiology](cardiology.md))
 - Do a lumbar puncture in a well-looking infant aged 22 to 60 days with fever? ([Emergency medicine](emergency-medicine.md))
 - Start rabies prevention now or wait for animal observation or testing? ([Emergency medicine](emergency-medicine.md))
 - Give antiviral prophylaxis before immune-suppressing drugs in current or past hepatitis B? ([Gastroenterology and liver](gastroenterology-and-liver.md))

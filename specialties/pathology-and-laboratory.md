@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pathology-and-laboratory.md)
 
-**250 decisions across 55 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 61 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 148 · 🔺 AI informs, physician decides: 101
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 161 · 🔺 AI informs, physician decides: 111
 
-AI could help a physician with 235 of these. The other 15 rest on human judgment.
+AI could help a physician with 258 of these. The other 15 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -61,7 +61,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Autopsy</b> (4)</summary>
+<summary><b>Autopsy</b> (6)</summary>
 
 **🔺 Open the head when Creutzfeldt-Jakob disease is possible, or send the case elsewhere?**
 
@@ -82,6 +82,26 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* National Association of Medical Examiners: forensic autopsy standards
 - <sub>`pathol-003`, reviewed by an AI specialist</sub>
 
+**🔺 Which tests to add when a baby has died suddenly and the autopsy looks normal?**
+
+- *When:* Choose tests
+- *Options:* infection, metabolic and drug tests / those plus heart and seizure gene panel / genome test with parents' samples / store DNA and close the case
+- *It depends on:* age and sleep scene, relatives who died young, newborn screen result, fever or infection signs, bone survey, saved blood and frozen tissue
+- *AI today:* Early research
+- *Guidance to check:* National Association of Medical Examiners: postmortem genetic testing; CDC: sudden unexpected infant death investigation
+- *Documents:* [The National Association of Medical Examiners (NAME) Position Paper: Postmortem genetic…](https://name.memberclicks.net/assets/docs/Postmortem%20Genetic%20Testing%20in%20Forensic%20Pathology%20Cases%2010-17-2025.pdf) (2025)
+- <sub>`pathol-272`, draft</sub>
+
+**🟡 Do a full autopsy for a likely overdose death, or an external exam with drug tests?**
+
+- *When:* Choose tests
+- *Options:* full autopsy with broad drug testing / external exam with broad drug testing / external exam plus CT scan and drug testing
+- *It depends on:* scene findings and drugs present, age and known illness, injuries, death in custody or possible crime, time since death, staff and storage capacity
+- *AI today:* Early research
+- *Guidance to check:* National Association of Medical Examiners: deaths related to opioids and other drugs
+- *Documents:* [Position Paper: Recommendations for the Investigation, Diagnosis, and Certification of Deaths…](https://doi.org/10.1097/PAF.0000000000000550) (2020)
+- <sub>`pathol-273`, draft</sub>
+
 **🔺 Agree a full, limited or imaging-only autopsy with the family?**
 
 - *When:* Choose treatment
@@ -100,6 +120,21 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* National Association of Medical Examiners: postmortem genetic testing; HRS: sudden unexplained death
 - *Documents:* [The National Association of Medical Examiners (NAME) Position Paper: Postmortem genetic…](https://name.memberclicks.net/assets/docs/Postmortem%20Genetic%20Testing%20in%20Forensic%20Pathology%20Cases%2010-17-2025.pdf) (2025); [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden…](https://doi.org/10.1002/joa3.12449) (2021)
 - <sub>`pathol-075`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Blood culture ordering</b> (1)</summary>
+
+**🔺 Take blood cultures from a stable inpatient with a new fever, or hold off?**
+
+- *When:* Choose tests
+- *Options:* two sets from separate veins now / sample the likely source instead / no cultures, with a recheck within hours
+- *It depends on:* shaking chills or low blood pressure, neutrophil count, central line, heart valve or other implant, likely source of infection, cultures in the past two days
+- *AI today:* Early research
+- *Guidance to check:* IDSA/ASM: use of the microbiology laboratory; CDC: blood culture contamination prevention
+- *Documents:* [Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024…](https://doi.org/10.1093/cid/ciae104) (2024); [A Diagnostic Stewardship Intervention To Improve Blood Culture Use among Adult Nonneutropenic…](https://doi.org/10.1128/JCM.01053-20) (2020)
+- <sub>`pathol-261`, draft</sub>
 
 </details>
 
@@ -235,6 +270,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *It depends on:* cell images, analyzer flags, white cell count, immature cells, prior differential, known blood disease
 - *AI today:* Authorized product, such as CellaVision DC-1
 - *Guidance to check:* CLSI: white cell differential count
+- *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`pathol-006`, reviewed by an AI specialist</sub>
 
 **🔺 Is this very low platelet count real, or caused by clumping in the tube?**
@@ -581,7 +617,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 - *When:* Choose tests
 - *Options:* cancel and advise when to test / run gene tests only / run antiphospholipid antibodies only / run all with a warning comment
-- *It depends on:* days since clot, clear trigger, heparin, warfarin or direct oral drug, pregnancy or estrogen, liver disease, whether treatment would change
+- *It depends on:* days since clot, clear trigger or none, family history or unusual clot site, blood thinner taken now, pregnancy or estrogen, liver disease, whether treatment would change
 - *AI today:* Early research
 - *Guidance to check:* ASH: thrombophilia testing; ASH: Choosing Wisely
 - *Documents:* [ASH Choosing Wisely list](https://www.hematology.org/choosingwisely); [American Society of Hematology 2023 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2023010177) (2023)
@@ -630,7 +666,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 **🟡 Which platelet function test, if any, for lifelong easy bruising?**
 
 - *When:* Choose tests
-- *Options:* platelet aggregation in a specialist lab / flow cytometry or gene panel / quick closure-time screen / stop interfering drugs before any test
+- *Options:* no platelet test when the bleeding score is low / platelet aggregation in a specialist lab / flow cytometry or gene panel / stop interfering drugs, then test
 - *It depends on:* bleeding score, platelet count and size, von Willebrand results, aspirin-type drugs, family history, sample travel time
 - *AI today:* Early research
 - *Guidance to check:* CLSI: platelet function testing by aggregometry
@@ -688,7 +724,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Colon and gullet biopsies</b> (8)</summary>
+<summary><b>Colon and gullet biopsies</b> (9)</summary>
 
 **🟡 After mismatch repair protein loss, test the tumor for gene silencing or refer for inherited testing?**
 
@@ -728,6 +764,15 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* CAP/ASCP: HER2 testing in gastroesophageal cancer
 - *Documents:* [Human Epidermal Growth Factor Receptor 2 Testing and Clinical Decision-Making in…](https://doi.org/10.5858/arpa.2026-0019-cp) (2026)
 - <sub>`pathol-118`, reviewed by an AI specialist</sub>
+
+**🟡 Which drug-target tests come first for advanced stomach cancer when the biopsy is small?**
+
+- *When:* Choose tests
+- *Options:* HER2, mismatch repair, PD-L1 and claudin 18.2 stains in one round / HER2 and mismatch repair first, others if tissue remains / new biopsy before testing
+- *It depends on:* tumor tissue left, targets already tested, cell type, treatment start date, another biopsy possible, blood gene test available
+- *AI today:* Early research
+- *Guidance to check:* NCCN: gastric cancer; CAP/ASCP: HER2 testing in gastroesophageal cancer
+- <sub>`pathol-274`, draft</sub>
 
 **🟡 Call a small serrated colon polyp hyperplastic, or cut deeper for a sessile serrated lesion?**
 
@@ -771,7 +816,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Compatibility testing</b> (15)</summary>
+<summary><b>Compatibility testing</b> (16)</summary>
 
 **🟡 Draw a new blood bank sample just before surgery, or accept the one from the clinic visit?**
 
@@ -811,6 +856,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* AABB: standards for blood banks
 - *Documents:* [PROPOSED Standards for Blood Banks and Transfusion Services, 35th Edition](https://www.aabb.org/docs/default-source/default-document-library/standards/proposed-35th-edition-of-standards-for-blood-banks-and-transfusion-services.pdf?sfvrsn=d63e17a_5) (2025)
 - <sub>`pathol-124`, reviewed by an AI specialist</sub>
+
+**🟡 Is transfusion likely enough during surgery to order blood group testing and a crossmatch beforehand?**
+
+- *When:* Risk and prognosis
+- *Options:* no blood bank sample / blood group and antibody screen only / screen plus crossmatched units ready
+- *It depends on:* planned operation and its usual transfusion rate, hemoglobin before surgery, platelet count and clotting tests, blood thinner use, known red cell antibody, sickle cell disease or recent transfusion
+- *AI today:* Validated tools
+- *Guidance to check:* ASA: perioperative blood management; AABB: standards for blood banks
+- *Documents:* [Multicenter Validation of a Machine Learning Model for Surgical Transfusion Risk at 45 US…](https://doi.org/10.1001/jamanetworkopen.2025.17760) (2025)
+- <sub>`pathol-253`, draft</sub>
 
 **🔺 Delay surgery when a new antibody is found and matched blood is not ready?**
 
@@ -1266,7 +1321,22 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Gynecologic surgical specimens</b> (7)</summary>
+<summary><b>Granulocyte transfusion</b> (1)</summary>
+
+**🔺 Arrange donor white cell transfusions for a life-threatening infection with no neutrophils?**
+
+- *When:* Choose treatment
+- *Options:* antimicrobials and growth factor alone / daily donor white cells with a stop date / transfer to a center that can collect them
+- *It depends on:* days until marrow recovery, infection proven and failing drugs, HLA antibodies, lung function, donor and collection center available, transplant planned
+- *AI today:* Early research
+- *Guidance to check:* AABB: circular of information for blood components
+- *Documents:* [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5)
+- <sub>`pathol-267`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Gynecologic surgical specimens</b> (8)</summary>
 
 **🟡 Add a p57 stain or genotyping when miscarriage tissue might be a molar pregnancy?**
 
@@ -1333,10 +1403,20 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* SGO: inherited gynecologic cancer risk; CAP: ovary and fallopian tube protocol
 - <sub>`pathol-161`, reviewed by an AI specialist</sub>
 
+**🟡 Phone the obstetrician about a placenta finding that is likely to recur in the next pregnancy?**
+
+- *When:* Risk and prognosis
+- *Options:* phone and advise specialist review before another pregnancy / state the recurrence risk in the report only / placental pathologist review first
+- *It depends on:* lesion type such as histiocytic intervillositis or massive fibrin deposition, lesion severity, stillbirth or growth restriction, earlier losses, autoimmune or clotting disease, plans for another pregnancy
+- *AI today:* Early research
+- *Guidance to check:* CAP: placenta examination; ACOG: management of stillbirth
+- *Documents:* [Chronic histiocytic intervillositis (CHI): current treatments and perinatal outcomes, a…](https://doi.org/10.3389/fendo.2022.945543) (2022)
+- <sub>`pathol-259`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Heart, kidney and liver tests</b> (4)</summary>
+<summary><b>Heart, kidney and liver tests</b> (5)</summary>
 
 **🟡 Which kidney test to trust when jaundice, drugs or unusual muscle mass distort creatinine?**
 
@@ -1376,6 +1456,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* ADLM: gender diversity in laboratory medicine; ADLM/NKF: kidney disease equity
 - *Documents:* [AACC/NKF Guidance Document on Improving Equity in Chronic Kidney Disease Care](https://doi.org/10.1093/jalm/jfad022) (2023); [ADLM Guidance Document on Incorporating Gender Diversity in Pathology and Laboratory Medicine](https://doi.org/10.1093/jalm/jfag071) (2026)
 - <sub>`pathol-165`, reviewed by an AI specialist</sub>
+
+**🟡 Add a liver scarring score and automatic second blood test to routine liver results?**
+
+- *When:* Risk and prognosis
+- *Options:* report routine results only / add the score with a comment / add the score and run a second scarring test when it is raised
+- *It depends on:* age, platelet count and liver enzymes, diabetes or obesity, alcohol intake, acute illness at the draw, earlier score or liver scan
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD: metabolic liver disease; AGA: fatty liver noninvasive tests
+- *Documents:* [AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver…](https://doi.org/10.1097/hep.0000000000000323) (2023); [AGA Clinical Practice Update on the Role of Noninvasive Biomarkers in the Evaluation and…](https://doi.org/10.1053/j.gastro.2023.06.013) (2023)
+- <sub>`pathol-257`, draft</sub>
 
 </details>
 
@@ -1560,7 +1650,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney, bladder and testis specimens</b> (2)</summary>
+<summary><b>Kidney, bladder and testis specimens</b> (3)</summary>
 
 **🟡 Stain a kidney tumor for an inherited enzyme loss, or sign it out by appearance?**
 
@@ -1581,10 +1671,19 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
 - <sub>`pathol-181`, reviewed by an AI specialist</sub>
 
+**🟡 Report a testis tumor as pure seminoma when the blood alpha-fetoprotein is raised?**
+
+- *When:* Diagnose
+- *Options:* sample more and stain for other tumor parts first / report as mixed germ cell tumor when they are found / report the slides and warn the team to treat as nonseminoma / urologic pathologist first
+- *It depends on:* alpha-fetoprotein level and trend, how fully the tumor was sampled, other germ cell parts seen, stain panel, liver disease, pregnancy hormone level
+- *AI today:* Early research
+- *Guidance to check:* AUA: early-stage testicular cancer; CAP: testis cancer protocol
+- <sub>`pathol-271`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Leukemia and lymphoma workup</b> (7)</summary>
+<summary><b>Leukemia and lymphoma workup</b> (8)</summary>
 
 **🔺 Rush single-gene tests, or wait for the full panel, in new acute myeloid leukemia?**
 
@@ -1643,6 +1742,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CAP: initial workup of acute leukemia; NCCN: acute myeloid leukemia
 - <sub>`pathol-031`, reviewed by an AI specialist</sub>
+
+**🟡 Add a gene panel to the standard risk score in new myelodysplastic syndrome?**
+
+- *When:* Risk and prognosis
+- *Options:* standard score without genes / gene panel and molecular score now / gene panel only when transplant or drug choice depends on it
+- *It depends on:* blast percent, chromosome result, hemoglobin and platelet count, age and fitness for transplant, past chemotherapy or radiation, DNA sample quality
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: myelodysplastic syndromes
+- *Documents:* [Molecular International Prognostic Scoring System for Myelodysplastic Syndromes](https://doi.org/10.1056/EVIDoa2200008) (2022)
+- <sub>`pathol-260`, draft</sub>
 
 **🟡 Which residual disease test for lymphoblastic leukemia at this time point?**
 
@@ -1715,12 +1824,26 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 **🟡 Stage two lung tumors as separate cancers, or as one cancer that has spread?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* report as separate primaries / report as spread in the lung / compare gene panels before staging
 - *It depends on:* cell type and growth pattern of each, in-situ part, gene changes in each, same or other lobe, nodes, past lung cancer
 - *AI today:* Early research
 - *Guidance to check:* CAP: lung cancer protocols
 - <sub>`pathol-192`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Massive bleeding</b> (1)</summary>
+
+**🔺 Keep sending blood in massive bleeding when survival now looks very unlikely?**
+
+- *When:* Risk and prognosis
+- *Options:* keep issuing while bleeding can still be controlled / set a time or unit limit with bedside review / stop blood and move to comfort care once the senior team agrees
+- *It depends on:* cause of bleeding and whether it can be controlled, cardiac arrest or no response to resuscitation, lactate and clotting tests, units given so far, stock left for others, known wishes
+- *AI today:* Early research
+- *Guidance to check:* ACS: massive transfusion in trauma; Local policy
+- <sub>`pathol-256`, draft</sub>
 
 </details>
 
@@ -1759,7 +1882,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Modified blood components</b> (2)</summary>
+<summary><b>Modified blood components</b> (3)</summary>
 
 **🟡 Irradiate red cells and platelets for this patient, or issue standard units?**
 
@@ -1780,6 +1903,29 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* AABB: circular of information for blood components
 - *Documents:* [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5)
 - <sub>`pathol-196`, reviewed by an AI specialist</sub>
+
+**🟡 Lift an irradiated-blood requirement years after a transplant or purine drug?**
+
+- *When:* Monitor
+- *Options:* keep irradiated units / lift the requirement after transplant or blood doctor review / keep it until old records are confirmed
+- *It depends on:* reason for the flag, time since treatment, graft-versus-host disease or immune drugs, lymphocyte count, more cell therapy planned, records confirmed
+- *AI today:* Early research
+- *Guidance to check:* AABB: standards for blood banks; Local policy
+- <sub>`pathol-265`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Neuroendocrine tumor</b> (1)</summary>
+
+**🟡 Call a fast-growing pancreas neuroendocrine tumor well differentiated, or a carcinoma?**
+
+- *When:* Diagnose
+- *Options:* report as well-differentiated grade 3 tumor / report as neuroendocrine carcinoma / add stains before deciding / expert pathologist first
+- *It depends on:* cell shape and dead tissue, Ki-67 percent, p53 and RB1 stains, DAXX or ATRX loss, low-grade areas or earlier biopsy, receptor scan
+- *AI today:* Early research
+- *Guidance to check:* CAP: pancreas neuroendocrine tumor protocol; NCCN: neuroendocrine and adrenal tumors
+- <sub>`pathol-270`, draft</sub>
 
 </details>
 
@@ -1817,6 +1963,21 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ACOG: tubal ectopic pregnancy
 - <sub>`pathol-035`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Outside pathology review</b> (1)</summary>
+
+**🔺 Review outside slides here before major cancer treatment starts?**
+
+- *When:* Diagnose
+- *Options:* review here before treatment / start treatment while slides are reviewed / accept the outside report
+- *It depends on:* harm of the planned treatment, rarity of the tumor, second reader already used, treatment start date, slides and blocks available, mismatch with scans
+- *AI today:* Early research
+- *Guidance to check:* CAP: interpretive diagnostic error reduction
+- *Documents:* [Interpretive Diagnostic Error Reduction: Guideline Update from the College of American…](https://doi.org/10.5858/arpa.2026-0016-cp) (2026)
+- <sub>`pathol-275`, draft</sub>
 
 </details>
 
@@ -1965,7 +2126,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 **🟡 Include intraductal cancer in the prostate grade, or report it separately?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* include it in the grade / report it without a grade and explain the risk / basal cell stains or expert before deciding
 - *It depends on:* invasive cancer present and its pattern, basal cell stains, gland size and cell features, number of cores, BRCA history, PSA level
 - *AI today:* Early research
@@ -1975,7 +2136,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 **🔺 Is the 10-year risk of spread high enough to intensify treatment of this localized prostate cancer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* active surveillance / surgery or radiation alone / radiation plus hormone therapy / radiation plus hormone therapy and abiraterone
 - *It depends on:* grade group, PSA level, clinical stage, percent positive cores, biopsy slide image, life expectancy
 - *AI today:* Authorized product, such as ArteraAI Prostate
@@ -1985,7 +2146,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 **🟡 Is this scant higher-grade pattern real enough to move the patient out of low-risk prostate cancer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* sign out with the higher grade / cut deeper sections / second pathologist review before sign-out
 - *It depends on:* percent of pattern 4, cribriform growth, tangential cutting, number of positive cores, tumor length, PSA level
 - *AI today:* Early research
@@ -2028,7 +2189,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Quality control and test stewardship</b> (4)</summary>
+<summary><b>Quality control and test stewardship</b> (6)</summary>
 
 **🔺 Which tests keep running when lab computers or main analyzers go down?**
 
@@ -2039,11 +2200,30 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* CAP: laboratory accreditation checklists; CLSI: laboratory operations during a disaster
 - <sub>`pathol-207`, reviewed by an AI specialist</sub>
 
+**🟡 Approve, change or decline a costly send-out gene test order?**
+
+- *When:* Choose tests
+- *Options:* approve as ordered / call the clinician and suggest a better test / send to a genetic counselor first / decline a repeat of an earlier test
+- *It depends on:* reason for the order, earlier gene results, family history, smaller or better matched test available, effect on treatment, consent and insurance cover
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [The current landscape of genetic test stewardship: A multi-center prospective study](https://doi.org/10.1002/jgc4.1403) (2021)
+- <sub>`pathol-263`, draft</sub>
+
+**🟡 Block a repeat blood test ordered too soon after the last one?**
+
+- *When:* Choose tests
+- *Options:* run it / hold it and show the last result with an override / cancel it automatically
+- *It depends on:* how fast this result can change, time since the last result, last value normal or not, new symptoms or treatment, blood loss from sampling, monitoring protocol
+- *AI today:* Early research
+- *Guidance to check:* Society of Hospital Medicine: Choosing Wisely; Local policy
+- <sub>`pathol-264`, draft</sub>
+
 **🔺 Release urgent results when the quality control check has just failed?**
 
-- *When:* Dose and deliver
-- *Options:* hold results and fix the fault / run urgent samples on a backup analyzer / send to a sister lab or use bedside testing / treat on clinical signs while results are held
-- *It depends on:* size and direction of the failure, test and how critical, patient waiting for treatment, backup analyzer, last good control, repeat control result
+- *When:* Diagnose
+- *Options:* hold results, fix the fault and recheck recent patient results / run urgent samples on a backup analyzer / send to a sister lab or use bedside testing / treat on clinical signs while results are held
+- *It depends on:* size and direction of the failure, test and how critical, patient waiting for treatment, backup analyzer, repeat control result, results released since the last good control
 - *AI today:* Early research
 - *Guidance to check:* CMS: CLIA quality control; CLSI: statistical quality control
 - <sub>`pathol-208`, reviewed by an AI specialist</sub>
@@ -2069,7 +2249,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Respiratory, wound and tuberculosis testing</b> (5)</summary>
+<summary><b>Respiratory, wound and tuberculosis testing</b> (6)</summary>
 
 **🟡 Reject a sputum sample with too many mouth cells, or culture it anyway?**
 
@@ -2100,6 +2280,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* ADLM: respiratory virus testing; IDSA: influenza
 - *Documents:* [ADLM Guidance Document on Laboratory Diagnosis of Respiratory Viruses](https://doi.org/10.1093/jalm/jfae010) (2024)
 - <sub>`pathol-213`, reviewed by an AI specialist</sub>
+
+**🟡 Send a broad bacterial gene test when deep tissue cultures stay negative?**
+
+- *When:* Choose tests
+- *Options:* hold cultures longer on special media / broad bacterial gene test / targeted gene test for the likely organism / no more tests when infection is unlikely
+- *It depends on:* sterile site or not, antibiotics before sampling, white cells or organisms seen, days of culture so far, tissue left, effect on antibiotic choice
+- *AI today:* Early research
+- *Guidance to check:* IDSA/ASM: use of the microbiology laboratory
+- *Documents:* [Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024…](https://doi.org/10.1093/cid/ciae104) (2024); [Diagnostic Yield and Impact on Antimicrobial Management of 16S rRNA Testing of Clinical…](https://doi.org/10.1128/spectrum.02094-22) (2022)
+- <sub>`pathol-262`, draft</sub>
 
 **🔺 Identify and test a mold grown from this sample, or report it as a likely contaminant?**
 
@@ -2344,6 +2534,20 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
+<summary><b>Stem cell collection</b> (1)</summary>
+
+**🟡 Start stem cell collection today, add a mobilizing drug or wait when the count is low?**
+
+- *When:* Dose and deliver
+- *Options:* start collecting today / add plerixafor or motixafortide and collect next day / wait another day on growth factor / stop and try again later
+- *It depends on:* stem cell count in blood, cells needed for the planned transplants, white cell count, past lenalidomide or radiation, platelet count, machine and freezer slots
+- *AI today:* Early research
+- *Guidance to check:* ASTCT: stem cell mobilization; FDA: plerixafor label
+- <sub>`pathol-266`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Susceptibility testing</b> (3)</summary>
 
 **🔺 Which test for aztreonam combinations when bacteria make a metallo-enzyme?**
@@ -2377,7 +2581,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Therapeutic apheresis</b> (8)</summary>
+<summary><b>Therapeutic apheresis</b> (10)</summary>
 
 **🔺 Approve plasma exchange when the diagnosis falls outside the well-supported indications?**
 
@@ -2398,6 +2602,24 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* ASFA: therapeutic apheresis; NCCN: acute myeloid leukemia
 - *Documents:* [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach…](https://doi.org/10.1002/jca.70141) (2026)
 - <sub>`pathol-068`, reviewed by an AI specialist</sub>
+
+**🔺 Do this plasma exchange in the ICU, on a ward or in the outpatient unit?**
+
+- *When:* Choose treatment
+- *Options:* ICU bed / ward or apheresis unit with monitoring / outpatient sessions
+- *It depends on:* blood pressure and breathing, diagnosis and speed of decline, line type, plasma or albumin replacement, travel distance, trained nurse cover
+- *AI today:* Early research
+- *Guidance to check:* ASFA: therapeutic apheresis
+- <sub>`pathol-268`, draft</sub>
+
+**🔺 Transfer first or start plasma for suspected thrombotic purpura when this hospital has no exchange machine?**
+
+- *When:* Choose treatment
+- *Options:* transfer at once with steroids started / plasma infusion plus steroids while transfer is arranged / add caplacizumab before transfer on specialist advice
+- *It depends on:* PLASMIC score, platelet count and red cell fragments, confusion or heart signs, transfer time and crew, fluid overload risk, steroids and caplacizumab on site
+- *AI today:* Early research
+- *Guidance to check:* ISTH: thrombotic thrombocytopenic purpura; ASFA: therapeutic apheresis
+- <sub>`pathol-269`, draft</sub>
 
 **🔺 Delay plasma exchange because the patient took an ACE inhibitor today?**
 
@@ -2497,7 +2719,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Transfusion reaction</b> (5)</summary>
+<summary><b>Transfusion reaction</b> (6)</summary>
 
 **🔺 Which tests when a transfusion may have destroyed red cells?**
 
@@ -2508,6 +2730,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* AABB: standards for blood banks; AABB: circular of information for blood components
 - *Documents:* [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5)
 - <sub>`pathol-242`, reviewed by an AI specialist</sub>
+
+**🔺 Transfuse in sickle cell disease after a past delayed hemolytic reaction, and with preventive immune drugs?**
+
+- *When:* Risk and prognosis
+- *Options:* avoid transfusion and support with other treatment / transfuse extended-matched blood with close watch / give preventive immune drugs, then transfuse matched blood
+- *It depends on:* severity of the earlier reaction, how dangerous the anemia is now, red cell antibodies now and in the past, matched units available, heart or lung strain, infection risk
+- *AI today:* Early research
+- *Guidance to check:* ASH: transfusion support in sickle cell disease
+- *Documents:* [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020)
+- <sub>`pathol-258`, draft</sub>
 
 **🟡 Avoid group B plasma and platelets for a patient with alpha-gal meat allergy?**
 
@@ -2552,7 +2784,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Transplant biopsy</b> (4)</summary>
+<summary><b>Transplant biopsy</b> (5)</summary>
 
 **🟡 Stain a kidney transplant biopsy for BK virus before calling it cell rejection?**
 
@@ -2563,6 +2795,16 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *Guidance to check:* The Transplantation Society: BK polyomavirus in kidney transplantation; Banff Foundation: kidney transplant pathology
 - *Documents:* [The Second International Consensus Guidelines on the Management of BK Polyomavirus in Kidney…](https://doi.org/10.1097/tp.0000000000004976) (2024)
 - <sub>`pathol-245`, reviewed by an AI specialist</sub>
+
+**🔺 Biopsy a deceased donor kidney before offering it, or judge it without a biopsy?**
+
+- *When:* Choose tests
+- *Options:* offer on donor facts and pump readings without a biopsy / biopsy read by a kidney pathologist / remote expert reading or repeat biopsy when the first looks poor
+- *It depends on:* donor profile index, creatinine trend with urine output or dialysis, donor age with diabetes or high blood pressure, cold storage time, kidney pathologist on call, pump readings
+- *AI today:* Early research
+- *Guidance to check:* OPTN: deceased donor organ procurement
+- *Documents:* [Reproducibility of Deceased Donor Kidney Procurement Biopsies](https://doi.org/10.2215/CJN.09170819) (2020); [Rethinking procurement biopsy in donors with normal renal function: A barrier to kidney…](https://doi.org/10.5500/wjt.v16.i2.118088) (2026)
+- <sub>`pathol-255`, draft</sub>
 
 **🟡 Is this kidney transplant biopsy antibody-mediated rejection when the C4d stain is negative?**
 
@@ -2596,7 +2838,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 </details>
 
 <details>
-<summary><b>Transplant compatibility testing</b> (1)</summary>
+<summary><b>Transplant compatibility testing</b> (2)</summary>
 
 **🔺 Accept a donor kidney or heart on a virtual crossmatch, or wait for a physical one?**
 
@@ -2606,6 +2848,15 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* OPTN: histocompatibility policy; ASHI: histocompatibility testing standards
 - <sub>`pathol-247`, reviewed by an AI specialist</sub>
+
+**🔺 List a weak HLA antibody as a reason to refuse donors, or keep the donor pool wider?**
+
+- *When:* Risk and prognosis
+- *Options:* list it as unacceptable / leave it off and crossmatch each offer / retest diluted or treated serum before deciding
+- *It depends on:* antibody strength and trend, complement binding, same mismatch in an earlier transplant, past pregnancy or transfusion, share of donors excluded, medical urgency and months waiting
+- *AI today:* Early research
+- *Guidance to check:* OPTN: histocompatibility policy; ASHI: histocompatibility testing standards
+- <sub>`pathol-254`, draft</sub>
 
 </details>
 
@@ -2670,7 +2921,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 **🟡 Report or recollect a urine drug sample that looks watered down or tampered with?**
 
 - *When:* Diagnose
-- *Options:* report as dilute with a neutral comment / recollect the same day / switch to an oral fluid sample
+- *Options:* report as dilute with a neutral comment / report as invalid or substituted when checks fail / recollect the same day / switch to an oral fluid sample
 - *It depends on:* urine creatinine and specific gravity, temperature, acidity or oxidant test, diuretics or pregnancy, purpose of testing, earlier results
 - *AI today:* Early research
 - *Guidance to check:* SAMHSA: workplace drug testing; ASAM: drug testing in addiction medicine
@@ -2690,18 +2941,18 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 
 ## Documents behind this page
 
-150 of 250 decisions name a document. When one of these changes, the decisions that use it need another look.
+163 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 116 documents</summary>
+<summary>See all 127 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [PROPOSED Standards for Blood Banks and Transfusion Services, 35th Edition](https://www.aabb.org/docs/default-source/default-document-library/standards/proposed-35th-edition-of-standards-for-blood-banks-and-transfusion-services.pdf?sfvrsn=d63e17a_5) (2025) | AABB | 16 | AI opened the full text |
-| [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5) | AABB and others | 10 | AI opened the full text |
-| [Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM)](https://doi.org/10.1093/cid/ciae104) (2024) | IDSA/ASM | 10 | AI read the summary |
+| [Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update by the Infectious Diseases Society of America (IDSA) and the American Society for Microbiology (ASM)](https://doi.org/10.1093/cid/ciae104) (2024) | IDSA/ASM | 12 | AI read the summary |
+| [Circular of Information for the Use of Human Blood and Blood Components](https://www.aabb.org/docs/default-source/default-document-library/resources/circular-of-information-watermark.pdf?sfvrsn=7f5d28ab_5) | AABB and others | 11 | AI opened the full text |
 | [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach From the Writing Committee of the American Society for Apheresis: The Tenth Special Issue](https://doi.org/10.1002/jca.70141) (2026) | ASFA | 8 | AI read the summary |
-| [Interpretive Diagnostic Error Reduction: Guideline Update from the College of American Pathologists in Collaboration With the Association of Directors of Anatomic and Subspecialty Pathology](https://doi.org/10.5858/arpa.2026-0016-cp) (2026) | CAP/ADASP | 6 | AI read the summary |
+| [Interpretive Diagnostic Error Reduction: Guideline Update from the College of American Pathologists in Collaboration With the Association of Directors of Anatomic and Subspecialty Pathology](https://doi.org/10.5858/arpa.2026-0016-cp) (2026) | CAP/ADASP | 7 | AI read the summary |
 | [Association Bulletins (active list)](https://www.aabb.org/news-resources/resources/association-bulletins) (2026) | AABB | 3 | AI opened the full text |
 | [Collection and Handling of Thoracic Small Biopsy and Cytology Specimens for Ancillary Studies: Guideline From the College of American Pathologists in Collaboration With the American College of Chest Physicians, Association for Molecular Pathology, American Society of Cytopathology, American Thoracic Society, Pulmonary Pathology Society, Papanicolaou Society of Cytopathology, Society of Interventional Radiology, and Society of Thoracic Radiology](https://doi.org/10.5858/arpa.2020-0119-cp) (2020) | CAP with CHEST, AMP, ASC, ATS and others | 3 | AI read the summary |
 | [Guideline No. 448: Prevention of Rh D Alloimmunization](https://doi.org/10.1016/j.jogc.2024.102449) (2024) | SOGC | 3 | AI read the summary |
@@ -2712,6 +2963,7 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 | [AACC/NKF Guidance Document on Improving Equity in Chronic Kidney Disease Care](https://doi.org/10.1093/jalm/jfad022) (2023) | AACC/NKF | 2 | AI read the summary |
 | [ACG Clinical Guideline Update: Ulcerative Colitis in Adults](https://doi.org/10.14309/ajg.0000000000003463) (2025) | ACG | 2 | AI read the summary |
 | [ADLM Guidance Document on Laboratory Testing for Drugs of Misuse to Support the Emergency Department](https://doi.org/10.1093/jalm/jfaf172) (2026) | ADLM | 2 | AI read the summary |
+| [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020) | ASH | 2 | AI opened the full text |
 | [CDC Laboratory Recommendations for Syphilis Testing, United States, 2024](https://doi.org/10.15585/mmwr.rr7301a1) (2024) | CDC | 2 | AI opened the full text |
 | [Choosing Wisely: Five Things Physicians and Patients Should Question](https://www.aabb.org/pbm/Documents/Choosing-Wisely-Five-Things-Physicians-and-Patients-Should-Question.PDF) | AABB | 2 | AI saw it only in search results |
 | [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciy1121) (2019) | IDSA | 2 | AI read the summary |
@@ -2727,14 +2979,17 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 | [Recommendations for Reducing the Risk of Transfusion-Transmitted Hepatitis B Virus](https://www.fda.gov/media/187587/download) (2026) | FDA | 2 | AI opened the full text |
 | [The 2019 Genitourinary Pathology Society (GUPS) White Paper on Contemporary Grading of Prostate Cancer](https://doi.org/10.5858/arpa.2020-0015-ra) (2021) | GUPS | 2 | AI read the summary |
 | [The 2019 International Society of Urological Pathology (ISUP) Consensus Conference on Grading of Prostatic Carcinoma](https://doi.org/10.1097/pas.0000000000001497) (2020) | ISUP | 2 | AI read the summary |
+| [The National Association of Medical Examiners (NAME) Position Paper: Postmortem genetic testing in forensic pathology cases](https://name.memberclicks.net/assets/docs/Postmortem%20Genetic%20Testing%20in%20Forensic%20Pathology%20Cases%2010-17-2025.pdf) (2025) | NAME | 2 | AI saw it only in search results |
 | [2019 ASCCP Risk-Based Management Consensus Guidelines: Updates Through 2023](https://doi.org/10.1097/lgt.0000000000000788) (2024) | ASCCP | 1 | AI read the summary |
 | [2020 APHRS/HRS expert consensus statement on the investigation of decedents with sudden unexplained death and patients with sudden cardiac arrest, and of their families](https://doi.org/10.1002/joa3.12449) (2021) | APHRS/HRS | 1 | AI saw it only in search results |
 | [2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic Thyroid Cancer](https://doi.org/10.1089/thy.2020.0944) (2021) | ATA | 1 | AI read the summary |
 | [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2022.11.022) (2023) | ACC | 1 | AI saw it only in search results |
 | [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000005280) (2027) | AUA/SUO | 1 | AI read the summary |
 | [510(k) K243144: X100 with Full Field Peripheral Blood Smear (PBS) Application](https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243144.pdf) (2025) | FDA | 1 | AI saw it only in search results |
+| [A Diagnostic Stewardship Intervention To Improve Blood Culture Use among Adult Nonneutropenic Inpatients: the DISTRIBUTE Study](https://doi.org/10.1128/JCM.01053-20) (2020) | DISTRIBUTE study | 1 | AI read the summary |
 | [AACC Guidance Document on Laboratory Investigation of Acute Kidney Injury](https://doi.org/10.1093/jalm/jfab020) (2021) | AACC | 1 | AI read the summary |
 | [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023) | AASLD | 1 | AI opened the full text |
+| [AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease](https://doi.org/10.1097/hep.0000000000000323) (2023) | AASLD | 1 | AI opened the full text |
 | [AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury](https://doi.org/10.1002/hep.32689) (2023) | AASLD | 1 | AI opened the full text |
 | [ACG Clinical Guideline: Diagnosis and Management of Pancreatic Cysts](https://doi.org/10.1038/ajg.2018.14) (2018) | ACG | 1 | AI read the summary |
 | [ACG Clinical Guideline: Focal Liver Lesions](https://doi.org/10.14309/ajg.0000000000002857) (2024) | ACG | 1 | AI read the summary |
@@ -2744,23 +2999,25 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 | [ADLM Guidance Document on Laboratory Diagnosis of Respiratory Viruses](https://doi.org/10.1093/jalm/jfae010) (2024) | ADLM | 1 | AI read the summary |
 | [ADLM Guidance Document on the Measurement and Reporting of Lipids and Lipoproteins](https://doi.org/10.1093/jalm/jfae057) (2024) | ADLM | 1 | AI read the summary |
 | [AGA Clinical Practice Guideline on Surveillance of Barrett's Esophagus](https://doi.org/10.1053/j.gastro.2025.09.012) (2025) | AGA | 1 | AI read the summary |
+| [AGA Clinical Practice Update on the Role of Noninvasive Biomarkers in the Evaluation and Management of Nonalcoholic Fatty Liver Disease: Expert Review](https://doi.org/10.1053/j.gastro.2023.06.013) (2023) | AGA | 1 | AI read the summary |
 | [ASH Choosing Wisely list](https://www.hematology.org/choosingwisely) | ASH | 1 | AI saw it only in search results |
 | [ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease](https://doi.org/10.1182/bloodadvances.2020003265) (2021) | ASH/ISTH/NHF/WFH | 1 | AI read the summary |
 | [Alternative Procedures for the Manufacture of Cold-Stored Platelets Intended for the Treatment of Active Bleeding When Conventional Platelets Are Not Available or Their Use Is Not Practical](https://www.fda.gov/media/169714/download) (2023) | FDA | 1 | AI saw it only in search results |
 | [American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2026 Guidelines for the Management of Proliferative Lesions With Atypia and Lobular Carcinoma In Situ](https://doi.org/10.1001/jamasurg.2026.3552) (2026) | American Society of Breast Surgeons; SBI; CAP | 1 | AI read the summary |
 | [American Society of Cytopathology Telecytology validation recommendations for rapid on-site evaluation (ROSE)](https://doi.org/10.1016/j.jasc.2023.12.001) (2024) | ASC | 1 | AI read the summary |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia](https://doi.org/10.1182/bloodadvances.2018024489) (2018) | ASH | 1 | AI read the summary |
-| [American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support](https://doi.org/10.1182/bloodadvances.2019001143) (2020) | ASH | 1 | AI opened the full text |
 | [American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing](https://doi.org/10.1182/bloodadvances.2023010177) (2023) | ASH | 1 | AI opened the full text |
 | [American Society of Hematology 2026 guidelines on diagnosis of light chain amyloidosis](https://doi.org/10.1182/bloodadvances.2025017073) (2026) | ASH | 1 | AI opened the full text |
 | [CDC Recommendations for Hepatitis C Testing Among Perinatally Exposed Infants and Children - United States, 2023](https://www.cdc.gov/mmwr/volumes/72/rr/rr7204a1.htm) (2023) | CDC | 1 | AI saw it only in search results |
 | [Canadian College of Medical Geneticists: clinical practice advisory document - responsibility to recontact for reinterpretation of clinical genetic testing](https://doi.org/10.1136/jmg-2024-110330) (2024) | CCMG | 1 | AI read the summary |
+| [Chronic histiocytic intervillositis (CHI): current treatments and perinatal outcomes, a systematic review and a meta-analysis](https://doi.org/10.3389/fendo.2022.945543) (2022) | Front Endocrinol (Lausanne) | 1 | AI read the summary |
 | [Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update by the Infectious Diseases Society of America (IDSA) and Society for Healthcare Epidemiology of America (SHEA)](https://doi.org/10.1093/cid/cix1085) (2018) | IDSA/SHEA | 1 | AI read the summary |
 | [Clinical Screening and Diagnosis for Hepatitis C](https://www.cdc.gov/hepatitis/hcv/labtesting.htm) | CDC | 1 | AI saw it only in search results |
 | [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline Amendment (2026)](https://doi.org/10.1097/ju.0000000000005060) (2026) | AUA/ASTRO | 1 | AI read the summary |
 | [D-Dimer Reporting and Harmonization: Analysis of College of American Pathologists D-Dimer Proficiency Testing Program](https://doi.org/10.1055/a-2803-3165) (2026) | CAP committee | 1 | AI read the summary |
 | [D-dimer Levels for the exclusion of pulmonary embolism: making sense of international guideline recommendations](https://doi.org/10.1016/j.jtha.2023.12.015) (2024) | J Thromb Haemost review | 1 | AI read the summary |
 | [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck: ASCO Guideline](https://doi.org/10.1200/jco.20.00275) (2020) | ASCO | 1 | AI read the summary |
+| [Diagnostic Yield and Impact on Antimicrobial Management of 16S rRNA Testing of Clinical Specimens](https://doi.org/10.1128/spectrum.02094-22) (2022) | Microbiol Spectr | 1 | AI read the summary |
 | [Endometrial cancer: A Society of Gynecologic Oncology evidence-based review and recommendations: Part I](https://doi.org/10.1016/j.ygyno.2026.04.004) (2026) | SGO | 1 | AI read the summary |
 | [Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps: Recommendations of the US Multi-Society Task Force on Colorectal Cancer](https://doi.org/10.1053/j.gastro.2020.08.050) (2020) | US Multi-Society Task Force | 1 | AI saw it only in search results |
 | [Epidemiology, diagnosis, and treatment of gestational trophoblastic disease: A Society of Gynecologic Oncology evidenced-based review and recommendation](https://www.sgo.org/news/gynecologic-oncology-publishes-acog-endorsed-evidence-based-review-on-gtd/) (2021) | SGO | 1 | AI saw it only in search results |
@@ -2783,17 +3040,22 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 | [Laboratory Information for C. auris](https://www.cdc.gov/candida-auris/hcp/laboratories/) | CDC | 1 | AI saw it only in search results |
 | [Laboratory Risks for Brucellosis](https://www.cdc.gov/brucellosis/hcp/laboratory-risks) | CDC | 1 | AI saw it only in search results |
 | [Lupus anticoagulant detection in anticoagulated patients. Guidance from the Scientific and Standardization Committee for lupus anticoagulant/antiphospholipid antibodies of the International Society on Thrombosis and Haemostasis](https://doi.org/10.1111/jth.14846) (2020) | ISTH | 1 | AI read the summary |
+| [Molecular International Prognostic Scoring System for Myelodysplastic Syndromes](https://doi.org/10.1056/EVIDoa2200008) (2022) | NEJM Evidence | 1 | AI read the summary |
+| [Multicenter Validation of a Machine Learning Model for Surgical Transfusion Risk at 45 US Hospitals](https://doi.org/10.1001/jamanetworkopen.2025.17760) (2025) | Multicenter Perioperative Outcomes Group | 1 | AI read the summary |
 | [National Consensus Statements for the Prevention of Maternal Rhesus D Alloimmunization and Management of Alloimmunized Pregnancies: A Modified Delphi Process](https://doi.org/10.1016/j.jogc.2025.103113) (2025) | Canadian expert panel | 1 | AI read the summary |
 | [Neonatal Opioid Withdrawal Syndrome (Clinical Report)](https://oregonperinatalcollaborative.org/wp-content/uploads/2025/10/AA-of-Peds_Neonatal_Opioid_Withdrawal_Syndrome.pdf) | AAP | 1 | AI opened the full text |
 | [Optimizing cytology and small biopsy specimen processing for ancillary studies: recommendations from the American Society of Cytopathology taskforce](https://doi.org/10.1016/j.jasc.2025.06.002) (2025) | ASC | 1 | AI read the summary |
 | [Pediatric Acute Lymphoblastic Leukemia, Version 2.2025, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2025.0006) (2025) | NCCN | 1 | AI read the summary |
 | [Points to consider for reporting of germline variation in patients undergoing tumor testing: a statement of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1038/s41436-020-0783-8) (2020) | ACMG | 1 | AI saw it only in search results |
+| [Position Paper: Recommendations for the Investigation, Diagnosis, and Certification of Deaths Related to Opioid and Other Drugs](https://doi.org/10.1097/PAF.0000000000000550) (2020) | National Association of Medical Examiners | 1 | AI read the summary |
 | [Recommendations for Evaluating Donor Eligibility Using Individual Risk-Based Questions to Reduce the Risk of Human Immunodeficiency Virus Transmission by Blood and Blood Products](https://www.fda.gov/media/164829/download) (2023) | FDA | 1 | AI saw it only in search results |
 | [Recommendations for Testing Blood Donations for Human T-lymphotropic Viruses I and II; Draft Guidance for Industry](https://www.federalregister.gov/documents/2026/12/02/2026-24392/recommendations-for-testing-blood-donations-for-human-t-lymphotropic-viruses-i-and-ii-draft-guidance) (2026) | FDA | 1 | AI saw it only in search results |
 | [Recommendations to Reduce the Risk of Transfusion-Transmitted Malaria; Guidance for Industry](https://www.federalregister.gov/documents/2026/12/28/2026-26324/recommendations-to-reduce-the-risk-of-transfusion-transmitted-malaria-guidance-for-industry) (2026) | FDA | 1 | AI saw it only in search results |
 | [Renal Pathology Society/International Kidney and Monoclonal Gammopathy Research Group consensus on pathologic definitions and terminology of monoclonal gammopathy-associated kidney lesions](https://doi.org/10.1016/j.kint.2025.04.007) (2025) | Renal Pathology Society/IKMG | 1 | AI read the summary |
 | [Reporting Template for Reporting Results of Biomarker Testing of Specimens from Patients with Carcinoma of the Breast, version 1.6.0.0](https://documents.cap.org/documents/Breast.Bmk_1.6.0.0.REL.CAPCP_R.pdf) (2025) | CAP | 1 | AI saw it only in search results |
+| [Reproducibility of Deceased Donor Kidney Procurement Biopsies](https://doi.org/10.2215/CJN.09170819) (2020) | Clin J Am Soc Nephrol | 1 | AI read the summary |
 | [Resource Guide: Surgical Management of Benign or High-Risk Lesions](https://www.breastsurgeons.org/docs/statements/asbrs-high-risk-lesions.pdf) (2024) | American Society of Breast Surgeons | 1 | AI saw it only in search results |
+| [Rethinking procurement biopsy in donors with normal renal function: A barrier to kidney utilization without survival benefit](https://doi.org/10.5500/wjt.v16.i2.118088) (2026) | World J Transplant | 1 | AI read the summary |
 | [Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma](https://doi.org/10.1089/thy.2014.0335) (2015) | ATA | 1 | AI read the summary |
 | [Scopio Labs Gets FDA Clearance for Digital Bone Marrow Aspirate Application](https://clpmag.com/diagnostic-technologies/hematology-serology/hematology-instrumentation/scopio-labs-gets-fda-clearance-for-digital-bone-marrow-aspirate-application/) | Trade press on FDA De Novo | 1 | AI saw it only in search results |
 | [Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations - United States, 2023](https://doi.org/10.15585/mmwr.rr7201a1) (2023) | CDC | 1 | AI opened the full text |
@@ -2805,8 +3067,8 @@ AI could help a physician with 235 of these. The other 15 rest on human judgment
 | [The Banff 2024 Kidney Meeting Report: Rejection as a spectrum of phenotypes and focus on differential diagnostic reasoning](https://doi.org/10.1016/j.ajt.2026.01.018) (2026) | Banff | 1 | AI read the summary |
 | [The Genitourinary Pathology Society and International Society of Urological Pathology Joint Expert Consultation Recommendations on intraductal carcinoma of the prostate](https://doi.org/10.1111/his.70046) (2026) | GUPS/ISUP | 1 | AI read the summary |
 | [The Impact of Pathologist Review on Peripheral Blood Smears: A College of American Pathologists Q-Probes Study of 22 Laboratories](https://doi.org/10.5858/arpa.2024-0117-cp) (2025) | CAP Q-Probes | 1 | AI read the summary |
-| [The National Association of Medical Examiners (NAME) Position Paper: Postmortem genetic testing in forensic pathology cases](https://name.memberclicks.net/assets/docs/Postmortem%20Genetic%20Testing%20in%20Forensic%20Pathology%20Cases%2010-17-2025.pdf) (2025) | NAME | 1 | AI saw it only in search results |
 | [The Second International Consensus Guidelines on the Management of BK Polyomavirus in Kidney Transplantation](https://doi.org/10.1097/tp.0000000000004976) (2024) | The Transplantation Society | 1 | AI opened the full text |
+| [The current landscape of genetic test stewardship: A multi-center prospective study](https://doi.org/10.1002/jgc4.1403) (2021) | J Genet Couns | 1 | AI read the summary |
 | [Therapeutic Drug Monitoring of Tacrolimus-Personalized Therapy: Second Consensus Report](https://doi.org/10.1097/ftd.0000000000000640) (2019) | IATDMCT | 1 | AI read the summary |
 | [Treatment of Pleural Mesothelioma: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02425) (2025) | ASCO | 1 | AI read the summary |
 | [Updated CDC Recommendation for Serologic Diagnosis of Lyme Disease](https://doi.org/10.15585/mmwr.mm6832a4) (2019) | CDC | 1 | AI opened the full text |

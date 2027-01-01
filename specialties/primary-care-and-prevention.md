@@ -4,21 +4,21 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/primary-care-and-prevention.md)
 
-**308 decisions across 89 clinical problems.** Open a problem to see its decisions, in order of care.
+**329 decisions across 100 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 6 · 🟡 AI recommends, physician decides: 221 · 🔺 AI informs, physician decides: 81
+🟦 AI acts, clinician checks: 6 · 🟡 AI recommends, physician decides: 232 · 🔺 AI informs, physician decides: 91
 
-AI could help a physician with 290 of these. The other 18 rest on human judgment.
+AI could help a physician with 311 of these. The other 18 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Abnormal blood count or enzymes</b> (4)</summary>
+<summary><b>Abnormal blood count or enzymes</b> (6)</summary>
 
-**🟡 Repeat mildly raised liver enzymes, or start a full work-up now?**
+**🔺 Repeat mildly raised liver enzymes, or start a full work-up now?**
 
 - *When:* Choose tests
-- *Options:* repeat within weeks / hepatitis, iron and fibrosis score tests now / liver ultrasound / stop a suspected medicine and recheck
+- *Options:* repeat within weeks / hepatitis, iron and fibrosis score tests plus ultrasound now / stop a suspected medicine and recheck / same-day hospital assessment for jaundice or raised clotting time
 - *It depends on:* pattern and height of the rise, alcohol, new medicines or supplements, weight and diabetes, hepatitis risk, jaundice or raised clotting time
 - *AI today:* Early research
 - *Guidance to check:* ACG: abnormal liver chemistries; ACR: Appropriateness Criteria for abnormal liver function tests
@@ -33,6 +33,15 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`primar-069`, reviewed by an AI specialist</sub>
+
+**🔺 Which tests first for new anemia with normal-sized red cells?**
+
+- *When:* Choose tests
+- *Options:* Ferritin, kidney, B12 and young red cell tests / Repeat in weeks after a recent illness / Add myeloma tests and hematology referral / Hospital today for bleeding or severe symptoms
+- *It depends on:* hemoglobin level and speed of fall, bleeding or black stools, eGFR, recent illness or inflammation, other blood counts, bone pain or high calcium, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ASH: diagnosis of iron deficiency; Local policy
+- <sub>`primar-323`, draft</sub>
 
 **🔺 Repeat, test further or refer for a mildly low platelet count found by chance?**
 
@@ -51,6 +60,16 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`primar-071`, reviewed by an AI specialist</sub>
+
+**🟡 Scope the bowel early when software flags falling blood counts before anemia appears?**
+
+- *When:* Risk and prognosis
+- *Options:* Ferritin and symptom review first, then decide / Colonoscopy now / Usual screening on schedule
+- *It depends on:* hemoglobin and cell size trend, age, last colonoscopy or stool test, ferritin, bleeding or bowel habit change, family history, fitness for sedation
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Early Colorectal Cancer Detected by Machine Learning Model Using Gender, Age, and Complete…](https://doi.org/10.1007/s10620-017-4722-8) (2017)
+- <sub>`primar-312`, draft</sub>
 
 </details>
 
@@ -104,6 +123,21 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ACCP: acute cough due to acute bronchitis
 - <sub>`primar-075`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Acute pain in the clinic</b> (1)</summary>
+
+**🟡 Avoid or limit an opioid for acute pain when the risk of long-term use is high?**
+
+- *When:* Risk and prognosis
+- *Options:* Non-opioid treatment only / Opioid for a few days with a planned check / Short opioid supply plus naloxone and safe storage
+- *It depends on:* cause and expected days of severe pain, past substance use, depression or anxiety, sedative use or sleep apnea, earlier opioid use, kidney or ulcer risk with anti-inflammatories
+- *AI today:* Early research
+- *Guidance to check:* CDC: prescribing opioids for pain
+- *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022)
+- <sub>`primar-315`, draft</sub>
 
 </details>
 
@@ -328,7 +362,17 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Atrial fibrillation</b> (1)</summary>
+<summary><b>Atrial fibrillation</b> (2)</summary>
+
+**🟡 Look for atrial fibrillation in an older adult who feels well?**
+
+- *When:* Prevent and screen
+- *Options:* No screening beyond a pulse check / Single ECG in the clinic / Two-week patch monitor
+- *It depends on:* age, heart failure, high blood pressure or diabetes, past stroke, irregular pulse, bleeding risk if treated, wish to act on a result
+- *AI today:* Validated tools
+- *Guidance to check:* USPSTF: atrial fibrillation screening; ACC/AHA: atrial fibrillation
+- *Documents:* [Screening for Atrial Fibrillation: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2021.23732) (2022); [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`primar-318`, draft</sub>
 
 **🟡 Start a blood thinner for newly found atrial fibrillation?**
 
@@ -357,7 +401,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🟡 Postpone elective surgery because of high blood pressure at the clinic visit?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead and adjust tablets now / Recheck at home first / Postpone until controlled
 - *It depends on:* average of repeat or home readings, symptoms, new kidney or heart damage, missed medicines, type of operation, weeks until surgery
 - *AI today:* Early research
@@ -415,7 +459,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🟡 Judge a woman's breast cancer risk as high enough to offer MRI or genetic counseling?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Standard mammography / Genetic counseling, then testing if advised / Yearly breast MRI plus mammography / Refer to high-risk clinic, including risk-lowering drugs
 - *It depends on:* family history, known gene variant, breast density, previous biopsy, chest radiation, risk model estimate
 - *AI today:* Authorized product, such as Clairity Breast
@@ -783,6 +827,20 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>Clinical trial offer</b> (1)</summary>
+
+**🔺 Tell a clinic patient about a trial that seems to match the record?**
+
+- *When:* Choose treatment
+- *Options:* Refer to the trial team with consent / Give information and decide later / Stay with usual care
+- *It depends on:* fit with the entry rules, control on present treatment, other illnesses and drugs, treatment that would have to stop, travel and time, interest in research
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`primar-326`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Colorectal cancer screening</b> (5)</summary>
 
 **🟡 Offer a blood test for colon cancer to someone who declines stool tests and colonoscopy?**
@@ -950,6 +1008,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* USPSTF: depression and suicide risk screening; CTFPHC: depression screening in adults
 - *Documents:* [Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force…](https://doi.org/10.1001/jama.2023.9297) (2023)
+- *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
 - <sub>`primar-131`, reviewed by an AI specialist</sub>
 
 **🔺 Allow a patient with suicidal thoughts to go home with a safety plan?**
@@ -1048,6 +1107,21 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ACSM: exercise screening; USPSTF: cardiovascular screening with ECG
 - <sub>`primar-137`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Fainting</b> (1)</summary>
+
+**🔺 Send a clinic patient who has just fainted to the emergency department, or assess here?**
+
+- *When:* Triage
+- *Options:* Emergency department now / ECG and standing blood pressure here, then reassure / Urgent cardiology visit
+- *It depends on:* fainting on exertion or lying down, ECG, known heart disease, sudden death in the family, blood loss or pregnancy, injury, warning signs such as nausea and standing
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/HRS: syncope
+- *Documents:* [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope:…](https://doi.org/10.1161/cir.0000000000000498) (2017)
+- <sub>`primar-321`, draft</sub>
 
 </details>
 
@@ -1176,7 +1250,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Heart failure in primary care</b> (4)</summary>
+<summary><b>Heart failure in primary care</b> (5)</summary>
 
 **🔺 Send worsening heart failure from the clinic to hospital, or treat as an outpatient?**
 
@@ -1196,6 +1270,17 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Guidance to check:* ACC/AHA: heart failure; ACC: heart failure with preserved ejection fraction
 - *Documents:* [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure…](https://doi.org/10.1053/j.jvca.2026.08.160) (2027)
 - <sub>`primar-149`, reviewed by an AI specialist</sub>
+
+**🟡 Is heart failure risk high enough to test an adult with diabetes or hypertension who feels well?**
+
+- *When:* Risk and prognosis
+- *Options:* Natriuretic peptide, then echocardiogram if raised / Echocardiogram now / Treat risk factors without testing
+- *It depends on:* 10-year heart failure risk estimate, years with diabetes, urine albumin and eGFR, blood pressure control, obesity, atrial fibrillation
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: Standards of Care in Diabetes; ACC/AHA: heart failure
+- *Documents:* [The American Diabetes Association Releases the Standards of Care in Diabetes-2027](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027) (2026); [Development and Validation of the American Heart Association's PREVENT Equations](https://doi.org/10.1161/CIRCULATIONAHA.123.067626) (2024)
+- *Also faced in:* [Cardiology](cardiology.md)
+- <sub>`primar-313`, draft</sub>
 
 **🔺 Start heart failure drugs in the clinic while waiting for the echocardiogram?**
 
@@ -1220,10 +1305,10 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 <details>
 <summary><b>Heart murmur</b> (1)</summary>
 
-**🟡 Order an echocardiogram for a newly heard murmur?**
+**🔺 Order an echocardiogram for a newly heard murmur?**
 
 - *When:* Choose tests
-- *Options:* Reassure / Echocardiogram / Urgent cardiology review
+- *Options:* Reassure / Echocardiogram / Urgent cardiology review / Blood cultures and hospital assessment for suspected valve infection
 - *It depends on:* timing and loudness, breathlessness or fainting, age, fever, pregnancy, known valve disease
 - *AI today:* Authorized product, such as Eko Murmur Analysis Software
 - *Guidance to check:* ACC/AHA: valvular heart disease; ASE: appropriate use of echocardiography
@@ -1258,7 +1343,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>High cholesterol</b> (9)</summary>
+<summary><b>High cholesterol</b> (10)</summary>
 
 **🟡 Order a coronary calcium scan when cardiovascular risk leaves the statin decision unclear?**
 
@@ -1270,6 +1355,16 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Documents:* [2026 ACC/AHA multisociety Guideline on the Management of Dyslipidemia](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016) (2026); [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026)
 - *Also faced in:* [Cardiology](cardiology.md)
 - <sub>`primar-016`, reviewed by an AI specialist</sub>
+
+**🟡 Measure lipoprotein(a) once in an adult having a cholesterol test?**
+
+- *When:* Choose tests
+- *Options:* Test once now / Test only with family history or unclear risk / No test because full treatment is already planned
+- *It depends on:* early heart disease in the family, 10-year risk estimate, LDL level, past heart attack or stroke, any earlier result, whether treatment would change
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: dyslipidemia management; NLA: lipoprotein(a)
+- *Documents:* [2026 ACC/AHA multisociety Guideline on the Management of Dyslipidemia](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016) (2026)
+- <sub>`primar-324`, draft</sub>
 
 **🔺 Accept a supplement instead of a statin when the patient prefers it?**
 
@@ -1355,6 +1450,21 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>High-need patient</b> (1)</summary>
+
+**🟡 Enroll a patient in care management because a score predicts a hospital stay?**
+
+- *When:* Risk and prognosis
+- *Options:* Nurse-led care management / Fix one clear gap in usual care / Home-based primary care / No added program and review later
+- *It depends on:* hospital and emergency visits in the past year, number and severity of long-term illnesses, missed medicines, memory or mood problem, housing and help at home, whether the score predicts illness or only cost
+- *AI today:* Validated tools
+- *Guidance to check:* CMS: chronic care management; AAFP: risk-stratified care management
+- *Documents:* [Health Care Hotspotting - A Randomized, Controlled Trial](https://doi.org/10.1056/NEJMsa1906848) (2020); [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342) (2019)
+- <sub>`primar-311`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>HIV prevention</b> (1)</summary>
 
 **🟡 Offer preventive HIV medicine, and as tablets or a long-acting injection?**
@@ -1370,7 +1480,21 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Hypertension</b> (16)</summary>
+<summary><b>Home nursing and equipment</b> (1)</summary>
+
+**🔺 Certify a patient for home nursing or therapy under Medicare rules?**
+
+- *When:* Hand over and follow up
+- *Options:* Certify with a dated plan / Send to outpatient therapy / Arrange personal care or community services instead
+- *It depends on:* ability to leave home, skilled need, recent visit on record, skilled care goal: improve or maintain function or slow decline, caregiver at home, other programs available
+- *AI today:* Early research
+- *Guidance to check:* CMS: home health services
+- <sub>`primar-331`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hypertension</b> (17)</summary>
 
 **🟡 Confirm a raised clinic blood pressure with home or 24-hour readings before diagnosing?**
 
@@ -1464,6 +1588,16 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Documents:* [The 2025 AHA/ACC Hypertension Guidelines: Key Updates, Historical Context, and Clinical…](https://doi.org/10.1007/s11886-026-02413-0) (2026)
 - <sub>`primar-162`, reviewed by an AI specialist</sub>
 
+**🟡 Move blood pressure tablets to bedtime, or keep the morning dose?**
+
+- *When:* Dose and deliver
+- *Options:* Take them when easiest to remember / Morning dose / Bedtime dose
+- *It depends on:* doses missed by time of day, night trips to the toilet on a diuretic, dizziness or falls at night, 24-hour readings, glaucoma, other tablets
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: high blood pressure in adults
+- *Documents:* [Cardiovascular outcomes in adults with hypertension with evening versus morning dosing of…](https://doi.org/10.1016/S0140-6736%2822%2901786-X) (2022)
+- <sub>`primar-328`, draft</sub>
+
 **🟡 Add another drug, or fix missed doses and interfering substances first?**
 
 - *When:* Monitor
@@ -1525,10 +1659,10 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Documents:* [The 2025 AHA/ACC Hypertension Guidelines: Key Updates, Historical Context, and Clinical…](https://doi.org/10.1007/s11886-026-02413-0) (2026)
 - <sub>`primar-027`, reviewed by an AI specialist</sub>
 
-**🟡 Switch an ACE inhibitor for a new dry cough, or look for another cause first?**
+**🔺 Switch an ACE inhibitor for a new dry cough, or look for another cause first?**
 
 - *When:* Monitor
-- *Options:* Switch to an angiotensin receptor blocker / Switch to another class / Continue and investigate the cough
+- *Options:* Switch to an angiotensin receptor blocker / Switch to another class / Continue and investigate the cough / Stop today and assess urgently for lip or tongue swelling
 - *It depends on:* when the cough began, smoking, recent infection, reflux or asthma, heart failure or kidney reason for the drug, any lip or tongue swelling
 - *AI today:* Early research
 - *Guidance to check:* ACC/AHA: high blood pressure in adults; ACCP: chronic cough in adults
@@ -1605,6 +1739,20 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>Infection in the clinic</b> (1)</summary>
+
+**🔺 Send an unwell adult with an infection from the clinic to hospital as possible sepsis?**
+
+- *When:* Triage
+- *Options:* Ambulance now with staff staying alongside / Same-day blood tests and recheck within hours / Treat at home with next-day review
+- *It depends on:* breathing rate and oxygen level, blood pressure and pulse, new confusion, little urine passed, immune suppression or recent chemotherapy, likely source
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign; CDC: sepsis
+- <sub>`primar-320`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Infection screening by risk</b> (5)</summary>
 
 **🟦 Add throat and rectal swabs to a urine test for gonorrhea and chlamydia?**
@@ -1656,6 +1804,20 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Guidance to check:* USPSTF: latent tuberculosis screening; CDC: tuberculosis testing
 - *Documents:* [Screening for Latent Tuberculosis Infection in Adults: US Preventive Services Task Force…](https://doi.org/10.1001/jama.2023.4899) (2023)
 - <sub>`primar-176`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Insurance refusal</b> (1)</summary>
+
+**🟡 Appeal, switch or find another route when an insurer refuses a prescribed drug or scan?**
+
+- *When:* Choose treatment
+- *Options:* Switch to an equal covered option / Appeal with records and a doctor-to-doctor call / Ask for an urgent review with a bridging supply
+- *It depends on:* reason given, harm from delay, equal option that is covered, treatments already tried and recorded, appeal deadline, patient's cost
+- *AI today:* Early research
+- *Guidance to check:* CMS: prior authorization and appeals
+- <sub>`primar-325`, draft</sub>
 
 </details>
 
@@ -1856,6 +2018,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *It depends on:* age at onset, relief with exercise, night waking, psoriasis or eye inflammation or bowel disease, blood tests and pelvis X-ray
 - *AI today:* Early research
 - *Guidance to check:* ACR/SAA/SPARTAN: axial spondyloarthritis; ACR: Appropriateness Criteria for inflammatory back pain
+- *Also faced in:* [Rheumatology](rheumatology.md)
 - <sub>`primar-191`, reviewed by an AI specialist</sub>
 
 **🟡 Which medicine, if any, for new low back pain when heat and movement are not enough?**
@@ -1925,6 +2088,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *It depends on:* days until the visit, infection excluded, diabetes, severity and lost function, effect on diagnosis, kidney or ulcer risk with anti-inflammatories
 - *AI today:* Early research
 - *Guidance to check:* ACR: treatment of rheumatoid arthritis; Local policy
+- *Also faced in:* [Rheumatology](rheumatology.md)
 - <sub>`primar-196`, reviewed by an AI specialist</sub>
 
 **🔺 Ask for an urgent rheumatology visit for new swollen joints, or recheck in a few weeks?**
@@ -1954,7 +2118,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 **🔺 Continue a new patient's long-term opioid or sedative while old records are checked?**
 
 - *When:* Monitor
-- *Options:* Short bridging supply with naloxone and early review / Take over the full plan / Assess for opioid use disorder and offer buprenorphine / Arrange direct handover to another prescriber
+- *Options:* Short bridging supply with naloxone and early review / Take over the full plan / Assess for opioid use disorder and offer buprenorphine / Begin a slow agreed taper
 - *It depends on:* prescription monitoring data, dose and last fill, both drugs together, withdrawal or overdose risk, pain diagnosis, pregnancy
 - *AI today:* Early research
 - *Guidance to check:* CDC: prescribing opioids for pain; ASAM: benzodiazepine tapering
@@ -2199,6 +2363,20 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>Overdue preventive care</b> (1)</summary>
+
+**🟡 Which overdue preventive step comes first when one visit cannot cover them all?**
+
+- *When:* Prevent and screen
+- *Options:* Treat smoking or blood pressure first / Give vaccines and mailed kits by standing order today / Patient's priority first and the rest booked
+- *It depends on:* expected benefit for this person, age and life expectancy, smoking and blood pressure, which steps are overdue, patient's own priority, steps a nurse or mailed kit can cover
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`primar-317`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Palpitations</b> (4)</summary>
 
 **🔺 Send a clinic patient with palpitations to emergency care or same-day cardiology?**
@@ -2244,12 +2422,12 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Patient message or result triage</b> (7)</summary>
+<summary><b>Patient message or result triage</b> (8)</summary>
 
 **🔺 Act tonight on a portal message or questionnaire that hints at suicidal thoughts?**
 
 - *When:* Triage
-- *Options:* Phone now and assess risk / Emergency services or welfare check / Crisis line details plus next-day visit
+- *Options:* Phone now and assess risk / Emergency services or welfare check / Mobile crisis team or emergency department tonight / Crisis line and next-day visit once a call shows low risk
 - *It depends on:* words used, plan and means, past attempts, alcohol or drugs, who is with the patient, time since sent
 - *AI today:* Early research
 - *Guidance to check:* VA/DoD: suicide risk assessment and management
@@ -2264,6 +2442,15 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`primar-219`, reviewed by an AI specialist</sub>
+
+**🔺 Which visit for a new adult symptom phoned in: office, video, nurse advice or emergency?**
+
+- *When:* Triage
+- *Options:* Emergency care now / Office visit today / Routine office visit within days / Video or phone visit, or nurse advice with a call back
+- *It depends on:* symptom and time of onset, warning signs, need for an exam or test, age and other illnesses, hearing, language or internet limits, transport
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`primar-322`, draft</sub>
 
 **🔺 Send a patient to hospital tonight for an abnormal lab result that arrives after the clinic closes?**
 
@@ -2351,7 +2538,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🔺 Treat community-acquired pneumonia at home or send to hospital?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Home antibiotics / Home with next-day review / Hospital
 - *It depends on:* pneumonia severity score, oxygen level, confusion, blood pressure, other illnesses, support at home
 - *AI today:* Validated tools
@@ -2468,7 +2655,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pregnancy</b> (5)</summary>
+<summary><b>Pregnancy</b> (6)</summary>
 
 **🟡 Book urgent specialist care or a routine first visit after a new positive pregnancy test?**
 
@@ -2507,6 +2694,17 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Guidance to check:* CDC: influenza antivirals in pregnancy; ACOG: influenza in pregnancy
 - *Documents:* [ACOG Committee Opinion No. 753: Assessment and Treatment of Pregnant Women With Suspected or…](https://doi.org/10.1097/aog.0000000000002872) (2018)
 - <sub>`primar-239`, reviewed by an AI specialist</sub>
+
+**🟡 Refer a well pregnant patient for counseling because her risk of depression is high?**
+
+- *When:* Risk and prognosis
+- *Options:* Preventive cognitive behavioral or interpersonal therapy / Repeat questionnaires with no referral / Full assessment because symptoms are present
+- *It depends on:* past depression, mild symptoms now, partner violence or little support, low income or young age, unplanned pregnancy, access and language
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: perinatal depression prevention; ACOG: perinatal mental health
+- *Documents:* [Interventions to Prevent Perinatal Depression: US Preventive Services Task Force…](https://doi.org/10.1001/jama.2019.0007) (2019)
+- *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
+- <sub>`primar-316`, draft</sub>
 
 **🔺 Which next step for a patient unsure about continuing a new pregnancy?**
 
@@ -2859,6 +3057,30 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>Specialist referral</b> (2)</summary>
+
+**🟡 Answer a specialist referral by electronic consult, or book a visit?**
+
+- *When:* Hand over and follow up
+- *Options:* Electronic consult with a written plan / Urgent visit / Routine visit after first tests / Redirect to a better-suited clinic
+- *It depends on:* question being asked, warning signs, tests already done, need for an exam or procedure, wait for a visit, language or internet limits
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Electronic consultations (E-consults) and their outcomes: a systematic review](https://doi.org/10.1093/jamia/ocz185) (2020)
+- <sub>`primar-329`, draft</sub>
+
+**🟡 Take a stable patient back from specialist follow-up into primary care?**
+
+- *When:* Hand over and follow up
+- *Options:* Return with a written plan and fast route back / Shared follow-up with named tasks / Stay with the specialist
+- *It depends on:* time stable, tests and drugs that need watching, who acts on results, relapse warning signs, route back to the specialist, patient's wish
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`primar-330`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Stopping cancer screening</b> (2)</summary>
 
 **🟡 Stop cervical screening at 65 when past tests are missing or incomplete?**
@@ -2917,7 +3139,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 - *When:* Choose treatment
 - *Options:* Wait and repeat in four to six weeks / Start a low dose now / No treatment and test in early pregnancy
-- *It depends on:* TSH on repeat, weeks able to wait, past miscarriage, fertility treatment planned, past thyroid disease, current thyroid drug
+- *It depends on:* TSH on repeat, weeks able to wait, past miscarriage, fertility treatment planned, thyroid antibodies, past thyroid disease
 - *AI today:* Early research
 - *Guidance to check:* ATA: thyroid disease in pregnancy; ACOG: thyroid disease in pregnancy
 - *Documents:* [Subclinical Hypothyroidism: Who Should Be Treated and Who Can Be Observed?](https://doi.org/10.7759/cureus.118302) (2026); [Subclinical hypothyroidism in the infertile female population: a guideline](https://doi.org/10.1016/j.fertnstert.2023.12.038) (2024)
@@ -3171,7 +3393,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🔺 Agree a tighter or looser A1c goal than usual in an adult with type 2 diabetes?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Agree a tighter goal / Keep the usual goal / Agree a looser goal
 - *It depends on:* years with diabetes, drugs that cause low glucose, heart, kidney or eye complications, life expectancy, pregnancy plans, support and preference
 - *AI today:* Early research
@@ -3181,7 +3403,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🔺 Recheck in a year or refer after a diabetic foot check in the clinic?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Yearly check with foot care advice / Podiatry with fitted shoes / Vascular tests / Same-day foot or emergency service
 - *It depends on:* loss of feeling, foot pulses, deformity or callus, past ulcer or amputation, kidney failure, open wound, heat or redness
 - *AI today:* Validated tools
@@ -3355,7 +3577,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 **🟡 Check for liver scarring in a heavy drinker whose liver enzymes are normal or slightly raised?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Fibrosis blood score first / Liver stiffness scan / Repeat enzymes after cutting down / Refer to liver clinic
 - *It depends on:* years and amount of drinking, platelet count, fibrosis blood score, diabetes and obesity, viral hepatitis, signs of liver disease
 - *AI today:* Validated tools
@@ -3384,7 +3606,23 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
-<summary><b>Urinary tract infection</b> (6)</summary>
+<summary><b>Unhealthy drug use</b> (1)</summary>
+
+**🟡 Ask every adult about drug use, or only when a clue appears?**
+
+- *When:* Prevent and screen
+- *Options:* Short questionnaire for all adults / Ask when a clue appears / Full assessment because use is already disclosed
+- *It depends on:* treatment service within reach, pregnancy and state reporting law, opioid or sedative prescribed, mental illness, privacy in the room, earlier answers
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: unhealthy drug use screening
+- *Documents:* [Screening for Unhealthy Drug Use: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2020.8020) (2020)
+- *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
+- <sub>`primar-319`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Urinary tract infection</b> (7)</summary>
 
 **🔺 Change the catheter before taking urine from a catheter user at home with a new fever?**
 
@@ -3437,6 +3675,16 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 - *Documents:* [Guidelines for the Prevention, Diagnosis, and Management of Urinary Tract Infections in…](https://doi.org/10.1001/jamanetworkopen.2024.44495) (2024); [Treatment of Antimicrobial Resistant Gram-Negative Infections](https://www.guidelinecentral.com/insights/aug-2026-idsa-treatmentofamrgramnegativeinfections-guideline-video/) (2026)
 - <sub>`primar-306`, reviewed by an AI specialist</sub>
 
+**🔺 Give a short or a longer antibiotic course to a woman with a kidney infection treated at home?**
+
+- *When:* Dose and deliver
+- *Options:* Short course with advice on when to call / Longer course for a slow response or weaker drug / Urgent scan or hospital review when not improving
+- *It depends on:* drug chosen and culture result, response by day three, pregnancy, immune suppression, stone or blockage, past relapse
+- *AI today:* Early research
+- *Guidance to check:* IDSA: complicated urinary tract infection; ACP: short-course antibiotics in common infections
+- *Documents:* [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines…](https://doi.org/10.1093/cid/ciaf462) (2026); [Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From…](https://doi.org/10.7326/M20-7355) (2021)
+- <sub>`primar-327`, draft</sub>
+
 **🟡 Switch antibiotics or look for another cause when bladder symptoms persist after treatment?**
 
 - *When:* Monitor
@@ -3475,6 +3723,20 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 </details>
 
 <details>
+<summary><b>Vague symptoms and cancer risk</b> (1)</summary>
+
+**🟡 Refer for fast cancer tests when several vague symptoms together raise the risk of cancer?**
+
+- *When:* Risk and prognosis
+- *Options:* Targeted tests led by the main symptom / Rapid diagnosis clinic or urgent specialist visit / Recheck in two to four weeks with a booked date
+- *It depends on:* age and smoking, weight loss, new tiredness or night sweats, bloating or lasting pain, raised platelets or new diabetes, family history, how often the patient has come back
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- <sub>`primar-314`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Vitamin supplements for prevention</b> (1)</summary>
 
 **🟡 Advise stopping a daily multivitamin, vitamin E or beta carotene taken to prevent disease?**
@@ -3491,18 +3753,18 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 
 ## Documents behind this page
 
-221 of 308 decisions name a document. When one of these changes, the decisions that use it need another look.
+233 of 329 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 169 documents</summary>
+<summary>See all 180 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [The American Diabetes Association Releases the Standards of Care in Diabetes-2027](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027) (2026) | ADA | 16 | AI saw it only in search results |
+| [The American Diabetes Association Releases the Standards of Care in Diabetes-2027](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027) (2026) | ADA | 17 | AI saw it only in search results |
 | [The 2025 AHA/ACC Hypertension Guidelines: Key Updates, Historical Context, and Clinical Implications](https://doi.org/10.1007/s11886-026-02413-0) (2026) | Review of AHA/ACC | 12 | AI opened the full text |
-| [2026 ACC/AHA multisociety Guideline on the Management of Dyslipidemia](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016) (2026) | ACC/AHA | 10 | AI saw it only in search results |
+| [2026 ACC/AHA multisociety Guideline on the Management of Dyslipidemia](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.016) (2026) | ACC/AHA | 11 | AI saw it only in search results |
+| [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 7 | AI opened the full text |
 | [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2025.05.007) (2025) | AHA/ACC | 6 | AI saw it only in search results |
-| [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 6 | AI opened the full text |
 | [Recommended Adult Immunization Schedule for ages 19 years or older, United States, 2025](https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html) (2025) | CDC | 5 | AI saw it only in search results |
 | [Colorectal cancer screening: An update to the American Cancer Society guideline, 2026](https://doi.org/10.3322/caac.70083) (2026) | ACS | 4 | AI read the summary |
 | [Tobacco Use Treatment: Synopsis of the 2026 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline](https://doi.org/10.7326/annals-26-01499) (2026) | VA/DoD | 4 | AI read the summary |
@@ -3519,6 +3781,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Subclinical Hypothyroidism: Who Should Be Treated and Who Can Be Observed?](https://doi.org/10.7759/cureus.118302) (2026) | Review | 3 | AI opened the full text |
 | [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 3 | AI saw it only in search results |
 | [2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee](https://doi.org/10.1002/art.41142) (2020) | ACR/Arthritis Foundation | 2 | AI read the summary |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 2 | AI opened the full text |
 | [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001356) (2025) | AHA/ACC | 2 | AI read the summary |
 | [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2026.06.017) (2026) | AHA/ACC and partners | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Acute Respiratory Illness in Immunocompetent Patients: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.014) (2025) | ACR | 2 | AI read the summary |
@@ -3533,6 +3796,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Clinical Guidance for Outpatients With Acute Respiratory Illness at Higher Risk of Severe COVID-19 and/or Influenza](https://cdc.gov/flu/hcp/clinical-guidance/testing-guidance-for-outpatient.html) | CDC | 2 | AI saw it only in search results |
 | [Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide: Provider Summary](https://www.healthquality.va.gov/guidelines/MH/srb/VADoD-CPG-Suicide-Risk-Provider-Summary-2024_Final_508.pdf) (2024) | VA/DoD | 2 | AI opened the full text |
 | [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 2 | AI read the summary |
+| [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI](https://doi.org/10.1093/cid/ciaf462) (2026) | IDSA | 2 | AI read the summary |
 | [Diagnosis and Treatment of Low Back Pain: Synopsis of the 2021 US Department of Veterans Affairs and US Department of Defense Clinical Practice Guideline](https://doi.org/10.1097/phm.0000000000002356) (2024) | VA/DoD | 2 | AI read the summary |
 | [First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older](https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older) (2026) | FDA | 2 | AI saw it only in search results |
 | [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 2 | AI read the summary |
@@ -3555,10 +3819,10 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [VA/DoD Clinical Practice Guideline for the Use of Opioids in the Management of Chronic Pain](https://www.healthquality.va.gov/guidelines/Pain/cot/VADoDOpioidsCPG.pdf) (2022) | VA/DoD | 2 | AI saw it only in search results |
 | [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s012) (2027) | ADA | 1 | AI read the summary |
 | [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis](https://doi.org/10.1089/thy.2016.0229) (2016) | ATA | 1 | AI read the summary |
+| [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000498) (2017) | ACC/AHA/HRS | 1 | AI saw it only in search results |
 | [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021) | ACC/AHA | 1 | AI opened the full text |
 | [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 1 | AI read the summary |
 | [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO): Indications for Metabolic and Bariatric Surgery](https://doi.org/10.1016/j.soard.2022.08.013) (2022) | ASMBS/IFSO | 1 | AI read the summary |
-| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
 | [2023 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for the Management of Headache](https://doi.org/10.7326/annals-24-00551) (2024) | VA/DoD | 1 | AI read the summary |
 | [2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults](https://doi.org/10.1093/cid/ciaf668) (2026) | IDSA | 1 | AI read the summary |
 | [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001423) (2026) | ACC/AHA | 1 | AI read the summary |
@@ -3589,9 +3853,11 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: diagnosis of venous thromboembolism](https://doi.org/10.1182/bloodadvances.2018024828) (2018) | ASH | 1 | AI read the summary |
 | [American Society of Hematology 2026 guidelines for diagnosis of iron deficiency](https://doi.org/10.1182/bloodadvances.2025015950) (2026) | ASH | 1 | AI opened the full text |
 | [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement: A Report of the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.05.037) (2026) | ACC | 1 | AI read the summary |
+| [Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians](https://doi.org/10.7326/M20-7355) (2021) | ACP | 1 | AI read the summary |
 | [As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1093/ajrccm/aamag577) (2027) | ATS | 1 | AI read the summary |
 | [Canadian Cardiovascular Society 2023 Guidelines on the Fitness to Drive](https://doi.org/10.1016/j.cjca.2023.09.033) (2024) | CCS | 1 | AI read the summary |
 | [Canadian clinical practice guidelines for the management of anxiety, posttraumatic stress and obsessive-compulsive disorders](https://doi.org/10.1186/1471-244x-14-s1-s1) (2014) | Anxiety Disorders Association of Canada | 1 | AI read the summary |
+| [Cardiovascular outcomes in adults with hypertension with evening versus morning dosing of usual antihypertensives in the UK (TIME study): a prospective, randomised, open-label, blinded-endpoint clinical trial](https://doi.org/10.1016/S0140-6736%2822%2901786-X) (2022) | TIME trial | 1 | AI read the summary |
 | [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury: Approved by ACEP Board of Directors, February 1, 2023 Clinical Policy Endorsed by the Emergency Nurses Association (April 5, 2023)](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023) | ACEP | 1 | AI read the summary |
 | [Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation](https://doi.org/10.1542/peds.2022-058859) (2022) | AAP | 1 | AI saw it only in search results |
 | [Clinical Practice Guideline for Diagnosis and Management of Faltering Weight](https://doi.org/10.1542/peds.2025-075764) (2026) | AAP/NASPGHAN | 1 | AI read the summary |
@@ -3599,12 +3865,15 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciy1121) (2019) | IDSA | 1 | AI read the summary |
 | [Clinical Practice Guideline for the Management of Chronic Insomnia Disorder and Obstructive Sleep Apnea](https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/CD/insomnia/I-OSA-CPG_2025-Guideline_final_20250915.pdf) (2025) | VA/DoD | 1 | AI opened the full text |
 | [Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)](https://doi.org/10.1177/0194599816689667) (2017) | AAO-HNS | 1 | AI read the summary |
-| [Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI](https://doi.org/10.1093/cid/ciaf462) (2026) | IDSA | 1 | AI read the summary |
 | [Clinical Screening and Diagnosis for Hepatitis C](https://www.cdc.gov/hepatitis/hcv/labtesting.htm) | CDC | 1 | AI saw it only in search results |
+| [Development and Validation of the American Heart Association's PREVENT Equations](https://doi.org/10.1161/CIRCULATIONAHA.123.067626) (2024) | AHA | 1 | AI read the summary |
 | [Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202507-1692st) (2026) | ATS | 1 | AI read the summary |
 | [Diagnosis and Management of Vulvar Skin Disorders: ACOG Practice Bulletin, Number 224](https://doi.org/10.1097/aog.0000000000003944) (2020) | ACOG | 1 | AI read the summary |
 | [Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000418) (2023) | AHA | 1 | AI read the summary |
+| [Dissecting racial bias in an algorithm used to manage the health of populations](https://doi.org/10.1126/science.aax2342) (2019) | Science study | 1 | AI read the summary |
+| [Early Colorectal Cancer Detected by Machine Learning Model Using Gender, Age, and Complete Blood Count Data](https://doi.org/10.1007/s10620-017-4722-8) (2017) | Validation study | 1 | AI read the summary |
 | [Early Detection of Prostate Cancer: AUA/SUO Guideline Part I: Prostate Cancer Screening](https://doi.org/10.1097/ju.0000000000003491) (2023) | AUA/SUO | 1 | AI opened the full text |
+| [Electronic consultations (E-consults) and their outcomes: a systematic review](https://doi.org/10.1093/jamia/ocz185) (2020) | Systematic review | 1 | AI read the summary |
 | [Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old](https://doi.org/10.1542/peds.2021-052228) (2021) | AAP | 1 | AI read the summary |
 | [FDA Approves First New Molecular Entity Under National Priority Voucher Program](https://fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA is requiring opioid pain medicine manufacturers to update prescribing information regarding long-term use](https://www.fda.gov/drugs/drug-safety-communications/fda-requiring-opioid-pain-medicine-manufacturers-update-prescribing-information-regarding-long-term) (2025) | FDA | 1 | AI saw it only in search results |
@@ -3613,11 +3882,13 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): Acute dizziness and vertigo in the emergency department](https://doi.org/10.1111/acem.14728) (2023) | SAEM | 1 | AI read the summary |
 | [Guidelines of care for the management of actinic keratosis](https://doi.org/10.1016/j.jaad.2021.02.082) (2021) | AAD | 1 | AI read the summary |
 | [Guidelines of care for the management of atopic dermatitis in adults with topical therapies](https://doi.org/10.1016/j.jaad.2022.12.029) (2023) | American Academy of Dermatology | 1 | AI read the summary |
+| [Health Care Hotspotting - A Randomized, Controlled Trial](https://doi.org/10.1056/NEJMsa1906848) (2020) | NEJM trial | 1 | AI read the summary |
 | [Hepatitis C Guidance 2023 Update: AASLD-IDSA Recommendations for Testing, Managing, and Treating Hepatitis C Virus Infection](https://doi.org/10.1093/cid/ciad319) (2023) | AASLD and IDSA | 1 | AI read the summary |
 | [Identification, Evaluation, and Management of Children With Autism Spectrum Disorder](https://doi.org/10.1542/peds.2019-3447) (2020) | AAP | 1 | AI read the summary |
 | [Implementing the 2023 Canadian Thoracic Society guideline on pharmacotherapy in patients with stable chronic obstructive pulmonary disease in primary care](https://doi.org/10.46747/cfp.7210610) (2026) | CTS | 1 | AI read the summary |
 | [Interventions for High Body Mass Index in Children and Adolescents: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.11146) (2024) | USPSTF | 1 | AI read the summary |
 | [Interventions to Prevent Falls in Community-Dwelling Older Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.8481) (2024) | USPSTF | 1 | AI read the summary |
+| [Interventions to Prevent Perinatal Depression: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2019.0007) (2019) | USPSTF | 1 | AI read the summary |
 | [Joint AAD-NPF Guidelines of care for the management and treatment of psoriasis with topical therapy and alternative medicine modalities for psoriasis severity measures](https://doi.org/10.1016/j.jaad.2020.07.087) (2021) | AAD/NPF | 1 | AI read the summary |
 | [KDOQI Commentary on the 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults](https://doi.org/10.1053/j.ajkd.2026.07.006) (2026) | KDOQI | 1 | AI read the summary |
 | [Management of opioid use disorder: 2024 update to the national clinical practice guideline](https://doi.org/10.1503/cmaj.241173) (2024) | CRISM (Canada) | 1 | AI opened the full text |
@@ -3642,6 +3913,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Screening for Abdominal Aortic Aneurysm: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2019.18928) (2019) | USPSTF | 1 | AI read the summary |
 | [Screening for Anxiety in Children and Adolescents: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2022.16936) (2022) | USPSTF | 1 | AI read the summary |
 | [Screening for Asymptomatic Carotid Artery Stenosis: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2020.26988) (2021) | USPSTF | 1 | AI read the summary |
+| [Screening for Atrial Fibrillation: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2021.23732) (2022) | USPSTF | 1 | AI read the summary |
 | [Screening for Chlamydia and Gonorrhea: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2021.14081) (2021) | USPSTF | 1 | AI read the summary |
 | [Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.9297) (2023) | USPSTF | 1 | AI read the summary |
 | [Screening for Depression and Suicide Risk in Children and Adolescents: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2022.16946) (2022) | USPSTF | 1 | AI read the summary |
@@ -3654,6 +3926,7 @@ AI could help a physician with 290 of these. The other 18 rest on human judgment
 | [Screening for Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2025.9009) (2025) | USPSTF | 1 | AI read the summary |
 | [Screening for Latent Tuberculosis Infection in Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.4899) (2023) | USPSTF | 1 | AI read the summary |
 | [Screening for Syphilis Infection During Pregnancy: US Preventive Services Task Force Reaffirmation Recommendation Statement](https://doi.org/10.1001/jama.2025.5009) (2025) | USPSTF | 1 | AI read the summary |
+| [Screening for Unhealthy Drug Use: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2020.8020) (2020) | USPSTF | 1 | AI read the summary |
 | [Screening for high-risk drinking and alcohol use disorder: update of the 2023 national clinical practice guideline](https://doi.org/10.1503/cmaj.251759) (2026) | CRISM (Canada) | 1 | AI opened the full text |
 | [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in Overweight and Obesity-2026](https://doi.org/10.1136/bmjdrc-2026-006247) (2026) | ADA Obesity Association | 1 | AI opened the full text |
 | [Subclinical hypothyroidism in the infertile female population: a guideline](https://doi.org/10.1016/j.fertnstert.2023.12.038) (2024) | ASRM | 1 | AI read the summary |

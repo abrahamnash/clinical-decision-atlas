@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/orthopedics-and-sports-medicine.md)
 
-**248 decisions across 63 clinical problems.** Open a problem to see its decisions, in order of care.
+**270 decisions across 69 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 2 · 🟡 AI recommends, physician decides: 84 · 🔺 AI informs, physician decides: 162
+🟦 AI acts, clinician checks: 2 · 🟡 AI recommends, physician decides: 97 · 🔺 AI informs, physician decides: 171
 
-AI could help a physician with 247 of these. The other 1 rest on human judgment.
+AI could help a physician with 269 of these. The other 1 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -56,7 +56,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>After joint replacement</b> (9)</summary>
+<summary><b>After joint replacement</b> (11)</summary>
 
 **🟡 Which cause to chase when a replaced knee still hurts and infection tests are clear?**
 
@@ -132,6 +132,24 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* MSIS: periprosthetic joint infection
 - <sub>`orthop-074`, reviewed by an AI specialist</sub>
+
+**🔺 Give antibiotic tablets for a red joint replacement wound, or test for deep infection first?**
+
+- *When:* Monitor
+- *Options:* Examine today and sample the joint before antibiotics / Antibiotics for clear skin infection with surgeon recheck within two days / Watch with daily photos when it is only bruising
+- *It depends on:* days since surgery, drainage, fever, rising pain or stiffness, C-reactive protein trend, edge of redness
+- *AI today:* Early research
+- *Guidance to check:* IDSA: prosthetic joint infection; AAOS: diagnosis and prevention of joint implant infection
+- <sub>`orthop-264`, draft</sub>
+
+**🟡 Lift movement limits early after hip replacement, or keep them for weeks?**
+
+- *When:* Monitor
+- *Options:* No limits from the first day / Limits for about six weeks / Longer limits with a brace for high risk
+- *It depends on:* surgical approach, past spine fusion, first or repeat operation, hip muscle strength, memory problems, bearing design
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-265`, draft</sub>
 
 **🟡 Send the patient home the same day after hip or knee replacement?**
 
@@ -219,7 +237,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Ankle sprain and tendon injury</b> (2)</summary>
+<summary><b>Ankle sprain and tendon injury</b> (3)</summary>
 
 **🟡 Which imaging for a suspected high ankle sprain when the first X-ray looks normal?**
 
@@ -239,6 +257,15 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* NATA: ankle sprains in athletes
 - *Documents:* [National Athletic Trainers' Association position statement: conservative management and…](https://doi.org/10.4085/1062-6050-48.4.02) (2013)
 - <sub>`orthop-081`, reviewed by an AI specialist</sub>
+
+**🔺 Rest, drill or graft a cartilage lesion of the ankle bone?**
+
+- *When:* Choose treatment
+- *Options:* Boot or activity limits with therapy / Keyhole removal and drilling / Fix a large bone fragment / Cartilage or bone graft
+- *It depends on:* lesion size and depth, loose fragment, cyst under the cartilage on CT, age, ankle looseness or tilt, months of rest tried
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-262`, draft</sub>
 
 </details>
 
@@ -316,6 +343,20 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Bone cyst in a child</b> (1)</summary>
+
+**🔺 Watch, inject or scrape out a bone cyst in a child?**
+
+- *When:* Choose treatment
+- *Options:* Watch with activity limits and X-rays / Injection or drilling / Scrape out and graft, with fixation if weak / Biopsy first when the image is not typical
+- *It depends on:* site such as upper arm or hip, fracture through the cyst, bone wall thickness, distance from the growth plate, fluid levels on MRI, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-261`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Bone or soft tissue mass</b> (6)</summary>
 
 **🟡 Refer a suspicious mass to a sarcoma center before anyone takes a biopsy?**
@@ -386,6 +427,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR: stress fracture imaging
 - *Documents:* [ACR Appropriateness Criteria® Stress (Fatigue-Insufficiency) Fracture Including Sacrum…](https://doi.org/10.1016/j.jacr.2024.08.019) (2024)
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`orthop-008`, reviewed by an AI specialist</sub>
 
 **🟡 Brace a teenage athlete's lower back stress fracture, or rest from sport alone?**
@@ -436,6 +478,20 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* Local policy
 - *Documents:* [International Delphi consensus on bone stress injuries in athletes](https://doi.org/10.1136/bjsports-2024-108616) (2025)
 - <sub>`orthop-095`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Bursitis</b> (1)</summary>
+
+**🟡 Needle a red, swollen elbow bursa before treating it as infected?**
+
+- *When:* Choose tests
+- *Options:* Sample fluid for cells, crystals and culture / Antibiotics without sampling and recheck within two days / Padding and rest when infection signs are absent
+- *It depends on:* fever, skin break or spreading redness, warmth, gout history, immune suppression, pain on small elbow movements
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-259`, draft</sub>
 
 </details>
 
@@ -501,7 +557,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Child bone and joint infection</b> (6)</summary>
+<summary><b>Child bone and joint infection</b> (5)</summary>
 
 **🔺 Start antibiotics before MRI and cultures in a child with suspected bone infection?**
 
@@ -512,16 +568,6 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* PIDS/IDSA: acute bone infection in children
 - *Documents:* [Clinical Practice Guideline by the Pediatric Infectious Diseases Society and the Infectious…](https://doi.org/10.1093/jpids/piab027) (2021)
 - <sub>`orthop-099`, reviewed by an AI specialist</sub>
-
-**🔺 Aspirate this feverish child's painful hip tonight, or watch for transient synovitis?**
-
-- *When:* Judge risk and stage
-- *Options:* Aspirate tonight / MRI tonight then decide / Observe with repeat examination and blood tests
-- *It depends on:* fever, refusal to bear weight, white cell count, C-reactive protein, joint fluid on ultrasound, age
-- *AI today:* Validated tools
-- *Guidance to check:* PIDS/IDSA: bacterial arthritis in children
-- *Documents:* [Clinical Practice Guideline by the Pediatric Infectious Diseases Society (PIDS) and the…](https://doi.org/10.1093/jpids/piad089) (2024)
-- <sub>`orthop-012`, reviewed by an AI specialist</sub>
 
 **🔺 Drain a bone abscess in a child, or continue antibiotics alone?**
 
@@ -621,7 +667,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Child forearm and leg fracture</b> (3)</summary>
+<summary><b>Child forearm and leg fracture</b> (4)</summary>
 
 **🟡 Order a CT for a teenager's ankle growth plate fracture before choosing cast or surgery?**
 
@@ -649,6 +695,15 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`orthop-107`, reviewed by an AI specialist</sub>
+
+**🟡 Scan for early growth arrest after a growth plate fracture, or follow with X-rays?**
+
+- *When:* Monitor
+- *Options:* X-rays at set intervals / MRI or CT of the growth plate now / Discharge with return advice when low risk
+- *It depends on:* site such as lower thigh or shin, displacement, break into the joint, years of growth left, new tilt or shortening, repeated reductions
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-266`, draft</sub>
 
 </details>
 
@@ -942,6 +997,20 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Exertional leg pain</b> (1)</summary>
+
+**🟡 Measure muscle pressures for a runner's tight, painful lower legs?**
+
+- *When:* Choose tests
+- *Options:* Training and running form change first / Pressure test before and after exercise / MRI for stress fracture / Artery scan after exercise
+- *It depends on:* pain onset and relief with rest, numbness or foot weakness, bone tenderness, pulses after exercise, training change, past leg surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-260`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Femur and tibia shaft fracture</b> (7)</summary>
 
 **🟡 Add thin-cut CT or MRI for a hidden femoral neck break before nailing a femoral shaft?**
@@ -1163,7 +1232,31 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Fracture not healing</b> (4)</summary>
+<summary><b>Fracture healed with metal in place</b> (1)</summary>
+
+**🟡 Remove plates, nails or screws after the fracture has healed, or leave them in?**
+
+- *When:* Monitor
+- *Options:* Leave in / Prove the metal is the cause with an injection or scan first / Remove
+- *It depends on:* pain at the metal, healing on X-ray or CT, growth left in a child, infection signs, nerve close to the metal, months since surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-267`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Fracture not healing</b> (5)</summary>
+
+**🔺 Is a nailed shin fracture unlikely enough to heal that repeat surgery should be planned early?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep watching with set X-rays to about six months / CT and infection tests now / Plan early repeat surgery
+- *It depends on:* weeks since nailing, bridging bone on X-ray, open fracture or flap, gap at the break, infection, compartment syndrome, smoking or diabetes
+- *AI today:* Validated tools
+- *Guidance to check:* ACR: delayed fracture healing imaging
+- *Documents:* [NURD 2.0: Prediction of tibial nonunion after intramedullary nail fixation at any time within…](https://doi.org/10.1016/j.injury.2020.12.024) (2021)
+- <sub>`orthop-252`, draft</sub>
 
 **🔺 Keep or remove the metal when a fracture is infected before it has healed?**
 
@@ -1251,6 +1344,20 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Front knee pain</b> (1)</summary>
+
+**🟡 Which first treatment for front knee pain without injury in an active person?**
+
+- *When:* Choose treatment
+- *Options:* Hip and thigh strengthening / Strengthening plus short-term taping or insoles / Cut running load first / Examine hip and image when warning signs exist
+- *It depends on:* pain on stairs and squatting, swelling or locking, hip and thigh strength, recent training jump, hip motion in a teenager, weeks of symptoms
+- *AI today:* Early research
+- *Guidance to check:* APTA: patellofemoral pain
+- <sub>`orthop-263`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Frozen shoulder</b> (1)</summary>
 
 **🟡 Inject, stretch the joint or release a frozen shoulder, or stay with exercise?**
@@ -1295,7 +1402,16 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hip fracture</b> (9)</summary>
+<summary><b>Hip fracture</b> (12)</summary>
+
+**🔺 Keep a hip fracture patient at a small hospital, or transfer for faster surgery?**
+
+- *When:* Triage
+- *Options:* Operate here within a day / Transfer today / Stabilize here with an agreed transfer time
+- *It depends on:* hours until surgery here and there, blood thinner, heart or lung disease needing ICU, fracture type and implants on hand, pain control, patient goals
+- *AI today:* Early research
+- *Guidance to check:* AAOS: hip fractures in older adults
+- <sub>`orthop-256`, draft</sub>
 
 **🔺 Order an MRI when hip X-rays look normal but an older adult cannot bear weight after a fall?**
 
@@ -1306,6 +1422,16 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ACR: acute hip pain imaging; AAOS: hip fractures in older adults
 - *Documents:* [ACR Appropriateness Criteria® Acute Hip Pain: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.039) (2025)
 - <sub>`orthop-025`, reviewed by an AI specialist</sub>
+
+**🟡 Is early death or confusion likely enough to put a hip fracture patient under shared geriatric care?**
+
+- *When:* Risk and prognosis
+- *Options:* Shared surgical and geriatric care from admission / Surgical ward with geriatric consultation when needed / Medical ward with surgical consultation
+- *It depends on:* age, memory and confusion, hemoglobin, heart lung or kidney disease, cancer, living in a care home, walking before the fall
+- *AI today:* Validated tools
+- *Guidance to check:* AAOS: hip fractures in older adults
+- *Documents:* [Prediction of Postoperative Outcomes Following Hip Fracture Surgery: Independent Validation…](https://doi.org/10.1016/j.jamda.2020.07.013) (2021); [Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients: A Systematic…](https://doi.org/10.1007/s00223-021-00913-5) (2022)
+- <sub>`orthop-249`, draft</sub>
 
 **🔺 Fix or replace the hip for an undisplaced femoral neck fracture in a frail older adult?**
 
@@ -1385,6 +1511,15 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`orthop-161`, reviewed by an AI specialist</sub>
 
+**🟡 Send home, to a rehabilitation hospital or to a nursing facility after hip fracture surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with therapy visits / Rehabilitation hospital / Skilled nursing facility
+- *It depends on:* walking and self-care before the fall, walking now, memory and confusion, help and stairs at home, medical needs, insurance cover
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation facility coverage
+- <sub>`orthop-269`, draft</sub>
+
 </details>
 
 <details>
@@ -1463,11 +1598,11 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 
 **🟡 Grade this hip MRI as a lesion likely to collapse, or as a small one safe to watch?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Plan joint-preserving surgery / Watch with repeat imaging / CT to look for early collapse
 - *It depends on:* share of femoral head involved, lesion under the weight-bearing dome, bone swelling on MRI, crescent line on X-ray or CT, continued steroid use, pain
 - *AI today:* Validated tools
-- *Guidance to check:* AAOS: osteonecrosis of the femoral head; ACR: osteonecrosis imaging
+- *Guidance to check:* ACR: osteonecrosis imaging
 - <sub>`orthop-060`, reviewed by an AI specialist</sub>
 
 **🔺 Offer core decompression before the femoral head collapses, or watch and wait?**
@@ -1476,7 +1611,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Options:* Core decompression / Observation with repeat imaging / Core decompression with bone marrow cells or graft / Rotational osteotomy
 - *It depends on:* stage and lesion size, symptoms, age, cause still active such as steroids, opposite hip status, patient goals
 - *AI today:* Early research
-- *Guidance to check:* AAOS: osteonecrosis of the femoral head
+- *Guidance to check:* Local policy
 - <sub>`orthop-061`, reviewed by an AI specialist</sub>
 
 **🔺 Replace the hip, or try to save it, in a young adult whose femoral head has collapsed?**
@@ -1485,7 +1620,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Options:* Total hip replacement / Vascularized bone graft or osteotomy / Pain control and delay
 - *It depends on:* depth of collapse, socket cartilage damage, age, pain and function, cause such as sickle cell or steroids, expected implant life
 - *AI today:* Early research
-- *Guidance to check:* AAOS: osteonecrosis of the femoral head; ACR (rheumatology)/AAHKS: timing of joint replacement
+- *Guidance to check:* ACR (rheumatology)/AAHKS: timing of joint replacement
 - *Documents:* [2023 American College of Rheumatology and American Association of Hip and Knee Surgeons…](https://doi.org/10.1016/j.arth.2023.09.003) (2023)
 - <sub>`orthop-062`, reviewed by an AI specialist</sub>
 
@@ -1577,7 +1712,16 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Knee osteoarthritis</b> (8)</summary>
+<summary><b>Knee osteoarthritis</b> (9)</summary>
+
+**🔺 Is lasting pain after knee replacement likely enough to change the plan before surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Go ahead after an honest talk about likely benefit / Treat mood, opioid use or widespread pain first / Continue care without surgery
+- *It depends on:* X-ray severity, pain at many body sites, long-term opioid use, anxiety or depression, past knee surgery, expectations
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-253`, draft</sub>
 
 **🟡 Add a weight loss medicine to exercise for painful knee arthritis with obesity?**
 
@@ -1601,8 +1745,8 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 **🔺 Go ahead with knee replacement now, or delay for further non-surgical care?**
 
 - *When:* Choose treatment
-- *Options:* Replace now / Delay to improve a risk factor / Structured exercise program first / Partial knee replacement / Refer for second opinion
-- *It depends on:* pain and function, X-ray severity, treatments tried, weight, diabetes control, nicotine use, depression, patient goals
+- *Options:* Replace now / Short delay with a set target to improve a risk factor / Structured exercise, weight care and medicines first
+- *It depends on:* pain and function, X-ray severity, treatments tried, weight, diabetes control and nicotine use, depression, patient goals
 - *AI today:* Early research
 - *Guidance to check:* ACR (rheumatology)/AAHKS: timing of joint replacement; AAOS: surgical management of knee osteoarthritis
 - *Documents:* [2023 American College of Rheumatology and American Association of Hip and Knee Surgeons…](https://doi.org/10.1016/j.arth.2023.09.003) (2023)
@@ -1699,7 +1843,17 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Metastatic bone disease</b> (1)</summary>
+<summary><b>Metastatic bone disease</b> (2)</summary>
+
+**🔺 Is survival likely long enough to justify a durable implant for a limb broken by cancer?**
+
+- *When:* Risk and prognosis
+- *Options:* Nail or plate for quick use of the limb / Durable joint or bone replacement / Splint, radiation and comfort care without surgery
+- *It depends on:* tumor type and drug options left, organ spread, daily function, hemoglobin and albumin, number of bone sites, bone left near the joint, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* MSTS: metastatic disease of the femur
+- *Documents:* [External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients…](https://doi.org/10.1097/CORR.0000000000003955) (2026)
+- <sub>`orthop-250`, draft</sub>
 
 **🔺 Stabilize a femur weakened by metastasis before it breaks, or give radiation first?**
 
@@ -1710,6 +1864,21 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* MSTS: metastatic disease of the femur
 - *Documents:* [AAOS Clinical Practice Guideline Summary: Treatment of Metastatic Carcinoma and Myeloma of the…](https://doi.org/10.5435/jaaos-d-21-00888) (2023)
 - <sub>`orthop-034`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Muscle strain</b> (1)</summary>
+
+**🟡 Let an athlete sprint again after a hamstring strain?**
+
+- *When:* Hand over and follow up
+- *Options:* Graded return to full sprinting / More strength and running drills, then retest / MRI and surgical review for a tendon tear
+- *It depends on:* pain on palpation and stretch, strength compared with the other leg, sprint drills completed, past hamstring strain, bruising or tendon tear signs, weeks since injury
+- *AI today:* Early research
+- *Guidance to check:* APTA: hamstring strain injury
+- *Documents:* [Hamstring Strain Injury in Athletes](https://doi.org/10.2519/jospt.2022.0301) (2022)
+- <sub>`orthop-271`, draft</sub>
 
 </details>
 
@@ -2011,7 +2180,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Planning joint replacement</b> (8)</summary>
+<summary><b>Planning joint replacement</b> (10)</summary>
 
 **🟡 Screen for and clear staph from the nose and skin before joint replacement?**
 
@@ -2024,13 +2193,32 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 
 **🔺 Postpone joint replacement to improve blood sugar, smoking or weight?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed as booked / Short delay with a set target / Refer to an optimization clinic
 - *It depends on:* A1c, body mass index, smoking, anemia, nutrition, disability from waiting
 - *AI today:* Early research
 - *Guidance to check:* ACR (rheumatology)/AAHKS: timing of joint replacement
 - *Documents:* [2023 American College of Rheumatology and American Association of Hip and Knee Surgeons…](https://doi.org/10.1016/j.arth.2023.09.003) (2023)
 - <sub>`orthop-039`, reviewed by an AI specialist</sub>
+
+**🟡 Is a facility stay likely enough after joint replacement to arrange it before surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Plan home with outpatient or home exercise / Plan home with nursing and therapy visits / Reserve a rehabilitation or nursing facility bed
+- *It depends on:* age, walking distance and aid used, help at home, home support services, other illness, patient expectation
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Arthroplasty Care Redesign Impacts the Predictive Accuracy of the Risk Assessment and…](https://doi.org/10.1016/j.arth.2019.06.035) (2019)
+- <sub>`orthop-254`, draft</sub>
+
+**🔺 Move a patient up the waiting list for hip or knee replacement?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep the place with a set review date / Move up as urgent / Offer an earlier slot with another surgeon or center
+- *It depends on:* pain at rest, loss of work or caring role, falls or loss of independence, fast bone loss on X-ray, opioid use while waiting, months waited
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-255`, draft</sub>
 
 **🔺 Offer joint replacement to a frail older adult, or focus on comfort and walking aids?**
 
@@ -2136,7 +2324,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 
 **🔺 Put the new joint in now, or wait longer with the antibiotic spacer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Implant the new joint now / Repeat joint fluid test first / Exchange the spacer and treat again / Keep the spacer for good in a frail patient
 - *It depends on:* wound healing, trend of inflammation markers, germ, repeat joint fluid result, nutrition and diabetes, bone loss
 - *AI today:* Early research
@@ -2177,7 +2365,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Rotator cuff tear</b> (4)</summary>
+<summary><b>Rotator cuff tear</b> (5)</summary>
 
 **🟡 Which scan to confirm a suspected rotator cuff tear?**
 
@@ -2188,6 +2376,16 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* AAOS: rotator cuff injuries; ACR: chronic shoulder pain imaging
 - *Documents:* [(Interpretation of the 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of…](https://doi.org/10.7507/1002-1892.202511084) (2026); [ACR Appropriateness Criteria® Chronic Shoulder Pain: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.017) (2023)
 - <sub>`orthop-213`, reviewed by an AI specialist</sub>
+
+**🔺 Is the tendon likely enough to heal to offer repair of a large, long-standing cuff tear?**
+
+- *When:* Risk and prognosis
+- *Options:* Exercise therapy with or without injection / Repair / Repair with a graft patch / Reverse shoulder replacement
+- *It depends on:* tear size and pull-back, fatty change in the muscle on MRI, age over 70, bone density, heavy work, smoking or diabetes
+- *AI today:* Validated tools
+- *Guidance to check:* AAOS: rotator cuff injuries
+- *Documents:* [The Rotator Cuff Healing Index: A New Scoring System to Predict Rotator Cuff Healing After…](https://doi.org/10.1177/0363546518810763) (2019)
+- <sub>`orthop-251`, draft</sub>
 
 **🔺 Repair a full-thickness rotator cuff tear early, or try exercise therapy first?**
 
@@ -2203,7 +2401,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 **🔺 Repair a high-grade partial cuff tear, or keep going with exercise?**
 
 - *When:* Choose treatment
-- *Options:* Continue exercise therapy / Complete the tear and repair / Repair in place / Trim the tendon without repair
+- *Options:* Continue exercise therapy with or without injection / Repair in place or after completing the tear / Collagen patch over the tendon / Trim the tendon without repair
 - *It depends on:* share of tendon thickness torn, months of exercise tried, age and work demands, joint or outer side of the tendon, sudden injury, overhead sport
 - *AI today:* Early research
 - *Guidance to check:* AAOS: rotator cuff injuries
@@ -2223,7 +2421,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Scoliosis in children</b> (6)</summary>
+<summary><b>Scoliosis in children</b> (7)</summary>
 
 **🟡 Order a spine MRI before treating a child's scoliosis as the common type?**
 
@@ -2281,10 +2479,29 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`orthop-220`, reviewed by an AI specialist</sub>
 
+**🟡 Stop or wean the scoliosis brace as growth ends?**
+
+- *When:* Monitor
+- *Options:* Stop now with follow-up X-rays / Wean over months / Continue full-time and recheck
+- *It depends on:* bone maturity stage, height gain in recent months, months since first period, curve size and change, hours worn
+- *AI today:* Early research
+- *Guidance to check:* Scoliosis Research Society: adolescent idiopathic scoliosis
+- *Documents:* [Scoliosis Research Society survey: brace management in adolescent idiopathic scoliosis](https://doi.org/10.1007/s43390-020-00265-4) (2021)
+- <sub>`orthop-268`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Shoulder and collarbone fracture</b> (6)</summary>
+<summary><b>Shoulder and collarbone fracture</b> (7)</summary>
+
+**🔺 Send a collarbone pushed behind the breastbone straight to a center with chest surgeons?**
+
+- *When:* Triage
+- *Options:* CT here now, then urgent transfer / Transfer now with airway support / Reduce in the operating room here with a chest surgeon ready
+- *It depends on:* trouble breathing or swallowing, arm swelling or weak pulse, hours since injury, age under 25 with open growth plate, CT finding, chest surgeon on site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`orthop-257`, draft</sub>
 
 **🔺 Brace or operate on a broken humeral shaft?**
 
@@ -2508,7 +2725,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 
 **🔺 Admit tonight and stop all weight-bearing for a teenager with a slipped hip growth plate?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Admit tonight for urgent surgery / Transfer tonight without weight-bearing / Admit on bed rest with surgery next day if stable
 - *It depends on:* ability to walk even with crutches, symptom duration, slip on frog-leg view, sudden worsening, opposite hip pain, transport options
 - *AI today:* Early research
@@ -2549,7 +2766,7 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Sports injury prevention</b> (1)</summary>
+<summary><b>Sports injury prevention</b> (2)</summary>
 
 **🟦 Prescribe a neuromuscular warm-up program to a young athlete to prevent knee ligament injury?**
 
@@ -2561,10 +2778,19 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Documents:* [American Academy of Orthopaedic Surgeons Clinical Practice Guideline Summary: Management of…](https://doi.org/10.5435/jaaos-d-22-01020) (2023)
 - <sub>`orthop-065`, reviewed by an AI specialist</sub>
 
+**🟡 Cut a young pitcher's throwing or rest for months to prevent arm injury?**
+
+- *When:* Prevent and screen
+- *Options:* Continue within age limits / Cut innings and stop at tiredness / Take several months off throwing / Examine first when pain is present
+- *It depends on:* age, pitches per game and per year, months off each year, arm tiredness or pain, pitching for several teams, also playing catcher
+- *AI today:* Early research
+- *Guidance to check:* AMSSM: overuse injuries in youth sports
+- <sub>`orthop-258`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Suspected limb fracture</b> (3)</summary>
+<summary><b>Suspected limb fracture</b> (4)</summary>
 
 **🟡 Get an early MRI for wrist pain over the scaphoid when the first X-ray is normal?**
 
@@ -2594,6 +2820,16 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ACR: acute hand and wrist trauma imaging; ACR: acute ankle trauma imaging
 - *Documents:* [BoneView 1.1-US 510(k) K222176](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222176.pdf) (2023)
 - <sub>`orthop-052`, reviewed by an AI specialist</sub>
+
+**🟡 Discharge a simple, stable fracture with self-care advice, or book a fracture clinic visit?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with written advice and a helpline / Phone or video review by the fracture team / Fracture clinic visit within days
+- *It depends on:* fracture site and pattern, displacement, open wound or numbness, open growth plates, diabetes with nerve damage, ability to follow advice
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [The clinical and cost effectiveness of a virtual fracture clinic service: An interrupted time…](https://doi.org/10.1302/2046-3758.65.BJR-2017-0330.R1) (2017)
+- <sub>`orthop-270`, draft</sub>
 
 </details>
 
@@ -2708,10 +2944,10 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 
 ## Documents behind this page
 
-132 of 248 decisions name a document. When one of these changes, the decisions that use it need another look.
+139 of 270 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 95 documents</summary>
+<summary>See all 103 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2739,12 +2975,12 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 | [ACR Appropriateness Criteria® Management of Vertebral Compression Fractures: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.015) (2023) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Stress (Fatigue-Insufficiency) Fracture Including Sacrum Excluding Other Vertebrae: 2024 Update](https://doi.org/10.1016/j.jacr.2024.08.019) (2024) | ACR | 2 | AI read the summary |
 | [American Academy of Orthopaedic Surgeons/ASSH Clinical Practice Guideline Summary Management of Carpal Tunnel Syndrome](https://doi.org/10.5435/jaaos-d-24-01179) (2025) | AAOS/ASSH | 2 | AI opened the full text |
-| [Clinical Practice Guideline by the Pediatric Infectious Diseases Society (PIDS) and the Infectious Diseases Society of America (IDSA): 2023 Guideline on Diagnosis and Management of Acute Bacterial Arthritis in Pediatrics](https://doi.org/10.1093/jpids/piad089) (2024) | PIDS/IDSA | 2 | AI read the summary |
 | [Consensus statement on the treatment of proximal humerus fractures: a Delphi approach by the Neer Circle of the American Shoulder and Elbow Surgeons](https://doi.org/10.1016/j.jse.2024.12.005) (2025) | ASES | 2 | AI read the summary |
 | [Guideline summary review: an evidence-based clinical guideline for the diagnosis and treatment of adults with osteoporotic vertebral compression fractures](https://doi.org/10.1016/j.spinee.2025.01.016) (2025) | NASS | 2 | AI read the summary |
 | [Management of first-time patellar dislocation: The ESSKA 2024 formal consensus-Part 2](https://doi.org/10.1002/ksa.12637) (2025) | ESSKA | 2 | AI read the summary |
 | [Progressive Collapsing Foot Deformity: Consensus on Goals for Operative Correction](https://doi.org/10.1177/1071100720950759) (2020) | Expert consensus (Foot Ankle Int) | 2 | AI read the summary |
 | [Rotator Cuff Consensus Part III: Reverse Total Shoulder Arthroplasty, Revisions, Rehabilitation, and Follow-Up-An International Consensus Expert Statement](https://doi.org/10.1002/arj.70367) (2026) | International expert consensus | 2 | AI read the summary |
+| [Scoliosis Research Society survey: brace management in adolescent idiopathic scoliosis](https://doi.org/10.1007/s43390-020-00265-4) (2021) | SRS | 2 | AI read the summary |
 | [The clinician's guide to prevention and treatment of osteoporosis](https://doi.org/10.1007/s00198-021-05900-y) (2022) | BHOF | 2 | AI opened the full text |
 | [2022 American College of Rheumatology/American Association of Hip and Knee Surgeons Guideline for the Perioperative Management of Antirheumatic Medication in Patients With Rheumatic Diseases Undergoing Elective Total Hip or Total Knee Arthroplasty](https://doi.org/10.1002/art.42140) (2022) | ACR/AAHKS | 1 | AI read the summary |
 | [2023 ACC Expert Consensus Decision Pathway on Comprehensive Multidisciplinary Care for the Patient With Cardiac Amyloidosis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2022.11.022) (2023) | ACC | 1 | AI saw it only in search results |
@@ -2770,10 +3006,12 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 | [American Academy of Orthopaedic Surgeons Technology Overview Summary: Platelet-Rich Plasma (PRP) for Knee Osteoarthritis](https://doi.org/10.5435/jaaos-d-23-00957) (2024) | AAOS | 1 | AI read the summary |
 | [American Academy of Orthopaedic Surgeons/Major Extremity Trauma and Rehabilitation Consortium Appropriate Use Criteria: Pharmacologic, Physical, and Cognitive Pain Alleviation for Musculoskeletal Extremity/Pelvis Surgery](https://doi.org/10.5435/jaaos-d-23-00166) (2023) | AAOS/METRC | 1 | AI read the summary |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: diagnosis of venous thromboembolism](https://doi.org/10.1182/bloodadvances.2018024828) (2018) | ASH | 1 | AI read the summary |
+| [Arthroplasty Care Redesign Impacts the Predictive Accuracy of the Risk Assessment and Prediction Tool](https://doi.org/10.1016/j.arth.2019.06.035) (2019) | Single US institution cohort (J Arthroplasty) | 1 | AI read the summary |
 | [Assessing Comparator Interventions in Trials in People With Plantar Heel Pain: A Scoping Review of Usual Care and Guideline Concordance](https://doi.org/10.2519/jospt.2026.14309) (2026) | J Orthop Sports Phys Ther (review of APTA guidance) | 1 | AI read the summary |
 | [Assessment and treatment of nonsurgical thumb carpometacarpal joint osteoarthritis: A modified Delphi-based consensus paper of the American Society of Hand Therapists](https://doi.org/10.1016/j.jht.2023.08.008) (2023) | American Society of Hand Therapists | 1 | AI read the summary |
 | [Best Practices and Current Care Concepts in Prehospital Care of the Spine-Injured Athlete in American Tackle Football March 2-3, 2019; Atlanta, GA](https://doi.org/10.4085/1062-6050-430-19) (2020) | Spine Injury in Sport Group | 1 | AI read the summary |
 | [BoneView 1.1-US 510(k) K222176](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222176.pdf) (2023) | FDA | 1 | AI saw it only in search results |
+| [Clinical Practice Guideline by the Pediatric Infectious Diseases Society (PIDS) and the Infectious Diseases Society of America (IDSA): 2023 Guideline on Diagnosis and Management of Acute Bacterial Arthritis in Pediatrics](https://doi.org/10.1093/jpids/piad089) (2024) | PIDS/IDSA | 1 | AI read the summary |
 | [Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciy1121) (2019) | IDSA | 1 | AI read the summary |
 | [Clinical consensus recommendations for the non-surgical treatment of children with Perthes' disease in the UK](https://doi.org/10.1302/0301-620x.106b5.bjj-2023-1283.r1) (2024) | British children's orthopedic experts | 1 | AI read the summary |
 | [Clinical effectiveness of early surgical fixation versus cast immobilization for adults with a scaphoid waist fracture: five-year follow-up of the Scaphoid Waist Internal Fixation for Fractures Trial](https://doi.org/10.1302/0301-620x.108b1.bjj-2025-0122.r1) (2026) | Trial (Bone Joint J) | 1 | AI read the summary |
@@ -2782,30 +3020,36 @@ AI could help a physician with 247 of these. The other 1 rest on human judgment.
 | [Consensus-Based Guidelines for Management of First-Time Patellar Dislocation in Adolescents](https://doi.org/10.1097/bpo.0000000000002616) (2024) | PRiSM | 1 | AI read the summary |
 | [Considerations for Long-Term Suppression When Debridement, Antibiotics, and Implant Retention or No Surgery Performed](https://academic.oup.com/view-large/446456690) | Oxford Academic (table) | 1 | AI saw it only in search results |
 | [Current consensus and clinical approach to fragility fractures of the pelvis: an international survey of expert opinion](https://doi.org/10.1097/oi9.0000000000000293) (2023) | International Orthopaedic Trauma Association survey | 1 | AI read the summary |
+| [Effects of Orthogeriatric Care Models on Outcomes of Hip Fracture Patients: A Systematic Review and Meta-Analysis](https://doi.org/10.1007/s00223-021-00913-5) (2022) | Systematic review (Calcif Tissue Int) | 1 | AI read the summary |
 | [Efficacy and safety of non-steroidal anti-inflammatory drugs (NSAIDs) for the treatment of acute pain after orthopedic trauma: a practice management guideline from the Eastern Association for the Surgery of Trauma and the Orthopedic Trauma Association](https://doi.org/10.1136/tsaco-2022-001056) (2023) | EAST/OTA | 1 | AI opened the full text |
 | [Elbow Ulnar Collateral Ligament Tears: A Modified Consensus Statement](https://doi.org/10.1016/j.arthro.2022.12.033) (2023) | International expert group | 1 | AI read the summary |
 | [Evaluating Young Children With Fractures for Child Abuse: Clinical Report](https://doi.org/10.1542/peds.2024-070074) (2025) | AAP | 1 | AI read the summary |
+| [External Evaluation Reveals Reduced Performance of the PathFX Survival Model in 1018 Patients With Extremity Metastases](https://doi.org/10.1097/CORR.0000000000003955) (2026) | Clinical Orthopaedics and Related Research study | 1 | AI read the summary |
 | [FDA approves drug for pediatric patients with most common form of dwarfism](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-pediatric-patients-most-common-form-dwarfism) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA approves pimicotinib symptomatic tenosynovial giant cell tumor](https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor) (2026) | FDA (reported by ONS) | 1 | AI saw it only in search results |
 | [Guideline summary review: an evidence-based clinical guideline for the diagnosis and treatment of adults with neoplastic vertebral fractures](https://doi.org/10.1016/j.spinee.2025.03.019) (2025) | NASS | 1 | AI read the summary |
+| [Hamstring Strain Injury in Athletes](https://doi.org/10.2519/jospt.2022.0301) (2022) | APTA (J Orthop Sports Phys Ther) | 1 | AI read the summary |
 | [IWGDF/IDSA Guidelines on the Diagnosis and Treatment of Diabetes-related Foot Infections (IWGDF/IDSA 2023)](https://doi.org/10.1093/cid/ciad527) (2023) | IWGDF/IDSA | 1 | AI read the summary |
 | [Intra-articular Hyaluronic Acid for Knee Osteoarthritis: Stabilizing Utilization Trends Amid Conflicting Clinical Practice Guidelines](https://doi.org/10.2106/jbjs.oa.25.00335) (2026) | JB JS Open Access (review of AAOS and VA/DoD guidance) | 1 | AI read the summary |
+| [NURD 2.0: Prediction of tibial nonunion after intramedullary nail fixation at any time within 3 months after injury](https://doi.org/10.1016/j.injury.2020.12.024) (2021) | US trauma center cohort (Injury) | 1 | AI read the summary |
 | [National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses](https://doi.org/10.4085/1062-6050-50.9.07) (2015) | NATA | 1 | AI read the summary |
 | [National Athletic Trainers' Association position statement: conservative management and prevention of ankle sprains in athletes](https://doi.org/10.4085/1062-6050-48.4.02) (2013) | NATA | 1 | AI read the summary |
 | [Non-operative treatment of idiopathic scoliosis using physiotherapeutic scoliosis-specific exercises (PSSE): a state-of-the-art-review on behalf of scoliosis research society (SRS) comprehensive care committee](https://doi.org/10.1007/s43390-026-01576-8) (2026) | SRS | 1 | AI read the summary |
 | [Patient-Reported and Functional Outcomes After Revision Amputation and Replantation of Digit Amputations: The FRANCHISE Multicenter International Retrospective Cohort Study](https://doi.org/10.1001/jamasurg.2019.0418) (2019) | Trial group (JAMA Surgery) | 1 | AI read the summary |
 | [Perspective: Nordic perspective on the International Consensus Meeting, Istanbul, May 8-10, 2025](https://doi.org/10.2340/17453674.2026.46432) (2026) | Nordic Orthopaedic Federation on International Consensus Meeting | 1 | AI saw it only in search results |
 | [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciu444) (2014) | IDSA | 1 | AI read the summary |
+| [Prediction of Postoperative Outcomes Following Hip Fracture Surgery: Independent Validation and Recalibration of the Nottingham Hip Fracture Score](https://doi.org/10.1016/j.jamda.2020.07.013) (2021) | Northumbria hip fracture cohort | 1 | AI read the summary |
 | [Prehospital management of exertional heat stroke at sports competitions: International Olympic Committee Adverse Weather Impact Expert Working Group for the Olympic Games Tokyo 2020](https://doi.org/10.1136/bjsports-2020-103854) (2021) | IOC | 1 | AI read the summary |
 | [Proceedings from the 2025 International Consensus Meeting on Orthopedic Infections: the definition of shoulder periprosthetic joint infection](https://doi.org/10.1016/j.jse.2026.09.016) (2026) | International Consensus Meeting | 1 | AI read the summary |
 | [Review of the scientific rationale, development and validation of the International Olympic Committee Relative Energy Deficiency in Sport Clinical Assessment Tool: V.2 (IOC REDs CAT2)-by a subgroup of the IOC consensus on REDs](https://doi.org/10.1136/bjsports-2023-106914) (2023) | IOC | 1 | AI read the summary |
 | [Safety Communications (list; Hintermann Series H3 Total Ankle Replacement update)](https://www.fda.gov/MedicalDevices/Safety/AlertsandNotices/) (2026) | FDA | 1 | AI saw it only in search results |
-| [Scoliosis Research Society survey: brace management in adolescent idiopathic scoliosis](https://doi.org/10.1007/s43390-020-00265-4) (2021) | SRS | 1 | AI read the summary |
 | [Screening for Osteoporosis to Prevent Fractures: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.27154) (2025) | USPSTF | 1 | AI read the summary |
 | [Society of Interventional Radiology Clinical Practice Guideline for Inferior Vena Cava Filters in the Treatment of Patients with Venous Thromboembolic Disease: Developed in collaboration with the American College of Cardiology, American College of Chest Physicians, American College of Surgeons Committee on Trauma, American Heart Association, Society for Vascular Surgery, and Society for Vascular Medicine](https://doi.org/10.1016/j.jvir.2020.06.014) (2020) | SIR | 1 | AI read the summary |
 | [Society of Interventional Radiology Position Statement on Genicular Artery Embolization for Symptomatic Knee Osteoarthritis](https://doi.org/10.1016/j.jvir.2026.108803) (2026) | SIR | 1 | AI read the summary |
 | [Surgery versus cast immobilisation for adults with a bicortical fracture of the scaphoid waist (SWIFFT): a pragmatic, multicentre, open-label, randomised superiority trial](https://doi.org/10.1016/s0140-6736%2820%2930931-4) (2020) | Trial (Lancet) | 1 | AI read the summary |
 | [The American College of Foot and Ankle Surgeons® Clinical Consensus Statement: Hallux Valgus](https://doi.org/10.1053/j.jfas.2021.08.011) (2022) | ACFAS | 1 | AI saw it only in search results |
+| [The Rotator Cuff Healing Index: A New Scoring System to Predict Rotator Cuff Healing After Surgical Repair](https://doi.org/10.1177/0363546518810763) (2019) | Single-surgeon cohort (Am J Sports Med) | 1 | AI read the summary |
+| [The clinical and cost effectiveness of a virtual fracture clinic service: An interrupted time series analysis and before-and-after comparison](https://doi.org/10.1302/2046-3758.65.BJR-2017-0330.R1) (2017) | London hospital study (Bone Joint Res) | 1 | AI read the summary |
 | [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015) | AAP | 1 | AI read the summary |
 | [Ultrasonography of Superficial Soft-Tissue Masses: Society of Radiologists in Ultrasound Consensus Conference Statement](https://doi.org/10.1148/radiol.211101) (2022) | Society of Radiologists in Ultrasound | 1 | AI read the summary |
 | [Which International Consensus Meeting Preoperative Minor Criteria is the Most Accurate Marker for the Diagnosis of Periprosthetic Joint Infection in Hip and Knee Arthroplasty?](https://doi.org/10.1016/j.arth.2021.06.030) (2021) | J Arthroplasty (test of 2018 consensus criteria) | 1 | AI read the summary |
@@ -2820,6 +3064,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Delay elective major surgery to treat anemia found at the preoperative visit? ([Anesthesia and pain](anesthesia-and-pain.md))
 - Give tranexamic acid before major surgery to a patient with a past clot, stent or seizures? ([Anesthesia and pain](anesthesia-and-pain.md))
 - Give an antibiotic before dental work because of a hip or knee replacement? ([Dental and oral health](dental-and-oral-health.md))
+- Aspirate the hip or observe when a limping child might have a joint infection? ([Emergency medicine](emergency-medicine.md))
 - Order CT angiography when pulses are normal after a dislocated knee is reduced? ([Emergency medicine](emergency-medicine.md))
 - Send a child with a buckle fracture of the wrist home in a removable splint without clinic visits? ([Emergency medicine](emergency-medicine.md))
 - Stop or switch the osteoporosis drug after an atypical thigh bone fracture? ([Endocrinology and diabetes](endocrinology-and-diabetes.md))

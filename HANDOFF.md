@@ -1,16 +1,23 @@
 # Handoff: Clinical Decision Atlas
 
-Last updated 31 December 2026. Start here to pick up the work in a new chat.
+Last updated 2 January 2027. Start here to pick up the work in a new chat.
 
 ## State
 
-- **Active project.** Version 0.4: 9,945 decisions, 37 specialties, about 1,950 clinical problems. The deep pass is finished.
-- 6,799 decisions (68%) name at least one of 2,961 documents. The rest name only a body, or "Local policy".
+- **Active project.** Version 0.5: 10,712 decisions, 37 specialties, 2,103 clinical problems. The deep pass and the January 2027 coverage round are finished.
+- 7,169 decisions (67%) name at least one of about 3,250 documents. The rest name only a body, or "Local policy".
 - The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
-- **It does not meet its own bar.** In the last blind test, 122 of 148 decisions were right (82%), 26 needed a change and none were wrong. The bar is 90%.
+- **Every specialty now has decisions in all nine stages of care** (`docs/COVERAGE.md`). Risk and prognosis was the gap: 275 before, 595 now.
+- **It does not meet its own bar.** In the blind tests, 82% of the older decisions and 74% of the newest 807 were right as written, none were wrong. The bar is 90%. The newest stay marked `draft`.
 - No clinician has reviewed anything.
-- **Aim, from Abraham:** mostly find where AI can help a physician decide, and map the rest too. The map opens on those 9,587 decisions (AI readiness above 0); **All** shows every one.
+- **Aim, from Abraham:** mostly find where AI can help a physician decide, and map the rest too. The map opens on those with AI readiness above 0; **All** shows every one.
 - The three oversight levels are named by what AI does: A acts, B recommends, C informs. In B and C the physician decides. The codes and ratings did not change.
+
+## Where things are
+
+`README.md` is the front page and carries no process detail. How it was made, and every caveat, is in `docs/METHODS.md`. `docs/DATA.md` explains the files, `docs/COVERAGE.md` is generated. Stage 5 is now called "Risk and prognosis".
+
+The toolkit's copy of this data is older than this. Run `python scripts/update_starter.py ../clinical-decision-atlas` there. Its `explore/` sorting doesn't know the new IDs yet.
 
 ## What the deep pass taught us
 

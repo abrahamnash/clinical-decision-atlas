@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dental-and-oral-health.md)
 
-**251 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 2 · 🟡 AI recommends, physician decides: 175 · 🔺 AI informs, physician decides: 74
+🟦 AI acts, clinician checks: 2 · 🟡 AI recommends, physician decides: 191 · 🔺 AI informs, physician decides: 80
 
-AI could help a physician with 244 of these. The other 7 rest on human judgment.
+AI could help a physician with 266 of these. The other 7 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -59,7 +59,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Bite and jaw growth</b> (17)</summary>
+<summary><b>Bite and jaw growth</b> (19)</summary>
+
+**🔺 Approve braces as medically necessary for a child, or turn down the request?**
+
+- *When:* Risk and prognosis
+- *Options:* Approve full treatment / Approve early treatment only / Ask for records or a second review / Decline with reasons and an appeal route
+- *It depends on:* bite severity score, cleft or facial syndrome, palate injury from the bite, missing or impacted teeth, chewing or speech problem, age and tooth stage
+- *AI today:* Early research
+- *Guidance to check:* CMS: Medicaid dental benefit for children; American Association of Orthodontists: medically necessary orthodontic care
+- <sub>`dental-266`, draft</sub>
 
 **🔺 Correct a teenager's or adult's jaw mismatch with braces alone or jaw surgery?**
 
@@ -187,6 +196,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AAPD: management of the developing dentition; American Association of Orthodontists: orthodontic treatment
 - *Documents:* [Management of the Developing Dentition and Occlusion in Pediatric Dentistry (The Reference…](https://www.aapd.org/globalassets/media/policies_guidelines/bp_developdentition26.pdf) (2026)
 - <sub>`dental-086`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a jaw joint that is still overgrowing, or wait for it to stop?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat records / Shave the joint head to stop growth / Braces and jaw surgery once growth stops / Joint and jaw surgery together
+- *It depends on:* bite and chin shift over months, age, bone scan uptake side to side, tumor signs on CT, pain or poor chewing, facial distress
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: temporomandibular joint surgery
+- <sub>`dental-278`, draft</sub>
 
 **🟡 Bring an orthodontic patient in early when remote photo scans show aligners not seating?**
 
@@ -359,7 +377,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Childhood tooth decay</b> (12)</summary>
+<summary><b>Childhood tooth decay</b> (13)</summary>
 
 **🟡 Apply fluoride varnish at a young child's medical visit or leave it to the dentist?**
 
@@ -410,6 +428,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* ADA/AAOMR: patient selection for dental radiography
 - *Documents:* [American Dental Association and American Academy of Oral and Maxillofacial Radiology patient…](https://doi.org/10.1016/j.adaj.2025.10.013) (2026)
 - <sub>`dental-102`, reviewed by an AI specialist</sub>
+
+**🟡 Bring a child back every 3 months instead of every 6 because of high decay risk?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual 6-month visits / 3-month visits with varnish / 3-month visits plus silver fluoride and home coaching / Refer to a pediatric dentist
+- *It depends on:* new cavities or white spots, sugary drinks and snacks, fluoride in water and toothpaste, decay in parent or siblings, visible plaque, special health needs
+- *AI today:* Early research
+- *Guidance to check:* AAPD: caries risk assessment; AAPD: periodicity of dental examination
+- *Documents:* [Recommendations for Pediatric Oral Health Assessment, Preventive Services, and Anticipatory…](https://www.aapd.org/assets/1/7/Periodicity-AAPDSchedule.pdf)
+- <sub>`dental-262`, draft</sub>
 
 **🟡 Arrest decay in a baby tooth with silver fluoride or restore it now?**
 
@@ -546,7 +574,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Deep neck infection</b> (7)</summary>
+<summary><b>Deep neck infection</b> (9)</summary>
 
 **🔺 Secure the airway before CT when floor-of-mouth swelling is spreading?**
 
@@ -577,6 +605,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AAOMS: odontogenic infection
 - <sub>`dental-113`, reviewed by an AI specialist</sub>
 
+**🔺 Send a patient to the ICU, a step-down unit or the ward after drainage of a deep tooth infection?**
+
+- *When:* Risk and prognosis
+- *Options:* Ward with frequent airway checks / Step-down unit / ICU
+- *It depends on:* airway swelling on CT, neck spaces involved, breathing tube kept in, sepsis signs, C-reactive protein, diabetes or weak immunity
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: odontogenic infection
+- *Documents:* [Prediction of intensive care unit admission using machine learning in patients with…](https://doi.org/10.5125/jkaoms.2024.50.4.216) (2024)
+- <sub>`dental-259`, draft</sub>
+
 **🔺 Drain a deep dental space infection tonight or try IV antibiotics first?**
 
 - *When:* Choose treatment
@@ -603,6 +641,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAOMS: odontogenic infection
 - <sub>`dental-115`, reviewed by an AI specialist</sub>
+
+**🔺 Remove the breathing tube after deep neck drainage, keep it in, or do a tracheostomy?**
+
+- *When:* Dose and deliver
+- *Options:* Remove it with an airway team present / Keep it in and recheck in the ICU / Tracheostomy
+- *It depends on:* swelling around the voice box, throat-side spaces involved, cuff leak, how hard the first intubation was, repeat drainage planned, sepsis
+- *AI today:* Early research
+- *Guidance to check:* ASA: difficult airway management; AAOMS: odontogenic infection
+- *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022); [Predictive factors in difficult postoperative airway management of severe odontogenic deep…](https://doi.org/10.1007/s10266-024-01041-w) (2025)
+- <sub>`dental-269`, draft</sub>
 
 **🔺 Send a patient home on tablets after hospital drainage of a tooth infection?**
 
@@ -680,7 +728,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Dental care around cancer treatment</b> (6)</summary>
+<summary><b>Dental care around cancer treatment</b> (8)</summary>
 
 **🔺 Extract teeth before head and neck radiation?**
 
@@ -701,6 +749,26 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* MASCC/ISOO: mucositis; IDSA: candidiasis
 - *Documents:* [MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer…](https://doi.org/10.1002/cncr.33100) (2020); [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious…](https://doi.org/10.1093/cid/civ933) (2016)
 - <sub>`dental-121`, reviewed by an AI specialist</sub>
+
+**🟡 Replan radiation to spare the jaw when predicted jaw bone death risk is high, or accept the plan?**
+
+- *When:* Risk and prognosis
+- *Options:* Accept the plan with close dental follow-up / Replan to lower the jaw dose / Compare a proton plan
+- *It depends on:* dose and volume of jaw treated, tumor distance from the jaw, teeth pulled before radiation, smoking, tumor coverage lost by sparing, start date
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO/ISOO-MASCC: osteoradionecrosis prevention and management
+- *Documents:* [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated…](https://doi.org/10.1200/jco.23.02750) (2024); [Multi-institutional Normal Tissue Complication Probability (NTCP) Prediction Model for…](https://doi.org/10.1016/j.ijrobp.2025.12.044) (2026)
+- <sub>`dental-257`, draft</sub>
+
+**🟡 Set dental checks every 3 or 6 months after head and neck radiation, by jaw bone death risk?**
+
+- *When:* Risk and prognosis
+- *Options:* Every 3 months with a cancer dental team / Every 6 months with the local dentist / Cancer dental team this week for pain, a loose tooth or bare bone
+- *It depends on:* jaw dose, teeth pulled before radiation, months since radiation, dry mouth and new decay, smoking, new pain or bare bone
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO/ISOO-MASCC: osteoradionecrosis prevention and management
+- *Documents:* [Externally validated digital decision support tool for time-to-osteoradionecrosis…](https://doi.org/10.1016/j.radonc.2025.110890) (2025)
+- <sub>`dental-258`, draft</sub>
 
 **🟡 Extract a bad tooth in an irradiated jaw or keep the roots?**
 
@@ -824,15 +892,14 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Documents:* [Hypertension (High Blood Pressure)](https://www.ada.org/resources/ada-library/oral-health-topics/hypertension)
 - <sub>`dental-129`, reviewed by an AI specialist</sub>
 
-**🟡 Test, switch drugs or go ahead when a patient reports a local anesthetic allergy?**
+**🟡 Order a Medicare-covered dental exam before a transplant, valve surgery, dialysis or cancer treatment?**
 
 - *When:* Choose tests
-- *Options:* Go ahead after a history of fainting or palpitations / Use a different anesthetic / Refer for skin test and graded dose
-- *It depends on:* hives, wheeze or faint, minutes to onset, exact drug and preservative, uneventful injections since, sulfite reaction, urgency
+- *Options:* Order it now, linked to the medical treatment / Urgent hospital dental review / Go ahead without it when a recent exam was clear or treatment cannot wait
+- *It depends on:* treatment planned and its date, mouth pain or infection, last dental exam, teeth beyond saving, type of cover, dentist who takes Medicare
 - *AI today:* Early research
-- *Guidance to check:* AAAAI/ACAAI: drug allergy
-- *Documents:* [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022)
-- <sub>`dental-130`, reviewed by an AI specialist</sub>
+- *Guidance to check:* CMS: Medicare dental services
+- <sub>`dental-272`, draft</sub>
 
 **🟡 Do dental treatment now or wait until after pregnancy?**
 
@@ -871,7 +938,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* FDA: lidocaine with epinephrine label; AHA/ACC: perioperative cardiovascular management for noncardiac surgery
 - <sub>`dental-132`, reviewed by an AI specialist</sub>
 
-**🟡 Schedule extraction the day after dialysis, on a dialysis day or at once in hospital?**
+**🔺 Schedule extraction the day after dialysis, on a dialysis day or at once in hospital?**
 
 - *When:* Dose and deliver
 - *Options:* Day after dialysis / Dialysis day after a heparin-free session / Urgent extraction in hospital
@@ -883,7 +950,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Dental emergency</b> (6)</summary>
+<summary><b>Dental emergency</b> (7)</summary>
 
 **🔺 Call an ambulance for chest pain in the dental chair, or give nitroglycerin and wait?**
 
@@ -941,6 +1008,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAOMS: dentoalveolar surgery
 - <sub>`dental-136`, reviewed by an AI specialist</sub>
+
+**🟡 Which follow-up when an adult leaves the emergency department with an untreated toothache?**
+
+- *When:* Hand over and follow up
+- *Options:* Booked dental visit within days / Hospital dental clinic today / Medical recheck within 2 days plus a booked dental visit / Clinic list and return advice
+- *It depends on:* fever or swelling, source drained or not, earlier visits for the same tooth, weak immunity, dental cover and transport, pain control
+- *AI today:* Early research
+- *Guidance to check:* ADA: dental emergencies
+- <sub>`dental-273`, draft</sub>
 
 </details>
 
@@ -1176,7 +1252,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Extraction problems</b> (5)</summary>
+<summary><b>Extraction problems</b> (6)</summary>
 
 **🔺 Send a patient to hospital when the face swells and crackles during drilling or extraction?**
 
@@ -1214,6 +1290,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAOMS: dentoalveolar surgery
 - <sub>`dental-156`, reviewed by an AI specialist</sub>
+
+**🟡 Add a chlorhexidine rinse or gel around an extraction to prevent dry socket?**
+
+- *When:* Dose and deliver
+- *Options:* Clot care advice only / Rinse before and after surgery / Gel in the socket
+- *It depends on:* past dry socket, smoking, hormonal contraceptive use, lower wisdom tooth, difficult surgery, chlorhexidine allergy
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: dentoalveolar surgery
+- <sub>`dental-270`, draft</sub>
 
 **🟡 Which step when socket pain continues weeks after extraction despite repeated dry socket dressings?**
 
@@ -1368,7 +1453,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 **🔺 Start an antiviral now for one-sided mouth blisters and toothache before shingles is confirmed?**
 
 - *When:* Choose treatment
-- *Options:* Antiviral today / Antiviral today plus same-day eye or ear review / Swab and wait for the result
+- *Options:* Antiviral today / Antiviral today plus same-day eye or ear review / Hospital for antiviral by vein when immunity is weak or the rash spreads / Swab and wait for the result
 - *It depends on:* days since onset, blisters stopping at the midline, forehead, nose or ear signs, immune status, kidney function, normal tooth tests
 - *AI today:* Early research
 - *Guidance to check:* CDC: shingles; FDA: valacyclovir label
@@ -1395,7 +1480,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Gum disease</b> (13)</summary>
+<summary><b>Gum disease</b> (14)</summary>
 
 **🟡 Order a diabetes blood test from the dental office for severe gum disease?**
 
@@ -1435,11 +1520,21 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Documents:* [American Dental Association and American Academy of Oral and Maxillofacial Radiology patient…](https://doi.org/10.1016/j.adaj.2025.10.013) (2026)
 - <sub>`dental-035`, reviewed by an AI specialist</sub>
 
-**🟡 Add antibiotics by mouth to deep cleaning for advanced gum disease?**
+**🟡 Refer to a periodontist at diagnosis or treat here first, given this adult's risk of losing teeth?**
+
+- *When:* Risk and prognosis
+- *Options:* Treat here and recheck after deep cleaning / Refer now / Share care with alternating visits
+- *It depends on:* gum disease stage and grade, teeth already lost, smoking, diabetes control, bone loss for age, root fork involvement
+- *AI today:* Validated tools
+- *Guidance to check:* AAP (periodontology): periodontal disease classification
+- *Documents:* [Multi-Centre External Validation of a Nomogram for 10-Year Periodontal Tooth Loss Prediction](https://doi.org/10.1111/jcpe.14143) (2025)
+- <sub>`dental-260`, draft</sub>
+
+**🟡 Add an antibiotic to deep cleaning for advanced gum disease?**
 
 - *When:* Choose treatment
 - *Options:* deep cleaning alone / add low-dose doxycycline / add systemic antibiotics / add local antimicrobial in deep pockets
-- *It depends on:* age, speed of bone loss, pocket depth, smoking, diabetes, allergy
+- *It depends on:* age, speed of bone loss, pocket depth, smoking, diabetes, pregnancy, allergy
 - *AI today:* Early research
 - *Guidance to check:* ADA: nonsurgical treatment of periodontitis; AAP (periodontology): systemic antibiotics
 - <sub>`dental-036`, reviewed by an AI specialist</sub>
@@ -1524,7 +1619,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Jaw bone death from drugs</b> (8)</summary>
+<summary><b>Jaw bone death from drugs</b> (9)</summary>
 
 **🟡 Delay the first osteoporosis injection or infusion until dental surgery is finished?**
 
@@ -1555,6 +1650,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* AAOMS: medication-related osteonecrosis of the jaw; MASCC/ISOO: jaw osteonecrosis imaging
 - *Documents:* [Medication-Related Osteonecrosis of the Jaw - 2022 Update (position paper)](https://aaoms.org/wp-content/uploads/2024/03/mronj_position_paper.pdf) (2022); [MASCC/ISOO Clinical Practice Statement: imaging and clinical laboratory tests in the diagnosis…](https://doi.org/10.1007/s00520-025-09809-8) (2025)
 - <sub>`dental-182`, reviewed by an AI specialist</sub>
+
+**🟡 Extract an infected tooth during cancer bone-drug treatment, or save the root to avoid jaw bone death?**
+
+- *When:* Risk and prognosis
+- *Options:* Root canal and keep the root / Extract with antibiotic cover and the gum closed / Drain now, then oral surgeon review within days
+- *It depends on:* drug and months of use, tooth can be restored or not, pus or bone already exposed, steroid or anti-vessel cancer drug, looseness or root crack, cancer outlook
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: medication-related osteonecrosis of the jaw; MASCC/ISOO/ASCO: medication-related osteonecrosis of the jaw
+- *Documents:* [Medication-Related Osteonecrosis of the Jaw - 2022 Update (position paper)](https://aaoms.org/wp-content/uploads/2024/03/mronj_position_paper.pdf) (2022); [Medication-Related Osteonecrosis of the Jaw: MASCC/ISOO/ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.19.01186) (2019)
+- <sub>`dental-263`, draft</sub>
 
 **🟡 Add teriparatide for jaw bone death in a person treated for osteoporosis?**
 
@@ -1696,7 +1801,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Jaw joint disorder</b> (10)</summary>
+<summary><b>Jaw joint disorder</b> (11)</summary>
 
 **🟡 Order MRI or cone-beam CT for jaw joint pain?**
 
@@ -1706,6 +1811,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAOMR: temporomandibular joint imaging; AAOP: temporomandibular disorders
 - <sub>`dental-042`, reviewed by an AI specialist</sub>
+
+**🟡 Add early behavioral therapy when new jaw pain looks likely to become long-lasting?**
+
+- *When:* Risk and prognosis
+- *Options:* Self-care and recheck in weeks / Self-care plus early cognitive behavioral therapy and exercise / Refer to an orofacial pain clinic now
+- *It depends on:* pain days a month, pain elsewhere in the body, depression or worry, poor sleep, headache, pain limiting work
+- *AI today:* Early research
+- *Guidance to check:* AAOP: temporomandibular disorders; NIH: temporomandibular disorders
+- <sub>`dental-268`, draft</sub>
 
 **🟡 Add a night splint to self-care for jaw muscle or joint pain?**
 
@@ -1795,7 +1909,25 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Missing teeth</b> (11)</summary>
+<summary><b>Missing teeth</b> (13)</summary>
+
+**🟡 Rest a new bridge or partial denture on a tooth with past gum disease, or extract it first?**
+
+- *When:* Risk and prognosis
+- *Options:* Use it once the gums are stable / Test it under a temporary bridge / Fit a denture that can take added teeth later / Extract and use an implant or longer bridge
+- *It depends on:* bone support left, looseness, root fork involvement, months of gum stability, smoking and diabetes, length of the bridge
+- *AI today:* Early research
+- *Guidance to check:* American College of Prosthodontists: treatment planning; AAP (periodontology): periodontitis treatment
+- <sub>`dental-261`, draft</sub>
+
+**🔺 Place dental implants in a jaw that has had radiation, or fit a denture without surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Denture without implants / Implants only in a low-dose part of the jaw / Implants in the treated area after specialist review and consent
+- *It depends on:* radiation dose at the site, years since radiation, smoking, native or grafted bone, mouth opening and dry mouth, cancer outlook
+- *AI today:* Early research
+- *Guidance to check:* American College of Prosthodontists: maxillofacial prosthetics
+- <sub>`dental-267`, draft</sub>
 
 **🟡 Close the gap or hold it for a later implant in a teen missing an upper side incisor?**
 
@@ -1904,6 +2036,49 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Mouth care in hospital</b> (1)</summary>
+
+**🟡 Assign staff to brush a hospital patient's teeth to prevent pneumonia, or supply a kit?**
+
+- *When:* Prevent and screen
+- *Options:* Kit and reminders for self-care / Staff brushing every day / Staff brushing with suction plus a swallow check
+- *It depends on:* able to brush alone, swallowing trouble or feeding tube, bed-bound, drowsy or confused, expected stay, own teeth or dentures
+- *AI today:* Early research
+- *Guidance to check:* CDC: oral health in healthcare settings; SHEA/IDSA/APIC: hospital-acquired pneumonia prevention
+- *Documents:* [Effectiveness of oral care for the prevention of non-ventilator hospital-acquired pneumonia…](https://doi.org/10.1016/S1473-3099%2826%2900235-5) (2026); [Association Between Daily Toothbrushing and Hospital-Acquired Pneumonia: A Systematic Review…](https://doi.org/10.1001/jamainternmed.2023.6638) (2024)
+- <sub>`dental-271`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Mouth injury</b> (1)</summary>
+
+**🟡 Stitch a cut tongue or inner lip, or let it heal on its own?**
+
+- *When:* Choose treatment
+- *Options:* Leave open with rinses and soft food / Stitch under local anesthetic / Stitch in the operating room
+- *It depends on:* length and depth, gaping edges or flap, tongue edge split, bleeding that continues, tooth piece inside the wound, age and cooperation
+- *AI today:* Early research
+- *Guidance to check:* AAPD: acute dental trauma
+- <sub>`dental-274`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Mouth lump</b> (1)</summary>
+
+**🟡 Remove a soft fluid-filled lump on the lip now, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Wait a few weeks and recheck / Remove it with its small gland / Biopsy or refer a firm or upper-lip lump
+- *It depends on:* lower or upper lip, weeks present, bursts and refills, firm or fixed, size, age
+- *AI today:* Early research
+- *Guidance to check:* AAPD: pediatric oral surgery and oral pathology; AAOMS: head and neck pathology
+- <sub>`dental-277`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Mouth sores</b> (10)</summary>
 
 **🟡 Take a daily antiviral to prevent cold sores, or treat at the first tingle?**
@@ -2005,6 +2180,20 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Sensitive teeth</b> (1)</summary>
+
+**🟡 Which treatment for exposed roots that sting with cold?**
+
+- *When:* Choose treatment
+- *Options:* Desensitizing toothpaste and acid advice / Office varnish or sealing / Bonded filling / Gum graft
+- *It depends on:* brief or lingering pain, decay or crack excluded, number of teeth, gum recession, acid drinks or reflux, toothpaste already tried
+- *AI today:* Early research
+- *Guidance to check:* ADA: dentin hypersensitivity
+- <sub>`dental-276`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Sleep apnea oral device</b> (1)</summary>
 
 **🟡 Fit a jaw-advancing sleep apnea device when teeth, gums or the jaw joint are weak?**
@@ -2019,7 +2208,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Suspicious mouth lesion</b> (12)</summary>
+<summary><b>Suspicious mouth lesion</b> (13)</summary>
 
 **🟡 Do a mouth cancer check in an adult with no mouth symptoms?**
 
@@ -2097,6 +2286,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAOMS: oral mucosal dysplasia
 - <sub>`dental-221`, reviewed by an AI specialist</sub>
+
+**🟡 Add gene-loss or DNA content testing to the dysplasia grade before choosing surgery or watching?**
+
+- *When:* Risk and prognosis
+- *Options:* Act on the grade and look alone / Ask a specialist pathologist to score risk features / Add gene-loss or DNA content testing / Map with more biopsies
+- *It depends on:* dysplasia grade and who read it, tongue or mouth-floor site, size and uneven look, tobacco and alcohol, past mouth cancer, whether the result would change the plan
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: oral mucosal dysplasia
+- *Documents:* [Independent Multicentre Validation of the 'Six-Point' Model for Malignant Transformation Risk…](https://doi.org/10.1111/odi.70173) (2026)
+- <sub>`dental-256`, draft</sub>
 
 **🟡 Excise a precancerous mouth patch or keep watching it?**
 
@@ -2268,7 +2467,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Tooth injury</b> (8)</summary>
+<summary><b>Tooth injury</b> (9)</summary>
 
 **🟡 Tell the caller to replant a knocked-out tooth now or bring it in milk?**
 
@@ -2340,6 +2539,16 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Documents:* [Recommended Guidelines of the American Association of Endodontists for the Treatment of…](https://doi.org/10.1016/j.joen.2026.04.002) (2026); [International Association of Dental Traumatology guidelines for the management of traumatic…](https://doi.org/10.1111/edt.12578) (2020)
 - <sub>`dental-238`, reviewed by an AI specialist</sub>
 
+**🟡 Which plan when a replanted front tooth fuses to bone in a growing child?**
+
+- *When:* Choose treatment
+- *Options:* Watch and build up the edge / Remove the crown and leave the root / Extract and hold or close the space / Move a premolar into the gap
+- *It depends on:* growth left, depth sunk below its neighbors, speed of root loss, infection, neighbors tilting, crowding with a spare premolar
+- *AI today:* Early research
+- *Guidance to check:* AAE: traumatic dental injuries; AAPD: acute dental trauma
+- *Documents:* [Recommended Guidelines of the American Association of Endodontists for the Treatment of…](https://doi.org/10.1016/j.joen.2026.04.002) (2026); [International Association of Dental Traumatology guidelines for the management of traumatic…](https://doi.org/10.1111/edt.12573) (2020)
+- <sub>`dental-275`, draft</sub>
+
 **🟡 Take off the splint at two weeks or keep it longer after a tooth injury?**
 
 - *When:* Monitor
@@ -2353,7 +2562,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Tooth nerve disease</b> (14)</summary>
+<summary><b>Tooth nerve disease</b> (15)</summary>
 
 **🔺 Send a patient to hospital for sudden swelling after bleach leaks past a root tip?**
 
@@ -2403,6 +2612,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* ADA/AAOMR: patient selection for dental radiography; AAE: cracked teeth and root fracture
 - *Documents:* [American Dental Association and American Academy of Oral and Maxillofacial Radiology patient…](https://doi.org/10.1016/j.adaj.2025.10.013) (2026); [AAE and AAOMR Joint Position Statement: Use of Cone-Beam Computed Tomography in Endodontics…](https://doi.org/10.1016/j.joen.2025.09.008) (2026)
 - <sub>`dental-243`, reviewed by an AI specialist</sub>
+
+**🟡 Do this root canal in the general office or refer to a root canal specialist?**
+
+- *When:* Risk and prognosis
+- *Options:* Treat here / Refer before starting / Open the tooth for pain relief, then refer
+- *It depends on:* curved or closed canals, earlier root canal, mouth opening, root resorption or open tip, unclear diagnosis, medical or anxiety limits
+- *AI today:* Early research
+- *Guidance to check:* AAE: endodontic case difficulty assessment
+- <sub>`dental-265`, draft</sub>
 
 **🟡 Crown a back tooth soon after its root canal or restore it with a bonded filling?**
 
@@ -2492,7 +2710,7 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Wisdom teeth</b> (8)</summary>
+<summary><b>Wisdom teeth</b> (9)</summary>
 
 **🟡 Add cone-beam CT when a panoramic X-ray shows lower wisdom tooth roots over the nerve canal?**
 
@@ -2503,6 +2721,15 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 - *Guidance to check:* ADA/AAOMR: patient selection for dental radiography; AAOMS: third molar management
 - *Documents:* [American Dental Association and American Academy of Oral and Maxillofacial Radiology patient…](https://doi.org/10.1016/j.adaj.2025.10.013) (2026)
 - <sub>`dental-250`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a wisdom tooth in the general office or refer, given the expected difficulty?**
+
+- *When:* Risk and prognosis
+- *Options:* General dental office / Oral surgeon's office / Hospital operating room
+- *It depends on:* depth and angle, bone covering the tooth, roots near the nerve canal, mouth opening, age, medical and airway risk
+- *AI today:* Early research
+- *Guidance to check:* AAOMS: third molar management
+- <sub>`dental-264`, draft</sub>
 
 **🟡 Remove a lower wisdom tooth whole or leave roots that touch the nerve?**
 
@@ -2572,31 +2799,33 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 
 ## Documents behind this page
 
-136 of 251 decisions name a document. When one of these changes, the decisions that use it need another look.
+145 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 82 documents</summary>
+<summary>See all 89 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [American Dental Association and American Academy of Oral and Maxillofacial Radiology patient selection for dental radiography and cone-beam computed tomography: Clinical recommendations](https://doi.org/10.1016/j.adaj.2025.10.013) (2026) | ADA/AAOMR | 9 | AI opened the full text |
 | [Management of the Developing Dentition and Occlusion in Pediatric Dentistry (The Reference Manual of Pediatric Dentistry, 2026)](https://www.aapd.org/globalassets/media/policies_guidelines/bp_developdentition26.pdf) (2026) | AAPD | 9 | AI opened the full text |
-| [Medication-Related Osteonecrosis of the Jaw - 2022 Update (position paper)](https://aaoms.org/wp-content/uploads/2024/03/mronj_position_paper.pdf) (2022) | AAOMS | 8 | AI opened the full text |
-| [Recommended Guidelines of the American Association of Endodontists for the Treatment of Traumatic Dental Injuries](https://doi.org/10.1016/j.joen.2026.04.002) (2026) | AAE | 8 | AI saw it only in search results |
+| [Medication-Related Osteonecrosis of the Jaw - 2022 Update (position paper)](https://aaoms.org/wp-content/uploads/2024/03/mronj_position_paper.pdf) (2022) | AAOMS | 9 | AI opened the full text |
+| [Recommended Guidelines of the American Association of Endodontists for the Treatment of Traumatic Dental Injuries](https://doi.org/10.1016/j.joen.2026.04.002) (2026) | AAE | 9 | AI saw it only in search results |
 | [Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: A report from the American Dental Association](https://doi.org/10.1016/j.adaj.2019.08.020) (2019) | ADA | 7 | AI read the summary |
 | [Best Practices: Periodontal Conditions, The Reference Manual of Pediatric Dentistry](https://www.aapd.org/globalassets/media/policies_guidelines/bp_periotherapy26.pdf) (2026) | AAPD | 5 | AI opened the full text |
 | [Best Practices: Pulp Therapy, The Reference Manual of Pediatric Dentistry](https://www.aapd.org/globalassets/media/policies_guidelines/bp_pulptherapy-26.pdf) (2026) | AAPD | 5 | AI opened the full text |
 | [Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults: A report from the American Dental Association Science and Research Institute, the University of Pittsburgh, and the University of Pennsylvania](https://doi.org/10.1016/j.adaj.2023.10.009) (2024) | ADA | 5 | AI opened the full text |
 | [International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations](https://doi.org/10.1111/edt.12578) (2020) | IADT | 5 | AI read the summary |
 | [Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: A report from the American Dental Association](https://doi.org/10.1016/j.adaj.2018.07.002) (2018) | ADA | 4 | AI read the summary |
+| [International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth](https://doi.org/10.1111/edt.12573) (2020) | IADT | 4 | AI read the summary |
 | [AAE and AAOMR Joint Position Statement: Use of Cone-Beam Computed Tomography in Endodontics 2025 Update](https://doi.org/10.1016/j.joen.2025.09.008) (2026) | AAE/AAOMR | 3 | AI read the summary |
 | [Best Practices: Fluoride Therapy, The Reference Manual of Pediatric Dentistry](https://www.aapd.org/globalassets/media/policies_guidelines/bp_fluoridetherapy26.pdf) (2023) | AAPD | 3 | AI saw it only in search results |
 | [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933) (2016) | IDSA | 3 | AI read the summary |
 | [Evidence-based clinical practice guideline on restorative treatments for caries lesions: A report from the American Dental Association](https://doi.org/10.1016/j.adaj.2023.04.011) (2023) | ADA | 3 | AI read the summary |
-| [International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth](https://doi.org/10.1111/edt.12573) (2020) | IADT | 3 | AI read the summary |
 | [Oral Anticoagulant and Antiplatelet Medications and Dental Procedures](https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures) | ADA | 3 | AI saw it only in search results |
+| [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](https://doi.org/10.1200/jco.23.02750) (2024) | ISOO-MASCC-ASCO | 3 | AI read the summary |
 | [Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000969) (2021) | AHA | 3 | AI read the summary |
 | [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 2 | AI read the summary |
+| [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 2 | AI read the summary |
 | [AAE Position Statement on Vital Pulp Therapy](https://doi.org/10.1016/j.joen.2021.07.015) (2021) | AAE | 2 | AI saw it only in search results |
 | [AO/AAP consensus on prevention and management of peri-implant diseases and conditions: Summary report](https://doi.org/10.1002/jper.25-0270) (2025) | AO/AAP (periodontology) | 2 | AI read the summary |
 | [American Academy of Periodontology best evidence consensus statement on the use of biologics in clinical practice](https://doi.org/10.1002/jper.22-0361) (2022) | AAP (periodontology) | 2 | AI read the summary |
@@ -2616,16 +2845,17 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 | [MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy](https://doi.org/10.1002/cncr.33100) (2020) | MASCC/ISOO | 2 | AI opened the full text |
 | [Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline](https://doi.org/10.1136/bmj-2023-076227) (2023) | BMJ/MAGIC panel | 2 | AI read the summary |
 | [Management of temporomandibular disorders: a rapid review of systematic reviews and guidelines](https://doi.org/10.1016/j.ijom.2021.11.009) (2022) | Rapid review | 2 | AI read the summary |
+| [Medication-Related Osteonecrosis of the Jaw: MASCC/ISOO/ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.19.01186) (2019) | MASCC/ISOO/ASCO | 2 | AI read the summary |
 | [Oral Health Policies and Recommendations: table of contents](https://www.aapd.org/research/oral-health-policies--recommendations/table-of-contents/) | AAPD | 2 | AI saw it only in search results |
 | [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024) | ACPA | 2 | AI opened the full text |
 | [Policy on Management of the Frenulum in Pediatric Patients](https://www.aapd.org/media/Policies) (2026) | AAPD | 2 | AI saw it only in search results |
-| [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](https://doi.org/10.1200/jco.23.02750) (2024) | ISOO-MASCC-ASCO | 2 | AI read the summary |
+| [Recommendations for Pediatric Oral Health Assessment, Preventive Services, and Anticipatory Guidance/Counseling](https://www.aapd.org/assets/1/7/Periodicity-AAPDSchedule.pdf) | AAPD | 2 | AI saw it only in search results |
 | [Recurrent aphthous stomatitis (RAS): guideline for differential diagnosis and management](https://doi.org/10.23804/ejpd.2022.23.01.14) (2022) | European review group | 2 | AI read the summary |
 | [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) (2027) | ADA | 1 | AI saw it only in search results |
 | [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis](https://doi.org/10.1002/art.41774) (2021) | ACR and Vasculitis Foundation | 1 | AI opened the full text |
-| [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 1 | AI read the summary |
 | [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1016/j.jacc.2026.06.017) (2026) | AHA/ACC and partners | 1 | AI read the summary |
 | [AAOS Clinical Practice Guideline Summary Prevention of Total Hip and Knee Arthroplasty Periprosthetic Joint Infection in Patients Undergoing Dental Procedures](https://doi.org/10.5435/jaaos-d-25-00458) (2025) | AAOS | 1 | AI read the summary |
+| [Association Between Daily Toothbrushing and Hospital-Acquired Pneumonia: A Systematic Review and Meta-Analysis](https://doi.org/10.1001/jamainternmed.2023.6638) (2024) | Systematic review | 1 | AI read the summary |
 | [Best Practices: Antibiotic Prophylaxis](https://www.aapd.org/globalassets/media/policies_guidelines/bp_antibioticprophylaxis.pdf) | AAPD | 1 | AI saw it only in search results |
 | [Best Practices: Use of Nitrous Oxide for Pediatric Dental Patients](https://www.aapd.org/media/Policies_Guidelines/BP_UseofNitrous.pdf) | AAPD | 1 | AI saw it only in search results |
 | [Bleeding Disorders Dental Program: Information for the Dentist](https://wv.bleeding.org/file_download/83ba7528-c021-44a3-92e0-6eee8789b238) | National Bleeding Disorders Foundation, West Virginia | 1 | AI saw it only in search results |
@@ -2633,25 +2863,29 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 | [Clear aligner orthodontic treatment: An international modified Delphi consensus study](https://doi.org/10.1016/j.ajodo.2025.07.012) (2025) | International Delphi panel | 1 | AI read the summary |
 | [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
 | [Diagnosis, treatment and monitoring of chronic nonbacterial osteomyelitis (CNO) and chronic recurrent multifocal osteomyelitis (CRMO) - Evidence, practice and consensus-based recommendations from the German pediatric rheumatology society (GKJR)](https://doi.org/10.1016/j.autrev.2026.104075) (2026) | German pediatric rheumatology society | 1 | AI read the summary |
-| [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022) | AAAAI/ACAAI | 1 | AI saw it only in search results |
+| [Effectiveness of oral care for the prevention of non-ventilator hospital-acquired pneumonia (HAPPEN): a multicentre, stepped-wedge, cluster-randomised trial in Australia](https://doi.org/10.1016/S1473-3099%2826%2900235-5) (2026) | Cluster-randomized trial | 1 | AI read the summary |
 | [European Guidelines (S3) on diagnosis and management of mucous membrane pemphigoid, initiated by the European Academy of Dermatology and Venereology - Part II](https://doi.org/10.1111/jdv.17395) (2021) | EADV | 1 | AI read the summary |
 | [Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in children: A report from the American Dental Association Science and Research Institute, the University of Pittsburgh School of Dental Medicine, and the Center for Integrative Global Oral Health at the University of Pennsylvania](https://doi.org/10.1016/j.adaj.2023.06.014) (2023) | ADA | 1 | AI opened the full text |
 | [Evidence-based clinical practice guideline for the use of pit-and-fissure sealants: A report of the American Dental Association and the American Academy of Pediatric Dentistry](https://doi.org/10.1016/j.adaj.2016.06.001) (2016) | ADA/AAPD | 1 | AI read the summary |
 | [Expert consensus on early orthodontic treatment of class III malocclusion](https://doi.org/10.1038/s41368-025-00357-9) (2025) | Chinese expert panel | 1 | AI read the summary |
 | [Expert consensus on orthodontic treatment of patients with periodontal disease](https://doi.org/10.1038/s41368-025-00356-w) (2025) | Chinese expert panel | 1 | AI read the summary |
+| [Externally validated digital decision support tool for time-to-osteoradionecrosis risk-stratification using right-censored multi-institutional observational cohorts](https://doi.org/10.1016/j.radonc.2025.110890) (2025) | Validation study | 1 | AI read the summary |
 | [Hypertension (High Blood Pressure)](https://www.ada.org/resources/ada-library/oral-health-topics/hypertension) | ADA | 1 | AI saw it only in search results |
 | [Identification and Management of Ankyloglossia and Its Effect on Breastfeeding in Infants: Clinical Report](https://doi.org/10.1542/peds.2024-067605) (2024) | AAP | 1 | AI read the summary |
+| [Independent Multicentre Validation of the 'Six-Point' Model for Malignant Transformation Risk in Oral Epithelial Dysplasia](https://doi.org/10.1111/odi.70173) (2026) | Validation study | 1 | AI read the summary |
 | [JOURNAVX (suzetrigine) tablets prescribing information, revised July 2026](https://www.drugs.com/pro/journavx.html) (2026) | FDA label | 1 | AI saw it only in search results |
 | [Living evidence-informed guideline on the early detection of oral squamous cell carcinoma and potentially malignant disorders: Salivary adjunct tests to determine the need for biopsy, Version 2026 1.0](https://doi.org/10.1016/j.adaj.2026.07.028) (2026) | ADA | 1 | AI read the summary |
 | [MASCC/ISOO Clinical Practice Statement: imaging and clinical laboratory tests in the diagnosis and management of medication-related osteonecrosis of the jaw](https://doi.org/10.1007/s00520-025-09809-8) (2025) | MASCC/ISOO | 1 | AI read the summary |
-| [Medication-Related Osteonecrosis of the Jaw: MASCC/ISOO/ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.19.01186) (2019) | MASCC/ISOO/ASCO | 1 | AI read the summary |
+| [Multi-Centre External Validation of a Nomogram for 10-Year Periodontal Tooth Loss Prediction](https://doi.org/10.1111/jcpe.14143) (2025) | Validation study | 1 | AI read the summary |
+| [Multi-institutional Normal Tissue Complication Probability (NTCP) Prediction Model for Mandibular Osteoradionecrosis: Results from the PREDMORN Study](https://doi.org/10.1016/j.ijrobp.2025.12.044) (2026) | PREDMORN Consortium | 1 | AI read the summary |
 | [Official American Thoracic Society/Infectious Diseases Society of America/Centers for Disease Control and Prevention Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children](https://doi.org/10.1093/cid/ciw694) (2017) | ATS/IDSA/CDC | 1 | AI read the summary |
 | [Oral Cancer: Screening (Final Recommendation Statement)](https://www.uspreventiveservicestaskforce.org/uspstf/index.php/recommendation/oral-cancer-screening) (2013) | USPSTF | 1 | AI saw it only in search results |
 | [Perioperative Neurological Evaluation and Management to Lower the Risk of Acute Stroke in Patients Undergoing Noncardiac, Nonneurological Surgery: A Scientific Statement From the American Heart Association/American Stroke Association](https://doi.org/10.1161/cir.0000000000000968) (2021) | AHA/ASA (stroke) | 1 | AI read the summary |
 | [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025) | AABB/ICTMG | 1 | AI read the summary |
+| [Prediction of intensive care unit admission using machine learning in patients with odontogenic infection](https://doi.org/10.5125/jkaoms.2024.50.4.216) (2024) | Model study | 1 | AI read the summary |
+| [Predictive factors in difficult postoperative airway management of severe odontogenic deep neck infection](https://doi.org/10.1007/s10266-024-01041-w) (2025) | Cohort study | 1 | AI read the summary |
 | [Prevention of Infective Endocarditis (AHA guideline)](https://www.ahajournals.org/doi/pdf/10.1161/circulationaha.106.183095) (2007) | AHA | 1 | AI saw it only in search results |
 | [Recognizing and Responding to Medical Neglect: Clinical Report](https://doi.org/10.1542/peds.2026-079368) (2026) | AAP | 1 | AI read the summary |
-| [Recommendations for Pediatric Oral Health Assessment, Preventive Services, and Anticipatory Guidance/Counseling](https://www.aapd.org/assets/1/7/Periodicity-AAPDSchedule.pdf) | AAPD | 1 | AI saw it only in search results |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 1 | AI opened the full text |
 | [Sleep-disordered breathing and orthodontics: An American Association of Orthodontists white paper update](https://doi.org/10.1016/j.ajodo.2026.01.014) (2026) | AAO | 1 | AI read the summary |
 | [Surgical Infection Society Guidelines for Antibiotic Use in Patients with Traumatic Facial Fractures](https://doi.org/10.1089/sur.2020.107) (2021) | Surgical Infection Society | 1 | AI read the summary |
@@ -2668,5 +2902,6 @@ AI could help a physician with 244 of these. The other 7 rest on human judgment.
 
 These decisions come up here too. Each is kept once, on the page of the specialty that usually makes it.
 
+- Test for local anesthetic allergy after a bad reaction at the dentist? ([Allergy and immunology](allergy-and-immunology.md))
 - Use mouth cooling, light therapy or mouth care alone to prevent severe mouth sores? ([Oncology](oncology.md))
 - Clip a tongue-tie in a breastfed newborn with painful or poor feeding? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))

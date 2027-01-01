@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/endocrinology-and-diabetes.md)
 
-**243 decisions across 53 clinical problems.** Open a problem to see its decisions, in order of care.
+**262 decisions across 58 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 135 · 🔺 AI informs, physician decides: 107
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 147 · 🔺 AI informs, physician decides: 114
 
-AI could help a physician with 240 of these. The other 3 rest on human judgment.
+AI could help a physician with 258 of these. The other 4 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -191,6 +191,21 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Aggressive pituitary tumor</b> (1)</summary>
+
+**🔺 Start temozolomide when a pituitary tumor keeps growing after surgery and radiation?**
+
+- *When:* Choose treatment
+- *Options:* Temozolomide / Repeat surgery or radiation first / Raise or combine hormone-blocking drugs / Immune therapy or trial after temozolomide fails
+- *It depends on:* growth rate, tumor cell division rate, sight and nerve threat, radiation already given, hormone excess, spread outside the pituitary, blood counts
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Revised European Society of Endocrinology Clinical Practice Guideline for the management of…](https://doi.org/10.1093/ejendo/lvaf100) (2025)
+- <sub>`endocr-263`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Androgen excess in women</b> (1)</summary>
 
 **🟡 Image the ovaries and adrenals for rapid hair growth with voice change or very high testosterone?**
@@ -352,6 +367,21 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Congenital high insulin</b> (1)</summary>
+
+**🔺 Operate on the pancreas when diazoxide fails in a baby with high-insulin low glucose?**
+
+- *When:* Choose treatment
+- *Options:* Transfer for gene test and special PET scan / Remove a single spot / Somatostatin drug with frequent or tube feeds / Remove most of the pancreas when drugs fail
+- *It depends on:* gene result in baby and parents, one spot or whole gland on special PET scan, glucose infusion rate, response to octreotide, fluid overload or lung pressure, expert center access
+- *AI today:* Early research
+- *Guidance to check:* Pediatric Endocrine Society: low glucose in newborns and children
+- *Documents:* [International Guidelines for the Diagnosis and Management of Hyperinsulinism](https://doi.org/10.1159/000531766) (2024)
+- <sub>`endocr-262`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Congenital hypothyroidism</b> (3)</summary>
 
 **🟡 Repeat the thyroid screen in a preterm or sick newborn whose first screen was normal?**
@@ -384,7 +414,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Cushing syndrome</b> (7)</summary>
+<summary><b>Cushing syndrome</b> (8)</summary>
 
 **🔺 Sample the petrosal sinuses before pituitary surgery for Cushing syndrome with a small or unseen tumor?**
 
@@ -457,6 +487,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Documents:* [Consensus on diagnosis and management of Cushing's disease: a guideline update](https://doi.org/10.1016/s2213-8587%2821%2900235-7) (2021)
 - <sub>`endocr-095`, reviewed by an AI specialist</sub>
 
+**🔺 Start steroids at once after pituitary surgery for Cushing disease, or wait for cortisol results?**
+
+- *When:* Dose and deliver
+- *Options:* Start hydrocortisone in every patient / Hold steroids and check cortisol every few hours / Start at the first symptoms or low cortisol
+- *It depends on:* cortisol every few hours, blood pressure, nausea or drowsiness, steroid given during surgery, cortisol-lowering drug before surgery, overnight monitoring available
+- *AI today:* Early research
+- *Guidance to check:* Pituitary Society: Cushing disease
+- *Documents:* [Consensus on diagnosis and management of Cushing's disease: a guideline update](https://doi.org/10.1016/s2213-8587%2821%2900235-7) (2021)
+- <sub>`endocr-264`, draft</sub>
+
 </details>
 
 <details>
@@ -508,7 +548,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 
 **🔺 Treat eye or kidney damage first, or go ahead with trying for pregnancy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with planned checks / Delay for eye treatment / Delay for kidney or heart specialist advice / Discuss surrogacy or not conceiving
 - *It depends on:* retinal exam result and date, eGFR and urine albumin, blood pressure, A1c and speed of fall, age and fertility, known heart disease
 - *AI today:* Early research
@@ -564,7 +604,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 **🟡 Start insulin or pills for diabetes caused by chronic pancreatitis or pancreas surgery?**
 
 - *When:* Choose treatment
-- *Options:* Full insulin plan with glucagon at home / Metformin first with close checks / Automated insulin pump
+- *Options:* Metformin first with close checks when some pancreas works / Long-acting insulin with or without metformin / Full insulin plan with glucagon at home / Automated insulin pump
 - *It depends on:* amount of pancreas left, C-peptide, weight loss, past acute pancreatitis, enzyme treatment for fat malabsorption, severe lows
 - *AI today:* Early research
 - *Guidance to check:* ADA: Standards of Care, diagnosis and classification
@@ -603,7 +643,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Diabetes in children and teens</b> (6)</summary>
+<summary><b>Diabetes in children and teens</b> (7)</summary>
 
 **🟡 Start yearly eye, kidney and nerve checks now in this child with diabetes, or wait?**
 
@@ -614,6 +654,15 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* ADA: Standards of Care, children and adolescents
 - *Documents:* [ISPAD Clinical Practice Consensus Guidelines 2024: Type 2 Diabetes in Children and Adolescents](https://doi.org/10.1159/000543033) (2024); [14. Children and Adolescents: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in) (2027)
 - <sub>`endocr-108`, reviewed by an AI specialist</sub>
+
+**🔺 Admit a child with new type 1 diabetes but no ketoacidosis, or start insulin as an outpatient?**
+
+- *When:* Risk and prognosis
+- *Options:* Admit to start insulin and teaching / Day-unit start with daily contact / Home start after same-day teaching / Transfer to a children's center
+- *It depends on:* ketones and blood pH, vomiting or dehydration, age under 5, family able to inject and check tonight, distance from hospital, diabetes team open today
+- *AI today:* Early research
+- *Guidance to check:* ADA: Standards of Care, children and adolescents
+- <sub>`endocr-252`, draft</sub>
 
 **🟡 Which drug to add when metformin is not enough in a teen with type 2 diabetes?**
 
@@ -672,7 +721,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 
 **🔺 Relax the A1c target in an older adult with frailty or limited life expectancy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Keep the current target / Relax the target and reduce drugs / Drop A1c targets and treat symptoms only
 - *It depends on:* frailty, cognitive state, past low glucose episodes, life expectancy, current drugs, patient priorities
 - *AI today:* Early research
@@ -713,7 +762,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Diabetic foot ulcer</b> (6)</summary>
+<summary><b>Diabetic foot ulcer</b> (7)</summary>
 
 **🔺 Admit a person with an infected diabetic foot ulcer or treat as an outpatient?**
 
@@ -774,6 +823,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* ADA: Standards of Care, foot care; IWGDF: foot ulcer off-loading
 - *Documents:* [Guidelines on offloading foot ulcers in persons with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3647) (2024)
 - <sub>`endocr-121`, reviewed by an AI specialist</sub>
+
+**🟡 Which follow-up plan once a diabetic foot ulcer has healed?**
+
+- *When:* Hand over and follow up
+- *Options:* Foot clinic every one to three months with pressure-relieving shoes / Add home skin temperature checks / Tendon or bone surgery for lasting deformity
+- *It depends on:* past ulcers or amputation, loss of feeling, blood flow, foot shape or callus, shoes worn, kidney failure, able to check own feet
+- *AI today:* Early research
+- *Guidance to check:* ADA: Standards of Care, foot care; IWGDF: foot ulcer prevention
+- *Documents:* [Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3651) (2024)
+- <sub>`endocr-265`, draft</sub>
 
 </details>
 
@@ -898,6 +957,21 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Early ovarian failure</b> (1)</summary>
+
+**🟡 Give replacement hormones or a contraceptive pill when the ovaries stop working before age 40?**
+
+- *When:* Choose treatment
+- *Options:* Estrogen with progestogen until the usual age of menopause / Combined contraceptive pill / Nonhormonal symptom, bone and heart care when estrogen is unsafe
+- *It depends on:* age, past breast or other hormone-sensitive cancer, clot or migraine history, wish for pregnancy or contraception, bone density, uterus present
+- *AI today:* Early research
+- *Guidance to check:* ASRM: premature ovarian insufficiency
+- *Documents:* [Evidence-based guideline: Premature Ovarian Insufficiency](https://doi.org/10.1016/j.fertnstert.2024.11.007) (2025)
+- <sub>`endocr-260`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Early puberty</b> (3)</summary>
 
 **🟡 Investigate early puberty with hormone tests and brain MRI, or observe?**
@@ -929,6 +1003,20 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* Endocrine Society: central precocious puberty
 - *Documents:* [Central precocious puberty: an Endocrine Society clinical practice guideline](https://doi.org/10.1210/clinem/dgag168) (2026)
 - <sub>`endocr-131`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Endocrine referral triage</b> (1)</summary>
+
+**🔺 See this new endocrine referral today, within two weeks, routinely or by e-consult?**
+
+- *When:* Triage
+- *Options:* Send for same-day care / Visit within two weeks / E-consult advice to the referring doctor / Routine visit with tests done first
+- *It depends on:* sight loss or severe headache, calcium or sodium level, ketones or fast weight loss, pregnancy, thyroid levels and heart rhythm, tests already done
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`endocr-257`, draft</sub>
 
 </details>
 
@@ -1252,6 +1340,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 <details>
 <summary><b>Inpatient diabetes</b> (7)</summary>
 
+**🟡 Cut tonight's insulin in a ward patient who looks likely to have a low glucose?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep the dose with a night glucose check / Cut long-acting insulin / Cut mealtime or correction insulin / Stop the sulfonylurea
+- *It depends on:* low glucose earlier in this stay, insulin type and dose, meals eaten or fasting order, eGFR, body weight and frailty, steroid dose falling
+- *AI today:* Validated tools
+- *Guidance to check:* Endocrine Society: hyperglycemia in hospitalized adults; ADA: Standards of Care, hospital care
+- *Documents:* [Predicting the Risk of Inpatient Hypoglycemia With Machine Learning Using Electronic Health…](https://doi.org/10.2337/dc19-1743) (2020); [Development and prospective evaluation of a real-time deep learning model for inpatient…](https://doi.org/10.1038/s41746-026-02874-1) (2026)
+- <sub>`endocr-245`, draft</sub>
+
 **🟡 Add daytime insulin for high glucose caused by steroids in a hospital patient?**
 
 - *When:* Choose treatment
@@ -1281,16 +1379,6 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* Endocrine Society: hyperglycemia in hospitalized adults; ADA: Standards of Care, hospital care
 - *Documents:* [Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An…](https://doi.org/10.1210/clinem/dgac278) (2022)
 - <sub>`endocr-155`, reviewed by an AI specialist</sub>
-
-**🟡 Let a hospital patient keep using their own insulin pump, or change to injections?**
-
-- *When:* Dose and deliver
-- *Options:* Keep the pump with a signed agreement / Switch to injected basal and mealtime insulin / Insulin infusion / Family member runs the pump
-- *It depends on:* alertness and ability to run the pump, critical illness or ketoacidosis, planned MRI or surgery, supplies at bedside, staff expertise, suicide risk
-- *AI today:* Early research
-- *Guidance to check:* Endocrine Society: hyperglycemia in hospitalized adults; ADA: Standards of Care, hospital care
-- *Documents:* [Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An…](https://doi.org/10.1210/clinem/dgac278) (2022)
-- <sub>`endocr-156`, reviewed by an AI specialist</sub>
 
 **🟡 Reduce, hold or continue basal insulin tonight when the patient will be fasting for a procedure?**
 
@@ -1325,7 +1413,17 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Long-term steroid use</b> (2)</summary>
+<summary><b>Long-term steroid use</b> (3)</summary>
+
+**🟡 Give a steroid injection kit and alert card to someone on long-term steroid tablets?**
+
+- *When:* Risk and prognosis
+- *Options:* Alert card and sick-day teaching only / Add an injection kit with training / Test the adrenal glands first
+- *It depends on:* daily dose and months of use, past adrenal crisis, morning cortisol, vomiting illness or planned surgery, distance from hospital, helper able to inject
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: glucocorticoid-induced adrenal insufficiency
+- *Documents:* [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis…](https://doi.org/10.1210/clinem/dgae250) (2024)
+- <sub>`endocr-254`, draft</sub>
 
 **🔺 Raise the dose, slow the taper or test when aches and fatigue appear while steroids come down?**
 
@@ -1350,7 +1448,17 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Low calcium after neck surgery</b> (1)</summary>
+<summary><b>Low calcium after neck surgery</b> (2)</summary>
+
+**🟡 Start calcium and vitamin D tablets before symptoms when calcium may fall after thyroid removal?**
+
+- *When:* Risk and prognosis
+- *Options:* Tablets for everyone going home / Tablets only when parathyroid hormone is low / Stay overnight with repeat calcium / No tablets when hormone is normal
+- *It depends on:* parathyroid hormone just after surgery, calcium trend, glands removed or reimplanted, Graves disease or neck node surgery, past weight-loss surgery, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* ATA: hypoparathyroidism after thyroid surgery; ATA: ambulatory thyroid surgery
+- *Documents:* [The American Thyroid Association Multidisciplinary Consensus Statement on Ambulatory Thyroid…](https://doi.org/10.1177/10507256261442596) (2026)
+- <sub>`endocr-249`, draft</sub>
 
 **🔺 Give intravenous calcium or oral calcium for low calcium after thyroid surgery?**
 
@@ -1364,7 +1472,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Low glucose without diabetes</b> (3)</summary>
+<summary><b>Low glucose without diabetes</b> (4)</summary>
 
 **🟡 Arrange a supervised fast for suspected insulin-producing tumor in a person without diabetes?**
 
@@ -1383,6 +1491,15 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: adult hypoglycemic disorders
 - <sub>`endocr-160`, reviewed by an AI specialist</sub>
+
+**🔺 Draw insulin and drug-screen blood before giving sugar to an adult with an unexplained low?**
+
+- *When:* Choose tests
+- *Options:* Draw the sample then give sugar at once / Give sugar first when drowsy or without vein access / Give sugar and book a supervised fast
+- *It depends on:* alertness or seizure, vein access already in place, measured glucose, insulin or sulfonylurea in the home, alcohol, sepsis or liver failure, past weight-loss surgery
+- *AI today:* Early research
+- *Guidance to check:* Endocrine Society: adult hypoglycemic disorders
+- <sub>`endocr-258`, draft</sub>
 
 **🔺 Remove, ablate or medicate a proven insulinoma?**
 
@@ -1421,7 +1538,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 **🔺 Bring back a patient with headache and nausea one week after pituitary surgery for a sodium check?**
 
 - *When:* Hand over and follow up
-- *Options:* Same-day sodium and cortisol / Emergency department now / Fluid limit at home with repeat sodium tomorrow
+- *Options:* Same-day sodium and cortisol / Emergency department now / Fluid limit at home with a repeat tomorrow only if today's sodium is near normal
 - *It depends on:* day after surgery, sodium trend, confusion, fluid intake, steroid doses taken, nose fluid leak or fever
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: hypopituitarism
@@ -1497,7 +1614,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Osteoporosis</b> (12)</summary>
+<summary><b>Osteoporosis</b> (13)</summary>
 
 **🟡 Which tests look for a hidden cause before osteoporosis treatment starts?**
 
@@ -1520,13 +1637,22 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 
 **🔺 Start an osteoporosis drug in a frail person over 80 with other serious illness?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* One yearly infusion / Oral bisphosphonate / Fall prevention and nutrition without a drug / Denosumab with a plan for every dose
 - *It depends on:* life expectancy against time to benefit, recent hip or spine fracture, swallowing and sitting upright, eGFR, falls, pill burden and wishes
 - *AI today:* Early research
 - *Guidance to check:* ACP: osteoporosis treatment; Endocrine Society: osteoporosis in postmenopausal women
 - *Documents:* [Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in…](https://doi.org/10.7326/m22-1034) (2023); [Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society…](https://doi.org/10.1210/clinem/dgaa048) (2020)
 - <sub>`endocr-168`, reviewed by an AI specialist</sub>
+
+**🟡 Start a bone drug in type 2 diabetes when the fracture score is just under the treatment line?**
+
+- *When:* Risk and prognosis
+- *Options:* Start a bone drug / Look for a silent spine fracture first / Swap drugs that weaken bone or cause lows and rescan / Fall prevention and rescan later
+- *It depends on:* hip bone density and fracture score, past low-force fracture, years with diabetes and insulin use, falls or low glucose, pioglitazone or steroid use, eGFR
+- *AI today:* Validated tools
+- *Guidance to check:* BHOF: osteoporosis treatment; ADA: Standards of Care, comorbidities
+- <sub>`endocr-247`, draft</sub>
 
 **🟡 Start a bone-building drug first, or a bisphosphonate, after a recent fragility fracture?**
 
@@ -1622,7 +1748,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Other causes of overactive thyroid</b> (7)</summary>
+<summary><b>Other causes of overactive thyroid</b> (8)</summary>
 
 **🟡 Which test best finds why the thyroid is overactive?**
 
@@ -1633,6 +1759,15 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* ATA: hyperthyroidism
 - *Documents:* [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism…](https://doi.org/10.1089/thy.2016.0229) (2016)
 - <sub>`endocr-175`, reviewed by an AI specialist</sub>
+
+**🟡 Scan the pituitary or order a gene test when thyroid hormone is high but TSH is not low?**
+
+- *When:* Choose tests
+- *Options:* Repeat by another lab method first / Thyroid receptor gene test / Pituitary MRI / Test close relatives
+- *It depends on:* repeat result by another lab method, biotin, amiodarone or missed levothyroxine doses, thyroid levels in relatives, headache or vision change, alpha subunit level, heart rate
+- *AI today:* Early research
+- *Guidance to check:* ATA: hyperthyroidism
+- <sub>`endocr-259`, draft</sub>
 
 **🟡 Is an overactive thyroid in early pregnancy Graves disease or a passing effect of pregnancy hormone?**
 
@@ -1696,7 +1831,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pheochromocytoma</b> (5)</summary>
+<summary><b>Pheochromocytoma</b> (6)</summary>
 
 **🔺 Which gene test to offer after a diagnosis of pheochromocytoma or paraganglioma?**
 
@@ -1715,6 +1850,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: pheochromocytoma and paraganglioma
 - <sub>`endocr-183`, reviewed by an AI specialist</sub>
+
+**🟡 Stop yearly checks about ten years after pheochromocytoma removal when return looks unlikely?**
+
+- *When:* Risk and prognosis
+- *Options:* Continue yearly metanephrines for life, the default for inherited, large, young-onset or outside-adrenal tumors / Add regular MRI when risk is high / Stop routine checks with advice on symptoms
+- *It depends on:* inherited gene variant, age at surgery, tumor size, adrenal or outside the adrenal, pathology risk score, metanephrines since surgery
+- *AI today:* Validated tools
+- *Guidance to check:* European Society of Endocrinology: long-term follow-up after pheochromocytoma surgery; Endocrine Society: pheochromocytoma and paraganglioma
+- *Documents:* [Who can safely discontinue lifelong follow-up among patients with sporadic pheochromocytoma…](https://doi.org/10.1111/joim.70080) (2026); [European Society of Endocrinology Clinical Practice Guideline for long-term follow-up of…](https://doi.org/10.1530/EJE-16-0033) (2016)
+- <sub>`endocr-250`, draft</sub>
 
 **🔺 Operate now or stabilize first in a pheochromocytoma crisis with shock or organ failure?**
 
@@ -1871,7 +2016,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 
 **🟡 Refer or keep watching when parathyroid hormone is high but calcium stays normal?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Correct vitamin D and repeat / Monitor yearly / Refer for surgery if stones or bone loss
 - *It depends on:* repeated ionized calcium, vitamin D level, eGFR, urine calcium, gut absorption or drugs such as lithium or denosumab, stones or fractures
 - *AI today:* Early research
@@ -1882,8 +2027,8 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 **🔺 Operate on overactive parathyroid glands during pregnancy, or manage until birth?**
 
 - *When:* Choose treatment
-- *Options:* Fluids and close calcium checks / Surgery in the second trimester / Surgery after birth with newborn calcium checks
-- *It depends on:* calcium level, weeks of pregnancy, kidney stones or pancreatitis, past pregnancy loss, vomiting and fluid intake, gland seen on ultrasound
+- *Options:* Fluids and close calcium checks / Surgery in the second trimester / Calcium-lowering drug as a bridge with specialist advice / Surgery after birth with newborn calcium checks
+- *It depends on:* calcium level, weeks of pregnancy, kidney stones or pancreatitis, past pregnancy loss, inherited benign high calcium ruled out, gland seen on ultrasound
 - *AI today:* Early research
 - *Guidance to check:* ASBMR: primary hyperparathyroidism
 - *Documents:* [Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines…](https://doi.org/10.1002/jbmr.4677) (2022)
@@ -2021,7 +2166,31 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Severe hypoglycemia</b> (4)</summary>
+<summary><b>Severe fat loss disorder</b> (1)</summary>
+
+**🟡 Start leptin replacement in a person with missing body fat and severe insulin resistance?**
+
+- *When:* Choose treatment
+- *Options:* Diet with standard glucose and triglyceride drugs / Metreleptin for whole-body fat loss / Specialist center or trial for partial fat loss
+- *It depends on:* whole-body or partial fat loss, fasting triglycerides and past pancreatitis, A1c and insulin dose, leptin level, past lymphoma or blood disorder, coverage
+- *AI today:* Early research
+- *Guidance to check:* FDA: metreleptin label
+- <sub>`endocr-261`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Severe hypoglycemia</b> (5)</summary>
+
+**🟡 Call in an adult with type 2 diabetes now to change drugs before a first severe low?**
+
+- *When:* Risk and prognosis
+- *Options:* Pharmacist or clinic call now to switch to safer drugs / Add a glucose sensor and rescue glucagon / Review at the next planned visit
+- *It depends on:* past emergency visits for low glucose, insulin use, sulfonylurea use, kidney disease stage, age, A1c
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: Standards of Care, hypoglycemia; Endocrine Society: diabetes at high risk for hypoglycemia
+- *Documents:* [Development and Validation of a Tool to Identify Patients With Type 2 Diabetes at High Risk of…](https://doi.org/10.1001/jamainternmed.2017.3844) (2017); [Pharmacist Intervention for Safer Prescribing in Patients With Type 2 Diabetes at High Risk: A…](https://doi.org/10.1001/jamanetworkopen.2025.59946) (2026)
+- <sub>`endocr-246`, draft</sub>
 
 **🟡 Which form of rescue glucagon to prescribe, and for whom?**
 
@@ -2110,6 +2279,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Documents:* [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
 - <sub>`endocr-209`, reviewed by an AI specialist</sub>
 
+**🔺 Offer full treatment or comfort-focused care when anaplastic thyroid cancer is found?**
+
+- *When:* Risk and prognosis
+- *Options:* Full treatment with surgery, radiation or gene-matched drug / Short drug trial with a set review date / Comfort-focused care with an airway plan / Clinical trial
+- *It depends on:* spread on scans, BRAF result, chance of complete removal, airway and swallowing, daily function, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ATA: anaplastic thyroid cancer
+- *Documents:* [2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic…](https://doi.org/10.1089/thy.2020.0944) (2021)
+- <sub>`endocr-251`, draft</sub>
+
 **🔺 Give radioactive iodine after thyroid removal for low or intermediate-risk thyroid cancer?**
 
 - *When:* Choose treatment
@@ -2180,16 +2359,6 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Documents:* [Revised American Thyroid Association guidelines for the management of medullary thyroid…](https://doi.org/10.1089/thy.2014.0335) (2015)
 - <sub>`endocr-214`, reviewed by an AI specialist</sub>
 
-**🔺 Start a systemic drug for spreading thyroid cancer that no longer takes up iodine, or watch?**
-
-- *When:* Choose treatment
-- *Options:* Watch with regular scans / Treat a single threatening site locally / Start a multikinase drug / Start a drug matched to the gene change
-- *It depends on:* growth rate and size of deposits, symptoms, tumor near airway or large vessels, gene change such as RET or NTRK or BRAF, blood pressure and bleeding risk, daily function
-- *AI today:* Early research
-- *Guidance to check:* ATA: differentiated thyroid cancer; FDA: lenvatinib label
-- *Documents:* [American Thyroid Association 2025 Guidelines: what's new?](https://doi.org/10.1097/moo.0000000000001177) (2026); [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated…](https://doi.org/10.1177/10507256251363120) (2025)
-- <sub>`endocr-215`, reviewed by an AI specialist</sub>
-
 **🟡 Loosen the TSH target in someone treated for differentiated thyroid cancer?**
 
 - *When:* Monitor
@@ -2228,7 +2397,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Thyroid nodule</b> (7)</summary>
+<summary><b>Thyroid nodule</b> (8)</summary>
+
+**🟡 Order a thyroid ultrasound in a well person who had neck radiation as a child?**
+
+- *When:* Prevent and screen
+- *Options:* Yearly neck exam alone / Ultrasound every few years / Ultrasound now for a lump / Offer the choice after counseling
+- *It depends on:* age at radiation, radiation dose and field, years since treatment, lump on neck exam, other inherited risk, worry about false alarms
+- *AI today:* Early research
+- *Guidance to check:* ATA: thyroid nodules and cancer in children
+- <sub>`endocr-256`, draft</sub>
 
 **🟡 Biopsy a thyroid nodule in a child, or follow it with ultrasound?**
 
@@ -2333,7 +2511,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Type 1 diabetes</b> (15)</summary>
+<summary><b>Type 1 diabetes</b> (16)</summary>
 
 **🟡 Offer islet antibody screening to a relative of someone with type 1 diabetes?**
 
@@ -2373,6 +2551,15 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* ADA: Standards of Care, diagnosis and classification
 - *Documents:* [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) (2027)
 - <sub>`endocr-226`, reviewed by an AI specialist</sub>
+
+**🟡 Start a statin in an adult under 40 with type 1 diabetes?**
+
+- *When:* Risk and prognosis
+- *Options:* Start a statin / Improve glucose, smoking and blood pressure first / Repeat the risk estimate each year / Start with reliable contraception
+- *It depends on:* years with diabetes, urine albumin and eGFR, LDL cholesterol, smoking and blood pressure, family history of early heart disease, pregnancy plans
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: Standards of Care, cardiovascular disease
+- <sub>`endocr-253`, draft</sub>
 
 **🟡 Add a GLP-1 drug or pramlintide to insulin in an adult with type 1 diabetes and obesity?**
 
@@ -2483,7 +2670,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Type 2 diabetes</b> (15)</summary>
+<summary><b>Type 2 diabetes</b> (17)</summary>
 
 **🔺 Advise against a long religious fast such as Ramadan, or change drugs so it is safer?**
 
@@ -2504,6 +2691,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Documents:* [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) (2027)
 - <sub>`endocr-043`, reviewed by an AI specialist</sub>
 
+**🟡 Order a yearly heart failure blood test in a person with diabetes and no heart symptoms?**
+
+- *When:* Prevent and screen
+- *Options:* Yearly natriuretic peptide with heart ultrasound if raised / Heart ultrasound now for an abnormal ECG / Test only if symptoms appear
+- *It depends on:* age, years with diabetes, blood pressure, past heart disease, urine albumin and eGFR, body mass index, ECG changes
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: heart failure in diabetes
+- *Documents:* [Heart Failure: An Underappreciated Complication of Diabetes. A Consensus Report of the…](https://doi.org/10.2337/dci22-0014) (2022)
+- <sub>`endocr-255`, draft</sub>
+
 **🟡 Test for autoimmune or single-gene diabetes in an adult labelled type 2?**
 
 - *When:* Choose tests
@@ -2513,6 +2710,16 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 - *Guidance to check:* ADA: Standards of Care, diagnosis and classification
 - *Documents:* [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) (2027)
 - <sub>`endocr-044`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for weight-loss surgery now because lasting remission of type 2 diabetes looks likely?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer for surgery now / GLP-1 drug first with a set review date / Intensive diet program first / Continue current care
+- *It depends on:* years since diagnosis, insulin use, number of diabetes drugs, A1c, body mass index, C-peptide, surgical risk and wishes
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: Standards of Care, obesity and weight management; ASMBS: indications for metabolic and bariatric surgery
+- *Documents:* [Prognostic Models for Predicting Remission of Diabetes Following Bariatric Surgery: A…](https://doi.org/10.2337/dc21-0166) (2021); [The Diabetes Remission Index: A Novel Prognostic Calculator Model Predicting Diabetes…](https://doi.org/10.1097/SLA.0000000000006656) (2026)
+- <sub>`endocr-248`, draft</sub>
 
 **🟡 Add pioglitazone for type 2 diabetes with fatty liver disease or a past stroke?**
 
@@ -2672,10 +2879,10 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 
 ## Documents behind this page
 
-195 of 243 decisions name a document. When one of these changes, the decisions that use it need another look.
+206 of 262 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 75 documents</summary>
+<summary>See all 89 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2683,30 +2890,30 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 | [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024) | ADA with EASD, JBDS, AACE and DTS | 11 | AI read the summary |
 | [14. Children and Adolescents: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in) (2027) | ADA | 8 | AI saw it only in search results |
 | [American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum](https://doi.org/10.1177/10507256261445624) (2026) | ATA | 8 | AI read the summary |
+| [Consensus on diagnosis and management of Cushing's disease: a guideline update](https://doi.org/10.1016/s2213-8587%2821%2900235-7) (2021) | Pituitary Society | 8 | AI opened the full text |
 | [Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2016-2118) (2016) | Endocrine Society | 8 | AI saw it only in search results |
 | [The clinician's guide to prevention and treatment of osteoporosis](https://doi.org/10.1007/s00198-021-05900-y) (2022) | BHOF | 8 | AI opened the full text |
 | [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) (2027) | ADA | 7 | AI saw it only in search results |
-| [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251363120) (2025) | ATA | 7 | AI read the summary |
-| [Consensus on diagnosis and management of Cushing's disease: a guideline update](https://doi.org/10.1016/s2213-8587%2821%2900235-7) (2021) | Pituitary Society | 7 | AI opened the full text |
+| [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251363120) (2025) | ATA | 6 | AI read the summary |
 | [Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement](https://doi.org/10.1038/s41574-023-00886-5) (2023) | Pituitary Society | 6 | AI read the summary |
-| [Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgac278) (2022) | Endocrine Society | 6 | AI read the summary |
 | [Management of Individuals With Diabetes at High Risk for Hypoglycemia: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgac596) (2023) | Endocrine Society | 6 | AI read the summary |
 | [Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2015-1710) (2016) | Endocrine Society | 5 | AI read the summary |
+| [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](https://doi.org/10.1210/clinem/dgae250) (2024) | European Society of Endocrinology/Endocrine Society | 5 | AI opened the full text |
 | [Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop](https://doi.org/10.1002/jbmr.4677) (2022) | Fifth International Workshop (ASBMR) | 5 | AI read the summary |
 | [Guidelines for the treatment of hypothyroidism: prepared by the american thyroid association task force on thyroid hormone replacement](https://doi.org/10.1089/thy.2014.0028) (2014) | ATA | 5 | AI read the summary |
+| [Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgac278) (2022) | Endocrine Society | 5 | AI read the summary |
 | [Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgaf284) (2025) | Endocrine Society | 5 | AI read the summary |
 | [13. Older Adults: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) (2027) | ADA | 4 | AI saw it only in search results |
 | [15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s015) (2027) | ADA | 4 | AI read the summary |
 | [16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s016) (2027) | ADA | 4 | AI read the summary |
 | [9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment) (2027) | ADA | 4 | AI saw it only in search results |
-| [American Thyroid Association 2025 Guidelines: what's new?](https://doi.org/10.1097/moo.0000000000001177) (2026) | Curr Opin Otolaryngol Head Neck Surg | 4 | AI read the summary |
-| [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](https://doi.org/10.1210/clinem/dgae250) (2024) | European Society of Endocrinology/Endocrine Society | 4 | AI opened the full text |
 | [European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors](https://doi.org/10.1093/ejendo/lvad066) (2023) | European Society of Endocrinology | 4 | AI read the summary |
 | [New thyroid disease in pregnancy guideline addresses drug regimens, screening for dysfunction](https://www.healio.com/news/endocrinology/20261009/new-thyroid-disease-in-pregnancy-guideline-addresses-drug-regimens-screening-for-dysfunction) (2026) | Healio | 4 | AI opened the full text |
 | [Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas](https://doi.org/10.1007/s11102-026-01759-6) (2026) | Pituitary Society | 4 | AI read the summary |
 | [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes) (2027) | ADA | 4 | AI saw it only in search results |
 | [Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgac621) (2023) | Endocrine Society | 4 | AI read the summary |
 | [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s012) (2027) | ADA | 3 | AI read the summary |
+| [American Thyroid Association 2025 Guidelines: what's new?](https://doi.org/10.1097/moo.0000000000001177) (2026) | Curr Opin Otolaryngol Head Neck Surg | 3 | AI read the summary |
 | [Central precocious puberty: an Endocrine Society clinical practice guideline](https://doi.org/10.1210/clinem/dgag168) (2026) | Endocrine Society | 3 | AI saw it only in search results |
 | [Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2018-01865) (2018) | Endocrine Society | 3 | AI read the summary |
 | [Goal-directed osteoporosis treatment: ASBMR/BHOF task force position statement 2024](https://doi.org/10.1093/jbmr/zjae119) (2024) | ASBMR/BHOF | 3 | AI opened the full text |
@@ -2716,6 +2923,7 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 | [Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in Adults: A Living Clinical Guideline From the American College of Physicians](https://doi.org/10.7326/m22-1034) (2023) | ACP | 3 | AI opened the full text |
 | [Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Guideline Update](https://doi.org/10.1210/clinem/dgaa048) (2020) | Endocrine Society | 3 | AI read the summary |
 | [The American Diabetes Association Releases the Standards of Care in Diabetes-2027](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027) (2026) | ADA | 3 | AI saw it only in search results |
+| [2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic Thyroid Cancer](https://doi.org/10.1089/thy.2020.0944) (2021) | ATA | 2 | AI read the summary |
 | [6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) (2027) | ADA | 2 | AI saw it only in search results |
 | [American Association of Clinical Endocrinology Consensus Statement on Management of Multiple Endocrine Neoplasia Type 1](https://doi.org/10.1016/j.eprac.2025.02.001) (2025) | AACE | 2 | AI opened the full text |
 | [Clinical practice guidelines for the care of girls and women with Turner syndrome](https://doi.org/10.1093/ejendo/lvae050) (2024) | Pediatric Endocrine Society and European Society of Endocrinology | 2 | AI opened the full text |
@@ -2734,25 +2942,38 @@ AI could help a physician with 240 of these. The other 3 rest on human judgment.
 | [Preexisting Diabetes and Pregnancy: An Endocrine Society and European Society of Endocrinology Joint Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgaf288) (2025) | Endocrine Society/ESE | 2 | AI read the summary |
 | [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018) | Endocrine Society | 2 | AI saw it only in search results |
 | ['It's a huge deal:' Weekly insulin poised to shift type 2 diabetes care](https://www.healio.com/news/endocrinology/20261214/its-a-huge-deal-weekly-insulin-poised-to-shift-type-2-diabetes-care) (2026) | Healio news | 1 | AI saw it only in search results |
-| [2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic Thyroid Cancer](https://doi.org/10.1089/thy.2020.0944) (2021) | ATA | 1 | AI read the summary |
 | [2027 ADA Diabetes Standards of Medical Care Clinical Guideline Summary](https://www.guidelinecentral.com/guideline/14119/) (2027) | Guideline Central summary of ADA | 1 | AI saw it only in search results |
 | [8. Obesity and Weight Management for the Treatment of Diabetes: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s008) (2027) | ADA | 1 | AI read the summary |
 | [AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease](https://doi.org/10.1097/hep.0000000000000323) (2023) | AASLD | 1 | AI opened the full text |
 | [American Association of Endocrine Surgeons Guidelines for Adrenalectomy: Executive Summary](https://doi.org/10.1001/jamasurg.2022.3544) (2022) | American Association of Endocrine Surgeons | 1 | AI read the summary |
 | [Cystic Fibrosis-related Diabetes: A First Canadian Clinical Practice Guideline](https://doi.org/10.1016/j.jcjd.2024.09.001) (2025) | Diabetes Canada journal | 1 | AI saw it only in search results |
+| [Development and Validation of a Tool to Identify Patients With Type 2 Diabetes at High Risk of Hypoglycemia-Related Emergency Department or Hospital Use](https://doi.org/10.1001/jamainternmed.2017.3844) (2017) | JAMA Internal Medicine, Kaiser Permanente authors | 1 | AI read the summary |
+| [Development and prospective evaluation of a real-time deep learning model for inpatient hypoglycemia prediction](https://doi.org/10.1038/s41746-026-02874-1) (2026) | NPJ Digital Medicine study | 1 | AI read the summary |
 | [Diabetes Dialogue: 2026 Year in Review](https://www.hcplive.com/view/diabetes-dialogue-2026-year-in-review) (2026) | HCPLive | 1 | AI saw it only in search results |
+| [European Society of Endocrinology Clinical Practice Guideline for long-term follow-up of patients operated on for a phaeochromocytoma or a paraganglioma](https://doi.org/10.1530/EJE-16-0033) (2016) | ESE | 1 | AI read the summary |
 | [Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society](https://doi.org/10.1016/j.neurom.2026.08.009) (2026) | North American Neuromodulation Society | 1 | AI read the summary |
+| [Evidence-based guideline: Premature Ovarian Insufficiency](https://doi.org/10.1016/j.fertnstert.2024.11.007) (2025) | ESHRE/ASRM | 1 | AI read the summary |
 | [FDA Accepts NDA for Encaleret for Autosomal Dominant Hypocalcemia Type 1](https://www.hcplive.com/view/fda-accepts-nda-encaleret-autosomal-dominant-hypocalcemia-type-1) (2026) | HCPLive | 1 | AI saw it only in search results |
 | [FDA Expands Teplizumab-mzwv Approval to Delay Stage 3 Type 1 Diabetes in Children as Young as 1 Year](https://www.pharmacytimes.com/view/fda-expands-teplizumab-mzwv-approval-to-delay-stage-3-type-1-diabetes-in-children-as-young-as-1-year) (2026) | FDA, as reported by Pharmacy Times | 1 | AI saw it only in search results |
 | [FDA approves Tzield for children with new stage 3 type 1 diabetes](https://medicalxpress.com/news/2026-07-fda-tzield-children-stage-diabetes.html) (2026) | FDA, as reported by Medical Xpress | 1 | AI saw it only in search results |
 | [Guidelines on interventions to enhance healing of foot ulcers in people with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3644) (2024) | IWGDF | 1 | AI read the summary |
+| [Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3651) (2024) | IWGDF | 1 | AI read the summary |
+| [Heart Failure: An Underappreciated Complication of Diabetes. A Consensus Report of the American Diabetes Association](https://doi.org/10.2337/dci22-0014) (2022) | ADA | 1 | AI read the summary |
 | [Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus](https://doi.org/10.1038/s41574-026-01325-x) (2026) | International expert panel | 1 | AI read the summary |
+| [International Guidelines for the Diagnosis and Management of Hyperinsulinism](https://doi.org/10.1159/000531766) (2024) | International expert consensus | 1 | AI read the summary |
 | [Novel approvals list: LUMVOA (veligrotug) for thyroid eye disease](https://www.fda.gov/media/196974/download) (2026) | FDA | 1 | AI saw it only in search results |
 | [Paget's disease of bone: an endocrine society clinical practice guideline](https://doi.org/10.1210/jc.2014-2910) (2014) | Endocrine Society | 1 | AI read the summary |
+| [Pharmacist Intervention for Safer Prescribing in Patients With Type 2 Diabetes at High Risk: A Randomized Clinical Trial](https://doi.org/10.1001/jamanetworkopen.2025.59946) (2026) | JAMA Network Open trial | 1 | AI read the summary |
+| [Predicting the Risk of Inpatient Hypoglycemia With Machine Learning Using Electronic Health Records](https://doi.org/10.2337/dc19-1743) (2020) | Diabetes Care study | 1 | AI read the summary |
+| [Prognostic Models for Predicting Remission of Diabetes Following Bariatric Surgery: A Systematic Review and Meta-analysis](https://doi.org/10.2337/dc21-0166) (2021) | Diabetes Care systematic review | 1 | AI read the summary |
 | [Pubertal induction and transition to adult sex hormone replacement in patients with congenital pituitary or gonadal reproductive hormone deficiency: an Endo-ERN clinical practice guideline](https://doi.org/10.1530/eje-22-0073) (2022) | Endo-ERN | 1 | AI saw it only in search results |
 | [Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome](https://doi.org/10.1210/clinem/dgad463) (2023) | International PCOS Network with ASRM | 1 | AI opened the full text |
 | [Revised American Thyroid Association guidelines for the management of medullary thyroid carcinoma](https://doi.org/10.1089/thy.2014.0335) (2015) | ATA | 1 | AI read the summary |
+| [Revised European Society of Endocrinology Clinical Practice Guideline for the management of aggressive pituitary tumours and pituitary carcinomas](https://doi.org/10.1093/ejendo/lvaf100) (2025) | European Society of Endocrinology | 1 | AI read the summary |
+| [The American Thyroid Association Multidisciplinary Consensus Statement on Ambulatory Thyroid Surgery](https://doi.org/10.1177/10507256261442596) (2026) | ATA | 1 | AI read the summary |
+| [The Diabetes Remission Index: A Novel Prognostic Calculator Model Predicting Diabetes Remission Before and After Metabolic Procedures](https://doi.org/10.1097/SLA.0000000000006656) (2026) | Annals of Surgery study | 1 | AI read the summary |
 | [Updated clinical recommendations for cardiovascular risk assessment to facilitate hormone therapy prescribing: incorporating PREVENT risk calculator and the 2026 multisociety lipid guidelines](https://doi.org/10.1097/gme.0000000000002953) (2027) | The Menopause Society journal | 1 | AI read the summary |
+| [Who can safely discontinue lifelong follow-up among patients with sporadic pheochromocytoma and paraganglioma?](https://doi.org/10.1111/joim.70080) (2026) | Journal of Internal Medicine study | 1 | AI read the summary |
 | [X-Linked Hypophosphatemia Management in Adults: An International Working Group Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgaf170) (2025) | International working group | 1 | AI read the summary |
 
 </details>
@@ -2766,10 +2987,12 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Give concentrated saline for low sodium with confusion or a seizure? ([Emergency medicine](emergency-medicine.md))
 - Give stress-dose steroid before cortisol results when low blood pressure persists? ([Emergency medicine](emergency-medicine.md))
 - Stop glucose checks and insulin in the last days of life? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))
+- Let an inpatient keep running their own insulin pump and glucose sensor? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
 - Re-lower sodium when correction is going too fast? ([Nephrology](nephrology.md))
 - Which bone drug for osteoporosis when eGFR is under 30 or on dialysis? ([Nephrology](nephrology.md))
 - Cut insulin as soon as the placenta is delivered? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
 - Start insulin or metformin when diet has not controlled gestational diabetes? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Start a drug or watch slow-growing advanced thyroid cancer that radioiodine cannot treat? ([Oncology](oncology.md))
 - Which treatment for metastatic pheochromocytoma or paraganglioma? ([Oncology](oncology.md))
 - Which treatment to start first when a fast-growing neck mass is likely anaplastic thyroid cancer? ([Oncology](oncology.md))
 - Do these photos show more than mild retinopathy in an adult with diabetes never told of eye disease? ([Ophthalmology](ophthalmology.md))

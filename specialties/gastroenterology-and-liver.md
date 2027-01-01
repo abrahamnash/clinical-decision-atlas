@@ -4,16 +4,16 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/gastroenterology-and-liver.md)
 
-**307 decisions across 66 clinical problems.** Open a problem to see its decisions, in order of care.
+**325 decisions across 72 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 174 · 🔺 AI informs, physician decides: 133
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 177 · 🔺 AI informs, physician decides: 148
 
-AI could help a physician with 301 of these. The other 6 rest on human judgment.
+AI could help a physician with 317 of these. The other 8 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Abnormal liver tests</b> (3)</summary>
+<summary><b>Abnormal liver tests</b> (4)</summary>
 
 **🟡 Biopsy the liver through the skin, through the neck vein, or not at all when blood tests leave doubt?**
 
@@ -45,6 +45,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* ACG: drug-induced liver injury; ACG: abnormal liver chemistries
 - *Documents:* [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021); [AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury](https://doi.org/10.1002/hep.32689) (2023)
 - <sub>`gastro-001`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient with jaundice from a drug reaction to a transplant center before liver failure develops?**
+
+- *When:* Risk and prognosis
+- *Options:* Frequent outpatient blood tests with a named contact / Admit locally with daily INR and transplant center advice / Transfer to a transplant center early
+- *It depends on:* bilirubin and INR trend, MELD score, albumin, other serious illness, culprit drug known and stopped, any confusion
+- *AI today:* Validated tools
+- *Guidance to check:* ACG: drug-induced liver injury; AASLD: drug-induced liver injury
+- *Documents:* [Development and validation of a novel model to predict liver-related mortality in patients…](https://doi.org/10.1016/j.hbpd.2023.06.002) (2023); [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021)
+- <sub>`gastro-312`, draft</sub>
 
 </details>
 
@@ -180,7 +190,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 List urgently for transplant or wait for recovery in acute liver failure?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* List now at highest urgency / Continue ICU care and reassess every few hours / Do not list and turn to comfort care
 - *It depends on:* cause and acetaminophen level, age, INR and bilirubin, pH and lactate, coma grade, signs of brain death or severe infection
 - *AI today:* Validated tools
@@ -211,7 +221,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Acute pancreatitis</b> (11)</summary>
+<summary><b>Acute pancreatitis</b> (12)</summary>
 
 **🔺 Order a CT on arrival for suspected acute pancreatitis, or wait?**
 
@@ -235,13 +245,22 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Move a patient with acute pancreatitis to ICU or keep on the ward?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Ward care / Step-down monitoring / ICU transfer
 - *It depends on:* Persistent organ failure, urea nitrogen trend, hematocrit, inflammatory response, age, oxygen need
 - *AI today:* Validated tools
 - *Guidance to check:* ACG: acute pancreatitis
 - *Documents:* [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024)
 - <sub>`gastro-004`, reviewed by an AI specialist</sub>
+
+**🔺 Send home an adult with mild acute pancreatitis from the emergency department?**
+
+- *When:* Risk and prognosis
+- *Options:* Home with a next-day call and early clinic visit / Observe for up to a day, then decide / Admit to the ward
+- *It depends on:* guarding on exam, hematocrit and creatinine, inflammatory response, pain control and drinking by mouth, gallstones or very high triglycerides, help at home
+- *AI today:* Validated tools
+- *Guidance to check:* ACG: acute pancreatitis
+- <sub>`gastro-316`, draft</sub>
 
 **🔺 Add insulin or plasma exchange for pancreatitis caused by very high triglycerides?**
 
@@ -328,11 +347,26 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Acute-on-chronic liver failure</b> (1)</summary>
+
+**🔺 Offer a time-limited intensive care trial when cirrhosis causes several organs to fail?**
+
+- *When:* Risk and prognosis
+- *Options:* Full intensive care with urgent transplant review / Time-limited trial with a set review day / Ward care without life support / Comfort-focused care
+- *It depends on:* number of failing organs, trigger such as infection or bleeding, CLIF-C ACLF score and its trend, transplant candidacy, function before illness, patient wishes
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD: palliative care in decompensated cirrhosis; SCCM: liver failure in the ICU
+- *Documents:* [Validation of CLIF-C ACLF score to define a threshold for futility of intensive care support…](https://doi.org/10.1186/s13054-018-2156-0) (2018)
+- <sub>`gastro-310`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Alcohol-related hepatitis</b> (4)</summary>
 
 **🔺 Accept a patient with steroid-resistant alcohol-related hepatitis for transplant without months of sobriety?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Transplant evaluation now with addiction care / Medical care and reassess after a sober period / Palliative care alongside or instead
 - *It depends on:* Lille score and MELD trend, first liver decompensation or not, insight and family support, past failed treatment, other drug use, infection
 - *AI today:* Validated tools
@@ -369,6 +403,20 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* ACG: alcohol-associated liver disease; AASLD: alcohol-associated liver disease
 - *Documents:* [ACG Clinical Guideline: Alcohol-Associated Liver Disease](https://doi.org/10.14309/ajg.0000000000002572) (2024)
 - <sub>`gastro-006`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Ampullary growth</b> (1)</summary>
+
+**🔺 Remove a growth at the bile duct opening by endoscope, operate or watch?**
+
+- *When:* Choose treatment
+- *Options:* Endoscopic removal with a pancreatic stent / Local surgical removal through the duodenum for a benign growth the endoscope cannot remove / Pancreas head surgery for cancer or deep duct spread / Repeat endoscopy with biopsies, or a stent only when unfit
+- *It depends on:* biopsy grade, size, spread into the ducts on endoscopic ultrasound, jaundice, familial polyposis, surgical fitness
+- *AI today:* Early research
+- *Guidance to check:* ASGE: ampullary and duodenal adenomas
+- <sub>`gastro-324`, draft</sub>
 
 </details>
 
@@ -541,7 +589,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Watch, stop estrogen or remove a liver adenoma found on a scan?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Stop hormones and rescan in months / Resection / Embolization for bleeding / Biopsy when MRI is unclear
 - *It depends on:* size, sex, estrogen or anabolic steroid use, subtype features on MRI, bleeding or pain, pregnancy plans
 - *AI today:* Early research
@@ -772,7 +820,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Chronic constipation</b> (6)</summary>
+<summary><b>Chronic constipation</b> (5)</summary>
 
 **🔺 Test for Hirschsprung disease or treat as ordinary constipation in a baby or child?**
 
@@ -802,16 +850,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* FDA: sodium phosphate laxative safety
 - <sub>`gastro-128`, reviewed by an AI specialist</sub>
-
-**🟡 Clear the bowel first or start daily laxative alone in a constipated child?**
-
-- *When:* Choose treatment
-- *Options:* oral polyethylene glycol clear-out at home / enema clear-out / hospital clear-out by feeding tube / daily laxative alone
-- *It depends on:* stool mass felt, soiling, age, vomiting or swollen belly, past failed treatment, child distress with rectal treatment
-- *AI today:* Early research
-- *Guidance to check:* NASPGHAN: functional constipation in children
-- *Documents:* [European Society for Paediatric Gastroenterology, Hepatology and Nutrition/North American…](https://doi.org/10.1002/jpn3.70447) (2026); [American Gastroenterological Association-North American Society for Pediatric…](https://doi.org/10.1016/j.cgh.2026.03.003) (2026)
-- <sub>`gastro-129`, reviewed by an AI specialist</sub>
 
 **🔺 Refer for colon removal when slow-transit constipation resists all treatment?**
 
@@ -974,10 +1012,10 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Documents:* [AGA Clinical Practice Update on the Management of Ascites, Volume Overload, and Hyponatremia…](https://doi.org/10.1053/j.gastro.2025.08.029) (2025)
 - <sub>`gastro-141`, reviewed by an AI specialist</sub>
 
-**🟡 Stop the beta-blocker, the water pills or both when blood pressure or kidney function falls in ascites?**
+**🔺 Stop the beta-blocker, the water pills or both when blood pressure or kidney function falls in ascites?**
 
 - *When:* Monitor
-- *Options:* Stop water pills and keep the beta-blocker / Lower or stop the beta-blocker / Stop both and look for infection
+- *Options:* Stop water pills and keep the beta-blocker / Lower the beta-blocker, or band varices instead / Stop both, give albumin and look for infection
 - *It depends on:* systolic blood pressure, creatinine change, blood sodium and potassium, new infection or bleeding, recent variceal bleed, banding possible
 - *AI today:* Early research
 - *Guidance to check:* AASLD: ascites and hepatorenal syndrome; AASLD: portal hypertension and varices
@@ -1098,16 +1136,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 <details>
 <summary><b>Crohn's disease</b> (15)</summary>
 
-**🔺 Start IV steroids or call the surgeon first for acute bowel obstruction in Crohn's disease?**
-
-- *When:* Triage
-- *Options:* Bowel rest, tube drainage and IV steroids with surgical review / Bowel rest and drainage without steroids / Urgent surgery
-- *It depends on:* Signs of strangulation or perforation, active inflammation on CT, abscess on CT, widened bowel above the narrowing, C-reactive protein, earlier resections
-- *AI today:* Early research
-- *Guidance to check:* AGA: hospital care of inflammatory bowel disease
-- *Documents:* [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel…](https://doi.org/10.1053/j.gastro.2025.08.039) (2026)
-- <sub>`gastro-148`, reviewed by an AI specialist</sub>
-
 **🟡 Treat new ulcers in the last small bowel loop as Crohn's disease, or rule out look-alikes first?**
 
 - *When:* Diagnose
@@ -1117,6 +1145,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* ACG: Crohn's disease
 - *Documents:* [ACG Clinical Guideline: Management of Crohn's Disease in Adults](https://doi.org/10.14309/ajg.0000000000003465) (2025)
 - <sub>`gastro-149`, reviewed by an AI specialist</sub>
+
+**🔺 Start IV steroids or call the surgeon first for acute bowel obstruction in Crohn's disease?**
+
+- *When:* Choose treatment
+- *Options:* Bowel rest, tube drainage and IV steroids with surgical review / Bowel rest and drainage without steroids / Urgent surgery
+- *It depends on:* Signs of strangulation or perforation, active inflammation on CT, abscess on CT, widened bowel above the narrowing, C-reactive protein, earlier resections
+- *AI today:* Early research
+- *Guidance to check:* AGA: hospital care of inflammatory bowel disease
+- *Documents:* [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel…](https://doi.org/10.1053/j.gastro.2025.08.039) (2026)
+- <sub>`gastro-148`, reviewed by an AI specialist</sub>
 
 **🔺 Drain, give antibiotics alone or operate for an abscess in Crohn's disease?**
 
@@ -1251,6 +1289,30 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Decompensated cirrhosis</b> (2)</summary>
+
+**🔺 Add palliative care now for decompensated cirrhosis, even while transplant is being considered?**
+
+- *When:* Choose treatment
+- *Options:* Add palliative care alongside liver care / Liver team leads the goals talk and symptom care / Hospice referral when transplant is ruled out and wanted care is comfort
+- *It depends on:* symptoms such as pain, itch or cramps, hospital stays this year, MELD score, transplant status, caregiver strain, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* AASLD: palliative care in decompensated cirrhosis
+- *Documents:* [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated…](https://doi.org/10.1002/hep.32378) (2022)
+- <sub>`gastro-326`, draft</sub>
+
+**🟡 Which follow-up before a patient leaves hospital after decompensated cirrhosis?**
+
+- *When:* Hand over and follow up
+- *Options:* Clinic visit and blood tests within a week / Nurse calls plus a booked day-unit tap / Home nursing or a care facility / Stay until safe follow-up is arranged
+- *It depends on:* cause of admission, creatinine and sodium trend, confusion and caregiver support, need for repeat taps, new water pill or lactulose dose, travel and phone access
+- *AI today:* Early research
+- *Guidance to check:* AASLD: ascites and hepatorenal syndrome; ACG: hepatic encephalopathy
+- <sub>`gastro-329`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Diverticulitis</b> (1)</summary>
 
 **🟡 Give antibiotics or treat without them for mild acute diverticulitis?**
@@ -1379,7 +1441,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🟡 Continue, clean more or rebook when bowel preparation is poor on the day?**
 
-- *When:* Monitor
+- *When:* Dose and deliver
 - *Options:* wash and continue / more preparation and scope the same or next day / rebook with a changed preparation / switch to another test
 - *It depends on:* area that can be seen, reason for the exam, time of last dose, positive stool test, constipation or opioid use, travel and support
 - *AI today:* Early research
@@ -1470,7 +1532,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🟡 Refer to hepatology after a raised FIB-4 score in fatty liver disease?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat FIB-4 in 1 to 3 years / Elastography or blood fibrosis test / Refer to hepatology
 - *It depends on:* FIB-4 value, age, liver stiffness, diabetes, platelet count, alcohol intake
 - *AI today:* Validated tools
@@ -1566,7 +1628,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hepatic encephalopathy</b> (3)</summary>
+<summary><b>Hepatic encephalopathy</b> (5)</summary>
+
+**🔺 Treat mild confusion from cirrhosis at home, or bring the patient in?**
+
+- *When:* Triage
+- *Options:* Adjust lactulose at home with a call within a day / Same-day clinic exam and blood tests / Emergency department or admission now
+- *It depends on:* able to swallow and rouse easily, black stool or fever, fall or head injury, bowel movements per day, new sedative or opioid, reliable caregiver
+- *AI today:* Early research
+- *Guidance to check:* ACG: hepatic encephalopathy
+- <sub>`gastro-320`, draft</sub>
 
 **🟡 Test for hidden encephalopathy in a patient with cirrhosis who seems well?**
 
@@ -1587,6 +1658,15 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* ACG: hepatic encephalopathy; AASLD: hepatic encephalopathy
 - *Documents:* [ACG Clinical Guideline: Hepatic Encephalopathy](https://doi.org/10.14309/ajg.0000000000003899) (2026)
 - <sub>`gastro-025`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when confusion keeps returning after a shunt (TIPS)?**
+
+- *When:* Choose treatment
+- *Options:* Treat triggers and optimize drugs / Narrow or close the shunt / Block a large natural shunt found on CT / Transplant evaluation
+- *It depends on:* missed lactulose or rifaximin, trigger such as infection or constipation, reason the shunt was placed, shunt width and pressure, other large natural shunts on CT, MELD score, transplant candidacy
+- *AI today:* Early research
+- *Guidance to check:* ACG: hepatic encephalopathy; AASLD: portal hypertension and varices
+- <sub>`gastro-328`, draft</sub>
 
 **🟡 Add rifaximin after an encephalopathy episode in a patient already taking lactulose?**
 
@@ -1805,7 +1885,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Inflammatory bowel disease</b> (12)</summary>
+<summary><b>Inflammatory bowel disease</b> (13)</summary>
 
 **🟡 How soon should the next cancer surveillance colonoscopy be in long-standing colitis?**
 
@@ -1816,6 +1896,15 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* AGA: dysplasia surveillance in inflammatory bowel disease; ACG: ulcerative colitis
 - *Documents:* [ACG Clinical Guideline Update: Ulcerative Colitis in Adults](https://doi.org/10.14309/ajg.0000000000003463) (2025)
 - <sub>`gastro-029`, reviewed by an AI specialist</sub>
+
+**🟡 Order gene and immune tests when bowel inflammation starts before age six?**
+
+- *When:* Choose tests
+- *Options:* Immune blood tests and gene panel or exome now / Immune blood tests first, then genes if abnormal / Treat as usual and test if the course is severe
+- *It depends on:* age at onset, severe perianal disease, repeated or unusual infections, related parents or affected sibling, poor growth, response to usual drugs
+- *AI today:* Early research
+- *Guidance to check:* NASPGHAN: very early onset inflammatory bowel disease
+- <sub>`gastro-323`, draft</sub>
 
 **🟡 Scope first or adjust treatment on calprotectin when bowel symptoms return?**
 
@@ -2011,7 +2100,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Liver cancer surveillance</b> (4)</summary>
+<summary><b>Liver cancer surveillance</b> (5)</summary>
 
 **🟡 Start six-monthly liver cancer surveillance in chronic liver disease?**
 
@@ -2042,6 +2131,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* AASLD: liver cancer
 - *Documents:* [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023)
 - <sub>`gastro-211`, reviewed by an AI specialist</sub>
+
+**🟡 Continue or stop liver cancer scans after hepatitis C is cured?**
+
+- *When:* Risk and prognosis
+- *Options:* Continue ultrasound and alpha-fetoprotein every 6 months / Retest scarring, then decide / Stop scans when scarring was never advanced
+- *It depends on:* liver scarring before cure, platelet count, stiffness now, age and sex, alcohol use and diabetes, aMAP or FIB-4 score
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD/IDSA: hepatitis C; AASLD: liver cancer
+- *Documents:* [Comparison of six hepatocellular carcinoma prediction models in Japanese patients after…](https://doi.org/10.1111/jgh.16494) (2024)
+- <sub>`gastro-313`, draft</sub>
 
 **🔺 Stop liver cancer surveillance in a frail older adult or in advanced cirrhosis?**
 
@@ -2081,7 +2180,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Liver transplant</b> (8)</summary>
+<summary><b>Liver transplant</b> (11)</summary>
 
 **🔺 Which test first when liver tests rise in a liver transplant recipient?**
 
@@ -2095,7 +2194,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Decline, delay or accept a frail patient for liver transplant?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Accept and list now / Exercise and nutrition program, then retest / Decline and offer palliative care
 - *It depends on:* frailty test score, muscle loss, how much is due to liver disease, heart and lung disease, MELD trend, home support
 - *AI today:* Validated tools
@@ -2105,13 +2204,32 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Refer this patient with cirrhosis for liver transplant evaluation now?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer now / Treat cause and reassess / Palliative care alongside or instead
 - *It depends on:* MELD 3.0 score, first decompensation, liver cancer within criteria, alcohol use, heart and lung disease, social support
 - *AI today:* Validated tools
 - *Guidance to check:* AASLD: liver transplant evaluation
 - *Documents:* [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026)
 - <sub>`gastro-035`, reviewed by an AI specialist</sub>
+
+**🟡 Scan more often or change drugs after transplant when liver cancer is likely to return?**
+
+- *When:* Risk and prognosis
+- *Options:* No routine scans when risk is very low / Liver and chest scans every 6 months / Closer scans plus lower tacrolimus or a switch to everolimus
+- *It depends on:* alpha-fetoprotein at transplant, vessel invasion in the removed liver, number and size of live tumors, RETREAT score, kidney function, tacrolimus level
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD: liver cancer; AASLD/AST: long-term care after liver transplant
+- *Documents:* [A prospective multicenter validation of RETREAT for posttransplantation HCC recurrence…](https://doi.org/10.1097/HEP.0000000000001297) (2025); [Screening for Hepatocellular Carcinoma Recurrence After Liver Transplantation: Prospective…](https://doi.org/10.1002/cam4.71428) (2025)
+- <sub>`gastro-314`, draft</sub>
+
+**🔺 Accept this donor liver offer now, or wait for another?**
+
+- *When:* Risk and prognosis
+- *Options:* Accept now / Accept only if machine perfusion testing is satisfactory / Decline and stay listed / Move to a living donor plan
+- *It depends on:* MELD score and speed of decline, donor age and liver fat, donation after circulatory death, expected cold time, machine perfusion available, liver cancer progression
+- *AI today:* Validated tools
+- *Guidance to check:* OPTN: liver allocation policy; AASLD/AST: adult liver transplant evaluation
+- <sub>`gastro-318`, draft</sub>
 
 **🔺 Reopen the liver artery or list again when it clots after transplant?**
 
@@ -2132,6 +2250,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* AASLD/AST: adult liver transplant evaluation
 - *Documents:* [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026)
 - <sub>`gastro-217`, reviewed by an AI specialist</sub>
+
+**🔺 Give steroid pulses for liver graft rejection, or only raise the tacrolimus?**
+
+- *When:* Choose treatment
+- *Options:* Raise tacrolimus and recheck in days / High-dose IV steroids, then a taper / Add mycophenolate or everolimus / Antithymocyte globulin when steroids fail
+- *It depends on:* biopsy grade, bilirubin and enzyme trend, tacrolimus level and missed doses, active infection, time since transplant, original liver disease
+- *AI today:* Early research
+- *Guidance to check:* AASLD/AST: liver graft complications
+- *Documents:* [AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and management of…](https://doi.org/10.1097/lvt.0000000000000715) (2026)
+- <sub>`gastro-325`, draft</sub>
 
 **🟡 Lower or replace tacrolimus when kidney function falls after liver transplant?**
 
@@ -2264,6 +2392,45 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Lump under the gut lining</b> (1)</summary>
+
+**🟡 Sample, watch or remove a small lump under the stomach lining found at endoscopy?**
+
+- *When:* Choose tests
+- *Options:* Leave a typical fatty lump alone / Endoscopic ultrasound with biopsy / Repeat ultrasound at an interval / Refer for endoscopic or surgical removal
+- *It depends on:* size, layer and edges on endoscopic ultrasound, ulcer or bleeding, growth since last exam, soft yellow look of fat, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* ACG: gastrointestinal subepithelial lesions
+- *Documents:* [ACG Clinical Guideline: Diagnosis and Management of Gastrointestinal Subepithelial Lesions](https://doi.org/10.14309/ajg.0000000000002100) (2023)
+- <sub>`gastro-322`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Lung complications of cirrhosis</b> (2)</summary>
+
+**🔺 Which test first when a patient with cirrhosis has unexplained low oxygen?**
+
+- *When:* Choose tests
+- *Options:* Chest X-ray and drain any fluid first / Bubble echocardiogram with arterial blood gas / CT of the lung arteries for a possible clot
+- *It depends on:* sudden or gradual onset, oxygen lying and sitting up, fluid around the lungs or ascites, smoking or lung disease, leg swelling or past clot, transplant candidacy
+- *AI today:* Early research
+- *Guidance to check:* AASLD/AST: adult liver transplant evaluation
+- <sub>`gastro-321`, draft</sub>
+
+**🔺 Seek transplant priority now for low oxygen from hepatopulmonary syndrome, or recheck first?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer now and request priority points / Home oxygen with repeat blood gases every few months / Symptom-focused care when transplant is unsafe or unwanted
+- *It depends on:* arterial oxygen on room air, speed of fall, shunt size on bubble echocardiogram, other lung disease, MELD score, transplant fitness
+- *AI today:* Early research
+- *Guidance to check:* AASLD/AST: adult liver transplant evaluation; OPTN: liver allocation policy
+- *Documents:* [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026)
+- <sub>`gastro-317`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Mesenteric ischemia</b> (3)</summary>
 
 **🔺 Order CT angiography now for severe abdominal pain out of proportion to the exam?**
@@ -2278,7 +2445,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Call a surgeon, give antibiotics or just observe in colon ischemia?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Fluids, bowel rest and repeat exams / Add antibiotics and surgical review / Urgent surgery
 - *It depends on:* Right colon involved, guarding on exam, blood pressure and heart rate, lactate and hemoglobin, gas in the bowel wall, CT angiography of the arteries
 - *AI today:* Early research
@@ -2345,7 +2512,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 List for liver transplant now or keep watching after the Kasai operation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* refer and list for transplant now / start evaluation and boost nutrition / keep watching with regular labs
 - *It depends on:* bilirubin three months after surgery, growth failure, ascites or varices, repeated cholangitis, PELD score, lung vessel complications
 - *AI today:* Validated tools
@@ -2370,6 +2537,20 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`gastro-236`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>New gut referral</b> (1)</summary>
+
+**🟡 Book straight to colonoscopy, see in clinic first, or answer with written advice?**
+
+- *When:* Triage
+- *Options:* Urgent direct colonoscopy / Clinic visit first / Missing tests first, then decide / Written advice to the referring clinician
+- *It depends on:* positive stool blood test, bleeding or iron deficiency, weight loss, calprotectin result, date and quality of last colonoscopy, sedation or blood thinner risk
+- *AI today:* Early research
+- *Guidance to check:* CAG: wait times for digestive care
+- <sub>`gastro-319`, draft</sub>
 
 </details>
 
@@ -2423,7 +2604,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Watch, sample or remove an incidental pancreatic cyst?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* MRI surveillance / Endoscopic ultrasound with sampling / Surgical referral / No surveillance
 - *It depends on:* Cyst size and growth, main duct diameter, solid component, jaundice or pancreatitis, age and fitness, family history
 - *AI today:* Validated tools
@@ -2649,7 +2830,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Primary liver cancer</b> (5)</summary>
+<summary><b>Primary liver cancer</b> (4)</summary>
 
 **🔺 Ablate, embolize or radiate a liver cancer that cannot be resected or transplanted?**
 
@@ -2691,16 +2872,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Documents:* [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023)
 - <sub>`gastro-260`, reviewed by an AI specialist</sub>
 
-**🟡 Which first drug treatment for advanced liver cancer?**
-
-- *When:* Choose treatment
-- *Options:* Atezolizumab plus bevacizumab / Durvalumab plus tremelimumab / Nivolumab plus ipilimumab / Lenvatinib or sorafenib
-- *It depends on:* untreated varices or recent bleeding, autoimmune disease or transplant, Child-Pugh class, performance status, heart or clot disease, vein invasion
-- *AI today:* Early research
-- *Guidance to check:* AASLD: liver cancer; FDA: nivolumab label
-- *Documents:* [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023); [Critical Update: AASLD Practice Guidance on prevention, diagnosis, and treatment of…](https://doi.org/10.1097/hep.0000000000001269) (2025)
-- <sub>`gastro-261`, reviewed by an AI specialist</sub>
-
 </details>
 
 <details>
@@ -2728,7 +2899,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 **🔺 Refer for liver transplant for repeated bile duct infections despite a low MELD score?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* refer to a transplant center now / treat narrowing and reassess / preventive antibiotics while evaluated
 - *It depends on:* infections per year and resistant germs, narrowing that can be stretched, bilirubin, suspected bile duct cancer, itch and quality of life, fitness
 - *AI today:* Early research
@@ -2820,7 +2991,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Documents:* [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538) (2022); [American Society for Gastrointestinal Endoscopy guideline on the diagnosis and management of…](https://doi.org/10.1016/j.gie.2024.10.008) (2025)
 - <sub>`gastro-040`, reviewed by an AI specialist</sub>
 
-**🟡 Which drug next when heartburn in pregnancy persists despite diet and antacids?**
+**🔺 Which drug next when heartburn in pregnancy persists despite diet and antacids?**
 
 - *When:* Choose treatment
 - *Options:* sucralfate / H2 blocker / proton pump inhibitor / check for preeclampsia or gallstones first
@@ -3062,7 +3233,7 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Ulcerative colitis</b> (14)</summary>
+<summary><b>Ulcerative colitis</b> (16)</summary>
 
 **🔺 Admit a patient with a severe ulcerative colitis flare for intravenous steroids?**
 
@@ -3083,6 +3254,16 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* AGA: hospital care of inflammatory bowel disease; ASCRS: ulcerative colitis surgery
 - *Documents:* [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel…](https://doi.org/10.1053/j.gastro.2025.08.039) (2026)
 - <sub>`gastro-290`, reviewed by an AI specialist</sub>
+
+**🔺 Prepare or start rescue treatment on day one when severe colitis looks likely to resist steroids?**
+
+- *When:* Risk and prognosis
+- *Options:* IV steroids alone with a planned day 3 review / IV steroids with rescue drug tests and surgical review done on day one / Early advanced drug alongside steroids at an expert center
+- *It depends on:* albumin and C-reactive protein, ulcer severity on scope, stools per day, earlier steroid or biologic failure, infection tests, colon width
+- *AI today:* Validated tools
+- *Guidance to check:* AGA: hospital care of inflammatory bowel disease; ACG: ulcerative colitis
+- *Documents:* [Contemporary multicentre validation and comparative performance of Day 1 prognostic scores in…](https://doi.org/10.1093/ecco-jcc/jjag155) (2026)
+- <sub>`gastro-311`, draft</sub>
 
 **🔺 Choose planned colectomy or another drug when several classes have failed in ulcerative colitis?**
 
@@ -3203,20 +3384,29 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Documents:* [ACG Clinical Guideline Update: Ulcerative Colitis in Adults](https://doi.org/10.14309/ajg.0000000000003463) (2025)
 - <sub>`gastro-299`, reviewed by an AI specialist</sub>
 
+**🟡 Send home after a severe colitis flare, or stay until the next treatment is secured?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with a dated infusion and a review within two weeks / Stay another day on oral drugs / Give the next dose before leaving
+- *It depends on:* stools per day and bleeding, C-reactive protein trend, stable on oral steroids, next infusion date and insurance approval, clot risk, access to urgent review
+- *AI today:* Early research
+- *Guidance to check:* AGA: hospital care of inflammatory bowel disease
+- *Documents:* [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel…](https://doi.org/10.1053/j.gastro.2025.08.039) (2026)
+- <sub>`gastro-330`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Upper GI bleeding</b> (9)</summary>
+<summary><b>Upper GI bleeding</b> (10)</summary>
 
-**🔺 Send home from the emergency department a patient with a low-risk upper gut bleed?**
+**🔺 Send home soon after endoscopy for a bleeding ulcer, or keep in hospital for up to three days?**
 
-- *When:* Triage
-- *Options:* Discharge with early outpatient endoscopy / Observe and repeat blood count / Admit for inpatient endoscopy
-- *It depends on:* Glasgow-Blatchford score, hemoglobin, pulse and blood pressure, black stool or fainting, liver or heart disease, ability to return
+- *When:* Risk and prognosis
+- *Options:* Home the same or next day for a low-risk ulcer / Ward care through the high-risk rebleeding days / Monitored bed when unstable or very frail
+- *It depends on:* ulcer appearance, endoscopic treatment given, Rockall score, hemoglobin and pulse trend, other serious illness, blood thinner restart
 - *AI today:* Validated tools
 - *Guidance to check:* ACG: upper GI and ulcer bleeding
-- *Documents:* [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021)
-- <sub>`gastro-300`, reviewed by an AI specialist</sub>
+- <sub>`gastro-315`, draft</sub>
 
 **🔺 Repeat endoscopy, embolize or operate when an ulcer rebleeds after endoscopic treatment?**
 
@@ -3277,6 +3467,15 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 - *Guidance to check:* CAG: nonvariceal nonulcer upper GI bleeding
 - *Documents:* [Canadian Association of Gastroenterology Clinical Practice Guideline for the Endoscopic…](https://doi.org/10.1053/j.gastro.2025.04.041) (2025)
 - <sub>`gastro-302`, reviewed by an AI specialist</sub>
+
+**🔺 Do an endoscopy or keep to comfort care when gut bleeding starts near the end of life?**
+
+- *When:* Choose treatment
+- *Options:* Comfort care with sedation ready / Transfusion and drugs without endoscopy / One endoscopy with agreed limits / Full treatment
+- *It depends on:* stated wishes or surrogate, expected survival before the bleed, distress from bleeding, likely treatable source, sedation risk, place of care wanted
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`gastro-327`, draft</sub>
 
 **🟡 Which acid drug plan after endoscopic treatment of a bleeding ulcer?**
 
@@ -3405,21 +3604,20 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 
 ## Documents behind this page
 
-277 of 307 decisions name a document. When one of these changes, the decisions that use it need another look.
+284 of 325 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 155 documents</summary>
+<summary>See all 160 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026) | AASLD and AST | 9 | AI opened the full text |
-| [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023) | AASLD | 9 | AI opened the full text |
+| [AASLD AST Practice Guideline on adult liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001644) (2026) | AASLD and AST | 10 | AI opened the full text |
 | [AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis](https://doi.org/10.1097/hep.0000000000000647) (2024) | AASLD | 9 | AI saw it only in search results |
 | [ACG Clinical Guideline Update: Ulcerative Colitis in Adults](https://doi.org/10.14309/ajg.0000000000003463) (2025) | ACG | 9 | AI read the summary |
+| [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel Disease: Expert Review](https://doi.org/10.1053/j.gastro.2025.08.039) (2026) | AGA | 9 | AI read the summary |
+| [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023) | AASLD | 8 | AI opened the full text |
 | [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538) (2022) | ACG | 8 | AI opened the full text |
-| [AGA Clinical Practice Update on Inpatient Management of Adults With Inflammatory Bowel Disease: Expert Review](https://doi.org/10.1053/j.gastro.2025.08.039) (2026) | AGA | 8 | AI read the summary |
 | [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024) | ACG | 8 | AI opened the full text |
-| [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021) | ACG | 6 | AI read the summary |
 | [Acute Liver Failure Guidelines](https://doi.org/10.14309/ajg.0000000000002340) (2023) | ACG | 6 | AI read the summary |
 | [Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome: 2021 Practice Guidance by the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.31884) (2021) | AASLD | 6 | AI saw it only in search results |
 | [AASLD practice guidance on primary sclerosing cholangitis and cholangiocarcinoma](https://doi.org/10.1002/hep.32771) (2023) | AASLD | 5 | AI saw it only in search results |
@@ -3429,12 +3627,14 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [ACG Clinical Guideline: Management of Crohn's Disease in Adults](https://doi.org/10.14309/ajg.0000000000003465) (2025) | ACG | 5 | AI read the summary |
 | [ACG Clinical Guideline: Management of Irritable Bowel Syndrome](https://doi.org/10.14309/ajg.0000000000001036) (2021) | ACG | 5 | AI read the summary |
 | [ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis](https://doi.org/10.14309/ajg.0000000000004186) (2026) | ACG | 5 | AI opened the full text |
+| [ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding](https://doi.org/10.14309/ajg.0000000000001245) (2021) | ACG | 5 | AI read the summary |
 | [AGA Clinical Practice Update on Screening and Surveillance in Individuals at Increased Risk for Gastric Cancer in the United States: Expert Review](https://doi.org/10.1053/j.gastro.2024.11.001) (2025) | AGA | 5 | AI read the summary |
 | [AGA Clinical Practice Update on the Management of Ascites, Volume Overload, and Hyponatremia in Cirrhosis: Expert Review](https://doi.org/10.1053/j.gastro.2025.08.029) (2025) | AGA | 5 | AI read the summary |
 | [AGA Living Clinical Practice Guideline on the Pharmacologic Management of Moderate-to-Severe Crohn's Disease](https://doi.org/10.1053/j.gastro.2025.09.038) (2025) | AGA | 5 | AI read the summary |
 | [American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease](https://doi.org/10.14309/ajg.0000000000002075) (2023) | ACG | 5 | AI saw it only in search results |
 | [American College of Gastroenterology-Canadian Association of Gastroenterology Clinical Practice Guideline: Management of Anticoagulants and Antiplatelets During Acute Gastrointestinal Bleeding and the Periendoscopic Period](https://doi.org/10.1093/jcag/gwac010) (2022) | ACG and CAG | 5 | AI read the summary |
 | [Diagnosis and Management of Autoimmune Hepatitis in Adults and Children: 2019 Practice Guidance and Guidelines From the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.31065) (2020) | AASLD | 5 | AI saw it only in search results |
+| [AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and management of graft-related complications](https://doi.org/10.1097/lvt.0000000000000715) (2026) | AASLD and AST | 4 | AI read the summary |
 | [ACG Clinical Guideline: Alcohol-Associated Liver Disease](https://doi.org/10.14309/ajg.0000000000002572) (2024) | ACG | 4 | AI opened the full text |
 | [ACG Clinical Guideline: Diagnosis and Management of Small Bowel Bleeding](https://doi.org/10.1038/ajg.2015.246) (2015) | ACG | 4 | AI read the summary |
 | [ACG Clinical Guideline: Treatment of Helicobacter pylori Infection](https://doi.org/10.14309/ajg.0000000000002968) (2024) | ACG | 4 | AI read the summary |
@@ -3450,12 +3650,13 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [(Excerpt from the 2022 American Association for the Study of Liver Diseases clinical practice guideline: management of primary sclerosing cholangitis and cholangiocarcinoma)](https://doi.org/10.3760/cma.j.cn501113-20221226-00612) (2023) | AASLD (excerpt in Chinese journal) | 4 | AI read the summary |
 | [2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea](https://doi.org/10.1093/cid/cix669) (2017) | IDSA | 3 | AI read the summary |
 | [AASLD AGA clinical Practice Guideline on management of primary biliary cholangitis](https://doi.org/10.1097/hep.0000000000001875) (2026) | AASLD and AGA | 3 | AI read the summary |
-| [AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and management of graft-related complications](https://doi.org/10.1097/lvt.0000000000000715) (2026) | AASLD and AST | 3 | AI read the summary |
 | [AASLD ISDA Practice Guideline on treatment of chronic hepatitis B](https://doi.org/10.1097/hep.0000000000001549) (2026) | AASLD and IDSA | 3 | AI read the summary |
 | [AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease](https://doi.org/10.1097/hep.0000000000000323) (2023) | AASLD | 3 | AI opened the full text |
+| [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis](https://doi.org/10.1002/hep.32378) (2022) | AASLD | 3 | AI opened the full text |
 | [AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury](https://doi.org/10.1002/hep.32689) (2023) | AASLD | 3 | AI opened the full text |
 | [ACG Clinical Guideline: Chronic Pancreatitis](https://doi.org/10.14309/ajg.0000000000000535) (2020) | ACG | 3 | AI read the summary |
 | [ACG Clinical Guideline: Diagnosis and Management of Biliary Strictures](https://doi.org/10.14309/ajg.0000000000002190) (2023) | ACG | 3 | AI read the summary |
+| [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021) | ACG | 3 | AI read the summary |
 | [ACG Clinical Guideline: Disorders of the Hepatic and Mesenteric Circulation](https://doi.org/10.14309/ajg.0000000000000486) (2020) | ACG | 3 | AI read the summary |
 | [ACG Clinical Guideline: Gastroparesis](https://doi.org/10.14309/ajg.0000000000001874) (2022) | ACG | 3 | AI opened the full text |
 | [ACG Clinical Guideline: Hepatic Encephalopathy](https://doi.org/10.14309/ajg.0000000000003899) (2026) | ACG | 3 | AI read the summary |
@@ -3476,8 +3677,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [Semaglutide therapy for metabolic dysfunction-associated steatohepatitis: November 2025 updates to AASLD Practice Guidance](https://doi.org/10.1097/hep.0000000000001608) (2026) | AASLD | 3 | AI read the summary |
 | [Updated treatment targets in inflammatory bowel disease (STRIDE-III): an initiative of the International Organization for the Study of IBD](https://doi.org/10.1016/s2468-1253%2826%2900292-x) (2026) | IOIBD | 3 | AI read the summary |
 | [Vascular Liver Disorders, Portal Vein Thrombosis, and Procedural Bleeding in Patients With Liver Disease: 2020 Practice Guidance by the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.31646) (2021) | AASLD | 3 | AI saw it only in search results |
-| [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis](https://doi.org/10.1002/hep.32378) (2022) | AASLD | 2 | AI opened the full text |
-| [ACG Clinical Guideline: Diagnosis and Management of Idiosyncratic Drug-Induced Liver Injury](https://doi.org/10.14309/ajg.0000000000001259) (2021) | ACG | 2 | AI read the summary |
 | [ACG Clinical Guideline: Diagnosis and Management of Pancreatic Cysts](https://doi.org/10.1038/ajg.2018.14) (2018) | ACG | 2 | AI read the summary |
 | [ACG Clinical Guidelines: Diagnosis and Management of Achalasia](https://ersearch2.cvtisr.sk/vufind/SummonRecord/FETCH-LOGICAL-c403t-489f8bd3034d8203b007e69c4dd8902107f59ca75d0a33c60fb064219ea365f53/Details?lng=cs) (2020) | ACG | 2 | AI saw it only in search results |
 | [ACG and CAG Clinical Guideline: Management of Dyspepsia](https://doi.org/10.1038/ajg.2017.154) (2017) | ACG and CAG | 2 | AI read the summary |
@@ -3500,7 +3699,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in acute lower gastrointestinal bleeding](https://doi.org/10.1016/j.gie.2026.06.046) (2027) | ASGE | 2 | AI read the summary |
 | [American Society for Gastrointestinal Endoscopy guideline on the role of therapeutic EUS in the management of biliary tract disorders: summary and recommendations](https://doi.org/10.1016/j.gie.2024.03.027) (2024) | ASGE | 2 | AI read the summary |
 | [Clinical Practice Guideline for the Surgical Management of Ulcerative Colitis](https://doi.org/10.1097/dcr.0000000000004290) (2026) | ASCRS | 2 | AI saw it only in search results |
-| [European Society for Paediatric Gastroenterology, Hepatology and Nutrition/North American Society for Pediatric Gastroenterology, Hepatology and Nutrition guidelines for treatment of functional constipation in children aged 0-18 years](https://doi.org/10.1002/jpn3.70447) (2026) | ESPGHAN/NASPGHAN | 2 | AI read the summary |
 | [Global Consensus Statement on the Management of Pregnancy in Inflammatory Bowel Disease](https://doi.org/10.14309/ajg.0000000000003651) (2026) | Global Consensus Consortium | 2 | AI read the summary |
 | [Guidelines on management of cyclic vomiting syndrome in adults by the American Neurogastroenterology and Motility Society and the Cyclic Vomiting Syndrome Association](https://doi.org/10.1111/nmo.13604) (2019) | ANMS and CVSA | 2 | AI opened the full text |
 | [International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025: Supported and Endorsed by the American Pancreatic Association, European Pancreatic Club, Indian Pancreas Club, and Japan Pancreas Society](https://doi.org/10.1016/j.pan.2025.04.020) (2025) | IAP/APA | 2 | AI read the summary |
@@ -3509,10 +3707,12 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Fecal Incontinence](https://www.guidelinecentral.com/guideline/9290/) (2023) | ASCRS | 2 | AI saw it only in search results |
 | [Vonoprazan Meets Primary Endpoint in Phase 2 Eosinophilic Esophagitis Trial](https://www.hcplive.com/view/vonoprazan-meets-primary-endpoint-in-phase-2-eosinophilic-esophagitis-trial) (2026) | HCPLive | 2 | AI saw it only in search results |
 | [A global consensus on the definitions, diagnosis and management of fibrostenosing small bowel Crohn's disease in clinical practice](https://doi.org/10.1038/s41575-024-00935-y) (2024) | Consensus panel | 1 | AI read the summary |
+| [A prospective multicenter validation of RETREAT for posttransplantation HCC recurrence prediction.](https://doi.org/10.1097/HEP.0000000000001297) (2025) | North American transplant center authors | 1 | AI read the summary |
 | [AASLD AST NASPGHAN Practice Guideline on pediatric liver transplantation: Candidate evaluation](https://doi.org/10.1097/hep.0000000000001805) (2027) | AASLD, AST and NASPGHAN | 1 | AI read the summary |
 | [AASLD AST NASPGHAN Practice Guideline on pediatric liver transplantation: Posttransplant management](https://doi.org/10.1097/lvt.0000000000000939) (2026) | AASLD, AST and NASPGHAN | 1 | AI read the summary |
 | [AASLD AST Practice Guideline on adult liver transplantation: Diagnosis and post-transplant management of non-graft-related complications](https://doi.org/10.1097/lvt.0000000000000785) (2026) | AASLD and AST | 1 | AI read the summary |
 | [ACG Clinical Guideline: Diagnosis and Management of Adenomatous Colorectal Polyposis Syndromes](https://doi.org/10.14309/ajg.0000000000004105) (2026) | ACG | 1 | AI read the summary |
+| [ACG Clinical Guideline: Diagnosis and Management of Gastrointestinal Subepithelial Lesions](https://doi.org/10.14309/ajg.0000000000002100) (2023) | ACG | 1 | AI read the summary |
 | [ACG Clinical Guideline: Evaluation of Abnormal Liver Chemistries](https://doi.org/10.1038/ajg.2016.517) (2017) | ACG | 1 | AI read the summary |
 | [ACG Clinical Guideline: Focal Liver Lesions](https://doi.org/10.14309/ajg.0000000000002857) (2024) | ACG | 1 | AI read the summary |
 | [ACG Clinical Guideline: Perioperative Risk Assessment and Management in Patients With Cirrhosis](https://doi.org/10.14309/ajg.0000000000003616) (2025) | ACG | 1 | AI read the summary |
@@ -3542,7 +3742,6 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [ASGE guideline on screening for pancreatic cancer in individuals with genetic susceptibility: summary and recommendations](https://doi.org/10.1016/j.gie.2021.12.001) (2022) | ASGE | 1 | AI saw it only in search results |
 | [ASGE guideline on the management of achalasia](https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-achalasia) (2020) | ASGE | 1 | AI saw it only in search results |
 | [American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation](https://doi.org/10.1053/j.gastro.2023.03.214) (2023) | AGA/ACG | 1 | AI read the summary |
-| [American Gastroenterological Association-North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pediatric Functional Constipation Clinical Care Pathway](https://doi.org/10.1016/j.cgh.2026.03.003) (2026) | AGA/NASPGHAN | 1 | AI read the summary |
 | [American Society for Gastrointestinal Endoscopy guideline on management of post-liver transplant biliary strictures: summary and recommendations](https://doi.org/10.1016/j.gie.2022.10.007) (2023) | ASGE | 1 | AI read the summary |
 | [American Society for Gastrointestinal Endoscopy guideline on post-ERCP pancreatitis prevention strategies: summary and recommendations](https://doi.org/10.1016/j.gie.2022.10.005) (2023) | ASGE | 1 | AI saw it only in search results |
 | [American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in the diagnosis of malignancy in biliary strictures of undetermined etiology: summary and recommendations](https://doi.org/10.1016/j.gie.2023.06.005) (2023) | ASGE | 1 | AI read the summary |
@@ -3551,8 +3750,11 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [Canadian Association of Gastroenterology Clinical Practice Guideline for the Endoscopic Management of Nonvariceal Nonpeptic Ulcer Upper Gastrointestinal Bleeding](https://doi.org/10.1053/j.gastro.2025.04.041) (2025) | CAG | 1 | AI read the summary |
 | [Canadian Association of Gastroenterology Clinical Practice Guideline on the Management of Bile Acid Diarrhea](https://doi.org/10.1016/j.cgh.2019.08.062) (2020) | CAG | 1 | AI read the summary |
 | [Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation](https://doi.org/10.1542/peds.2022-058859) (2022) | AAP | 1 | AI saw it only in search results |
-| [Critical Update: AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000001269) (2025) | AASLD | 1 | AI saw it only in search results |
+| [Comparison of six hepatocellular carcinoma prediction models in Japanese patients after sustained virologic response undergoing rigorous surveillance for hepatocellular carcinoma.](https://doi.org/10.1111/jgh.16494) (2024) | Japanese nationwide hepatitis C cohort authors | 1 | AI read the summary |
+| [Contemporary multicentre validation and comparative performance of Day 1 prognostic scores in acute severe ulcerative colitis.](https://doi.org/10.1093/ecco-jcc/jjag155) (2026) | Australian multicenter colitis authors | 1 | AI read the summary |
+| [Development and validation of a novel model to predict liver-related mortality in patients with idiosyncratic drug-induced liver injury.](https://doi.org/10.1016/j.hbpd.2023.06.002) (2023) | Multicenter drug-induced liver injury authors | 1 | AI read the summary |
 | [Diagnosis and Management of Acute Left-Sided Colonic Diverticulitis: A Clinical Guideline From the American College of Physicians](https://doi.org/10.7326/m21-2710) (2022) | ACP | 1 | AI saw it only in search results |
+| [European Society for Paediatric Gastroenterology, Hepatology and Nutrition/North American Society for Pediatric Gastroenterology, Hepatology and Nutrition guidelines for treatment of functional constipation in children aged 0-18 years](https://doi.org/10.1002/jpn3.70447) (2026) | ESPGHAN/NASPGHAN | 1 | AI read the summary |
 | [FDA Approves First Treatment for Chronic Hepatitis Delta Virus (HDV) Infection](https://fda.gov/news-events/press-announcements/fda-approves-first-treatment-chronic-hepatitis-delta-virus-hdv-infection) (2026) | FDA | 1 | AI read the summary |
 | [FDA Approves Stelara for Pediatric Ulcerative Colitis](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-stelara-pediatric-ulcerative-colitis) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA approves linerixibat for cholestatic pruritus in PBC](https://news.gastro.org/issues/2026/march/fda-approves-linerixibat-for-cholestatic-pruritus-in-pbc/) (2026) | AGA | 1 | AI read the summary |
@@ -3560,12 +3762,14 @@ AI could help a physician with 301 of these. The other 6 rest on human judgment.
 | [Negative Colonoscopy After Positive Multitarget Stool DNA: Subsequent Aerodigestive Cancer Diagnosis and Recommendations in the Community Setting](https://doi.org/10.14309/ctg.0000000000001081) (2026) | Study in ACG journal | 1 | AI read the summary |
 | [Notable Approval: FDA Approves First Treatment Shown to Reduce the Risk of Acute Pancreatitis in Adults with Severe Hypertriglyceridemia](https://content.govdelivery.com/accounts/USFDA/bulletins/41d856c) (2026) | FDA | 1 | AI saw it only in search results |
 | [Patient-Friendly Summary of the ACR Appropriateness Criteria®: Radiologic Management of Gastric Varices](https://doi.org/10.1016/j.jacr.2026.02.032) (2026) | ACR | 1 | AI saw it only in search results |
+| [Screening for Hepatocellular Carcinoma Recurrence After Liver Transplantation: Prospective Validation of Binary Criteria.](https://doi.org/10.1002/cam4.71428) (2025) | Cincinnati and Mass General Brigham authors | 1 | AI read the summary |
 | [Serrated Polyposis Syndrome: A Review and Consensus Statement by the US Multi-Society Task Force on Colorectal Cancer](https://doi.org/10.14309/ajg.0000000000004081) (2026) | US Multi-Society Task Force | 1 | AI read the summary |
 | [Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immune checkpoint inhibitor-related adverse events](https://doi.org/10.1136/jitc-2021-002435) (2021) | SITC | 1 | AI opened the full text |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Left-Sided Colonic Diverticulitis](https://doi.org/10.1097/dcr.0000000000004382) (2026) | American Society of Colon and Rectal Surgeons | 1 | AI saw it only in search results |
 | [The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update](https://doi.org/10.1089/sur.2024.137) (2024) | Surgical Infection Society | 1 | AI read the summary |
 | [Update on the Safety of Andexxa](https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa) (2025) | FDA | 1 | AI opened the full text |
 | [Updated joint ESPGHAN/NASPGHAN guidelines for management of Helicobacter pylori infection in children and adolescents (2023)](https://doi.org/10.1002/jpn3.12314) (2024) | ESPGHAN and NASPGHAN | 1 | AI read the summary |
+| [Validation of CLIF-C ACLF score to define a threshold for futility of intensive care support for patients with acute-on-chronic liver failure.](https://doi.org/10.1186/s13054-018-2156-0) (2018) | Royal Free Hospital liver group authors | 1 | AI read the summary |
 | [july 2025 fecalincontinence guideline sidebyside](https://www.guidelinecentral.com/insights/july-2025-fecalincontinence-guideline-sidebyside/) (2025) | ASCRS and ACOG (comparison) | 1 | AI saw it only in search results |
 
 </details>
@@ -3584,6 +3788,8 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Which antibiotic plan for a first recurrence of C. difficile infection? ([Infectious disease](infectious-disease.md))
 - Hold a GLP-1 drug before elective surgery or sedated endoscopy? ([Nutrition and obesity medicine](nutrition-and-obesity-medicine.md))
 - Start an antiviral in late pregnancy for hepatitis B to protect the baby? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))
+- Which first drug treatment for advanced liver cancer with well-preserved liver function? ([Oncology](oncology.md))
+- Clear a child's impacted stool by mouth at home, by enema, or in hospital? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Offer a blood test for colon cancer to someone who declines stool tests and colonoscopy? ([Primary care and prevention](primary-care-and-prevention.md))
 - Offer colonoscopy or a stool test for average-risk colorectal cancer screening? ([Primary care and prevention](primary-care-and-prevention.md))
 - Start colonoscopy before age 45 because a relative had colon cancer or advanced polyps? ([Primary care and prevention](primary-care-and-prevention.md))

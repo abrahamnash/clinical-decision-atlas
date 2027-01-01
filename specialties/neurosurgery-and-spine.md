@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurosurgery-and-spine.md)
 
-**256 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
+**279 decisions across 50 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 36 · 🔺 AI informs, physician decides: 220
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 40 · 🔺 AI informs, physician decides: 239
 
-AI could help a physician with 251 of these. The other 5 rest on human judgment.
+AI could help a physician with 273 of these. The other 6 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -53,6 +53,20 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`neuros-075`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Arachnoid cyst</b> (1)</summary>
+
+**🔺 Operate on a brain arachnoid cyst found in a child, or leave it alone?**
+
+- *When:* Choose treatment
+- *Options:* Watch with exams and MRI if change / Endoscopic opening / Open surgical opening / Shunt when openings fail
+- *It depends on:* head growth, headache with swollen optic nerves, blocked fluid flow, cyst size and site, bleeding in or beside the cyst, contact sport
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-272`, draft</sub>
 
 </details>
 
@@ -207,7 +221,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 **🔺 Does this unruptured aneurysm carry enough rupture risk to repair it?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Watch with scheduled scans plus blood pressure and smoking control / Repair at a high-volume center / Vessel wall MRI or team review before deciding
 - *It depends on:* size and location, irregular shape or growth, wall enhancement on MRI, age and life expectancy, blood pressure and smoking, earlier bleed from another aneurysm
 - *AI today:* Validated tools
@@ -295,7 +309,17 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Brain metastases</b> (6)</summary>
+<summary><b>Brain metastases</b> (7)</summary>
+
+**🔺 Is expected survival long enough to offer open surgery for a brain metastasis?**
+
+- *When:* Risk and prognosis
+- *Options:* Surgical removal then radiosurgery / Radiosurgery alone / Brain-active drug with close MRI / Steroids and comfort-focused care
+- *It depends on:* cancer type and gene markers, performance status, number of brain tumors, cancer outside the brain, age, symptoms from swelling
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO/SNO/ASTRO: treatment of brain metastases
+- *Documents:* [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022); [Survival in Patients With Brain Metastases: Summary Report on the Updated Diagnosis-Specific…](https://doi.org/10.1200/JCO.20.01255) (2020)
+- <sub>`neuros-262`, draft</sub>
 
 **🔺 Remove a cerebellar metastasis first, or drain fluid first, when it blocks fluid flow?**
 
@@ -357,7 +381,17 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Brain vessel malformation</b> (8)</summary>
+<summary><b>Brain vessel malformation</b> (10)</summary>
+
+**🔺 Is surgery safe enough to remove a ruptured arteriovenous malformation, or is radiosurgery better?**
+
+- *When:* Risk and prognosis
+- *Options:* Surgical removal / Embolization then surgical removal / Radiosurgery / No treatment when every option is too risky
+- *It depends on:* size, deep vein drainage, speech or movement area, age, compact or spread-out edges, weakness already left by the bleed
+- *AI today:* Validated tools
+- *Guidance to check:* AHA/ASA: brain arteriovenous malformations
+- *Documents:* [Validation of the supplemented Spetzler-Martin grading system for brain arteriovenous…](https://doi.org/10.1227/NEU.0000000000000556) (2015)
+- <sub>`neuros-260`, draft</sub>
 
 **🔺 Close a dural fistula that drains into brain surface veins within days?**
 
@@ -434,6 +468,30 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* Alliance to Cure Cavernous Malformation: cavernous malformations
 - *Documents:* [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain…](https://doi.org/10.1227/neu.0000000000003459) (2026)
 - <sub>`neuros-106`, reviewed by an AI specialist</sub>
+
+**🔺 Treat again when an arteriovenous malformation is still open three years after radiosurgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Wait and repeat imaging / Repeat radiosurgery / Surgical removal of the remnant
+- *It depends on:* size left on catheter angiogram, bleed since treatment, radiation change on MRI, first dose, speech or movement area, age
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: brain arteriovenous malformations
+- <sub>`neuros-276`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Care after planned brain surgery</b> (1)</summary>
+
+**🔺 Is the risk of early bleeding or swelling low enough to skip ICU after a planned craniotomy?**
+
+- *When:* Risk and prognosis
+- *Options:* ICU overnight / Step-down unit with frequent nerve checks / Recovery unit for several hours, then ward
+- *It depends on:* breathing tube out and awake on time, new deficit, surgery length and blood loss, age and diabetes, tumor site, blood pressure control
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Postoperative intensive care unit requirements after elective craniotomy](https://doi.org/10.1016/j.wneu.2012.11.068) (2014); [The necessity for routine intensive care unit admission following elective craniotomy for…](https://doi.org/10.3171/2021.12.JNS211799) (2022)
+- <sub>`neuros-265`, draft</sub>
 
 </details>
 
@@ -519,8 +577,8 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 **🔺 Decompress a narrowed neck spinal canal from the front or from the back?**
 
 - *When:* Choose treatment
-- *Options:* From the front with fusion / From the back with fusion / Laminoplasty that keeps motion
-- *It depends on:* number of levels, neck curve, main site of compression, neck pain, ossified ligament on CT, bone density, swallowing risk
+- *Options:* From the front with fusion or disc replacement / From the back with fusion / Laminoplasty that keeps motion / Front and back together
+- *It depends on:* number of levels, neck curve and whether it is fixed, main site of compression, neck pain, ossified ligament on CT, bone density and swallowing risk
 - *AI today:* Early research
 - *Guidance to check:* CSRS: degenerative cervical myelopathy; AO Spine: degenerative cervical myelopathy
 - *Documents:* [AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative…](https://doi.org/10.1177/21925682251331050) (2025)
@@ -578,7 +636,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Cervical spine injury</b> (9)</summary>
+<summary><b>Cervical spine injury</b> (10)</summary>
 
 **🔺 Which first scan should a young child with a possible neck injury have?**
 
@@ -667,6 +725,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* CNS: acute cervical spine and spinal cord injuries
 - <sub>`neuros-121`, reviewed by an AI specialist</sub>
 
+**🔺 Take off the collar when an older adult's odontoid fracture has not healed after three months?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop the collar and recheck with X-rays / Continue the collar for a set time / Fusion from the back
+- *It depends on:* movement on bending X-rays, gap or fibrous healing on CT, neck pain, arm or leg signs, frailty, skin or swallowing harm from the collar
+- *AI today:* Early research
+- *Guidance to check:* CNS: acute cervical spine and spinal cord injuries
+- <sub>`neuros-277`, draft</sub>
+
 </details>
 
 <details>
@@ -724,7 +791,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Childhood brain tumor</b> (5)</summary>
+<summary><b>Childhood brain tumor</b> (6)</summary>
 
 **🔺 Biopsy a child's brainstem tumor when the MRI looks typical?**
 
@@ -734,6 +801,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: pediatric central nervous system cancers
 - <sub>`neuros-126`, reviewed by an AI specialist</sub>
+
+**🔺 Test blood and spinal fluid markers before biopsy of a pineal tumor in a child or teenager?**
+
+- *When:* Choose tests
+- *Options:* Blood and spinal fluid markers first, then decide on biopsy / Endoscopic fluid opening with markers and biopsy together / Drain fluid first when drowsy, then test
+- *It depends on:* age and sex, drowsiness and ventricle size, lumbar puncture safe or not, second tumor near the pituitary, eye movement change, MRI pattern
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-270`, draft</sub>
 
 **🔺 Is a child's silence days after surgery at the back of the brain mutism syndrome or something urgent?**
 
@@ -802,15 +878,6 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Documents:* [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for…](https://doi.org/10.1093/cid/ciw861) (2017)
 - <sub>`neuros-130`, reviewed by an AI specialist</sub>
 
-**🔺 Drain, resuture or reopen a craniotomy wound that leaks clear fluid?**
-
-- *When:* Choose treatment
-- *Options:* Extra stitches and pressure dressing / Lumbar drain / Surgical repair / Shunt or ventricular drain for hydrocephalus
-- *It depends on:* days since surgery, fever or stiff neck, ventricle size, earlier radiation or steroids, front or back of skull, swelling under the scalp
-- *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`neuros-131`, reviewed by an AI specialist</sub>
-
 **🔺 Scan, treat for seizures or reopen when a patient doesn't wake after a craniotomy?**
 
 - *When:* Choose treatment
@@ -829,6 +896,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* ASH: clot prevention in surgical patients; NCS: clot prevention in neurocritical care
 - *Documents:* [American Society of Hematology 2019 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2019000975) (2019)
 - <sub>`neuros-133`, reviewed by an AI specialist</sub>
+
+**🔺 Drain, resuture or reopen a craniotomy wound that leaks clear fluid?**
+
+- *When:* Monitor
+- *Options:* Extra stitches and pressure dressing / Lumbar drain once CT shows it is safe / Surgical repair / Shunt or ventricular drain for hydrocephalus
+- *It depends on:* swelling or mass effect on CT, ventricle size, fever or stiff neck, days since surgery, earlier radiation or steroids, front or back of skull
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-131`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -877,7 +953,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Epilepsy surgery</b> (3)</summary>
+<summary><b>Epilepsy surgery</b> (4)</summary>
 
 **🔺 Implant recording electrodes in the brain before epilepsy surgery when scalp tests disagree?**
 
@@ -887,6 +963,16 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* National Association of Epilepsy Centers: epilepsy center care
 - <sub>`neuros-064`, reviewed by an AI specialist</sub>
+
+**🔺 Is seizure freedom likely enough to offer resection when the MRI shows no cause?**
+
+- *When:* Risk and prognosis
+- *Options:* Resection or ablation of the likely source / Implanted electrodes first / Stimulation device / Continue drugs without surgery
+- *It depends on:* scalp EEG agreement, seizures that spread to convulsions, seizure frequency, PET or other functional imaging, speech or movement area, memory at risk
+- *AI today:* Validated tools
+- *Guidance to check:* National Association of Epilepsy Centers: epilepsy center care
+- *Documents:* [Prediction tools and risk stratification in epilepsy surgery.](https://doi.org/10.1111/epi.17851) (2024)
+- <sub>`neuros-261`, draft</sub>
 
 **🔺 Which operation for drug-resistant temporal lobe epilepsy with scarring on MRI?**
 
@@ -910,7 +996,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Glioma</b> (12)</summary>
+<summary><b>Glioma</b> (14)</summary>
 
 **🔺 Withhold steroids before biopsy when a brain mass might be lymphoma?**
 
@@ -1014,6 +1100,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Also faced in:* [Radiology](radiology.md)
 - <sub>`neuros-067`, reviewed by an AI specialist</sub>
 
+**🔺 Return to surgery for leftover tumor on the scan just after glioblastoma removal?**
+
+- *When:* Monitor
+- *Options:* Start radiation and drugs on time / Early second removal, then radiation / Clinical trial
+- *It depends on:* size of enhancing remnant, nearness to speech or movement areas, new deficits, wound and recovery, performance status, delay to radiation
+- *AI today:* Early research
+- *Guidance to check:* NCCN: central nervous system cancers
+- <sub>`neuros-278`, draft</sub>
+
 **🔺 Shift to comfort-focused care when glioblastoma returns?**
 
 - *When:* Hand over and follow up
@@ -1023,6 +1118,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* NCCN: central nervous system cancers; ASCO: palliative care
 - *Documents:* [Palliative Care for Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.24.00542) (2024)
 - <sub>`neuros-020`, reviewed by an AI specialist</sub>
+
+**🟡 Advise when it is safe to drive again after brain tumor surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* No driving for the legal period, then review / Formal driving test first / Drive again once cleared at follow-up
+- *It depends on:* seizure before or after surgery, visual field loss, weakness or slowed thinking, drowsy drugs, state or provincial law, commercial license
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`neuros-279`, draft</sub>
 
 </details>
 
@@ -1201,7 +1305,16 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lumbar disc and stenosis</b> (8)</summary>
+<summary><b>Lumbar disc and stenosis</b> (10)</summary>
+
+**🔺 Is relief likely enough to offer another operation when pain persists after lumbar surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Rehabilitation and pain program / Nerve root injection to test the source / Repeat surgery for a matching cause / Refer for a spinal cord stimulator trial
+- *It depends on:* leg against back pain, pain-free months after the first surgery, matching nerve compression or unhealed fusion on scans, number of past operations, mood and opioid use, infection tests
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-264`, draft</sub>
 
 **🔺 Add fusion to decompression for lumbar stenosis with a slipped vertebra?**
 
@@ -1276,27 +1389,46 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 **🔺 Which treatment for a lumbar facet joint cyst pressing on a nerve?**
 
 - *When:* Choose treatment
-- *Options:* Watch or needle rupture / Cyst removal with decompression alone / Endoscopic cyst removal / Cyst removal plus fusion
+- *Options:* Watch with pain relief and therapy / Needle rupture with injection / Cyst removal without fusion, open or endoscopic / Cyst removal plus fusion
 - *It depends on:* slip or motion on standing X-rays, leg against back pain, weakness, cyst size and calcification, age and fitness, surgeon experience with endoscopy
 - *AI today:* Early research
 - *Guidance to check:* AO Spine: lumbar synovial cysts
 - *Documents:* [AO Spine Clinical Practice Recommendations: Evidence-Based Surgical Strategies for Lumbar…](https://doi.org/10.1177/21925682261470785) (2026)
 - <sub>`neuros-157`, reviewed by an AI specialist</sub>
 
+**🟡 Add bone morphogenetic protein to a lumbar fusion, or use bone graft alone?**
+
+- *When:* Dose and deliver
+- *Options:* Patient's own bone / Donor or synthetic bone graft / Bone morphogenetic protein within its label
+- *It depends on:* past or active cancer, pregnancy plans, smoking and earlier failed fusion, age and bone still growing, route and level of surgery, own bone available
+- *AI today:* Early research
+- *Guidance to check:* FDA: Infuse bone graft label
+- <sub>`neuros-273`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Minor head injury</b> (2)</summary>
+<summary><b>Minor head injury</b> (4)</summary>
 
 **🔺 Transfer a small traumatic brain bleed to a neurosurgical center, or watch it locally?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Transfer now / Observe locally with neurosurgery phone advice / Repeat CT locally then decide
 - *It depends on:* Glasgow Coma Scale, bleed size and type, anticoagulant or antiplatelet use, skull fracture, intoxication, local CT access
 - *AI today:* Validated tools
 - *Guidance to check:* ACS: traumatic brain injury best practices
 - *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
 - <sub>`neuros-030`, reviewed by an AI specialist</sub>
+
+**🔺 Is the risk of worsening low enough to keep a small traumatic brain bleed out of ICU?**
+
+- *When:* Risk and prognosis
+- *Options:* ICU bed with hourly checks / Ward or step-down bed with set nerve checks / Short observation, then home with return advice
+- *It depends on:* exam and alertness, bleed size and type, blood thinner or antiplatelet use, skull fracture, intoxication, reliable adult at home
+- *AI today:* Validated tools
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- *Documents:* [Validating the Brain Injury Guidelines: Results of an American Association for the Surgery of…](https://doi.org/10.1097/TA.0000000000003554) (2022); [A multicenter validation of the modified brain injury guidelines: Are they safe and effective?](https://doi.org/10.1097/TA.0000000000003633) (2022)
+- <sub>`neuros-258`, draft</sub>
 
 **🔺 Repeat the head CT on a schedule for a small brain bleed when the exam is unchanged?**
 
@@ -1308,10 +1440,28 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Documents:* [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024)
 - <sub>`neuros-158`, reviewed by an AI specialist</sub>
 
+**🟡 Restart a blood thinner after a traumatic brain bleed, and when?**
+
+- *When:* Hand over and follow up
+- *Options:* Restart after a stable repeat CT / Delay until the bleed has cleared / Stop for good / Left atrial appendage closure
+- *It depends on:* reason for the drug, stroke risk or mechanical valve, bleed type and stable CT, days since injury, fall risk, brain surgery done or planned
+- *AI today:* Early research
+- *Guidance to check:* ACS: traumatic brain injury best practices
+- <sub>`neuros-280`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Movement disorder surgery</b> (6)</summary>
+<summary><b>Movement disorder surgery</b> (7)</summary>
+
+**🔺 Is benefit likely enough to offer brain stimulation after a full Parkinson surgery workup?**
+
+- *When:* Risk and prognosis
+- *Options:* Offer the implant / Treat mood or thinking problems, then retest / Offer a drug infusion or focused ultrasound / Decline surgery and adjust drugs
+- *It depends on:* best response to levodopa, daily off time and troublesome dyskinesia despite adjusted drugs, drug-resistant tremor, memory tests and depression or psychosis, falls while drugs are working, signs of another parkinsonian disease, surgical risk on brain MRI with blood thinners and frailty
+- *AI today:* Early research
+- *Guidance to check:* CNS: deep brain stimulation for Parkinson disease; FDA: deep brain stimulator device labels
+- <sub>`neuros-266`, draft</sub>
 
 **🔺 Remove all of an infected brain stimulator, or only the infected part?**
 
@@ -1489,6 +1639,20 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
+<summary><b>New brain mass</b> (1)</summary>
+
+**🔺 Transfer tonight, admit locally or book an urgent clinic for a brain mass on a first scan?**
+
+- *When:* Triage
+- *Options:* Transfer to neurosurgery tonight / Admit locally for MRI with neurosurgery advice / Urgent clinic within days with return advice
+- *It depends on:* alertness, vomiting or swollen optic nerves, blocked fluid flow or shift on scan, tumor at the back of the brain, seizure, known cancer
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-269`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Normal pressure hydrocephalus</b> (4)</summary>
 
 **🟡 Which drainage test before a shunt: one lumbar tap or several days of drainage?**
@@ -1611,7 +1775,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Perioperative spine care</b> (8)</summary>
+<summary><b>Perioperative spine care</b> (10)</summary>
 
 **🟡 Postpone elective spinal fusion to treat weak bone first?**
 
@@ -1690,6 +1854,24 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* ASA: perioperative visual loss in spine surgery
 - *Documents:* [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated…](https://doi.org/10.1097/aln.0000000000002503) (2019)
 - <sub>`neuros-188`, reviewed by an AI specialist</sub>
+
+**🟡 Stop preventive antibiotics within a day of spine surgery, or continue while the drain stays in?**
+
+- *When:* Monitor
+- *Options:* Stop at or within a day of wound closure / Continue until the drain is out / Stop and test when infection is suspected
+- *It depends on:* implants placed, drain output and days, known MRSA, spinal fluid leak, earlier infection or radiation, kidney function and C. difficile history
+- *AI today:* Early research
+- *Guidance to check:* NASS: antibiotic prophylaxis in spine surgery
+- <sub>`neuros-274`, draft</sub>
+
+**🔺 Send home the same day after one-level neck or lumbar surgery, or keep overnight?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after a set observation time / Overnight ward stay / Monitored bed for airway risk
+- *It depends on:* front neck surgery with airway risk, sleep apnea, leg and arm strength, bladder emptying, pain control, adult at home and distance
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-275`, draft</sub>
 
 </details>
 
@@ -1791,6 +1973,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCS: seizure prevention after traumatic brain injury; BTF: severe traumatic brain injury
 - *Documents:* [Guidelines for Seizure Prophylaxis in Adults Hospitalized with Moderate-Severe Traumatic Brain…](https://doi.org/10.1007/s12028-023-01907-x) (2024); [Guidelines for Seizure Prophylaxis in Patients Undergoing Supratentorial Neurosurgery: A…](https://doi.org/10.1007/s12028-026-02522-2) (2026)
+- *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`neuros-070`, reviewed by an AI specialist</sub>
 
 </details>
@@ -1810,7 +1993,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 **🔺 Limit life support in the first days after a devastating brain injury?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Continue full treatment and reassess / Time-limited trial with set goals / Comfort-focused care
 - *It depends on:* age, Glasgow Coma Scale after resuscitation, pupils, CT findings, sedatives on board, prior wishes
 - *AI today:* Human judgment
@@ -1820,7 +2003,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 **🔺 Share a calculated outcome score with the family in the first days after severe brain injury?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Share it with its wide range of doubt / Describe the outlook without a number / Wait and repeat the exam off sedation
 - *It depends on:* age, coma score after resuscitation, pupils, CT findings, drugs that cloud the exam, wishes for numbers or plain words
 - *AI today:* Validated tools
@@ -1902,7 +2085,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 - *When:* Monitor
 - *Options:* Drain spinal fluid / Hypertonic saline / Mannitol / Repeat CT and call surgeon
-- *It depends on:* pressure and perfusion trend, sodium, osmolality, new clot on CT, carbon dioxide level, pupils
+- *It depends on:* ventricular drain already in place, blood pressure and perfusion trend, sodium and osmolality, kidney function, pupils or new clot on CT, carbon dioxide level
 - *AI today:* Early research
 - *Guidance to check:* BTF: severe traumatic brain injury; NCS: cerebral edema
 - *Documents:* [A management algorithm for patients with intracranial pressure monitoring: the Seattle…](https://doi.org/10.1007/s00134-019-05805-9) (2019); [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020)
@@ -1970,10 +2153,10 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 <details>
 <summary><b>Shunt malfunction</b> (6)</summary>
 
-**🔺 Bring in a child with a shunt who has a new headache and vomiting, or watch at home?**
+**🔺 Send a child with a shunt and new headache and vomiting to emergency now, or to clinic today?**
 
 - *When:* Triage
-- *Options:* Emergency department now / Same-day clinic visit / Watch at home with firm return rules
+- *Options:* Emergency department with scan now / Ambulance to a neurosurgical center when drowsy / Same-day neurosurgery review when alert and improving
 - *It depends on:* drowsiness, vomiting pattern, pattern in past shunt failures, recent shunt surgery, fever, distance from hospital
 - *AI today:* Early research
 - *Guidance to check:* Local policy
@@ -2081,7 +2264,16 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Spinal cord injury</b> (8)</summary>
+<summary><b>Spinal cord injury</b> (9)</summary>
+
+**🔺 Is breathing failure likely enough to intubate early after a high neck cord injury?**
+
+- *When:* Risk and prognosis
+- *Options:* Planned early intubation with the neck protected / ICU watch with repeated breathing measures / Mask or high-flow support with cough assistance
+- *It depends on:* injury level and completeness, vital capacity trend, cough strength, carbon dioxide level, chest injury or pneumonia, long transfer ahead
+- *AI today:* Early research
+- *Guidance to check:* ACS: spine injury best practices
+- <sub>`neuros-263`, draft</sub>
 
 **🔺 Decompress an acute spinal cord injury within the first day?**
 
@@ -2254,7 +2446,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 **🔺 Is expected survival long enough to justify major spine tumor surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Major decompression and fixation / Smaller procedure plus radiation / Radiation or comfort care alone
 - *It depends on:* tumor type, walking ability, other organ spread, performance status, albumin and blood count, systemic options
 - *AI today:* Validated tools
@@ -2264,7 +2456,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 **🟡 Refer a painful spinal metastasis to a surgeon as unstable before radiation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Surgical review before radiation / Radiation first / Cement augmentation then radiation
 - *It depends on:* pain with movement, spine level, bone loss type, vertebral collapse, alignment, involvement of rear elements
 - *AI today:* Validated tools
@@ -2367,7 +2559,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Subarachnoid hemorrhage</b> (9)</summary>
+<summary><b>Subarachnoid hemorrhage</b> (12)</summary>
 
 **🔺 Repeat catheter angiography after a subarachnoid hemorrhage with a normal first angiogram?**
 
@@ -2379,6 +2571,17 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
 - *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
 - <sub>`neuros-236`, reviewed by an AI specialist</sub>
+
+**🔺 Is the risk of delayed brain ischemia low enough to leave ICU early after aneurysm repair?**
+
+- *When:* Risk and prognosis
+- *Options:* Stay in ICU through the high-risk days / Step-down bed with frequent nerve checks / Ward bed with a clear plan to return
+- *It depends on:* clinical grade, amount of blood on first CT, days since the bleed, artery ultrasound trend, ventricular drain in place, sodium and fluid balance
+- *AI today:* Validated tools
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [The VASOGRADE: A Simple Grading Scale for Prediction of Delayed Cerebral Ischemia After…](https://doi.org/10.1161/STROKEAHA.115.008728) (2015)
+- *Also faced in:* [Neurology and stroke](neurology-and-stroke.md)
+- <sub>`neuros-259`, draft</sub>
 
 **🔺 Clip and remove the clot together when a ruptured aneurysm causes a large brain clot?**
 
@@ -2439,6 +2642,26 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 - *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
 - *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
 - <sub>`neuros-240`, reviewed by an AI specialist</sub>
+
+**🔺 Give a short course of tranexamic acid when repair of a ruptured aneurysm must wait?**
+
+- *When:* Dose and deliver
+- *Options:* No tranexamic acid, control blood pressure and speed up repair or transfer / No tranexamic acid, control blood pressure and monitor closely until the delayed repair / Short course stopped before repair
+- *It depends on:* hours since the bleed, hours until repair, past clot or recent stent, seizures, repeat bleeding, kidney function
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA): a randomised controlled…](https://doi.org/10.1016/S0140-6736%2820%2932518-6) (2021)
+- <sub>`neuros-267`, draft</sub>
+
+**🔺 Lower high blood pressure before a ruptured aneurysm is repaired, or leave it?**
+
+- *When:* Dose and deliver
+- *Options:* Treat pain and recheck before adding a drug / Gentle infusion with close arterial pressure checks / Leave it until raised brain pressure is relieved
+- *It depends on:* current and usual blood pressure, alertness and likely brain pressure, hours until repair, pain or vomiting, pressure swings, heart or kidney disease
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: aneurysmal subarachnoid hemorrhage
+- *Documents:* [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A…](https://doi.org/10.1161/str.0000000000000436) (2023)
+- <sub>`neuros-268`, draft</sub>
 
 **🔺 Clamp the ventricular drain early, wean it slowly, or place a permanent shunt?**
 
@@ -2647,6 +2870,20 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Thoracic disc herniation</b> (1)</summary>
+
+**🔺 Operate on a thoracic disc herniation that touches the spinal cord, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* Watch with repeat exams and MRI / Removal from the back or side / Removal through the chest
+- *It depends on:* leg stiffness or gait change, bladder change, cord signal on MRI, calcium and size on CT, central or side position, lung disease and fitness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`neuros-271`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Thoracolumbar fracture</b> (4)</summary>
 
 **🟡 Add MRI to CT for a lower spine fracture without nerve damage?**
@@ -2722,15 +2959,15 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 
 ## Documents behind this page
 
-158 of 256 decisions name a document. When one of these changes, the decisions that use it need another look.
+166 of 279 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 110 documents</summary>
+<summary>See all 119 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024) | ACS | 14 | AI read the summary |
-| [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000436) (2023) | AHA/ASA | 10 | AI read the summary |
+| [2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000436) (2023) | AHA/ASA | 11 | AI read the summary |
 | [2017 Infectious Diseases Society of America's Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis](https://doi.org/10.1093/cid/ciw861) (2017) | IDSA | 8 | AI read the summary |
 | [ACS TQIP Best Practices Guidelines: Spine Injury](https://ww2.facs.org/media/k45gikqv/spine_injury_guidelines.pdf) (2022) | ACS | 6 | AI saw it only in search results |
 | [Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT](https://doi.org/10.1136/jnis-2026-026362) (2026) | SNIS | 5 | AI read the summary |
@@ -2744,6 +2981,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 | [European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults](https://doi.org/10.1016/j.cmi.2023.08.016) (2024) | European Society of Clinical Microbiology and Infectious Diseases | 3 | AI read the summary |
 | [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2024.04.018) (2024) | ASTRO | 3 | AI read the summary |
 | [Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: Consensus Recommendations Based on a Systematic Literature Review by the Alliance to Cure Cavernous Malformation Clinical Advisory Board Experts Panel](https://doi.org/10.1227/neu.0000000000003459) (2026) | Alliance to Cure Cavernous Malformation | 3 | AI opened the full text |
+| [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022) | ASCO/SNO/ASTRO | 3 | AI read the summary |
 | [2015 Infectious Diseases Society of America (IDSA) Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults](https://doi.org/10.1093/cid/civ482) (2015) | IDSA | 2 | AI read the summary |
 | [A Clinical Practice Guideline for the Management of Patients With Degenerative Cervical Myelopathy](https://journals.sagepub.com/doi/10.1177/2192568217701914) (2017) | AOSpine North America and CSRS | 2 | AI saw it only in search results |
 | [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 2 | AI read the summary |
@@ -2766,7 +3004,6 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 | [Practice guideline: Idiopathic normal pressure hydrocephalus: Response to shunting and predictors of response: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0000000000002193) (2015) | AAN | 2 | AI read the summary |
 | [Premarket approval P150038/S037 (focused ultrasound)](https://www.accessdata.fda.gov/cdrh_docs/pdf15/P150038S037B.pdf) (2025) | FDA | 2 | AI saw it only in search results |
 | [Radiation Therapy for Brain Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.02.003) (2022) | ASTRO | 2 | AI read the summary |
-| [Treatment for Brain Metastases: ASCO-SNO-ASTRO Guideline](https://doi.org/10.1200/jco.21.02314) (2022) | ASCO/SNO/ASTRO | 2 | AI read the summary |
 | [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
 | [2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000541) (2026) | AHA/ASA | 1 | AI read the summary |
 | [4. Cerebrospinal fluid shunt or endoscopic third ventriculostomy for the treatment of hydrocephalus in children](https://www.cns.org/guidelines/pediatric-hydrocephalus/4-cerebrospinal-fluid-shunt-endoscopic-third-ventr) (2020) | CNS | 1 | AI saw it only in search results |
@@ -2774,6 +3011,7 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 | [A Clinical Practice Guideline for Prevention, Diagnosis and Management of Intraoperative Spinal Cord Injury: Recommendations for Use of Intraoperative Neuromonitoring and for the Use of Preoperative and Intraoperative Protocols for Patients Undergoing Spine Surgery](https://doi.org/10.1177/21925682231202343) (2024) | AO Spine and Praxis | 1 | AI read the summary |
 | [A Randomized Trial of Shunting for Idiopathic Normal-Pressure Hydrocephalus](https://doi.org/10.1056/nejmoa2503109) (2025) | Trial (NEJM) | 1 | AI read the summary |
 | [A management algorithm for adult patients with both brain oxygen and intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC)](https://doi.org/10.1007/s00134-019-05900-x) (2020) | SIBICC | 1 | AI read the summary |
+| [A multicenter validation of the modified brain injury guidelines: Are they safe and effective?](https://doi.org/10.1097/TA.0000000000003633) (2022) | Three-center trauma group | 1 | AI read the summary |
 | [ACOG Committee Opinion No. 775: Nonobstetric Surgery During Pregnancy](https://doi.org/10.1097/aog.0000000000003174) (2019) | ACOG | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Suspected Primary Bone Tumors: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.020) (2025) | ACR (radiology) | 1 | AI read the summary |
@@ -2828,15 +3066,23 @@ AI could help a physician with 251 of these. The other 5 rest on human judgment.
 | [Palliative Care for Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.24.00542) (2024) | ASCO | 1 | AI read the summary |
 | [Parameters of care for craniosynostosis](https://scholars.mssm.edu/en/publications/parameters-of-care-for-craniosynostosis-4/) | Multidisciplinary US meeting | 1 | AI saw it only in search results |
 | [Pituitary Society Delphi consensus on the role of radiotherapy for pituitary adenomas](https://doi.org/10.1007/s11102-026-01759-6) (2026) | Pituitary Society | 1 | AI read the summary |
+| [Postoperative intensive care unit requirements after elective craniotomy](https://doi.org/10.1016/j.wneu.2012.11.068) (2014) | Massachusetts General Hospital cohort | 1 | AI read the summary |
 | [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated Report by the American Society of Anesthesiologists Task Force on Perioperative Visual Loss, the North American Neuro-Ophthalmology Society, and the Society for Neuroscience in Anesthesiology and Critical Care](https://doi.org/10.1097/aln.0000000000002503) (2019) | ASA/NANOS/SNACC | 1 | AI saw it only in search results |
+| [Prediction tools and risk stratification in epilepsy surgery.](https://doi.org/10.1111/epi.17851) (2024) | Multicenter epilepsy surgery cohort | 1 | AI read the summary |
 | [Premarket Approval P250042: BAGUERA C Cervical Disc Prosthesis](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250042) (2026) | FDA | 1 | AI saw it only in search results |
 | [Premia Spine receives FDA approval of posterior spine replacement system](https://cm.healio.com/news/orthopedics/20230623/premia-spine-receives-fda-approval-of-posterior-spine-replacement-system) (2023) | FDA approval, reported by Healio | 1 | AI saw it only in search results |
 | [Randomized Trial Comparing Burr Hole Craniostomy, Minicraniotomy, and Twist Drill Craniostomy for Treatment of Chronic Subdural Hematoma](https://doi.org/10.1227/neu.0000000000001997) (2022) | Trial (Neurosurgery) | 1 | AI read the summary |
 | [Recommendations on the management of meningioma and sex hormone therapy: the results of a collaborative effort between neurosurgical, endocrine and gynecological societies](https://orbi.uliege.be/bitstream/2268/327688/1/brain%20and%20spine%202025.pdf) (2025) | European neurosurgery, endocrine and gynecology societies | 1 | AI saw it only in search results |
 | [Return-to-Sport Recommendations in Athletes Requiring Cervical Spine Surgery: A Modified Delphi Consensus Survey of Expert Opinion](https://doi.org/10.1097/brs.0000000000005464) (2026) | Expert panel, United States and Australia | 1 | AI read the summary |
 | [Safety and efficacy of decompressive craniectomy versus standard craniotomy for large acute epidural haematoma with tentorial herniation in China (PREDICT-AEDH): a nationwide, multicentre, open-label, parallel-group, randomised controlled trial](https://doi.org/10.1016/s1474-4422%2826%2900143-2) (2026) | Trial (Lancet Neurology) | 1 | AI read the summary |
+| [Survival in Patients With Brain Metastases: Summary Report on the Updated Diagnosis-Specific Graded Prognostic Assessment and Definition of the Eligibility Quotient](https://doi.org/10.1200/JCO.20.01255) (2020) | Graded Prognostic Assessment authors | 1 | AI read the summary |
+| [The VASOGRADE: A Simple Grading Scale for Prediction of Delayed Cerebral Ischemia After Subarachnoid Hemorrhage](https://doi.org/10.1161/STROKEAHA.115.008728) (2015) | VASOGRADE authors | 1 | AI read the summary |
+| [The necessity for routine intensive care unit admission following elective craniotomy for epilepsy surgery: a retrospective single-center observational study](https://doi.org/10.3171/2021.12.JNS211799) (2022) | Single-center cohort (J Neurosurg) | 1 | AI read the summary |
 | [Trial of Dexamethasone for Chronic Subdural Hematoma](https://doi.org/10.1056/nejmoa2020473) (2020) | Trial (NEJM) | 1 | AI read the summary |
+| [Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA): a randomised controlled trial](https://doi.org/10.1016/S0140-6736%2820%2932518-6) (2021) | Trial (Lancet) | 1 | AI read the summary |
 | [Update on the Statement on Brain AVMs: Despite New Data, Questions Still Unanswered](https://professional.heart.org/en/science-news/management-of-brain-arteriovenous-malformations/commentary) (2017) | AHA | 1 | AI saw it only in search results |
+| [Validating the Brain Injury Guidelines: Results of an American Association for the Surgery of Trauma prospective multi-institutional trial](https://doi.org/10.1097/TA.0000000000003554) (2022) | AAST multicenter trial authors | 1 | AI read the summary |
+| [Validation of the supplemented Spetzler-Martin grading system for brain arteriovenous malformations in a multicenter cohort of 1009 surgical patients](https://doi.org/10.1227/NEU.0000000000000556) (2015) | Multicenter surgical cohort | 1 | AI read the summary |
 | [Vascular Graft Infections, Mycotic Aneurysms, and Endovascular Infections: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000457) (2016) | AHA | 1 | AI saw it only in search results |
 | [Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00294) (2023) | ASCO | 1 | AI read the summary |
 

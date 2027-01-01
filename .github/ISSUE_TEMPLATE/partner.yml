@@ -1,0 +1,18 @@
+name: Work with us
+description: For health systems, insurers, public bodies, and research groups with a tool that has stalled
+labels: [partner]
+body:
+  - type: dropdown
+    attributes: {label: "Who are you?", options: ["Hospital or health system", "Insurer or payer", "Government or public body", "Research group with a tool", "Company", "Other"]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "Which decision matters most to you?", description: "In your own words. Add its id if you know it, such as infect-027"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What does getting it wrong cost today?", description: "Beds, time, money or harm. Leave out anything confidential"}
+  - type: textarea
+    attributes: {label: "If you have a tool: how far has it got, and what does it need next?", description: "Link to the paper or trial"}
+  - type: checkboxes
+    attributes:
+      label: "Before you send"
+      options: [{label: "This is public. It holds no patient information and nothing confidential", required: true}]

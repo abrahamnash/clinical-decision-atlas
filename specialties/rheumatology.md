@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rheumatology.md)
 
-**252 decisions across 37 clinical problems.** Open a problem to see its decisions, in order of care.
+**272 decisions across 41 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 165 · 🔺 AI informs, physician decides: 87
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 173 · 🔺 AI informs, physician decides: 99
 
-AI could help a physician with 248 of these. The other 4 rest on human judgment.
+AI could help a physician with 266 of these. The other 6 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -24,6 +24,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Guidance to check:* SIR: bleeding risk in image-guided procedures
 - *Documents:* [Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of…](https://doi.org/10.1016/j.jvir.2019.04.017) (2019)
 - <sub>`rheuma-075`, reviewed by an AI specialist</sub>
+
+**🔺 Which first step for one hot joint in rheumatoid arthritis before calling it a flare?**
+
+- *When:* Choose tests
+- *Options:* Aspirate, hold the biologic and start antibiotics / Aspirate and wait for Gram stain if well / Inject steroid as a flare only after negative fluid
+- *It depends on:* other joints quiet, biologic or steroid use, fever, C-reactive protein, skin break or foot ulcer, joint replacement
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-080`, reviewed by an AI specialist</sub>
 
 **🔺 Biopsy the joint lining when a swollen joint fails antibiotics and cultures stay negative?**
 
@@ -81,15 +90,6 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Documents:* [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American…](https://doi.org/10.1093/cid/ciaa1215) (2021)
 - <sub>`rheuma-002`, reviewed by an AI specialist</sub>
 
-**🔺 Treat one hot joint in rheumatoid arthritis as a flare without aspirating it?**
-
-- *When:* Choose treatment
-- *Options:* Aspirate, hold the biologic and start antibiotics / Aspirate and wait for Gram stain if well / Inject steroid as a flare only after negative fluid
-- *It depends on:* other joints quiet, biologic or steroid use, fever, C-reactive protein, skin break or foot ulcer, joint replacement
-- *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`rheuma-080`, reviewed by an AI specialist</sub>
-
 **🔺 Which antibiotic should start before culture results in a suspected infected adult joint?**
 
 - *When:* Choose treatment
@@ -144,7 +144,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>ANCA vasculitis</b> (11)</summary>
+<summary><b>ANCA vasculitis</b> (12)</summary>
 
 **🔺 Is a positive ANCA test true vasculitis, an infection or a drug effect?**
 
@@ -154,6 +154,16 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum/Vasculitis Foundation: ANCA vasculitis
 - <sub>`rheuma-003`, reviewed by an AI specialist</sub>
+
+**🔺 Give full immune treatment when ANCA vasculitis has already badly scarred the kidneys?**
+
+- *When:* Risk and prognosis
+- *Options:* Full treatment as a trial of kidney recovery / Shorter or gentler course with a set review date / Treat only disease outside the kidney and plan dialysis or transplant
+- *It depends on:* share of normal filters on biopsy, tubule scarring, eGFR at diagnosis, dialysis need, lung or nerve disease, age and infection risk
+- *AI today:* Validated tools
+- *Guidance to check:* KDIGO: ANCA vasculitis
+- *Documents:* [ANCA Renal Risk Score: is prediction of end-stage renal disease at baseline possible?](https://doi.org/10.1016/j.kint.2018.10.001) (2018)
+- <sub>`rheuma-253`, draft</sub>
 
 **🔺 Add plasma exchange for ANCA vasculitis with lung bleeding or fast-failing kidneys?**
 
@@ -350,7 +360,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Autoimmune lung disease</b> (7)</summary>
+<summary><b>Autoimmune lung disease</b> (8)</summary>
 
 **🟡 Screen for lung scarring in rheumatoid arthritis or Sjogren disease without lung symptoms?**
 
@@ -412,6 +422,16 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Documents:* [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST)…](https://doi.org/10.1002/art.42861) (2024)
 - <sub>`rheuma-103`, reviewed by an AI specialist</sub>
 
+**🔺 Add palliative care while still treating autoimmune lung disease that keeps worsening?**
+
+- *When:* Choose treatment
+- *Options:* Add palliative care alongside current drugs / Refer for transplant and palliative care together / Stop immune drugs and move to hospice / Revisit at the next visit when stable
+- *It depends on:* oxygen need, breathlessness and cough, lung capacity trend, transplant eligibility, drug side effects, patient goals
+- *AI today:* Human judgment
+- *Guidance to check:* ATS/AAHPM: palliative care in serious lung disease
+- *Documents:* [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness:…](https://doi.org/10.1164/rccm.202207-1262st) (2022)
+- <sub>`rheuma-270`, draft</sub>
+
 **🟡 Keep methotrexate for joints after lung scarring is found in rheumatoid arthritis?**
 
 - *When:* Monitor
@@ -450,16 +470,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Axial spondyloarthritis</b> (11)</summary>
-
-**🟡 Refer a person whose back pain began before age 45 to rheumatology?**
-
-- *When:* Triage
-- *Options:* Refer now / Pelvis X-ray and HLA-B27 first / Physical therapy and review in weeks
-- *It depends on:* months of pain, morning stiffness and night pain, response to anti-inflammatory drugs, uveitis or psoriasis or bowel disease, HLA-B27, family history
-- *AI today:* Validated tools
-- *Guidance to check:* SPARTAN: axial spondyloarthritis referral
-- <sub>`rheuma-106`, reviewed by an AI specialist</sub>
+<summary><b>Axial spondyloarthritis</b> (10)</summary>
 
 **🔺 Order whole-spine CT after a minor fall in someone with a fused spine?**
 
@@ -796,7 +807,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Gout</b> (12)</summary>
+<summary><b>Gout</b> (13)</summary>
 
 **🟡 Treat a high urate level in a person with kidney disease who has never had gout?**
 
@@ -807,6 +818,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ACR-Rheum: gout
 - *Documents:* [Management of Gout: Update from the American College of Rheumatology](https://www.aafp.org/pubs/afp/issues/2021/0800/p209.html) (2021)
 - <sub>`rheuma-128`, reviewed by an AI specialist</sub>
+
+**🔺 Admit an older adult who cannot walk because of a presumed gout or pseudogout attack?**
+
+- *When:* Triage
+- *Options:* Emergency joint sampling then decide on admission / Admit for treatment and mobility care / Treat at home with a next-day check when infection is excluded
+- *It depends on:* fever or confusion, one joint or several, joint replacement or immune drugs, help at home, kidney function, falls
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-267`, draft</sub>
 
 **🟡 Order dual-energy CT when gout is suspected but no joint fluid can be obtained?**
 
@@ -921,6 +941,21 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Hand osteoarthritis</b> (1)</summary>
+
+**🟡 Which drug for hand osteoarthritis that flares with swollen finger joints?**
+
+- *When:* Choose treatment
+- *Options:* Anti-inflammatory gel with splints and hand exercise / Short oral anti-inflammatory course / Short low-dose prednisone course / Time-limited methotrexate trial
+- *It depends on:* number of swollen joints, erosions on X-ray, psoriasis or rheumatoid antibodies, kidney and ulcer risk, diabetes, hand function
+- *AI today:* Early research
+- *Guidance to check:* ACR-Rheum/Arthritis Foundation: osteoarthritis
+- *Documents:* [2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of…](https://doi.org/10.1002/art.41142) (2020)
+- <sub>`rheuma-274`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>IgA vasculitis</b> (2)</summary>
 
 **🔺 Admit a child with IgA vasculitis who has belly pain and a purple leg rash?**
@@ -989,7 +1024,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Immunosuppressant safety</b> (12)</summary>
+<summary><b>Immunosuppressant safety</b> (14)</summary>
 
 **🟡 Finish shingles vaccination before starting a JAK inhibitor, or start now?**
 
@@ -1078,6 +1113,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Documents:* [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic…](https://doi.org/10.1002/art.42386) (2023)
 - <sub>`rheuma-147`, reviewed by an AI specialist</sub>
 
+**🟡 Move biologic infusions out of the hospital, or change to self-injection?**
+
+- *When:* Dose and deliver
+- *Options:* Hospital infusion unit / Office or community infusion center / Home infusion with a nurse / Change to a self-injected form
+- *It depends on:* past infusion reaction, disease control, heart failure or frailty, drug available as an injection, travel distance, insurance cover
+- *AI today:* Early research
+- *Guidance to check:* ACR-Rheum: infusion site of service
+- <sub>`rheuma-266`, draft</sub>
+
 **🟡 Hold, lower or continue methotrexate when liver enzymes rise?**
 
 - *When:* Monitor
@@ -1105,6 +1149,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum: rheumatoid arthritis treatment
 - <sub>`rheuma-025`, reviewed by an AI specialist</sub>
+
+**🔺 Stop a TNF inhibitor when new numbness, weakness or vision loss appears?**
+
+- *When:* Monitor
+- *Options:* Stop now with urgent MRI and neurology review / Hold the next dose until tests are back / Continue when a pinched nerve is proven
+- *It depends on:* hours or days since onset, one or both sides, bladder or walking change, nerve entrapment signs, family history of multiple sclerosis, infection signs
+- *AI today:* Early research
+- *Guidance to check:* FDA: TNF inhibitor labels
+- <sub>`rheuma-265`, draft</sub>
 
 </details>
 
@@ -1169,7 +1222,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 
 **🟡 Order lung tests in a child with systemic juvenile arthritis and no breathing symptoms?**
 
-- *When:* Choose tests
+- *When:* Prevent and screen
 - *Options:* Exam and oxygen level at visits / Lung function with gas transfer / Low-dose chest CT
 - *It depends on:* onset before age two, past macrophage activation, finger clubbing, high eosinophils or drug reaction, oxygen level on exertion, high ferritin or interleukin-18
 - *AI today:* Early research
@@ -1238,7 +1291,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Which treatment for jaw joint arthritis in a child found on MRI?**
 
 - *When:* Choose treatment
-- *Options:* Methotrexate / Methotrexate plus TNF inhibitor / Single steroid injection added to drugs / Dental splint and jaw exercises added to drugs
+- *Options:* Anti-inflammatory drug with splint and jaw exercises / Methotrexate / Methotrexate plus TNF inhibitor / Single steroid injection added to drugs
 - *It depends on:* mouth opening and bite, jaw growth difference, active arthritis elsewhere, bone damage on MRI, age, past jaw injections
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum: juvenile idiopathic arthritis
@@ -1302,7 +1355,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lupus</b> (15)</summary>
+<summary><b>Lupus</b> (16)</summary>
 
 **🟡 Which tests should follow a positive antinuclear antibody in a person with few symptoms?**
 
@@ -1312,6 +1365,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum: antinuclear antibody testing in Choosing Wisely
 - <sub>`rheuma-161`, reviewed by an AI specialist</sub>
+
+**🟡 Order gene testing when lupus begins in early childhood?**
+
+- *When:* Choose tests
+- *Options:* Gene panel or exome test now / Complement function tests first / Treat as usual and test if the course is unusual
+- *It depends on:* age at onset, affected sibling or related parents, very low complement, repeated infections, chilblains or brain calcium, response to usual drugs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-269`, draft</sub>
 
 **🔺 Is fever in a patient with lupus a flare or an infection?**
 
@@ -1453,7 +1515,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lupus nephritis</b> (4)</summary>
+<summary><b>Lupus nephritis</b> (5)</summary>
 
 **🟡 Biopsy the kidney in lupus when urine protein is only modestly raised?**
 
@@ -1474,6 +1536,16 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ACR-Rheum: lupus nephritis
 - *Documents:* [2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and…](https://doi.org/10.1002/art.43212) (2025)
 - <sub>`rheuma-172`, reviewed by an AI specialist</sub>
+
+**🟡 Refer for a kidney transplant now, or wait for lupus to quiet, after lupus causes kidney failure?**
+
+- *When:* Choose treatment
+- *Options:* Refer now, before dialysis when possible / Treat active lupus first and refer in parallel / Stay on dialysis when transplant is unsafe or unwanted
+- *It depends on:* lupus activity outside the kidney, antiphospholipid antibodies and past clots, months on dialysis, living donor, heart disease, infection
+- *AI today:* Early research
+- *Guidance to check:* ACR-Rheum: lupus nephritis
+- *Documents:* [2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and…](https://doi.org/10.1002/art.43212) (2025)
+- <sub>`rheuma-260`, draft</sub>
 
 **🟡 Start lupus nephritis treatment with steroid pulses and a low oral dose, or a high oral dose?**
 
@@ -1522,7 +1594,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Myositis</b> (12)</summary>
+<summary><b>Myositis</b> (14)</summary>
 
 **🟡 Investigate a high creatine kinase found by chance when strength is normal?**
 
@@ -1554,6 +1626,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Documents:* [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST)…](https://doi.org/10.1002/art.42860) (2024)
 - <sub>`rheuma-175`, reviewed by an AI specialist</sub>
 
+**🔺 Order heart MRI in myositis when troponin is raised but there are no heart symptoms?**
+
+- *When:* Choose tests
+- *Options:* Heart MRI now with rhythm monitoring / Repeat troponin I with ECG and echocardiogram / Same-day cardiology admission when the ECG is abnormal
+- *It depends on:* troponin I or T type, ECG changes, echocardiogram, checkpoint inhibitor use, creatine kinase trend, coronary risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-272`, draft</sub>
+
 **🟡 Is muscle weakness with very high creatine kinase on a statin toxic injury or immune myopathy?**
 
 - *When:* Diagnose
@@ -1571,6 +1652,16 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rheuma-176`, reviewed by an AI specialist</sub>
+
+**🔺 Start combined immune drugs for anti-MDA5 dermatomyositis before the lungs worsen?**
+
+- *When:* Risk and prognosis
+- *Options:* Steroids plus two or more drugs now / Steroids plus one drug with lung checks every week or two / Move to a transplant-capable center before choosing
+- *It depends on:* CT lung changes, oxygen on walking, ferritin trend, antibody level, skin ulcers, infection risk
+- *AI today:* Early research
+- *Guidance to check:* ACR-Rheum/CHEST: interstitial lung disease in rheumatic disease
+- *Documents:* [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST)…](https://doi.org/10.1002/art.42861) (2024)
+- <sub>`rheuma-259`, draft</sub>
 
 **🔺 Place a feeding tube when myositis causes choking on food?**
 
@@ -1745,10 +1836,10 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Order repeated fetal heart scans for a pregnant patient with anti-Ro antibodies?**
 
 - *When:* Prevent and screen
-- *Options:* Serial fetal echocardiograms / Less frequent scans plus hydroxychloroquine / Routine obstetric checks with home heart-rate monitoring
+- *Options:* Serial fetal echocardiograms / Less frequent scans plus hydroxychloroquine / Home heart-rate monitoring with fast scan access / Routine obstetric heartbeat checks only
 - *It depends on:* earlier baby with heart block or neonatal lupus, antibody level, week of pregnancy, hydroxychloroquine use, scan access
 - *AI today:* Early research
-- *Guidance to check:* ACR-Rheum: reproductive health in rheumatic disease; AHA: fetal cardiac disease
+- *Guidance to check:* ACR-Rheum: reproductive health in rheumatic disease; SMFM: lupus in pregnancy
 - *Documents:* [2020 American College of Rheumatology Guideline for the Management of Reproductive Health in…](https://doi.org/10.1002/art.41191) (2020)
 - <sub>`rheuma-044`, reviewed by an AI specialist</sub>
 
@@ -1980,7 +2071,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Which drug suits psoriatic arthritis that mainly affects tendon attachments?**
 
 - *When:* Choose treatment
-- *Options:* Anti-inflammatory drug plus physical therapy / TNF inhibitor / Interleukin-17 or interleukin-23 inhibitor / Apremilast or JAK inhibitor
+- *Options:* Anti-inflammatory drug plus physical therapy / TNF inhibitor / Interleukin-17 or interleukin-23 inhibitor / Apremilast, or a JAK inhibitor when TNF inhibitors have failed or are unsuitable
 - *It depends on:* sites and pain score, ultrasound inflammation, widespread pain, skin severity, kidney and heart disease, preference for tablets
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum/NPF: psoriatic arthritis
@@ -1990,10 +2081,10 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Which drug suits psoriatic arthritis when the spine is inflamed despite anti-inflammatory drugs?**
 
 - *When:* Choose treatment
-- *Options:* TNF inhibitor / Interleukin-17 inhibitor / JAK inhibitor
+- *Options:* TNF inhibitor / Interleukin-17 inhibitor / JAK inhibitor when TNF inhibitors have failed or are unsuitable
 - *It depends on:* MRI inflammation, skin severity, bowel disease, uveitis, heart and clot risk, past TNF inhibitor response
 - *AI today:* Early research
-- *Guidance to check:* ACR-Rheum/SAA/SPARTAN: axial spondyloarthritis; ACR-Rheum/NPF: psoriatic arthritis
+- *Guidance to check:* ACR-Rheum/SAA/SPARTAN: axial spondyloarthritis; FDA: JAK inhibitor labels
 - *Documents:* [2026 update of axial spondyloarthritis treatment recommendations, with new juvenile guideline](https://www.rheum-live.com/view/acr-updates-axspa-guidelines-adds-juvenile-recommendations) (2026); [Special Article: 2018 American College of Rheumatology/National Psoriasis Foundation Guideline…](https://doi.org/10.1002/art.40726) (2019)
 - <sub>`rheuma-206`, reviewed by an AI specialist</sub>
 
@@ -2093,7 +2184,30 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Rheumatoid arthritis</b> (12)</summary>
+<summary><b>Relapsing polychondritis</b> (2)</summary>
+
+**🔺 Is a painful red ear that spares the lobe an infection or relapsing polychondritis?**
+
+- *When:* Diagnose
+- *Options:* Antibiotics and recheck in days / Ear cartilage biopsy with culture / Steroids plus airway, heart and eye checks / Urgent airway review for voice or breathing change
+- *It depends on:* past attacks or other ear, piercing or skin break, fever, nose bridge or windpipe pain, eye redness or hearing loss, blood counts and age over 50
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-261`, draft</sub>
+
+**🔺 Place an airway stent or step up immune drugs when relapsing polychondritis narrows the windpipe?**
+
+- *When:* Choose treatment
+- *Options:* Immune drugs plus pressure mask support / Tracheostomy to secure the airway / Airway stent after specialist center review
+- *It depends on:* noisy breathing at rest, collapse on breathing-out CT, length and site of narrowing, active inflammation or old scar, infection, drugs already tried
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-262`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Rheumatoid arthritis</b> (15)</summary>
 
 **🟡 Recheck the diagnosis or change drug class after two targeted drugs fail in rheumatoid arthritis?**
 
@@ -2104,6 +2218,36 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ACR-Rheum: rheumatoid arthritis treatment
 - *Documents:* [EULAR points to consider for the management of difficult-to-treat rheumatoid arthritis](https://doi.org/10.1136/annrheumdis-2021-220973) (2022)
 - <sub>`rheuma-216`, reviewed by an AI specialist</sub>
+
+**🟡 Choose another plan over a TNF inhibitor when the risk of serious infection is high?**
+
+- *When:* Risk and prognosis
+- *Options:* TNF inhibitor with vaccines and early review / Combine conventional drugs first / Abatacept or another biologic class / Lower steroids first then decide
+- *It depends on:* past serious infection, prednisone dose, chronic lung or kidney disease, age, number of failed drugs, arthritis activity
+- *AI today:* Validated tools
+- *Guidance to check:* ACR-Rheum: rheumatoid arthritis treatment
+- *Documents:* [2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis](https://doi.org/10.1002/art.41752) (2021); [Incidence, risk factors and validation of the RABBIT score for serious infections in a cohort…](https://doi.org/10.1093/rheumatology/keaa557) (2021)
+- <sub>`rheuma-254`, draft</sub>
+
+**🟡 Prescribe a daily anti-inflammatory in rheumatoid arthritis despite heart, kidney or ulcer risk?**
+
+- *When:* Risk and prognosis
+- *Options:* Avoid it and adjust arthritis drugs / Short course with stomach protection and kidney check / Joint injection or gel instead / Brief low-dose prednisone
+- *It depends on:* past heart attack or stroke, eGFR, past ulcer or bleeding, blood thinner or aspirin use, blood pressure and diabetes, age
+- *AI today:* Validated tools
+- *Guidance to check:* FDA: anti-inflammatory drug labels
+- *Documents:* [External Validation of a Risk Score for Major Toxicity Among Nonsteroidal Anti-Inflammatory…](https://doi.org/10.1002/acr2.11134) (2020)
+- <sub>`rheuma-255`, draft</sub>
+
+**🟡 Start combined or targeted drugs first when new rheumatoid arthritis looks likely to damage joints early?**
+
+- *When:* Risk and prognosis
+- *Options:* Methotrexate alone with early review / Methotrexate plus sulfasalazine and hydroxychloroquine / Methotrexate plus a TNF inhibitor or other biologic
+- *It depends on:* erosions at diagnosis, antibody level, swollen joint count, C-reactive protein, infection or liver risk, pregnancy plans
+- *AI today:* Early research
+- *Guidance to check:* ACR-Rheum: rheumatoid arthritis treatment
+- *Documents:* [2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis](https://doi.org/10.1002/art.41752) (2021)
+- <sub>`rheuma-256`, draft</sub>
 
 **🟡 Add a short steroid course when starting a disease drug for rheumatoid arthritis?**
 
@@ -2215,7 +2359,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Rheumatoid disease outside joints</b> (4)</summary>
+<summary><b>Rheumatoid disease outside joints</b> (5)</summary>
 
 **🔺 Arrange an eye exam tonight for deep eye pain and redness in rheumatoid arthritis?**
 
@@ -2253,6 +2397,38 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rheuma-226`, reviewed by an AI specialist</sub>
+
+**🟡 Which step when rheumatoid arthritis comes with a large spleen and low neutrophils?**
+
+- *When:* Choose treatment
+- *Options:* Test for lymphocyte leukemia and drug causes first / Methotrexate with close counts / Rituximab / Growth factor during serious infection
+- *It depends on:* neutrophil count, past serious infections, large granular lymphocytes on smear, current drugs, arthritis activity, liver disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-273`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Severe autoimmune crisis</b> (2)</summary>
+
+**🔺 Offer a time-limited intensive care trial when lupus or vasculitis causes several organs to fail?**
+
+- *When:* Risk and prognosis
+- *Options:* Full intensive care with immune treatment / Time-limited trial with a set review day / Ward care without life support / Comfort-focused care
+- *It depends on:* treatable flare or infection, number of failing organs, immune drugs not yet tried, permanent organ damage, function before illness, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* SCCM: end-of-life care in intensive care
+- <sub>`rheuma-258`, draft</sub>
+
+**🔺 Send home after first treatment for new severe vasculitis or lupus, or wait until follow-up is secured?**
+
+- *When:* Hand over and follow up
+- *Options:* Discharge with a booked visit and blood tests within a week / Stay until drugs and next infusion are secured / Transfer to a specialist center
+- *It depends on:* organ function trend, next infusion date, steroid taper plan, infection prevention drugs in hand, blood test access, help at home
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-268`, draft</sub>
 
 </details>
 
@@ -2359,11 +2535,36 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Sterile bone inflammation</b> (2)</summary>
+
+**🔺 Biopsy the bone in a child with suspected sterile bone inflammation?**
+
+- *When:* Choose tests
+- *Options:* Whole-body MRI without biopsy when the pattern is typical / Bone biopsy with culture first / Treat as bacterial infection and review early
+- *It depends on:* fever and C-reactive protein, number and site of spots on whole-body MRI, psoriasis or bowel disease, blood count and smear, night pain or weight loss, past antibiotic response
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Diagnosis, treatment and monitoring of chronic nonbacterial osteomyelitis (CNO) and chronic…](https://doi.org/10.1016/j.autrev.2026.104075) (2026)
+- <sub>`rheuma-263`, draft</sub>
+
+**🟡 Which drug when sterile bone inflammation in a child persists on anti-inflammatory tablets?**
+
+- *When:* Choose treatment
+- *Options:* Methotrexate or sulfasalazine / TNF inhibitor with or without methotrexate / Pamidronate or zoledronic acid
+- *It depends on:* spine involvement or collapse, number of bone sites, arthritis, psoriasis or bowel disease, vitamin D and kidney function, dental health
+- *AI today:* Early research
+- *Guidance to check:* CARRA: chronic nonbacterial osteomyelitis treatment plans
+- *Documents:* [Diagnosis, treatment and monitoring of chronic nonbacterial osteomyelitis (CNO) and chronic…](https://doi.org/10.1016/j.autrev.2026.104075) (2026)
+- <sub>`rheuma-264`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Steroid-induced osteoporosis</b> (4)</summary>
 
 **🟡 Start a bone drug when a patient begins long-term prednisone?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Oral or intravenous bisphosphonate / Bone-building drug / Denosumab / Calcium and vitamin D with repeat risk check
 - *It depends on:* past fragility fracture, prednisone dose and duration, fracture risk score and bone density, age, eGFR, pregnancy potential
 - *AI today:* Validated tools
@@ -2394,7 +2595,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Stop, continue or switch the bone drug when prednisone ends?**
 
 - *When:* Monitor
-- *Options:* Stop and recheck bone density / Continue the same drug / Switch from denosumab or bone builder to a bisphosphonate
+- *Options:* Stop a bisphosphonate and recheck bone density / Continue the same drug / Switch from denosumab or bone builder to a bisphosphonate
 - *It depends on:* drug in use, bone density now, fracture during treatment, years of treatment, chance of steroids again, age
 - *AI today:* Early research
 - *Guidance to check:* ACR-Rheum: glucocorticoid-induced osteoporosis
@@ -2405,6 +2606,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 
 <details>
 <summary><b>Suspected inflammatory arthritis</b> (7)</summary>
+
+**🔺 Which slot suits a new rheumatology referral: same day, urgent, routine or advice only?**
+
+- *When:* Triage
+- *Options:* Same-day call or emergency visit / Urgent clinic slot / Routine slot with tests first / Written advice to the referring clinician
+- *It depends on:* sight or jaw symptoms, kidney or lung signs, swollen joints on exam, weeks since onset, C-reactive protein and antibodies, missing referral details
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-271`, draft</sub>
 
 **🟡 Biopsy before treating ankle arthritis with tender red shin lumps and swollen chest nodes?**
 
@@ -2443,15 +2653,6 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ACR-Rheum: rheumatoid arthritis classification
 - <sub>`rheuma-058`, reviewed by an AI specialist</sub>
 
-**🟡 Give steroids before the rheumatology visit for suspected new inflammatory arthritis?**
-
-- *When:* Choose treatment
-- *Options:* Anti-inflammatory drug only / Short low-dose steroid course after recording joint findings / No new drug until examined
-- *It depends on:* days until the visit, ability to work or walk, infection excluded, joint findings recorded, diabetes, fever or weight loss
-- *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`rheuma-239`, reviewed by an AI specialist</sub>
-
 **🟡 Start hydroxychloroquine for attacks of joint swelling that clear completely within days?**
 
 - *When:* Choose treatment
@@ -2473,7 +2674,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Systemic sclerosis</b> (12)</summary>
+<summary><b>Systemic sclerosis</b> (13)</summary>
 
 **🔺 Admit a patient with scleroderma whose fingertip is turning black?**
 
@@ -2513,6 +2714,15 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 - *Documents:* [Consensus on the assessment of systemic sclerosis-associated primary heart involvement: World…](https://doi.org/10.1177/23971983231163413) (2023)
 - <sub>`rheuma-243`, reviewed by an AI specialist</sub>
 
+**🟡 Set frequent home blood pressure checks for early scleroderma at risk of kidney crisis?**
+
+- *When:* Risk and prognosis
+- *Options:* Home checks most days with a number that triggers a call / Weekly home checks / Checks at clinic visits only
+- *It depends on:* RNA polymerase III antibody, months since onset, speed of skin spread, prednisone dose, tendon rubs, usual blood pressure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rheuma-257`, draft</sub>
+
 **🟡 Give antibiotics without a breath test for bloating and weight loss in scleroderma?**
 
 - *When:* Choose treatment
@@ -2526,7 +2736,7 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 **🟡 Offer a hand procedure for a finger ulcer that will not heal on drugs?**
 
 - *When:* Choose treatment
-- *Options:* Botulinum toxin injection / Remove dead tissue with specialist dressings / Digital nerve surgery / Fat grafting with continued drugs
+- *Options:* Botulinum toxin injection / Remove dead tissue or calcium with specialist dressings / Digital nerve surgery or fat grafting / Open or bypass a blocked hand artery
 - *It depends on:* weeks unhealed, bone infection, large artery blockage, calcium under the ulcer, current vessel-opening drugs, hand surgery access
 - *AI today:* Early research
 - *Guidance to check:* World Scleroderma Foundation: digital ulcers
@@ -2636,10 +2846,10 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 
 ## Documents behind this page
 
-163 of 252 decisions name a document. When one of these changes, the decisions that use it need another look.
+173 of 272 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 60 documents</summary>
+<summary>See all 66 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2647,19 +2857,19 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 | [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Antineutrophil Cytoplasmic Antibody-Associated Vasculitis](https://doi.org/10.1002/art.41773) (2021) | ACR-Rheum/Vasculitis Foundation | 13 | AI opened the full text |
 | [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis](https://doi.org/10.1002/art.41774) (2021) | ACR and Vasculitis Foundation | 13 | AI opened the full text |
 | [2025 American College of Rheumatology (ACR) Guideline for the Treatment of Systemic Lupus Erythematosus](https://doi.org/10.1002/art.43452) (2026) | ACR (rheumatology) | 12 | AI opened the full text |
+| [2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis](https://doi.org/10.1002/art.41752) (2021) | ACR-Rheum | 11 | AI read the summary |
 | [2026 American College of Rheumatology (ACR) Juvenile Idiopathic Arthritis (JIA) Guidelines: Summary](https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt4e307b8933591fa5/jia-guidelines-summary-2026.pdf) (2026) | ACR-Rheum | 11 | AI opened the full text |
-| [2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis](https://doi.org/10.1002/art.41752) (2021) | ACR-Rheum | 9 | AI read the summary |
 | [Management of Gout: Update from the American College of Rheumatology](https://www.aafp.org/pubs/afp/issues/2021/0800/p209.html) (2021) | AAFP | 9 | AI opened the full text |
 | [EULAR 2026 Recommendations for the Management of PMR, GCA, and Takayasu Arteritis (RheumNow news summary)](https://rheumnow.com/node/50132) (2026) | EULAR | 8 | AI opened the full text |
-| [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST) Guideline for the Treatment of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases](https://doi.org/10.1002/art.42861) (2024) | American College of Rheumatology / American College of Chest Physicians | 6 | AI opened the full text |
+| [2023 American College of Rheumatology (ACR)/American College of Chest Physicians (CHEST) Guideline for the Treatment of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases](https://doi.org/10.1002/art.42861) (2024) | American College of Rheumatology / American College of Chest Physicians | 7 | AI opened the full text |
 | [2026 update of axial spondyloarthritis treatment recommendations, with new juvenile guideline](https://www.rheum-live.com/view/acr-updates-axspa-guidelines-adds-juvenile-recommendations) (2026) | ACR-Rheum/SAA/SPARTAN | 6 | AI read the summary |
 | [Special Article: 2018 American College of Rheumatology/National Psoriasis Foundation Guideline for the Treatment of Psoriatic Arthritis](https://doi.org/10.1002/art.40726) (2019) | ACR-Rheum/NPF | 6 | AI opened the full text |
 | [2020 American College of Rheumatology Guideline for the Management of Gout](https://doi.org/10.1002/art.41247) (2020) | ACR-Rheum | 5 | AI read the summary |
+| [2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and Management of Lupus Nephritis](https://doi.org/10.1002/art.43212) (2025) | ACR (rheumatology) | 5 | AI read the summary |
 | [2026 ACR Guideline Treatment of Adults with Axial Spondyloarthritis (axSpA)](https://www.guidelinecentral.com/insights/jul-2026-acr-adultaxialspondyloarthritis-guideline-spotlight/) (2026) | ACR-Rheum/SAA/SPARTAN | 5 | AI read the summary |
 | [2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Polyarteritis Nodosa](https://doi.org/10.1002/art.41776) (2021) | ACR-Rheum/Vasculitis Foundation | 4 | AI opened the full text |
 | [2022 American College of Rheumatology Guideline for Vaccinations in Patients With Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/art.42386) (2023) | ACR (rheumatology) | 4 | AI opened the full text |
 | [2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis](https://doi.org/10.1002/art.42646) (2023) | ACR | 4 | AI read the summary |
-| [2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and Management of Lupus Nephritis](https://doi.org/10.1002/art.43212) (2025) | ACR (rheumatology) | 4 | AI read the summary |
 | [2015 recommendations for the management of polymyalgia rheumatica: a European League Against Rheumatism/American College of Rheumatology collaborative initiative](https://doi.org/10.1002/art.39333) (2015) | EULAR/ACR-Rheum | 3 | AI read the summary |
 | [KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis: Top 10 Takeaways for Clinicians](https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-AAV-Guideline-Top-10-Takeaways-for-Clinicians-1.pdf) (2024) | KDIGO | 3 | AI saw it only in search results |
 | [Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immune checkpoint inhibitor-related adverse events](https://doi.org/10.1136/jitc-2021-002435) (2021) | SITC | 3 | AI opened the full text |
@@ -2668,15 +2878,18 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 | [American College of Rheumatology Guidance Statement for Diagnosis and Management of VEXAS Developed by the International VEXAS Working Group Expert Panel](https://doi.org/10.1002/art.43287) (2026) | ACR-Rheum | 2 | AI opened the full text |
 | [Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2021.07.055) (2021) | CHEST | 2 | AI read the summary |
 | [COLCRYS (colchicine) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/022352s022lbl.pdf) (2019) | FDA | 2 | AI saw it only in search results |
+| [Diagnosis, treatment and monitoring of chronic nonbacterial osteomyelitis (CNO) and chronic recurrent multifocal osteomyelitis (CRMO) - Evidence, practice and consensus-based recommendations from the German pediatric rheumatology society (GKJR)](https://doi.org/10.1016/j.autrev.2026.104075) (2026) | German pediatric rheumatology society | 2 | AI read the summary |
 | [EULAR points to consider for the management of difficult-to-treat rheumatoid arthritis](https://doi.org/10.1136/annrheumdis-2021-220973) (2022) | EULAR | 2 | AI opened the full text |
 | [International Guideline for Idiopathic Inflammatory Myopathy-Associated Cancer Screening: an International Myositis Assessment and Clinical Studies Group (IMACS) initiative](https://doi.org/10.1038/s41584-023-01045-w) (2023) | International Myositis Assessment and Clinical Studies Group | 2 | AI opened the full text |
 | [Recommendations for the local management of digital ulcers in systemic sclerosis: A report from the World Scleroderma Foundation (WSF) 'Ad hoc committee'](https://doi.org/10.1177/23971983251339821) (2025) | World Scleroderma Foundation | 2 | AI opened the full text |
 | [Special AAO Report: Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision)](https://doi.org/10.1016/j.ophtha.2025.11.001) (2026) | AAO | 2 | AI saw it only in search results |
 | [The 2023 ACR/EULAR Classification Criteria for Calcium Pyrophosphate Deposition Disease](https://doi.org/10.1002/art.42619) (2023) | ACR-Rheum/EULAR | 2 | AI opened the full text |
+| [2019 American College of Rheumatology/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee](https://doi.org/10.1002/art.41142) (2020) | ACR/Arthritis Foundation | 1 | AI read the summary |
 | [5 FDA Firsts From March](https://www.ajmc.com/view/5-fda-firsts-from-march) (2026) | AJMC | 1 | AI read the summary |
 | [ACG Clinical Guideline: Small Intestinal Bacterial Overgrowth](https://doi.org/10.14309/ajg.0000000000000501) (2020) | ACG | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Chronic Extremity Joint Pain-Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.020) (2023) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026) | ACR | 1 | AI read the summary |
+| [ANCA Renal Risk Score: is prediction of end-stage renal disease at baseline possible?](https://doi.org/10.1016/j.kint.2018.10.001) (2018) | Kidney International commentary | 1 | AI read the summary |
 | [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 1 | AI opened the full text |
 | [CDER proposes to withdraw approval of TAVNEOS](https://www.fda.gov/drugs/drug-alerts-and-statements/cder-proposes-withdraw-approval-tavneos) (2026) | FDA | 1 | AI saw it only in search results |
 | [Canadian Association of Gastroenterology Clinical Practice Guideline for Immunizations in Patients With Inflammatory Bowel Disease (IBD)-Part 1: Live Vaccines](https://doi.org/10.1053/j.gastro.2020.12.079) (2021) | CAG | 1 | AI read the summary |
@@ -2687,16 +2900,19 @@ AI could help a physician with 248 of these. The other 4 rest on human judgment.
 | [Consensus on the assessment of systemic sclerosis-associated primary heart involvement: World Scleroderma Foundation/Heart Failure Association guidance on screening, diagnosis, and follow-up assessment](https://doi.org/10.1177/23971983231163413) (2023) | World Scleroderma Foundation / Heart Failure Association | 1 | AI read the summary |
 | [Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202002-0251st) (2020) | ATS | 1 | AI opened the full text |
 | [EULAR/PReS endorsed recommendations for the management of familial Mediterranean fever (FMF): 2024 update](https://doi.org/10.1016/j.ard.2025.01.028) (2025) | EULAR/PReS | 1 | AI read the summary |
+| [External Validation of a Risk Score for Major Toxicity Among Nonsteroidal Anti-Inflammatory Drug Users: Real-World Application.](https://doi.org/10.1002/acr2.11134) (2020) | Corrona registry authors | 1 | AI read the summary |
 | [FDA Approves First Oral Drug Indicated to Treat Dermatomyositis in Adults](https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-drug-indicated-treat-dermatomyositis-adults) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA Approves Ianalumab-bdux for Adults With Severe Sjögren Disease](https://www.consultant360.com/fda-alerts/fda-approves-ianalumab-bdux-adults-severe-sjogren-disease) (2026) | FDA alert, reported by Consultant360 | 1 | AI saw it only in search results |
 | [FDA approves Cosentyx for adults with polymyalgia rheumatica](https://www.healio.com/news/rheumatology/20261117/fda-approves-cosentyx-for-adults-with-polymyalgia-rheumatica) (2026) | FDA (news report) | 1 | AI saw it only in search results |
 | [First Half 2026 Rheumatology Recap](https://www.rheum-live.com/view/first-half-2026-rheumatology-recap) (2026) | RheumatologyLive | 1 | AI read the summary |
 | [Global Consensus Statement on the Management of Pregnancy in Inflammatory Bowel Disease](https://doi.org/10.14309/ajg.0000000000003651) (2026) | Global Consensus Consortium | 1 | AI read the summary |
 | [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach From the Writing Committee of the American Society for Apheresis: The Tenth Special Issue](https://doi.org/10.1002/jca.70141) (2026) | ASFA | 1 | AI read the summary |
+| [Incidence, risk factors and validation of the RABBIT score for serious infections in a cohort of 1557 patients with rheumatoid arthritis.](https://doi.org/10.1093/rheumatology/keaa557) (2021) | Greek rheumatoid arthritis cohort authors | 1 | AI read the summary |
 | [KDIGO 2025 IgAV Guideline Key Takeaways](https://kdigo.org/wp-content/uploads/2025/09/KDIGO-2025-IgAV-Guideline-Key-Takeaways.pdf) (2025) | KDIGO | 1 | AI saw it only in search results |
 | [Lupus Research Alliance Welcomes FDA Approval of Obinutuzumab](https://practicaldermatology.com/news/lupus-research-alliance-welcomes-fda-approval-of-obinutuzumab/2489274/) (2026) | FDA approval, reported by Practical Dermatology | 1 | AI saw it only in search results |
 | [Management of Acute and Recurrent Gout: A Clinical Practice Guideline From the American College of Physicians](https://doi.org/10.7326/m16-0570) (2017) | ACP | 1 | AI read the summary |
 | [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 1 | AI read the summary |
+| [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness: An Official ATS/AAHPM/HPNA/SWHPN Policy Statement](https://doi.org/10.1164/rccm.202207-1262st) (2022) | ATS/AAHPM/HPNA/SWHPN | 1 | AI read the summary |
 | [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 1 | AI read the summary |
 | [Secondary Prevention of Ischemic Stroke: Updated Guidelines From AHA/ASA](https://www.aafp.org/pubs/afp/issues/2022/0100/p99.html) (2022) | AHA/ASA, summarized by American Family Physician | 1 | AI saw it only in search results |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 1 | AI opened the full text |
@@ -2719,3 +2935,5 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Add a second medicine to immune globulin at the start for a child with Kawasaki disease? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Which next treatment when fever returns after immune globulin for Kawasaki disease? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Ask for an urgent rheumatology visit for new swollen joints, or recheck in a few weeks? ([Primary care and prevention](primary-care-and-prevention.md))
+- Refer a young adult with back pain over three months and morning stiffness to rheumatology? ([Primary care and prevention](primary-care-and-prevention.md))
+- Start a steroid for swollen joints before the rheumatology visit? ([Primary care and prevention](primary-care-and-prevention.md))

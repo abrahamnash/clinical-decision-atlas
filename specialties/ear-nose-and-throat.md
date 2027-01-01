@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ear-nose-and-throat.md)
 
-**251 decisions across 36 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 39 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 119 · 🔺 AI informs, physician decides: 132
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 130 · 🔺 AI informs, physician decides: 143
 
-AI could help a physician with 249 of these. The other 2 rest on human judgment.
+AI could help a physician with 271 of these. The other 2 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -107,7 +107,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Adult hearing loss</b> (12)</summary>
+<summary><b>Adult hearing loss</b> (13)</summary>
 
 **🔺 Watch, patch or operate on an eardrum torn by a blow, blast or cotton swab?**
 
@@ -127,6 +127,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Guidance to check:* CNS: vestibular schwannoma screening; ACR: hearing loss and vertigo imaging
 - *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003426) (2026); [ACR Appropriateness Criteria® Hearing Loss and/or Vertigo](https://doi.org/10.1016/j.jacr.2018.09.020) (2018); [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024)
 - <sub>`ear-005`, reviewed by an AI specialist</sub>
+
+**🟡 Accept a hearing test that does not match how the person hears, or test further?**
+
+- *When:* Diagnose
+- *Options:* Repeat the hearing test with fresh instructions / Brainstem response and ear emission tests / Treat as sudden hearing loss while testing / Support and recheck when inner ear tests are normal
+- *It depends on:* tone and speech results disagree, results change between visits, stress or injury claim, ear emissions present, sudden onset, nerve signs
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-270`, draft</sub>
 
 **🔺 Choose a cochlear implant, cross-over aid or bone conduction device for one-sided deafness in an adult?**
 
@@ -326,7 +335,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 **🔺 Secure the airway in the operating room, at the bedside or by neck incision for upper airway swelling?**
 
 - *When:* Dose and deliver
-- *Options:* Medical treatment with close watch in intensive care / Awake scope intubation in operating room / Bedside intubation with surgeon ready / Awake tracheostomy / Emergency cricothyrotomy
+- *Options:* Medical treatment with close watch in intensive care / Awake scope intubation in operating room / Bedside intubation with surgeon ready / Awake tracheostomy, or emergency neck opening if oxygen cannot be kept up
 - *It depends on:* likely cause, stridor and drooling, voice change, oxygen level, floor of mouth or tongue swelling, scope findings, speed of worsening
 - *AI today:* Early research
 - *Guidance to check:* ASA: difficult airway management
@@ -393,6 +402,29 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Guidance to check:* APTA: vestibular rehabilitation for peripheral vestibular hypofunction
 - *Documents:* [Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: An Updated Clinical Practice…](https://doi.org/10.1097/npt.0000000000000382) (2022)
 - <sub>`ear-094`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Benign nose tumor</b> (2)</summary>
+
+**🔺 Remove an inverted papilloma of the nose by scope alone, or add an open approach?**
+
+- *When:* Choose treatment
+- *Options:* Scope removal with drilling of the attached bone / Scope plus open approach / Cancer operation and team review when biopsy shows cancer
+- *It depends on:* where the tumor is attached, frontal sinus or eye socket reached, cancer found on biopsy, first operation or recurrence, bone change on CT, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-265`, draft</sub>
+
+**🔺 Block the feeding arteries before removing a teenage boy's bleeding nose tumor?**
+
+- *When:* Dose and deliver
+- *Options:* Embolize then operate within days / Operate without embolization for a small tumor / Transfer to a skull base center / Radiation when it cannot be removed
+- *It depends on:* tumor spread on CT and MRI, feeding from inner carotid artery, skull base or eye involved, blood count, vision, catheter team on site
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-266`, draft</sub>
 
 </details>
 
@@ -667,6 +699,20 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Chronic draining ear</b> (1)</summary>
+
+**🟡 Which next step for an ear that keeps draining through a hole in the eardrum?**
+
+- *When:* Choose treatment
+- *Options:* Same-day hospital referral with urgent imaging for headache, vertigo, facial weakness or fever / Clean the ear and use quinolone drops, changing by culture / CT to look for cholesteatoma / Eardrum repair with or without mastoid surgery
+- *It depends on:* weeks of drainage, drops already used, culture result, skin growth or bone loss seen, headache or vertigo or facial weakness, fever or severe ear pain, diabetes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-264`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Chronic sinusitis</b> (14)</summary>
 
 **🔺 Biopsy a one-sided nasal mass in clinic, or image it first?**
@@ -822,7 +868,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Deep neck infection</b> (4)</summary>
+<summary><b>Deep neck infection</b> (5)</summary>
 
 **🔺 Scope, scan or secure the airway first in an adult with fever, stiff neck and painful swallowing?**
 
@@ -832,6 +878,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ASA: difficult airway management; ACR: neck mass and adenopathy
 - <sub>`ear-126`, reviewed by an AI specialist</sub>
+
+**🟡 Look for a hidden throat tract when a child has repeated abscesses low on the left neck?**
+
+- *When:* Choose tests
+- *Options:* Throat scope with sealing of the opening / X-ray swallow or CT after infection settles / Drainage alone with recheck / Open removal of the tract
+- *It depends on:* number of abscesses, left side or near the thyroid, infected thyroid, skin opening, active infection now, past drainage
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-268`, draft</sub>
 
 **🔺 Drain a child's deep neck infection now, or give intravenous antibiotics for a day or two?**
 
@@ -868,7 +923,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 **🟡 Image the facial nerve when weakness is slow, partial, recurrent or not recovering?**
 
 - *When:* Choose tests
-- *Options:* MRI of the whole nerve including parotid / CT of temporal bone / Nerve testing / Watch
+- *Options:* MRI of the whole nerve including parotid / MRI plus CT of temporal bone / Repeat MRI or biopsy when the first scan is clear but weakness continues
 - *It depends on:* gradual onset, no return at 3 months, single branch affected, parotid lump, past skin cancer, other nerve signs
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: Bell's palsy; ACR: cranial neuropathy
@@ -877,7 +932,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 
 **🔺 Send complete Bell's palsy for nerve testing and possible decompression surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Steroid and watch without testing / Nerve testing within 2 weeks / Decompression after severe nerve loss on testing
 - *It depends on:* days since onset, no movement at all, percent nerve loss on testing, hearing in that ear, steroid already given, fitness for skull surgery
 - *AI today:* Early research
@@ -1018,7 +1073,65 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Head and neck cancer</b> (19)</summary>
+<summary><b>Head and neck cancer</b> (25)</summary>
+
+**🟡 Biopsy again when a throat or mouth ulcer looks like cancer but the sample is benign?**
+
+- *When:* Diagnose
+- *Options:* Deeper biopsy under anesthesia / Second pathologist review with special stains / CT or PET-CT to guide the next sample / Treat infection with a fixed recheck date
+- *It depends on:* depth and size of sample, hard or growing ulcer, smoking and alcohol, neck nodes, past radiation, tuberculosis or fungus tests
+- *AI today:* Early research
+- *Guidance to check:* NCCN: head and neck cancers
+- <sub>`ear-269`, draft</sub>
+
+**🔺 Is cure likely enough to offer salvage surgery when throat or mouth cancer returns after radiation?**
+
+- *When:* Risk and prognosis
+- *Options:* Salvage surgery with flap repair / Immunotherapy with or without chemotherapy / Second course of radiation when not removable / Comfort-focused care
+- *It depends on:* months since first treatment, first cancer stage, returned in throat or neck or both, age and fitness, carotid artery or spine involved, distant spread, voice and swallowing the patient would accept
+- *AI today:* Early research
+- *Guidance to check:* ASCO: immunotherapy in recurrent head and neck cancer; NCCN: head and neck cancers
+- *Documents:* [A pre-operative prognostic score for the selection of patients for salvage surgery after…](https://doi.org/10.1038/s41598-020-79759-0) (2021); [Immunotherapy and Biomarker Testing in Recurrent and Metastatic Head and Neck Cancers: ASCO…](https://doi.org/10.1200/jco.22.02328) (2023)
+- <sub>`ear-252`, draft</sub>
+
+**🟡 Is a late start to radiation after cancer surgery likely enough to book it and add a navigator now?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer after the pathology result / Book radiation and dental visits before surgery / Add a navigator who tracks each step weekly
+- *It depends on:* cancer site and stage, insurance type, surgery and radiation at different hospitals, teeth needing removal, expected hospital stay, travel and help at home
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: head and neck cancers
+- *Documents:* [Development and Validation of Nomograms for Predicting Delayed Postoperative Radiotherapy…](https://doi.org/10.1001/jamaoto.2020.0222) (2020)
+- <sub>`ear-253`, draft</sub>
+
+**🔺 Is airway swelling likely enough to place a tracheostomy during mouth or throat cancer surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Tracheostomy at the same operation / Keep the breathing tube overnight in intensive care / Remove the tube in the operating room and watch closely
+- *It depends on:* tumor site and size, surgery on one or both sides of the neck, bulky flap, jaw cut or removed, past radiation, hard intubation, lung disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Prospective evaluation of the CASST score to guide elective tracheostomy following oral cancer…](https://doi.org/10.1016/j.ijom.2026.04.009) (2026)
+- <sub>`ear-254`, draft</sub>
+
+**🔺 Is a throat leak likely enough to add a flap when removing the larynx after radiation?**
+
+- *When:* Risk and prognosis
+- *Options:* Close the throat without a flap / Lay a chest muscle flap over the closure / Use a free flap to cover or widen the throat
+- *It depends on:* past radiation or chemoradiation, months since radiation, throat lining left to close, nutrition and albumin, thyroid level, diabetes or vessel disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Pharyngocutaneous Fistula After Total Laryngectomy: IFOS Consensus on Prevention, Diagnosis,…](https://doi.org/10.1002/hed.70436) (2026)
+- <sub>`ear-255`, draft</sub>
+
+**🟡 Is clot risk high enough to give heparin after head and neck cancer surgery, and for how long?**
+
+- *When:* Risk and prognosis
+- *Options:* Compression devices and early walking / Heparin injections while in hospital / Continue injections after discharge
+- *It depends on:* clot risk score, past clot, long surgery with a free flap, days in bed, bleeding or neck swelling since surgery, kidney function
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- <sub>`ear-259`, draft</sub>
 
 **🔺 Add chemotherapy, with or without immunotherapy, to radiation after cancer surgery?**
 
@@ -1232,7 +1345,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hoarse voice</b> (8)</summary>
+<summary><b>Hoarse voice</b> (9)</summary>
 
 **🟡 Biopsy, laser or watch a white patch on the vocal fold?**
 
@@ -1252,6 +1365,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Guidance to check:* AAO-HNS: hoarseness
 - *Documents:* [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018)
 - <sub>`ear-033`, reviewed by an AI specialist</sub>
+
+**🔺 Is cancer likely enough after vocal fold dysplasia to treat again, or is regular scoping enough?**
+
+- *When:* Risk and prognosis
+- *Options:* Scope at set intervals with help to stop smoking / Repeat laser or surgical removal / Radiation for severe disease that keeps returning
+- *It depends on:* grade of dysplasia, edges clear or not, still smoking, number of recurrences, both folds involved, voice needs, earlier biopsies
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-256`, draft</sub>
 
 **🔺 Add bevacizumab to surgery for a child with fast-growing airway papillomas?**
 
@@ -1387,7 +1509,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Life after throat cancer</b> (9)</summary>
+<summary><b>Life after throat cancer</b> (11)</summary>
 
 **🔺 Which first step when the voice valve falls out after larynx removal?**
 
@@ -1397,6 +1519,16 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`ear-164`, reviewed by an AI specialist</sub>
+
+**🔺 Send for same-day mental health care when a throat cancer survivor voices despair?**
+
+- *When:* Triage
+- *Options:* Emergency care now and never left alone when there is a plan / Same-day assessment and safety plan / Mental health visit within days plus pain and thyroid care when no suicidal thoughts
+- *It depends on:* suicidal thoughts or plan, access to guns or medicines, alcohol use, pain control, living alone, loss of speech or eating
+- *AI today:* Early research
+- *Guidance to check:* ASCO: anxiety and depression in adults with cancer; VA/DoD: suicide risk
+- *Documents:* [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023)
+- <sub>`ear-171`, reviewed by an AI specialist</sub>
 
 **🔺 Save or remove a larynx whose cartilage is dying after radiation?**
 
@@ -1466,15 +1598,24 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
 - <sub>`ear-170`, reviewed by an AI specialist</sub>
 
-**🔺 Send for same-day mental health care when a throat cancer survivor voices despair?**
+**🔺 Send a patient home after larynx removal, or wait until stoma and feeding care are safe?**
 
 - *When:* Hand over and follow up
-- *Options:* Same-day assessment and safety plan / Mental health visit within days with treatment started / Treat pain and thyroid lack with early recheck
-- *It depends on:* suicidal thoughts or plan, access to guns or medicines, alcohol use, pain control, living alone, loss of speech or eating
+- *Options:* Home with nurse visits and early recheck / Stay for more training / Rehabilitation or nursing facility
+- *It depends on:* wound or throat leak signs, patient or helper can suction and clean the stoma, tube feeding set up, suction and humidifier delivered, emergency plan for a neck breather, distance to hospital
 - *AI today:* Early research
-- *Guidance to check:* ASCO: anxiety and depression in adults with cancer; VA/DoD: suicide risk
-- *Documents:* [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023)
-- <sub>`ear-171`, reviewed by an AI specialist</sub>
+- *Guidance to check:* Local policy
+- <sub>`ear-272`, draft</sub>
+
+**🟡 Hand follow-up to the family doctor years after head and neck cancer, or keep specialist visits?**
+
+- *When:* Hand over and follow up
+- *Options:* Keep yearly specialist visits / Share visits with a written care plan / Family doctor alone with fast return route
+- *It depends on:* years free of cancer, smoking and alcohol, swallowing or jaw problems, thyroid test due, dental care, family doctor confident with neck exams
+- *AI today:* Early research
+- *Guidance to check:* American Cancer Society: head and neck cancer survivorship
+- *Documents:* [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016)
+- <sub>`ear-273`, draft</sub>
 
 </details>
 
@@ -1502,7 +1643,31 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Neck mass</b> (10)</summary>
+<summary><b>Nasopharyngeal cancer</b> (2)</summary>
+
+**🟡 Screen a healthy relative of someone with nasopharyngeal cancer?**
+
+- *When:* Prevent and screen
+- *Options:* Prompt nasal scope and imaging or biopsy for a neck lump or one-sided ear symptom, whatever the blood result / No symptoms: Epstein-Barr virus blood test with nasal scope if positive / No symptoms: nasal scope at set intervals / No symptoms: no screening, with advice on warning signs
+- *It depends on:* number of close relatives affected, family from southern China or Southeast Asia or North Africa, age and sex, neck lump or one-sided blocked ear, Epstein-Barr virus blood result
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-262`, draft</sub>
+
+**🔺 Operate, radiate again or use drugs first when nasopharyngeal cancer returns in the same place?**
+
+- *When:* Choose treatment
+- *Options:* Scope or open removal / Repeat radiation / Chemotherapy with immunotherapy / Comfort-focused care
+- *It depends on:* tumor size and distance from carotid artery, months since first radiation, neck nodes, distant spread, dead bone or brain injury from radiation, fitness
+- *AI today:* Early research
+- *Guidance to check:* ASCO: recurrent nasopharyngeal carcinoma; NCCN: head and neck cancers
+- *Documents:* [Treatment of Recurrent and/or Metastatic Nasopharyngeal Carcinoma: CSCO and ASCO Joint…](https://doi.org/10.1200/JCO-26-02650) (2026)
+- <sub>`ear-261`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Neck mass</b> (11)</summary>
 
 **🟡 Send an adult's new neck lump for urgent cancer workup, or treat as infection?**
 
@@ -1601,6 +1766,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Documents:* [Diagnosis and Management of Squamous Cell Carcinoma of Unknown Primary in the Head and Neck:…](https://doi.org/10.1200/jco.20.00275) (2020)
 - <sub>`ear-180`, reviewed by an AI specialist</sub>
 
+**🔺 Inject, operate, use sirolimus or watch a lymphatic malformation in a young child's neck?**
+
+- *When:* Choose treatment
+- *Options:* Watch with rechecks / Injection to shrink the cysts / Surgical removal / Sirolimus with blood tests
+- *It depends on:* noisy breathing or feeding trouble, large or tiny cysts on MRI, tongue or floor of mouth involved, infections or bleeding, age, nerves at risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-267`, draft</sub>
+
 </details>
 
 <details>
@@ -1636,11 +1810,11 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
 - <sub>`ear-183`, reviewed by an AI specialist</sub>
 
-**🔺 Pack, cauterize or observe a nosebleed that continues after firm pressure?**
+**🔺 Which nasal packing, dissolvable or removable, when a nosebleed cannot be cauterized?**
 
 - *When:* Choose treatment
-- *Options:* Decongestant or tranexamic acid on cotton with more pressure / Cautery of visible site / Dissolvable packing / Nondissolvable packing
-- *It depends on:* bleeding site seen, amount and airway risk, blood thinner use, blood pressure and heart rate, bleeding disorder or telangiectasia, prior packing
+- *Options:* Dissolvable packing / Removable sponge or balloon pack / Back-of-nose pack in a monitored bed / Artery closure or embolization instead
+- *It depends on:* blood thinner use, bleeding disorder or telangiectasia, bleeding from front or back of nose, amount and airway risk, blood pressure and heart rate, able to return for pack removal
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: nosebleed
 - *Documents:* [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020)
@@ -1989,7 +2163,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Sudden hearing loss</b> (6)</summary>
+<summary><b>Sudden hearing loss</b> (7)</summary>
 
 **🔺 Arrange a same-day hearing test for sudden one-sided hearing loss blamed on wax or a cold?**
 
@@ -2010,6 +2184,16 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Guidance to check:* AAO-HNS: sudden hearing loss; CNS: vestibular schwannoma screening
 - *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019); [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for…](https://doi.org/10.1227/neu.0000000000003426) (2026)
 - <sub>`ear-210`, reviewed by an AI specialist</sub>
+
+**🟡 Is hearing recovery unlikely enough to move to a hearing device after sudden hearing loss?**
+
+- *When:* Risk and prognosis
+- *Options:* Repeat hearing tests to 6 months first / Trial of a hearing aid or cross-over aid now / Cochlear implant evaluation now
+- *It depends on:* severity at onset, vertigo at onset, weeks since onset, change on repeat tests, hearing in the other ear, bothersome tinnitus, work needs
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: sudden hearing loss
+- *Documents:* [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019)
+- <sub>`ear-258`, draft</sub>
 
 **🟡 Add hyperbaric oxygen to steroids for sudden hearing loss?**
 
@@ -2053,7 +2237,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Swallowing problems</b> (8)</summary>
+<summary><b>Swallowing problems</b> (9)</summary>
 
 **🟡 Choose a scope swallow test or an X-ray swallow study for suspected aspiration?**
 
@@ -2120,6 +2304,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`ear-071`, reviewed by an AI specialist</sub>
 
+**🟡 Inject botulinum toxin for an adult who has never been able to burp?**
+
+- *When:* Choose treatment
+- *Options:* Injection under anesthesia / Injection in the office / Swallow or pressure tests first / Diet advice without injection
+- *It depends on:* gurgling and bloating after meals, age at onset, trouble swallowing or weight loss, reflux, job relying on voice, past injection result
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`ear-263`, draft</sub>
+
 **🔺 Place a feeding tube before head and neck radiation, or only if needed?**
 
 - *When:* Dose and deliver
@@ -2133,7 +2326,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Thyroid surgery</b> (11)</summary>
+<summary><b>Thyroid surgery</b> (12)</summary>
 
 **🔺 Which first step for noisy breathing without neck swelling just after thyroid surgery?**
 
@@ -2152,6 +2345,15 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAO-HNS: voice outcomes after thyroid surgery; AAES: thyroid surgery
 - <sub>`ear-219`, reviewed by an AI specialist</sub>
+
+**🟡 Is low calcium likely enough after whole thyroid removal to start calcium before it falls?**
+
+- *When:* Risk and prognosis
+- *Options:* Calcium for every patient / Calcium with active vitamin D only when parathyroid hormone is low / No tablets with calcium blood tests
+- *It depends on:* parathyroid hormone after surgery, glands seen or reimplanted, neck nodes removed, Graves disease, past stomach bypass, vitamin D level, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* AAES: thyroid surgery
+- <sub>`ear-260`, draft</sub>
 
 **🔺 Leave a thin layer of cancer on the only working voice nerve, or remove the nerve?**
 
@@ -2472,7 +2674,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Vertigo</b> (8)</summary>
+<summary><b>Vertigo</b> (9)</summary>
 
 **🔺 Explore the ear now for a suspected inner ear fluid leak after injury, diving or straining?**
 
@@ -2482,6 +2684,16 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`ear-242`, reviewed by an AI specialist</sub>
+
+**🔺 Is repeated spinning with ear symptoms Meniere disease, vestibular migraine or another cause?**
+
+- *When:* Diagnose
+- *Options:* Start a Meniere plan / Start a migraine prevention trial / Hearing test during the next attack plus MRI / Urgent stroke review
+- *It depends on:* attack length, low-tone hearing loss recorded near an attack, ringing or fullness in one ear, migraine features, attacks set off by position, nerve signs or stroke risk
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: Meniere's disease
+- *Documents:* [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020)
+- <sub>`ear-271`, draft</sub>
 
 **🟡 Give a steroid course for new vestibular neuritis?**
 
@@ -2554,7 +2766,17 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Vestibular schwannoma</b> (5)</summary>
+<summary><b>Vestibular schwannoma</b> (6)</summary>
+
+**🔺 Is hearing likely to fade soon enough to treat a small vestibular schwannoma now?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep watching with MRI and hearing tests / Radiosurgery now / Hearing-sparing surgery now
+- *It depends on:* word score and tone level now, change on yearly tests, tumor growth, tumor reaching the end of the canal, hearing in the other ear, age, patient priorities
+- *AI today:* Early research
+- *Guidance to check:* CNS: vestibular schwannoma hearing preservation
+- *Documents:* [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing…](https://doi.org/10.1227/neu.0000000000003551) (2026)
+- <sub>`ear-257`, draft</sub>
 
 **🔺 Remove a large vestibular schwannoma fully, or leave part and radiate it?**
 
@@ -2611,21 +2833,21 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 
 ## Documents behind this page
 
-150 of 251 decisions name a document. When one of these changes, the decisions that use it need another look.
+159 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 97 documents</summary>
+<summary>See all 102 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016) | American Cancer Society | 7 | AI saw it only in search results |
+| [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016) | American Cancer Society | 8 | AI saw it only in search results |
 | [Clinical Practice Guideline: Nosebleed (Epistaxis)](https://doi.org/10.1177/0194599819890327) (2020) | American Academy of Otolaryngology-Head and Neck Surgery | 7 | AI read the summary |
 | [Clinical Practice Guideline: Adult Sinusitis Update](https://doi.org/10.1002/ohn.1344) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
+| [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019) | AAO-HNS | 6 | AI read the summary |
 | [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
 | [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013) | American Academy of Otolaryngology-Head and Neck Surgery | 6 | AI read the summary |
 | [2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251363120) (2025) | ATA | 5 | AI read the summary |
 | [Clinical Practice Guideline: Hoarseness (Dysphonia) (Update)](https://doi.org/10.1177/0194599817751030) (2018) | American Academy of Otolaryngology-Head and Neck Surgery | 5 | AI read the summary |
-| [Clinical Practice Guideline: Sudden Hearing Loss (Update)](https://doi.org/10.1177/0194599819859885) (2019) | AAO-HNS | 5 | AI read the summary |
 | [Clinical Practice Guideline: Tinnitus Update](https://doi.org/10.1002/ohn.70417) (2026) | AAO-HNS | 5 | AI read the summary |
 | [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024) | AAO-HNS | 4 | AI read the summary |
 | [Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis](https://doi.org/10.1002/ohn.1287) (2025) | American Academy of Otolaryngology-Head and Neck Surgery | 4 | AI read the summary |
@@ -2635,6 +2857,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [Management of the Neck in Squamous Cell Carcinoma of the Oral Cavity and Oropharynx: ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.18.01921) (2019) | ASCO | 4 | AI read the summary |
 | [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019) | ACR | 3 | AI read the summary |
 | [American Cochlear Implant Alliance Task Force Guidelines for Determining Cochlear Implant Candidacy in Children](https://doi.org/10.1097/aud.0000000000001087) (2022) | American Cochlear Implant Alliance | 3 | AI read the summary |
+| [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020) | AAO-HNS | 3 | AI read the summary |
 | [Clinical Practice Guideline: Otitis Media with Effusion (Update)](https://doi.org/10.1177/0194599815623467) (2016) | AAO-HNS | 3 | AI read the summary |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Surgical Resection for the Treatment of Patients With Vestibular Schwannomas: Update](https://doi.org/10.1227/neu.0000000000003473) (2026) | CNS | 3 | AI read the summary |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for the Role of Audiologic Screening in the Diagnosis and Management of Patients With Vestibular Schwannomas](https://doi.org/10.1227/neu.0000000000003426) (2026) | CNS | 3 | AI read the summary |
@@ -2651,7 +2874,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [ACR Appropriateness Criteria® Tinnitus: 2023 Update](https://doi.org/10.1016/j.jacr.2023.08.017) (2023) | ACR | 2 | AI read the summary |
 | [American Cochlear Implant Alliance Task Force: Recommendations for Determining Cochlear Implant Candidacy in Adults](https://doi.org/10.1002/lary.30879) (2024) | American Cochlear Implant Alliance | 2 | AI read the summary |
 | [Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)](https://doi.org/10.1177/0194599816689667) (2017) | AAO-HNS | 2 | AI read the summary |
-| [Clinical Practice Guideline: Ménière's Disease](https://doi.org/10.1177/0194599820909438) (2020) | AAO-HNS | 2 | AI read the summary |
+| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update](https://doi.org/10.1227/neu.0000000000003551) (2026) | CNS | 2 | AI read the summary |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Role of Radiosurgery (Stereotactic Radiosurgery) and Radiation Therapy in the Management of Patients With Vestibular Schwannomas: Updates](https://doi.org/10.1227/neu.0000000000003416) (2026) | CNS | 2 | AI read the summary |
 | [ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology](https://doi.org/10.1007/s00330-024-11021-x) (2025) | European Society of Head and Neck Radiology | 2 | AI read the summary |
 | [FDA Approves First-Ever Gene Therapy for Treatment of Genetic Hearing Loss](https://fda.gov/news-events/press-announcements/fda-approves-first-ever-gene-therapy-treatment-genetic-hearing-loss-under-national-priority-voucher) | FDA | 2 | AI saw it only in search results |
@@ -2662,6 +2885,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [International Surgical Sleep Society Position Statement: Hypoglossal Nerve Stimulation for Obstructive Sleep Apnea in Adults](https://doi.org/10.1002/ohn.70517) (2026) | International Surgical Sleep Society | 2 | AI read the summary |
 | [International pediatric otolaryngology group (IPOG) consensus on approach to aspiration](https://doi.org/10.1016/j.ijporl.2023.111810) (2024) | International Pediatric Otolaryngology Group | 2 | AI read the summary |
 | [Intratympanic corticosteroids for sudden sensorineural hearing loss](https://doi.org/10.1002/14651858.cd008080.pub2) (2022) | Cochrane | 2 | AI read the summary |
+| [Pharyngocutaneous Fistula After Total Laryngectomy: IFOS Consensus on Prevention, Diagnosis, and Management](https://doi.org/10.1002/hed.70436) (2026) | IFOS | 2 | AI read the summary |
 | [Premarket approval P000025/S134, MED-EL Cochlear Implant System](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P000025S134) (2025) | FDA | 2 | AI saw it only in search results |
 | [Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](https://doi.org/10.1200/jco.23.02750) (2024) | ISOO-MASCC-ASCO | 2 | AI read the summary |
 | [Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia](https://doi.org/10.7326/m20-1443) (2020) | International HHT Guidelines panel | 2 | AI read the summary |
@@ -2669,6 +2893,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [aura6000 system premarket approval P250013](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250013) (2026) | FDA | 2 | AI saw it only in search results |
 | [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 1 | AI read the summary |
 | [A Clinical Consensus Statement on Pulmonary Recurrent Respiratory Papillomatosis](https://doi.org/10.1002/lary.32463) (2025) | National expert group with RRP Foundation | 1 | AI read the summary |
+| [A pre-operative prognostic score for the selection of patients for salvage surgery after recurrent head and neck squamous cell carcinomas](https://doi.org/10.1038/s41598-020-79759-0) (2021) | Cohort (Scientific Reports) | 1 | AI read the summary |
 | [ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease](https://doi.org/10.14309/ajg.0000000000001538) (2022) | ACG | 1 | AI opened the full text |
 | [ACR Appropriateness Criteria® Cranial Neuropathy: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.021) (2022) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Ingested or Aspirated Foreign Body-Child](https://doi.org/10.1016/j.jacr.2025.12.013) (2026) | ACR | 1 | AI read the summary |
@@ -2687,15 +2912,16 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [Clinical consensus statement: Diagnosis and management of nasal valve compromise](https://doi.org/10.1016/j.otohns.2010.04.019) (2010) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
 | [Clinical consensus statement: pediatric chronic rhinosinusitis](https://doi.org/10.1177/0194599814549302) (2014) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
 | [Clinical practice guideline for the diagnosis and management of acute bacterial sinusitis in children aged 1 to 18 years](https://doi.org/10.1542/peds.2013-1071) (2013) | AAP | 1 | AI read the summary |
-| [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update](https://doi.org/10.1227/neu.0000000000003551) (2026) | CNS | 1 | AI read the summary |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines Update for the Role of Imaging in the Management of Patients With Vestibular Schwannomas](https://doi.org/10.1227/neu.0000000000003419) (2026) | CNS | 1 | AI read the summary |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guidelines on Emerging Therapies for the Treatment of Patients With Vestibular Schwannomas](https://doi.org/10.1093/neuros/nyx516) (2018) | CNS | 1 | AI read the summary |
 | [Consensus on Sclerotherapy for Patients With Hereditary Hemorrhagic Telangiectasia-Related Epistaxis](https://doi.org/10.1001/jamaoto.2025.2296) (2025) | US, Italian and Spanish expert panel | 1 | AI read the summary |
+| [Development and Validation of Nomograms for Predicting Delayed Postoperative Radiotherapy Initiation in Head and Neck Squamous Cell Carcinoma](https://doi.org/10.1001/jamaoto.2020.0222) (2020) | Cohort (JAMA Otolaryngol Head Neck Surg) | 1 | AI read the summary |
 | [Efficacy of Prednisolone for Bell Palsy in Children: A Randomized, Double-Blind, Placebo-Controlled, Multicenter Trial](https://doi.org/10.1212/wnl.0000000000201164) (2022) | Randomized trial (Neurology) | 1 | AI read the summary |
 | [Evidence-based guideline update: steroids and antivirals for Bell palsy: report of the Guideline Development Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0b013e318275978c) (2012) | AAN | 1 | AI read the summary |
 | [Executive Summary of the 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](https://doi.org/10.1177/10507256251390877) (2025) | ATA | 1 | AI read the summary |
 | [FDA Approves Tezspire for Chronic Rhinosinusitis With Nasal Polyps](https://www.amgen.com/newsroom/press-releases/2025/10/fda-approves-tezspire-for-chronic-rhinosinusitis-with-nasal-polyps) (2025) | Amgen press release on FDA approval | 1 | AI saw it only in search results |
 | [FDA grants accelerated approval to amivantamab and hyaluronidase-lpuj for recurrent or metastatic head and neck squamous cell carcinoma](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and) (2026) | FDA | 1 | AI saw it only in search results |
+| [Immunotherapy and Biomarker Testing in Recurrent and Metastatic Head and Neck Cancers: ASCO Guideline](https://doi.org/10.1200/jco.22.02328) (2023) | ASCO | 1 | AI read the summary |
 | [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Diagnosis, pre-operative, operative and post-operative pediatric choanal atresia care](https://doi.org/10.1016/j.ijporl.2019.05.010) (2019) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
 | [International Pediatric Otolaryngology Group (IPOG) consensus recommendations: Hearing loss in the pediatric patient](https://doi.org/10.1016/j.ijporl.2016.09.016) (2016) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
 | [International Pediatric Otolaryngology Group (IPOG) management recommendations: Pediatric tracheostomy decannulation](https://doi.org/10.1016/j.ijporl.2020.110565) (2021) | International Pediatric Otolaryngology Group | 1 | AI read the summary |
@@ -2705,8 +2931,8 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023) | ASCO | 1 | AI read the summary |
 | [Nonsurgical skin cancer care: new approvals, news report](https://www.hcplive.com/view/nonsurgical-skin-cancer-care-new-approvals-todd-schlesinger-md) (2026) | FDA | 1 | AI saw it only in search results |
 | [Optimizing Necrotizing Otitis Externa Management: The Role of PET-CT in Antibiotic Stewardship](https://doi.org/10.1097/mao.0000000000004777) (2026) | Cohort (Otol Neurotol) | 1 | AI read the summary |
-| [Pharyngocutaneous Fistula After Total Laryngectomy: IFOS Consensus on Prevention, Diagnosis, and Management](https://doi.org/10.1002/hed.70436) (2026) | IFOS | 1 | AI read the summary |
 | [Pneumococcal vaccine recommendations: cochlear implants](https://cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html) | CDC | 1 | AI saw it only in search results |
+| [Prospective evaluation of the CASST score to guide elective tracheostomy following oral cancer surgery: challenges and clinical misalignment](https://doi.org/10.1016/j.ijom.2026.04.009) (2026) | Cohort (Int J Oral Maxillofac Surg) | 1 | AI read the summary |
 | [Recurrent Respiratory Papillomatosis Foundation Position Statement on the Management of Adults With RRP](https://doi.org/10.1002/lary.70379) (2026) | Recurrent Respiratory Papillomatosis Foundation | 1 | AI read the summary |
 | [Rhinitis 2020: A practice parameter update](https://doi.org/10.1016/j.jaci.2020.07.007) (2020) | AAAAI/ACAAI | 1 | AI read the summary |
 | [Salivary Gland Hypofunction and/or Xerostomia Induced by Nonsurgical Cancer Therapies: ISOO/MASCC/ASCO Guideline](https://doi.org/10.1200/jco.21.01208) (2021) | ISOO/MASCC/ASCO | 1 | AI read the summary |
@@ -2714,6 +2940,7 @@ AI could help a physician with 249 of these. The other 2 rest on human judgment.
 | [The American Thyroid Association Multidisciplinary Consensus Statement on Ambulatory Thyroid Surgery](https://doi.org/10.1177/10507256261442596) (2026) | ATA | 1 | AI read the summary |
 | [The diagnosis and management of acute otitis media](https://doi.org/10.1542/peds.2012-3488) (2013) | AAP | 1 | AI read the summary |
 | [Transoral Robotic Surgery in the Multidisciplinary Care of Patients With Oropharyngeal Squamous Cell Carcinoma: ASCO Guideline Clinical Insights](https://doi.org/10.1200/op-25-00249) (2025) | ASCO | 1 | AI saw it only in search results |
+| [Treatment of Recurrent and/or Metastatic Nasopharyngeal Carcinoma: CSCO and ASCO Joint Guideline](https://doi.org/10.1200/JCO-26-02650) (2026) | CSCO/ASCO | 1 | AI read the summary |
 | [Urgent and emergency tracheostomy in head and neck cancer: practical guide from the Brazilian Society of Surgical Oncology (SBCO)](https://doi.org/10.1016/j.bjorl.2026.101865) (2026) | Brazilian Society of Surgical Oncology | 1 | AI read the summary |
 
 </details>
@@ -2726,5 +2953,6 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Give oxygen by neck, face or both when a breathless patient has a neck opening and no history? ([Emergency medicine](emergency-medicine.md))
 - Is continuous vertigo from the inner ear or a brainstem stroke? ([Emergency medicine](emergency-medicine.md))
 - Open the neck wound at the bedside for swelling after thyroid surgery? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Keep a free flap patient in intensive care overnight, or send to a trained ward? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Take a free flap back to surgery when its color or signal changes? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Which next treatment for a child whose sleep apnea persists after tonsil removal? ([Pulmonology and sleep](pulmonology-and-sleep.md))

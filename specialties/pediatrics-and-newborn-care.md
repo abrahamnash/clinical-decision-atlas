@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pediatrics-and-newborn-care.md)
 
-**301 decisions across 84 clinical problems.** Open a problem to see its decisions, in order of care.
+**324 decisions across 90 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 133 · 🔺 AI informs, physician decides: 167
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 144 · 🔺 AI informs, physician decides: 179
 
-AI could help a physician with 278 of these. The other 23 rest on human judgment.
+AI could help a physician with 300 of these. The other 24 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -353,6 +353,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AAP: eye examination in child abuse
 - *Documents:* [The Eye Examination in the Evaluation of Child Abuse](https://doi.org/10.1542/peds.2018-1411) (2018)
+- *Also faced in:* [Ophthalmology](ophthalmology.md)
 - <sub>`pediat-093`, reviewed by an AI specialist</sub>
 
 **🔺 Examine and X-ray the brothers, sisters and housemates of an abused child?**
@@ -600,7 +601,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Child with medical complexity</b> (3)</summary>
+<summary><b>Child with medical complexity</b> (4)</summary>
 
 **🔺 Admit a child with complex needs who seems unlike their usual self, or look for a cause at home?**
 
@@ -631,10 +632,20 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Documents:* [Out-of-Home Placement for Children and Adolescents With Disabilities-Addendum: Care Options…](https://doi.org/10.1542/peds.2016-3216) (2016)
 - <sub>`pediat-115`, reviewed by an AI specialist</sub>
 
+**🟡 Who should lead care when a young person with medical complexity leaves pediatrics?**
+
+- *When:* Hand over and follow up
+- *Options:* Family doctor leads with specialist support / Adult complex care clinic / Main adult specialist leads / Pediatric team stays until an adult team accepts
+- *It depends on:* number of specialists, technology such as feeding tube or ventilator, decision-making ability and guardian, local adult services, insurance change at 18 to 26, stability now
+- *AI today:* Early research
+- *Guidance to check:* AAP/AAFP/ACP: transition to adult health care
+- *Documents:* [Supporting the Health Care Transition From Adolescence to Adulthood in the Medical Home](https://doi.org/10.1542/peds.2018-2587) (2018)
+- <sub>`pediat-333`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Childhood asthma attack</b> (5)</summary>
+<summary><b>Childhood asthma attack</b> (6)</summary>
 
 **🔺 Admit a child whose asthma attack is only partly better after the first hour?**
 
@@ -644,6 +655,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Validated tools
 - *Guidance to check:* CPS: acute asthma exacerbation; NIH: asthma management
 - <sub>`pediat-010`, reviewed by an AI specialist</sub>
+
+**🟡 Refer a child with repeated asthma attacks to a specialist, or adjust care in the clinic?**
+
+- *When:* Risk and prognosis
+- *Options:* Adjust treatment and teach in clinic / Specialist referral / Specialist referral plus home or school asthma program
+- *It depends on:* past intensive care or ventilator, hospital stays and steroid courses in a year, reliever use, missed doses and technique, food allergy, smoke exposure or housing
+- *AI today:* Early research
+- *Guidance to check:* NIH: asthma management; CPS: acute asthma exacerbation
+- <sub>`pediat-318`, draft</sub>
 
 **🟡 Give an oral steroid to a preschool child wheezing with a cold?**
 
@@ -688,7 +708,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Childhood bronchiolitis</b> (5)</summary>
+<summary><b>Childhood bronchiolitis</b> (6)</summary>
 
 **🔺 Start high-flow oxygen on the ward for an infant with bronchiolitis whose breathing is harder?**
 
@@ -720,6 +740,16 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* CPS: bronchiolitis; AAP: bronchiolitis
 - *Documents:* [Bronchiolitis: Recommendations for diagnosis, monitoring and management of children one to 24…](https://cps.ca/en/documents/position/bronchiolitis) (2021); [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014)
 - <sub>`pediat-122`, reviewed by an AI specialist</sub>
+
+**🟡 Give fluid by nose tube or by vein to an infant with bronchiolitis who can't feed enough?**
+
+- *When:* Choose treatment
+- *Options:* Small frequent feeds and recheck / Nose tube feeds / Isotonic fluid by vein
+- *It depends on:* breathing rate and effort, oxygen or high-flow support, wet diapers and hydration, vomiting, sodium level, difficulty placing a vein line
+- *AI today:* Early research
+- *Guidance to check:* AAP: bronchiolitis; CPS: bronchiolitis
+- *Documents:* [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014)
+- <sub>`pediat-324`, draft</sub>
 
 **🟡 Stop continuous oxygen monitoring in an infant recovering from bronchiolitis?**
 
@@ -787,6 +817,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* NASPGHAN: functional constipation
 - *Documents:* [European Society for Paediatric Gastroenterology, Hepatology and Nutrition/North American…](https://doi.org/10.1002/jpn3.70447) (2026)
+- *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md)
 - <sub>`pediat-128`, reviewed by an AI specialist</sub>
 
 **🟡 Pause toilet training in a toddler who holds stool, or keep going?**
@@ -1039,8 +1070,8 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 **🔺 Give the home antibiotic first when a child without a working spleen has a fever?**
 
 - *When:* Triage
-- *Options:* Home dose now, then hospital / Straight to hospital / Ambulance
-- *It depends on:* minutes to hospital, antibiotic at home and allergy, vaccines, daily penicillin, looks ill, reason for spleen loss
+- *Options:* Home dose now, then straight to hospital / Home dose now and ambulance if ill / Straight to hospital when close by or no dose at home
+- *It depends on:* looks ill or drowsy, minutes to hospital, antibiotic at home and allergy, vaccines, daily penicillin, reason for spleen loss
 - *AI today:* Early research
 - *Guidance to check:* CPS: children without a working spleen; AAP: immunocompromised children
 - <sub>`pediat-147`, reviewed by an AI specialist</sub>
@@ -1102,7 +1133,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 **🟡 Use penicillin injections or tablets to stop rheumatic fever coming back in a child?**
 
 - *When:* Choose treatment
-- *Options:* Injection every three to four weeks / Twice-daily tablets / Macrolide if truly allergic
+- *Options:* Injection every three to four weeks / Twice-daily penicillin tablets / Check the allergy label first / Sulfadiazine or a macrolide if truly allergic
 - *It depends on:* heart valve damage and heart failure, missed doses, pain and fear, true penicillin allergy, bleeding or blood thinner, drug shortage
 - *AI today:* Early research
 - *Guidance to check:* AHA: rheumatic heart disease; AHA: penicillin reactions in rheumatic heart disease
@@ -1221,7 +1252,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Chronic lung disease of prematurity</b> (5)</summary>
+<summary><b>Chronic lung disease of prematurity</b> (6)</summary>
 
 **🟡 Order a heart echo for high lung pressure in a preterm baby still on oxygen near term?**
 
@@ -1232,6 +1263,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* AHA/ATS: pediatric pulmonary hypertension
 - *Documents:* [Bronchopulmonary Dysplasia-Associated Pulmonary Hypertension: Screening and Management](https://doi.org/10.1542/neo.26-5-013) (2025)
 - <sub>`pediat-162`, reviewed by an AI specialist</sub>
+
+**🔺 Refer a preterm baby still on a ventilator near term to a specialist lung center?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep weaning here with a review date / Shared plan with remote specialist advice / Transfer for team care and a tracheostomy decision
+- *It depends on:* age since due date, ventilator pressure and oxygen, high lung pressure on echo, failed attempts off support, growth and development, family distance and wishes
+- *AI today:* Early research
+- *Guidance to check:* ATS: pediatric chronic home invasive ventilation
+- <sub>`pediat-314`, draft</sub>
 
 **🟡 Give inhaled steroid or bronchodilator to a baby with chronic lung disease of prematurity?**
 
@@ -1274,6 +1314,20 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
+<summary><b>Clot prevention in hospital</b> (1)</summary>
+
+**🟡 Give a hospital teenager preventive heparin, or compression and early walking?**
+
+- *When:* Risk and prognosis
+- *Options:* Early walking and fluids / Leg compression / Preventive heparin / Preventive heparin plus leg compression
+- *It depends on:* central line, hours out of bed, age and puberty, obesity or estrogen pill, infection or inflammatory illness, bleeding risk or surgery, past or family clot
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`pediat-320`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Concussion</b> (2)</summary>
 
 **🟡 Return a teenager to full sport after a concussion?**
@@ -1300,7 +1354,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Congenital heart disease</b> (2)</summary>
+<summary><b>Congenital heart disease</b> (3)</summary>
 
 **🔺 Start prostaglandin before an echo in a blue or shocked newborn?**
 
@@ -1321,6 +1375,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* AAP: critical congenital heart disease screening
 - *Documents:* [Newborn Screening for Critical Congenital Heart Disease: A New Algorithm and Other Updated…](https://doi.org/10.1542/peds.2024-069667) (2025)
 - <sub>`pediat-021`, reviewed by an AI specialist</sub>
+
+**🔺 Send a baby home between single-ventricle heart operations, or keep in hospital?**
+
+- *When:* Risk and prognosis
+- *Options:* Home with daily oxygen and weight checks / Stay until the second operation / Repair a fixable cause first, then decide
+- *It depends on:* heart function and valve leak on echo, narrowed aortic arch, oxygen level, weight gain and feeding route, rhythm problems, distance and caregiver skill
+- *AI today:* Early research
+- *Guidance to check:* AHA: interstage home monitoring in single ventricle heart disease
+- <sub>`pediat-321`, draft</sub>
 
 </details>
 
@@ -1449,6 +1512,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AAP: maintenance intravenous fluids in children
 - *Documents:* [Clinical Practice Guideline: Maintenance Intravenous Fluids in Children](https://doi.org/10.1542/peds.2018-3083) (2018)
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`pediat-175`, reviewed by an AI specialist</sub>
 
 **🔺 Admit a child with Shiga toxin E. coli, or follow blood tests at home?**
@@ -1566,7 +1630,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Extreme prematurity</b> (6)</summary>
+<summary><b>Extreme prematurity</b> (10)</summary>
 
 **🔺 Give early low-dose hydrocortisone to an extremely preterm baby to protect the lungs?**
 
@@ -1598,6 +1662,25 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Documents:* [Routine Neuroimaging of the Preterm Brain](https://doi.org/10.1542/peds.2020-029082) (2020)
 - <sub>`pediat-187`, reviewed by an AI specialist</sub>
 
+**🟡 Book a specialist development clinic for a baby leaving intensive care, or routine checks?**
+
+- *When:* Risk and prognosis
+- *Options:* Specialist clinic with set visits / Specialist clinic plus early intervention now / Routine visits with development screening
+- *It depends on:* gestation and birth weight, brain scan findings, early movement exam, chronic lung disease or surgery, family support and distance, local clinic entry rules
+- *AI today:* Early research
+- *Guidance to check:* AAP: hospital discharge of the high-risk neonate
+- *Documents:* [High-Risk Infant Follow-Up After NICU Discharge: Current Care Models and Future Considerations](https://doi.org/10.1016/j.clp.2022.11.004) (2023)
+- <sub>`pediat-316`, draft</sub>
+
+**🔺 Give indomethacin on day one to an extremely preterm baby at high risk of a brain bleed?**
+
+- *When:* Risk and prognosis
+- *Options:* No preventive drug, gentle handling and early head scan / Preventive indomethacin / Early echo and head scan first, then decide
+- *It depends on:* gestation and weight, steroids before birth, born outside a specialist center, low platelets or bleeding, early hydrocortisone planned, unit brain bleed rate
+- *AI today:* Early research
+- *Guidance to check:* CPS: brain protection in preterm infants
+- <sub>`pediat-317`, draft</sub>
+
 **🔺 Continue intensive care or move to comfort care after a severe brain bleed in a preterm baby?**
 
 - *When:* Choose treatment
@@ -1616,6 +1699,16 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* AAP: periviable birth; ACOG: periviable birth
 - <sub>`pediat-026`, reviewed by an AI specialist</sub>
 
+**🟡 Which oxygen target range for an extremely preterm baby on oxygen?**
+
+- *When:* Dose and deliver
+- *Options:* Usual unit range with tight alarm limits / Higher range near term for eye or lung vessel disease / Automated oxygen control within the usual range
+- *It depends on:* gestation, age since birth, eye disease stage, high lung pressure on echo, swings in oxygen level, alarm limits and staffing, skin tone affecting readings
+- *AI today:* Early research
+- *Guidance to check:* AAP: oxygen targeting in extremely low birth weight infants
+- *Documents:* [Oxygen Targeting in Extremely Low Birth Weight Infants](https://doi.org/10.1542/peds.2016-1576) (2016); [Oxygen saturation targets in neonatal care: A narrative review](https://doi.org/10.1016/j.earlhumdev.2024.106134) (2024)
+- <sub>`pediat-328`, draft</sub>
+
 **🟡 How many event-free days before a preterm baby with breathing pauses goes home?**
 
 - *When:* Hand over and follow up
@@ -1625,6 +1718,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* AAP: apnea of prematurity; CPS: discharge of the preterm infant
 - *Documents:* [Apnea of Prematurity](https://doi.org/10.1542/peds.2015-3757) (2016)
 - <sub>`pediat-189`, reviewed by an AI specialist</sub>
+
+**🟡 Send a preterm baby home on nose tube feeds, or stay until all feeds are by mouth?**
+
+- *When:* Hand over and follow up
+- *Options:* Stay until feeding fully by mouth / Home with nose tube and close support / Stomach feeding tube when progress has stalled
+- *It depends on:* age now, share of milk taken by mouth, breathing pauses, weight gain, caregiver training, home visits or video support
+- *AI today:* Early research
+- *Guidance to check:* AAP: hospital discharge of the high-risk neonate; CPS: discharge of the preterm infant
+- <sub>`pediat-332`, draft</sub>
 
 </details>
 
@@ -1861,6 +1963,20 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
+<summary><b>Infant whooping cough</b> (1)</summary>
+
+**🔺 Admit and treat a young infant with suspected whooping cough before results return?**
+
+- *When:* Triage
+- *Options:* Test, start azithromycin and recheck next day / Admit with monitoring and azithromycin / Intensive care at a center with ECMO
+- *It depends on:* age in weeks, pauses or color change with cough, white cell count, feeding, contact with a coughing person, vaccine in pregnancy
+- *AI today:* Early research
+- *Guidance to check:* CDC: pertussis treatment; AAP: pertussis
+- <sub>`pediat-322`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Infantile hemangioma</b> (6)</summary>
 
 **🟡 Order a liver ultrasound for a baby with several skin hemangiomas?**
@@ -1998,7 +2114,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Late preterm baby</b> (2)</summary>
+<summary><b>Late preterm baby</b> (3)</summary>
 
 **🟡 Do a car seat breathing test before a small or early baby goes home?**
 
@@ -2008,6 +2124,16 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AAP: transport of preterm and low birth weight infants; CPS: car seat testing
 - <sub>`pediat-216`, reviewed by an AI specialist</sub>
+
+**🔺 Keep a baby born at 32 to 34 weeks in the local nursery, or move to a higher-level unit?**
+
+- *When:* Risk and prognosis
+- *Options:* Stay with agreed triggers for transfer / Stay with remote specialist support / Move now
+- *It depends on:* gestation and weight, breathing support and oxygen need, blood sugar and temperature, nursery level and night staffing, suspected birth defect, distance and weather
+- *AI today:* Early research
+- *Guidance to check:* AAP: levels of neonatal care
+- *Documents:* [Levels of neonatal care](https://doi.org/10.1542/peds.2012-1999) (2012)
+- <sub>`pediat-319`, draft</sub>
 
 **🟡 Send home a baby born at 35 or 36 weeks after two days, or keep longer?**
 
@@ -2181,6 +2307,21 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
+<summary><b>Newborn blood clot</b> (1)</summary>
+
+**🔺 Give a blood thinner, or watch, for a clot around a newborn's umbilical or central line?**
+
+- *When:* Choose treatment
+- *Options:* Repeat ultrasound without a drug / Anticoagulant with planned line removal / Clot-dissolving drug or surgery for a threatened limb or organ
+- *It depends on:* clot site and size, limb or organ at risk, brain bleed, platelets, gestation, whether the line is still needed
+- *AI today:* Early research
+- *Guidance to check:* ASH/ISTH: venous thromboembolism in pediatric patients
+- *Documents:* [American Society of Hematology/International Society on Thrombosis and Haemostasis 2024…](https://doi.org/10.1182/bloodadvances.2024015328) (2025)
+- <sub>`pediat-326`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Newborn brain injury</b> (5)</summary>
 
 **🔺 Cool a newborn with only mild brain signs after low oxygen at birth?**
@@ -2236,6 +2377,31 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
+<summary><b>Newborn diaphragm hernia</b> (2)</summary>
+
+**🔺 Offer heart-lung bypass (ECMO) or comfort care to a newborn with a severe diaphragm hernia?**
+
+- *When:* Risk and prognosis
+- *Options:* Ventilator and drug care with set limits / Heart-lung bypass as a bridge to repair / Comfort care
+- *It depends on:* lung size on scans before birth, liver in the chest, best oxygen and carbon dioxide after birth, heart defect or gene condition, gestation and weight, parents' values
+- *AI today:* Validated tools
+- *Guidance to check:* Canadian CDH Collaborative: congenital diaphragmatic hernia; ELSO: neonatal respiratory failure
+- *Documents:* [Diagnosis and management of congenital diaphragmatic hernia: a clinical practice guideline](https://doi.org/10.1503/cmaj.170206) (2018); [Validation of a Prediction Rule for Mortality in Congenital Diaphragmatic Hernia](https://doi.org/10.1542/peds.2019-2379) (2020); [Development and Validation of Extracorporeal Membrane Oxygenation Mortality-Risk Models for…](https://doi.org/10.1097/MAT.0000000000000716) (2018)
+- <sub>`pediat-315`, draft</sub>
+
+**🔺 Which breathing support first for a newborn with a known diaphragm hernia?**
+
+- *When:* Choose treatment
+- *Options:* Breathing tube at birth without mask breaths, then gentle ventilation / Own breathing with close watch for mild disease / High-frequency ventilation when gentle settings fail
+- *It depends on:* severity on scans before birth, breathing effort at birth, oxygen in the right hand, carbon dioxide, gestation, ventilator pressure needed
+- *AI today:* Early research
+- *Guidance to check:* Canadian CDH Collaborative: congenital diaphragmatic hernia
+- *Documents:* [Diagnosis and management of congenital diaphragmatic hernia: a clinical practice guideline](https://doi.org/10.1503/cmaj.170206) (2018)
+- <sub>`pediat-323`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Newborn exam findings</b> (4)</summary>
 
 **🟡 Order a hip ultrasound for a baby born breech or with an uncertain hip exam?**
@@ -2268,7 +2434,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 
 **🔺 Watch or act at once on a boggy scalp swelling after a vacuum birth?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Head size and vital signs every hour / Intensive care with blood count, clotting and blood ready / Transfuse now, then scan when stable
 - *It depends on:* swelling crossing bone lines, head size trend, heart rate and color, blood count, clotting, vitamin K given
 - *AI today:* Early research
@@ -2630,7 +2796,21 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Newborn preventive care</b> (1)</summary>
+<summary><b>Newborn polycythemia</b> (1)</summary>
+
+**🟡 Do a partial exchange for a newborn with thick blood, or give fluid and watch?**
+
+- *When:* Choose treatment
+- *Options:* Feed and repeat the vein sample / Fluid by vein and repeat / Partial exchange with saline
+- *It depends on:* hematocrit from a vein, jitteriness or fast breathing, blood sugar, hours of age, feeding and hydration, twin transfusion or mother's diabetes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`pediat-325`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Newborn preventive care</b> (2)</summary>
 
 **🔺 Accept oral drops or no treatment when parents refuse the newborn vitamin K injection?**
 
@@ -2640,6 +2820,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Human judgment
 - *Guidance to check:* AAP: vitamin K in newborns; CPS: vitamin K in newborns
 - <sub>`pediat-260`, reviewed by an AI specialist</sub>
+
+**🟡 Send a well term newborn home one day after birth, or keep for a second day?**
+
+- *When:* Hand over and follow up
+- *Options:* Home at one day with a visit within two days / Stay a second day / Home with a nurse visit next day
+- *It depends on:* feeding and weight, bilirubin and hemolysis risk, infection risk factors, hours of age at screening tests, first baby or social concerns, visit booked
+- *AI today:* Early research
+- *Guidance to check:* AAP: hospital stay for healthy term newborns
+- <sub>`pediat-334`, draft</sub>
 
 </details>
 
@@ -2672,6 +2861,20 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AHA/ATS: pediatric pulmonary hypertension
 - <sub>`pediat-263`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Newborn research consent</b> (1)</summary>
+
+**🔺 Enroll a sick newborn in a trial in the first hours after birth, and how to ask?**
+
+- *When:* Choose treatment
+- *Options:* Short talk and consent now / Ask before birth, then confirm after / Enroll under an approved emergency consent exception where law allows, then ask parents promptly about continuing / Do not enroll and give standard care
+- *It depends on:* trial entry rules met, hours left to start, parents' condition and presence, proven care given either way, talk before birth, ethics board rules
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: clinical investigations involving children; AAP: ethical conduct of drug studies in children
+- <sub>`pediat-327`, draft</sub>
 
 </details>
 
@@ -2776,7 +2979,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Newborn sepsis</b> (9)</summary>
+<summary><b>Newborn sepsis</b> (11)</summary>
 
 **🟡 Give preventive fluconazole to an extremely preterm baby with a central line?**
 
@@ -2825,6 +3028,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* Local policy
 - <sub>`pediat-273`, reviewed by an AI specialist</sub>
 
+**🔺 Act on a rising heart rate pattern score in a preterm baby who still looks well?**
+
+- *When:* Risk and prognosis
+- *Options:* Examine now and recheck the score in hours / Blood culture and blood count, no antibiotic yet / Cultures plus antibiotics
+- *It depends on:* score level and speed of rise, gestation and age, central line, breathing pauses or feed intolerance, recent surgery, vaccine or eye exam, blood count
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- <sub>`pediat-313`, draft</sub>
+
 **🔺 Remove a newborn's central line, or treat through it, after a positive blood culture?**
 
 - *When:* Choose treatment
@@ -2864,6 +3076,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Documents:* [Management of Neonates Born at ≤34 6/7 Weeks' Gestation With Suspected or Proven Early-Onset…](https://doi.org/10.1542/peds.2018-2896) (2018); [Management of Neonates Born at ≥35 0/7 Weeks' Gestation With Suspected or Proven Early-Onset…](https://doi.org/10.1542/peds.2018-2894) (2018)
 - <sub>`pediat-276`, reviewed by an AI specialist</sub>
 
+**🟡 Change a preterm baby's umbilical line to a longer-lasting line, or keep it?**
+
+- *When:* Monitor
+- *Options:* Keep within the unit time limit / Replace with a longer-lasting central line / Remove and use a small vein line
+- *It depends on:* days in place, tip position, weeks of IV nutrition left, milk feeds so far, blood sampling needs, clot or infection signs
+- *AI today:* Early research
+- *Guidance to check:* CDC: central line infection prevention in neonatal intensive care
+- <sub>`pediat-331`, draft</sub>
+
 </details>
 
 <details>
@@ -2872,7 +3093,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 **🔺 Order a contrast enema or rectal biopsy when a newborn passes no meconium by 48 hours?**
 
 - *When:* Choose tests
-- *Options:* Recheck after rectal stimulation if well / Contrast enema / Rectal biopsy / Surgeon now if swollen or vomiting green
+- *Options:* Watch and re-examine within hours if well / Contrast enema / Rectal biopsy / Surgeon now if swollen or vomiting green
 - *It depends on:* belly swelling, green vomiting, anus position, gestation, mother's magnesium or opioids, X-ray pattern, Down syndrome or family history
 - *AI today:* Early research
 - *Guidance to check:* ACR: vomiting in infants; APSA: Hirschsprung disease
@@ -2968,7 +3189,17 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 </details>
 
 <details>
-<summary><b>Respiratory distress syndrome</b> (6)</summary>
+<summary><b>Respiratory distress syndrome</b> (9)</summary>
+
+**🔺 Take the breathing tube out of an extremely preterm baby today, or wait?**
+
+- *When:* Risk and prognosis
+- *Options:* Tube out to CPAP or nasal ventilation today / Improve caffeine, fluid and lungs, then retry in days / Short steroid course first, then tube out
+- *It depends on:* gestation and weight now, oxygen and pressure need, carbon dioxide, breathing during a short trial, earlier failed attempts, caffeine or steroid given
+- *AI today:* Early research
+- *Guidance to check:* AAP: noninvasive respiratory support in preterm infants
+- *Documents:* [Automated prediction of extubation success in extremely preterm infants: the APEX multicenter…](https://doi.org/10.1038/s41390-022-02210-9) (2023)
+- <sub>`pediat-312`, draft</sub>
 
 **🔺 Give surfactant to a preterm baby whose oxygen need rises on CPAP?**
 
@@ -3017,6 +3248,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Documents:* [Surfactant replacement therapy for preterm and term neonates with respiratory distress](https://doi.org/10.1542/peds.2013-3443) (2014)
 - <sub>`pediat-287`, reviewed by an AI specialist</sub>
 
+**🔺 Which comfort drugs before a planned breathing tube in a newborn?**
+
+- *When:* Dose and deliver
+- *Options:* No drugs in an emergency / Opioid plus atropine / Opioid, atropine and a muscle relaxant
+- *It depends on:* urgency, vein access, gestation, blood pressure, airway expected to be difficult, plan to remove the tube soon after surfactant
+- *AI today:* Early research
+- *Guidance to check:* AAP: premedication for nonemergency intubation in newborns
+- <sub>`pediat-329`, draft</sub>
+
 **🟡 Stop caffeine at 33 to 34 weeks, or continue it, in a preterm baby without recent pauses?**
 
 - *When:* Monitor
@@ -3026,6 +3266,15 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 - *Guidance to check:* AAP: apnea of prematurity; FDA: caffeine citrate label
 - *Documents:* [Apnea of Prematurity](https://doi.org/10.1542/peds.2015-3757) (2016)
 - <sub>`pediat-288`, reviewed by an AI specialist</sub>
+
+**🟡 Stop CPAP in a stable preterm baby near 32 weeks, or continue for longer?**
+
+- *When:* Monitor
+- *Options:* Stop now and watch / Lower the pressure, then stop / Continue for a set time to help lung growth
+- *It depends on:* age now, oxygen need, CPAP pressure, breathing pauses, weight gain, nose injury
+- *AI today:* Early research
+- *Guidance to check:* AAP: noninvasive respiratory support in preterm infants
+- <sub>`pediat-330`, draft</sub>
 
 </details>
 
@@ -3364,10 +3613,10 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 
 ## Documents behind this page
 
-198 of 301 decisions name a document. When one of these changes, the decisions that use it need another look.
+207 of 324 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 126 documents</summary>
+<summary>See all 136 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -3383,12 +3632,12 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Bronchiolitis: Recommendations for diagnosis, monitoring and management of children one to 24 months of age](https://cps.ca/en/documents/position/bronchiolitis) (2021) | CPS | 4 | AI saw it only in search results |
 | [Changes in the Management of Children With Brief Resolved Unexplained Events (BRUEs)](https://doi.org/10.1542/peds.2019-0375) (2019) | Multicenter study of AAP guideline | 4 | AI read the summary |
 | [Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents](https://doi.org/10.1542/peds.2017-1904) (2017) | AAP | 4 | AI read the summary |
+| [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014) | AAP | 4 | AI read the summary |
 | [Congenital Syphilis - STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm) (2021) | CDC | 4 | AI opened the full text |
 | [Treatment of seizures in the neonate: Guidelines and consensus-based recommendations-Special report from the ILAE Task Force on Neonatal Seizures](https://doi.org/10.1111/epi.17745) (2023) | ILAE | 4 | AI read the summary |
 | [2017 Infectious Diseases Society of America Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea](https://doi.org/10.1093/cid/cix669) (2017) | IDSA | 3 | AI read the summary |
 | [Care of the Infant With Congenital Cytomegalovirus Infection: Clinical Report](https://doi.org/10.1542/peds.2026-078595) (2026) | AAP | 3 | AI read the summary |
 | [Centers for Disease Control and Prevention Guideline on the Diagnosis and Management of Mild Traumatic Brain Injury Among Children](https://doi.org/10.1001/jamapediatrics.2018.2853) (2018) | CDC | 3 | AI saw it only in search results |
-| [Clinical practice guideline: the diagnosis, management, and prevention of bronchiolitis](https://doi.org/10.1542/peds.2014-2742) (2014) | AAP | 3 | AI read the summary |
 | [Confidentiality in the Care of Adolescents: Policy Statement](https://doi.org/10.1542/peds.2024-066326) (2024) | AAP | 3 | AI read the summary |
 | [Guidelines for Adolescent Depression in Primary Care (GLAD-PC): Part II. Treatment and Ongoing Management](https://doi.org/10.1542/peds.2017-4082) (2018) | GLAD-PC Steering Group | 3 | AI read the summary |
 | [Identification, Evaluation, and Management of Children With Autism Spectrum Disorder](https://doi.org/10.1542/peds.2019-3447) (2020) | AAP | 3 | AI read the summary |
@@ -3404,6 +3653,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933) (2016) | IDSA | 2 | AI read the summary |
 | [Clinical Practice Guideline: Maintenance Intravenous Fluids in Children](https://doi.org/10.1542/peds.2018-3083) (2018) | AAP | 2 | AI read the summary |
 | [Clinical Practice Guidelines by the Infectious Diseases Society of America (IDSA), American Academy of Neurology (AAN), and American College of Rheumatology (ACR): 2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease](https://doi.org/10.1093/cid/ciaa1215) (2021) | IDSA/AAN/ACR | 2 | AI read the summary |
+| [Diagnosis and management of congenital diaphragmatic hernia: a clinical practice guideline](https://doi.org/10.1503/cmaj.170206) (2018) | Canadian CDH Collaborative | 2 | AI read the summary |
 | [Diagnosis, Treatment, and Long-Term Management of Kawasaki Disease: A Scientific Statement for Health Professionals From the American Heart Association](https://doi.org/10.1161/cir.0000000000000484) (2017) | AHA | 2 | AI read the summary |
 | [European Society for Paediatric Gastroenterology, Hepatology and Nutrition/North American Society for Pediatric Gastroenterology, Hepatology and Nutrition guidelines for treatment of functional constipation in children aged 0-18 years](https://doi.org/10.1002/jpn3.70447) (2026) | ESPGHAN/NASPGHAN | 2 | AI read the summary |
 | [Evaluation and Management of Young Febrile Infants: An Overview of the New AAP Guideline](https://doi.org/10.1542/pir.2022-005624) (2023) | Pediatr Rev overview of AAP guideline | 2 | AI read the summary |
@@ -3437,7 +3687,9 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Acute management of croup in the emergency department](https://cps.ca/en/documents/position/acute-management-of-croup) (2017) | CPS | 1 | AI saw it only in search results |
 | [After infant's death, FDA sends new warning about probiotics for premature babies](https://aol.com/infant-death-fda-sends-warning-001827772.html) (2023) | FDA (news report) | 1 | AI saw it only in search results |
 | [American Gastroenterological Association-North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pediatric Functional Constipation Clinical Care Pathway](https://doi.org/10.1016/j.cgh.2026.03.003) (2026) | AGA/NASPGHAN | 1 | AI read the summary |
+| [American Society of Hematology/International Society on Thrombosis and Haemostasis 2024 updated guidelines for treatment of venous thromboembolism in pediatric patients](https://doi.org/10.1182/bloodadvances.2024015328) (2025) | ASH/ISTH | 1 | AI opened the full text |
 | [As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1093/ajrccm/aamag577) (2027) | ATS | 1 | AI read the summary |
+| [Automated prediction of extubation success in extremely preterm infants: the APEX multicenter study](https://doi.org/10.1038/s41390-022-02210-9) (2023) | APEX multicenter study | 1 | AI read the summary |
 | [Bronchopulmonary Dysplasia-Associated Pulmonary Hypertension: Screening and Management](https://doi.org/10.1542/neo.26-5-013) (2025) | NeoReviews | 1 | AI read the summary |
 | [Button battery ingestion clinical practice guidelines: An APSA Quality and Safety Committee appraisal](https://doi.org/10.1016/j.jpedsurg.2026.163128) (2026) | APSA | 1 | AI saw it only in search results |
 | [CDC Recommendations for Hepatitis C Testing Among Perinatally Exposed Infants and Children - United States, 2023](https://www.cdc.gov/mmwr/volumes/72/rr/rr7204a1.htm) (2023) | CDC | 1 | AI saw it only in search results |
@@ -3451,6 +3703,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the Gap: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000921) (2020) | AHA | 1 | AI read the summary |
 | [Correction to: Revision of the Jones Criteria for the Diagnosis of Acute Rheumatic Fever in the Era of Doppler Echocardiography: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000889) (2020) | AHA | 1 | AI saw it only in search results |
 | [Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip in Infants up to Six Months of Age](https://guidelinecentral.com/guideline/1675736) (2022) | AAOS | 1 | AI saw it only in search results |
+| [Development and Validation of Extracorporeal Membrane Oxygenation Mortality-Risk Models for Congenital Diaphragmatic Hernia](https://doi.org/10.1097/MAT.0000000000000716) (2018) | ELSO registry study | 1 | AI read the summary |
 | [Evaluating Young Children With Fractures for Child Abuse: Clinical Report](https://doi.org/10.1542/peds.2024-070074) (2025) | AAP | 1 | AI read the summary |
 | [Evaluation for Bleeding Disorders in Suspected Child Abuse](https://doi.org/10.1542/peds.2022-059276) (2022) | AAP | 1 | AI read the summary |
 | [FDA news in pediatrics: December 2025](https://www.contemporarypediatrics.com/view/fda-news-in-pediatrics-december-2025) (2026) | FDA (news report) | 1 | AI saw it only in search results |
@@ -3459,9 +3712,11 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Health Alert Network CDCHAN-00534: Ongoing Measles Transmission in the United States](https://www.cdc.gov/han/php/notices/han00534.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [Health Care Issues for Children and Adolescents in Foster Care and Kinship Care](https://doi.org/10.1542/peds.2015-2655) (2015) | AAP | 1 | AI read the summary |
 | [Hepatitis B Birth Dose Vaccination in the United States, January 2018-June 2026](https://evidence.nejm.org/doi/full/10.1056/EVIDpha2600326) (2026) | NEJM Evidence | 1 | AI saw it only in search results |
+| [High-Risk Infant Follow-Up After NICU Discharge: Current Care Models and Future Considerations](https://doi.org/10.1016/j.clp.2022.11.004) (2023) | Clin Perinatol review | 1 | AI read the summary |
 | [Home Oxygen Therapy for Children. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.201812-2276st) (2019) | ATS | 1 | AI read the summary |
 | [Identification and Management of Ankyloglossia and Its Effect on Breastfeeding in Infants: Clinical Report](https://doi.org/10.1542/peds.2024-067605) (2024) | AAP | 1 | AI read the summary |
 | [Implementation of a Secure Firearm Storage Program in Pediatric Primary Care: A Cluster Randomized Trial](https://doi.org/10.1001/jamapediatrics.2024.3274) (2024) | JAMA Pediatrics trial | 1 | AI read the summary |
+| [Levels of neonatal care](https://doi.org/10.1542/peds.2012-1999) (2012) | AAP | 1 | AI read the summary |
 | [Living Guideline for Pediatric Concussion Care (summary on the ASHA site)](https://apps.asha.org/EvidenceMaps/Articles/ArticleSummary/2216f789-723b-47ae-9218-4075dc4e704f) (2024) | Ontario Neurotrauma Foundation | 1 | AI saw it only in search results |
 | [Management of Infants at Risk for Group B Streptococcal Disease](https://doi.org/10.1542/peds.2019-1881) (2019) | AAP | 1 | AI read the summary |
 | [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022) | SAHM | 1 | AI opened the full text |
@@ -3469,6 +3724,8 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Newborn Screening for Critical Congenital Heart Disease: A New Algorithm and Other Updated Recommendations: Clinical Report](https://doi.org/10.1542/peds.2024-069667) (2025) | AAP | 1 | AI read the summary |
 | [Nirsevimab Administration](https://www.aap.org/en/patient-care/respiratory-syncytial-virus-rsv-prevention/nirsevimab-administration/) | AAP | 1 | AI saw it only in search results |
 | [Out-of-Home Placement for Children and Adolescents With Disabilities-Addendum: Care Options for Children and Adolescents With Disabilities and Medical Complexity](https://doi.org/10.1542/peds.2016-3216) (2016) | AAP | 1 | AI read the summary |
+| [Oxygen Targeting in Extremely Low Birth Weight Infants](https://doi.org/10.1542/peds.2016-1576) (2016) | AAP | 1 | AI read the summary |
+| [Oxygen saturation targets in neonatal care: A narrative review](https://doi.org/10.1016/j.earlhumdev.2024.106134) (2024) | Early Hum Dev review | 1 | AI read the summary |
 | [Phototherapy to Prevent Severe Neonatal Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation: Technical Report](https://doi.org/10.1542/peds.2024-068026) (2024) | AAP | 1 | AI read the summary |
 | [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025) | AABB/ICTMG | 1 | AI read the summary |
 | [Policy Statement: Breastfeeding and the Use of Human Milk](https://doi.org/10.1542/peds.2022-057988) (2022) | AAP | 1 | AI read the summary |
@@ -3488,6 +3745,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Screening for Lipid Disorders in Children and Adolescents: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.11330) (2023) | USPSTF | 1 | AI read the summary |
 | [Subgaleal hemorrhage in neonates: a comprehensive review and summary recommendations](https://doi.org/10.1038/s41372-024-02116-w) (2025) | J Perinatol review | 1 | AI read the summary |
 | [Suicide and Suicide Risk in Adolescents](https://doi.org/10.1542/peds.2023-064800) (2024) | AAP | 1 | AI read the summary |
+| [Supporting the Health Care Transition From Adolescence to Adulthood in the Medical Home](https://doi.org/10.1542/peds.2018-2587) (2018) | AAP | 1 | AI read the summary |
 | [Technical Report: Breastfeeding and the Use of Human Milk](https://doi.org/10.1542/peds.2022-057989) (2022) | AAP | 1 | AI read the summary |
 | [The 2026 Childhood Immunization Schedule](https://www.congress.gov/crs_external_products/R/PDF/R48982/R48982.2.pdf) (2026) | CRS | 1 | AI saw it only in search results |
 | [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 1 | AI saw it only in search results |
@@ -3496,6 +3754,7 @@ AI could help a physician with 278 of these. The other 23 rest on human judgment
 | [Updated recommendations for use of VariZIG--United States, 2013](https://pubmed.ncbi.nlm.nih.gov/23863705/) (2013) | CDC | 1 | AI read the summary |
 | [Urinary Tract Infection Diagnosis-A Companion to the American Academy of Pediatrics' 2026 Clinical Practice Guideline on the Diagnosis and Management of Urinary Tract Infection: Technical Report](https://doi.org/10.1542/peds.2026-078566) (2026) | AAP | 1 | AI read the summary |
 | [Use of Probiotics in Preterm Infants](https://doi.org/10.1542/peds.2021-051485) (2021) | AAP | 1 | AI read the summary |
+| [Validation of a Prediction Rule for Mortality in Congenital Diaphragmatic Hernia](https://doi.org/10.1542/peds.2019-2379) (2020) | Validation study (Pediatrics) | 1 | AI read the summary |
 | [Whole-Body Hypothermia for Neonatal Encephalopathy in Preterm Infants 33 to 35 Weeks' Gestation: A Randomized Clinical Trial](https://doi.org/10.1001/jamapediatrics.2024.6613) (2025) | NICHD Neonatal Research Network | 1 | AI read the summary |
 
 </details>

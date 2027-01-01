@@ -1,0 +1,25 @@
+endocr-255|Right|Matches ADA advice on yearly natriuretic peptide testing in diabetes; ultrasound after a raised result or abnormal ECG is realistic.|
+endocr-250|Needs a fix|Real decision, but the cited 2014 Endocrine Society guideline suggests lifelong follow-up; the ten-year minimum comes from the European guideline.|Change source to "European Society of Endocrinology: long-term follow-up after pheochromocytoma surgery; Endocrine Society: pheochromocytoma and paraganglioma". Change first option to "Continue yearly metanephrines for life (default for inherited, large, young-onset or outside-adrenal tumors)".
+gastro-311|Right|Early risk scoring genuinely changes day-one preparation; options are realistic and the 2026 AGA inpatient update supports early rescue planning and surgical referral.|
+gastro-328|Needs a fix|This is a treatment choice, not monitoring, and blocking a large separate natural shunt is missing.|Change stage from 8 to 6. Add option "Block a large natural shunt found on CT". Add input "other large natural shunts on CT".
+gastro-315|Right|Ulcer appearance and Rockall score drive discharge timing; options match ACG practice and physician control is safe.|
+gastro-326|Right|Palliative care alongside transplant work-up is current AASLD guidance; correctly framed as resting on values.|
+gastro-324|Needs a fix|Local surgical removal is missing; it is a real choice for benign growths unsuitable for endoscopy, with recurrence similar to endoscopic removal.|Add option "Local surgical removal through the duodenum for a benign growth not removable by endoscope". Change "Pancreas head surgery" to "Pancreas head surgery for cancer or deep duct spread".
+genera-276|Right|Stage, fitness for relapse treatment and CEA truly set intensity; options and ASCRS and NCCN sources fit.|
+genera-272|Right|Everyday surgical choice; tumor, patient and surgeon-volume facts are the correct drivers and all three approaches are listed.|
+genera-258|Right|Real trauma-center decision; violence risk can be scored, options are realistic and physician control is appropriate.|
+genera-273|Right|Common hidden-hernia problem; ultrasound first, then MRI or CT, and hip or sports review match accepted practice.|
+genera-271|Right|Real tumor-board decision; chemotherapy first without symptoms is current practice, and resectable spread is handled separately.|
+genera-269|Needs a fix|A national trauma society guideline exists, so "Local policy" is wrong; swallowed or packed drug packets need a different path.|Change source to "WSES-AAST: anorectal emergencies". Add input "possible drug packets". Add option "Observe without pulling when drug packets are intact, surgery if they leak or block".
+geneti-338|Right|Family history and risk models decide testing in unaffected people; testing an affected relative first is correctly included.|
+geneti-339|Needs a fix|Real decision with good facts and options, but it chooses an action and the AI task is to recommend, so stage 5 is wrong.|Change stage from 5 to 6.
+geneti-348|Right|Off-label trametinib for severe infant disease is a real expert-center choice; gene variant, obstruction and alternatives are covered.|
+geneti-344|Right|Yearly mammograms from about age 30 with MRI considered is current NCCN advice for neurofibromatosis type 1.|
+geriat-271|Needs a fix|Suicide thoughts and delirium are listed as facts, but no option acts on either; that is a safety gap.|Add option "Urgent psychiatry or safety review for suicide thoughts". Change first option to "Treat breathlessness, pain, withdrawal or delirium first".
+geriat-263|Needs a fix|Sound decision with the right facts, but it chooses a treatment; prognosis is only one input, so the stage is wrong.|Change stage from 5 to 6.
+geriat-258|Right|Very common bedside question; signs of dying and function trend inform timing, and physician control is right.|
+geriat-270|Right|Matches AAP guidance: search for hidden sources, treat gut causes and spasm, then try gabapentin.|
+heart-262|Right|Limb viability, time and local vascular capability decide transfer versus scan; early heparin and physician control are correct.|
+heart-259|Right|Toe pressure, wound and infection grading predict healing; draining infection before restoring flow is correctly included.|
+heart-261|Needs a fix|Every option brings the patient in, so the "no" answer is missing; temperature and heart rate are also absent.|Add option "Stay home with a surgical team call within 24 hours when fever is mild and breathing is normal". Add inputs "temperature" and "heart rate and rhythm".
+heart-267|Right|Classic post-resection problem; growth, shape, PET uptake and margin drive the choice, and all realistic next steps are listed.|

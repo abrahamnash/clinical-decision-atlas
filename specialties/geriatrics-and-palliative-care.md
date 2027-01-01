@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/geriatrics-and-palliative-care.md)
 
-**255 decisions across 55 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 58 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 114 · 🔺 AI informs, physician decides: 141
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 119 · 🔺 AI informs, physician decides: 154
 
-AI could help a physician with 219 of these. The other 36 rest on human judgment.
+AI could help a physician with 235 of these. The other 38 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -163,7 +163,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Children with serious illness</b> (6)</summary>
+<summary><b>Children with serious illness</b> (7)</summary>
 
 **🔺 Add palliative care or hospice while a child still gets disease-directed treatment?**
 
@@ -201,6 +201,15 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Guidance to check:* AAP: pediatric palliative and hospice care; AAP: informed consent in children
 - *Documents:* [Informed Consent in Decision-Making in Pediatric Practice](https://doi.org/10.1542/peds.2016-1485) (2016)
 - <sub>`geriat-084`, reviewed by an AI specialist</sub>
+
+**🔺 Try a drug or keep searching when a child with severe brain impairment cries without clear cause?**
+
+- *When:* Choose treatment
+- *Options:* Search again for a hidden source / Gabapentin trial / Change feeds or treat a gut cause / Treat muscle spasm
+- *It depends on:* signs of fracture or ear or tooth trouble, shunt or feeding tube in place, link to feeds, constipation, muscle spasm, pain behavior score
+- *AI today:* Early research
+- *Guidance to check:* AAP: pain in children with severe central nervous system impairment
+- <sub>`geriat-270`, draft</sub>
 
 **🔺 Which opioid route for a dying baby with pain or hard breathing?**
 
@@ -338,7 +347,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Delirium</b> (9)</summary>
+<summary><b>Delirium</b> (10)</summary>
 
 **🟡 Add a sleep-promoting drug to non-drug delirium prevention in a hospital patient?**
 
@@ -389,6 +398,16 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Documents:* [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of…](https://doi.org/10.1176/appi.ajp.25182013) (2025)
 - *Also faced in:* [Psychiatry and addiction](psychiatry-and-addiction.md)
 - <sub>`geriat-009`, reviewed by an AI specialist</sub>
+
+**🔺 Accept a low memory test score from a hospital stay as dementia, or retest after recovery?**
+
+- *When:* Diagnose
+- *Options:* Retest weeks after recovery without the label / Treat as delirium and search for a cause now / Refer to a memory clinic when decline came before the illness
+- *It depends on:* attention test, day-to-day function before admission from family, sedatives given, acute illness, hearing and vision, schooling and language
+- *AI today:* Early research
+- *Guidance to check:* APA: delirium prevention and treatment; Alzheimer's Association: diagnostic evaluation of suspected Alzheimer disease
+- *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025)
+- <sub>`geriat-269`, draft</sub>
 
 **🔺 Give an antipsychotic for dangerous agitation in ward delirium after calming measures fail?**
 
@@ -445,9 +464,9 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025)
 - <sub>`geriat-100`, reviewed by an AI specialist</sub>
 
-**🟡 How likely is amnestic mild cognitive impairment to progress to Alzheimer dementia within five years?**
+**🟡 Refer now or retest later, given the five-year risk of dementia in memory-type mild impairment?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer for treatment evaluation / Repeat testing at set interval / Start future care planning now
 - *It depends on:* age, memory test scores, brain MRI volume, daily function, amyloid status, vascular disease
 - *AI today:* Authorized product, such as BrainSee
@@ -457,7 +476,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🔺 Is it still safe for a person with dementia to live alone?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Stay with added home services / Move in with family / Assisted living or memory care
 - *It depends on:* wandering, medicine errors, stove or fire events, weight loss, scams, nearby support
 - *AI today:* Early research
@@ -511,15 +530,14 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Guidance to check:* PALTmed: acute change of condition
 - <sub>`geriat-103`, reviewed by an AI specialist</sub>
 
-**🔺 Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?**
+**🔺 Enroll a person with dementia who cannot consent in a research study?**
 
-- *When:* Monitor
-- *Options:* Continue with closer MRI checks / Pause until the MRI clears / Stop for good / Urgent hospital care for severe symptoms
-- *It depends on:* headache, confusion or other symptoms, size and number of MRI changes, Alzheimer risk gene result, anticoagulant use, doses given so far, patient wish to continue
-- *AI today:* Early research
-- *Guidance to check:* FDA: lecanemab label; FDA: donanemab label
-- *Also faced in:* [Radiology](radiology.md)
-- <sub>`geriat-104`, reviewed by an AI specialist</sub>
+- *When:* Choose treatment
+- *Options:* Enroll with the representative's permission and the person's agreement / Assess capacity again first / Decline and offer a low-burden registry
+- *It depends on:* person's agreement or objection now, past wishes about research, legal representative and state law, risk level, chance of direct benefit, burden of visits
+- *AI today:* Human judgment
+- *Guidance to check:* HHS: protection of human research subjects; Alzheimer's Association: research consent
+- <sub>`geriat-267`, draft</sub>
 
 **🟡 Stop dementia drugs in someone with advanced dementia?**
 
@@ -636,8 +654,8 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 **🟡 Which treatment for distressing hallucinations in Lewy body dementia?**
 
 - *When:* Choose treatment
-- *Options:* Lower the Parkinson drugs / Cholinesterase inhibitor / Quetiapine or pimavanserin with care / Reassure without drugs
-- *It depends on:* distress level, Parkinson drugs taken, past antipsychotic reaction, heart rate, QT interval, falls
+- *Options:* Treat a trigger and lower Parkinson drugs / Cholinesterase inhibitor / Quetiapine or pimavanserin with care / Reassure without drugs
+- *It depends on:* distress level, infection or new trigger drug, Parkinson drugs taken, past antipsychotic reaction, heart rate, QT interval, falls
 - *AI today:* Early research
 - *Guidance to check:* AGS: Beers Criteria; FDA: antipsychotic boxed warning in dementia
 - *Documents:* [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023)
@@ -739,7 +757,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Distress in serious illness</b> (2)</summary>
+<summary><b>Distress in serious illness</b> (3)</summary>
 
 **🔺 Is deep sadness near the end of life grief, major depression or quiet delirium?**
 
@@ -759,6 +777,15 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Guidance to check:* NCCN: distress management
 - <sub>`geriat-120`, reviewed by an AI specialist</sub>
 
+**🔺 Which help for severe anxiety or fear of dying in serious illness?**
+
+- *When:* Choose treatment
+- *Options:* Urgent psychiatry or safety review for suicide thoughts / Treat breathlessness, pain, withdrawal or delirium first / Counseling and chaplain / Short-acting benzodiazepine, or a serotonin antidepressant when months remain
+- *It depends on:* breathlessness or pain, drug or alcohol withdrawal, delirium, weeks or months to live, past anxiety or trauma, suicide thoughts
+- *AI today:* Early research
+- *Guidance to check:* NCCN: distress management; NCI: adjustment to cancer
+- <sub>`geriat-271`, draft</sub>
+
 </details>
 
 <details>
@@ -766,7 +793,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🔺 Advise an older adult with cognitive or vision change to stop driving?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* On-road driving test / Stop driving now / Limit driving and recheck
 - *It depends on:* crashes or near misses, getting lost, vision, trail-making test, reaction time, state reporting rules
 - *AI today:* Early research
@@ -830,7 +857,17 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Elder mistreatment</b> (5)</summary>
+<summary><b>Elder mistreatment</b> (6)</summary>
+
+**🟡 Ask every older patient in private about abuse, or only when signs raise concern?**
+
+- *When:* Prevent and screen
+- *Options:* Ask only when signs or risks appear / Ask every older patient in private / Use staff observation when dementia limits answers
+- *It depends on:* injuries or poor care, dependence on a caregiver, memory problems, caregiver stress or drinking, private space, response service available
+- *AI today:* Early research
+- *Guidance to check:* USPSTF: caregiver abuse of older or vulnerable adults
+- *Documents:* [Screening for Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: US…](https://doi.org/10.1001/jama.2025.9009) (2025)
+- <sub>`geriat-265`, draft</sub>
 
 **🔺 Report suspected abuse or neglect and keep the older adult in a safe place tonight?**
 
@@ -979,6 +1016,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AGS: Beers Criteria; CDC: STEADI falls prevention
 - *Documents:* [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023); [World guidelines for falls prevention and management for older adults: a global initiative](https://doi.org/10.1093/ageing/afac205) (2022)
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`geriat-032`, reviewed by an AI specialist</sub>
 
 **🟡 Which help for an older adult who stopped going out from fear of falling?**
@@ -1029,7 +1067,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Fluid build-up in advanced illness</b> (1)</summary>
+<summary><b>Fluid build-up in advanced illness</b> (2)</summary>
 
 **🟡 Which approach to tight, leaking legs in advanced illness?**
 
@@ -1039,6 +1077,15 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`geriat-136`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat taps or a long-term drain for belly fluid caused by cancer?**
+
+- *When:* Choose treatment
+- *Options:* Repeat taps / Tunneled drain at home / Cancer treatment with taps as needed / Comfort drugs without drainage
+- *It depends on:* life expectancy, days between taps, fluid in pockets, infection risk, cancer treatment likely to work, home nursing
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`geriat-272`, draft</sub>
 
 </details>
 
@@ -1065,7 +1112,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🟡 Send an older adult for geriatric assessment before elective major surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Geriatric assessment first / Usual preoperative visit / Prehabilitation program
 - *It depends on:* frailty score, cognition, falls, nutrition, number of drugs, size of operation
 - *AI today:* Validated tools
@@ -1075,7 +1122,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🟡 Which frailty measure to use in this older adult before a treatment decision?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Use a clinical judgment scale / Measure walking speed or grip / Use an index built from the record / Ask for a full geriatric assessment
 - *It depends on:* setting, time available, ability to walk or grip, reliable history from family, acute illness now, decision to be made
 - *AI today:* Validated tools
@@ -1137,7 +1184,16 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Grief</b> (4)</summary>
+<summary><b>Grief</b> (5)</summary>
+
+**🔺 Start grief support before the death when a caregiver's risk of prolonged grief looks high?**
+
+- *When:* Risk and prognosis
+- *Options:* Counseling before the death / Scheduled hospice calls after the death / Same-day mental health assessment for suicide thoughts
+- *It depends on:* past depression or trauma, dependence on the dying person, few supports, earlier losses, suicide thoughts, young children at home
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice conditions of participation; NCP: quality palliative care
+- <sub>`geriat-260`, draft</sub>
 
 **🔺 Start an antidepressant or offer grief therapy when depression follows a death?**
 
@@ -1204,7 +1260,17 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Hip fracture</b> (6)</summary>
+<summary><b>Hip fracture</b> (7)</summary>
+
+**🔺 Agree limits on CPR and intensive care before hip fracture surgery when risk of death is high?**
+
+- *When:* Risk and prognosis
+- *Options:* Goals talk and recorded limits before surgery / Confirm existing wishes now with a full talk after surgery / Full treatment with a review if complications occur
+- *It depends on:* hip fracture risk score, dementia, walking before the fall, serious heart or lung disease, hemoglobin on arrival, known wishes and surrogate
+- *AI today:* Validated tools
+- *Guidance to check:* NCP: quality palliative care; AAOS: hip fractures in older adults
+- *Documents:* [Nottingham Hip Fracture Score: longitudinal and multi-assessment](https://doi.org/10.1093/bja/aes187) (2012)
+- <sub>`geriat-259`, draft</sub>
 
 **🔺 Delay hip fracture surgery for a blood thinner, a heart test or medical tuning?**
 
@@ -1293,7 +1359,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Home-based care for homebound adults</b> (3)</summary>
+<summary><b>Home-based care for homebound adults</b> (4)</summary>
 
 **🔺 Move an adult who relies on powered equipment before a storm, or plan to stay home?**
 
@@ -1303,6 +1369,15 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CDC: emergency preparedness for older adults
 - <sub>`geriat-151`, reviewed by an AI specialist</sub>
+
+**🔺 Move an older adult without cooling somewhere cooler during a heat wave?**
+
+- *When:* Prevent and screen
+- *Options:* Move today to family or a cooling center / Stay with working cooling brought in and daily checks / Ambulance for confusion or collapse
+- *It depends on:* indoor temperature, new confusion or weakness, heart or kidney disease, diuretic or anticholinergic drugs, living alone, transport
+- *AI today:* Early research
+- *Guidance to check:* CDC: heat and older adults
+- <sub>`geriat-266`, draft</sub>
 
 **🟡 Which level of home care for an older adult who can no longer leave home?**
 
@@ -1321,6 +1396,20 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Validated tools
 - *Guidance to check:* ATS/IDSA: community-acquired pneumonia; CMS: acute hospital care at home
 - <sub>`geriat-153`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Hospice crisis calls</b> (1)</summary>
+
+**🔺 Send a hospice nurse tonight or guide by phone when a family reports new distress?**
+
+- *When:* Triage
+- *Options:* Nurse visit now / Phone guidance with a timed call back / Direct move to an inpatient hospice unit / Ambulance with comfort orders
+- *It depends on:* symptom and how fast it worsened, comfort drugs in the home, caregiver able to give them, nurse travel time, bleeding or fall or seizure, wish to avoid hospital
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice conditions of participation
+- <sub>`geriat-264`, draft</sub>
 
 </details>
 
@@ -1438,7 +1527,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Last days of life</b> (9)</summary>
+<summary><b>Last days of life</b> (13)</summary>
 
 **🔺 Is this sudden decline dying, or a fixable problem worth treating?**
 
@@ -1448,6 +1537,16 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* NCI: last days of life
 - <sub>`geriat-162`, reviewed by an AI specialist</sub>
+
+**🔺 Call distant family to come now, or wait, when death may be only days away?**
+
+- *When:* Risk and prognosis
+- *Options:* Ask them to come now / Daily updates with an agreed trigger to travel / Video visit now when travel is impossible
+- *It depends on:* function score and its trend, alertness and swallowing, breathing pattern, urine output, travel time, patient's wish for visitors
+- *AI today:* Validated tools
+- *Guidance to check:* NCI: last days of life
+- *Documents:* [Can We Make More Accurate Prognoses During Last Days of Life?](https://doi.org/10.1089/jpm.2023.0675) (2024)
+- <sub>`geriat-258`, draft</sub>
 
 **🔺 Start palliative sedation for suffering that no other treatment relieves?**
 
@@ -1527,6 +1626,33 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Documents:* [Palliative Pharmacotherapy for Cardiovascular Disease: A Scientific Statement From the…](https://doi.org/10.1161/hcq.0000000000000131) (2024)
 - <sub>`geriat-165`, reviewed by an AI specialist</sub>
 
+**🔺 Stop routine vital signs, blood tests and monitors on the ward when a patient is dying?**
+
+- *When:* Monitor
+- *Options:* Stop all and check comfort instead / Keep only the checks that guide comfort / Continue until the goals talk is finished
+- *It depends on:* comfort goals agreed, fixable problem still being treated, checks that guide comfort drugs, alarm distress, family view, low sugar risk
+- *AI today:* Human judgment
+- *Guidance to check:* NCI: last days of life
+- <sub>`geriat-273`, draft</sub>
+
+**🔺 Wean off oxygen in an unresponsive dying patient who looks comfortable?**
+
+- *When:* Monitor
+- *Options:* Lower it step by step and restart for distress / Keep low flow by nose tube / Leave it unchanged
+- *It depends on:* alertness, signs of hard breathing, oxygen flow, distress when the mask slips, comfort drugs ready, what oxygen means to the family
+- *AI today:* Early research
+- *Guidance to check:* ATS: palliative care in respiratory disease
+- <sub>`geriat-274`, draft</sub>
+
+**🔺 Take a dying ward patient home today, or stay in hospital?**
+
+- *When:* Hand over and follow up
+- *Options:* Home today with hospice ready / Stay with palliative care in hospital / Inpatient hospice unit
+- *It depends on:* patient's wish, hours or days left, symptoms and infusions, caregivers tonight, hospice able to start the same day, drugs and bed delivered
+- *AI today:* Early research
+- *Guidance to check:* CMS: Medicare hospice benefit; NCP: quality palliative care
+- <sub>`geriat-275`, draft</sub>
+
 </details>
 
 <details>
@@ -1554,7 +1680,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 **🔺 Send to hospital a person with Lewy body dementia who turns rigid and drowsy after an antipsychotic?**
 
 - *When:* Monitor
-- *Options:* Stop the drug and send to hospital now / Stop the drug and observe on site with hourly checks / Stop the drug with comfort care on site
+- *Options:* Stop the drug and send to hospital now / Stop the drug with comfort care on site when wishes rule out transfer
 - *It depends on:* temperature, alertness, pulse and blood pressure, swallowing, hours since the dose, comfort-only care plan
 - *AI today:* Early research
 - *Guidance to check:* FDA: antipsychotic label warnings
@@ -1576,7 +1702,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🟡 Use a survival score before deciding on screening and long-term prevention drugs?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Use a validated survival score, then discuss it / Rely on function trend and judgment / Leave prognosis out until the patient wants it
 - *It depends on:* age, walking and self-care, weight loss, heart, lung or kidney disease, hospital stays, wish to know
 - *AI today:* Validated tools
@@ -1593,6 +1719,20 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Guidance to check:* AGS: multimorbidity in older adults; PALTmed: Choosing Wisely
 - *Documents:* [20 things: A Choosing Wisely Guide (post-acute and long-term care)](https://paltmed.org/sites/default/files/2025-09/Choosing%20Wisely.pdf) (2025)
 - <sub>`geriat-171`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Loss of independence in hospital</b> (1)</summary>
+
+**🔺 Plan a permanent care home move now, or allow more recovery time, after a disabling hospital stay?**
+
+- *When:* Risk and prognosis
+- *Options:* More therapy with a set review date / Trial at home with full support / Permanent care home
+- *It depends on:* function before the illness, gains in therapy so far, delirium or dementia, treatable causes such as low mood or poor intake, caregiver and home, person's wish
+- *AI today:* Early research
+- *Guidance to check:* CMS: skilled nursing facility care; CMS: hospital discharge planning
+- <sub>`geriat-257`, draft</sub>
 
 </details>
 
@@ -1723,11 +1863,11 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025); [Recommendations of the 5th Canadian Consensus Conference on the diagnosis and treatment of…](https://doi.org/10.1002/alz.12105) (2020)
 - <sub>`geriat-181`, reviewed by an AI specialist</sub>
 
-**🟡 How wide a search for treatable causes of mild memory loss?**
+**🟡 Which tests for treatable causes of new mild memory loss?**
 
 - *When:* Choose tests
-- *Options:* Drug review and core blood tests / Core tests plus sleep study or mood assessment / Stop the suspect drug and retest first
-- *It depends on:* drugs that cloud thinking, alcohol use, mood, snoring or daytime sleepiness, speed of decline, results already on file
+- *Options:* Drug review, core blood tests and a brain scan / Add a sleep study or mood assessment / Stop the suspect drug and retest first
+- *It depends on:* drugs that cloud thinking, alcohol use, mood, snoring or daytime sleepiness, speed of decline and nerve signs, results already on file
 - *AI today:* Early research
 - *Guidance to check:* Alzheimer's Association: diagnostic evaluation of suspected Alzheimer disease
 - *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025)
@@ -1756,7 +1896,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 - *When:* Hand over and follow up
 - *Options:* Recheck in about six months / Recheck yearly / Refer to a memory clinic now
-- *It depends on:* speed of change, memory-type pattern, biomarker results, work or driving demands, living alone, family concern
+- *It depends on:* speed of change, memory-type pattern, Alzheimer test results, interest in antibody treatment while still early, work or driving demands, living alone
 - *AI today:* Early research
 - *Guidance to check:* Alzheimer's Association: diagnostic evaluation of suspected Alzheimer disease
 - *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025)
@@ -1985,7 +2125,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 **🔺 Which way to give fluid to a dehydrated nursing home resident tonight?**
 
 - *When:* Dose and deliver
-- *Options:* Offer drinks on a schedule / Fluid under the skin / Fluid by vein in the facility / Send to hospital
+- *Options:* Offer drinks on a schedule / Fluid under the skin / Fluid by vein on site or in hospital / Mouth care for comfort only
 - *It depends on:* alertness and swallowing, blood pressure, sodium and kidney tests, heart failure, nurse cover overnight, known wishes
 - *AI today:* Early research
 - *Guidance to check:* PALTmed: acute change of condition
@@ -2038,7 +2178,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pain in serious illness</b> (15)</summary>
+<summary><b>Pain in serious illness</b> (17)</summary>
 
 **🔺 Is worsening pain on high opioid doses disease growth or opioid toxicity?**
 
@@ -2048,6 +2188,16 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* NCCN: adult cancer pain
 - <sub>`geriat-054`, reviewed by an AI specialist</sub>
+
+**🟡 Add extra opioid safeguards when a patient with serious illness is at risk of misuse or diversion?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual checks with storage teaching and naloxone / Small supplies with pill counts and urine tests / Shared care with an addiction team
+- *It depends on:* past alcohol or drug use, others in the home who use drugs, mental illness, prescription record, life expectancy, safe storage
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: adult cancer pain
+- *Documents:* [Recommendations for Preventing Medication Diversion and Misuse in Hospice Care: A Modified…](https://doi.org/10.1016/j.jpainsymman.2021.06.004) (2021)
+- <sub>`geriat-261`, draft</sub>
 
 **🟡 Add an anti-inflammatory drug or a steroid for bone metastasis pain while awaiting radiation?**
 
@@ -2135,6 +2285,15 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *Documents:* [Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](https://doi.org/10.1200/jco.22.02198) (2023)
 - <sub>`geriat-209`, reviewed by an AI specialist</sub>
 
+**🔺 Offer palliative radiation when a patient may have only weeks to live?**
+
+- *When:* Choose treatment
+- *Options:* One short treatment soon / Drugs or a nerve block without radiation / Urgent treatment only for bleeding or spinal cord pressure
+- *It depends on:* function score, expected weeks left, time radiation takes to help, symptom to relieve, pain control on drugs, travel burden
+- *AI today:* Early research
+- *Guidance to check:* ASTRO: palliative radiation for bone metastases
+- <sub>`geriat-263`, draft</sub>
+
 **🟡 How large should the starting dose be when switching from one opioid to another?**
 
 - *When:* Dose and deliver
@@ -2188,6 +2347,20 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
+<summary><b>Paying for long-term care</b> (1)</summary>
+
+**🟡 Which public program for an older adult who needs nursing home level care: PACE, home waiver or nursing home?**
+
+- *When:* Choose treatment
+- *Options:* All-inclusive program (PACE) / Medicaid home care waiver / Medicaid nursing home cover
+- *It depends on:* state and local programs, level of need, income and savings, safe at home with help, willing to change doctors, waiting list
+- *AI today:* Early research
+- *Guidance to check:* CMS: PACE; CMS: home and community-based services
+- <sub>`geriat-268`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Persistent pain in older adults</b> (1)</summary>
 
 **🟡 Which pain drug for osteoarthritis in an older adult with kidney, stomach or heart risk?**
@@ -2203,7 +2376,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pressure injury</b> (8)</summary>
+<summary><b>Pressure injury</b> (9)</summary>
 
 **🟡 Choose a high-grade foam or an air mattress for an older adult at risk of pressure injury?**
 
@@ -2233,6 +2406,16 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 - *AI today:* Human judgment
 - *Guidance to check:* NPIAP: unavoidable pressure injury; State or provincial law: adult protective services
 - <sub>`geriat-216`, reviewed by an AI specialist</sub>
+
+**🟡 Add heel lifts and a preventive foam dressing for an inpatient at high risk of pressure injury?**
+
+- *When:* Risk and prognosis
+- *Options:* Turning and skin care alone / Heel lifts plus foam dressing / Heel lifts, dressing and a pressure-relieving mattress
+- *It depends on:* pressure risk score, hours on a stretcher or in surgery, movement in bed, low blood pressure, leg blood flow, skin redness now
+- *AI today:* Validated tools
+- *Guidance to check:* NPIAP: pressure injury prevention and treatment
+- *Documents:* [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth…](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025)
+- <sub>`geriat-262`, draft</sub>
 
 **🟡 Add a high-protein supplement for a pressure wound that is slow to heal?**
 
@@ -2378,7 +2561,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🔺 Give a time range or best and worst cases when a patient asks how long is left?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Ask what they want to know first / Time range in days, weeks or months / Best, worst and most likely cases / Talk about function and not time
 - *It depends on:* how much the patient wants to know, certainty of the outlook, function trend, decisions or events waiting, who should be present, language and culture
 - *AI today:* Early research
@@ -2388,7 +2571,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🟡 Refer to specialist palliative care, or manage symptoms and goals in the current team?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Specialist referral now / Primary team with palliative skills / Refer at a set trigger
 - *It depends on:* symptom burden, conflict over goals, prognosis, caregiver distress, illness type, clinic access
 - *AI today:* Early research
@@ -2398,7 +2581,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 **🔺 Start a serious illness conversation now with this patient?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Talk this visit / Schedule a planned visit with family / Revisit after a trigger event
 - *It depends on:* life expectancy estimate, function decline, recent admissions, illness type, patient readiness, upcoming treatment
 - *AI today:* Validated tools
@@ -2742,10 +2925,10 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 
 ## Documents behind this page
 
-150 of 255 decisions name a document. When one of these changes, the decisions that use it need another look.
+156 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 78 documents</summary>
+<summary>See all 81 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2755,7 +2938,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 | [20 things: A Choosing Wisely Guide (post-acute and long-term care)](https://paltmed.org/sites/default/files/2025-09/Choosing%20Wisely.pdf) (2025) | PALTmed | 9 | AI opened the full text |
 | [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of Delirium](https://doi.org/10.1176/appi.ajp.25182013) (2025) | APA | 9 | AI saw it only in search results |
 | [The Canadian Coalition for Seniors' Mental Health Canadian Clinical Practice Guidelines for Assessing and Managing Behavioural and Psychological Symptoms of Dementia (BPSD)](https://doi.org/10.5770/cgj.28.820) (2025) | Canadian Coalition for Seniors' Mental Health | 9 | AI opened the full text |
-| [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care](https://doi.org/10.1002/alz.14333) (2025) | Alzheimer's Association | 7 | AI opened the full text |
+| [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care](https://doi.org/10.1002/alz.14333) (2025) | Alzheimer's Association | 8 | AI opened the full text |
 | [Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](https://doi.org/10.1200/jco.22.02198) (2023) | ASCO | 5 | AI read the summary |
 | [Choosing Wisely: 10 Things Physicians and Patients Should Question](https://healthinaging.org/choosing-wisely) | AGS | 4 | AI saw it only in search results |
 | [Management of Dyspnea in Advanced Cancer: ASCO Guideline](https://doi.org/10.1200/jco.20.03465) (2021) | ASCO | 4 | AI read the summary |
@@ -2779,6 +2962,8 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 | [Palliative and End-of-Life Care During Critical Cardiovascular Illness: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001334) (2025) | AHA | 2 | AI opened the full text |
 | [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001371) (2025) | AHA | 2 | AI read the summary |
 | [Patient-Clinician Communication: ASCO Guideline Update](https://doi.org/10.1200/jco-26-00118) (2026) | ASCO | 2 | AI read the summary |
+| [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth Edition](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025) | NPIAP/EPUAP/PPPIA | 2 | AI saw it only in search results |
+| [Recommendations for Preventing Medication Diversion and Misuse in Hospice Care: A Modified Delphi Study](https://doi.org/10.1016/j.jpainsymman.2021.06.004) (2021) | Hospice expert panel | 2 | AI read the summary |
 | [The Management of Major Depressive Disorder: Synopsis of the 2022 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline](https://doi.org/10.7326/m22-1603) (2022) | VA/DoD | 2 | AI read the summary |
 | [The recommendations of a consensus panel for the screening, diagnosis, and treatment of neurogenic orthostatic hypotension and associated supine hypertension](https://doi.org/10.1007/s00415-016-8375-x) (2017) | American Autonomic Society and National Parkinson Foundation panel | 2 | AI opened the full text |
 | [13. Older Adults: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) (2027) | ADA | 1 | AI saw it only in search results |
@@ -2787,6 +2972,7 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 | [42 CFR 483.45 Pharmacy services](https://www.law.cornell.edu/cfr/text/42/483.45) | CMS | 1 | AI saw it only in search results |
 | [ACR Appropriateness Criteria® Dizziness and Ataxia: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.018) (2024) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Head Trauma: 2021 Update](https://doi.org/10.1016/j.jacr.2021.01.006) (2021) | ACR | 1 | AI read the summary |
+| [Can We Make More Accurate Prognoses During Last Days of Life?](https://doi.org/10.1089/jpm.2023.0675) (2024) | Journal of Palliative Medicine authors | 1 | AI read the summary |
 | [Canadian Clinical Guidelines on Social Isolation and Loneliness in Older Adults](https://doi.org/10.5770/cgj.27.772) (2024) | Canadian Coalition for Seniors' Mental Health | 1 | AI opened the full text |
 | [Canadian Guidelines on Alcohol Use Disorder Among Older Adults](https://doi.org/10.5770/cgj.23.425) (2020) | Canadian Coalition for Seniors' Mental Health | 1 | AI read the summary |
 | [Canadian Guidelines on Benzodiazepine Receptor Agonist Use Disorder Among Older Adults Title](https://doi.org/10.5770/cgj.23.419) (2020) | Canadian Coalition for Seniors' Mental Health | 1 | AI read the summary |
@@ -2813,17 +2999,17 @@ AI could help a physician with 219 of these. The other 36 rest on human judgment
 | [Medicare Benefit Policy Manual transmittal R12589BP](https://www.cms.gov/files/document/r12589bp.pdf) (2024) | CMS | 1 | AI saw it only in search results |
 | [Medicare Benefit Policy Manual transmittal R13664BP](https://www.cms.gov/files/document/r13664bp.pdf) | CMS | 1 | AI saw it only in search results |
 | [Medicare and Medicaid Programs; Revisions to Requirements for Discharge Planning for Hospitals](https://www.federalregister.gov/documents/2019/09/30/2019-20732/medicare-and-medicaid-programs-revisions-to-requirements-for-discharge-planning-for-hospitals) (2019) | CMS | 1 | AI saw it only in search results |
+| [Nottingham Hip Fracture Score: longitudinal and multi-assessment](https://doi.org/10.1093/bja/aes187) (2012) | British Journal of Anaesthesia authors | 1 | AI read the summary |
 | [Nutrition strategies for pressure injury management: Implementing the 2019 International Clinical Practice Guideline](https://doi.org/10.1002/ncp.10762) (2022) | Nutrition in Clinical Practice authors | 1 | AI read the summary |
 | [Palliative Care Early in the Care Continuum among Patients with Serious Respiratory Illness: An Official ATS/AAHPM/HPNA/SWHPN Policy Statement](https://doi.org/10.1164/rccm.202207-1262st) (2022) | ATS/AAHPM/HPNA/SWHPN | 1 | AI read the summary |
 | [Palliative Care for Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.24.00542) (2024) | ASCO | 1 | AI read the summary |
 | [Palliative Sedation](https://aahpm.org/advocacy/where-we-stand/palliative-sedation/) (2014) | AAHPM | 1 | AI saw it only in search results |
 | [Physical Therapy Management of Older Adults With Hip Fracture](https://doi.org/10.2519/jospt.2021.0301) (2021) | APTA | 1 | AI read the summary |
 | [Physical and Occupational Therapist Evaluations for Fall Prevention in the Emergency Department: A Geriatric ED Guidelines 2.0 Systematic Review](https://doi.org/10.1111/acem.70201) (2026) | Geriatric ED Guidelines 2.0 | 1 | AI opened the full text |
-| [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth Edition](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025) | NPIAP/EPUAP/PPPIA | 1 | AI saw it only in search results |
-| [Recommendations for Preventing Medication Diversion and Misuse in Hospice Care: A Modified Delphi Study](https://doi.org/10.1016/j.jpainsymman.2021.06.004) (2021) | Hospice expert panel | 1 | AI read the summary |
 | [Repositioning for Pressure Injury Prevention (International Guideline, Fourth Edition)](https://internationalguideline.com/repositioning) (2025) | NPIAP, EPUAP and PPPIA | 1 | AI saw it only in search results |
 | [Salivary Gland Hypofunction and/or Xerostomia Induced by Nonsurgical Cancer Therapies: ISOO/MASCC/ASCO Guideline](https://doi.org/10.1200/jco.21.01208) (2021) | ISOO/MASCC/ASCO | 1 | AI read the summary |
 | [Screening for Cognitive Impairment in Older Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2020.0435) (2020) | USPSTF | 1 | AI read the summary |
+| [Screening for Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2025.9009) (2025) | USPSTF | 1 | AI read the summary |
 | [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024) | AUA/SUFU | 1 | AI read the summary |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Fecal Incontinence](https://www.guidelinecentral.com/guideline/9290/) (2023) | ASCRS | 1 | AI saw it only in search results |
 | [Update on medical management of acute hip fracture](https://www.ccjm.org/content/ccjom/88/4/237.full.pdf) (2021) | Cleveland Clinic Journal of Medicine authors | 1 | AI saw it only in search results |
@@ -2838,6 +3024,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Turn off defibrillator shocks near the end of life? ([Cardiology](cardiology.md))
 - Discharge home with services, or to a rehabilitation or nursing facility? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
 - Choose dialysis or conservative care without dialysis in a frail older adult? ([Nephrology](nephrology.md))
+- Does a monitoring MRI show swelling or microbleeds that require pausing an anti-amyloid antibody? ([Neurology and stroke](neurology-and-stroke.md))
 - Order Alzheimer biomarkers in mild cognitive impairment, and which kind first? ([Neurology and stroke](neurology-and-stroke.md))
 - Repeat drainage or place a tunneled drain for cancer fluid in the belly? ([Oncology](oncology.md))
 - Reduce sulfonylurea or insulin in an older adult with a low A1c? ([Primary care and prevention](primary-care-and-prevention.md))

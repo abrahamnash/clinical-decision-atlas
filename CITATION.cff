@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use the Atlas, please cite it as below."
+title: "Clinical Decision Atlas"
+abstract: "An open map of the decisions clinicians make, and where decision support can help."
+type: dataset
+authors:
+  - family-names: Nash
+    given-names: Abraham
+version: "0.5"
+date-released: "2027-01-02"
+license: CC-BY-4.0
+repository-code: "https://github.com/abrahamnash/clinical-decision-atlas"

@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/critical-care.md)
 
-**240 decisions across 41 clinical problems.** Open a problem to see its decisions, in order of care.
+**264 decisions across 43 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 91 · 🔺 AI informs, physician decides: 148
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 97 · 🔺 AI informs, physician decides: 166
 
-AI could help a physician with 229 of these. The other 11 rest on human judgment.
+AI could help a physician with 250 of these. The other 14 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -48,7 +48,17 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Acute kidney injury</b> (5)</summary>
+<summary><b>Acute kidney injury</b> (6)</summary>
+
+**🟡 Start a kidney protection plan when a urine marker predicts kidney injury within days?**
+
+- *When:* Risk and prognosis
+- *Options:* start the full plan of drug review, guided fluids and close checks / usual care with daily creatinine / repeat the marker in hours
+- *It depends on:* urine marker result, shock or sepsis, recent major surgery, kidney-harming drugs, baseline eGFR, urine output
+- *AI today:* Validated tools
+- *Guidance to check:* NKF: KDOQI commentary on acute kidney injury
+- *Documents:* [Feasibility Assessment of a Biomarker-Guided Kidney-Sparing Sepsis Bundle: The Limiting Acute…](https://doi.org/10.1097/CCE.0000000000000961) (2023)
+- <sub>`critic-245`, draft</sub>
 
 **🔺 Start dialysis now without an emergency trigger, or watch and wait?**
 
@@ -165,7 +175,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Acute respiratory distress syndrome</b> (16)</summary>
+<summary><b>Acute respiratory distress syndrome</b> (18)</summary>
 
 **🟡 Is new shadowing in both lungs respiratory distress syndrome, heart failure, or another treatable disease?**
 
@@ -175,6 +185,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ATS: ARDS global definition
 - <sub>`critic-003`, reviewed by an AI specialist</sub>
+
+**🔺 Is survival likely enough to accept a referred patient for an external artificial lung (ECMO)?**
+
+- *When:* Risk and prognosis
+- *Options:* accept and send a retrieval team / advise further ventilator steps and review in hours / decline and support local talks on goals
+- *It depends on:* age and function before illness, immune suppression, days ventilated and cause of lung failure, oxygen level on current settings, prone positioning and muscle relaxant already tried, other organ failure, recent brain bleed or other bar to blood thinners
+- *AI today:* Validated tools
+- *Guidance to check:* ELSO: adult respiratory failure
+- *Documents:* [Predicting survival after extracorporeal membrane oxygenation for severe acute respiratory…](https://doi.org/10.1164/rccm.201311-2023OC) (2014); [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery…](https://doi.org/10.1097/mat.0000000000002707) (2026)
+- <sub>`critic-247`, draft</sub>
 
 **🔺 Drain, or watch, air found around the lung of a ventilated patient?**
 
@@ -320,12 +340,21 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Guidance to check:* AARC: patient-ventilator assessment
 - <sub>`critic-090`, reviewed by an AI specialist</sub>
 
+**🔺 Change treatment when a heart scan shows right heart strain in severe lung injury?**
+
+- *When:* Monitor
+- *Options:* lower airway pressure and carbon dioxide / turn prone / add a vasopressor or inhaled lung vessel dilator / scan for a lung clot first
+- *It depends on:* right heart size on echo, driving and plateau pressure, carbon dioxide and pH, oxygenation ratio, vasopressor dose, chance of a lung clot
+- *AI today:* Early research
+- *Guidance to check:* SCCM: critical care ultrasonography; ATS: management of ARDS
+- <sub>`critic-256`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Acute respiratory failure</b> (12)</summary>
+<summary><b>Acute respiratory failure</b> (16)</summary>
 
-**🟡 Order an arterial blood gas when the oximeter looks fine but the patient does not?**
+**🔺 Order an arterial blood gas when the oximeter looks fine but the patient does not?**
 
 - *When:* Choose tests
 - *Options:* Arterial blood gas with co-oximetry / Move or change the probe and recheck / Continue and trend
@@ -333,6 +362,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: pulse oximeter accuracy
 - <sub>`critic-091`, reviewed by an AI specialist</sub>
+
+**🔺 Delay intubation to treat shock first when collapse at induction is likely?**
+
+- *When:* Risk and prognosis
+- *Options:* start a vasopressor or fluid then intubate / intubate now with a vasopressor running / bridge with mask or high-flow oxygen while treating shock / awake intubation
+- *It depends on:* blood pressure and heart rate, vasopressor need, right heart function, oxygen level, blood pH, time the airway can wait
+- *AI today:* Early research
+- *Guidance to check:* SCCM: rapid sequence intubation in the critically ill adult
+- *Documents:* [Peri-intubation Cardiovascular Collapse in Patients Who Are Critically Ill: Insights from the…](https://doi.org/10.1164/rccm.202111-2575OC) (2022)
+- <sub>`critic-249`, draft</sub>
 
 **🔺 Ask an awake patient on high-flow oxygen to lie prone, or intubate?**
 
@@ -407,8 +446,27 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Options:* High-flow nasal oxygen / CPAP or mask pressure support / Helmet support where staff are trained / Standard oxygen with close review
 - *It depends on:* likely cause such as heart failure or pneumonia, breathing effort, oxygenation ratio, alertness and secretions, immune suppression, blood pressure
 - *AI today:* Early research
-- *Guidance to check:* ATS: noninvasive ventilation for acute respiratory failure; ACP: high-flow nasal oxygen
+- *Guidance to check:* ATS: noninvasive respiratory support; ACP: high-flow nasal oxygen
+- *Documents:* [Noninvasive respiratory support for adult patients with acute respiratory failure: an official…](https://doi.org/10.1093/ajrccm/aamag302) (2026)
 - <sub>`critic-096`, reviewed by an AI specialist</sub>
+
+**🔺 Use a video or a direct laryngoscope for the first intubation attempt in ICU?**
+
+- *When:* Choose treatment
+- *Options:* video with a stylet or bougie / direct with video ready / flexible scope with the patient awake
+- *It depends on:* operator experience, difficult airway signs, blood or vomit in the airway, neck movement, oxygen reserve, devices at the bedside
+- *AI today:* Early research
+- *Guidance to check:* ASA: difficult airway management
+- <sub>`critic-258`, draft</sub>
+
+**🔺 Scope out mucus, or try suction and physiotherapy first, when a ventilated lung lobe collapses?**
+
+- *When:* Choose treatment
+- *Options:* check the tube, then suction and physiotherapy / bronchoscopy now / physiotherapy now and bronchoscopy if no better in hours
+- *It depends on:* size and speed of oxygen drop, breathing tube position, airway gas pattern on X-ray, cough strength, brain pressure, platelets
+- *AI today:* Early research
+- *Guidance to check:* AARC: airway clearance in hospitalized patients
+- <sub>`critic-267`, draft</sub>
 
 **🟡 Which oxygen saturation target for this adult on oxygen or a ventilator?**
 
@@ -418,6 +476,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AARC: oxygen use in acute care
 - <sub>`critic-097`, reviewed by an AI specialist</sub>
+
+**🔺 Which way to give oxygen just before emergency intubation?**
+
+- *When:* Dose and deliver
+- *Options:* mask pressure support / high-flow nasal oxygen / standard mask when neither is safe or ready
+- *It depends on:* oxygenation ratio, alertness, vomiting risk, face injury or secretions, equipment at the bedside, right heart function
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive respiratory support
+- *Documents:* [Noninvasive respiratory support for adult patients with acute respiratory failure: an official…](https://doi.org/10.1093/ajrccm/aamag302) (2026)
+- <sub>`critic-257`, draft</sub>
 
 **🔺 How to help a restless patient who keeps pulling off the breathing mask?**
 
@@ -483,7 +551,17 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Cardiac arrest aftercare</b> (8)</summary>
+<summary><b>Cardiac arrest aftercare</b> (9)</summary>
+
+**🔺 Transfer a comatose cardiac arrest survivor to a cardiac arrest center now, later or not at all?**
+
+- *When:* Triage
+- *Options:* transfer now / stabilize then transfer / treat locally with remote specialist advice (an early guess at brain recovery alone must not block transfer)
+- *It depends on:* ST elevation on ECG and likely cause, witnessed arrest and rhythm, minutes to pulse, shock, function before arrest, known treatment limits, transport time
+- *AI today:* Early research
+- *Guidance to check:* AHA: cardiac arrest systems of care
+- *Documents:* [Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary…](https://doi.org/10.1161/cir.0000000000001378) (2025)
+- <sub>`critic-246`, draft</sub>
 
 **🔺 Order head-to-pelvis CT early when the cause of cardiac arrest is unknown?**
 
@@ -497,7 +575,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 
 **🔺 Judge the brain outlook now, or wait and test more, in coma after cardiac arrest?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* wait for sedation to clear and re-examine / complete several test types then meet the family / continue support and retest when results conflict
 - *It depends on:* hours since arrest, sedative and paralytic clearance, pupil and corneal reflexes, EEG pattern, blood marker of nerve injury, CT or MRI findings
 - *AI today:* Early research
@@ -679,7 +757,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Clot prevention</b> (3)</summary>
+<summary><b>Clot prevention</b> (4)</summary>
 
 **🟡 Give blood thinner injections to prevent clots, or use compression devices for now?**
 
@@ -700,6 +778,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Guidance to check:* SCCM: liver failure in the ICU; AASLD: vascular liver disorders and procedural bleeding
 - *Documents:* [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU:…](https://doi.org/10.1097/ccm.0000000000004192) (2020)
 - <sub>`critic-118`, reviewed by an AI specialist</sub>
+
+**🟡 Hold preventive heparin before a bedside tracheostomy or other ICU procedure?**
+
+- *When:* Prevent and screen
+- *Options:* give on time / skip one dose and restart the same day / use compression devices until safe
+- *It depends on:* procedure bleeding risk, clot history, time of last dose, kidney function, platelets, doses already missed
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-266`, draft</sub>
 
 **🔺 Which change when a new clot forms despite preventive heparin in ICU?**
 
@@ -736,7 +823,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 
 **🔺 Move a patient with worsening cell therapy side effects to ICU before organs fail?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* ICU now / monitored oncology bed with timed review / ward with oncology team review
 - *It depends on:* side effect grade, blood pressure after fluid, oxygen need, alertness score, days since infusion, response to first drugs
 - *AI today:* Early research
@@ -1062,7 +1149,41 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>ICU entry and exit</b> (9)</summary>
+<summary><b>ICU bed shortage</b> (3)</summary>
+
+**🔺 Which ICU patient to move out tonight when a sicker one needs the bed?**
+
+- *When:* Risk and prognosis
+- *Options:* move the lowest-risk patient to step-down / treat the new patient where they are with ICU staff / transfer the new patient to another hospital / open an extra staffed bed
+- *It depends on:* readmission risk of each patient, hours off vasopressors, airway and secretion needs, ward nurse staffing, step-down beds, treatment limits
+- *AI today:* Early research
+- *Guidance to check:* SCCM: ICU admission, discharge and triage
+- <sub>`critic-253`, draft</sub>
+
+**🔺 Use predicted survival to choose who gets the last ICU bed under crisis standards?**
+
+- *When:* Risk and prognosis
+- *Options:* independent triage team decides with a survival score / transfer or open overflow space first / first come, first served / random choice between equals
+- *It depends on:* chance of surviving with ICU care, chance without it, reversible illness, patient's wishes, state crisis rules, score bias by race or disability, beds elsewhere
+- *AI today:* Early research
+- *Guidance to check:* SCCM: allocation of critical care resources in crisis shortages
+- *Documents:* [Society of Critical Care Medicine Guidelines for the Allocation of Critical Care Resources to…](https://doi.org/10.1097/CCM.0000000000006998) (2026)
+- <sub>`critic-254`, draft</sub>
+
+**🔺 Keep or reassign a ventilator when a patient is not improving and others are waiting in a crisis?**
+
+- *When:* Monitor
+- *Options:* keep with a set review time / independent triage team reviews for reassignment / transfer or find another device / move to comfort care if the patient would want it
+- *It depends on:* crisis standards formally active, organ failure trend, days since start, outlook of those waiting, patient's wishes, transfer options, appeal process
+- *AI today:* Human judgment
+- *Guidance to check:* SCCM: allocation of critical care resources in crisis shortages
+- *Documents:* [Society of Critical Care Medicine Guidelines for the Allocation of Critical Care Resources to…](https://doi.org/10.1097/CCM.0000000000006998) (2026)
+- <sub>`critic-255`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>ICU entry and exit</b> (13)</summary>
 
 **🔺 Move a deteriorating ward patient to ICU now, or treat on the ward with early review?**
 
@@ -1111,6 +1232,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Guidance to check:* Critical Care Societies Collaborative: routine ICU tests
 - <sub>`critic-147`, reviewed by an AI specialist</sub>
 
+**🔺 Take an unstable ventilated patient to the scanner now, or use bedside tests?**
+
+- *When:* Choose tests
+- *Options:* scan now with a full escort / bedside ultrasound or X-ray instead / stabilize first and recheck within hours / treat without a scan
+- *It depends on:* vasopressor dose and trend, oxygen and pressure needs, what the scan could change, bedside ultrasound findings, escort team, time away from ICU
+- *AI today:* Early research
+- *Guidance to check:* SCCM: transport of critically ill patients
+- <sub>`critic-259`, draft</sub>
+
 **🟡 Get a ventilated patient sitting or standing today, or wait?**
 
 - *When:* Choose treatment
@@ -1149,10 +1279,37 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Documents:* [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in…](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024)
 - <sub>`critic-149`, reviewed by an AI specialist</sub>
 
+**🟡 Book thinking, mood and school follow-up for a child leaving intensive care?**
+
+- *When:* Hand over and follow up
+- *Options:* ICU follow-up clinic / rehabilitation and development referral / primary care check with a school plan
+- *It depends on:* age, days ventilated, brain injury or arrest, new loss of function, delirium or drug withdrawal, family stress
+- *AI today:* Early research
+- *Guidance to check:* SCCM: post-intensive care syndrome
+- <sub>`critic-262`, draft</sub>
+
+**🟡 Arrange help for a relative in distress during or after a patient's ICU stay?**
+
+- *When:* Hand over and follow up
+- *Options:* ICU diary and planned follow-up call / mental health referral / bereavement service after a death / same-day crisis care
+- *It depends on:* past mental illness, sudden or traumatic event, role in decisions, sleep loss or panic, thoughts of suicide, support at home
+- *AI today:* Early research
+- *Guidance to check:* SCCM: family-centered care
+- <sub>`critic-263`, draft</sub>
+
+**🟡 Restart usual heart and blood pressure medicines before leaving ICU, or wait?**
+
+- *When:* Hand over and follow up
+- *Options:* restart one at a time now / send a dated restart plan to the ward / leave stopped until follow-up
+- *It depends on:* blood pressure trend, hours off vasopressors, kidney function, potassium, reason for each medicine, swallowing
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-264`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>ICU infection</b> (9)</summary>
+<summary><b>ICU infection</b> (10)</summary>
 
 **🟡 Give preventive mouth, gut or inhaled antibiotics to ventilated patients?**
 
@@ -1162,6 +1319,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* SHEA: ventilator-associated pneumonia prevention
 - <sub>`critic-150`, reviewed by an AI specialist</sub>
+
+**🟡 Choose a breathing tube with suction above the cuff when long ventilation is expected?**
+
+- *When:* Prevent and screen
+- *Options:* suction tube at first intubation / standard tube / keep the current tube and use other prevention steps
+- *It depends on:* expected ventilator days, tube already in place, airway difficulty, airway size, local pneumonia rate, tube in stock
+- *AI today:* Early research
+- *Guidance to check:* SHEA: ventilator-associated pneumonia prevention
+- <sub>`critic-265`, draft</sub>
 
 **🟡 Take a simple tube sample or a bronchoscopy sample for suspected ventilator pneumonia?**
 
@@ -1284,6 +1450,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: nutrition support in adult critical illness
 - *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
+- *Also faced in:* [Nutrition and obesity medicine](nutrition-and-obesity-medicine.md)
 - <sub>`critic-159`, reviewed by an AI specialist</sub>
 
 **🟡 Start tube feeding while the patient is still on vasopressors?**
@@ -1304,6 +1471,20 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`critic-160`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>ICU research consent</b> (1)</summary>
+
+**🔺 Enroll a critically ill patient who cannot consent in a trial?**
+
+- *When:* Choose treatment
+- *Options:* ask the surrogate / use the approved emergency exception / wait until the patient can decide / do not enroll
+- *It depends on:* chance of regaining capacity, surrogate available, risk and likely benefit, time window, earlier stated wishes, ethics board terms
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: exception from informed consent in emergency research
+- <sub>`critic-260`, draft</sub>
 
 </details>
 
@@ -1352,7 +1533,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Limits of treatment</b> (11)</summary>
+<summary><b>Limits of treatment</b> (12)</summary>
 
 **🔺 Set a no-resuscitation or no-intubation order for this admission?**
 
@@ -1460,6 +1641,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Documents:* [Ethical and Policy Considerations in Organ Donation after Circulatory Determination of Death](https://www.thoracic.org/statements/resources/hcpeeolc/Ethical-and-Policy-Considerations-in-DCDD.pdf) (2012)
 - <sub>`critic-170`, reviewed by an AI specialist</sub>
 
+**🔺 Move a dying ICU patient home or to hospice before life support stops?**
+
+- *When:* Hand over and follow up
+- *Options:* stay in ICU with comfort care / palliative care unit or ward / hospice house / home with a hospice and transport team
+- *It depends on:* patient's wishes, likely survival time after stopping, ventilator and vasopressor needs, travel distance, symptom support at home, family readiness
+- *AI today:* Human judgment
+- *Guidance to check:* SCCM: adult end-of-life care in the ICU; ATS: palliative care for respiratory diseases and critical illness
+- <sub>`critic-261`, draft</sub>
+
 </details>
 
 <details>
@@ -1560,7 +1750,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pediatric sepsis</b> (8)</summary>
+<summary><b>Pediatric sepsis</b> (9)</summary>
 
 **🔺 Does this child with infection have organ dysfunction that makes it sepsis needing ICU care?**
 
@@ -1571,6 +1761,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Guidance to check:* SCCM: pediatric sepsis criteria; SCCM: Surviving Sepsis Campaign pediatric guidelines
 - *Documents:* [Executive Summary: Surviving Sepsis Campaign International Guidelines for the Management of…](https://discovery.ucl.ac.uk/id/eprint/10224105/1/Peters_SSC%20Children%27s%20Manuscript%20EXEC%20SUM_R1%20CLEAN_28Jan2026.pdf) (2026); [Surviving Sepsis Campaign Children's Guidelines](https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-pediatric-guidelines) (2026)
 - <sub>`critic-060`, reviewed by an AI specialist</sub>
+
+**🔺 Move a child in septic shock to an ECMO center early, before drugs have failed?**
+
+- *When:* Risk and prognosis
+- *Options:* transfer now / send a retrieval team to assess / stay with hourly review and the center on the phone
+- *It depends on:* vasopressor dose and trend, lactate trend, heart function on echo, oxygen need, immune suppression or cancer, travel time and team
+- *AI today:* Early research
+- *Guidance to check:* SCCM: Surviving Sepsis Campaign pediatric guidelines; ELSO: pediatric cardiac failure support
+- <sub>`critic-252`, draft</sub>
 
 **🔺 Give fluid boluses to a child with sepsis when intensive care is hours away?**
 
@@ -1777,7 +1976,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Septic shock</b> (18)</summary>
+<summary><b>Septic shock</b> (19)</summary>
 
 **🔺 Act on an AI sepsis flag in an adult before the team suspects infection?**
 
@@ -1801,12 +2000,21 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 
 **🔺 Does sepsis in pregnancy or after birth need ICU and early delivery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* ICU without delivery / deliver after stabilizing / high-dependency obstetric care
 - *It depends on:* gestation, source, lactate, blood pressure, fetal tracing, uterine infection
 - *AI today:* Early research
 - *Guidance to check:* SMFM: sepsis during pregnancy and the puerperium; ACOG: critical care in pregnancy
 - <sub>`critic-038`, reviewed by an AI specialist</sub>
+
+**🔺 Set a ceiling on vasopressors when shock worsens on three drugs?**
+
+- *When:* Risk and prognosis
+- *Options:* keep raising with a set review time / hold at a ceiling without new support / refer for mechanical support / comfort-focused care
+- *It depends on:* combined vasopressor dose and trend, lactate trend, reversible cause or source still to treat, organs failing, limb or gut ischemia, patient's wishes
+- *AI today:* Early research
+- *Guidance to check:* ATS: potentially inappropriate treatments in ICUs; SCCM: adult end-of-life care in the ICU
+- <sub>`critic-251`, draft</sub>
 
 **🟡 Add albumin when a septic patient has already had large volumes of crystalloid?**
 
@@ -2253,8 +2461,8 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 **🔺 Add a macrolide or a fluoroquinolone to the first antibiotic in severe pneumonia?**
 
 - *When:* Choose treatment
-- *Options:* Beta-lactam plus macrolide / Beta-lactam plus fluoroquinolone / Beta-lactam plus doxycycline when both are unsafe
-- *It depends on:* QT interval, Legionella exposure, drug allergy, myasthenia, recent antibiotics, aortic aneurysm
+- *Options:* Beta-lactam plus macrolide / Beta-lactam plus fluoroquinolone / Infectious disease advice on a substitute when both are unsafe
+- *It depends on:* QT interval, Legionella exposure, drug allergy, myasthenia, recent antibiotics, aortic aneurysm, shock or ventilator need
 - *AI today:* Early research
 - *Guidance to check:* ATS: community-acquired pneumonia
 - <sub>`critic-228`, reviewed by an AI specialist</sub>
@@ -2273,9 +2481,9 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Status epilepticus</b> (6)</summary>
+<summary><b>Status epilepticus</b> (7)</summary>
 
-**🟡 Does the bedside EEG show ongoing silent seizures needing treatment escalation?**
+**🔺 Does the bedside EEG show ongoing silent seizures needing treatment escalation?**
 
 - *When:* Diagnose
 - *Options:* escalate antiseizure drugs / continue monitoring / expert EEG review
@@ -2284,6 +2492,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Guidance to check:* NCS: status epilepticus; ACNS: critical care EEG
 - *Documents:* [510(k) K223504: Ceribell Status Epilepticus Monitor](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223504.pdf) (2023)
 - <sub>`critic-044`, reviewed by an AI specialist</sub>
+
+**🟡 Stop brain wave (EEG) monitoring after the first hour, or keep it on because seizures are likely?**
+
+- *When:* Risk and prognosis
+- *Options:* stop after a low-risk first hour / continue for a day or more / stop and repeat a short recording if anything changes
+- *It depends on:* seizure before monitoring, periodic or sharp discharges, alertness, acute brain injury, sedatives being lowered, monitors available
+- *AI today:* Validated tools
+- *Guidance to check:* ACNS: critical care EEG
+- *Documents:* [Assessment of the Validity of the 2HELPS2B Score for Inpatient Seizure Risk Prediction](https://doi.org/10.1001/jamaneurol.2019.4656) (2020)
+- <sub>`critic-250`, draft</sub>
 
 **🔺 Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first?**
 
@@ -2435,7 +2653,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Ventilator weaning</b> (10)</summary>
+<summary><b>Ventilator weaning</b> (12)</summary>
 
 **🟡 Order a scope or X-ray swallow test before eating after long intubation?**
 
@@ -2455,6 +2673,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`critic-240`, reviewed by an AI specialist</sub>
+
+**🔺 Is reintubation likely enough to start mask support straight after removing the breathing tube?**
+
+- *When:* Risk and prognosis
+- *Options:* preventive mask support / preventive high-flow oxygen / mask support alternating with high-flow oxygen / standard oxygen with close watch
+- *It depends on:* age, heart or lung disease, carbon dioxide during the breathing trial, cough and secretions, failed trials, body mass, days ventilated
+- *AI today:* Early research
+- *Guidance to check:* ATS: noninvasive respiratory support; ATS: liberation from mechanical ventilation
+- *Documents:* [Noninvasive respiratory support for adult patients with acute respiratory failure: an official…](https://doi.org/10.1093/ajrccm/aamag302) (2026); [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College…](https://doi.org/10.1016/j.chest.2016.10.036) (2017)
+- <sub>`critic-248`, draft</sub>
 
 **🔺 Do a tracheostomy early after severe brain injury, or try extubation?**
 
@@ -2502,6 +2730,15 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 - *Documents:* [An Official American Thoracic Society/American College of Chest Physicians Clinical Practice…](https://doi.org/10.1164/rccm.201610-2075st) (2017); [Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator…](https://doi.org/10.1164/rccm.202204-0795so) (2023)
 - <sub>`critic-243`, reviewed by an AI specialist</sub>
 
+**🟡 Drain a simple fluid collection around the lung to help a ventilated patient wean?**
+
+- *When:* Choose treatment
+- *Options:* remove fluid with a diuretic first / drain under ultrasound / leave and rescan
+- *It depends on:* size on ultrasound, oxygenation ratio, failed breathing trials, fluid balance, fever, platelets and clotting
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`critic-268`, draft</sub>
+
 **🟡 Which kind and length of breathing trial before extubation?**
 
 - *When:* Dose and deliver
@@ -2536,10 +2773,10 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 
 ## Documents behind this page
 
-144 of 240 decisions name a document. When one of these changes, the decisions that use it need another look.
+154 of 264 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 80 documents</summary>
+<summary>See all 86 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2555,13 +2792,14 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 | [A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU](https://doi.org/10.1097/ccm.0000000000006574) (2025) | SCCM | 4 | AI read the summary |
 | [A management algorithm for patients with intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC)](https://doi.org/10.1007/s00134-019-05805-9) (2019) | SIBICC | 4 | AI opened the full text |
 | [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU (Part II)](https://sccm.org/Clinical-Resources/Guidelines/Guidelines/Guidelines-for-the-Management-of-Liver-Failure-2) (2023) | SCCM | 4 | AI saw it only in search results |
+| [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College of Chest Physicians/American Thoracic Society Clinical Practice Guideline: Inspiratory Pressure Augmentation During Spontaneous Breathing Trials, Protocols Minimizing Sedation, and Noninvasive Ventilation Immediately After Extubation](https://doi.org/10.1016/j.chest.2016.10.036) (2017) | CHEST/ATS | 4 | AI read the summary |
 | [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001380) (2025) | AHA | 4 | AI read the summary |
 | [2022 Society of Critical Care Medicine Clinical Practice Guidelines on Prevention and Management of Pain, Agitation, Neuromuscular Blockade, and Delirium in Critically Ill Pediatric Patients With Consideration of the ICU Environment and Early Mobility](https://doi.org/10.1097/pcc.0000000000002873) (2022) | SCCM | 3 | AI read the summary |
 | [Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001133) (2023) | AHA | 3 | AI read the summary |
 | [Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://sccm.org/clinical-resources/guidelines/guidelines/clinical-practice-guidelines-on-adult-end-of-life-care-in-the-icu) (2025) | SCCM | 3 | AI read the summary |
 | [Intra-abdominal Hypertension and the Abdominal Compartment Syndrome: Updated Consensus Definitions and Clinical Practice Guidelines](https://www.wsacs.org/wp-content/uploads/2021/04/2013-Guidelines-slide-set.pdf) (2013) | WSACS | 3 | AI saw it only in search results |
 | [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease (AKD): Public Review Draft](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026) | KDIGO | 3 | AI opened the full text |
-| [Liberation From Mechanical Ventilation in Critically Ill Adults: An Official American College of Chest Physicians/American Thoracic Society Clinical Practice Guideline: Inspiratory Pressure Augmentation During Spontaneous Breathing Trials, Protocols Minimizing Sedation, and Noninvasive Ventilation Immediately After Extubation](https://doi.org/10.1016/j.chest.2016.10.036) (2017) | CHEST/ATS | 3 | AI read the summary |
+| [Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1093/ajrccm/aamag302) (2026) | ATS | 3 | AI read the summary |
 | [2024 Focused Update: Guidelines on Use of Corticosteroids in Sepsis, Acute Respiratory Distress Syndrome, and Community-Acquired Pneumonia](https://doi.org/10.1097/ccm.0000000000006172) (2024) | SCCM | 2 | AI read the summary |
 | [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 2 | AI read the summary |
 | [AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation](https://doi.org/10.4187/respcare.11735) (2024) | AARC | 2 | AI read the summary |
@@ -2569,6 +2807,7 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 | [Consensus-Based Guidelines for the Recognition, Diagnosis, and Management of Hemophagocytic Lymphohistiocytosis in Critically Ill Children and Adults](https://doi.org/10.1097/ccm.0000000000005361) (2022) | Histiocyte Society, endorsed by SCCM | 2 | AI read the summary |
 | [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019) | ACOG | 2 | AI saw it only in search results |
 | [ELSO 2025 Narrative Guideline on Pregnant and Peripartum Extracorporeal Membrane Oxygenation](https://www.ovid.com/jnls/asaiojournal/fulltext/10.1097/mat.0000000000002556~elso-2025-narrative-guideline-on-pregnant-and-peripartum) (2025) | ELSO | 2 | AI saw it only in search results |
+| [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery Cardiac Society Consensus on Key Issues and Practical Recommendations](https://doi.org/10.1097/mat.0000000000002707) (2026) | ERAS Cardiac Society | 2 | AI read the summary |
 | [Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator Liberation, A Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) Network Document](https://doi.org/10.1164/rccm.202204-0795so) (2023) | PALISI | 2 | AI opened the full text |
 | [Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients](https://doi.org/10.1007/s12028-020-00959-7) (2020) | NCS | 2 | AI opened the full text |
 | [Guidelines for the Management of Adult Acute and Acute-on-Chronic Liver Failure in the ICU: Cardiovascular, Endocrine, Hematologic, Pulmonary, and Renal Considerations](https://doi.org/10.1097/ccm.0000000000004192) (2020) | SCCM | 2 | AI saw it only in search results |
@@ -2576,9 +2815,11 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 | [Hot off the presses: Bullet Points for the 2026 Updated Surviving Sepsis Campaign Guidelines](https://em.umaryland.edu/educational_pearls/5041) (2026) | University of Maryland Emergency Medicine | 2 | AI saw it only in search results |
 | [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://doi.org/10.2337/dci24-0032) (2024) | ADA with EASD, JBDS, AACE and DTS | 2 | AI read the summary |
 | [Management of Serious/Life-threatening Bleeding and Urgent Surgery in Patients Taking Oral Anticoagulant Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2026.11.048) (2026) | CHEST | 2 | AI read the summary |
+| [Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001378) (2025) | AHA | 2 | AI read the summary |
 | [Research Needs for Inpatient Management of Severe Alcohol Withdrawal Syndrome: An Official American Thoracic Society Research Statement](https://doi.org/10.1164/rccm.202108-1845st) (2021) | ATS | 2 | AI read the summary |
 | [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in Critically Ill Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024) | SCCM and ASHP | 2 | AI saw it only in search results |
 | [Society of Critical Care Medicine Guidelines for the Administration of Neuromuscular Blockade in Adults With Acute Respiratory Distress Syndrome](https://doi.org/10.1097/ccm.0000000000007002) (2026) | SCCM | 2 | AI read the summary |
+| [Society of Critical Care Medicine Guidelines for the Allocation of Critical Care Resources to Adults During Crisis-Level Shortages](https://doi.org/10.1097/CCM.0000000000006998) (2026) | SCCM | 2 | AI read the summary |
 | [Society of Critical Care Medicine Guidelines on Adult Critical Care Ultrasonography: Focused Update 2024](https://doi.org/10.1097/ccm.0000000000006530) (2025) | SCCM | 2 | AI read the summary |
 | [Society of Critical Care Medicine Guidelines on Recognizing and Responding to Clinical Deterioration Outside the ICU: 2023](https://doi.org/10.1097/ccm.0000000000006072) (2024) | SCCM | 2 | AI read the summary |
 | [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
@@ -2594,15 +2835,16 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: prophylaxis for hospitalized and nonhospitalized medical patients](https://doi.org/10.1182/bloodadvances.2018022954) (2018) | ASH | 1 | AI read the summary |
 | [An Official American Thoracic Society/American College of Chest Physicians Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults. Rehabilitation Protocols, Ventilator Liberation Protocols, and Cuff Leak Tests](https://doi.org/10.1164/rccm.201610-2075st) (2017) | ATS/CHEST | 1 | AI read the summary |
 | [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024) | AAAAI/ACAAI | 1 | AI read the summary |
+| [Assessment of the Validity of the 2HELPS2B Score for Inpatient Seizure Risk Prediction](https://doi.org/10.1001/jamaneurol.2019.4656) (2020) | JAMA Neurology study | 1 | AI read the summary |
 | [Best Practices Guidelines: The Management of Traumatic Brain Injury](https://ww2.facs.org/media/vgfgjpfk/best-practices-guidelines-traumatic-brain-injury.pdf) (2024) | ACS | 1 | AI read the summary |
 | [Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/civ933) (2016) | IDSA | 1 | AI read the summary |
 | [Clinical practice guidelines for the diagnosis and management of intravascular catheter-related infection: 2009 Update by the Infectious Diseases Society of America](https://doi.org/10.1086/599376) (2009) | IDSA | 1 | AI read the summary |
 | [Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202507-1692st) (2026) | ATS | 1 | AI read the summary |
 | [Education and Ethical Guidance for Organ Donation at the End-of-Life: An Ethical Guidance Statement from the Neurocritical Care Society](https://doi.org/10.1007/s12028-026-02619-8) (2026) | NCS | 1 | AI read the summary |
-| [Ethical Challenges of Extracorporeal Membrane Oxygenation: Enhanced Recovery After Surgery Cardiac Society Consensus on Key Issues and Practical Recommendations](https://doi.org/10.1097/mat.0000000000002707) (2026) | ERAS Cardiac Society | 1 | AI read the summary |
 | [Ethical and Policy Considerations in Organ Donation after Circulatory Determination of Death](https://www.thoracic.org/statements/resources/hcpeeolc/Ethical-and-Policy-Considerations-in-DCDD.pdf) (2012) | ATS, ISHLT, SCCM, AOPO and UNOS | 1 | AI saw it only in search results |
 | [European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain-Barré syndrome](https://doi.org/10.1111/ene.16073) (2023) | EAN/Peripheral Nerve Society | 1 | AI read the summary |
 | [Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults: Report of the Guideline Committee of the American Epilepsy Society](https://doi.org/10.5698/1535-7597-16.1.48) (2016) | AES | 1 | AI read the summary |
+| [Feasibility Assessment of a Biomarker-Guided Kidney-Sparing Sepsis Bundle: The Limiting Acute Kidney Injury Progression In Sepsis Trial](https://doi.org/10.1097/CCE.0000000000000961) (2023) | LAPIS trial | 1 | AI read the summary |
 | [From Guideline to Lifeline: Turning Status Epilepticus Management Evidence Into Improved Outcomes](https://doi.org/10.1177/15357597251389974) (2026) | Epilepsy Currents | 1 | AI opened the full text |
 | [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 1 | AI read the summary |
 | [Guidelines for Neuroprognostication in Critically Ill Adults with Status Epilepticus](https://doi.org/10.1007/s12028-025-02425-8) (2026) | NCS | 1 | AI read the summary |
@@ -2613,8 +2855,9 @@ AI could help a physician with 229 of these. The other 11 rest on human judgment
 | [Management of Immune-Related Adverse Events in Patients Treated With Chimeric Antigen Receptor T-Cell Therapy: ASCO Guideline](https://doi.org/10.1200/jco.21.01992) (2021) | ASCO | 1 | AI read the summary |
 | [Management of the Potential Organ Donor in the ICU](https://www.sccm.org/clinical-resources/guidelines/guidelines/management-of-the-potential-organ-donor-in-the-icu) (2015) | SCCM, ACCP and AOPO | 1 | AI saw it only in search results |
 | [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001371) (2025) | AHA | 1 | AI read the summary |
-| [Part 4: Systems of Care: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001378) (2025) | AHA | 1 | AI read the summary |
 | [Pediatric Trauma Society/American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma clinical protocol for pediatric massive hemorrhage](https://doi.org/10.1097/ta.0000000000005262) (2026) | Pediatric Trauma Society, AAST and ACS | 1 | AI saw it only in search results |
+| [Peri-intubation Cardiovascular Collapse in Patients Who Are Critically Ill: Insights from the INTUBE Study](https://doi.org/10.1164/rccm.202111-2575OC) (2022) | INTUBE study | 1 | AI read the summary |
+| [Predicting survival after extracorporeal membrane oxygenation for severe acute respiratory failure. The Respiratory Extracorporeal Membrane Oxygenation Survival Prediction (RESP) score](https://doi.org/10.1164/rccm.201311-2023OC) (2014) | ELSO registry study | 1 | AI read the summary |
 | [Respiratory Management of Patients With Neuromuscular Weakness: An American College of Chest Physicians Clinical Practice Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2023.03.011) (2023) | CHEST | 1 | AI read the summary |
 | [Society of Critical Care Medicine Clinical Practice Guidelines for Rapid Sequence Intubation in the Critically Ill Adult Patient](https://doi.org/10.1097/ccm.0000000000006000) (2023) | SCCM | 1 | AI read the summary |
 | [Society of Critical Care Medicine Guidelines for the Treatment of Heat Stroke](https://journals.lww.com/ccmjournal/fulltext/2025/02000/society_of_critical_care_medicine_guidelines_for.22.aspx) (2025) | SCCM | 1 | AI saw it only in search results |

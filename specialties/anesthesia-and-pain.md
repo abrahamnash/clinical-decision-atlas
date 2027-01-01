@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/anesthesia-and-pain.md)
 
-**250 decisions across 34 clinical problems.** Open a problem to see its decisions, in order of care.
+**271 decisions across 35 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 83 · 🔺 AI informs, physician decides: 167
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 95 · 🔺 AI informs, physician decides: 176
 
-AI could help a physician with 239 of these. The other 11 rest on human judgment.
+AI could help a physician with 259 of these. The other 12 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -500,9 +500,9 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Will this patient be hard to intubate or hard to ventilate by mask?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Routine induction / Video laryngoscope first with help present / Awake intubation / Avoid general anesthesia
-- *It depends on:* past airway records, mouth opening and jaw movement, neck mobility and radiation, neck size and sleep apnea, beard or missing teeth, face or airway imaging
+- *It depends on:* past airway records or imaging, mouth opening and jaw movement, neck mobility size and radiation, beard missing teeth or sleep apnea, aspiration risk, low oxygen reserve
 - *AI today:* Validated tools
 - *Guidance to check:* ASA: difficult airway management
 - *Documents:* [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult…](https://doi.org/10.1097/aln.0000000000004002) (2022); [Canadian Airway Focus Group updated consensus-based recommendations for management of the…](https://doi.org/10.1007/s12630-021-02008-z) (2021)
@@ -620,7 +620,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Do-not-resuscitate orders</b> (1)</summary>
+<summary><b>Do-not-resuscitate orders</b> (2)</summary>
+
+**🔺 Agree a time limit for life support before high-risk surgery in a frail adult?**
+
+- *When:* Risk and prognosis
+- *Options:* Full support with no set limit / Time-limited trial with a review date / Surgery with agreed limits on ventilation or return to ICU / Comfort care without surgery
+- *It depends on:* chance of death or long ventilation, outcomes the patient would not accept, frailty and cognition, surrogate named, urgency and aim of surgery, likely place of living afterward
+- *AI today:* Human judgment
+- *Guidance to check:* ACS: geriatric surgery; ASA: ethical guidelines on do-not-resuscitate orders
+- <sub>`anesth-257`, draft</sub>
 
 **🔺 Suspend a do-not-resuscitate order during surgery?**
 
@@ -634,7 +643,26 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>General anesthesia</b> (9)</summary>
+<summary><b>General anesthesia</b> (13)</summary>
+
+**🟡 Warm the patient before anesthesia starts, or only once surgery begins?**
+
+- *When:* Prevent and screen
+- *Options:* Warm in the operating room only / Forced-air warming before and during surgery / Add warmed fluid and a warmer room
+- *It depends on:* expected length of surgery, age and low body weight, starting temperature, spinal or epidural planned, open body cavity or large fluid use, fever
+- *AI today:* Early research
+- *Guidance to check:* AORN: prevention of hypothermia
+- <sub>`anesth-264`, draft</sub>
+
+**🟡 Add a brain wave (EEG) monitor to this anesthetic, or rely on gas level and vital signs?**
+
+- *When:* Choose tests
+- *Options:* Gas level alarm and vital signs only / Add a processed EEG monitor / Add EEG and read the raw trace too
+- *It depends on:* intravenous anesthesia, muscle relaxant used, past awareness, age and frailty, light anesthesia expected because of shock, forehead free for the sensor
+- *AI today:* Early research
+- *Guidance to check:* ASA: intraoperative awareness and brain function monitoring; American Society for Enhanced Recovery: EEG neuromonitoring
+- *Documents:* [American Society for Enhanced Recovery and Perioperative Quality Initiative Joint Consensus…](https://doi.org/10.1213/ane.0000000000004502) (2020)
+- <sub>`anesth-260`, draft</sub>
 
 **🔺 Avoid anesthetic gas in a patient with maternal Venezuelan ancestry?**
 
@@ -704,6 +732,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* APA: electroconvulsive therapy
 - <sub>`anesth-113`, reviewed by an AI specialist</sub>
 
+**🟡 Which ventilator pressure plan for a long keyhole operation in an adult with obesity?**
+
+- *When:* Dose and deliver
+- *Options:* Small breaths with standard base pressure / Raise the base pressure stepwise / Brief lung opening, then higher base pressure / Ask for less belly gas or less tilt
+- *It depends on:* body mass index, oxygen level, head-down position and belly gas pressure, driving pressure, blood pressure, trapped air or lung disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Lung-protective ventilation for the surgical patient: international expert panel-based…](https://doi.org/10.1016/j.bja.2019.08.017) (2019)
+- <sub>`anesth-261`, draft</sub>
+
 **🔺 Order nerve tests now or wait for arm weakness noticed after surgery?**
 
 - *When:* Monitor
@@ -712,6 +750,15 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ASA: perioperative peripheral nerve injury
 - <sub>`anesth-114`, reviewed by an AI specialist</sub>
+
+**🔺 Which step first when the oxygen level drops in the middle of an operation under general anesthesia?**
+
+- *When:* Monitor
+- *Options:* Full oxygen, hand ventilation and circuit check / Pull back, suction or replace the tube / Treat wheeze or reopen collapsed lung / Drain trapped chest air or treat a lung clot
+- *It depends on:* carbon dioxide trace, airway pressure, breath sounds or lung ultrasound, tube depth after a position change, gas supply and circuit, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`anesth-262`, draft</sub>
 
 **🔺 What to do when a patient reports being awake during surgery?**
 
@@ -755,6 +802,21 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* ACOG: chronic pelvic pain
 - *Documents:* [Chronic Pelvic Pain: ACOG Practice Bulletin, Number 218](https://doi.org/10.1097/aog.0000000000003716) (2020); [Guideline No. 445: Management of Chronic Pelvic Pain](https://doi.org/10.1016/j.jogc.2023.102283) (2024)
 - <sub>`anesth-118`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Heart problems during surgery</b> (1)</summary>
+
+**🔺 Which step first when new ST changes appear on the monitor during noncardiac surgery?**
+
+- *When:* Monitor
+- *Options:* Correct pressure, heart rate and anemia / Add a 12-lead ECG, echo and troponin while treating / Shorten or stop surgery and call cardiology / Urgent angiography
+- *It depends on:* blood pressure, heart rate and rhythm, hemoglobin and bleeding, coronary disease or recent stent, new wall motion change on echo, stage of surgery
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: perioperative cardiovascular management for noncardiac surgery
+- *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026)
+- <sub>`anesth-263`, draft</sub>
 
 </details>
 
@@ -911,6 +973,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Society for Obstetric Anesthesia and Perinatology: neuraxial procedures with low platelets
 - *Documents:* [The Society for Obstetric Anesthesia and Perinatology Interdisciplinary Consensus Statement on…](https://doi.org/10.1213/ane.0000000000005355) (2021)
+- *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`anesth-019`, reviewed by an AI specialist</sub>
 
 **🟡 Which birth pain plan for a mother taking buprenorphine or methadone?**
@@ -973,7 +1036,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Long-term opioid treatment</b> (7)</summary>
+<summary><b>Long-term opioid treatment</b> (8)</summary>
 
 **🟡 Prescribe naloxone to a patient taking long-term opioids?**
 
@@ -984,6 +1047,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* CDC: prescribing opioids for pain; VA/DoD: opioids in chronic pain
 - *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022); [VA/DoD Clinical Practice Guideline for the Use of Opioids in the Management of Chronic Pain](https://www.healthquality.va.gov/guidelines/Pain/cot/VADoDOpioidsCPG.pdf) (2022)
 - <sub>`anesth-134`, reviewed by an AI specialist</sub>
+
+**🔺 Is overdose likely enough to call a patient on long-term opioids in for team review now?**
+
+- *When:* Risk and prognosis
+- *Options:* Routine visit with naloxone at home / Pharmacist or nurse call within days / Joint review by pain and addiction staff / Same-day assessment for sedation or suicide risk
+- *It depends on:* daily dose and sedatives taken with it, substance use disorder, depression or other mental illness, sleep apnea or lung disease, kidney or liver disease, recent hospital or emergency visit
+- *AI today:* Validated tools
+- *Guidance to check:* VA/DoD: opioids in chronic pain; CDC: prescribing opioids for pain
+- *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022); [Independent Validation in a Large Privately Insured Population of the Risk Index for Serious…](https://doi.org/10.1093/pm/pnaa026) (2020)
+- <sub>`anesth-256`, draft</sub>
 
 **🔺 Start methadone for chronic noncancer pain?**
 
@@ -997,8 +1070,8 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Taper or continue long-term opioids when a patient becomes pregnant?**
 
-- *When:* Choose treatment
-- *Options:* Continue at the lowest effective dose / Slow taper with obstetric team watching / Change to buprenorphine or methadone
+- *When:* Monitor
+- *Options:* Continue at the lowest effective dose with a newborn care plan / Slow taper with obstetric team watching / Change to buprenorphine or methadone for opioid use disorder
 - *It depends on:* weeks of pregnancy, dose and length of use, opioid use disorder, benefit for pain, other sedatives, patient's wishes
 - *AI today:* Early research
 - *Guidance to check:* ACOG: opioid use in pregnancy; CDC: prescribing opioids for pain
@@ -1007,7 +1080,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Switch a patient failing long-term opioids to buprenorphine?**
 
-- *When:* Dose and deliver
+- *When:* Monitor
 - *Options:* Keep the current opioid and review / Switch to buprenorphine / Taper slowly / Treat opioid use disorder
 - *It depends on:* pain and function, current opioid and dose, signs of opioid use disorder, withdrawal tolerance, sedatives or lung disease, patient agreement
 - *AI today:* Early research
@@ -1206,7 +1279,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Malignant hyperthermia</b> (5)</summary>
+<summary><b>Malignant hyperthermia</b> (6)</summary>
 
 **🔺 Treat rising carbon dioxide and fast heart rate under anesthesia as malignant hyperthermia?**
 
@@ -1255,6 +1328,15 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* MHAUS: masseter muscle rigidity
 - *Documents:* [MHAUS Recommendations (list, including Masseter Muscle Rigidity)](https://mhaus.org/healthcare-professionals/mhaus-recommendations) (2018)
 - <sub>`anesth-154`, reviewed by an AI specialist</sub>
+
+**🟡 Refer for gene testing or a muscle biopsy after a suspected malignant hyperthermia reaction?**
+
+- *When:* Hand over and follow up
+- *Options:* Gene test first / Muscle biopsy test at a specialist center / Treat as at risk for life without testing
+- *It depends on:* how typical the reaction was, creatine kinase and blood gas on record, trigger drugs used, family history, known gene variant, distance to a biopsy center
+- *AI today:* Early research
+- *Guidance to check:* MHAUS: testing for malignant hyperthermia susceptibility
+- <sub>`anesth-268`, draft</sub>
 
 </details>
 
@@ -1378,7 +1460,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Nerve blocks</b> (9)</summary>
+<summary><b>Nerve blocks</b> (10)</summary>
 
 **🔺 Scan for a collapsed lung when a patient is breathless after a block near the collarbone?**
 
@@ -1437,6 +1519,15 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* ASA: local and regional analgesia for cardiothoracic and abdominal surgery; ASRA: regional anesthesia with antithrombotic drugs
 - *Documents:* [2026 American Society of Anesthesiologists Practice Guideline on Perioperative Pain Management…](https://doi.org/10.1097/aln.0000000000005790) (2026); [Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American…](https://doi.org/10.1136/rapm-2024-105766) (2026)
 - <sub>`anesth-031`, reviewed by an AI specialist</sub>
+
+**🟡 Send a patient home with a nerve catheter pump, or use a single injection block?**
+
+- *When:* Choose treatment
+- *Options:* Single injection with tablets / Single injection of a longer-acting drug / Home catheter pump with daily calls / Surgeon's injection with tablets
+- *It depends on:* expected days of strong pain, adult helper and phone contact, fall risk, lung disease or weak diaphragm, opioid risk, blood thinner or infection
+- *AI today:* Early research
+- *Guidance to check:* ASA: acute pain management in the perioperative setting; FDA: liposomal bupivacaine label
+- <sub>`anesth-265`, draft</sub>
 
 **🔺 Does this ultrasound view show the right structures to begin the nerve block?**
 
@@ -1639,7 +1730,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pain after surgery</b> (8)</summary>
+<summary><b>Pain after surgery</b> (10)</summary>
 
 **🔺 Raise pain relief or call the surgeon when pain suddenly outgrows the operation?**
 
@@ -1649,6 +1740,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ASA: acute pain management in the perioperative setting
 - <sub>`anesth-180`, reviewed by an AI specialist</sub>
+
+**🟡 Is lasting pain or opioid use likely enough to refer to a transitional pain service before surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual pain plan / Refer to a transitional pain service before surgery / Early pain follow-up after discharge
+- *It depends on:* opioid use before surgery, long-standing pain elsewhere, depression or anxiety, past substance use, type of surgery, severe pain expected
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Predicting persistent opioid use after surgery using electronic health record and…](https://doi.org/10.1016/j.surg.2022.01.008) (2022); [Financial model for a transitional pain service at a large tertiary academic center in the USA](https://doi.org/10.1136/rapm-2023-104992) (2025)
+- <sub>`anesth-253`, draft</sub>
 
 **🟡 Add a ketamine or lidocaine infusion to pain relief for major surgery?**
 
@@ -1716,6 +1817,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022); [Improving the Safety of Opioid Use for Acute Noncancer Pain in Hospitalized Adults: A…](https://doi.org/10.12788/jhm.2980) (2018)
 - *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`anesth-186`, reviewed by an AI specialist</sub>
+
+**🟡 Refill the opioid or look for another cause when pain goes on weeks after surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Surgeon exam for infection, clot or failed repair / Treat as nerve pain with non-opioid drugs / One short refill with an end date / Refer to a pain clinic
+- *It depends on:* weeks since surgery, fever swelling or wound change, burning pain or numb skin, opioid still taken each day, mood and sleep, opioid use before surgery
+- *AI today:* Early research
+- *Guidance to check:* CDC: prescribing opioids for pain
+- *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022)
+- <sub>`anesth-267`, draft</sub>
 
 </details>
 
@@ -1836,7 +1947,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Preoperative risk</b> (19)</summary>
+<summary><b>Preoperative risk</b> (23)</summary>
 
 **🟡 Delay elective major surgery to treat anemia found at the preoperative visit?**
 
@@ -1909,6 +2020,15 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Also faced in:* [Primary care and prevention](primary-care-and-prevention.md)
 - <sub>`anesth-202`, reviewed by an AI specialist</sub>
 
+**🟡 Which review before the day of surgery: questionnaire, phone call or anesthesia clinic visit?**
+
+- *When:* Triage
+- *Options:* Questionnaire only / Phone or video call / Anesthesia clinic visit / Clinic visit plus specialist review
+- *It depends on:* heart lung or kidney disease, size of the operation, past anesthetic or airway problem, walking ability, blood thinner or diabetes drug, days until surgery
+- *AI today:* Early research
+- *Guidance to check:* ASA: preanesthesia evaluation
+- <sub>`anesth-259`, draft</sub>
+
 **🔺 Do a pregnancy test on the day of surgery, or rely on the history?**
 
 - *When:* Choose tests
@@ -1940,7 +2060,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🟡 Accept this patient at a freestanding surgery center rather than a hospital?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Accept at the surgery center / Move to a hospital outpatient unit / Plan an overnight hospital stay
 - *It depends on:* sleep apnea and body mass index, heart or lung disease control, known difficult airway, implanted defibrillator, expected opioid need, adult help at home
 - *AI today:* Early research
@@ -1949,7 +2069,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Book an ICU, step-down or ward bed after major surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Ward with extra monitoring / Step-down unit / ICU / Decide at the end of surgery
 - *It depends on:* surgical risk score, planned overnight ventilation, vasopressor need, heart or lung disease, frailty, nurse staffing on the ward
 - *AI today:* Early research
@@ -1958,7 +2078,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Delay hip fracture surgery to work up a new murmur or improve heart or lung disease?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Operate on schedule / Bedside echo without delaying surgery / Short delay to treat a reversible problem
 - *It depends on:* hours since fracture, severity of murmur symptoms, oxygen level, active heart failure or ischemia, anticoagulant use, usual mobility
 - *AI today:* Early research
@@ -1968,7 +2088,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Go ahead with planned nonliver surgery in a patient with cirrhosis?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Operate at a center with liver expertise / Treat ascites or portal pressure first / Transplant evaluation first / Manage without surgery
 - *It depends on:* liver severity score, ascites, high portal pressure or varices, platelets and albumin, type of operation, transplant candidate
 - *AI today:* Validated tools
@@ -1978,7 +2098,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Operate here or transfer a patient with pulmonary hypertension who needs noncardiac surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with a planned right heart strategy / Optimize treatment first / Transfer to an expert center / Choose a lesser procedure or none
 - *It depends on:* cause group, right heart function on echo, walking distance and symptoms, targeted drugs, size and urgency of surgery, local expertise
 - *AI today:* Early research
@@ -1988,13 +2108,43 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🔺 Which step when an activity questionnaire shows poor fitness before major surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with usual care / Measure a heart failure blood marker / Order an exercise test with gas analysis / Delay for exercise training
 - *It depends on:* activity score, whether joints or breathlessness limit activity, risk of the operation, known heart or lung disease, urgency, frailty
 - *AI today:* Validated tools
 - *Guidance to check:* AHA/ACC: perioperative cardiovascular management for noncardiac surgery
 - *Documents:* [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular…](https://doi.org/10.1161/cir.0000000000001472) (2026)
 - <sub>`anesth-208`, reviewed by an AI specialist</sub>
+
+**🟡 Is a lung complication likely enough to prepare the lungs before major surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Go ahead with usual care / Breathing exercises and lung treatment first / Change to a smaller operation or regional anesthesia / Go ahead with a monitored bed booked
+- *It depends on:* age, low oxygen level, recent chest infection, anemia, upper belly or chest incision, expected length and urgency of surgery
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [The ARISCAT score is a promising model to predict postoperative pulmonary complications after…](https://doi.org/10.1007/s00068-021-01826-6) (2022); [Lung-protective ventilation for the surgical patient: international expert panel-based…](https://doi.org/10.1016/j.bja.2019.08.017) (2019)
+- <sub>`anesth-251`, draft</sub>
+
+**🟡 Is kidney injury likely enough to change drugs and pressure targets before major noncardiac surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual plan with routine creatinine / Hold kidney-harming drugs and set a higher pressure target / Add a urine marker and a kidney care bundle after surgery
+- *It depends on:* eGFR, age and diabetes, ACE inhibitor or anti-inflammatory drug use, expected blood loss, emergency surgery, heart failure
+- *AI today:* Early research
+- *Guidance to check:* ADQI/POQI: kidney injury after noncardiac surgery; KDIGO: acute kidney injury
+- *Documents:* [Postoperative acute kidney injury in adult non-cardiac surgery: joint consensus report of the…](https://doi.org/10.1038/s41581-021-00418-2) (2021); [Biomarker-guided Intervention to Prevent Acute Kidney Injury After Major Surgery: The…](https://doi.org/10.1097/sla.0000000000002485) (2018)
+- <sub>`anesth-252`, draft</sub>
+
+**🔺 Upgrade a ward bed to step-down or ICU when the operation goes worse than planned?**
+
+- *When:* Risk and prognosis
+- *Options:* Ward as planned / Longer recovery stay, then decide / Step-down unit / ICU
+- *It depends on:* lowest blood pressure and heart rate, blood loss, vasopressor still running, oxygen level and lactate at the end, emergency surgery, frailty and other illness
+- *AI today:* Validated tools
+- *Guidance to check:* SCCM: ICU admission and triage
+- *Documents:* [Surgical Apgar score is strongly associated with postoperative ICU admission](https://doi.org/10.1038/s41598-020-80393-z) (2021)
+- <sub>`anesth-255`, draft</sub>
 
 **🔺 Go ahead with major surgery in a frail older adult, or choose a lesser plan?**
 
@@ -2033,7 +2183,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🟡 Use nurse-given sedation or call anesthesia for this procedure?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Nurse-given moderate sedation / Anesthesia team present / General anesthesia with airway secured / No sedation
 - *It depends on:* depth of sedation needed, heart and lung disease, sleep apnea and body mass index, airway exam, past failed sedation, opioid or alcohol tolerance
 - *AI today:* Early research
@@ -2080,7 +2230,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Recovery room problems</b> (7)</summary>
+<summary><b>Recovery room problems</b> (8)</summary>
 
 **🔺 Call the stroke team for new one-sided weakness or speech trouble in recovery?**
 
@@ -2101,6 +2251,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* Society for Neuroscience in Anesthesiology and Critical Care: perioperative stroke
 - *Documents:* [Perioperative Neurological Evaluation and Management to Lower the Risk of Acute Stroke in…](https://doi.org/10.1161/cir.0000000000000968) (2021)
 - <sub>`anesth-045`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient with repeated breathing pauses in recovery to a monitored bed instead of the ward?**
+
+- *When:* Risk and prognosis
+- *Options:* Longer recovery stay and recheck / Ward with continuous oxygen and breathing monitoring / Step-down unit or ICU / Ward with usual checks once events have stopped
+- *It depends on:* number of breathing pauses or oxygen drops, known or suspected sleep apnea, sleepy yet reporting severe pain, opioid dose so far, CPAP available, monitoring on the ward
+- *AI today:* Early research
+- *Guidance to check:* ASA: perioperative care in sleep apnea; ASA: postanesthetic care
+- *Documents:* [Identification of patients at risk for postoperative respiratory complications using a…](https://doi.org/10.1097/aln.0b013e31819b5d70) (2009); [Predictors of Delayed Postoperative Respiratory Depression Assessed from Naloxone…](https://doi.org/10.1213/ane.0000000000000792) (2015)
+- <sub>`anesth-254`, draft</sub>
 
 **🔺 Give a blood pressure drug for very high pressure in recovery, or treat the trigger first?**
 
@@ -2183,7 +2343,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Spinal and epidural</b> (9)</summary>
+<summary><b>Spinal and epidural</b> (10)</summary>
 
 **🔺 Order an emergency MRI for leg weakness or back pain with fever after a spinal or epidural?**
 
@@ -2273,10 +2433,20 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* Perioperative Quality Initiative: postoperative blood pressure
 - <sub>`anesth-226`, reviewed by an AI specialist</sub>
 
+**🔺 Stop the epidural and change to tablets today, or keep it another day?**
+
+- *When:* Monitor
+- *Options:* Pause the infusion, give tablets and remove if comfortable / Keep it another day / Stop the infusion and scan urgently for weakness or infection signs, removing the catheter when clotting is safe
+- *It depends on:* pain on moving, able to take tablets, leg weakness or low blood pressure, days in place, fever or redness at the site, last and next blood thinner dose, platelets and clotting
+- *AI today:* Early research
+- *Guidance to check:* ASRA: regional anesthesia with antithrombotic drugs; ASRA: infection control in regional anesthesia
+- *Documents:* [Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American…](https://doi.org/10.1136/rapm-2024-105766) (2026); [ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and…](https://doi.org/10.1136/rapm-2024-105651) (2025)
+- <sub>`anesth-266`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Spine pain</b> (12)</summary>
+<summary><b>Spine pain</b> (15)</summary>
 
 **🟡 Burn the facet joint nerves after test blocks relieve chronic back pain?**
 
@@ -2367,6 +2537,26 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Guidance to check:* NASS: lumbar spinal stenosis; CMS: image-guided lumbar decompression
 - <sub>`anesth-232`, reviewed by an AI specialist</sub>
 
+**🔺 Implant a permanent spinal cord stimulator after the trial period?**
+
+- *When:* Choose treatment
+- *Options:* Implant the system / Repeat or extend the trial / Try another stimulator type / Do not implant and return to rehabilitation
+- *It depends on:* percent pain relief, walking and sleep during the trial, opioid use during the trial, infection or lead movement, mood and expectations, future MRI needs
+- *AI today:* Early research
+- *Guidance to check:* ASRA: patient selection for spinal cord stimulation; CMS: electrical nerve stimulators
+- *Documents:* [Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord…](https://doi.org/10.1136/rapm-2022-104097) (2023)
+- <sub>`anesth-269`, draft</sub>
+
+**🔺 Offer a spinal cord stimulator for chronic back pain when no operation is suitable?**
+
+- *When:* Choose treatment
+- *Options:* Continue rehabilitation and psychological care / Stimulator trial / Treat a facet or endplate source first / Second surgical opinion
+- *It depends on:* months of failed care, leg pain as well, surgeon's opinion, depression or substance use, opioid dose, facet or endplate pain source
+- *AI today:* Early research
+- *Guidance to check:* North American Neuromodulation Society: epidural stimulation for chronic pain
+- *Documents:* [Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A…](https://doi.org/10.1016/j.neurom.2026.08.009) (2026)
+- <sub>`anesth-270`, draft</sub>
+
 **🔺 Stop a blood thinner before a spine injection or stimulator trial?**
 
 - *When:* Dose and deliver
@@ -2397,6 +2587,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Documents:* [The Neurostimulation Appropriateness Consensus Committee (NACC)®: Recommendations for Spinal…](https://doi.org/10.1016/j.neurom.2024.04.006) (2024)
 - <sub>`anesth-235`, reviewed by an AI specialist</sub>
 
+**🟡 Repeat an epidural steroid injection when relief from the last one has worn off?**
+
+- *When:* Monitor
+- *Options:* Return to exercise without another injection / Repeat once if relief was large and lasting / Surgical opinion / New MRI for changed signs
+- *It depends on:* percent and weeks of relief, function gained, injections in the past year, diabetes or weak bones, new weakness or bladder change, surgery being planned
+- *AI today:* Early research
+- *Guidance to check:* CMS: epidural steroid injections; NASS: lumbar disc herniation
+- *Documents:* [Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice…](https://doi.org/10.1136/bmj-2024-079970) (2025)
+- <sub>`anesth-271`, draft</sub>
+
 </details>
 
 <details>
@@ -2404,7 +2604,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 **🟡 Is the stomach empty enough to go ahead with planned anesthesia?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed as planned / Intubate with rapid sequence / Delay the case / Empty the stomach by tube first
 - *It depends on:* time and type of last intake, stomach ultrasound, nausea or bloating, GLP-1 drug or gastroparesis, pregnancy or bowel obstruction, urgency
 - *AI today:* Validated tools
@@ -2462,7 +2662,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 </details>
 
 <details>
-<summary><b>Surgical bleeding</b> (9)</summary>
+<summary><b>Surgical bleeding</b> (10)</summary>
 
 **🟡 Give tranexamic acid before major surgery to a patient with a past clot, stent or seizures?**
 
@@ -2474,6 +2674,16 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 - *Documents:* [Fragility Index Analysis of the 2018 Clinical Practice Guidelines on Tranexamic Acid Use in…](https://doi.org/10.1016/j.arth.2024.09.015) (2025)
 - *Also faced in:* [Orthopedics and sports medicine](orthopedics-and-sports-medicine.md)
 - <sub>`anesth-241`, reviewed by an AI specialist</sub>
+
+**🟡 Is transfusion likely enough to order a type and screen or have red cells ready before surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* No blood bank test / Type and screen only / Crossmatched red cells ready / Red cells in the room with blood salvage set up
+- *It depends on:* hemoglobin, usual transfusion rate for the operation, bleeding disorder or anticoagulant, past red cell antibodies, emergency or repeat surgery, time to get blood from the blood bank
+- *AI today:* Validated tools
+- *Guidance to check:* ASA: perioperative blood management
+- *Documents:* [Personalized Surgical Transfusion Risk Prediction Using Machine Learning to Guide Preoperative…](https://doi.org/10.1097/aln.0000000000004139) (2022)
+- <sub>`anesth-258`, draft</sub>
 
 **🔺 Go ahead with high-blood-loss surgery when the patient refuses transfusion?**
 
@@ -2546,8 +2756,8 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 **🔺 Treat new low pressure or dark urine during transfusion under anesthesia as a transfusion reaction?**
 
 - *When:* Monitor
-- *Options:* Stop the unit, recheck identity and treat as wrong blood / Stop the unit and treat as severe allergy / Treat bleeding and continue with a new unit
-- *It depends on:* time since unit started, unit and wristband match, wheeze or rash, temperature rise, oozing from all sites, other causes such as bleeding or antibiotic
+- *Options:* Stop the unit, recheck identity and treat as wrong blood / Stop the unit and treat as severe allergy or lung injury / Stop the unit, take cultures and treat as infected blood / Stop the unit and treat bleeding with emergency blood while it is checked
+- *It depends on:* time since unit started, unit and wristband match, wheeze rash or falling oxygen, temperature rise, oozing from all sites, other causes such as bleeding or antibiotic
 - *AI today:* Early research
 - *Guidance to check:* AABB: transfusion reactions; Society for Pediatric Anesthesia: critical event checklists
 - <sub>`anesth-245`, reviewed by an AI specialist</sub>
@@ -2560,7 +2770,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 **🔺 Use local or general anesthesia to repair a ruptured abdominal aortic aneurysm?**
 
 - *When:* Choose treatment
-- *Options:* Local anesthesia for a stent graft / General anesthesia only once draped and ready to clamp / Local first, convert if needed
+- *Options:* Local anesthesia for a stent graft, converting if needed / Local until a balloon or graft controls bleeding, then general / General anesthesia only once draped and ready to clamp
 - *It depends on:* consciousness and blood pressure, stent graft suitability on CT, ability to lie still, belly pressure, airway risk, team ready to open
 - *AI today:* Early research
 - *Guidance to check:* SVS: abdominal aortic aneurysm
@@ -2608,27 +2818,28 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 
 ## Documents behind this page
 
-159 of 250 decisions name a document. When one of these changes, the decisions that use it need another look.
+174 of 271 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 111 documents</summary>
+<summary>See all 123 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001472) (2026) | AHA/ACC | 13 | AI read the summary |
+| [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001472) (2026) | AHA/ACC | 14 | AI read the summary |
+| [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 9 | AI opened the full text |
 | [Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway: part 2. Planning and implementing safe management of the patient with an anticipated difficult airway](https://doi.org/10.1007/s12630-021-02008-z) (2021) | Canadian Airway Focus Group | 8 | AI opened the full text |
-| [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 7 | AI opened the full text |
 | [2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway](https://doi.org/10.1097/aln.0000000000004002) (2022) | ASA | 6 | AI read the summary |
+| [Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice guideline](https://doi.org/10.1136/bmj-2024-079970) (2025) | BMJ Rapid Recommendations panel | 6 | AI read the summary |
+| [Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medicine Evidence-Based Guidelines (fifth edition)](https://doi.org/10.1136/rapm-2024-105766) (2026) | ASRA | 6 | AI saw it only in search results |
 | [2025 American Society of Anesthesiologists Practice Advisory for Perioperative Care of Older Adults Scheduled for Inpatient Surgery](https://doi.org/10.1097/aln.0000000000005172) (2025) | ASA | 5 | AI saw it only in search results |
-| [Commonly used interventional procedures for non-cancer chronic spine pain: a clinical practice guideline](https://doi.org/10.1136/bmj-2024-079970) (2025) | BMJ Rapid Recommendations panel | 5 | AI read the summary |
+| [ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine](https://doi.org/10.1136/rapm-2024-105651) (2025) | ASRA | 5 | AI read the summary |
 | [Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary](https://doi.org/10.1213/ane.0000000000007816) (2026) | American Society for Enhanced Recovery and partners | 5 | AI saw it only in search results |
 | [Neuroanesthetic Emergencies: Critical Event Treatment Guides](https://neuroanesthesia.stanford.edu/sites/g/files/sbiybj26536/files/media/file/neuroanesthetic_emergencies.pdf) (2018) | SNACC | 5 | AI saw it only in search results |
-| [Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medicine Evidence-Based Guidelines (fifth edition)](https://doi.org/10.1136/rapm-2024-105766) (2026) | ASRA | 5 | AI saw it only in search results |
 | [2023 American Society of Anesthesiologists Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade: A Report by the American Society of Anesthesiologists Task Force on Neuromuscular Blockade](https://doi.org/10.1097/aln.0000000000004379) (2023) | ASA | 4 | AI read the summary |
-| [ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine](https://doi.org/10.1136/rapm-2024-105651) (2025) | ASRA | 4 | AI read the summary |
 | [Cardiac Implantable Electronic Device Management (corrected)](https://doi.org/10.1097/aln.0000000000002821) (2020) | ASA | 4 | AI saw it only in search results |
 | [Complex Regional Pain Syndrome: Practical Diagnostic and Treatment Guidelines, 5th Edition](https://doi.org/10.1093/pm/pnac046) (2022) | Reflex Sympathetic Dystrophy Syndrome Association | 4 | AI opened the full text |
 | [Periprocedural Management and Multidisciplinary Care Pathways for Patients With Cardiac Implantable Electronic Devices: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001264) (2024) | AHA | 4 | AI read the summary |
+| [American Society for Enhanced Recovery and Perioperative Quality Initiative Joint Consensus Statement on the Role of Neuromonitoring in Perioperative Outcomes: Electroencephalography](https://doi.org/10.1213/ane.0000000000004502) (2020) | ASER/POQI | 3 | AI read the summary |
 | [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024) | AAAAI/ACAAI | 3 | AI read the summary |
 | [Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway: part 1. Difficult airway management encountered in an unconscious patient](https://doi.org/10.1007/s12630-021-02007-0) (2021) | Canadian Airway Focus Group | 3 | AI read the summary |
 | [Evidence-based clinical practice guidelines on postdural puncture headache: a consensus report from a multisociety international working group](https://doi.org/10.1136/rapm-2023-104817) (2024) | ASRA and partner societies | 3 | AI read the summary |
@@ -2640,10 +2851,11 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 | [2026 American Society of Anesthesiologists Practice Guideline on Perioperative Pain Management Using Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries](https://doi.org/10.1097/aln.0000000000005790) (2026) | ASA | 2 | AI read the summary |
 | [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 2 | AI read the summary |
 | [2027 American Society of Anesthesiologists Practice Advisory for Preoperative Assessment and Optimization](https://doi.org/10.1097/aln.0000000000006371) (2027) | ASA | 2 | AI read the summary |
-| [American Society for Enhanced Recovery and Perioperative Quality Initiative Joint Consensus Statement on the Role of Neuromonitoring in Perioperative Outcomes: Electroencephalography](https://doi.org/10.1213/ane.0000000000004502) (2020) | ASER/POQI | 2 | AI read the summary |
 | [Care of the Pediatric Patient for Ambulatory Tonsillectomy With or Without Adenoidectomy: Position Statement](https://urmcpublic-lb1.urmc.rochester.edu/MediaLibraries/URMCMedia/Anesthesiology/documents/Care-of-the-Pediatric-Patient-for-Ambulatory-Tonsillectomy-With-or-Without-Adenoidectomy-The-Society-for-Ambulatory-Anesthesia-Position-Statement-1.pdf) (2024) | SAMBA | 2 | AI saw it only in search results |
 | [Clinical Practice Guideline: Tonsillectomy in Children (Update)](https://doi.org/10.1177/0194599818801757) (2019) | American Academy of Otolaryngology-Head and Neck Surgery | 2 | AI read the summary |
 | [Evaluation and Management of Pulmonary Hypertension in Noncardiac Surgery: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001136) (2023) | AHA | 2 | AI read the summary |
+| [Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain](https://doi.org/10.1136/rapm-2022-104097) (2023) | ASRA | 2 | AI opened the full text |
+| [Lung-protective ventilation for the surgical patient: international expert panel-based consensus recommendations](https://doi.org/10.1016/j.bja.2019.08.017) (2019) | International expert panel | 2 | AI read the summary |
 | [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 2 | AI read the summary |
 | [Postoperative Apnea and Former Preterm Infant: Evolving Evidence for Management](https://www.apsf.org/article/postoperative-apnea-and-former-preterm-infant-evolving-evidence-for-management/) (2025) | APSF | 2 | AI saw it only in search results |
 | [Preoperative Management of Medications for Psychiatric Diseases: Society for Perioperative Assessment and Quality Improvement Consensus Statement](https://doi.org/10.1016/j.mayocp.2021.11.011) (2022) | SPAQI | 2 | AI read the summary |
@@ -2665,6 +2877,7 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 | [American Society of Regional Anesthesia and Pain Medicine Local Anesthetic Systemic Toxicity checklist: 2020 version](https://doi.org/10.1136/rapm-2020-101986) (2021) | ASRA | 1 | AI read the summary |
 | [Best Practice Guidelines on the Diagnosis and Treatment of Vertebrogenic Pain with Basivertebral Nerve Ablation from the American Society of Pain and Neuroscience](https://doi.org/10.2147/jpr.s378544) (2022) | American Society of Pain and Neuroscience | 1 | AI read the summary |
 | [Best Practices for Dorsal Root Ganglion Stimulation for Chronic Pain: Guidelines from the American Society of Pain and Neuroscience](https://doi.org/10.2147/jpr.s364370) (2023) | American Society of Pain and Neuroscience | 1 | AI read the summary |
+| [Biomarker-guided Intervention to Prevent Acute Kidney Injury After Major Surgery: The Prospective Randomized BigpAK Study](https://doi.org/10.1097/sla.0000000000002485) (2018) | BigpAK trial | 1 | AI read the summary |
 | [Cardiac Surgical Bleeding, Transfusion, and Quality Metrics: Joint Consensus Statement by the Enhanced Recovery After Surgery Cardiac Society and Society for the Advancement of Patient Blood Management](https://doi.org/10.1016/j.athoracsur.2024.06.039) (2025) | ERAS Cardiac Society/SABM | 1 | AI read the summary |
 | [Chronic Pelvic Pain: ACOG Practice Bulletin, Number 218](https://doi.org/10.1097/aog.0000000000003716) (2020) | ACOG | 1 | AI read the summary |
 | [Clinical practice guidelines for enhanced recovery after colon and rectal surgery from the American Society of Colon and Rectal Surgeons and the Society of American Gastrointestinal and Endoscopic Surgeons](https://doi.org/10.1007/s00464-022-09758-x) (2023) | American Society of Colon and Rectal Surgeons; SAGES | 1 | AI read the summary |
@@ -2677,17 +2890,20 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 | [Diagnosis and Management of Patients With Myocardial Injury After Noncardiac Surgery: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001024) (2021) | AHA | 1 | AI read the summary |
 | [EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery](https://doi.org/10.1016/j.athoracsur.2025.09.005) (2026) | EACTS/STS/AATS | 1 | AI saw it only in search results |
 | [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](https://doi.org/10.1210/clinem/dgae250) (2024) | European Society of Endocrinology/Endocrine Society | 1 | AI opened the full text |
+| [Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society](https://doi.org/10.1016/j.neurom.2026.08.009) (2026) | North American Neuromodulation Society | 1 | AI read the summary |
 | [Evidence-Based Clinical Practice Guidelines on Implantable Peripheral Nerve Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group of the North American Neuromodulation Society](https://doi.org/10.1016/j.neurom.2026.09.002) (2026) | North American Neuromodulation Society | 1 | AI read the summary |
-| [Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain](https://doi.org/10.1136/rapm-2022-104097) (2023) | ASRA | 1 | AI opened the full text |
 | [External Beam Radiation Therapy for Palliation of Symptomatic Bone Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2024.04.018) (2024) | ASTRO | 1 | AI read the summary |
 | [FDA announces new safety label changes for opioid pain medicines](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-announces-new-safety-label-changes-opioid-pain-medicines) (2023) | FDA | 1 | AI saw it only in search results |
+| [Financial model for a transitional pain service at a large tertiary academic center in the USA](https://doi.org/10.1136/rapm-2023-104992) (2025) | Michigan Medicine and partners | 1 | AI read the summary |
 | [Fragility Index Analysis of the 2018 Clinical Practice Guidelines on Tranexamic Acid Use in Total Joint Arthroplasty](https://doi.org/10.1016/j.arth.2024.09.015) (2025) | J Arthroplasty (analysis of AAHKS guidance) | 1 | AI read the summary |
 | [General Anesthesia: Drug Information Update - Neurologic Complications Linked to Genetic Variant in Patients of Maternal Venezuelan Ancestry (listed in WSU FDA Activity Newsletter)](https://pharmacy.wsu.edu/documents/2026/09/dic-newsletter-07-2026.pdf) (2026) | FDA | 1 | AI saw it only in search results |
 | [Guideline No. 445: Management of Chronic Pelvic Pain](https://doi.org/10.1016/j.jogc.2023.102283) (2024) | SOGC | 1 | AI read the summary |
 | [Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures](https://doi.org/10.1542/peds.2019-1000) (2019) | AAP | 1 | AI read the summary |
 | [Guidelines for the Use of Transesophageal Echocardiography to Assist with Surgical Decision-Making in the Operating Room: A Surgery-Based Approach: From the American Society of Echocardiography in Collaboration with the Society of Cardiovascular Anesthesiologists and the Society of Thoracic Surgeons](https://doi.org/10.1016/j.echo.2020.03.002) (2020) | ASE/SCA/STS | 1 | AI read the summary |
 | [Guidelines for the use of buprenorphine for opioid use disorder in the perioperative setting](https://doi.org/10.1136/rapm-2021-103092) (2021) | ASRA | 1 | AI saw it only in search results |
+| [Identification of patients at risk for postoperative respiratory complications using a preoperative obstructive sleep apnea screening tool and postanesthesia care assessment](https://doi.org/10.1097/aln.0b013e31819b5d70) (2009) | Sleep apnea and recovery room cohort study | 1 | AI read the summary |
 | [Improving the Safety of Opioid Use for Acute Noncancer Pain in Hospitalized Adults: A Consensus Statement From the Society of Hospital Medicine](https://doi.org/10.12788/jhm.2980) (2018) | SHM | 1 | AI read the summary |
+| [Independent Validation in a Large Privately Insured Population of the Risk Index for Serious Prescription Opioid-Induced Respiratory Depression or Overdose](https://doi.org/10.1093/pm/pnaa026) (2020) | RIOSORD validation study | 1 | AI read the summary |
 | [Informed Consent in Decision-Making in Pediatric Practice](https://doi.org/10.1542/peds.2016-1485) (2016) | AAP | 1 | AI read the summary |
 | [International expert consensus on perioperative management of carcinoid crisis](https://doi.org/10.1093/bjsopen/zrag159) (2026) | International expert panel | 1 | AI read the summary |
 | [JOURNAVX (suzetrigine) tablets prescribing information, revised July 2026](https://www.drugs.com/pro/journavx.html) (2026) | FDA label | 1 | AI saw it only in search results |
@@ -2702,10 +2918,14 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 | [Perioperative Management of Diabetes](https://www.aafp.org/afp/2026/1200/perioperative-management-diabetes) (2026) | AAFP journal review | 1 | AI saw it only in search results |
 | [Perioperative management of patients taking glucagon-like peptide 1 receptor agonists: Society for Perioperative Assessment and Quality Improvement (SPAQI) multidisciplinary consensus statement](https://doi.org/10.1016/j.bja.2025.04.001) (2025) | SPAQI | 1 | AI read the summary |
 | [Perioperative management of patients taking sodium-glucose cotransporter 2 inhibitors: Society for Perioperative Assessment and Quality Improvement (SPAQI) multidisciplinary consensus statement](https://doi.org/10.1016/j.bja.2026.02.031) (2026) | SPAQI | 1 | AI read the summary |
+| [Personalized Surgical Transfusion Risk Prediction Using Machine Learning to Guide Preoperative Type and Screen Orders](https://doi.org/10.1097/aln.0000000000004139) (2022) | ACS NSQIP model study | 1 | AI read the summary |
 | [Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines](https://doi.org/10.1001/jama.2025.7529) (2025) | AABB/ICTMG | 1 | AI read the summary |
+| [Postoperative acute kidney injury in adult non-cardiac surgery: joint consensus report of the Acute Disease Quality Initiative and PeriOperative Quality Initiative](https://doi.org/10.1038/s41581-021-00418-2) (2021) | ADQI/POQI | 1 | AI read the summary |
 | [Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery 2019: An Updated Report by the American Society of Anesthesiologists Task Force on Perioperative Visual Loss, the North American Neuro-Ophthalmology Society, and the Society for Neuroscience in Anesthesiology and Critical Care](https://doi.org/10.1097/aln.0000000000002503) (2019) | ASA/NANOS/SNACC | 1 | AI saw it only in search results |
 | [Practice Advisory for Postoperative Pain Management of Cardiac Surgical Patients: Executive Summary. A Report From the Society of Cardiovascular Anesthesiologists](https://doi.org/10.1053/j.jvca.2024.10.015) (2025) | SCA | 1 | AI read the summary |
 | [Practice Advisory on the Implementation of Preoperative Anemia Management: The Society of Cardiovascular Anesthesiologists and the Society for the Advancement of Patient Blood Management](https://doi.org/10.1213/ane.0000000000007321) (2027) | SCA/SABM | 1 | AI read the summary |
+| [Predicting persistent opioid use after surgery using electronic health record and patient-reported data](https://doi.org/10.1016/j.surg.2022.01.008) (2022) | Academic medical center cohort study | 1 | AI read the summary |
+| [Predictors of Delayed Postoperative Respiratory Depression Assessed from Naloxone Administration](https://doi.org/10.1213/ane.0000000000000792) (2015) | Postoperative naloxone case-control study | 1 | AI read the summary |
 | [Preoperative Management of Cardiovascular Medications: A Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement](https://doi.org/10.1016/j.mayocp.2022.03.039) (2022) | SPAQI | 1 | AI read the summary |
 | [Preoperative Management of Endocrine, Hormonal, and Urologic Medications: Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement](https://doi.org/10.1016/j.mayocp.2020.10.002) (2021) | SPAQI | 1 | AI read the summary |
 | [Red Blood Cell Transfusion: 2023 AABB International Guidelines](https://doi.org/10.1001/jama.2023.12914) (2023) | AABB | 1 | AI read the summary |
@@ -2715,8 +2935,10 @@ AI could help a physician with 239 of these. The other 11 rest on human judgment
 | [Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement on Perioperative Smoking Cessation](https://doi.org/10.1213/ane.0000000000004508) (2020) | SPAQI | 1 | AI read the summary |
 | [Special article: Creation of a guide for the transfer of care of the malignant hyperthermia patient from ambulatory surgery centers to receiving hospital facilities](https://doi.org/10.1213/ane.0b013e3182373b4a) (2012) | MHAUS and SAMBA | 1 | AI read the summary |
 | [Statement on quality metrics](https://asahq.org/standards-and-practice-parameters/statement-on-quality-metrics) | ASA Committee on Obstetric Anesthesia | 1 | AI saw it only in search results |
+| [Surgical Apgar score is strongly associated with postoperative ICU admission](https://doi.org/10.1038/s41598-020-80393-z) (2021) | Surgical Apgar cohort study | 1 | AI read the summary |
 | [Suzetrigine (JOURNAVX) Criteria for Use](https://www.va.gov/formularyadvisor/DOC_PDF/CFU_Suzetrigine_JOURNAVX_Criteria_June_2026.pdf) (2026) | VA | 1 | AI saw it only in search results |
 | [Symptom Management for Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/op-25-00133) (2026) | ASCO | 1 | AI read the summary |
+| [The ARISCAT score is a promising model to predict postoperative pulmonary complications after major emergency abdominal surgery: an external validation in a Danish cohort](https://doi.org/10.1007/s00068-021-01826-6) (2022) | Danish emergency surgery cohort | 1 | AI read the summary |
 | [The American Diabetes Association Releases the Standards of Care in Diabetes-2027](https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027) (2026) | ADA | 1 | AI saw it only in search results |
 | [The Management of Elevated Blood Pressure in the Acute Care Setting: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/hyp.0000000000000238) (2024) | AHA | 1 | AI read the summary |
 | [The Neurostimulation Appropriateness Consensus Committee (NACC)®: Recommendations for Spinal Cord Stimulation Long-Term Outcome Optimization and Salvage Therapy](https://doi.org/10.1016/j.neurom.2024.04.006) (2024) | International Neuromodulation Society | 1 | AI read the summary |

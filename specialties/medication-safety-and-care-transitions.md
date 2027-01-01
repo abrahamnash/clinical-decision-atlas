@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/medication-safety-and-care-transitions.md)
 
-**239 decisions across 45 clinical problems.** Open a problem to see its decisions, in order of care.
+**254 decisions across 53 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 154 · 🔺 AI informs, physician decides: 85
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 157 · 🔺 AI informs, physician decides: 97
 
-AI could help a physician with 227 of these. The other 12 rest on human judgment.
+AI could help a physician with 240 of these. The other 14 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -109,7 +109,32 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Alcohol withdrawal</b> (1)</summary>
+<summary><b>Admission status</b> (1)</summary>
+
+**🟡 Is the expected stay and risk enough to keep an inpatient order when a case reviewer objects?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep inpatient and record the reason / Change to observation and tell the patient / Ask a physician advisor to call the insurer
+- *It depends on:* expected nights of hospital care, severity and chance of sudden decline, tests and treatment needed, insurer type and rules, cost to the patient, time since the order
+- *AI today:* Early research
+- *Guidance to check:* CMS: two-midnight rule for inpatient admission
+- *Documents:* [Medicare Two-Midnight Rule Accelerated Shift To Observation Stays](https://doi.org/10.1377/hlthaff.2021.00094) (2021)
+- <sub>`medica-251`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Alcohol withdrawal</b> (2)</summary>
+
+**🔺 Is severe alcohol withdrawal likely enough to treat before symptoms start?**
+
+- *When:* Risk and prognosis
+- *Options:* Symptom scores and treat only if they rise / Preventive dose now / Closely monitored bed with early treatment
+- *It depends on:* past withdrawal seizure or delirium, past withdrawal episodes, recent heavy drinking, blood alcohol level, pulse and blood pressure, other sedatives used
+- *AI today:* Validated tools
+- *Guidance to check:* ASAM: alcohol withdrawal management
+- *Documents:* [Prospective Validation Study of the Prediction of Alcohol Withdrawal Severity Scale (PAWSS) in…](https://doi.org/10.1093/alcalc/agv043) (2015); [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020)
+- <sub>`medica-250`, draft</sub>
 
 **🟡 Which drug plan for an inpatient at risk of severe alcohol withdrawal?**
 
@@ -333,7 +358,17 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Blood sugar in hospital</b> (6)</summary>
+<summary><b>Blood sugar in hospital</b> (7)</summary>
+
+**🟡 Is a severe low glucose at home likely enough to cut insulin or a sulfonylurea at discharge?**
+
+- *When:* Risk and prognosis
+- *Options:* Return to the home plan / Lower the dose at discharge / Switch to a drug with less risk of lows / Keep the plan and add a glucose sensor
+- *It depends on:* past severe lows, age and memory, kidney function, A1c before admission, eating and steroid plans, insulin or sulfonylurea use
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: glucose goals and hypoglycemia; AGS: Beers Criteria
+- *Documents:* [6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) (2027); [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023); [Intensification of Diabetes Medications at Hospital Discharge and Clinical Outcomes in Older…](https://doi.org/10.1001/jamanetworkopen.2021.28998) (2021)
+- <sub>`medica-248`, draft</sub>
 
 **🟡 Give mealtime insulin before or after food when a patient may not eat the meal?**
 
@@ -353,6 +388,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ADA: diabetes care in the hospital; Endocrine Society: high blood sugar in hospitalized adults
 - *Documents:* [Management of Hyperglycemia in Hospitalized Adult Patients in Non-Critical Care Settings: An…](https://doi.org/10.1210/clinem/dgac278) (2022); [16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s016) (2027)
+- *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md)
 - <sub>`medica-089`, reviewed by an AI specialist</sub>
 
 **🟡 Start scheduled long-acting insulin in an inpatient with high glucose?**
@@ -394,6 +430,21 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Guidance to check:* ADA: diabetes care in the hospital
 - *Documents:* [16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s016) (2027)
 - <sub>`medica-091`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Care goals in hospital</b> (1)</summary>
+
+**🔺 Is death within a year likely enough to start a care goals talk before discharge?**
+
+- *When:* Risk and prognosis
+- *Options:* Goals talk this admission / Palliative care visit before discharge / Flag to the usual doctor for an early visit / Name a health care agent only
+- *It depends on:* age and sex, admissions in past year, main illnesses and cancer stage, urgency of this admission, function and weight loss, wishes already recorded
+- *AI today:* Validated tools
+- *Guidance to check:* NCP: quality palliative care
+- *Documents:* [External validation of the Hospital-patient One-year Mortality Risk (HOMR) model for…](https://doi.org/10.1503/cmaj.150209) (2015)
+- <sub>`medica-243`, draft</sub>
 
 </details>
 
@@ -452,7 +503,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Children's medicines</b> (8)</summary>
+<summary><b>Children's medicines</b> (7)</summary>
 
 **🟡 Alternate acetaminophen and ibuprofen for a child's fever, or keep to one drug?**
 
@@ -487,20 +538,10 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 
 - *When:* Dose and deliver
 - *Options:* Pharmacy-made liquid / Split or crushed tablet / Similar drug with a child form / Teach tablet swallowing
-- *It depends on:* long-acting or coated form, dose accuracy needed, narrow safety margin, child's age and swallowing, compounded liquid available and stable, similar drug with a child form
+- *It depends on:* long-acting or coated form, hazardous to handle, dose accuracy needed, narrow safety margin, child's age and swallowing, compounded liquid available and stable, similar drug with a child form
 - *AI today:* Early research
 - *Guidance to check:* ASHP: standardized concentrations for compounded oral liquids
 - <sub>`medica-099`, reviewed by an AI specialist</sub>
-
-**🟡 Which maintenance intravenous fluid for a child admitted to hospital?**
-
-- *When:* Dose and deliver
-- *Options:* Isotonic fluid with glucose and potassium / Fluid tailored by a specialist / Oral or tube fluids instead
-- *It depends on:* age, sodium level, kidney or heart or liver disease, brain injury or burns, glucose need, expected days without eating
-- *AI today:* Early research
-- *Guidance to check:* AAP: maintenance intravenous fluids in children
-- *Documents:* [Clinical Practice Guideline: Maintenance Intravenous Fluids in Children](https://doi.org/10.1542/peds.2018-3083) (2018)
-- <sub>`medica-058`, reviewed by an AI specialist</sub>
 
 **🟡 Which weight to use when dosing a drug for a child with obesity?**
 
@@ -599,6 +640,20 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
+<summary><b>Costly and restricted drugs</b> (1)</summary>
+
+**🔺 Give a very costly drug during this stay, or arrange it at an infusion clinic?**
+
+- *When:* Choose treatment
+- *Options:* Give now with pharmacy approval / Clinic infusion with approval and date before discharge / Equivalent drug on the hospital list
+- *It depends on:* harm of waiting, expected benefit, label and insurer rules, clinic date available, cheaper equivalent, patient able to travel
+- *AI today:* Human judgment
+- *Guidance to check:* ASHP: formulary system management
+- <sub>`medica-260`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Dangerous electrolytes</b> (5)</summary>
 
 **🔺 Treat a low total calcium when albumin is also low, or measure ionized calcium first?**
@@ -638,7 +693,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Guidance to check:* FDA: potassium chloride injection label
 - <sub>`medica-107`, reviewed by an AI specialist</sub>
 
-**🟡 Stop trimethoprim or heparin when potassium climbs in hospital?**
+**🔺 Stop trimethoprim or heparin when potassium climbs in hospital?**
 
 - *When:* Monitor
 - *Options:* Switch to another antibiotic or anticoagulant / Hold the ACE inhibitor or spironolactone and keep the drug / Keep all and recheck daily with a binder
@@ -650,7 +705,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Delirium in hospital</b> (6)</summary>
+<summary><b>Delirium in hospital</b> (7)</summary>
 
 **🟡 Screen every older patient for delirium on arrival, or only those who seem confused?**
 
@@ -665,12 +720,22 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 **🔺 Order a head CT for new confusion in hospital, or treat common causes first?**
 
 - *When:* Choose tests
-- *Options:* Treat common causes and recheck / CT now / CT plus brain wave recording
-- *It depends on:* recent fall, anticoagulant, new focal weakness, level of alertness, new sedating drugs, fever or low oxygen
+- *Options:* Treat common causes and recheck / CT now / Stroke call with CT and vessel scan / CT plus brain wave recording
+- *It depends on:* recent fall, anticoagulant, new focal weakness and time last well, level of alertness, new sedating drugs, fever or low oxygen
 - *AI today:* Early research
 - *Guidance to check:* ACR: altered mental status and delirium; APA: delirium
 - *Documents:* [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of…](https://doi.org/10.1176/appi.ajp.25182013) (2025)
 - <sub>`medica-019`, reviewed by an AI specialist</sub>
+
+**🟡 Is delirium likely enough to start a full prevention program for this new inpatient?**
+
+- *When:* Risk and prognosis
+- *Options:* Full program of walking, sleep, hearing and fluids / Usual ward care with daily checks / Remove risky drugs and add family support
+- *It depends on:* age, known memory problem, severity of illness, vision and hearing, dehydration, hip fracture or surgery, sedating drugs
+- *AI today:* Validated tools
+- *Guidance to check:* APA: delirium; AGS: postoperative delirium
+- *Documents:* [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of…](https://doi.org/10.1176/appi.ajp.25182013) (2025)
+- <sub>`medica-246`, draft</sub>
 
 **🟡 Give an antipsychotic to an agitated older inpatient with delirium?**
 
@@ -715,7 +780,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Discharge planning</b> (12)</summary>
+<summary><b>Discharge planning</b> (14)</summary>
 
 **🟡 Order blood tests on the morning of discharge in a stable patient?**
 
@@ -834,6 +899,24 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Documents:* [Medicare and Medicaid Programs; Revisions to Requirements for Discharge Planning for Hospitals](https://www.federalregister.gov/documents/2019/09/30/2019-20732/medicare-and-medicaid-programs-revisions-to-requirements-for-discharge-planning-for-hospitals) (2019)
 - <sub>`medica-118`, reviewed by an AI specialist</sub>
 
+**🔺 Who qualifies for a long-term acute care hospital rather than a nursing facility?**
+
+- *When:* Hand over and follow up
+- *Options:* Long-term acute care hospital / Skilled nursing facility / Stay on the present ward / Comfort-focused care
+- *It depends on:* breathing machine or complex wound needs, days in ICU, chance of recovery, daily doctor visits needed, patient goals, insurer rules
+- *AI today:* Early research
+- *Guidance to check:* CMS: long-term care hospital payment rules
+- <sub>`medica-261`, draft</sub>
+
+**🟡 Tell a patient not to drive after starting an opioid or sedating drug in hospital?**
+
+- *When:* Hand over and follow up
+- *Options:* No driving until the dose is steady and alert / No driving for the whole course / Change to a less sedating drug
+- *It depends on:* drug and dose, days at a steady dose, alertness now, other sedatives or alcohol, past crash or sleep apnea, job that needs driving
+- *AI today:* Early research
+- *Guidance to check:* FDA: opioid and sedative labels
+- <sub>`medica-262`, draft</sub>
+
 </details>
 
 <details>
@@ -902,7 +985,21 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Drug interactions</b> (6)</summary>
+<summary><b>Drug fever</b> (1)</summary>
+
+**🔺 Is lasting fever in a recovering patient from a drug, a hidden infection or another cause?**
+
+- *When:* Diagnose
+- *Options:* Stop the likeliest drug and watch / Repeat cultures and look for a hidden source first / Look for a clot, gout or a transfusion reaction / Broaden treatment when the patient is unstable
+- *It depends on:* days on each drug, pulse and general state, rash or eosinophils, culture and scan results, lines and drains, steroid or immune drugs, leg swelling or joint pain or recent transfusion
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`medica-254`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Drug interactions</b> (9)</summary>
 
 **🟡 Ask a patient to stop St John's wort or another supplement because of a prescribed drug?**
 
@@ -950,6 +1047,35 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Guidance to check:* AHA: statin drug interactions; FDA: clarithromycin label
 - *Documents:* [Recommendations for Management of Clinically Significant Drug-Drug Interactions With Statins…](https://doi.org/10.1161/cir.0000000000000456) (2016)
 - <sub>`medica-125`, reviewed by an AI specialist</sub>
+
+**🟡 Give trimethoprim-sulfamethoxazole to a patient taking weekly methotrexate?**
+
+- *When:* Choose treatment
+- *Options:* Different antibiotic / Use it with methotrexate held and blood counts / Specialist advice when no other drug works
+- *It depends on:* kidney function, methotrexate dose and last date, blood counts, age, infection and germ, other antibiotics that would work
+- *AI today:* Early research
+- *Guidance to check:* FDA: methotrexate label
+- *Documents:* [Co-prescription of low-dose methotrexate and trimethoprim-sulfamethoxazole and the 30-day risk…](https://doi.org/10.1111/bcp.16365) (2025)
+- <sub>`medica-255`, draft</sub>
+
+**🟡 Allow a short anti-inflammatory course for a patient on an ACE inhibitor and a water pill?**
+
+- *When:* Choose treatment
+- *Options:* Acetaminophen or gel instead / Short course with a kidney and potassium check / Steroid or injection for the flare / Pause the water pill first
+- *It depends on:* kidney function, age, fluid loss or poor drinking, heart failure, past ulcer or blood thinner, days of treatment needed
+- *AI today:* Early research
+- *Guidance to check:* FDA: ibuprofen label; AGS: Beers Criteria
+- *Documents:* [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023)
+- <sub>`medica-256`, draft</sub>
+
+**🔺 Give meropenem to a patient whose seizures are controlled by valproate?**
+
+- *When:* Choose treatment
+- *Options:* Different class of antibiotic / Meropenem plus another seizure drug / Change valproate for good with neurology advice
+- *It depends on:* germ and its sensitivity, severity of infection, last seizure, other antibiotics that would work, liver function, days of treatment
+- *AI today:* Early research
+- *Guidance to check:* FDA: meropenem label
+- <sub>`medica-257`, draft</sub>
 
 **🟡 Cut warfarin in advance when starting an interacting antibiotic, or only check the INR early?**
 
@@ -1049,6 +1175,21 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
+<summary><b>Drug-caused confusion</b> (1)</summary>
+
+**🔺 Blame cefepime for new confusion in a patient with weak kidneys, or look for another cause?**
+
+- *When:* Diagnose
+- *Options:* Switch the antibiotic and watch / Switch and get an EEG the same day / Keep it at a kidney dose while other causes are checked / CT for new focal signs
+- *It depends on:* kidney function and dose given, days since the first dose, jerking or speech trouble, infection still active, past brain injury, other sedating drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: cefepime label
+- *Documents:* [Cefepime-induced neurotoxicity: systematic review](https://doi.org/10.1093/jac/dkac271) (2022)
+- <sub>`medica-253`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Drug-caused low sodium</b> (2)</summary>
 
 **🔺 Stop or continue desmopressin when it has caused severe low sodium?**
@@ -1060,10 +1201,10 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Guidance to check:* FDA: desmopressin label
 - <sub>`medica-130`, reviewed by an AI specialist</sub>
 
-**🟡 Stop, switch or keep a thiazide when sodium falls?**
+**🔺 Stop, switch or keep a thiazide when sodium falls?**
 
 - *When:* Monitor
-- *Options:* Stop and recheck within days / Switch to a drug less likely to lower sodium / Keep it, limit fluids and recheck often
+- *Options:* Stop and recheck within days / Stop and admit for controlled correction / Switch to a drug less likely to lower sodium / Keep it for a mild stable fall and recheck
 - *It depends on:* sodium level and speed of fall, confusion or seizures, weeks since the drug started, fluid status, how well the drug works, antidepressant or other drugs that lower sodium
 - *AI today:* Early research
 - *Guidance to check:* FDA: thiazide labels
@@ -1407,7 +1548,17 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Lines, tubes and monitors</b> (6)</summary>
+<summary><b>Lines, tubes and monitors</b> (7)</summary>
+
+**🟡 Which line for a ward patient who needs vein access beyond a few days?**
+
+- *When:* Choose treatment
+- *Options:* Ultrasound-guided arm vein line / Midline / Long arm line (PICC) / Tablets and no line
+- *It depends on:* days of treatment, drug safe for an arm vein or not, kidney disease, vein quality, past clot or line infection, tablet option
+- *AI today:* Validated tools
+- *Guidance to check:* Infusion Nurses Society: infusion therapy standards
+- *Documents:* [The Michigan Appropriateness Guide for Intravenous Catheters (MAGIC): Results From a…](https://doi.org/10.7326/M15-0744) (2015)
+- <sub>`medica-258`, draft</sub>
 
 **🔺 Skip overnight vital sign checks in a stable ward patient?**
 
@@ -1535,7 +1686,42 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Medication harm</b> (2)</summary>
+<summary><b>Loss of function in hospital</b> (1)</summary>
+
+**🟡 Is loss of independence likely enough to choose a geriatric ward for an older inpatient?**
+
+- *When:* Risk and prognosis
+- *Options:* Geriatric ward / Usual ward with daily therapy and walking / Usual ward with geriatric team visits
+- *It depends on:* age, memory test score, daily tasks managed before illness, walking now, main illness needs, bed on the unit
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Hospital admission risk profile (HARP): identifying older patients at risk for functional…](https://doi.org/10.1111/j.1532-5415.1996.tb00910.x) (1996); [Effectiveness of acute geriatric unit care using acute care for elders components: a…](https://doi.org/10.1111/jgs.12028) (2012)
+- <sub>`medica-244`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Medication harm</b> (4)</summary>
+
+**🟡 Is drug harm after discharge likely enough to arrange pharmacist follow-up at home?**
+
+- *When:* Risk and prognosis
+- *Options:* Pharmacist call and follow-up with the clinic / Home visit by a pharmacist or nurse / Teaching before discharge only
+- *It depends on:* number of medicines, changes made this stay, anticoagulant or insulin or opioid, kidney function, memory and help at home, past drug-related admission
+- *AI today:* Early research
+- *Guidance to check:* ASHP: pharmacist role in care transitions
+- *Documents:* [Effect of an In-Hospital Multifaceted Clinical Pharmacist Intervention on the Risk of…](https://doi.org/10.1001/jamainternmed.2017.8274) (2018)
+- <sub>`medica-245`, draft</sub>
+
+**🔺 Is kidney injury likely enough to avoid vancomycin with piperacillin-tazobactam?**
+
+- *When:* Risk and prognosis
+- *Options:* Pair vancomycin with another broad antibiotic / Replace vancomycin / Use both briefly with daily creatinine / Leave vancomycin out when resistant staph is unlikely
+- *It depends on:* baseline kidney function, fluid status and blood pressure, other kidney-toxic drugs, resistant germ risk, planned days together, allergy to alternatives
+- *AI today:* Early research
+- *Guidance to check:* ASHP/IDSA: vancomycin therapeutic monitoring
+- *Documents:* [Vancomycin combined with piperacillin/tazobactam increases the risk of acute kidney injury…](https://doi.org/10.1093/jac/dkae410) (2025)
+- <sub>`medica-247`, draft</sub>
 
 **🟡 Query a daily methotrexate order before dispensing?**
 
@@ -1560,7 +1746,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Medicines around surgery</b> (7)</summary>
+<summary><b>Medicines around surgery</b> (6)</summary>
 
 **🟡 Continue a serotonin antidepressant before surgery with high bleeding risk?**
 
@@ -1601,16 +1787,6 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Guidance to check:* SPAQI: endocrine and hormonal medicines before surgery; ACOG: hormonal contraception with coexisting conditions
 - *Documents:* [Preoperative Management of Endocrine, Hormonal, and Urologic Medications: Society for…](https://doi.org/10.1016/j.mayocp.2020.10.002) (2021)
 - <sub>`medica-170`, reviewed by an AI specialist</sub>
-
-**🟡 Stop an oral anticoagulant before surgery with or without heparin cover?**
-
-- *When:* Choose treatment
-- *Options:* Stop for a set interval without cover / Stop and cover with heparin / Continue through a minor procedure
-- *It depends on:* bleeding risk of the operation, which anticoagulant, kidney function, mechanical heart valve, recent clot or stroke, spinal anesthesia planned
-- *AI today:* Early research
-- *Guidance to check:* CHEST: perioperative antithrombotic therapy
-- *Documents:* [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians…](https://doi.org/10.1016/j.chest.2022.07.025) (2022)
-- <sub>`medica-063`, reviewed by an AI specialist</sub>
 
 **🟡 Stop low-dose aspirin before noncardiac surgery in a patient without a stent?**
 
@@ -1764,7 +1940,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Older adult medicines</b> (5)</summary>
+<summary><b>Older adult medicines</b> (4)</summary>
 
 **🔺 Which medicines to stop when care turns to comfort near the end of life?**
 
@@ -1794,16 +1970,6 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Documents:* [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023); [Alternative Treatments to Selected Medications in the 2023 American Geriatrics Society Beers…](https://doi.org/10.1111/jgs.19500) (2025)
 - <sub>`medica-187`, reviewed by an AI specialist</sub>
 
-**🟡 Which medicine to cut first in an older adult with falls and many drugs?**
-
-- *When:* Monitor
-- *Options:* Taper a sedative first / Reduce a blood pressure drug first / Stop an anticholinergic first
-- *It depends on:* sedatives, blood pressure on standing, anticholinergic load, original reason, withdrawal risk, goals and life expectancy
-- *AI today:* Early research
-- *Guidance to check:* AGS: Beers Criteria; CDC: STEADI fall prevention
-- *Documents:* [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate…](https://doi.org/10.1111/jgs.18372) (2023)
-- <sub>`medica-044`, reviewed by an AI specialist</sub>
-
 **🟡 Which change first when an older adult misses doses of a complicated drug schedule?**
 
 - *When:* Hand over and follow up
@@ -1832,7 +1998,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 **🟡 Which bowel plan when starting regular opioids in hospital?**
 
 - *When:* Prevent and screen
-- *Options:* Stimulant laxative from the first dose / Osmotic laxative or both / As-needed laxative only
+- *Options:* Stimulant laxative from the first dose / Osmotic laxative or both / As-needed laxative only / No laxative until bowel obstruction is ruled out
 - *It depends on:* last bowel movement, usual laxative use, bowel obstruction or recent bowel surgery, kidney function, able to drink, expected days of opioid
 - *AI today:* Early research
 - *Guidance to check:* AGA: opioid-induced constipation
@@ -1849,7 +2015,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 
 **🔺 Which ward setting for an inpatient needing opioids who has untreated sleep apnea?**
 
-- *When:* Triage
+- *When:* Risk and prognosis
 - *Options:* Ordinary ward with continuous monitoring / Step-down bed / Ordinary ward on a non-opioid plan with CPAP
 - *It depends on:* sleep apnea severity, brings own CPAP or not, opioid dose and other sedatives, oxygen need and carbon dioxide, obesity or heart failure, surgery type
 - *AI today:* Early research
@@ -1979,7 +2145,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pregnancy and breastfeeding</b> (10)</summary>
+<summary><b>Pregnancy and breastfeeding</b> (8)</summary>
 
 **🟡 Change a man's long-term drug before he and his partner try for a baby?**
 
@@ -1999,16 +2165,6 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: pregnancy and lactation labeling
 - <sub>`medica-050`, reviewed by an AI specialist</sub>
-
-**🟡 Give a drug to raise milk supply, or rely on feeding support?**
-
-- *When:* Choose treatment
-- *Options:* Feeding and pumping support alone / Treat a medical cause / Short metoclopramide course with support / Supplement feeds while supply is built
-- *It depends on:* infant weight gain, latch and pumping frequency, thyroid or retained placenta or breast surgery, past depression, heart rhythm risk, weeks since birth
-- *AI today:* Early research
-- *Guidance to check:* AAP: drugs in human milk; ABM: galactogogues
-- *Documents:* [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013)
-- <sub>`medica-201`, reviewed by an AI specialist</sub>
 
 **🟡 Keep breastfeeding while taking a newly prescribed drug?**
 
@@ -2060,15 +2216,6 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *Documents:* [ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy](https://doi.org/10.1097/aog.0000000000002456) (2018)
 - <sub>`medica-205`, reviewed by an AI specialist</sub>
 
-**🟡 Raise an antiseizure drug dose as pregnancy lowers the blood level?**
-
-- *When:* Monitor
-- *Options:* Raise the dose to hold the pre-pregnancy level / Keep the dose and recheck the level monthly / Refer to an epilepsy pregnancy clinic
-- *It depends on:* which drug, level before pregnancy, current level, seizures or warning auras, weeks of pregnancy, side effects
-- *AI today:* Early research
-- *Guidance to check:* FDA: lamotrigine label; AAN: epilepsy in pregnancy
-- <sub>`medica-066`, reviewed by an AI specialist</sub>
-
 **🔺 Stop a magnesium infusion and give calcium when a pregnant patient becomes drowsy?**
 
 - *When:* Monitor
@@ -2082,7 +2229,17 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
-<summary><b>QT-prolonging drug combinations</b> (2)</summary>
+<summary><b>QT-prolonging drug combinations</b> (3)</summary>
+
+**🔺 Is a dangerous rhythm likely enough to need a heart-monitored bed before a QT drug starts?**
+
+- *When:* Risk and prognosis
+- *Options:* Choose a drug without QT effect / Start in a heart-monitored bed / Start on the ward with repeat ECGs / Correct salts first
+- *It depends on:* baseline QT interval, sex and age, potassium and magnesium, heart failure or heart attack, other QT drugs, sepsis
+- *AI today:* Validated tools
+- *Guidance to check:* AHA: drug-induced arrhythmias
+- *Documents:* [Development and validation of a risk score to predict QT interval prolongation in hospitalized…](https://doi.org/10.1161/CIRCOUTCOMES.113.000152) (2013); [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020)
+- <sub>`medica-249`, draft</sub>
 
 **🟡 Which antibiotic for an inpatient who already takes a drug that lengthens the QT interval?**
 
@@ -2225,6 +2382,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *It depends on:* neutrophil count and trend, fever or mouth sores, likely drug and start date, age and other illness, other low blood counts, home support
 - *AI today:* Early research
 - *Guidance to check:* FDA: drug labels on agranulocytosis
+- *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`medica-215`, reviewed by an AI specialist</sub>
 
 </details>
@@ -2354,6 +2512,20 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 </details>
 
 <details>
+<summary><b>Study drug in hospital</b> (1)</summary>
+
+**🔺 Continue, hold or unblind a study drug when a trial participant is admitted?**
+
+- *When:* Choose treatment
+- *Options:* Hold and call the study team / Continue after the investigator agrees / Emergency unblinding when treatment depends on it
+- *It depends on:* reason for admission, suspected link to the drug, what the two arms are, interacting drugs, harm of stopping, investigator reachable
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: investigational drug safety reporting; ASHP: investigational drug products
+- <sub>`medica-259`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Swallowing tablets and tubes</b> (2)</summary>
 
 **🟡 Crush this tablet or open the capsule for a patient who cannot swallow it whole?**
@@ -2408,6 +2580,20 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: tacrolimus label
 - <sub>`medica-231`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Vaccines before discharge</b> (1)</summary>
+
+**🟡 Give an overdue vaccine before discharge, or leave it to the clinic?**
+
+- *When:* Prevent and screen
+- *Options:* Give before discharge / Book a clinic or pharmacy date / Delay until recovery or the end of immune treatment
+- *It depends on:* vaccines due by age and illness, past doses in the registry, present fever or severe illness, immune-suppressing drugs, past vaccine reaction, chance of a clinic visit
+- *AI today:* Early research
+- *Guidance to check:* CDC: adult immunization schedule
+- <sub>`medica-252`, draft</sub>
 
 </details>
 
@@ -2547,20 +2733,20 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 
 ## Documents behind this page
 
-148 of 239 decisions name a document. When one of these changes, the decisions that use it need another look.
+157 of 254 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 97 documents</summary>
+<summary>See all 109 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults](https://doi.org/10.1111/jgs.18372) (2023) | AGS | 10 | AI opened the full text |
+| [American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults](https://doi.org/10.1111/jgs.18372) (2023) | AGS | 11 | AI opened the full text |
 | [16. Diabetes Care in the Hospital: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s016) (2027) | ADA | 7 | AI read the summary |
 | [Medicare and Medicaid Programs; Revisions to Requirements for Discharge Planning for Hospitals](https://www.federalregister.gov/documents/2019/09/30/2019-20732/medicare-and-medicaid-programs-revisions-to-requirements-for-discharge-planning-for-hospitals) (2019) | CMS | 7 | AI saw it only in search results |
+| [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of Delirium](https://doi.org/10.1176/appi.ajp.25182013) (2025) | APA | 7 | AI saw it only in search results |
 | [2020 ACC Expert Consensus Decision Pathway on Management of Bleeding in Patients on Oral Anticoagulants: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2020.04.053) (2020) | ACC | 6 | AI saw it only in search results |
 | [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022) | AAAAI/ACAAI | 6 | AI saw it only in search results |
 | [Society of Critical Care Medicine Guidelines on Recognizing and Responding to Clinical Deterioration Outside the ICU: 2023](https://doi.org/10.1097/ccm.0000000000006072) (2024) | SCCM | 6 | AI read the summary |
-| [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of Delirium](https://doi.org/10.1176/appi.ajp.25182013) (2025) | APA | 6 | AI saw it only in search results |
 | [Pearls for practice from the 2022 joint task force drug allergy practice parameter](https://doi.org/10.1097/mop.0000000000001240) (2023) | Curr Opin Pediatr | 5 | AI read the summary |
 | [Targeted Medication Safety Best Practices for Hospitals](https://home.ecri.org/blogs/ismp-resources/targeted-medication-safety-best-practices-for-hospitals) (2026) | ISMP | 5 | AI read the summary |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: prophylaxis for hospitalized and nonhospitalized medical patients](https://doi.org/10.1182/bloodadvances.2018022954) (2018) | ASH | 4 | AI read the summary |
@@ -2572,6 +2758,7 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 | [Antineoplastic Therapy Administration Safety Standards for Adult and Pediatric Oncology: ASCO-ONS Standards](https://doi.org/10.1200/op.24.00216) (2024) | ASCO/ONS | 3 | AI read the summary |
 | [Choosing Wisely in adult hospital medicine: Five opportunities for improved healthcare value](https://www.pubmed.gov/23956231/) (2013) | SHM | 3 | AI saw it only in search results |
 | [Choosing Wisely: American Academy of Nursing highlights unnecessary nursing practices](https://ajnoffthecharts.com/choosing-wisely-american-academy-of-nursing-highlights-unnecessary-nursing-practices/) | American Academy of Nursing | 3 | AI saw it only in search results |
+| [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020) | AHA | 3 | AI read the summary |
 | [Guidelines for Optimizing Safe Implementation and Use of Smart Infusion Pumps](https://home.ecri.org/blogs/ismp-resources/guidelines-for-optimizing-safe-implementation-and-use-of-smart-infusion-pumps) (2020) | ISMP | 3 | AI saw it only in search results |
 | [Guidelines for Optimizing Safe Subcutaneous Insulin Use in Adults](https://home.ecri.org/blogs/ismp-resources/guidelines-for-optimizing-safe-subcutaneous-insulin-use-in-adults) (2017) | ISMP | 3 | AI saw it only in search results |
 | [KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: A primer on what pharmacists need to know](https://doi.org/10.1093/ajhp/zxaf044) (2025) | ASHP journal primer on KDIGO | 3 | AI opened the full text |
@@ -2582,17 +2769,16 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 | [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017) | ASPEN | 2 | AI read the summary |
 | [Antimicrobial therapeutic drug monitoring in critically ill adult patients: a Position Paper](https://doi.org/10.1007/s00134-020-06050-1) (2020) | ESICM/ESCMID/IATDMCT/ISAC | 2 | AI read the summary |
 | [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 2 | AI opened the full text |
-| [Drug-Induced Arrhythmias: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000905) (2020) | AHA | 2 | AI read the summary |
 | [European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-induced Adrenal Insufficiency](https://doi.org/10.1210/clinem/dgae250) (2024) | European Society of Endocrinology/Endocrine Society | 2 | AI opened the full text |
 | [Improving the Safety of Opioid Use for Acute Noncancer Pain in Hospitalized Adults: A Consensus Statement From the Society of Hospital Medicine](https://doi.org/10.12788/jhm.2980) (2018) | SHM | 2 | AI read the summary |
-| [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 2 | AI read the summary |
+| [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 2 | AI saw it only in search results |
 | [The Ann Arbor Criteria for Appropriate Urinary Catheter Use in Hospitalized Medical Patients: Results Obtained by Using the RAND/UCLA Appropriateness Method](https://doi.org/10.7326/m14-1304) (2015) | Ann Arbor panel (Annals of Internal Medicine) | 2 | AI read the summary |
-| [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013) | AAP | 2 | AI read the summary |
 | [Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists](https://doi.org/10.1093/ajhp/zxaa036) (2020) | ASHP/IDSA/PIDS/SIDP | 2 | AI saw it only in search results |
 | [2020 American College of Rheumatology Guideline for the Management of Gout](https://doi.org/10.1002/art.41247) (2020) | ACR-Rheum | 1 | AI read the summary |
 | [2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases](https://doi.org/10.1002/art.41191) (2020) | ACR (rheumatology) | 1 | AI read the summary |
 | [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory of Patients Hospitalized With Heart Failure Focused Update: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.06.002) (2024) | ACC | 1 | AI saw it only in search results |
 | [2026 AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001472) (2026) | AHA/ACC | 1 | AI read the summary |
+| [6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) (2027) | ADA | 1 | AI saw it only in search results |
 | [AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis](https://doi.org/10.1097/hep.0000000000000647) (2024) | AASLD | 1 | AI saw it only in search results |
 | [AASLD Practice Guidance: Palliative care and symptom-based management in decompensated cirrhosis](https://doi.org/10.1002/hep.32378) (2022) | AASLD | 1 | AI opened the full text |
 | [AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury](https://doi.org/10.1002/hep.32689) (2023) | AASLD | 1 | AI opened the full text |
@@ -2610,15 +2796,20 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 | [Anaphylaxis in Practice: A Guide to the 2023 Practice Parameter Update](https://doi.org/10.1016/j.jaip.2024.06.036) (2024) | AAAAI/ACAAI authors | 1 | AI read the summary |
 | [Anticoagulation for stroke prevention in atrial fibrillation and treatment of venous thromboembolism and portal vein thrombosis in cirrhosis: guidance from the SSC of the ISTH](https://doi.org/10.1016/j.jtha.2024.05.023) (2024) | ISTH | 1 | AI read the summary |
 | [CLOZAPINE tablet prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c748f8a-73ce-4bd3-aa30-9c66657f06ec) (2025) | FDA | 1 | AI opened the full text |
+| [Cefepime-induced neurotoxicity: systematic review](https://doi.org/10.1093/jac/dkac271) (2022) | J Antimicrob Chemother, systematic review | 1 | AI read the summary |
 | [Choosing Wisely in Adult Hospital Medicine: Co-creation of New Recommendations for Improved Healthcare Value by Clinicians and Patient Advocates](https://doi.org/10.1007/s11606-021-07269-4) (2022) | SHM | 1 | AI read the summary |
 | [Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and Tamoxifen Therapy](https://doi.org/10.1002/cpt.1007) (2018) | CPIC | 1 | AI read the summary |
 | [Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for Thiopurine Dosing Based on TPMT and NUDT15 Genotypes: 2025 Update](https://doi.org/10.1002/cpt.70209) (2026) | CPIC | 1 | AI opened the full text |
 | [Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update](https://doi.org/10.1002/cpt.2526) (2022) | CPIC | 1 | AI opened the full text |
 | [Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2D6, OPRM1, and COMT Genotypes and Select Opioid Therapy](https://doi.org/10.1002/cpt.2149) (2021) | CPIC | 1 | AI opened the full text |
 | [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury: Approved by ACEP Board of Directors, February 1, 2023 Clinical Policy Endorsed by the Emergency Nurses Association (April 5, 2023)](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023) | ACEP | 1 | AI read the summary |
-| [Clinical Practice Guideline: Maintenance Intravenous Fluids in Children](https://doi.org/10.1542/peds.2018-3083) (2018) | AAP | 1 | AI read the summary |
+| [Co-prescription of low-dose methotrexate and trimethoprim-sulfamethoxazole and the 30-day risk of death among older adults: A cohort study](https://doi.org/10.1111/bcp.16365) (2025) | Br J Clin Pharmacol, cohort study | 1 | AI read the summary |
 | [Confidentiality in the Care of Adolescents: Policy Statement](https://doi.org/10.1542/peds.2024-066326) (2024) | AAP | 1 | AI read the summary |
+| [Development and validation of a risk score to predict QT interval prolongation in hospitalized patients](https://doi.org/10.1161/CIRCOUTCOMES.113.000152) (2013) | Circ Cardiovasc Qual Outcomes, validation study | 1 | AI read the summary |
+| [Effect of an In-Hospital Multifaceted Clinical Pharmacist Intervention on the Risk of Readmission: A Randomized Clinical Trial](https://doi.org/10.1001/jamainternmed.2017.8274) (2018) | JAMA Intern Med, randomized trial | 1 | AI read the summary |
+| [Effectiveness of acute geriatric unit care using acute care for elders components: a systematic review and meta-analysis](https://doi.org/10.1111/jgs.12028) (2012) | J Am Geriatr Soc, meta-analysis | 1 | AI read the summary |
 | [Expanded Clinical Pharmacogenetics Implementation Consortium Guideline for Medication Use in the Context of G6PD Genotype](https://doi.org/10.1002/cpt.2735) (2023) | CPIC | 1 | AI opened the full text |
+| [External validation of the Hospital-patient One-year Mortality Risk (HOMR) model for predicting death within 1 year after hospital admission](https://doi.org/10.1503/cmaj.150209) (2015) | CMAJ, validation study | 1 | AI read the summary |
 | [FDA Responds to Evidence of Possible Association Between Autism and Acetaminophen Use During Pregnancy](https://www.fda.gov/news-events/press-announcements/fda-responds-evidence-possible-association-between-autism-and-acetaminophen-use-during-pregnancy) (2025) | FDA | 1 | AI saw it only in search results |
 | [Fever and antipyretic use in children](https://doi.org/10.1542/peds.2010-3852) (2011) | AAP | 1 | AI read the summary |
 | [GRADE-Based Clinical Practice Guidelines for Emergency Department Delirium Risk Stratification, Screening, and Brain Imaging in Older Patients With Suspected Delirium](https://doi.org/10.1111/acem.70167) (2026) | Geriatric Emergency Department Guidelines group | 1 | AI read the summary |
@@ -2626,29 +2817,36 @@ AI could help a physician with 227 of these. The other 12 rest on human judgment
 | [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol use disorder and cannabinoid hyperemesis syndrome management in the emergency department](https://doi.org/10.1111/acem.14911) (2024) | SAEM | 1 | AI read the summary |
 | [Home Oxygen Therapy for Adults with Chronic Lung Disease. An Official American Thoracic Society Clinical Practice Guideline](https://doi.org/10.1164/rccm.202009-3608st) (2020) | ATS | 1 | AI opened the full text |
 | [Hospital Medicine](https://choosingwiselycanada.org/recommendation/hospital-medicine/) (2024) | Choosing Wisely Canada, hospital medicine | 1 | AI saw it only in search results |
+| [Hospital admission risk profile (HARP): identifying older patients at risk for functional decline following acute medical illness and hospitalization](https://doi.org/10.1111/j.1532-5415.1996.tb00910.x) (1996) | J Am Geriatr Soc, validation study | 1 | AI read the summary |
+| [Intensification of Diabetes Medications at Hospital Discharge and Clinical Outcomes in Older Adults in the Veterans Administration Health System](https://doi.org/10.1001/jamanetworkopen.2021.28998) (2021) | JAMA Netw Open, cohort study | 1 | AI read the summary |
 | [Interactions between anti-infective agents and immunosuppressants-Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13510) (2019) | AST | 1 | AI read the summary |
 | [Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits](https://doi.org/10.1007/s11606-025-09499-2) (2025) | ASAM and nine partner societies | 1 | AI opened the full text |
 | [K250680 Bayesian Health Sepsis Flagging Device](https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250680.pdf) (2026) | FDA | 1 | AI saw it only in search results |
 | [Management of Adult Patients With Drug Reaction With Eosinophilia and Systemic Symptoms: A Delphi-Based International Consensus](https://doi.org/10.1001/jamadermatol.2023.4450) (2024) | International Delphi expert consensus | 1 | AI read the summary |
+| [Medicare Two-Midnight Rule Accelerated Shift To Observation Stays](https://doi.org/10.1377/hlthaff.2021.00094) (2021) | Health Aff, policy study | 1 | AI read the summary |
 | [Most patients can continue diabetes, weight loss GLP-1 drugs before surgery, those at highest risk for GI problems should follow liquid diet before procedure](https://www.eurekalert.org/news-releases/1063110) (2024) | ASA, AGA, ASMBS, ISPCOP and SAGES | 1 | AI saw it only in search results |
 | [New medical guidance affirms Tylenol safety during pregnancy](https://lasvegassun.com//news/2026/jun/06/new-medical-guidance-affirms-tylenol-safety-during/) (2026) | Maternal-fetal medicine society, news report | 1 | AI saw it only in search results |
 | [ONS/ASCO Guideline on the Management of Antineoplastic Extravasation](https://doi.org/10.1188/25.cjon.384-399) (2025) | ONS/ASCO | 1 | AI read the summary |
 | [Off-label use of drugs in children](https://doi.org/10.1542/peds.2013-4060) (2014) | AAP | 1 | AI read the summary |
 | [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001380) (2025) | AHA | 1 | AI read the summary |
+| [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 1 | AI read the summary |
 | [Preoperative Management of Endocrine, Hormonal, and Urologic Medications: Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement](https://doi.org/10.1016/j.mayocp.2020.10.002) (2021) | SPAQI | 1 | AI read the summary |
 | [Preoperative Management of Medications for Neurologic Diseases: Society for Perioperative Assessment and Quality Improvement Consensus Statement](https://doi.org/10.1016/j.mayocp.2021.11.010) (2022) | SPAQI | 1 | AI read the summary |
 | [Preoperative Management of Medications for Psychiatric Diseases: Society for Perioperative Assessment and Quality Improvement Consensus Statement](https://doi.org/10.1016/j.mayocp.2021.11.011) (2022) | SPAQI | 1 | AI read the summary |
 | [Preoperative Management of Surgical Patients Using Dietary Supplements: Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement](https://doi.org/10.1016/j.mayocp.2020.08.016) (2021) | SPAQI | 1 | AI read the summary |
 | [Prevention of medication errors in the pediatric inpatient setting](https://doi.org/10.1542/peds.112.2.431) (2003) | AAP | 1 | AI read the summary |
+| [Prospective Validation Study of the Prediction of Alcohol Withdrawal Severity Scale (PAWSS) in Medically Ill Inpatients: A New Scale for the Prediction of Complicated Alcohol Withdrawal Syndrome](https://doi.org/10.1093/alcalc/agv043) (2015) | Alcohol Alcohol, validation study | 1 | AI read the summary |
 | [Questions and Answers: iPLEDGE REMS](https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-ipledge-rems) (2026) | FDA | 1 | AI saw it only in search results |
 | [Recommendations for Management of Clinically Significant Drug-Drug Interactions With Statins and Select Agents Used in Patients With Cardiovascular Disease: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000456) (2016) | AHA | 1 | AI saw it only in search results |
 | [Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medicine Evidence-Based Guidelines (fifth edition)](https://doi.org/10.1136/rapm-2024-105766) (2026) | ASRA | 1 | AI saw it only in search results |
 | [SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in Critically Ill Adults](https://www.sccm.org/clinical-resources/guidelines/guidelines/sccm-ashp-guideline-prevention-of-ugib) (2024) | SCCM and ASHP | 1 | AI saw it only in search results |
 | [Society of Dermatology Hospitalists supportive care guidelines for the management of Stevens-Johnson syndrome/toxic epidermal necrolysis in adults](https://doi.org/10.1016/j.jaad.2020.02.066) (2020) | Society of Dermatology Hospitalists | 1 | AI read the summary |
-| [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 1 | AI saw it only in search results |
 | [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 1 | AI saw it only in search results |
+| [The Michigan Appropriateness Guide for Intravenous Catheters (MAGIC): Results From a Multispecialty Panel Using the RAND/UCLA Appropriateness Method](https://doi.org/10.7326/M15-0744) (2015) | Michigan panel (Ann Intern Med) | 1 | AI read the summary |
+| [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013) | AAP | 1 | AI read the summary |
 | [Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000527) (2017) | AHA | 1 | AI read the summary |
 | [Urinary Tract Infections in Pregnant Individuals](https://doi.org/10.1097/aog.0000000000005269) (2023) | ACOG | 1 | AI read the summary |
+| [Vancomycin combined with piperacillin/tazobactam increases the risk of acute kidney injury compared with vancomycin plus other anti-pseudomonal beta-lactams: a systematic review and network meta-analysis](https://doi.org/10.1093/jac/dkae410) (2025) | J Antimicrob Chemother, network meta-analysis | 1 | AI read the summary |
 | [Vascular Liver Disorders, Portal Vein Thrombosis, and Procedural Bleeding in Patients With Liver Disease: 2020 Practice Guidance by the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.31646) (2021) | AASLD | 1 | AI saw it only in search results |
 | [iPLEDGE Risk Evaluation and Mitigation Strategy (REMS)](https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/ipledge-risk-evaluation-and-mitigation-strategy-rems) (2026) | FDA | 1 | AI saw it only in search results |
 
@@ -2669,14 +2867,19 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Which pain drug for a child going home after tonsil surgery? ([Anesthesia and pain](anesthesia-and-pain.md))
 - Continue, change or stop a QT-prolonging drug when the corrected QT interval lengthens? ([Cardiology](cardiology.md))
 - Send the patient home with an opioid or non-opioid pain relief only? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Which fall-related drug should be cut first in an older adult who keeps falling? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))
 - Reverse warfarin with vitamin K alone, or add prothrombin complex concentrate or plasma? ([Hematology and transfusion](hematology-and-transfusion.md))
 - Stop heparin and send antibody tests when platelets fall in hospital? ([Hematology and transfusion](hematology-and-transfusion.md))
+- Stop the anticoagulant before a procedure, and is heparin bridging needed? ([Hematology and transfusion](hematology-and-transfusion.md))
 - When to restart the anticoagulant after a major bleed? ([Hematology and transfusion](hematology-and-transfusion.md))
 - Give linezolid to a patient taking an antidepressant or methadone? ([Infectious disease](infectious-disease.md))
 - Switch from intravenous to oral antibiotics today? ([Infectious disease](infectious-disease.md))
 - Dialyze a drowsy kidney patient with gabapentin, pregabalin or baclofen build-up, or wait it out? ([Nephrology](nephrology.md))
 - Lower tacrolimus before the first azole dose, or wait for the next blood level? ([Nephrology](nephrology.md))
+- Raise the lamotrigine dose during pregnancy as blood levels fall? ([Neurology and stroke](neurology-and-stroke.md))
 - Change long-acting tablets to another form after gastric bypass? ([Nutrition and obesity medicine](nutrition-and-obesity-medicine.md))
+- Offer a drug to raise a low breast milk supply? ([Nutrition and obesity medicine](nutrition-and-obesity-medicine.md))
+- Which maintenance fluid by vein for a sick child who can't drink? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Is fever with stiffness neuroleptic malignant syndrome, serotonin syndrome or infection? ([Psychiatry and addiction](psychiatry-and-addiction.md))
 - Start methadone or buprenorphine for a hospital patient with untreated opioid use disorder? ([Psychiatry and addiction](psychiatry-and-addiction.md))
 - Give digoxin antibody fragments to an older adult with long-term digoxin toxicity? ([Toxicology and poisoning](toxicology-and-poisoning.md))

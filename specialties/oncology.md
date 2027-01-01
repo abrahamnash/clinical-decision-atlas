@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/oncology.md)
 
-**293 decisions across 52 clinical problems.** Open a problem to see its decisions, in order of care.
+**314 decisions across 53 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 116 · 🔺 AI informs, physician decides: 177
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 123 · 🔺 AI informs, physician decides: 191
 
-AI could help a physician with 289 of these. The other 4 rest on human judgment.
+AI could help a physician with 310 of these. The other 4 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -59,7 +59,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Advanced cancer</b> (6)</summary>
+<summary><b>Advanced cancer</b> (10)</summary>
+
+**🔺 How soon to see a new cancer referral: today, this week or as a routine visit?**
+
+- *When:* Triage
+- *Options:* Same-day review or admission / Visit within a week / Routine visit with missing tests ordered first
+- *It depends on:* likely cancer and speed of growth, airway, spinal cord or bleeding threat, calcium and kidney tests, tissue result ready, scans done, pain and weight loss
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`oncolo-307`, draft</sub>
 
 **🟡 Biopsy the first suspected metastasis or treat on scan appearances alone?**
 
@@ -69,6 +78,26 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: breast cancer; ASCO: biomarkers in metastatic breast cancer
 - <sub>`oncolo-001`, reviewed by an AI specialist</sub>
+
+**🔺 Is expected survival long enough to join an early-phase drug trial?**
+
+- *When:* Risk and prognosis
+- *Options:* Join the early-phase trial / Another standard treatment / Symptom-focused care without a trial
+- *It depends on:* albumin, LDH, number of metastatic sites, performance status, hemoglobin, patient goals, travel burden
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Validation of the Royal Marsden Hospital prognostic score in patients treated in the Phase I…](https://doi.org/10.1002/cncr.26413) (2012)
+- <sub>`oncolo-298`, draft</sub>
+
+**🔺 Is death within 30 days likely enough to leave out today's cancer treatment?**
+
+- *When:* Risk and prognosis
+- *Options:* Treat as planned / Delay and reassess within days / Leave out treatment and start hospice or palliative care
+- *It depends on:* blood test trend including albumin and LDH, weight loss, performance status trend, recent hospital stays, tumor likely to respond fast, patient goals
+- *AI today:* Early research
+- *Guidance to check:* ASCO: palliative care
+- *Documents:* [Dynamic Risk Prediction of 30-Day Mortality in Patients With Advanced Lung Cancer: Comparing…](https://doi.org/10.1200/CCI.22.00054) (2022)
+- <sub>`oncolo-299`, draft</sub>
 
 **🔺 Give more chemotherapy to someone who now spends over half the day in bed?**
 
@@ -88,6 +117,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ASCO: somatic genomic testing in metastatic or advanced cancer; FDA: tumor-agnostic drug labels
 - <sub>`oncolo-073`, reviewed by an AI specialist</sub>
+
+**🟡 Give this cancer drug at home, at a nearby clinic or at the cancer center?**
+
+- *When:* Dose and deliver
+- *Options:* Cancer center / Nearby clinic under the cancer team / Home by a trained nurse
+- *It depends on:* reaction risk of the drug, doses already tolerated, caregiver and phone at home, travel burden, trained nurse available, insurer rules
+- *AI today:* Early research
+- *Guidance to check:* ASCO/ONS: antineoplastic therapy administration safety
+- *Documents:* [Antineoplastic Therapy Administration Safety Standards for Adult and Pediatric Oncology:…](https://doi.org/10.1200/op.24.00216) (2024)
+- <sub>`oncolo-316`, draft</sub>
 
 **🔺 Keep going with immunotherapy when the first scan shows growth but the patient feels better?**
 
@@ -186,6 +225,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ASCO: systemic treatment of thyroid cancer; ATA: differentiated thyroid cancer
 - *Documents:* [Systemic Treatment of Thyroid Cancer: ASCO Guideline](https://doi.org/10.1200/jco-26-00235) (2026)
+- *Also faced in:* [Endocrinology and diabetes](endocrinology-and-diabetes.md)
 - <sub>`oncolo-079`, reviewed by an AI specialist</sub>
 
 **🔺 Which treatment for metastatic pheochromocytoma or paraganglioma?**
@@ -238,16 +278,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Biliary cancer</b> (4)</summary>
-
-**🔺 Operate again when gallbladder cancer is found by chance after gallbladder removal?**
-
-- *When:* Choose treatment
-- *Options:* Wider liver bed and node resection / Observation / Chemotherapy then reassess for surgery
-- *It depends on:* tumor depth, cystic duct margin, bile spill or perforation, restaging scan and laparoscopy, weeks since first surgery, fitness
-- *AI today:* Early research
-- *Guidance to check:* NCCN: biliary tract cancers; AHPBA: gallbladder cancer
-- <sub>`oncolo-084`, reviewed by an AI specialist</sub>
+<summary><b>Biliary cancer</b> (3)</summary>
 
 **🔺 Which first treatment for advanced biliary cancer once the bile duct is drained?**
 
@@ -262,10 +293,10 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 **🔺 Which second-line treatment for advanced biliary cancer after gemcitabine and cisplatin?**
 
 - *When:* Choose treatment
-- *Options:* Gene-matched drug / Fluorouracil plus oxaliplatin / Symptom control alone
-- *It depends on:* broad gene panel results including FGFR2 and IDH1, HER2 stain, mismatch repair status, performance status, bilirubin and drainage, nerve damage
+- *Options:* Gene-matched or HER2-directed drug / Immunotherapy if mismatch repair-deficient and not yet used / Fluorouracil plus oxaliplatin / Symptom control alone
+- *It depends on:* broad gene panel results including FGFR2 and IDH1, HER2 stain, mismatch repair status, earlier immunotherapy, performance status, bilirubin and drainage, nerve damage
 - *AI today:* Early research
-- *Guidance to check:* ASCO: advanced biliary tract cancer; FDA: lirafugratinib and zenocutuzumab labels
+- *Guidance to check:* ASCO: advanced biliary tract cancer; FDA: lirafugratinib, zenocutuzumab and zanidatamab labels
 - *Documents:* [Treatment of Advanced Biliary Tract Cancer: ASCO Living Guideline, Version 2026.1.0](https://doi.org/10.1200/jco-26-02462) (2026); [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026)
 - <sub>`oncolo-086`, reviewed by an AI specialist</sub>
 
@@ -325,7 +356,17 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Brain metastases</b> (5)</summary>
+<summary><b>Brain metastases</b> (6)</summary>
+
+**🟡 Scan the brain in HER2-positive or triple-negative metastatic breast cancer without brain symptoms?**
+
+- *When:* Choose tests
+- *Options:* Scan only if symptoms appear / One brain MRI now / Brain MRI at set intervals
+- *It depends on:* receptor subtype, lung or liver spread, subtle headache or balance change, whether a finding would change drugs, trial entry, access to radiosurgery
+- *AI today:* Early research
+- *Guidance to check:* ASCO: advanced HER2-positive breast cancer and brain metastases; NCCN: central nervous system cancers
+- *Documents:* [Management of Advanced Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer and…](https://doi.org/10.1200/jco.22.00520) (2022)
+- <sub>`oncolo-309`, draft</sub>
 
 **🔺 Is a growing spot in a previously radiated brain area tumor regrowth or radiation damage?**
 
@@ -379,7 +420,17 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Brain tumors</b> (8)</summary>
+<summary><b>Brain tumors</b> (9)</summary>
+
+**🔺 Is a brighter MRI spot soon after glioblastoma chemoradiation true growth or a treatment effect?**
+
+- *When:* Diagnose
+- *Options:* Continue temozolomide and repeat MRI early / Add perfusion MRI or PET / Operate for tissue and relief / Change treatment
+- *It depends on:* weeks since radiation ended, inside or outside the radiated area, MGMT methylation, new symptoms, steroid dose, perfusion MRI
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria on brain tumors; NCCN: central nervous system cancers
+- *Documents:* [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025)
+- <sub>`oncolo-310`, draft</sub>
 
 **🟡 Give radiation or watch after surgery for a grade 2 meningioma?**
 
@@ -461,7 +512,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Breast cancer</b> (18)</summary>
+<summary><b>Breast cancer</b> (19)</summary>
 
 **🟡 Add yearly breast MRI to screening mammography?**
 
@@ -473,11 +524,11 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Documents:* [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025); [ACR Appropriateness Criteria® Supplemental Breast Cancer Screening Based on Breast Density:…](https://doi.org/10.1016/j.jacr.2025.02.023) (2025)
 - <sub>`oncolo-009`, reviewed by an AI specialist</sub>
 
-**🟡 Offer tamoxifen or an aromatase inhibitor to a high-risk woman who has never had breast cancer?**
+**🟡 Offer a preventive drug to a high-risk woman who has never had breast cancer?**
 
 - *When:* Prevent and screen
-- *Options:* Standard-dose drug / Low-dose tamoxifen for atypia or in-situ disease / Watch with imaging only / Refer to high-risk clinic
-- *It depends on:* estimated 5-year risk, abnormal cells on biopsy, menopausal status, clot history, bone density
+- *Options:* Tamoxifen, or raloxifene after menopause / Aromatase inhibitor after menopause / Low-dose tamoxifen for atypia or in-situ disease / No drug, with imaging
+- *It depends on:* estimated 5-year risk, abnormal cells on biopsy, menopausal status, clot history, bone density, uterus in place
 - *AI today:* Validated tools
 - *Guidance to check:* USPSTF: medication use to reduce risk of breast cancer; ASCO: breast cancer risk reduction
 - <sub>`oncolo-008`, reviewed by an AI specialist</sub>
@@ -494,7 +545,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Is the risk of distant spread low enough to leave out chemotherapy in hormone-positive early breast cancer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Hormone therapy alone / Add chemotherapy / Add ovarian suppression without chemotherapy
 - *It depends on:* gene recurrence score, node count, tumor size and grade, menopausal status, age, digital pathology risk score
 - *AI today:* Authorized product, such as ArteraAI Breast
@@ -502,6 +553,15 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Documents:* [Biomarkers for Adjuvant Endocrine and Chemotherapy in Early-Stage Breast Cancer: ASCO…](https://doi.org/10.1200/jco.22.00069) (2022); [ArteraAI Breast, 510(k) K254115](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K254115) (2026)
 - *Also faced in:* [Pathology and laboratory](pathology-and-laboratory.md)
 - <sub>`oncolo-054`, reviewed by an AI specialist</sub>
+
+**🔺 Is a very small node-negative HER2-positive or triple-negative breast cancer risky enough for chemotherapy?**
+
+- *When:* Risk and prognosis
+- *Options:* No chemotherapy / Paclitaxel plus trastuzumab if HER2-positive / Short chemotherapy if triple-negative
+- *It depends on:* exact tumor size, grade, HER2 and hormone receptor status, age, heart function, other illness
+- *AI today:* Early research
+- *Guidance to check:* NCCN: breast cancer
+- <sub>`oncolo-302`, draft</sub>
 
 **🟡 Add a CDK4/6 inhibitor to hormone therapy after surgery for early breast cancer?**
 
@@ -712,7 +772,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Cancer in older adults</b> (3)</summary>
+<summary><b>Cancer in older adults</b> (4)</summary>
 
 **🟡 Order a full geriatric assessment before choosing cancer treatment in someone over 65?**
 
@@ -726,13 +786,23 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Is an older adult fit enough for standard-dose combination chemotherapy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Full-dose combination / Reduced dose or single drug / No chemotherapy
 - *It depends on:* geriatric assessment, falls, kidney function, daily activities, cognition, chemotherapy toxicity score
 - *AI today:* Validated tools
 - *Guidance to check:* ASCO: geriatric oncology; NCCN: older adult oncology
 - *Documents:* [Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic…](https://doi.org/10.1200/jco.23.00933) (2023)
 - <sub>`oncolo-015`, reviewed by an AI specialist</sub>
+
+**🔺 Will an older adult live long enough to gain from chemotherapy after cancer surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Chemotherapy after surgery / Shorter or single-drug treatment / No chemotherapy and regular follow-up
+- *It depends on:* other illnesses, daily function and falls, relapse risk without drugs, expected size of benefit, memory, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* ASCO: geriatric oncology; NCCN: older adult oncology
+- *Documents:* [Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic…](https://doi.org/10.1200/jco.23.00933) (2023)
+- <sub>`oncolo-300`, draft</sub>
 
 **🔺 Go ahead with cancer treatment when dementia clouds a patient's consent?**
 
@@ -782,12 +852,12 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Cancer survivorship</b> (2)</summary>
+<summary><b>Cancer survivorship</b> (3)</summary>
 
 **🔺 Refer a cancer survivor with lasting fear or low mood, or offer support in clinic?**
 
 - *When:* Hand over and follow up
-- *Options:* Education and recheck / Group or talking therapy / Add medication / Same-day psychiatric assessment if at risk
+- *Options:* Support in clinic and recheck / Refer for talking therapy / Talking therapy plus medication / Same-day psychiatric assessment if at risk
 - *It depends on:* symptom score, thoughts of self-harm, daily function, past mental illness, tamoxifen use, access to therapy
 - *AI today:* Validated tools
 - *Guidance to check:* ASCO: anxiety and depression in adult survivors of cancer
@@ -803,6 +873,15 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ASCO/SIO: fatigue in adult survivors of cancer
 - *Documents:* [Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology…](https://doi.org/10.1200/jco.24.00541) (2024)
 - <sub>`oncolo-121`, reviewed by an AI specialist</sub>
+
+**🟡 Move cancer follow-up to the family doctor, share it, or keep it in the cancer clinic?**
+
+- *When:* Hand over and follow up
+- *Options:* Family doctor with a written plan and fast return route / Shared care / Cancer clinic follow-up
+- *It depends on:* relapse risk and years since treatment, late effects to watch, hormone or other drug still taken, family doctor access, written care plan, patient preference
+- *AI today:* Early research
+- *Guidance to check:* Commission on Cancer: survivorship care
+- <sub>`oncolo-318`, draft</sub>
 
 </details>
 
@@ -851,7 +930,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Chemotherapy side effects</b> (16)</summary>
+<summary><b>Chemotherapy side effects</b> (19)</summary>
 
 **🟡 Use mouth cooling, light therapy or mouth care alone to prevent severe mouth sores?**
 
@@ -864,6 +943,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Also faced in:* [Dental and oral health](dental-and-oral-health.md)
 - <sub>`oncolo-126`, reviewed by an AI specialist</sub>
 
+**🟡 Give due non-live vaccines before, between or after cancer treatment cycles?**
+
+- *When:* Prevent and screen
+- *Options:* Before treatment starts / Between cycles without delaying treatment / Wait months after B-cell-depleting treatment
+- *It depends on:* treatment start date, B-cell-depleting antibody planned or given, stem cell or CAR-T treatment, season and outbreak, blood counts, past vaccine record
+- *AI today:* Early research
+- *Guidance to check:* ASCO: vaccination of adults with cancer
+- *Documents:* [Vaccination of Adults With Cancer: ASCO Guideline](https://doi.org/10.1200/JCO.24.00032) (2024)
+- <sub>`oncolo-306`, draft</sub>
+
 **🔺 Bring in a patient who phones with diarrhea on chemotherapy, or manage it at home?**
 
 - *When:* Triage
@@ -872,6 +961,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Ontario Health: symptom management of diarrhea; NCI: adverse event severity grading
 - <sub>`oncolo-017`, reviewed by an AI specialist</sub>
+
+**🟡 Is the risk of an emergency visit high enough to add extra checks during cancer treatment?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual visits only / Extra scheduled clinic visits / Home symptom reports with nurse call-back
+- *It depends on:* recent emergency visits, treatment type and site radiated, weight loss and albumin, blood counts, pain or poor intake, support at home
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [System for High-Intensity Evaluation During Radiation Therapy (SHIELD-RT): A Prospective…](https://doi.org/10.1200/JCO.20.01688) (2020)
+- <sub>`oncolo-297`, draft</sub>
 
 **🟡 Start chemotherapy before hepatitis B test results are back?**
 
@@ -939,6 +1038,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* FDA: cisplatin labeling; NCCN: head and neck cancers
 - <sub>`oncolo-018`, reviewed by an AI specialist</sub>
+
+**🟡 Dose chemotherapy by full body weight or cap it in a person with severe obesity?**
+
+- *When:* Dose and deliver
+- *Options:* Full weight-based dose / Fixed or capped dose where the label sets one / Lower dose for organ failure or past toxicity
+- *It depends on:* actual weight and height, curative or palliative aim, drug with its own dose cap, kidney and liver function, heart disease, side effects last cycle
+- *AI today:* Early research
+- *Guidance to check:* ASCO: systemic therapy dosing in obese adults
+- *Documents:* [Appropriate Systemic Therapy Dosing for Obese Adult Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/JCO.21.00471) (2021)
+- <sub>`oncolo-315`, draft</sub>
 
 **🔺 Call a surgeon now when tissue-damaging chemotherapy leaks, or treat and watch the site?**
 
@@ -1011,7 +1120,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Childhood solid tumors</b> (12)</summary>
+<summary><b>Childhood solid tumors</b> (13)</summary>
 
 **🔺 Send a child with a new abdominal mass straight to a pediatric cancer center?**
 
@@ -1025,13 +1134,22 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Which treatment intensity for a child with new neuroblastoma?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Watch or surgery alone / Moderate chemotherapy, then surgery if needed / Full high-risk treatment
 - *It depends on:* age, stage on imaging, MYCN amplification, tumor histology, chromosome changes, spinal cord or breathing threat
 - *AI today:* Validated tools
 - *Guidance to check:* NCI: PDQ neuroblastoma treatment
 - *Documents:* [Neuroblastoma Treatment (PDQ)-Health Professional Version](https://www.cancer.gov/types/neuroblastoma/hp/neuroblastoma-treatment-pdq) (2025)
 - <sub>`oncolo-139`, reviewed by an AI specialist</sub>
+
+**🔺 Is a young child's fully removed stage I kidney tumor low enough risk to leave out chemotherapy?**
+
+- *When:* Risk and prognosis
+- *Options:* Close follow-up without chemotherapy / Two-drug chemotherapy / Ask for central pathology and gene review first
+- *It depends on:* age under two, tumor weight, favorable histology, lymph nodes sampled, chromosome 1p, 16q and 11p15 results, inherited syndrome
+- *AI today:* Validated tools
+- *Guidance to check:* NCI: PDQ Wilms tumor treatment
+- <sub>`oncolo-303`, draft</sub>
 
 **🔺 Remove a hepatoblastoma first, give chemotherapy first or refer for liver transplant?**
 
@@ -1204,6 +1322,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ASCO: metastatic colorectal cancer; NCCN: colon cancer
 - *Documents:* [Treatment of Metastatic Colorectal Cancer: ASCO Guideline](https://doi.org/10.1200/jco.22.01690) (2023); [ASO Practice Guideline Series: Management of Colorectal Peritoneal Metastases](https://doi.org/10.1245/s10434-025-17650-w) (2025); [Consensus guideline for the management of colorectal cancer with peritoneal metastases](https://doi.org/10.1002/cncr.35869) (2025)
+- *Also faced in:* [General surgery and trauma](general-surgery-and-trauma.md)
 - <sub>`oncolo-152`, reviewed by an AI specialist</sub>
 
 **🔺 Resect colorectal liver metastases now, give chemotherapy first, or treat as incurable?**
@@ -1277,6 +1396,22 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Early cervical cancer</b> (1)</summary>
+
+**🔺 Is relapse risk after radical hysterectomy for cervical cancer high enough to add radiation?**
+
+- *When:* Risk and prognosis
+- *Options:* Follow-up without radiation / Pelvic radiation / Pelvic radiation with cisplatin when nodes, margins or parametrium are positive
+- *It depends on:* tumor size, depth of invasion, spread in vessels, cell type, nodes and margins and spread into the parametrium, bowel disease or earlier radiation
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: cervical cancer
+- *Documents:* [Beyond Sedlis-A novel histology-specific nomogram for predicting cervical cancer recurrence…](https://doi.org/10.1016/j.ygyno.2021.06.017) (2021)
+- *Also faced in:* [Obstetrics and gynecology](obstetrics-and-gynecology.md)
+- <sub>`oncolo-301`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Endometrial cancer</b> (4)</summary>
 
 **🟡 Combine chemotherapy, pelvic radiation and immunotherapy after surgery for stage III endometrial cancer?**
@@ -1346,11 +1481,11 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Guidance to check:* FDA: nivolumab label; NCCN: esophageal and esophagogastric junction cancers
 - <sub>`oncolo-162`, reviewed by an AI specialist</sub>
 
-**🔺 Plan surgery after chemoradiation, or chemoradiation alone, for esophageal squamous cancer?**
+**🔺 Plan surgery after drug or radiation treatment, or chemoradiation alone, for esophageal squamous cancer?**
 
 - *When:* Choose treatment
-- *Options:* Chemoradiation then surgery / Chemoradiation alone with salvage surgery if needed / Palliative radiation or drugs
-- *It depends on:* tumor site including neck, response on scope and scan, lung and heart fitness, nutrition, ability to attend close checks, patient preference
+- *Options:* Chemoradiation then surgery / Three-drug chemotherapy then surgery / Chemoradiation alone with salvage surgery if needed / Palliative radiation or drugs
+- *It depends on:* tumor site including neck, tumor and node stage, response on scope and scan, lung and heart fitness, nutrition, ability to attend close checks, patient preference
 - *AI today:* Early research
 - *Guidance to check:* ASCO: locally advanced esophageal carcinoma; NCCN: esophageal and esophagogastric junction cancers
 - *Documents:* [Treatment of Locally Advanced Esophageal Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.20.00866) (2020)
@@ -1422,7 +1557,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Can this patient with low neutrophils and fever go home on oral antibiotics?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Discharge on oral antibiotics / Observe then decide / Admit for intravenous antibiotics
 - *It depends on:* MASCC or CISNE score, expected length of low count, vital signs, distance from hospital, caregiver at home
 - *AI today:* Validated tools
@@ -1532,7 +1667,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Gestational trophoblastic disease</b> (4)</summary>
+<summary><b>Gestational trophoblastic disease</b> (5)</summary>
 
 **🟡 Is a flat or rising hCG after a molar pregnancy persistent disease that needs drugs?**
 
@@ -1543,6 +1678,15 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Guidance to check:* SOGC: gestational trophoblastic diseases; SGO: gestational trophoblastic disease
 - *Documents:* [Guideline No. 408: Management of Gestational Trophoblastic Diseases](https://doi.org/10.1016/j.jogc.2020.03.001) (2021); [Epidemiology, diagnosis, and treatment of gestational trophoblastic disease: A Society of…](https://www.sgo.org/news/gynecologic-oncology-publishes-acog-endorsed-evidence-based-review-on-gtd/) (2021)
 - <sub>`oncolo-176`, reviewed by an AI specialist</sub>
+
+**🔺 Is a high-risk molar pregnancy likely enough to turn into cancer to give preventive chemotherapy?**
+
+- *When:* Risk and prognosis
+- *Options:* Weekly hCG checks alone / One preventive course plus hCG checks / Hysterectomy if family complete, then hCG checks
+- *It depends on:* complete or partial mole, hCG before evacuation, uterine size, large ovarian cysts, age over 40, ability to attend hCG checks
+- *AI today:* Early research
+- *Guidance to check:* SGO: gestational trophoblastic disease; SOGC: gestational trophoblastic diseases
+- <sub>`oncolo-304`, draft</sub>
 
 **🟡 Give one drug or several for gestational trophoblastic cancer?**
 
@@ -1700,7 +1844,17 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Immunotherapy side effects</b> (11)</summary>
+<summary><b>Immunotherapy side effects</b> (12)</summary>
+
+**🔺 Bring in today a patient on immunotherapy who phones with vomiting, dizziness and deep tiredness?**
+
+- *When:* Triage
+- *Options:* Emergency department now, without waiting for test results to give hydrocortisone / Same-day clinic with cortisol, glucose and salts / Same-day clinician assessment by phone or video, with emergency transfer if worse
+- *It depends on:* blood pressure or fainting, headache or vision change, thirst and glucose, drug and weeks since first dose, known adrenal or pituitary problem or missed hydrocortisone, recent steroid stop, able to keep fluids down
+- *AI today:* Early research
+- *Guidance to check:* ASCO: immune-related adverse events; SITC: immune checkpoint inhibitor adverse events
+- *Documents:* [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint…](https://doi.org/10.1200/jco.21.01440) (2021)
+- <sub>`oncolo-308`, draft</sub>
 
 **🔺 Biopsy the kidney before steroids when creatinine climbs on a checkpoint inhibitor?**
 
@@ -1825,6 +1979,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Validated tools
 - *Guidance to check:* ASCO: metastatic clear cell renal cell carcinoma; NCCN: kidney cancer
 - *Documents:* [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022)
+- *Also faced in:* [Urology](urology.md)
 - <sub>`oncolo-197`, reviewed by an AI specialist</sub>
 
 **🔺 Which first treatment for metastatic non-clear cell kidney cancer?**
@@ -1889,6 +2044,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ASCO: advanced hepatocellular carcinoma; FDA: nivolumab and ipilimumab labels
 - *Documents:* [Systemic Therapy for Advanced Hepatocellular Carcinoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.02745) (2024)
+- *Also faced in:* [Gastroenterology and liver](gastroenterology-and-liver.md)
 - <sub>`oncolo-202`, reviewed by an AI specialist</sub>
 
 **🔺 Which treatment when liver cancer progresses on first-line immunotherapy?**
@@ -1904,7 +2060,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lung cancer</b> (18)</summary>
+<summary><b>Lung cancer</b> (19)</summary>
 
 **🟡 Send a blood-based tumor DNA test when tissue is too scant for full gene testing?**
 
@@ -1918,7 +2074,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Can a person with existing lung scarring safely have immunotherapy or chest radiation for lung cancer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with close lung checks / Choose treatment without immunotherapy or radiation / Lung specialist review first / Symptom-focused care
 - *It depends on:* scarring pattern and extent on CT, oxygen need, lung function, autoimmune disease, chance of cure, other options
 - *AI today:* Early research
@@ -2069,7 +2225,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 **🟡 Which treatment when lung cancer without a driver gene grows after chemotherapy and immunotherapy?**
 
 - *When:* Choose treatment
-- *Options:* Docetaxel, with or without ramucirumab / MET-directed antibody-drug conjugate if nonsquamous with high MET protein / Trastuzumab deruxtecan if HER2 protein is 3+ / Clinical trial / Symptom-focused care
+- *Options:* Docetaxel, with or without ramucirumab / MET-directed antibody-drug conjugate if nonsquamous with high MET protein / Trastuzumab deruxtecan if HER2 protein is 3+ / Clinical trial or symptom-focused care
 - *It depends on:* time on immunotherapy, squamous or not, MET protein level, HER2 protein level, performance status, coughing blood, nerve damage
 - *AI today:* Early research
 - *Guidance to check:* ASCO: stage IV non-small cell lung cancer without driver alterations; FDA: telisotuzumab vedotin label
@@ -2084,6 +2240,15 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: non-small cell lung cancer; FDA: pembrolizumab, nivolumab and durvalumab labels
 - <sub>`oncolo-216`, reviewed by an AI specialist</sub>
+
+**🟡 Stop or continue immunotherapy after two years when metastatic lung cancer is controlled?**
+
+- *When:* Monitor
+- *Options:* Stop and follow with scans / Continue until growth or side effects / PET or biopsy of remaining spots first
+- *It depends on:* response on scan or PET, side effects, PD-L1 level, chemotherapy given alongside, visit and cost burden, patient preference
+- *AI today:* Early research
+- *Guidance to check:* NCCN: non-small cell lung cancer
+- <sub>`oncolo-317`, draft</sub>
 
 </details>
 
@@ -2283,7 +2448,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🟡 Do these few spots count as limited spread worth aiming for long control?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer to a tumor board for local treatment to all sites / Systemic drug and rescan in months / Biopsy a doubtful spot first
 - *It depends on:* number of sites on PET and brain MRI, biopsy of a spot, months since first cancer, growth rate, primary controlled, every site treatable safely
 - *AI today:* Early research
@@ -2503,7 +2668,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Does localized prostate cancer carry enough spread risk to justify adding hormone therapy to radiation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Radiation alone / Add short-course hormones / Add long-course hormones
 - *It depends on:* PSA level, grade group, percent positive cores, MRI stage, heart disease, tissue-based risk result
 - *AI today:* Authorized product, such as ArteraAI Prostate
@@ -2514,8 +2679,8 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 **🟡 Add an androgen pathway drug when PSA rises on hormone therapy but scans show no spread?**
 
 - *When:* Choose treatment
-- *Options:* Add an androgen receptor blocker / Continue hormone therapy and watch PSA / PSMA PET then treat any sites found
-- *It depends on:* PSA doubling time, PSMA PET result, seizure or fall risk, heart disease, drug interactions, life expectancy
+- *Options:* Add an androgen receptor blocker / Continue hormone therapy and watch PSA / Fix poor testosterone control first / PSMA PET then treat any sites found
+- *It depends on:* testosterone level, PSA doubling time, PSMA PET result, seizure or fall risk, heart disease, drug interactions, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: advanced prostate cancer; FDA: darolutamide label
 - *Documents:* [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part II: Evaluation and…](https://doi.org/10.1097/ju.0000000000005219) (2026)
@@ -2597,7 +2762,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Radiation planning</b> (8)</summary>
+<summary><b>Radiation planning</b> (10)</summary>
+
+**🔺 Is severe tissue injury too likely to give radiation to a person with active scleroderma or lupus?**
+
+- *When:* Risk and prognosis
+- *Options:* Radiate with a tissue-sparing plan / Treat by surgery or drugs instead / Settle the disease first, then radiate
+- *It depends on:* which disease and how active, skin or lung scarring, site and dose planned, surgery or drugs as alternatives, immune-suppressing drugs, curative aim
+- *AI today:* Early research
+- *Guidance to check:* NCCN: breast cancer
+- <sub>`oncolo-305`, draft</sub>
 
 **🔺 Radiate the chest again when lung cancer returns in an area already treated?**
 
@@ -2615,7 +2789,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Options:* Radiate now with shielding and fetal dose check / Wait until after birth / Bridge with surgery or drugs / Plan earlier delivery
 - *It depends on:* weeks of pregnancy, tumor site and distance from womb, estimated fetal dose, speed of tumor, drug or surgery bridge, patient wishes
 - *AI today:* Early research
-- *Guidance to check:* American Academy of Pain Medicine: fetal dose from radiotherapy
+- *Guidance to check:* American Association of Physicists in Medicine: fetal dose from radiotherapy
 - <sub>`oncolo-256`, reviewed by an AI specialist</sub>
 
 **🔺 Start steroids for cough and lung shadow weeks to months after chest radiation?**
@@ -2627,13 +2801,22 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Guidance to check:* NCCN: non-small cell lung cancer
 - <sub>`oncolo-257`, reviewed by an AI specialist</sub>
 
+**🔺 Use proton therapy instead of standard X-ray radiation for this patient?**
+
+- *When:* Choose treatment
+- *Options:* Standard X-ray radiation / Proton therapy / Compare both plans, then decide / Enter a trial
+- *It depends on:* age, especially a child, tumor site near critical organs, earlier radiation nearby, organ dose on both plans, travel and delay to start, insurer approval
+- *AI today:* Validated tools
+- *Guidance to check:* ASTRO: proton beam therapy model policy
+- <sub>`oncolo-311`, draft</sub>
+
 **🟡 Accept computer-drawn organ outlines or redraw them before calculating the radiation plan?**
 
 - *When:* Dose and deliver
 - *Options:* Accept / Edit by hand / Redraw and get peer review
 - *It depends on:* distance of organ from target, image quality, unusual anatomy, prior surgery, visible contour error
 - *AI today:* Authorized product, such as Limbus Contour
-- *Guidance to check:* American Academy of Pain Medicine: radiation treatment planning quality assurance; ASTRO: safety is no accident
+- *Guidance to check:* American Association of Physicists in Medicine: radiation treatment planning quality assurance; ASTRO: safety is no accident
 - <sub>`oncolo-046`, reviewed by an AI specialist</sub>
 
 **🟡 Make up missed radiation days with extra treatments, or just extend the course?**
@@ -2651,7 +2834,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Options:* Treat with routine device checks / Change beam energy or angles / Weekly checks with heart monitoring / Relocate the device first
 - *It depends on:* planned device dose, beam energy and neutrons, dependence on pacing, defibrillator or pacemaker, curative aim, distance to field edge
 - *AI today:* Validated tools
-- *Guidance to check:* American Academy of Pain Medicine: radiotherapy with implanted cardiac devices; HRS: devices and radiation
+- *Guidance to check:* American Association of Physicists in Medicine: radiotherapy with implanted cardiac devices; HRS: devices and radiation
 - *Documents:* [Management of radiotherapy patients with implanted cardiac pacemakers and defibrillators: A…](https://doi.org/10.1002/mp.13838) (2019)
 - <sub>`oncolo-259`, reviewed by an AI specialist</sub>
 
@@ -2661,7 +2844,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *Options:* Scheduled plan / Adapted plan / Stop and repeat planning scan
 - *It depends on:* target coverage on each plan, organ dose on each plan, accuracy of automatic contours, size of anatomy change, time on the table
 - *AI today:* Authorized product, such as Varian Ethos
-- *Guidance to check:* American Academy of Pain Medicine: radiation treatment planning quality assurance; ASTRO: safety is no accident
+- *Guidance to check:* American Association of Physicists in Medicine: radiation treatment planning quality assurance; ASTRO: safety is no accident
 - <sub>`oncolo-065`, reviewed by an AI specialist</sub>
 
 **🔺 Pause radiation or push through when painful swallowing stops a patient eating?**
@@ -2681,7 +2864,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Do a sentinel node biopsy for a thin melanoma?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Sentinel node biopsy / Wide excision only / Wide excision with nodal ultrasound follow-up
 - *It depends on:* Breslow depth, ulceration, mitotic rate, age, site, fitness for anesthesia
 - *AI today:* Validated tools
@@ -2692,7 +2875,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 **🔺 Is a person with treatment-resistant melanoma fit enough for tumor-infiltrating cell therapy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with cell therapy / Injected virus plus nivolumab instead / Bridge with drugs and reassess / Symptom-focused care
 - *It depends on:* heart and lung tests, kidney function, performance status, brain metastases, growth over the weeks of cell preparation, tumor that can be removed
 - *AI today:* Early research
@@ -2845,7 +3028,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Soft tissue and bone sarcoma</b> (7)</summary>
+<summary><b>Soft tissue and bone sarcoma</b> (10)</summary>
 
 **🔺 Give chemotherapy or immunotherapy before surgery for a large high-grade limb sarcoma?**
 
@@ -2914,6 +3097,35 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: soft tissue sarcoma
 - <sub>`oncolo-279`, reviewed by an AI specialist</sub>
+
+**🔺 Which chemotherapy with surgery for osteosarcoma that has not spread?**
+
+- *When:* Choose treatment
+- *Options:* Methotrexate, doxorubicin and cisplatin around surgery / Doxorubicin and cisplatin around surgery / Surgery first, then chemotherapy
+- *It depends on:* age over 40, kidney function, heart function, hearing, urgent need for surgery, wound healing
+- *AI today:* Early research
+- *Guidance to check:* NCI: PDQ osteosarcoma treatment; NCCN: bone cancer
+- *Documents:* [Osteosarcoma and Undifferentiated Pleomorphic Sarcoma of Bone Treatment (PDQ)-Health…](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq?cid=eb_govdel)
+- <sub>`oncolo-312`, draft</sub>
+
+**🔺 Refer for engineered T-cell therapy when synovial sarcoma has spread?**
+
+- *When:* Choose treatment
+- *Options:* Test HLA and tumor marker, then refer / Pazopanib or more chemotherapy / Remove or radiate few sites / Symptom-focused care
+- *It depends on:* HLA type, MAGE-A4 stain, earlier chemotherapy, heart, lung and kidney function, growth during cell preparation, distance to a treatment center
+- *AI today:* Early research
+- *Guidance to check:* FDA: afamitresgene autoleucel label; NCCN: soft tissue sarcoma
+- <sub>`oncolo-314`, draft</sub>
+
+**🔺 Change the drugs when surgery shows chemotherapy killed little of an osteosarcoma?**
+
+- *When:* Monitor
+- *Options:* Finish the same drugs / Add ifosfamide, with or without etoposide / Join a trial
+- *It depends on:* share of dead tumor, margins, drugs given and doses missed, lung nodules, kidney, heart and hearing function, trial open
+- *AI today:* Early research
+- *Guidance to check:* NCI: PDQ osteosarcoma treatment; NCCN: bone cancer
+- *Documents:* [Osteosarcoma and Undifferentiated Pleomorphic Sarcoma of Bone Treatment (PDQ)-Health…](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq?cid=eb_govdel)
+- <sub>`oncolo-313`, draft</sub>
 
 </details>
 
@@ -3159,16 +3371,16 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 
 ## Documents behind this page
 
-219 of 293 decisions name a document. When one of these changes, the decisions that use it need another look.
+232 of 314 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 134 documents</summary>
+<summary>See all 142 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Oncology (Cancer)/Hematologic Malignancies Approval Notifications](https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancerhematologic-malignancies-approval-notifications) (2026) | FDA | 31 | AI opened the full text |
 | [Society for Immunotherapy of Cancer (SITC) clinical practice guideline on immune checkpoint inhibitor-related adverse events](https://doi.org/10.1136/jitc-2021-002435) (2021) | SITC | 11 | AI opened the full text |
-| [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 9 | AI read the summary |
+| [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 10 | AI read the summary |
 | [Therapy for Stage IV Non-Small Cell Lung Cancer With Driver Alterations: ASCO Living Guideline, Version 2026.3.4](https://doi.org/10.1200/jco-26-02597) (2026) | ASCO | 7 | AI read the summary |
 | [Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0](https://doi.org/10.1200/jco-26-02034) (2026) | ASCO | 6 | AI read the summary |
 | [Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00294) (2023) | ASCO | 6 | AI read the summary |
@@ -3178,6 +3390,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Systemic Therapy for Melanoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.01136) (2023) | ASCO | 5 | AI read the summary |
 | [Fertility Preservation in People With Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco-24-02782) (2025) | ASCO | 4 | AI read the summary |
 | [Neuroblastoma Treatment (PDQ)-Health Professional Version](https://www.cancer.gov/types/neuroblastoma/hp/neuroblastoma-treatment-pdq) (2025) | NCI | 4 | AI saw it only in search results |
+| [Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic Cancer Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00933) (2023) | ASCO | 4 | AI read the summary |
 | [Radiation Therapy for WHO Grade 4 Adult-Type Diffuse Glioma: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2025.05.014) (2025) | ASTRO | 4 | AI read the summary |
 | [Systemic Therapy for Advanced Hepatocellular Carcinoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.02745) (2024) | ASCO | 4 | AI read the summary |
 | [Therapy for Diffuse Astrocytic and Oligodendroglial Tumors in Adults: ASCO-SNO Guideline](https://doi.org/10.1200/jco.21.02036) (2022) | ASCO/SNO | 4 | AI read the summary |
@@ -3190,13 +3403,13 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022) | ASCO | 3 | AI read the summary |
 | [Metastatic Pancreatic Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.20.01364) (2020) | ASCO | 3 | AI read the summary |
 | [PARP Inhibitors in the Management of Ovarian Cancer: ASCO Living Guideline, Version 2026.1.0](https://doi.org/10.1200/jco-26-02412) (2026) | ASCO | 3 | AI read the summary |
-| [Practical Assessment and Management of Vulnerabilities in Older Patients Receiving Systemic Cancer Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00933) (2023) | ASCO | 3 | AI read the summary |
 | [Radiation Therapy for Brain Metastases: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.02.003) (2022) | ASTRO | 3 | AI read the summary |
 | [Radiation Therapy for Small-Cell Lung Cancer: ASCO Guideline Endorsement of an ASTRO Guideline](https://doi.org/10.1200/jco.20.03364) (2021) | ASCO/ASTRO | 3 | AI read the summary |
 | [Systemic Therapy for Tumor Control in Metastatic Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/jco.23.01529) (2023) | ASCO | 3 | AI read the summary |
 | [Therapy for Stage IV Non-Small Cell Lung Cancer Without Driver Alterations: ASCO Living Guideline, 2026.3.0](https://doi.org/10.1200/jco-25-02825) (2026) | ASCO | 3 | AI read the summary |
 | [Treatment of Oligometastatic Non-Small Cell Lung Cancer: An ASTRO/ESTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2023.04.004) (2023) | ASTRO/ESTRO | 3 | AI read the summary |
 | [WBC Growth Factors: ASCO Guideline Update](https://doi.org/10.1200/jco-25-02938) (2026) | ASCO | 3 | AI read the summary |
+| [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025) | ACR | 2 | AI read the summary |
 | [ASTRO Radiation Therapy Summary of the ASCO Guideline on Management of Stage III Non-Small Cell Lung Cancer](https://doi.org/10.1016/j.prro.2023.01.005) (2023) | ASTRO | 2 | AI read the summary |
 | [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part I: Evaluation and Treatment of Biochemically Recurrent (Following Exhaustion of Local Therapy) and Metastatic Hormone-Sensitive Prostate Cancer](https://doi.org/10.1097/ju.0000000000005220) (2026) | AUA/SUO | 2 | AI read the summary |
 | [Advanced Prostate Cancer: AUA/SUO Guideline Amendment (2026) Part II: Evaluation and Management of Metastatic Castration-Resistant Prostate Cancer](https://doi.org/10.1097/ju.0000000000005219) (2026) | AUA/SUO | 2 | AI read the summary |
@@ -3212,9 +3425,11 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Immunotherapy and Targeted Therapy for Advanced Gastroesophageal Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco-25-02958) (2026) | ASCO | 2 | AI read the summary |
 | [Late Effects of Treatment for Childhood Cancer (PDQ)-Health Professional Version](https://www.cancer.gov/types/childhood-cancers/late-effects-hp-pdq?cid=eb_govdel) | NCI | 2 | AI saw it only in search results |
 | [MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy](https://doi.org/10.1002/cncr.33100) (2020) | MASCC/ISOO | 2 | AI opened the full text |
+| [Management of Advanced Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer and Brain Metastases: ASCO Guideline Update](https://doi.org/10.1200/jco.22.00520) (2022) | ASCO | 2 | AI read the summary |
 | [Management of Locally Advanced Rectal Cancer: ASCO Guideline](https://doi.org/10.1200/jco.24.01160) (2024) | ASCO | 2 | AI read the summary |
 | [Management of Patients With Early-Stage Non-Small Cell Lung Cancer: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2025.06.023) (2025) | CHEST | 2 | AI read the summary |
 | [Management of Stage III Non-Small-Cell Lung Cancer: ASCO Guideline](https://doi.org/10.1200/jco.21.02528) (2022) | ASCO | 2 | AI read the summary |
+| [Osteosarcoma and Undifferentiated Pleomorphic Sarcoma of Bone Treatment (PDQ)-Health Professional Version](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq?cid=eb_govdel) | NCI | 2 | AI saw it only in search results |
 | [Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: American Society of Clinical Oncology and Infectious Diseases Society of America Clinical Practice Guideline Update](https://doi.org/10.1200/jco.2017.77.6211) (2018) | ASCO/IDSA | 2 | AI read the summary |
 | [Partial Breast Irradiation for Patients With Early-Stage Invasive Breast Cancer or Ductal Carcinoma In Situ: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2023.11.001) (2024) | ASTRO | 2 | AI read the summary |
 | [Radiation Therapy for Endometrial Cancer: An American Society for Radiation Oncology Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2022.09.002) (2023) | ASTRO | 2 | AI read the summary |
@@ -3231,7 +3446,6 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Use of Adjuvant Bisphosphonates and Other Bone-Modifying Agents in Breast Cancer: ASCO-OH (CCO) Guideline Update](https://doi.org/10.1200/jco.21.02647) (2022) | ASCO/OH (CCO) | 2 | AI read the summary |
 | [Use of Immune Checkpoint Inhibitor Pembrolizumab in the Treatment of High-Risk, Early-Stage Triple-Negative Breast Cancer: ASCO Guideline Rapid Recommendation Update](https://doi.org/10.1200/jco.22.00503) (2022) | ASCO | 2 | AI read the summary |
 | [2021 American Thyroid Association Guidelines for Management of Patients with Anaplastic Thyroid Cancer](https://doi.org/10.1089/thy.2020.0944) (2021) | ATA | 1 | AI read the summary |
-| [ACR Appropriateness Criteria® Brain Tumors](https://doi.org/10.1016/j.jacr.2025.02.036) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Supplemental Breast Cancer Screening Based on Breast Density: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.023) (2025) | ACR | 1 | AI read the summary |
 | [ASO Practice Guideline Series: Management of Colorectal Peritoneal Metastases](https://doi.org/10.1245/s10434-025-17650-w) (2025) | Annals of Surgical Oncology guideline series | 1 | AI read the summary |
@@ -3239,7 +3453,10 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Adjuvant Therapy for Resected Biliary Tract Cancer: ASCO Clinical Practice Guideline](https://doi.org/10.1200/jco.18.02178) (2019) | ASCO | 1 | AI read the summary |
 | [Adjuvant Therapy for Stage II Colon Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.21.02538) (2022) | ASCO | 1 | AI read the summary |
 | [American Radium Society Appropriate Use Criteria Systematic Review and Guidelines on Reirradiation for Non-Small Cell Lung Cancer Executive Summary](https://doi.org/10.1016/j.ijrobp.2025.03.056) (2025) | American Radium Society | 1 | AI read the summary |
+| [Antineoplastic Therapy Administration Safety Standards for Adult and Pediatric Oncology: ASCO-ONS Standards](https://doi.org/10.1200/op.24.00216) (2024) | ASCO/ONS | 1 | AI read the summary |
+| [Appropriate Systemic Therapy Dosing for Obese Adult Patients With Cancer: ASCO Guideline Update](https://doi.org/10.1200/JCO.21.00471) (2021) | ASCO | 1 | AI read the summary |
 | [ArteraAI Breast, 510(k) K254115](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/pmn.cfm?ID=K254115) (2026) | FDA | 1 | AI saw it only in search results |
+| [Beyond Sedlis-A novel histology-specific nomogram for predicting cervical cancer recurrence risk: An NRG/GOG ancillary analysis](https://doi.org/10.1016/j.ygyno.2021.06.017) (2021) | NRG/GOG ancillary analysis | 1 | AI read the summary |
 | [Breast Cancer Follow-Up and Surveillance After Primary Treatment: ASCO Guideline Update](https://doi.org/10.1200/jco-26-01700) (2026) | ASCO | 1 | AI read the summary |
 | [Canadian Urological Association consensus guideline: Management of testicular germ cell cancer](https://doi.org/10.5489/cuaj.7945) (2022) | CUA | 1 | AI saw it only in search results |
 | [Canadian Urological Association guideline on androgen deprivation therapy: Adverse events and management strategies](https://doi.org/10.5489/cuaj.7355) (2021) | CUA | 1 | AI saw it only in search results |
@@ -3251,6 +3468,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management](https://doi.org/10.1097/ju.0000000000002757) (2022) | AUA/ASTRO | 1 | AI read the summary |
 | [Consensus Guideline for Use of Glucarpidase in Patients with High-Dose Methotrexate Induced Acute Kidney Injury and Delayed Methotrexate Clearance](https://doi.org/10.1634/theoncologist.2017-0243) (2018) | Expert panel | 1 | AI opened the full text |
 | [Consensus guideline for the management of colorectal cancer with peritoneal metastases](https://doi.org/10.1002/cncr.35869) (2025) | US peritoneal surface malignancy consensus group | 1 | AI read the summary |
+| [Dynamic Risk Prediction of 30-Day Mortality in Patients With Advanced Lung Cancer: Comparing Five Machine Learning Approaches](https://doi.org/10.1200/CCI.22.00054) (2022) | JCO Clin Cancer Inform, model study | 1 | AI read the summary |
 | [Ewing Sarcoma Treatment (PDQ)-Health Professional Version](https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq?redirect=true) | NCI | 1 | AI saw it only in search results |
 | [Executive Summary of the American Radium Society (ARS) Appropriate Use Criteria (AUC) for Management of Locally Advanced Endometrial Cancer](https://doi.org/10.1016/j.prro.2025.12.014) (2026) | American Radium Society | 1 | AI read the summary |
 | [Executive Summary of the American Radium Society Appropriate Use Criteria for Selective Use of Pelvic Radiation Therapy in Locally Advanced Rectal Cancer: A Consensus Statement](https://doi.org/10.1016/j.ijrobp.2026.03.033) (2026) | American Radium Society | 1 | AI read the summary |
@@ -3265,7 +3483,6 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Hepatitis B Virus Screening and Management for Patients With Cancer Prior to Therapy: ASCO Provisional Clinical Opinion Update](https://doi.org/10.1200/jco.20.01757) (2020) | ASCO | 1 | AI read the summary |
 | [Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO-College of American Pathologists Guideline Update](https://doi.org/10.1200/jco.22.02864) (2023) | ASCO/CAP | 1 | AI read the summary |
 | [International expert consensus on perioperative management of carcinoid crisis](https://doi.org/10.1093/bjsopen/zrag159) (2026) | International expert panel | 1 | AI read the summary |
-| [Management of Advanced Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer and Brain Metastases: ASCO Guideline Update](https://doi.org/10.1200/jco.22.00520) (2022) | ASCO | 1 | AI read the summary |
 | [Management of Anxiety and Depression in Adult Survivors of Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.23.00293) (2023) | ASCO | 1 | AI read the summary |
 | [Management of Cancer-Associated Anemia With Erythropoiesis-Stimulating Agents: ASCO/ASH Clinical Practice Guideline Update](https://doi.org/10.1200/jco.18.02142) (2019) | ASCO/ASH | 1 | AI read the summary |
 | [Management of Ductal Carcinoma In Situ: An Ontario Health (Cancer Care Ontario) Clinical Practice Guideline](https://doi.org/10.3390/curroncol31120569) (2024) | Ontario Health (Cancer Care Ontario) | 1 | AI read the summary |
@@ -3285,6 +3502,7 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Salvage Therapy for Prostate Cancer: AUA/ASTRO/SUO Guideline Part II: Treatment Delivery for Non-metastatic Biochemical Recurrence After Primary Radical Prostatectomy](https://doi.org/10.1097/ju.0000000000003891) (2024) | AUA/ASTRO/SUO | 1 | AI read the summary |
 | [Sentinel Lymph Node Biopsy and Management of Regional Lymph Nodes in Melanoma: American Society of Clinical Oncology and Society of Surgical Oncology Clinical Practice Guideline Update](https://doi.org/10.1245/s10434-017-6267-7) (2018) | ASCO and SSO | 1 | AI read the summary |
 | [Symptom Management for Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/op-25-00133) (2026) | ASCO | 1 | AI read the summary |
+| [System for High-Intensity Evaluation During Radiation Therapy (SHIELD-RT): A Prospective Randomized Study of Machine Learning-Directed Clinical Evaluations During Radiation and Chemoradiation](https://doi.org/10.1200/JCO.20.01688) (2020) | J Clin Oncol, randomized study | 1 | AI read the summary |
 | [Systematic review and updated recommendations for cardiomyopathy surveillance for survivors of childhood, adolescent, and young adult cancer from the International Late Effects of Childhood Cancer Guideline Harmonization Group](https://doi.org/10.1016/s1470-2045%2823%2900012-8) (2023) | International Guideline Harmonization Group | 1 | AI read the summary |
 | [Systemic Therapy for Advanced Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco.22.00519) (2022) | ASCO | 1 | AI read the summary |
 | [Systemic Therapy for Small-Cell Lung Cancer: ASCO-Ontario Health (Cancer Care Ontario) Guideline](https://doi.org/10.1200/jco.23.01435) (2023) | ASCO/Ontario Health | 1 | AI read the summary |
@@ -3299,6 +3517,8 @@ AI could help a physician with 289 of these. The other 4 rest on human judgment.
 | [Treatment of Stage IB to III Nasopharyngeal Carcinoma: CSCO-ASCO Guideline Update](https://doi.org/10.1200/jco-26-02648) (2026) | CSCO/ASCO | 1 | AI read the summary |
 | [Updates in US Food and Drug Administration approvals for poly-ADP-ribose polymerase inhibitors in Ovarian Cancer: A society of gynecologic oncology clinical practice review](https://doi.org/10.1016/j.ygyno.2025.11.020) (2026) | SGO | 1 | AI read the summary |
 | [Updates to post-treatment surveillance after curative intent treatment for patients with gynecologic cancers: A Society of Gynecologic Oncology clinical practice statement](https://doi.org/10.1016/j.ygyno.2025.11.014) (2026) | SGO | 1 | AI read the summary |
+| [Vaccination of Adults With Cancer: ASCO Guideline](https://doi.org/10.1200/JCO.24.00032) (2024) | ASCO | 1 | AI read the summary |
+| [Validation of the Royal Marsden Hospital prognostic score in patients treated in the Phase I Clinical Trials Program at the MD Anderson Cancer Center](https://doi.org/10.1002/cncr.26413) (2012) | Cancer, validation study | 1 | AI read the summary |
 | [Verified Clinical Benefit: Cancer Accelerated Approvals](https://www.fda.gov/drugs/cancer-approvals/verified-clinical-benefit-cancer-accelerated-approvals) (2025) | FDA | 1 | AI saw it only in search results |
 
 </details>
@@ -3313,6 +3533,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Offer a second lumpectomy or a mastectomy when cancer returns in a conserved breast? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Offer watch and wait instead of removing the rectum after a complete clinical response? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Operate on or actively monitor low-risk ductal carcinoma in situ? ([General surgery and trauma](general-surgery-and-trauma.md))
+- Re-operate when cancer is found in a gallbladder removed for stones? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Offer surgery to strip the tumor from the lung lining in pleural mesothelioma? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Decompress the spinal cord before radiation when a metastasis presses on it? ([Neurosurgery and spine](neurosurgery-and-spine.md))
 - How to stop heavy vaginal bleeding from cervical cancer tonight? ([Obstetrics and gynecology](obstetrics-and-gynecology.md))

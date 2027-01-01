@@ -1,0 +1,25 @@
+pathol-255|Needs a fix|Real decision, but it chooses a test; biopsy criteria sit in OPTN procurement policy, and anuria or dialysis is a missing trigger.|Change stage 5 to 3. Change input "creatinine trend" to "creatinine trend, urine output or dialysis". Change source to "OPTN: deceased donor organ procurement".
+pathol-253|Right|Everyday blood-ordering decision; procedure transfusion rate, antibodies and hemoglobin drive it, and the three options match practice.|none
+pathol-269|Right|Real emergency; transfer, bridging plasma and steroids are sound, caplacizumab is properly specialist-led, and ISTH's 2025 update left immune TTP advice unchanged.|none
+pediat-314|Right|Genuine referral point in severe lung disease of prematurity; facts and the three options match practice, with family wishes included.|none
+pediat-324|Right|Common ward decision; tube and isotonic vein fluids are both accepted, and breathing effort and support level decide.|none
+pediat-318|Right|Past intensive care, admissions and steroid courses are recognized referral triggers; adherence, technique and home exposures rightly come first.|none
+pediat-315|Right|Real, prognosis-driven decision with validated predictors; options include comfort care and physician-led oversight is appropriate.|none
+pediat-334|Right|Real discharge decision; feeding, jaundice, infection risk and screening age matter, and early follow-up is built in.|none
+pediat-327|Needs a fix|Real decision, but omits the emergency consent exception or deferred consent, which is a recognized route when parents cannot be asked in time.|Add option: "Enroll under an ethics-board-approved emergency consent exception or deferred consent where law allows, then ask parents promptly about continuing".
+plasti-253|Right|Real burn decision; frailty, burn size and smoke injury change survival, and options run from full excision to comfort care.|none
+plasti-270|Right|Growth-related contracture makes this a real follow-up decision; facts and shared local review are realistic.|none
+plasti-263|Right|Real stewardship decision; source control, cultures and clinical trend decide, and options cover stop, narrow and search.|none
+plasti-259|Right|Real elective decision; options are complete, a new lump is biopsied first, and neurological imaging is considered.|none
+plasti-266|Right|Real values-led decision; wishes, organ failure and remaining donor skin matter, and a time-limited trial is offered.|none
+plasti-260|Right|Real diagnostic problem; CD30, cytology, expert pathology, mass biopsy and capsule removal match the NCCN pathway.|none
+plasti-273|Right|Real though contested surgery; diagnosis, trigger site, block response and medication overuse are the right selection facts.|none
+plasti-254|Needs a fix|Real decision, but planned radiation after mastectomy is missing and strongly changes implant failure risk and timing.|Change input "past radiation" to "past or planned radiation".
+primar-313|Right|Natriuretic peptide testing in at-risk adults is guideline-supported, validated risk equations exist, and the options are realistic.|none
+primar-315|Right|Real prescribing decision; facts and options fit CDC advice. Earlier opioid use should be confirmed in the prescription monitoring database.|none
+primar-331|Needs a fix|Real certification duty, but Medicare does not require expected recovery; skilled care to maintain function or slow decline also qualifies.|Change input "recovery goal" to "skilled care goal: improve, maintain function or slow decline".
+primar-318|Needs a fix|Real decision, but maturity looks too low: an FDA-cleared ECG algorithm flags future atrial fibrillation risk in older adults (from memory, unverified).|Change maturity 2 to 3, citing Tempus ECG-AF (cleared 2024), after confirming it in the FDA device database.
+primar-322|Needs a fix|Real triage decision, but there is no option for a routine office visit in the coming days, a very common outcome.|Change option "Office visit today" to two options: "Office visit today" / "Routine office visit within days".
+psychi-259|Right|Real, ethically hard decision; prior adequate treatment, capacity and goals matter, medical safety is kept, and physician-led oversight fits.|none
+psychi-257|Needs a fix|Real decision, but medication is missing: clozapine lowers suicidal behavior in schizophrenia, and lithium is commonly considered in bipolar disorder.|Add option: "Review medicines: consider clozapine in schizophrenia or lithium in bipolar disorder, with overdose risk weighed".
+psychi-264|Needs a fix|Real diagnostic question, but options skip structured dissociation assessment and jump to treatment; contested diagnosis needs tighter physician control.|Add option: "Structured dissociation interview and specialist assessment before settling the diagnosis, including whether both are present". Change oversight B to C.

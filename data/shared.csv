@@ -194,7 +194,6 @@ Genetics and rare disease,"Advise against pregnancy, or for surgery first, in a 
 Genetics and rare disease,"Order exome or genome sequencing first, or a chromosome microarray and fragile X test?",Pediatrics and newborn care,Developmental delay
 Genetics and rare disease,Send a blood test for an inherited variant when tumor sequencing finds a cancer gene change?,Pathology and laboratory,Genetic test findings
 Genetics and rare disease,"Treat a plexiform tumor with a MEK inhibitor, surgery or observation?",Neurosurgery and spine,Nerve sheath tumor
-Geriatrics and palliative care,"Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?",Radiology,Brain imaging
 Geriatrics and palliative care,"Is new confusion delirium, dementia, or both?",Psychiatry and addiction,Delirium
 Geriatrics and palliative care,Operate on a hip fracture in someone with advanced dementia or near the end of life?,Orthopedics and sports medicine,Hip fracture
 Geriatrics and palliative care,Place a feeding tube in advanced dementia when eating declines?,Gastroenterology and liver,Feeding tube
@@ -242,7 +241,7 @@ Infectious disease,Give antibiotics for bloody diarrhea before the Shiga toxin r
 Infectious disease,Give antibiotics for bone infection under a pressure ulcer when no flap surgery is planned?,Rehabilitation medicine,Pressure injury
 Infectious disease,Give linezolid to a patient taking an antidepressant or methadone?,Medication safety and care transitions,Drug interactions
 Infectious disease,How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital?,Cardiology,Endocarditis
-Infectious disease,Order same-day malaria testing for fever after travel to an endemic area?,"Public health, travel and occupational medicine",Illness after travel
+Infectious disease,"Test for malaria here today, or send elsewhere tonight, for fever after travel to a malaria area?","Public health, travel and occupational medicine",Illness after travel
 Infectious disease,Prevent cytomegalovirus after organ transplant with daily drugs or regular blood tests?,Nephrology,Kidney transplant infection
 Infectious disease,Start empiric antifungal treatment for suspected Candida infection in the ICU?,Critical care,ICU infection
 Infectious disease,Stop acyclovir after one negative herpes test of the spinal fluid?,Neurology and stroke,Encephalitis
@@ -534,3 +533,53 @@ Urology,"Start catheters and a bladder drug soon after birth in spina bifida, or
 Urology,Start hormone treatment for a PSA rise after surgery and radiation when scans show no spread?,Oncology,Prostate cancer
 Urology,Take a boy with sudden testicular pain straight to surgery without ultrasound?,Emergency medicine,Testicular pain
 Urology,Which procedure for bothersome urinary symptoms from an enlarged prostate?,Radiology,Other targeted embolization
+Emergency medicine,"Discharge, observe or admit after a faint with no clear cause?",Cardiology,
+Allergy and immunology,Test for local anesthetic allergy after a bad reaction at the dentist?,Dental and oral health,
+Nephrology,"Biopsy painful skin lesions for calciphylaxis, or treat on clinical signs?",Dermatology,
+Oncology,Start a drug or watch slow-growing advanced thyroid cancer that radioiodine cannot treat?,Endocrinology and diabetes,
+Medication safety and care transitions,Let an inpatient keep running their own insulin pump and glucose sensor?,Endocrinology and diabetes,
+Oncology,Which first drug treatment for advanced liver cancer with well-preserved liver function?,Gastroenterology and liver,
+Pediatrics and newborn care,"Clear a child's impacted stool by mouth at home, by enema, or in hospital?",Gastroenterology and liver,
+Emergency medicine,Discharge or admit after vomiting blood when the patient is now stable?,Gastroenterology and liver,
+Oncology,Offer surgery to clear colorectal cancer that has spread to the abdominal lining?,General surgery and trauma,
+Emergency medicine,Send home after a high-energy crash when all scans are clean?,General surgery and trauma,
+Neurology and stroke,Does a monitoring MRI show swelling or microbleeds that require pausing an anti-amyloid antibody?,Geriatrics and palliative care,
+Pathology and laboratory,Do the pre-sorted white cells on this smear need reclassifying before the differential is reported?,Hematology and transfusion,
+Anesthesia and pain,Place a labor epidural in a patient with a low platelet count?,Hematology and transfusion,
+Medication safety and care transitions,Admit and give growth factor when a new drug drops the neutrophils to near zero?,Hematology and transfusion,
+Neurology and stroke,Give platelets or desmopressin for a brain bleed in a patient on antiplatelet drugs?,Hematology and transfusion,
+Cardiology,Stop or keep anticoagulation when endocarditis causes a stroke in a mechanical valve patient?,Infectious disease,
+Hematology and transfusion,"Stop the anticoagulant before a procedure, and is heparin bridging needed?",Medication safety and care transitions,
+Geriatrics and palliative care,Which fall-related drug should be cut first in an older adult who keeps falling?,Medication safety and care transitions,
+Pediatrics and newborn care,Which maintenance fluid by vein for a sick child who can't drink?,Medication safety and care transitions,
+Nutrition and obesity medicine,Offer a drug to raise a low breast milk supply?,Medication safety and care transitions,
+Neurology and stroke,Raise the lamotrigine dose during pregnancy as blood levels fall?,Medication safety and care transitions,
+Pulmonology and sleep,Tell a patient with dream-enacting sleep about the later risk of Parkinson disease?,Neurology and stroke,
+Genetics and rare disease,Use everolimus or embolization for a growing or bleeding kidney tumor in tuberous sclerosis?,Neurology and stroke,
+Cardiology,Start heart drugs in a boy with Duchenne before ejection fraction falls?,Neurology and stroke,
+Critical care,Start parenteral nutrition when tube feeding falls short in the first ICU week?,Nutrition and obesity medicine,
+General surgery and trauma,Re-operate when cancer is found in a gallbladder removed for stones?,Oncology,
+Pediatrics and newborn care,Call an eye doctor for a dilated exam in an infant with injuries that suggest abuse?,Ophthalmology,
+Infectious disease,"Do a lumbar puncture in syphilis with eye, ear or neurologic symptoms?",Ophthalmology,
+Emergency medicine,Aspirate the hip or observe when a limping child might have a joint infection?,Orthopedics and sports medicine,
+Rehabilitation medicine,When to let a patient sit again after a sitting-bone wound has healed without surgery?,Plastic surgery and burns,
+Primary care and prevention,"Give every adult a depression questionnaire, or ask only when clues appear?",Psychiatry and addiction,
+Toxicology and poisoning,"Tell callers to pull a collapsed worker from a pit or tank, or stay out?","Public health, travel and occupational medicine",
+Cardiology,How to treat a moving clot in the right heart with lung clots?,Pulmonology and sleep,
+Orthopedics and sports medicine,Stop all weight-bearing and get an MRI now for groin pain in a runner?,Rehabilitation medicine,
+Neurology and stroke,Plan a feeding tube before breathing weakness makes the procedure unsafe?,Rehabilitation medicine,
+Neurosurgery and spine,Stop the preventive antiseizure drug early after brain injury or craniotomy with no seizures?,Rehabilitation medicine,
+Primary care and prevention,Refer a young adult with back pain over three months and morning stiffness to rheumatology?,Rheumatology,
+Primary care and prevention,Start a steroid for swollen joints before the rheumatology visit?,Rheumatology,
+Oncology,Remove the kidney when clear cell kidney cancer has already spread?,Urology,
+Primary care and prevention,Is heart failure risk high enough to test an adult with diabetes or hypertension who feels well?,Cardiology,
+Hematology and transfusion,"Treat a new leg vein clot at home, or admit?",Emergency medicine,
+Emergency medicine,Book early concussion clinic for a child when lasting symptoms look likely?,Rehabilitation medicine,
+Ophthalmology,"Treat an optic pathway tumor in a child, or watch?",Genetics and rare disease,
+Pulmonology and sleep,Is cancer likely enough in a solid lung nodule to remove it without a biopsy first?,"Heart, chest and vascular surgery",
+Nephrology,Start an ACE inhibitor or ARB for albumin in the urine in sickle cell disease?,Hematology and transfusion,
+Neurosurgery and spine,Is the risk of delayed brain ischemia low enough to leave ICU early after aneurysm repair?,Neurology and stroke,
+Oncology,Is relapse risk after radical hysterectomy for cervical cancer high enough to add radiation?,Obstetrics and gynecology,
+Primary care and prevention,Refer a well pregnant patient for counseling because her risk of depression is high?,Psychiatry and addiction,
+Primary care and prevention,"Ask every adult about drug use, or only when a clue appears?",Psychiatry and addiction,
+Plastic surgery and burns,"Keep a free flap patient in intensive care overnight, or send to a trained ward?","Ear, nose and throat",

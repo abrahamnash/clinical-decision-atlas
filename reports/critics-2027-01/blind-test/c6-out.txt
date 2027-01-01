@@ -1,0 +1,25 @@
+public-271|Right|Real programme decision; supply, virus match and contact level drive it, and the choices match targeted-offer policy.|none
+public-273|Right|Clean samples, restored pressure and a fixed cause decide this; zone-by-zone lifting is realistic and oversight is suitably cautious.|none
+public-269|Right|Treatment should not wait for serology; pregnancy and valve or graft disease correctly change the pathway.|none
+public-278|Right|Core occupational medicine duty; consent, job hazard and law decide, and work limits only is the correct default.|none
+public-268|Right|Genuine travel medicine dilemma; prognosis, flight stability, local opioids and wishes decide it. Values-based with physician control.|none
+public-259|Needs a fix|Firefighters are named but their medical standard is not cited, and staying off duty until requirements are met is missing.|Options: add "Stay off duty until the wait and tests are complete". Source: add "NFPA: firefighter medical standard (NFPA 1580, formerly 1582)".
+pulmon-266|Needs a fix|Endemic fungal infection is a major North American mimic of a chronic cavity, but neither question, facts nor tests include it.|Question: change to "Is a slowly growing lung cavity chronic aspergillosis, mycobacterial infection, another fungal infection or cancer?". Inputs: add "home or travel in histoplasmosis, coccidioidomycosis or blastomycosis regions". Options: change the first to "Aspergillus antibody, regional fungal tests and sputum cultures".
+pulmon-260|Needs a fix|Weight-loss treatment is offered without body mass index, the fact that decides whether it applies.|Inputs: add "body mass index".
+pulmon-254|Right|Reversibility, transplant candidacy, reserve and goals decide this; ceiling of care, trial, bridge and comfort options are complete.|none
+pulmon-258|Needs a fix|Options and facts are sound, but FDA-cleared AI already scores cancer probability in lung nodules, so maturity 2 is understated.|Maturity: change 2 to 3 (Optellum Virtual Nodule Clinic, FDA-cleared 2021, gives a lung nodule cancer score; confirm the clearance in the FDA database first). Keep oversight C.
+pulmon-274|Right|Common safety gap; nodule risk, delay, wishes and barriers change the action, and closing needs a shared decision.|none
+radiol-247|Right|Real post-procedure disposition decision; bleeding, sepsis, vasopressors and sedation drive it, with every level of care listed.|none
+radiol-252|Needs a fix|Facts and options match C-RADS, but remove now or rescan later is a management choice, not a diagnosis.|Stage: change 4 to 6. AI task: change "classify" to "recommend".
+rehabi-263|Right|New deficit, syrinx growth and tethering decide surgery in post-traumatic syringomyelia; untethering, shunt and watching are the real choices.|none
+rheuma-273|Right|Excluding large granular lymphocyte leukemia and drug causes first is correct; the treatments and growth factor role are realistic.|none
+rheuma-263|Right|Typical multifocal pattern can avoid biopsy; atypical blood count, night pain or weight loss properly push toward biopsy.|none
+toxico-256|Needs a fix|Every option is extra outreach, so a lower-risk answer is impossible; naloxone and starting medication are absent.|Options: add "naloxone kit, offer of buprenorphine or methadone, and standard referral without extra outreach". Inputs: add "naloxone at home and opioid use disorder medication started or not".
+toxico-267|Right|Genuine uncertain adjunct decision; standard care stays in every option and timing, vision and clot risk matter.|none
+toxico-262|Right|Take-home lead is a recognised hazard; parent level, child age and home laundering change who is tested.|none
+toxico-253|Right|Unsedated examination, acidosis, imaging and wishes inform outlook; timed treatment with re-examination guards against early withdrawal.|none
+toxico-263|Right|Dose, hypotension, QRS and potassium decide early combined treatment; diazepam's uncertain role is fairly represented.|none
+toxico-268|Right|Real ethical and legal conflict; reversibility, order's purpose, capacity and law decide, with time-limited treatment available.|none
+urolog-268|Right|Possible weak bladder warrants urodynamics before surgery; residual volume, neurologic disease and catheter time matter.|none
+urolog-267|Right|Isolated microlithiasis needs no scans; cancer history, undescended testis, atrophy and infertility correctly change advice.|none
+urolog-272|Right|Early debridement matters most; local surgeon, instability and travel time properly decide operating before transfer.|none

@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/urology.md)
 
-**256 decisions across 50 clinical problems.** Open a problem to see its decisions, in order of care.
+**279 decisions across 54 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 100 · 🔺 AI informs, physician decides: 156
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 112 · 🔺 AI informs, physician decides: 167
 
-AI could help a physician with 246 of these. The other 10 rest on human judgment.
+AI could help a physician with 269 of these. The other 10 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -153,6 +153,20 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
+<summary><b>Bladder exstrophy</b> (1)</summary>
+
+**🔺 Close an open bladder in the first days of life, or plan a later closure?**
+
+- *When:* Choose treatment
+- *Options:* Transfer for early closure at an expert center / Protect the bladder and close weeks to months later / Closure with pelvic bone cuts
+- *It depends on:* bladder plate size, prematurity, other anomalies, gap between the pelvic bones, experienced team on site, baby stable for anesthesia
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-278`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Bladder injury</b> (1)</summary>
 
 **🔺 Repair a ruptured bladder in surgery, or drain it with a catheter?**
@@ -164,6 +178,34 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* AUA: urotrauma
 - *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
 - <sub>`urolog-064`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Bladder stone</b> (1)</summary>
+
+**🔺 Treat the enlarged prostate at the same time as removing a bladder stone?**
+
+- *When:* Choose treatment
+- *Options:* Remove the stone and treat the prostate together / Remove the stone and start a prostate drug / Remove the stone only and correct another cause
+- *It depends on:* leftover urine volume, prostate size, past retention, stone size and number, nerve disease or foreign body, fitness for anesthesia
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- <sub>`urolog-277`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Blood in semen</b> (1)</summary>
+
+**🟡 Order tests for blood in the semen, or reassure?**
+
+- *When:* Choose tests
+- *Options:* Reassure after exam and urine test / Sexual infection tests / PSA and rectal exam / Prostate MRI or ultrasound for lasting bleeding
+- *It depends on:* age, repeated or lasting bleeding, recent prostate biopsy, visible blood in urine, sexual infection risk, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* ACR: hematospermia imaging
+- <sub>`urolog-275`, draft</sub>
 
 </details>
 
@@ -318,7 +360,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Early bladder cancer</b> (13)</summary>
+<summary><b>Early bladder cancer</b> (14)</summary>
 
 **🔺 Is fever after a BCG bladder treatment a passing reaction or body-wide infection to treat tonight?**
 
@@ -351,13 +393,23 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🟡 Repeat the resection within weeks for high-grade bladder cancer that has not reached muscle?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat resection / Start bladder instillations / Go to early bladder removal
 - *It depends on:* tumor stage, high grade, muscle present in specimen, completeness of first resection, tumor number and size, variant cell type
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer; NCCN: bladder cancer
 - *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027)
 - <sub>`urolog-003`, reviewed by an AI specialist</sub>
+
+**🟡 Is the risk of return high enough for a course of bladder treatment after a first tumor is removed?**
+
+- *When:* Risk and prognosis
+- *Options:* Cystoscopy follow-up only / Chemotherapy course in the bladder / BCG course
+- *It depends on:* tumor number and size, grade and stage, carcinoma in situ, earlier recurrences, tumor fully removed, bladder symptoms
+- *AI today:* Validated tools
+- *Guidance to check:* AUA/SUO: non-muscle-invasive bladder cancer
+- *Documents:* [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO…](https://doi.org/10.1097/ju.0000000000005280) (2027); [Predicting recurrence and progression in individual patients with stage Ta T1 bladder cancer…](https://doi.org/10.1016/j.eururo.2005.12.031) (2006)
+- <sub>`urolog-263`, draft</sub>
 
 **🔺 Add durvalumab to BCG for new high-risk bladder cancer that has not reached muscle?**
 
@@ -452,7 +504,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Enlarged prostate</b> (8)</summary>
+<summary><b>Enlarged prostate</b> (10)</summary>
 
 **🟡 Which tests before a procedure for prostate symptoms?**
 
@@ -463,6 +515,16 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* AUA: benign prostatic hyperplasia
 - *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005097) (2026)
 - <sub>`urolog-103`, reviewed by an AI specialist</sub>
+
+**🔺 Go ahead with prostate surgery when the bladder may be too weak to empty afterwards?**
+
+- *When:* Risk and prognosis
+- *Options:* Prostate surgery / Bladder pressure and flow test first / Self-catheterization without surgery
+- *It depends on:* leftover urine volume, bladder pressure and flow test, age, diabetes or nerve disease, weeks with a catheter, prostate size
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- *Documents:* [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA…](https://doi.org/10.1097/ju.0000000000005097) (2026)
+- <sub>`urolog-268`, draft</sub>
 
 **🟡 Add a second drug when an alpha-blocker does not control urinary symptoms?**
 
@@ -534,6 +596,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* Local policy
 - <sub>`urolog-109`, reviewed by an AI specialist</sub>
 
+**🟡 Stop one of two prostate drugs once urinary symptoms have settled?**
+
+- *When:* Monitor
+- *Options:* Continue both / Stop the alpha-blocker and recheck / Stop the prostate-shrinking drug and recheck / Plan a procedure instead of lifelong drugs
+- *It depends on:* months on both drugs, symptom score, prostate size, past retention, dizziness or falls, sexual side effects
+- *AI today:* Early research
+- *Guidance to check:* AUA: benign prostatic hyperplasia
+- <sub>`urolog-280`, draft</sub>
+
 </details>
 
 <details>
@@ -550,7 +621,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🔺 Start an erection pill now, or check the heart first?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Start the pill / Exercise test or cardiology visit first / Vacuum device or other non-pill treatment / Delay sex until the heart is stable
 - *It depends on:* chest pain on exertion, able to climb stairs, recent heart attack or stroke, nitrate or riociguat use, blood pressure, alpha-blocker use
 - *AI today:* Early research
@@ -592,7 +663,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Foreskin and child scrotal problems</b> (6)</summary>
+<summary><b>Foreskin and child scrotal problems</b> (7)</summary>
 
 **🔺 Circumcise a healthy newborn boy now, later or not at all?**
 
@@ -612,6 +683,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`urolog-114`, reviewed by an AI specialist</sub>
+
+**🔺 Which next step when a newborn keeps bleeding after circumcision?**
+
+- *When:* Triage
+- *Options:* Firm pressure and a clotting dressing with watch / Stitch or seal the vessel now / Clotting tests and clotting treatment with a blood specialist
+- *It depends on:* bleeding despite pressure, hours since the procedure, vitamin K given, bleeding disorder in family, pulse and color, plastic ring in place
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-273`, draft</sub>
 
 **🟡 Repair a hydrocele in a young boy, or wait for it to close?**
 
@@ -653,7 +733,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Fournier gangrene</b> (3)</summary>
+<summary><b>Fournier gangrene</b> (4)</summary>
 
 **🔺 Take a patient with scrotal or perineal pain and skin change to surgery now?**
 
@@ -664,6 +744,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* IDSA: skin and soft tissue infections; FDA: canagliflozin label
 - *Documents:* [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014…](https://doi.org/10.1093/cid/ciu444) (2014); [Evidence-based, cost-effective management of necrotizing soft tissue infection: An algorithm…](https://doi.org/10.1097/ta.0000000000004943) (2026)
 - <sub>`urolog-012`, reviewed by an AI specialist</sub>
+
+**🔺 Transfer a patient with Fournier gangrene before or after the first operation?**
+
+- *When:* Triage
+- *Options:* Operate here first then transfer / Transfer at once when no surgeon can operate here / Operate and keep here with ICU care
+- *It depends on:* blood pressure and lactate, surgeon able to operate here, travel time, extent of spread, ICU bed here, breathing support needed
+- *AI today:* Early research
+- *Guidance to check:* IDSA: skin and soft tissue infections
+- <sub>`urolog-272`, draft</sub>
 
 **🔺 Divert urine or stool after surgery for Fournier gangrene?**
 
@@ -752,7 +841,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Hematuria</b> (4)</summary>
+<summary><b>Hematuria</b> (5)</summary>
 
 **🔺 Admit a patient passing blood clots in the urine, or irrigate and send home?**
 
@@ -791,6 +880,16 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CUA: radiation-induced hemorrhagic cystitis; UHMS: delayed radiation injury
 - <sub>`urolog-199`, reviewed by an AI specialist</sub>
+
+**🟡 Repeat the full workup when microscopic blood continues after a clear first evaluation?**
+
+- *When:* Hand over and follow up
+- *Options:* Stop routine urine checks / Repeat urinalysis later / Repeat cystoscopy and imaging / Kidney specialist visit
+- *It depends on:* new visible blood, red cells per field, smoking, years since the first workup, new urinary symptoms, urine protein or falling eGFR
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: microhematuria
+- *Documents:* [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025)
+- <sub>`urolog-281`, draft</sub>
 
 </details>
 
@@ -882,7 +981,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney injury from trauma</b> (5)</summary>
+<summary><b>Kidney injury from trauma</b> (6)</summary>
 
 **🔺 Order a kidney CT for a child with blood in the urine after a blow or fall?**
 
@@ -893,6 +992,16 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* AUA: urotrauma
 - *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021)
 - <sub>`urolog-132`, reviewed by an AI specialist</sub>
+
+**🔺 Is bleeding likely enough to transfer a stable patient with a severe kidney injury?**
+
+- *When:* Risk and prognosis
+- *Options:* Transfer now to a trauma center with embolization / ICU here with repeat blood counts / Monitored ward here with repeat blood counts
+- *It depends on:* size of blood collection, contrast leak on CT, stab or gunshot wound, early low blood pressure, other injuries, embolization available on site
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: urotrauma
+- *Documents:* [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021); [External validation of a nomogram predicting risk of bleeding control interventions after…](https://doi.org/10.1097/TA.0000000000002987) (2021); [External validation of the MiGUTS nomogram for the prediction of bleeding control intervention…](https://doi.org/10.1007/s00345-024-05231-7) (2024)
+- <sub>`urolog-264`, draft</sub>
 
 **🔺 Explore a stab or gunshot wound of the kidney when blood pressure is stable?**
 
@@ -937,7 +1046,17 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney mass</b> (12)</summary>
+<summary><b>Kidney mass</b> (13)</summary>
+
+**🟡 Offer inherited gene testing to a person with kidney cancer?**
+
+- *When:* Choose tests
+- *Options:* No gene testing / Genetic counseling with a gene panel / Special tumor stains first
+- *It depends on:* age at diagnosis, tumors in both kidneys or several tumors, family history, cell type, skin or lung signs, past adrenal or eye tumor
+- *AI today:* Early research
+- *Guidance to check:* AUA: renal mass and localized renal cancer; NCCN: kidney cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001911) (2021)
+- <sub>`urolog-276`, draft</sub>
 
 **🟡 What next when a treated kidney tumor still takes up dye after ablation?**
 
@@ -951,13 +1070,23 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🟡 Operate on or monitor a complex kidney cyst found on a scan?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat imaging / Kidney MRI or contrast ultrasound / Surgery / No follow-up
 - *It depends on:* wall thickness, enhancing nodules, cyst category, growth, age and frailty, kidney function
 - *AI today:* Validated tools
 - *Guidance to check:* AUA: renal mass and localized renal cancer; ACR: incidental renal mass
 - *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001912) (2021); [2023 UPDATE - Canadian Urological Association guideline: Management of cystic renal lesions…](https://doi.org/10.5489/cuaj.8389) (2023)
 - <sub>`urolog-019`, reviewed by an AI specialist</sub>
+
+**🟡 Send a patient to a kidney specialist before kidney cancer surgery because low eGFR is likely after it?**
+
+- *When:* Risk and prognosis
+- *Options:* Operate with routine kidney checks after / Kidney specialist visit before surgery / Change to a kidney-sparing treatment
+- *It depends on:* eGFR now, urine protein, diabetes, age, tumor size, whole or partial removal planned
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: renal mass and localized renal cancer
+- *Documents:* [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline:…](https://doi.org/10.1097/ju.0000000000001911) (2021); [Validation of new baseline renal function predictive model in robotic-assisted partial…](https://doi.org/10.1111/iju.15006) (2022)
+- <sub>`urolog-265`, draft</sub>
 
 **🔺 How to stop sudden bleeding from a kidney tumor tonight?**
 
@@ -977,16 +1106,6 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* NCCN: kidney cancer
 - <sub>`urolog-138`, reviewed by an AI specialist</sub>
-
-**🔺 Remove the kidney in metastatic kidney cancer before drugs, after drugs or not at all?**
-
-- *When:* Choose treatment
-- *Options:* Drug treatment first then surgery if responding / Kidney removal first / Drug treatment without surgery
-- *It depends on:* risk group, amount of cancer outside the kidney, symptoms from the kidney tumor, response to drug treatment, performance status, cell type
-- *AI today:* Validated tools
-- *Guidance to check:* ASCO: metastatic clear cell renal cell carcinoma; NCCN: kidney cancer
-- *Documents:* [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022)
-- <sub>`urolog-139`, reviewed by an AI specialist</sub>
 
 **🔺 Remove, ablate or watch a solid kidney mass under 4 cm?**
 
@@ -1061,7 +1180,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney stone</b> (17)</summary>
+<summary><b>Kidney stone</b> (18)</summary>
 
 **🔺 Admit a patient with kidney stone pain, or send home with pain relief?**
 
@@ -1233,6 +1352,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Documents:* [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of…](https://doi.org/10.1097/ju.0000000000005228) (2026)
 - <sub>`urolog-026`, reviewed by an AI specialist</sub>
 
+**🔺 Send a patient home the same day after keyhole kidney stone surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Home the same day with a next-day call / Stay overnight / Step up to ICU when sepsis is suspected
+- *It depends on:* bleeding and hemoglobin, infection stone or positive culture, fever or fast pulse, kidney tube or stent, pain control, help and distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* AUA: surgical management of kidney and ureteral stones
+- <sub>`urolog-282`, draft</sub>
+
 </details>
 
 <details>
@@ -1350,7 +1478,26 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Muscle-invasive bladder cancer</b> (10)</summary>
+<summary><b>Muscle-invasive bladder cancer</b> (12)</summary>
+
+**🔺 Which first step for fever or rising creatinine in the weeks after bladder removal?**
+
+- *When:* Triage
+- *Options:* Culture, antibiotics and close recheck / Drain the pouch or conduit with a catheter and give antibiotics / Urgent CT for a collection, leak or blocked ureter / Drain a blocked infected kidney now
+- *It depends on:* blood pressure and lactate, kidney swelling on ultrasound, stents in place or just removed, pouch or conduit draining, belly pain, days since surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-271`, draft</sub>
+
+**🔺 Send a frail older adult for fitness training before bladder removal, or change the plan?**
+
+- *When:* Risk and prognosis
+- *Options:* Operate on schedule / Fitness and nutrition program during drug treatment / Bladder-sparing radiation instead / Comfort-focused treatment
+- *It depends on:* frailty score, walking speed, weight loss and albumin, memory, support at home, tumor stage, weeks since diagnosis
+- *AI today:* Early research
+- *Guidance to check:* ASCO: geriatric oncology; AUA/ASCO/SUO: muscle-invasive bladder cancer
+- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
+- <sub>`urolog-165`, reviewed by an AI specialist</sub>
 
 **🔺 Keep the bladder after drug treatment clears all visible muscle-invasive cancer?**
 
@@ -1372,16 +1519,6 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024); [Executive Summary of the American Radium Society Appropriate Use Criteria for Radiation…](https://doi.org/10.1016/j.ijrobp.2020.10.031) (2021); [Radiation Therapy for Bladder Cancer: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2026.09.001) (2026)
 - *Also faced in:* [Oncology](oncology.md)
 - <sub>`urolog-029`, reviewed by an AI specialist</sub>
-
-**🔺 Send a frail older adult for fitness training before bladder removal, or change the plan?**
-
-- *When:* Choose treatment
-- *Options:* Operate on schedule / Fitness and nutrition program during drug treatment / Bladder-sparing radiation instead / Comfort-focused treatment
-- *It depends on:* frailty score, walking speed, weight loss and albumin, memory, support at home, weeks since diagnosis
-- *AI today:* Early research
-- *Guidance to check:* ASCO: geriatric oncology; AUA/ASCO/SUO: muscle-invasive bladder cancer
-- *Documents:* [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017;…](https://doi.org/10.1097/ju.0000000000003981) (2024)
-- <sub>`urolog-165`, reviewed by an AI specialist</sub>
 
 **🔺 Start immunotherapy after bladder removal when tumor DNA is found in the blood?**
 
@@ -1451,10 +1588,20 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* Local policy
 - <sub>`urolog-169`, reviewed by an AI specialist</sub>
 
+**🟡 Home with routine visits, home with close checks, or a care facility after bladder removal?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with routine clinic visit / Home with nursing visits and early blood tests / Rehabilitation or nursing facility / Stay until drinking and pouch care are safe
+- *It depends on:* eating and drinking, creatinine, stoma or catheter care skills, walking, length of stay and other illness, help at home
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [The LACE Score as a Tool to Identify Radical Cystectomy Patients at Increased Risk of 90-Day…](https://doi.org/10.1159/000447226) (2018)
+- <sub>`urolog-283`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Neurogenic bladder</b> (6)</summary>
+<summary><b>Neurogenic bladder</b> (7)</summary>
 
 **🔺 Operate tonight for belly pain in a person whose bladder was enlarged with bowel?**
 
@@ -1464,6 +1611,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`urolog-170`, reviewed by an AI specialist</sub>
+
+**🔺 Test or repair the bladder before kidney transplant in a person with past bladder disease?**
+
+- *When:* Choose tests
+- *Options:* List without bladder tests / Bladder pressure test and bladder X-ray first / Start self-catheterization before transplant / Enlarge or divert the bladder before transplant
+- *It depends on:* cause of kidney failure, urine made each day, past valves or spina bifida, leftover urine, repeated infections, able to self-catheterize
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-270`, draft</sub>
 
 **🔺 Enlarge the bladder with bowel when drugs and botulinum toxin fail to lower its pressure?**
 
@@ -1556,7 +1712,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 - *When:* Choose treatment
 - *Options:* Botulinum toxin injection / Sacral nerve stimulator / Tibial nerve stimulation
-- *It depends on:* leftover urine volume, ability to self-catheterize, repeated infections, need for future MRI, dexterity, visit burden
+- *It depends on:* leftover urine volume, ability to self-catheterize, repeated infections, bowel leakage, dexterity, visit burden
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUFU: overactive bladder
 - *Documents:* [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024)
@@ -1697,7 +1853,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Posterior urethral valves</b> (4)</summary>
+<summary><b>Posterior urethral valves</b> (5)</summary>
 
 **🔺 Drain the bladder of a newborn boy with a thick bladder wall before any imaging?**
 
@@ -1708,6 +1864,16 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* CUA/PUC: antenatal hydronephrosis
 - *Documents:* [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation…](https://doi.org/10.5489/cuaj.5094) (2018)
 - <sub>`urolog-186`, reviewed by an AI specialist</sub>
+
+**🟡 Bring in the kidney team early for a boy with valves because kidney failure is likely?**
+
+- *When:* Risk and prognosis
+- *Options:* Urology visits with yearly kidney checks / Shared kidney clinic from infancy / Early dialysis and transplant planning
+- *It depends on:* lowest creatinine after drainage, first creatinine, urine protein, blood pressure, bladder function, kidney appearance on ultrasound
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [A clinical predictive model of chronic kidney disease in children with posterior urethral…](https://doi.org/10.1007/s00467-018-4078-0) (2019)
+- <sub>`urolog-266`, draft</sub>
 
 **🔺 Cut the urethral valves first, or open the bladder to the skin, in a newborn?**
 
@@ -1819,7 +1985,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Prostate cancer</b> (14)</summary>
+<summary><b>Prostate cancer</b> (18)</summary>
 
 **🔺 Watch, test further or treat when cancer is found in tissue removed for an enlarged prostate?**
 
@@ -1833,7 +1999,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🔺 Is this localized prostate cancer likely to spread or kill within 10 years, judged from the biopsy slide?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Discuss surveillance / Keep standard treatment plan / Discuss stronger treatment
 - *It depends on:* grade group, PSA, tumor stage, digital biopsy slide pattern, percent positive cores, age
 - *AI today:* Authorized product, such as ArteraAI Prostate
@@ -1843,7 +2009,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🟡 Order a prostate-specific PET scan or CT and bone scan to stage new higher-risk prostate cancer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Prostate-specific PET scan / CT and bone scan / No further staging
 - *It depends on:* grade group, PSA, tumor stage, MRI lymph node findings, bone pain, scan access
 - *AI today:* Early research
@@ -1854,13 +2020,53 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 **🟡 Repeat the biopsy early to confirm low-risk prostate cancer before settling on surveillance?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* MRI and targeted biopsy within months / Full repeat biopsy within a year / Start scheduled follow-up without early biopsy
 - *It depends on:* MRI before first biopsy, PSA density, number and length of positive cores, inherited variant, Black ancestry, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
 - *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
 - <sub>`urolog-196`, reviewed by an AI specialist</sub>
+
+**🔺 Is this low-risk prostate cancer safe to watch, or is there good reason to treat it now?**
+
+- *When:* Risk and prognosis
+- *Options:* Active surveillance / Confirm with MRI and targeted biopsy first / Surgery or radiation / Watch for symptoms only when life expectancy is short
+- *It depends on:* PSA density, number and length of positive cores, MRI finding, inherited variant, life expectancy, able to attend follow-up, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022); [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022)
+- <sub>`urolog-260`, draft</sub>
+
+**🟡 Order a tumor gene activity test when surveillance or treatment is a close call?**
+
+- *When:* Risk and prognosis
+- *Options:* No test and decide on known facts / Tissue gene activity test / MRI and repeat targeted biopsy first
+- *It depends on:* grade group, PSA density, MRI finding, percent positive cores, life expectancy, whether the result would change the plan
+- *AI today:* Early research
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk…](https://doi.org/10.1097/ju.0000000000002757) (2022)
+- <sub>`urolog-261`, draft</sub>
+
+**🟡 Give radiation soon after prostate removal for high-risk findings, or wait for PSA to rise?**
+
+- *When:* Risk and prognosis
+- *Options:* Watch PSA and give early radiation if it rises / Radiation now / Radiation plus hormone therapy now
+- *It depends on:* PSA after surgery, cancer at the cut edge, seminal vesicle invasion, grade group, positive nodes, urine control recovered
+- *AI today:* Validated tools
+- *Guidance to check:* AUA/ASTRO: clinically localized prostate cancer; NCCN: prostate cancer
+- *Documents:* [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active…](https://doi.org/10.1097/ju.0000000000002758) (2022); [The CAPRA-S score: A straightforward tool for improved prediction of outcomes after radical…](https://doi.org/10.1002/cncr.26169) (2011)
+- <sub>`urolog-262`, draft</sub>
+
+**🔺 List for kidney transplant now when low-risk prostate cancer is under surveillance?**
+
+- *When:* Risk and prognosis
+- *Options:* List now and continue surveillance / MRI and confirming biopsy before listing / Treat the cancer first then list
+- *It depends on:* grade group, PSA density, MRI and repeat biopsy result, inherited variant, time on dialysis, expected survival
+- *AI today:* Early research
+- *Guidance to check:* KDIGO: transplant candidate evaluation; AST: cancer before transplant
+- *Documents:* [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline…](https://doi.org/10.1097/tp.0000000000003137) (2020)
+- <sub>`urolog-269`, draft</sub>
 
 **🔺 Choose surgery or radiation with hormone therapy for high-risk localized prostate cancer?**
 
@@ -2246,7 +2452,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 **🔺 Remove, revise or watch an artificial urinary sphincter when leakage or pain returns?**
 
 - *When:* Monitor
-- *Options:* Remove the whole device now / Cystoscopy and scan first / Replace the failed part
+- *Options:* Remove the whole device now / Cystoscopy and scan first / Replace the failed part / Watch with early recheck once infection and erosion are ruled out
 - *It depends on:* scrotal redness or pus, cuff seen inside the urethra, fluid loss from the system, years since implant, recent catheter, pelvic radiation
 - *AI today:* Early research
 - *Guidance to check:* AUA/GURS/SUFU: incontinence after prostate treatment
@@ -2310,7 +2516,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Testicular cancer</b> (10)</summary>
+<summary><b>Testicular cancer</b> (11)</summary>
 
 **🟡 Refer a firm testicular lump for urgent surgery planning, or repeat the ultrasound?**
 
@@ -2331,6 +2537,16 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *Guidance to check:* AUA: early-stage testicular cancer; NCCN: testicular cancer
 - *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
 - <sub>`urolog-229`, reviewed by an AI specialist</sub>
+
+**🟡 Order regular scans, or teach self-exam only, when ultrasound shows tiny calcium specks in a testis?**
+
+- *When:* Risk and prognosis
+- *Options:* Self-exam advice and no scans / Urology visit with exam and risk review / Regular ultrasound for selected high-risk men
+- *It depends on:* solid mass, past testicular cancer, undescended testis, family history, small or poorly formed testis, infertility
+- *AI today:* Early research
+- *Guidance to check:* AUA: early-stage testicular cancer
+- *Documents:* [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024)
+- <sub>`urolog-267`, draft</sub>
 
 **🔺 Bank sperm before surgery, chemotherapy or radiation for testicular cancer?**
 
@@ -2563,8 +2779,8 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 **🔺 Remove the whole kidney and ureter, or treat the tumor and keep the kidney?**
 
 - *When:* Choose treatment
-- *Options:* Kidney and ureter removal / Endoscopic ablation / Mitomycin gel / Partial ureter removal
-- *It depends on:* biopsy grade, tumor size and number, invasion on CT, kidney function, single kidney, Lynch syndrome
+- *Options:* Kidney and ureter removal / Endoscopic ablation, or mitomycin gel for low-grade tumors / Partial ureter removal / Watch with scans in a very frail patient
+- *It depends on:* biopsy grade, tumor size and number, invasion on CT, kidney function, single kidney, Lynch syndrome, frailty
 - *AI today:* Early research
 - *Guidance to check:* AUA/SUO: upper tract urothelial carcinoma; NCCN: bladder cancer
 - *Documents:* [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023)
@@ -2638,7 +2854,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Urinary fistula</b> (2)</summary>
+<summary><b>Urinary fistula</b> (3)</summary>
 
 **🔺 Repair a hole between bladder and vagina early, or try catheter drainage first?**
 
@@ -2658,6 +2874,15 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`urolog-253`, reviewed by an AI specialist</sub>
+
+**🔺 Operate on a hole between bowel and bladder, or manage it without surgery?**
+
+- *When:* Choose treatment
+- *Options:* Remove the bowel segment and repair the bladder / Stoma to divert stool first / Treat bowel disease with drugs in selected Crohn disease / Antibiotics as needed in a frail patient
+- *It depends on:* cause such as diverticulitis, cancer or Crohn disease, colonoscopy result, sepsis or repeated infection, past radiation, frailty, nutrition
+- *AI today:* Early research
+- *Guidance to check:* ASCRS: left-sided diverticulitis
+- <sub>`urolog-279`, draft</sub>
 
 </details>
 
@@ -2725,6 +2950,20 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 </details>
 
 <details>
+<summary><b>Urology referral</b> (1)</summary>
+
+**🟡 Which visit does a new urology referral need: this week, within weeks, routine or advice only?**
+
+- *When:* Triage
+- *Options:* Visit this week / Visit within a few weeks with tests booked first / Routine visit / Advice to the referring clinician without a visit
+- *It depends on:* visible blood in urine, testis lump, PSA level and trend, swollen kidney or falling eGFR, retention, age and smoking
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`urolog-274`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Vasectomy</b> (3)</summary>
 
 **🔺 Go ahead with vasectomy, or pause, for a man who may want children later?**
@@ -2775,26 +3014,27 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 
 ## Documents behind this page
 
-195 of 256 decisions name a document. When one of these changes, the decisions that use it need another look.
+207 of 279 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 97 documents</summary>
+<summary>See all 104 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026) Part I: Evaluation and Treatment of Patients With Kidney and/or Ureteral Stones](https://doi.org/10.1097/ju.0000000000004842) (2026) | AUA | 16 | AI read the summary |
 | [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part II: Evaluation and Treatment of Patients With Kidney and/or Ureteral Stones](https://doi.org/10.1097/ju.0000000000004843) (2026) | AUA | 15 | AI read the summary |
 | [Surgical Management of Kidney and Ureteral Stones: AUA Guideline (2026). Part III: Treatment of Patients With Kidney and/or Ureteral Stones and Future Directions](https://doi.org/10.1097/ju.0000000000004844) (2026) | AUA | 14 | AI read the summary |
-| [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000005280) (2027) | AUA/SUO | 12 | AI read the summary |
-| [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021) | AUA | 12 | AI read the summary |
+| [2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000005280) (2027) | AUA/SUO | 13 | AI read the summary |
+| [Urotrauma Guideline 2020: AUA Guideline](https://doi.org/10.1097/ju.0000000000001408) (2021) | AUA | 13 | AI read the summary |
+| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management](https://doi.org/10.1097/ju.0000000000002757) (2022) | AUA/ASTRO | 7 | AI read the summary |
+| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active Surveillance, Principles of Surgery, and Follow-Up](https://doi.org/10.1097/ju.0000000000002758) (2022) | AUA/ASTRO | 7 | AI read the summary |
 | [Diagnosis and Management of Non-Metastatic Upper Tract Urothelial Carcinoma: AUA/SUO Guideline](https://doi.org/10.1097/ju.0000000000003480) (2023) | AUA/SUO | 6 | AI read the summary |
+| [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024) | AUA | 6 | AI read the summary |
 | [Treatment of Non-Metastatic Muscle-Invasive Bladder Cancer: AUA/ASCO/SUO Guideline (2017; Amended 2020, 2024)](https://doi.org/10.1097/ju.0000000000003981) (2024) | AUA/ASCO/SUO | 6 | AI read the summary |
 | [Updates to Early Detection of Prostate Cancer: AUA/SUO Guideline (2026)](https://doi.org/10.1097/ju.0000000000004995) (2026) | AUA/SUO | 6 | AI read the summary |
 | [Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation and management of antenatally detected hydronephrosis](https://doi.org/10.5489/cuaj.5094) (2018) | CUA/PUC | 5 | AI saw it only in search results |
-| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part I: Introduction, Risk Assessment, Staging, and Risk-Based Management](https://doi.org/10.1097/ju.0000000000002757) (2022) | AUA/ASTRO | 5 | AI read the summary |
-| [Clinically Localized Prostate Cancer: AUA/ASTRO Guideline, Part II: Principles of Active Surveillance, Principles of Surgery, and Follow-Up](https://doi.org/10.1097/ju.0000000000002758) (2022) | AUA/ASTRO | 5 | AI read the summary |
-| [Diagnosis and Treatment of Early-Stage Testicular Cancer: AUA Guideline Amendment 2023](https://doi.org/10.1097/ju.0000000000003694) (2024) | AUA | 5 | AI read the summary |
 | [Penile cancer: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up](https://doi.org/10.1016/j.esmoop.2024.103481) (2024) | ESMO-EURACAN | 5 | AI read the summary |
+| [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline: Part I](https://doi.org/10.1097/ju.0000000000001911) (2021) | AUA | 5 | AI read the summary |
 | [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-up: AUA Guideline: Part II](https://doi.org/10.1097/ju.0000000000001912) (2021) | AUA | 5 | AI read the summary |
 | [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and Follow-up](https://doi.org/10.1097/ju.0000000000002239) (2021) | AUA/SUFU | 5 | AI read the summary |
 | [The AUA/SUFU Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder](https://doi.org/10.1097/ju.0000000000003985) (2024) | AUA/SUFU | 5 | AI read the summary |
@@ -2808,11 +3048,11 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 | [ACR Appropriateness Criteria® Radiologic Management of Urinary Tract Obstruction](https://doi.org/10.1016/j.jacr.2020.01.039) (2020) | ACR | 3 | AI read the summary |
 | [American Cancer Society guideline for the early detection of prostate cancer, 2026](https://doi.org/10.3322/caac.70112) (2026) | ACS | 3 | AI read the summary |
 | [Perinatal Urinary Tract Dilation: Recommendations on Pre-/Postnatal Imaging, Prophylactic Antibiotics, and Follow-up: Clinical Report](https://doi.org/10.1542/peds.2025-071814) (2025) | AAP | 3 | AI read the summary |
-| [Renal Mass and Localized Renal Cancer: Evaluation, Management, and Follow-Up: AUA Guideline: Part I](https://doi.org/10.1097/ju.0000000000001911) (2021) | AUA | 3 | AI read the summary |
 | [Summary of the AUA Guideline on Management of Primary Vesicoureteral Reflux in Children](https://doi.org/10.1016/j.juro.2010.05.065) (2010) | AUA | 3 | AI read the summary |
 | [Testosterone Therapy in Men With Hypogonadism: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy) (2018) | Endocrine Society | 3 | AI saw it only in search results |
 | [The Diagnosis and Management of Recurrent Ischemic Priapism, Priapism in Sickle Cell Patients, and Non-Ischemic Priapism: An AUA/SMSNA Guideline](https://doi.org/10.1097/ju.0000000000002767) (2022) | AUA/SMSNA | 3 | AI read the summary |
 | [Updates to Male Infertility: AUA/ASRM Guideline (2024)](https://doi.org/10.1097/ju.0000000000004180) (2024) | AUA/ASRM | 3 | AI read the summary |
+| [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025) | AUA/SUFU | 3 | AI read the summary |
 | [Vasectomy: AUA Guideline (2026) Part I](https://doi.org/10.1097/ju.0000000000004861) (2026) | AUA | 3 | AI read the summary |
 | [(The interpretation of the updated American Urological Association guideline of interstitial cystitis/bladder pain syndrome in 2022)](https://doi.org/10.3760/cma.j.cn112139-20230713-00006) (2024) | Chinese authors on AUA guideline | 3 | AI read the summary |
 | [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 2 | AI read the summary |
@@ -2826,13 +3066,13 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 | [Epididymitis, STI Treatment Guidelines](https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm) (2021) | CDC | 2 | AI saw it only in search results |
 | [Evidence-based, cost-effective management of necrotizing soft tissue infection: An algorithm of the Journal of Trauma and Acute Care Surgery emergency general surgery algorithms work group](https://doi.org/10.1097/ta.0000000000004943) (2026) | Journal of Trauma and Acute Care Surgery | 2 | AI saw it only in search results |
 | [FDA approves gemcitabine intravesical system for non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer) (2025) | FDA | 2 | AI read the summary |
+| [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part I: Presentation and Evaluation](https://doi.org/10.1097/ju.0000000000005097) (2026) | AUA | 2 | AI read the summary |
 | [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With Kidney Stones and Dietary Management of Patients With Calcium Stones](https://doi.org/10.1097/ju.0000000000005227) (2026) | AUA | 2 | AI read the summary |
 | [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of Kidney Stones](https://doi.org/10.1097/ju.0000000000005228) (2026) | AUA | 2 | AI read the summary |
 | [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciu444) (2014) | IDSA | 2 | AI read the summary |
 | [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and Evaluation](https://doi.org/10.1097/ju.0000000000002235) (2021) | AUA/SUFU | 2 | AI read the summary |
 | [Updated International Tuberous Sclerosis Complex Diagnostic Criteria and Surveillance and Management Recommendations](https://doi.org/10.1016/j.pediatrneurol.2021.07.011) (2021) | International TSC Consensus Group | 2 | AI read the summary |
 | [Updates to Incontinence After Prostate Treatment: AUA/GURS/SUFU Guideline (2024)](https://doi.org/10.1097/ju.0000000000004088) (2024) | AUA/GURS/SUFU | 2 | AI read the summary |
-| [Updates to Microhematuria: AUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004490) (2025) | AUA/SUFU | 2 | AI read the summary |
 | [Updates to Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline (2025)](https://doi.org/10.1097/ju.0000000000004723) (2026) | AUA/CUA/SUFU | 2 | AI read the summary |
 | [10 bladder cancer advances of 2026 patients should know](https://curetoday.com/view/10-bladder-cancer-advances-of-2026-patients-should-know) (2026) | CURE, reporting FDA | 1 | AI read the summary |
 | [2023 Canadian Urological Association guideline: Evaluation and management of azoospermia](https://doi.org/10.5489/cuaj.8445) (2023) | CUA | 1 | AI saw it only in search results |
@@ -2841,6 +3081,7 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 | [2023 UPDATE - Canadian Urological Association guideline: Management of cystic renal lesions Prior to original publication (March 2017), this guideline underwent review by the CUA Guidelines Committee, CUA members at large, and the CUA Executive Board. The 2023 updates were app roved by the CUA Guidelines Committee and CUA Executive Board](https://doi.org/10.5489/cuaj.8389) (2023) | CUA | 1 | AI saw it only in search results |
 | [2025 Canadian Urological Association Guideline: Selected treatment recommendations for interstitial cystitis/bladder pain syndrome](https://doi.org/10.5489/cuaj.9182) (2025) | CUA | 1 | AI saw it only in search results |
 | [2025 IDSA Guideline for Management of Complicated Urinary Tract Infections (cUTI) - Guideline Summary](https://www.guidelinecentral.com/guideline/4736978/) (2025) | IDSA | 1 | AI saw it only in search results |
+| [A clinical predictive model of chronic kidney disease in children with posterior urethral valves.](https://doi.org/10.1007/s00467-018-4078-0) (2019) | Single-center valve cohort authors | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Acute Pyelonephritis: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.017) (2022) | ACR | 1 | AI read the summary |
 | [ACR-SIR-SPR Practice Parameter for the Performance of Percutaneous Nephrostomy](https://gravitas.acr.org/PPTS/GetDocumentView?docId=182) (2026) | ACR/SIR/SPR | 1 | AI saw it only in search results |
 | [Adjuvant therapy for renal cell carcinoma: 2023 Canadian Kidney Cancer Forum consensus statement](https://doi.org/10.5489/cuaj.8381) (2023) | Canadian Kidney Cancer Forum | 1 | AI read the summary |
@@ -2852,6 +3093,8 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 | [Clinical practice recommendations for kidney involvement in tuberous sclerosis complex: a consensus statement by the ERKNet Working Group for Autosomal Dominant Structural Kidney Disorders and the ERA Genes &amp; Kidney Working Group](https://doi.org/10.1038/s41581-024-00818-0) (2024) | ERKNet/ERA | 1 | AI read the summary |
 | [Executive Summary of the American Radium Society Appropriate Use Criteria for Radiation Treatment of Node-Negative Muscle Invasive Bladder Cancer](https://doi.org/10.1016/j.ijrobp.2020.10.031) (2021) | American Radium Society | 1 | AI read the summary |
 | [Executive Summary: The AUA/SUFU/AUGS Guideline on Genitourinary Syndrome of Menopause](https://doi.org/10.1097/spv.0000000000001753) (2025) | AUA/SUFU/AUGS | 1 | AI read the summary |
+| [External validation of a nomogram predicting risk of bleeding control interventions after high-grade renal trauma: The Multi-institutional Genito-Urinary Trauma Study.](https://doi.org/10.1097/TA.0000000000002987) (2021) | AAST Genito-Urinary Trauma Study authors | 1 | AI read the summary |
+| [External validation of the MiGUTS nomogram for the prediction of bleeding control intervention after renal trauma.](https://doi.org/10.1007/s00345-024-05231-7) (2024) | Swiss trauma center authors | 1 | AI read the summary |
 | [FDA Approves First Oral Carbapenem Antibiotic for Complicated UTIs](https://www.ajmc.com/view/fda-approves-first-oral-carbapenem-antibiotic-for-complicated-utis) (2026) | AJMC (news of FDA action) | 1 | AI saw it only in search results |
 | [FDA approves durvalumab in combination with Bacillus Calmette-Guerin for high-risk non-muscle invasive bladder cancer](https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-durvalumab-combination-bacillus-calmette-guerin-high-risk-non-muscle-invasive-bladder) (2026) | FDA | 1 | AI read the summary |
 | [FDA approves durvalumab with enfortumab vedotin-ejfv for muscle invasive bladder cancer](https://www.ons.org/publications-research/voice/news-views/11-2026/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer) (2026) | ONS, reporting FDA | 1 | AI read the summary |
@@ -2865,20 +3108,23 @@ AI could help a physician with 246 of these. The other 10 rest on human judgment
 | [Male Chronic Pelvic Pain: AUA Guideline: Part II Treatment of Chronic Prostatitis/Chronic Pelvic Pain Syndrome](https://doi.org/10.1097/ju.0000000000004565) (2025) | AUA | 1 | AI read the summary |
 | [Male Chronic Pelvic Pain: AUA Guideline: Part III Treatment of Chronic Scrotal Content Pain](https://doi.org/10.1097/ju.0000000000004566) (2025) | AUA | 1 | AI read the summary |
 | [Management of Complicated UTI: Guidelines From the IDSA](https://www.aafp.org/afp/2026/1200/practice-guidelines-complicated-uti) (2026) | AAFP | 1 | AI saw it only in search results |
-| [Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026) Part I: Presentation and Evaluation](https://doi.org/10.1097/ju.0000000000005097) (2026) | AUA | 1 | AI read the summary |
-| [Management of Metastatic Clear Cell Renal Cell Carcinoma: ASCO Guideline](https://doi.org/10.1200/jco.22.00868) (2022) | ASCO | 1 | AI read the summary |
 | [New bladder cancer treatment](https://www.labiotech.eu/in-depth/new-bladder-cancer-treatment/) (2026) | Labiotech, reporting FDA | 1 | AI read the summary |
 | [Optilume drug-coated balloon for anterior urethral stricture: 2-year results of the ROBUST III trial](https://doi.org/10.1002/bco2.312) (2024) | ROBUST III trial (US and Canada) | 1 | AI read the summary |
 | [Perioperative Strategies to Prevent Urogenital Fistula After Hysterectomy for Benign Indications](https://doi.org/10.1097/spv.0000000000001957) (2027) | AUGS | 1 | AI read the summary |
+| [Predicting recurrence and progression in individual patients with stage Ta T1 bladder cancer using EORTC risk tables: a combined analysis of 2596 patients from seven EORTC trials.](https://doi.org/10.1016/j.eururo.2005.12.031) (2006) | EORTC trial authors | 1 | AI read the summary |
 | [Radiation Therapy for Bladder Cancer: An ASTRO Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2026.09.001) (2026) | ASTRO | 1 | AI read the summary |
 | [Recurrent Uncomplicated Urinary Tract Infections in Women: AUA/CUA/SUFU Guideline (full text)](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/rUTI%20Update/rUTI%202025%20Unabridged%20Final.pdf) (2025) | AUA/CUA/SUFU | 1 | AI saw it only in search results |
 | [STI-associated syndromes guide: Epididymitis](https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/sti-associated-syndromes/epididymitis.html) | Public Health Agency of Canada | 1 | AI saw it only in search results |
 | [Salvage Therapy for Prostate Cancer: AUA/ASTRO/SUO Guideline Part III: Salvage Therapy After Radiotherapy or Focal Therapy, Pelvic Nodal Recurrence and Oligometastasis, and Future Directions](https://doi.org/10.1097/ju.0000000000003890) (2024) | AUA/ASTRO/SUO | 1 | AI read the summary |
 | [Society of Interventional Radiology (SIR) 2026 Practice Guidance Document for Prostatic Artery Embolization](https://www.urotoday.com/recent-abstracts/endourology-urolithiasis/minimally-invasive-procedures/169553-society-of-interventional-radiology-sir-2026-practice-guidance-document-for-prostatic-artery-embolization.html?acm=_15514) (2026) | SIR | 1 | AI read the summary |
 | [Strategies to prevent catheter-associated urinary tract infections in acute-care hospitals: 2022 Update](https://doi.org/10.1017/ice.2023.137) (2023) | SHEA/IDSA/APIC | 1 | AI read the summary |
+| [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline on the Evaluation and Management of Candidates for Kidney Transplantation](https://doi.org/10.1097/tp.0000000000003137) (2020) | KDIGO | 1 | AI opened the full text |
+| [The CAPRA-S score: A straightforward tool for improved prediction of outcomes after radical prostatectomy.](https://doi.org/10.1002/cncr.26169) (2011) | CaPSURE registry authors | 1 | AI read the summary |
+| [The LACE Score as a Tool to Identify Radical Cystectomy Patients at Increased Risk of 90-Day Readmission and Mortality.](https://doi.org/10.1159/000447226) (2018) | California inpatient database authors | 1 | AI read the summary |
 | [The SUFU/AUA Guideline on Antibiotic Prophylaxis for Office-Based Urogynecology and Reconstructive Pelvic Surgery (URPS) Procedures](https://doi.org/10.1002/nau.70546) (2026) | SUFU/AUA | 1 | AI read the summary |
 | [Tumor risk in patients with differences in sex development (DSD) statements and recommendations from the first update of the German guideline for DSD](https://doi.org/10.1016/j.jpurol.2026.106267) (2026) | German DSD guideline group (not North American) | 1 | AI read the summary |
 | [Urologic guidelines for the care and management of people with spina bifida](https://doi.org/10.3233/prm-200712) (2020) | Spina Bifida Association | 1 | AI read the summary |
+| [Validation of new baseline renal function predictive model in robotic-assisted partial nephrectomy cohort.](https://doi.org/10.1111/iju.15006) (2022) | Robotic partial nephrectomy cohort authors | 1 | AI read the summary |
 
 </details>
 
@@ -2894,5 +3140,6 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Add an androgen pathway drug when PSA rises on hormone therapy but scans show no spread? ([Oncology](oncology.md))
 - Give salvage radiation for a rising PSA after prostatectomy, and add hormone therapy? ([Oncology](oncology.md))
 - Remove the kidney first or give chemotherapy first for a child with a kidney tumor? ([Oncology](oncology.md))
+- Remove the kidney when clear cell kidney cancer has already spread? ([Oncology](oncology.md))
 - Start a bone-strengthening drug in a man on long-term hormone therapy? ([Oncology](oncology.md))
 - Which treatment to add to hormone therapy plus an androgen pathway drug in new metastatic prostate cancer? ([Oncology](oncology.md))

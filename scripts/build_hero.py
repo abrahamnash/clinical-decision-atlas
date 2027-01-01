@@ -56,7 +56,7 @@ for i, p in sorted(enumerate(HP), key=lambda t: -t[1][2]):
     if p[2] < -.05 or b[2] > W-6 or len(box) > 11 or any(b[0] < q[2] and b[2] > q[0] and b[1] < q[3] and b[3] > q[1] for q in box): continue
     box.append(b); names.append(f'<text x="{p[0]+10:.0f}" y="{p[1]+6:.0f}">{t.replace("&", "&amp;")}</text>')
 hubdots = "".join(f'<circle cx="{p[0]:.0f}" cy="{p[1]:.0f}" r="{4+2*p[2]:.1f}" opacity="{.4+.55*(p[2]+1)/2:.2f}"/>' for p in HP)
-STG = ["Prevent", "Triage", "Choose tests", "Diagnose", "Judge risk", "Treat", "Dose", "Monitor", "Follow up"]; rings, stages = "", ""
+STG = ["Prevent", "Triage", "Choose tests", "Diagnose", "Prognosis", "Treat", "Dose", "Monitor", "Follow up"]; rings, stages = "", ""
 for k in range(9):
     P = [lay(a/48*6.2832, 1.06, (k-4)/4) for a in range(48)]; rings += "M"+"L".join(f"{x:.0f} {y:.0f}" for x, y, _ in P)+"z"; m = min(P); stages += f'<text x="{m[0]-10:.0f}" y="{m[1]+6:.0f}" text-anchor="end">{STG[k]}</text>'
 land = "".join("M"+"L".join(f"{gp(r[i+1], r[i])[0]:.0f} {gp(r[i+1], r[i])[1]:.0f}" for i in range(0, len(r), 2))+"z" for r in hosp["land"])

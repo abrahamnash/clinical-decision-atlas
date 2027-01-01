@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nephrology.md)
 
-**250 decisions across 34 clinical problems.** Open a problem to see its decisions, in order of care.
+**274 decisions across 38 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 141 · 🔺 AI informs, physician decides: 108
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 154 · 🔺 AI informs, physician decides: 119
 
-AI could help a physician with 240 of these. The other 10 rest on human judgment.
+AI could help a physician with 264 of these. The other 10 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -92,7 +92,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Acute kidney injury</b> (21)</summary>
+<summary><b>Acute kidney injury</b> (25)</summary>
 
 **🔺 Send a patient with a sudden creatinine rise on outpatient labs to the emergency department today?**
 
@@ -145,13 +145,32 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🟡 Which test to use to judge whether early acute kidney injury will worsen?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Furosemide stress test / Urine damage biomarker / Repeat creatinine and urine output only
 - *It depends on:* injury stage, volume status, urine output, recent surgery or sepsis, baseline eGFR, prior loop diuretic use
 - *AI today:* Validated tools
 - *Guidance to check:* KDIGO: acute kidney injury
 - *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
 - <sub>`nephro-077`, reviewed by an AI specialist</sub>
+
+**🟡 Act when a computer model warns of coming acute kidney injury on the ward, or wait for creatinine?**
+
+- *When:* Risk and prognosis
+- *Options:* Review drugs and fluids now and repeat tests within hours / Track urine output and repeat creatinine next day / Keep routine checks
+- *It depends on:* predicted risk, baseline eGFR, recent surgery or sepsis, kidney-toxic drugs, blood pressure and volume status, urine output
+- *AI today:* Validated tools
+- *Guidance to check:* KDIGO: acute kidney injury
+- <sub>`nephro-255`, draft</sub>
+
+**🟡 Place a tunneled dialysis catheter now, or expect recovery and keep the temporary one, after acute injury?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep the temporary catheter and review within days / Tunneled catheter now / Remove the catheter and watch off dialysis
+- *It depends on:* weeks on dialysis, daily urine volume, baseline eGFR, bloodstream infection, bleeding risk, planned discharge date
+- *AI today:* Early research
+- *Guidance to check:* KDIGO: acute kidney injury; NKF: vascular access
+- *Documents:* [Predicting Renal Recovery After Dialysis-Requiring Acute Kidney Injury](https://doi.org/10.1016/j.ekir.2019.01.015) (2019)
+- <sub>`nephro-256`, draft</sub>
 
 **🔺 Add plasma exchange or high-cutoff dialysis to myeloma drugs for light chain kidney failure?**
 
@@ -222,6 +241,15 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
 - <sub>`nephro-004`, reviewed by an AI specialist</sub>
 
+**🔺 Transfer tonight to a hospital with dialysis, or keep treating on site, when kidney failure worsens?**
+
+- *When:* Choose treatment
+- *Options:* Transfer now with heart monitoring / Treat on site with a set recheck time / Bring a dialysis team to the patient / No transfer, in line with goals
+- *It depends on:* potassium and ECG, lung fluid and oxygen need, urine output, acidosis, stability for travel and distance, goals of care
+- *AI today:* Early research
+- *Guidance to check:* KDIGO: acute kidney injury
+- <sub>`nephro-265`, draft</sub>
+
 **🔺 Stop, reduce or continue intravenous acyclovir when creatinine rises during treatment?**
 
 - *When:* Dose and deliver
@@ -241,6 +269,15 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Documents:* [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease…](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026)
 - *Also faced in:* [Critical care](critical-care.md)
 - <sub>`nephro-085`, reviewed by an AI specialist</sub>
+
+**🔺 How much fluid to replace when urine pours out after a urinary blockage is relieved?**
+
+- *When:* Dose and deliver
+- *Options:* Drink to thirst with frequent blood tests / Replace part of the urine loss by vein / Replace more by vein for low blood pressure
+- *It depends on:* urine volume each hour, blood pressure and volume status, sodium and potassium, creatinine trend, thirst and alertness, fluid overload before drainage
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nephro-273`, draft</sub>
 
 **🟡 Continue diuresis when creatinine rises during treatment of acute heart failure?**
 
@@ -496,7 +533,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Chronic kidney disease</b> (16)</summary>
+<summary><b>Chronic kidney disease</b> (18)</summary>
 
 **🟡 Give hepatitis B vaccine now, before a patient with falling eGFR reaches dialysis?**
 
@@ -529,7 +566,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🟡 Begin dialysis teaching and access planning now from a kidney failure risk score, or wait?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer for teaching and access planning now / Refer for transplant first and plan access later / Recheck the score in clinic / Discuss care without dialysis
 - *It depends on:* kidney failure risk score, eGFR trend, urine albumin, age and frailty, heart disease, treatment preference
 - *AI today:* Validated tools
@@ -539,13 +576,33 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🟡 Is this adult with type 2 diabetes and early kidney disease at high risk of progressive kidney decline?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Usual follow-up / Intensify drug therapy / Refer to nephrology
 - *It depends on:* eGFR, urine albumin, A1c, plasma biomarker panel result, eGFR slope, blood pressure
 - *AI today:* Authorized product, such as KidneyIntelX.dkd
 - *Guidance to check:* VA/DoD: chronic kidney disease; ADA: chronic kidney disease in diabetes
 - *Documents:* [2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice…](https://doi.org/10.7326/annals-25-03499) (2026)
 - <sub>`nephro-010`, reviewed by an AI specialist</sub>
+
+**🔺 Plan for dialysis, or put other illness first, when death is likelier than kidney failure?**
+
+- *When:* Risk and prognosis
+- *Options:* Prepare for dialysis or transplant / Center care on heart health, symptoms and goals with kidney checks / Do both and review each year
+- *It depends on:* predicted risk of kidney failure, predicted risk of death, age and frailty, heart disease or cancer, eGFR trend and urine albumin, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* NKF: chronic kidney disease evaluation; ASN: conservative kidney management
+- *Documents:* [KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney…](https://doi.org/10.1016/j.kint.2023.10.018) (2024); [Predicting the risks of kidney failure and death in adults with moderate to severe chronic…](https://doi.org/10.1136/bmj-2023-078063) (2024)
+- <sub>`nephro-257`, draft</sub>
+
+**🔺 Go ahead with heart surgery that may tip advanced kidney disease into dialysis?**
+
+- *When:* Risk and prognosis
+- *Options:* Operate with a dialysis plan agreed beforehand / Choose a less invasive procedure or drugs / Delay to improve kidney and fluid state / Care without surgery
+- *It depends on:* eGFR and urine albumin, type and urgency of surgery, heart function, diabetes, transplant or dialysis plans, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Predicting acute kidney injury after cardiac surgery: a systematic review](https://doi.org/10.1016/j.athoracsur.2011.09.010) (2012)
+- <sub>`nephro-258`, draft</sub>
 
 **🟡 Add a second kidney drug to the ACE inhibitor for urine albumin in type 1 diabetes?**
 
@@ -658,7 +715,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Dialysis</b> (10)</summary>
+<summary><b>Dialysis</b> (12)</summary>
 
 **🔺 Which emergency to treat first when a patient suddenly cannot breathe on dialysis?**
 
@@ -756,6 +813,25 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Documents:* [KDOQI Clinical Practice Guideline for Hemodialysis Adequacy: 2015 update](https://doi.org/10.1053/j.ajkd.2015.07.015) (2015)
 - <sub>`nephro-119`, reviewed by an AI specialist</sub>
 
+**🟡 Lower the target weight, or add a drug, for high blood pressure between dialysis sessions?**
+
+- *When:* Monitor
+- *Options:* Lower the target weight in small steps / Longer sessions with less salt and dialysate sodium / Add or retime a blood pressure drug
+- *It depends on:* home blood pressure, edema or lung ultrasound, weight gain between sessions, cramps or drops in pressure, dialysate sodium, timing of current drugs
+- *AI today:* Early research
+- *Guidance to check:* NKF: hemodialysis adequacy
+- *Documents:* [KDOQI Clinical Practice Guideline for Hemodialysis Adequacy: 2015 update](https://doi.org/10.1053/j.ajkd.2015.07.015) (2015)
+- <sub>`nephro-274`, draft</sub>
+
+**🟡 Lower the target weight at the first dialysis session after a hospital stay?**
+
+- *When:* Hand over and follow up
+- *Options:* Lower it in small steps from the first session / Keep it and reassess within a week / Raise it after fluid loss or weight regain
+- *It depends on:* weight before and after the stay, appetite and serum albumin, edema or lung ultrasound, blood pressure, drugs changed in hospital, days in hospital
+- *AI today:* Early research
+- *Guidance to check:* NKF: hemodialysis adequacy
+- <sub>`nephro-277`, draft</sub>
+
 </details>
 
 <details>
@@ -825,7 +901,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Glomerular disease</b> (12)</summary>
+<summary><b>Glomerular disease</b> (14)</summary>
 
 **🟡 Biopsy the kidney in diabetes when urine protein or creatinine rises fast?**
 
@@ -923,6 +999,25 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Documents:* [Executive summary of the KDIGO 2021 Guideline for the Management of Glomerular Diseases](https://doi.org/10.1016/j.kint.2021.05.015) (2021); [KDOQI US Commentary on the 2021 KDIGO Clinical Practice Guideline for the Management of…](https://doi.org/10.1053/j.ajkd.2023.02.003) (2023)
 - <sub>`nephro-131`, reviewed by an AI specialist</sub>
 
+**🟡 Which next step when adult focal segmental glomerulosclerosis does not respond to steroids?**
+
+- *When:* Choose treatment
+- *Options:* Calcineurin inhibitor / Gene test and search for a secondary cause first / Kidney protection without more immune drugs / Rituximab or a clinical trial
+- *It depends on:* weeks and dose of steroid, gene test result, biopsy pattern, eGFR, urine protein and serum albumin, infection risk
+- *AI today:* Early research
+- *Guidance to check:* NKF: glomerular disease
+- *Documents:* [Executive summary of the KDIGO 2021 Guideline for the Management of Glomerular Diseases](https://doi.org/10.1016/j.kint.2021.05.015) (2021); [KDOQI US Commentary on the 2021 KDIGO Clinical Practice Guideline for the Management of…](https://doi.org/10.1053/j.ajkd.2023.02.003) (2023)
+- <sub>`nephro-267`, draft</sub>
+
+**🔺 Refer to a drug trial, or start an approved drug first, for glomerular disease that keeps progressing?**
+
+- *When:* Choose treatment
+- *Options:* Screen for a trial before starting a new drug / Start the approved drug now / Start the approved drug and look for a trial that allows it
+- *It depends on:* diagnosis and gene result, urine protein, eGFR against trial limits, drugs that would bar entry, travel and time, patient wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nephro-268`, draft</sub>
+
 **🟡 Which next step when nephrotic swelling resists a loop diuretic by mouth?**
 
 - *When:* Dose and deliver
@@ -942,6 +1037,29 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Guidance to check:* NKF: glomerular disease
 - *Documents:* [Targeting B cells in immune-mediated kidney diseases: conclusions from a Kidney Disease:…](https://doi.org/10.1016/j.kint.2026.02.029) (2026); [FDA Approves Obinutuzumab as First Therapy for Membranous Nephropathy](https://www.ajmc.com/view/fda-approves-obinutuzumab-as-first-therapy-for-membranous-nephropathy) (2026)
 - <sub>`nephro-133`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>HIV and the kidney</b> (2)</summary>
+
+**🟡 Biopsy the kidney now, or treat HIV and watch, for heavy urine protein in newly found HIV?**
+
+- *When:* Choose tests
+- *Options:* HIV drugs now with an early biopsy / HIV drugs and an ACE inhibitor, biopsy if no better / HIV drugs without biopsy when it is unsafe
+- *It depends on:* viral load and CD4 count, eGFR trend, hepatitis B or C and syphilis tests, APOL1 result or family history, kidney size, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* NIH: antiretroviral treatment in adults
+- <sub>`nephro-272`, draft</sub>
+
+**🟡 Change tenofovir when eGFR or phosphate falls in a person with HIV?**
+
+- *When:* Monitor
+- *Options:* Switch to tenofovir alafenamide / Switch to a regimen without tenofovir, adding entecavir if hepatitis B is present / Look for another cause and recheck soon
+- *It depends on:* form of tenofovir, eGFR trend and cystatin C, other HIV drugs that raise creatinine without kidney injury, urine protein and glucose, phosphate, hepatitis B status, past drug resistance
+- *AI today:* Early research
+- *Guidance to check:* NIH: antiretroviral treatment in adults
+- <sub>`nephro-275`, draft</sub>
 
 </details>
 
@@ -1230,7 +1348,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>IgA nephropathy</b> (8)</summary>
+<summary><b>IgA nephropathy</b> (10)</summary>
 
 **🟡 Biopsy the kidney in an adult with lasting blood in the urine and mild protein, or watch?**
 
@@ -1241,6 +1359,16 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Guidance to check:* NKF: IgA nephropathy
 - *Documents:* [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2025.04.003) (2025)
 - <sub>`nephro-155`, reviewed by an AI specialist</sub>
+
+**🟡 Start immune treatment in a child with IgA nephropathy, or watch, given the predicted risk of decline?**
+
+- *When:* Risk and prognosis
+- *Options:* Kidney protection and recheck in months / Steroids with kidney protection / Steroids with another immune drug when crescents are present
+- *It depends on:* urine protein, eGFR and its trend, blood pressure, biopsy score, age, time since biopsy
+- *AI today:* Validated tools
+- *Guidance to check:* KDIGO: IgA nephropathy
+- *Documents:* [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2025.04.003) (2025); [Updating the International IgA Nephropathy Prediction Tool for use in children](https://doi.org/10.1016/j.kint.2020.10.033) (2021)
+- <sub>`nephro-263`, draft</sub>
 
 **🟡 Add a disease-targeted drug when IgA nephropathy leaks under 1 g of protein a day?**
 
@@ -1305,12 +1433,22 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 **🟡 Repeat targeted-release budesonide when protein returns after the first course?**
 
 - *When:* Monitor
-- *Options:* Repeat or extend budesonide / Switch to sibeprenlimab or atacicept / Add sparsentan or atrasentan / Supportive care only
+- *Options:* Repeat or extend budesonide / Switch to sibeprenlimab, atacicept or iptacopan / Add sparsentan or atrasentan / Supportive care only
 - *It depends on:* urine protein trend, response to first course, steroid side effects, eGFR, diabetes, infection risk
 - *AI today:* Early research
 - *Guidance to check:* NKF: IgA nephropathy; FDA: budesonide targeted-release label
-- *Documents:* [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2025.04.003) (2025); [A New Era for IgA Nephropathy: Six New Treatments Bring New Hope](https://www.kidney.org/node/154212) (2026)
+- *Documents:* [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2025.04.003) (2025); [Complement inhibitors and B cell-modifying agents for IgA nephropathy-a Kidney Disease:…](https://doi.org/10.1016/j.kint.2026.03.003) (2026); [A New Era for IgA Nephropathy: Six New Treatments Bring New Hope](https://www.kidney.org/node/154212) (2026)
 - <sub>`nephro-161`, reviewed by an AI specialist</sub>
+
+**🟡 Stop, switch or continue a targeted drug when IgA nephropathy still leaks protein after a fair trial?**
+
+- *When:* Monitor
+- *Options:* Continue and recheck / Switch to a drug of another class / Add a second drug / Stop and keep supportive care
+- *It depends on:* months on the drug, change in urine protein, eGFR slope, infections or side effects, missed doses, coverage terms
+- *AI today:* Early research
+- *Guidance to check:* KDIGO: IgA nephropathy
+- *Documents:* [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2025.04.003) (2025); [Complement inhibitors and B cell-modifying agents for IgA nephropathy-a Kidney Disease:…](https://doi.org/10.1016/j.kint.2026.03.003) (2026)
+- <sub>`nephro-276`, draft</sub>
 
 </details>
 
@@ -1349,7 +1487,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🔺 Clear a related living donor on normal tests, or require the recipient's gene result first?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Test the recipient then the donor / Accept on clinical tests alone / Decline this donor
 - *It depends on:* recipient's diagnosis, donor age, donor urine and scan results, family pattern, APOL1 risk, other donors
 - *AI today:* Early research
@@ -1405,7 +1543,22 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney disease in children</b> (5)</summary>
+<summary><b>Kidney biopsy safety</b> (1)</summary>
+
+**🔺 Plan a kidney biopsy as a day case or an overnight stay?**
+
+- *When:* Risk and prognosis
+- *Options:* Day case with hours of watching / Overnight stay / Correct blood pressure or clotting first, then biopsy as an inpatient
+- *It depends on:* reason for biopsy such as acute injury, age, body mass index, other illnesses, blood pressure and clotting, distance from hospital and help at home
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Creation of a Pre-biopsy Clinical Risk Score for Major Bleeding After Kidney Biopsy](https://doi.org/10.1016/j.ekir.2026.107118) (2026)
+- <sub>`nephro-262`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Kidney disease in children</b> (6)</summary>
 
 **🟡 Investigate now or repeat the test for microscopic blood in the urine of a well child?**
 
@@ -1453,6 +1606,15 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Guidance to check:* AAP: high blood pressure in children; KDIGO: blood pressure in chronic kidney disease
 - *Documents:* [Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children…](https://doi.org/10.1542/peds.2017-1904) (2017)
 - <sub>`nephro-172`, reviewed by an AI specialist</sub>
+
+**🟡 Move a young adult with a kidney transplant or on dialysis to adult care now, or wait?**
+
+- *When:* Hand over and follow up
+- *Options:* Move now with a joint visit / Delay until stable and ready / Share care between both clinics for some months
+- *It depends on:* readiness score, missed doses, recent rejection, development and mental health, insurance, named adult clinic
+- *AI today:* Early research
+- *Guidance to check:* AAP: transition to adult care
+- <sub>`nephro-278`, draft</sub>
 
 </details>
 
@@ -1531,7 +1693,17 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney failure</b> (9)</summary>
+<summary><b>Kidney failure</b> (10)</summary>
+
+**🔺 Start advance care planning and palliative care now in a dialysis patient likely to die within months?**
+
+- *When:* Risk and prognosis
+- *Options:* Serious illness talk and palliative care now, with dialysis continuing / Wait until a sudden illness settles, then talk / Repeat the risk check at the next monthly visit
+- *It depends on:* age, serum albumin, dementia, leg artery disease, doctor would not be surprised by death, recent hospital stays
+- *AI today:* Validated tools
+- *Guidance to check:* Renal Physicians Association: shared decision-making in dialysis
+- *Documents:* [Predicting six-month mortality for patients who are on maintenance hemodialysis](https://doi.org/10.2215/CJN.03860609) (2010)
+- <sub>`nephro-259`, draft</sub>
 
 **🔺 Choose dialysis or conservative care without dialysis in a frail older adult?**
 
@@ -1624,6 +1796,20 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
+<summary><b>Kidney infarction</b> (1)</summary>
+
+**🔺 Reopen the artery, or anticoagulate alone, when a kidney artery suddenly blocks?**
+
+- *When:* Choose treatment
+- *Options:* Anticoagulate and find the source / Catheter clot removal or stent / Emergency surgery
+- *It depends on:* hours since pain began, one or both kidneys affected, atrial fibrillation, artery tear or injury, eGFR, bleeding risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`nephro-270`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Kidney stones, prevention</b> (3)</summary>
 
 **🟡 Order metabolic tests after a first kidney stone, or give diet advice only?**
@@ -1660,7 +1846,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Kidney transplant candidacy</b> (8)</summary>
+<summary><b>Kidney transplant candidacy</b> (10)</summary>
 
 **🟡 Order a heart stress test in a kidney transplant candidate without symptoms?**
 
@@ -1674,7 +1860,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🔺 List now or treat severe obesity first in a kidney transplant candidate?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* List now and treat weight alongside / Weight-loss drug first / Bariatric surgery first / Refer to a center that accepts higher weight or uses robotic surgery
 - *It depends on:* body mass index and belly fat, center limit, diabetes, frailty and muscle mass, expected wait, living donor ready
 - *AI today:* Early research
@@ -1684,7 +1870,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🔺 List now or wait longer after treated cancer in a kidney transplant candidate?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* List now / Evaluate now and stay inactive until the wait ends / Do not transplant
 - *It depends on:* cancer type and stage, time since cure, tumor gene profile, expected survival on dialysis, living donor ready, oncologist opinion
 - *AI today:* Early research
@@ -1694,13 +1880,23 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🟡 Refer a patient with advanced kidney disease for transplant evaluation before dialysis?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer now / Treat a barrier first / Do not refer
 - *It depends on:* eGFR, age and frailty, cancer history, heart disease, living donor, patient preference
 - *AI today:* Early research
 - *Guidance to check:* KDIGO: transplant candidate evaluation; NKF: transplant candidate evaluation
 - *Documents:* [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline…](https://doi.org/10.1097/tp.0000000000003137) (2020)
 - <sub>`nephro-022`, reviewed by an AI specialist</sub>
+
+**🔺 List a frail older adult for a kidney transplant, build strength first, or stay on dialysis?**
+
+- *When:* Risk and prognosis
+- *Options:* List now / Exercise and nutrition program, then reassess / Stay on dialysis without listing
+- *It depends on:* walking speed and strength, age, heart disease, cognition, expected wait, living donor ready
+- *AI today:* Early research
+- *Guidance to check:* KDIGO: transplant candidate evaluation
+- *Documents:* [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline…](https://doi.org/10.1097/tp.0000000000003137) (2020)
+- <sub>`nephro-264`, draft</sub>
 
 **🔺 Accept a high-risk deceased donor kidney offer or wait for a better one?**
 
@@ -1742,10 +1938,19 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Documents:* [KDIGO Clinical Practice Guideline on the Evaluation and Care of Living Kidney Donors](https://doi.org/10.1097/tp.0000000000001769) (2017)
 - <sub>`nephro-190`, reviewed by an AI specialist</sub>
 
+**🔺 Offer a liver transplant alone, or liver and kidney together, when both organs are failing?**
+
+- *When:* Choose treatment
+- *Options:* Liver alone with priority kidney listing later if needed / Liver and kidney together / Liver alone and expect kidney recovery
+- *It depends on:* weeks on dialysis, eGFR before the illness, cause of kidney injury, urine protein and kidney size, inherited disease, age
+- *AI today:* Early research
+- *Guidance to check:* OPTN: liver and kidney allocation
+- <sub>`nephro-271`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Kidney transplant dysfunction</b> (11)</summary>
+<summary><b>Kidney transplant dysfunction</b> (13)</summary>
 
 **🔺 What to do tonight when urine suddenly stops in the first days after kidney transplant?**
 
@@ -1782,6 +1987,25 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *AI today:* Validated tools
 - *Guidance to check:* ASTS: donor-derived cell-free DNA; KDIGO: transplant recipient care
 - <sub>`nephro-193`, reviewed by an AI specialist</sub>
+
+**🟡 Step up care when a risk score predicts early loss of a stable-looking kidney transplant?**
+
+- *When:* Risk and prognosis
+- *Options:* Closer visits with adherence and blood pressure care / Biopsy and adjust antirejection drugs / Offer a clinical trial / Keep routine follow-up
+- *It depends on:* risk score, eGFR and urine protein, donor-specific antibody, scarring and inflammation on biopsy, time since transplant, missed doses
+- *AI today:* Validated tools
+- *Guidance to check:* KDIGO: transplant recipient care
+- *Documents:* [Qualified prediction system for allograft failure in real world settings: extended validation…](https://doi.org/10.1136/bmjmed-2025-002088) (2026)
+- <sub>`nephro-260`, draft</sub>
+
+**🟡 Refer for another transplant or dialysis planning now, as a kidney transplant slowly fails?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer for another transplant now / Plan dialysis and access alongside transplant referral / Treat the graft and recheck in months / Plan care without dialysis
+- *It depends on:* eGFR and speed of its fall, scarring on biopsy, living donor ready, antibody level, age and frailty, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* AST: failing kidney transplant
+- <sub>`nephro-261`, draft</sub>
 
 **🔺 Lower antirejection drugs alone, or add rituximab, for lymphoma after transplant?**
 
@@ -1945,7 +2169,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 **🔺 Approve a living kidney donor candidate with a borderline risk factor?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Approve / Decline / Defer and retest or treat
 - *It depends on:* age, measured kidney function, blood pressure, APOL1 genotype, glucose and weight, family history of kidney disease
 - *AI today:* Validated tools
@@ -2137,6 +2361,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *It depends on:* lesion site and look, dialysis status, warfarin use, calcium, phosphate and parathyroid hormone, infection signs, wound healing risk
 - *AI today:* Early research
 - *Guidance to check:* Local policy
+- *Also faced in:* [Dermatology](dermatology.md)
 - <sub>`nephro-220`, reviewed by an AI specialist</sub>
 
 **🟡 Refer a dialysis patient with severe hyperparathyroidism for parathyroidectomy or continue drugs?**
@@ -2211,7 +2436,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Peritoneal dialysis peritonitis</b> (6)</summary>
+<summary><b>Peritoneal dialysis peritonitis</b> (7)</summary>
 
 **🟡 Give antibiotics before a colonoscopy or gynecologic procedure in a patient on peritoneal dialysis?**
 
@@ -2236,7 +2461,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 **🔺 Start antibiotics for cloudy dialysis fluid and pain before the cell count is back?**
 
 - *When:* Choose treatment
-- *Options:* Send fluid and start intraperitoneal antibiotics now / Wait for a rapid count if well / Admit, treat and image abdomen
+- *Options:* Send fluid and start intraperitoneal antibiotics now / Hold antibiotics only if the count is back within the hour and the patient is well / Admit, treat and image abdomen
 - *It depends on:* fluid clarity, abdominal pain, fever or low blood pressure, recent technique break, prior organisms, time to result
 - *AI today:* Early research
 - *Guidance to check:* ISPD: peritonitis
@@ -2262,6 +2487,15 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Guidance to check:* ISPD: catheter-related infection
 - *Documents:* [ISPD Catheter-related Infection Recommendations: 2023 Update](https://doi.org/10.1177/08968608231172740) (2023)
 - <sub>`nephro-229`, reviewed by an AI specialist</sub>
+
+**🔺 Treat peritonitis at home or in hospital in a patient on peritoneal dialysis?**
+
+- *When:* Choose treatment
+- *Options:* First dose in the unit, then home with a next-day check / Short observation, then decide / Admit
+- *It depends on:* blood pressure and fever, pain, bowel symptoms, ability to add antibiotics to bags, fluid balance, help at home
+- *AI today:* Early research
+- *Guidance to check:* ISPD: peritonitis
+- <sub>`nephro-266`, draft</sub>
 
 **🔺 Remove the peritoneal dialysis catheter when peritonitis has not cleared by day 5?**
 
@@ -2532,7 +2766,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 **🔺 Stop hydralazine alone, or add immune drugs, for suspected drug-caused ANCA nephritis?**
 
 - *When:* Choose treatment
-- *Options:* Stop the drug and watch closely / Stop and give steroids / Stop and treat as full ANCA vasculitis
+- *Options:* Stop the drug and watch closely / Stop the drug and biopsy within days to decide / Stop and give steroids / Stop and treat as full ANCA vasculitis
 - *It depends on:* months on the drug, creatinine trend, lung bleeding, crescents on biopsy, antibody pattern, infection
 - *AI today:* Early research
 - *Guidance to check:* Local policy
@@ -2567,6 +2801,22 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 - *Guidance to check:* NKF: ANCA vasculitis
 - *Documents:* [Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Management of…](https://doi.org/10.1016/j.kint.2023.10.009) (2024); [KDOQI US Commentary on the KDIGO 2024 Clinical Practice Guideline for the Management of…](https://doi.org/10.1053/j.ajkd.2025.12.002) (2026)
 - <sub>`nephro-249`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Sickle cell kidney disease</b> (1)</summary>
+
+**🟡 Start an ACE inhibitor or ARB for albumin in the urine in sickle cell disease?**
+
+- *When:* Choose treatment
+- *Options:* Start and recheck potassium and creatinine / Optimize sickle cell treatment and repeat the urine test / Biopsy first when features do not fit
+- *It depends on:* repeat urine albumin, eGFR, blood pressure, potassium, pregnancy plans, hydroxyurea use
+- *AI today:* Early research
+- *Guidance to check:* ASH: sickle cell heart, lung and kidney disease
+- *Documents:* [American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and…](https://doi.org/10.1182/bloodadvances.2019000916) (2019)
+- *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
+- <sub>`nephro-269`, draft</sub>
 
 </details>
 
@@ -2637,31 +2887,32 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 
 ## Documents behind this page
 
-190 of 250 decisions name a document. When one of these changes, the decisions that use it need another look.
+202 of 274 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 91 documents</summary>
+<summary>See all 99 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [CARI Guidelines Commentary on the KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases](https://doi.org/10.1111/nep.70119) (2025) | CARI | 19 | AI opened the full text |
 | [KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury (AKI) and Acute Kidney Disease (AKD): Public Review Draft](https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-March-2026.pdf) (2026) | KDIGO | 15 | AI opened the full text |
+| [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV)](https://doi.org/10.1016/j.kint.2025.04.003) (2025) | KDIGO | 10 | AI read the summary |
+| [KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease](https://doi.org/10.1016/j.kint.2023.10.018) (2024) | KDIGO | 10 | AI saw it only in search results |
 | [Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations](https://doi.org/10.1016/j.amjmed.2013.07.006) (2013) | US expert panel | 9 | AI read the summary |
-| [KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease](https://doi.org/10.1016/j.kint.2023.10.018) (2024) | KDIGO | 9 | AI saw it only in search results |
 | [KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease (ADPKD)](https://doi.org/10.1016/j.kint.2024.07.009) (2025) | KDIGO | 9 | AI saw it only in search results |
-| [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV)](https://doi.org/10.1016/j.kint.2025.04.003) (2025) | KDIGO | 8 | AI read the summary |
 | [Advancing Genetic Testing in Kidney Diseases: Report From a National Kidney Foundation Working Group](https://doi.org/10.1053/j.ajkd.2024.05.010) (2024) | NKF | 7 | AI opened the full text |
 | [Chronic kidney disease-mineral and bone disorder: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2024.11.013) (2025) | KDIGO | 7 | AI read the summary |
 | [Comparative analysis of lupus nephritis guidelines: ACR 2025, EULAR 2025, and KDIGO 2024](https://doi.org/10.1093/ndt/gfag106) (2026) | Journal review | 7 | AI opened the full text |
 | [KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of Chronic Kidney Disease-Mineral and Bone Disorder (CKD-MBD)](https://doi.org/10.1016/j.kisu.2017.04.001) (2017) | KDIGO | 7 | AI saw it only in search results |
+| [KDOQI Clinical Practice Guideline for Hemodialysis Adequacy: 2015 update](https://doi.org/10.1053/j.ajkd.2015.07.015) (2015) | NKF | 7 | AI read the summary |
 | [KDOQI US Commentary on the KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD](https://ajkd.org/article/S0272-6386%2824%2900977-6/fulltext) (2024) | NKF-KDOQI | 7 | AI saw it only in search results |
 | [The role of complement in kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2024.05.015) (2024) | KDIGO | 7 | AI read the summary |
+| [Executive summary of the KDIGO 2021 Guideline for the Management of Glomerular Diseases](https://doi.org/10.1016/j.kint.2021.05.015) (2021) | KDIGO | 6 | AI read the summary |
 | [Executive summary of the KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis](https://doi.org/10.1016/j.kint.2023.10.009) (2024) | KDIGO | 6 | AI read the summary |
-| [KDOQI Clinical Practice Guideline for Hemodialysis Adequacy: 2015 update](https://doi.org/10.1053/j.ajkd.2015.07.015) (2015) | NKF | 6 | AI read the summary |
 | [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020) | NKF | 6 | AI read the summary |
 | [Potassium homeostasis and management of dyskalemia in kidney diseases: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2019.09.018) (2020) | KDIGO | 6 | AI read the summary |
+| [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline on the Evaluation and Management of Candidates for Kidney Transplantation](https://doi.org/10.1097/tp.0000000000003137) (2020) | KDIGO | 6 | AI opened the full text |
 | [2024 American College of Rheumatology (ACR) Guideline for the Screening, Treatment, and Management of Lupus Nephritis](https://doi.org/10.1002/art.43212) (2025) | ACR (rheumatology) | 5 | AI read the summary |
-| [Executive summary of the KDIGO 2021 Guideline for the Management of Glomerular Diseases](https://doi.org/10.1016/j.kint.2021.05.015) (2021) | KDIGO | 5 | AI read the summary |
 | [Guidelines on the Use of Therapeutic Apheresis in Clinical Practice-Evidence-Based Approach From the Writing Committee of the American Society for Apheresis: The Tenth Special Issue](https://doi.org/10.1002/jca.70141) (2026) | ASFA | 5 | AI read the summary |
 | [ISPD peritonitis guideline recommendations: 2022 update on prevention and treatment](https://doi.org/10.1177/08968608221080586) (2022) | ISPD | 5 | AI read the summary |
 | [KDIGO 2026 Clinical Practice Guideline for Anemia in Chronic Kidney Disease (CKD): a commentary from the European Renal Best Practice (ERBP)](https://doi.org/10.1093/ndt/gfag014) (2026) | ERA (ERBP) | 5 | AI opened the full text |
@@ -2669,12 +2920,12 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 | [KDOQI US Commentary on the KDIGO 2024 Clinical Practice Guideline for the Management of Antineutrophil Cytoplasmic Antibody (ANCA)-Associated Vasculitis](https://doi.org/10.1053/j.ajkd.2025.12.002) (2026) | NKF-KDOQI | 5 | AI read the summary |
 | [KDOQI US Commentary on the KDIGO 2025 Clinical Practice Guideline for the Evaluation, Management, and Treatment of Autosomal Dominant Polycystic Kidney Disease (ADPKD)](https://doi.org/10.1053/j.ajkd.2025.11.006) (2026) | NKF-KDOQI | 5 | AI read the summary |
 | [KDOQI US Commentary on the KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children](https://doi.org/10.1053/j.ajkd.2025.10.006) (2026) | NKF | 5 | AI opened the full text |
-| [Summary of the Kidney Disease: Improving Global Outcomes (KDIGO) Clinical Practice Guideline on the Evaluation and Management of Candidates for Kidney Transplantation](https://doi.org/10.1097/tp.0000000000003137) (2020) | KDIGO | 5 | AI opened the full text |
 | [Acute hyperkalemia in the emergency department: a summary from a Kidney Disease: Improving Global Outcomes conference](https://doi.org/10.1097/mej.0000000000000691) (2020) | KDIGO | 4 | AI read the summary |
 | [FDA Approves Obinutuzumab as First Therapy for Membranous Nephropathy](https://www.ajmc.com/view/fda-approves-obinutuzumab-as-first-therapy-for-membranous-nephropathy) (2026) | AJMC news | 4 | AI saw it only in search results |
 | [Treatment of hyponatremia: comprehension and best clinical practice](https://link.springer.com/article/10.1007/s10157-024-02606-3) | Review (Clin Exp Nephrol) | 4 | AI saw it only in search results |
 | [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001356) (2025) | AHA/ACC | 3 | AI read the summary |
 | [A New Era for IgA Nephropathy: Six New Treatments Bring New Hope](https://www.kidney.org/node/154212) (2026) | NKF | 3 | AI opened the full text |
+| [Complement inhibitors and B cell-modifying agents for IgA nephropathy-a Kidney Disease: Improving Global Outcomes (KDIGO) commentary](https://doi.org/10.1016/j.kint.2026.03.003) (2026) | KDIGO | 3 | AI read the summary |
 | [Dialysis initiation, modality choice, access, and prescription: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2019.01.017) (2019) | KDIGO | 3 | AI read the summary |
 | [Executive summary of the KDIGO 2025 Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children](https://doi.org/10.1016/j.kint.2024.11.006) (2025) | KDIGO | 3 | AI read the summary |
 | [KDIGO 2024 Clinical Practice Guideline for the management of LUPUS NEPHRITIS](https://doi.org/10.1016/j.kint.2023.09.002) (2024) | KDIGO | 3 | AI saw it only in search results |
@@ -2691,6 +2942,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 | [KDIGO 2025 Clinical Practice Guideline for ADPKD: a commentary on intracranial aneurysms and other vascular manifestations from the ERA Working Group Genes &amp; Kidney](https://doi.org/10.1093/ndt/gfag096) (2026) | ERA | 2 | AI opened the full text |
 | [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020) | KDOQI and Academy of Nutrition and Dietetics | 2 | AI read the summary |
 | [KDOQI Commentary on the 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults](https://doi.org/10.1053/j.ajkd.2026.07.006) (2026) | KDOQI | 2 | AI read the summary |
+| [KDOQI US Commentary on the 2021 KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases](https://doi.org/10.1053/j.ajkd.2023.02.003) (2023) | NKF-KDOQI | 2 | AI read the summary |
 | [Medical Management of Kidney Stones: AUA Guideline (2026) Part I: Evaluation of Patients With Kidney Stones and Dietary Management of Patients With Calcium Stones](https://doi.org/10.1097/ju.0000000000005227) (2026) | AUA | 2 | AI read the summary |
 | [Medical Management of Kidney Stones: AUA Guideline (2026) Part II: Treatment and Follow-up of Kidney Stones](https://doi.org/10.1097/ju.0000000000005228) (2026) | AUA | 2 | AI read the summary |
 | [New Perspectives from the KDIGO AKI Guidelines: Diagnosis and prevention](https://kdigo.org/wp-content/uploads/2026/09/KDIGO-AKI-diagnosis-and-prevention-to-RRT-Final.pdf) (2026) | KDIGO | 2 | AI saw it only in search results |
@@ -2701,8 +2953,9 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 | [6 New Kidney Disease Medications Approved in 2025](https://kidney.org/news-stories/6-new-kidney-disease-medications-approved-2025) (2026) | NKF | 1 | AI saw it only in search results |
 | [ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy](https://doi.org/10.1097/aog.0000000000003020) (2019) | ACOG | 1 | AI read the summary |
 | [APOL1 kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2025.05.017) (2025) | KDIGO | 1 | AI opened the full text |
+| [American Society of Hematology 2019 guidelines for sickle cell disease: cardiopulmonary and kidney disease](https://doi.org/10.1182/bloodadvances.2019000916) (2019) | ASH | 1 | AI opened the full text |
 | [Clinical Practice Guideline for Screening and Management of High Blood Pressure in Children and Adolescents](https://doi.org/10.1542/peds.2017-1904) (2017) | AAP | 1 | AI read the summary |
-| [Complement inhibitors and B cell-modifying agents for IgA nephropathy-a Kidney Disease: Improving Global Outcomes (KDIGO) commentary](https://doi.org/10.1016/j.kint.2026.03.003) (2026) | KDIGO | 1 | AI read the summary |
+| [Creation of a Pre-biopsy Clinical Risk Score for Major Bleeding After Kidney Biopsy](https://doi.org/10.1016/j.ekir.2026.107118) (2026) | K-BIT score study (Kidney Int Rep) | 1 | AI read the summary |
 | [Delivery of a nutritional prescription by enteral tube feeding in children with chronic kidney disease stages 2-5 and on dialysis-clinical practice recommendations from the Pediatric Renal Nutrition Taskforce](https://doi.org/10.1007/s00467-020-04623-2) (2021) | Pediatric Renal Nutrition Taskforce | 1 | AI read the summary |
 | [Diabetes Management in Chronic Kidney Disease: Synopsis of the KDIGO 2022 Clinical Practice Guideline Update](https://doi.org/10.7326/m22-2904) (2023) | KDIGO | 1 | AI read the summary |
 | [Evaluating the Risk of Hypophosphatemia with Ferric Carboxymaltose and the Recommended Approaches for Management: A Consensus Statement](https://doi.org/10.3390/jcm14144861) (2025) | International panel | 1 | AI read the summary |
@@ -2720,12 +2973,16 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 | [ISPD Catheter-related Infection Recommendations: 2023 Update](https://doi.org/10.1177/08968608231172740) (2023) | ISPD | 1 | AI read the summary |
 | [Immune Checkpoint Inhibitor-Associated Acute Kidney Injury: A Report from the 34th Acute Disease Quality Initiative (ADQI) Consensus Conference](https://doi.org/10.1681/asn.0000001232) (2026) | ADQI | 1 | AI read the summary |
 | [Interactions between anti-infective agents and immunosuppressants-Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1111/ctr.13510) (2019) | AST | 1 | AI read the summary |
-| [KDOQI US Commentary on the 2021 KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases](https://doi.org/10.1053/j.ajkd.2023.02.003) (2023) | NKF-KDOQI | 1 | AI read the summary |
 | [KDOQI US Commentary on the KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis](https://doi.org/10.1053/j.ajkd.2026.05.002) (2026) | NKF-KDOQI | 1 | AI read the summary |
 | [Management of Immune-Related Adverse Events in Patients Treated With Immune Checkpoint Inhibitor Therapy: ASCO Guideline Update](https://doi.org/10.1200/jco.21.01440) (2021) | ASCO | 1 | AI read the summary |
 | [Management of multiple myeloma-related renal impairment: recommendations from the International Myeloma Working Group](https://doi.org/10.1016/s1470-2045%2823%2900223-1) (2023) | IMWG | 1 | AI read the summary |
 | [Management of rhabdomyolysis: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1016/j.amjsurg.2021.11.022) (2022) | EAST | 1 | AI read the summary |
+| [Predicting Renal Recovery After Dialysis-Requiring Acute Kidney Injury](https://doi.org/10.1016/j.ekir.2019.01.015) (2019) | Recovery model study (Kidney Int Rep) | 1 | AI read the summary |
+| [Predicting acute kidney injury after cardiac surgery: a systematic review](https://doi.org/10.1016/j.athoracsur.2011.09.010) (2012) | Systematic review (Ann Thorac Surg) | 1 | AI read the summary |
+| [Predicting six-month mortality for patients who are on maintenance hemodialysis](https://doi.org/10.2215/CJN.03860609) (2010) | Cohen prognostic model (CJASN) | 1 | AI read the summary |
+| [Predicting the risks of kidney failure and death in adults with moderate to severe chronic kidney disease: multinational, longitudinal, population based, cohort study](https://doi.org/10.1136/bmj-2023-078063) (2024) | KDpredict study (BMJ) | 1 | AI read the summary |
 | [Q&amp;A: Recent FDA approval prompts expansion of medium cutoff dialyzers](https://www.healio.com/news/nephrology/20260924/qa-recent-fda-approval-prompts-expansion-of-medium-cutoff-dialyzers) (2026) | Healio news | 1 | AI saw it only in search results |
+| [Qualified prediction system for allograft failure in real world settings: extended validation study](https://doi.org/10.1136/bmjmed-2025-002088) (2026) | iBox validation study (BMJ Medicine) | 1 | AI read the summary |
 | [Recommendations from the EXTRIP workgroup on extracorporeal treatment for baclofen poisoning](https://doi.org/10.1016/j.kint.2021.07.014) (2021) | EXTRIP | 1 | AI read the summary |
 | [Renal replacement therapies and adherence to EXTRIP consensus criteria in lithium poisoning: the multicenter SILITOX study](https://doi.org/10.55633/s3me/040.2026) (2026) | SILITOX study | 1 | AI read the summary |
 | [The FDA Grants Accelerated Approval to Atacicept for Adults with IgAN](https://nephcure.org/es/?p=38351) (2026) | NephCure | 1 | AI saw it only in search results |
@@ -2734,6 +2991,7 @@ AI could help a physician with 240 of these. The other 10 rest on human judgment
 | [The relationship between obesity and chronic kidney disease: conclusions from a Kidney Disease: Improving Global Outcomes (KDIGO) Controversies Conference](https://doi.org/10.1016/j.kint.2025.09.019) (2026) | KDIGO | 1 | AI read the summary |
 | [U.S. Medical Eligibility Criteria for Contraceptive Use, 2024](https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm) (2024) | CDC | 1 | AI saw it only in search results |
 | [Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1016/j.ajt.2026.10.019) (2027) | AST | 1 | AI read the summary |
+| [Updating the International IgA Nephropathy Prediction Tool for use in children](https://doi.org/10.1016/j.kint.2020.10.033) (2021) | International IgA Nephropathy Prediction Tool (Kidney Int) | 1 | AI read the summary |
 | [Vaccination and safe living strategies for solid organ transplant candidates and recipients: Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice](https://doi.org/10.1016/j.ajt.2026.07.033) (2027) | AST | 1 | AI read the summary |
 
 </details>

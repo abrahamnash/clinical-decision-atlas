@@ -4,16 +4,16 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/general-surgery-and-trauma.md)
 
-**253 decisions across 47 clinical problems.** Open a problem to see its decisions, in order of care.
+**273 decisions across 51 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 36 · 🔺 AI informs, physician decides: 217
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 41 · 🔺 AI informs, physician decides: 232
 
-AI could help a physician with 252 of these. The other 1 rest on human judgment.
+AI could help a physician with 272 of these. The other 1 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute abdominal pain</b> (7)</summary>
+<summary><b>Acute abdominal pain</b> (9)</summary>
 
 **🔺 Look inside the belly at the bedside when an ICU patient is too unstable for CT?**
 
@@ -70,6 +70,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ACR: acute nonlocalized abdominal pain
 - <sub>`genera-071`, reviewed by an AI specialist</sub>
 
+**🔺 Operate here or transfer for emergency abdominal surgery at a small hospital?**
+
+- *When:* Choose treatment
+- *Options:* Transfer now with antibiotics and fluids running / Operate here now / Damage control here, then transfer / Keep here with remote surgical advice
+- *It depends on:* sepsis or shock, time-critical cause such as dead bowel, surgeon and anesthesia skill on site, ICU and blood supply, travel time, frailty and wishes
+- *AI today:* Early research
+- *Guidance to check:* ACS: emergency general surgery
+- <sub>`genera-266`, draft</sub>
+
 **🔺 Resect, restore blood flow first or close for comfort when much of the bowel looks dead?**
 
 - *When:* Dose and deliver
@@ -78,6 +87,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`genera-072`, reviewed by an AI specialist</sub>
+
+**🔺 Reoperate, continue or stop when organs keep failing after emergency abdominal surgery?**
+
+- *When:* Monitor
+- *Options:* Reoperate for a fixable cause / Continue support to an agreed review date / Stop and give comfort care
+- *It depends on:* source of sepsis still fixable, number of failing organs and trend, length of living bowel, frailty before illness, known wishes, days since surgery
+- *AI today:* Early research
+- *Guidance to check:* ACS: geriatric surgery
+- <sub>`genera-265`, draft</sub>
 
 </details>
 
@@ -117,7 +135,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Anal abscess</b> (4)</summary>
+<summary><b>Anal abscess</b> (5)</summary>
 
 **🔺 Drain an anal abscess at the bedside, or take the patient to the operating room?**
 
@@ -148,6 +166,16 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ASCRS: anorectal abscess and fistula; AGA: perianal Crohn's disease
 - *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002473) (2022)
 - <sub>`genera-077`, reviewed by an AI specialist</sub>
+
+**🔺 Wait, repair or divert for an opening between the rectum and vagina?**
+
+- *When:* Choose treatment
+- *Options:* Treat infection and wait for healing / Local flap repair / Muscle flap or belly repair / Diverting stoma first
+- *It depends on:* cause such as birth injury, Crohn's or radiation, size and height, active infection, sphincter damage, earlier repairs, severity of symptoms
+- *AI today:* Early research
+- *Guidance to check:* ASCRS: anorectal abscess and fistula
+- *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002473) (2022)
+- <sub>`genera-270`, draft</sub>
 
 **🔺 Lay open, place a seton or leave a fistula found while draining an anal abscess?**
 
@@ -409,7 +437,16 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Bleeding after trauma</b> (12)</summary>
+<summary><b>Bleeding after trauma</b> (13)</summary>
+
+**🔺 Operate, rescan or look elsewhere when bedside ultrasound is normal but injury shock persists?**
+
+- *When:* Diagnose
+- *Options:* Repeat ultrasound and treat other bleeding sites / CT with the team present if pressure holds / Surgery now when no other source is found
+- *It depends on:* response to blood, pelvic fracture, scan quality, chest X-ray, outside blood loss, spinal cord signs, time since injury
+- *AI today:* Early research
+- *Guidance to check:* EAST: blunt abdominal trauma; ACS: trauma initial assessment
+- <sub>`genera-264`, draft</sub>
 
 **🔺 Add fibrinogen for an injured patient who keeps bleeding, or wait for a level?**
 
@@ -534,7 +571,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Blunt abdominal injury</b> (10)</summary>
+<summary><b>Blunt abdominal injury</b> (11)</summary>
 
 **🔺 Does free fluid on CT without organ injury mean a torn bowel that needs exploring?**
 
@@ -545,6 +582,16 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* EAST: blunt abdominal trauma; WTA: blunt bowel injury
 - *Documents:* [Evaluation and management of bowel and mesenteric injuries after blunt trauma: A Western…](https://doi.org/10.1097/ta.0000000000003327) (2021)
 - <sub>`genera-018`, reviewed by an AI specialist</sub>
+
+**🔺 Watch a stable liver or spleen injury in ICU, a step-down bed or the ward?**
+
+- *When:* Risk and prognosis
+- *Options:* Ward with planned exams and blood tests / Step-down bed / ICU
+- *It depends on:* injury grade, contrast leak or belly blood on CT, blood pressure since arrival, hemoglobin trend, age and blood thinner, other injuries
+- *AI today:* Early research
+- *Guidance to check:* WTA: blunt splenic trauma; WTA: blunt liver injury
+- *Documents:* [American Association for the Surgery of Trauma/American College of Surgeons-Committee on…](https://doi.org/10.1097/ta.0000000000005157) (2026); [Blunt splenic injury, Emergency Department to discharge: A Western Trauma Association critical…](https://doi.org/10.1097/ta.0000000000003829) (2023); [Adult blunt hepatic injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004141) (2024)
+- <sub>`genera-262`, draft</sub>
 
 **🔺 Observe, embolize or operate for a blunt liver injury in an adult?**
 
@@ -730,7 +777,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Bowel obstruction</b> (8)</summary>
+<summary><b>Bowel obstruction</b> (9)</summary>
 
 **🔺 Go to diagnostic laparoscopy when CT is unclear for belly pain after gastric bypass?**
 
@@ -790,6 +837,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ASCRS: colonic volvulus
 - *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002159) (2021)
 - <sub>`genera-058`, reviewed by an AI specialist</sub>
+
+**🔺 Remove only the stone, or repair the gallbladder opening too, when a gallstone blocks the bowel?**
+
+- *When:* Choose treatment
+- *Options:* Remove the stone through the bowel only / Remove the stone and repair the gallbladder opening later / Do both at one operation
+- *It depends on:* blood pressure and sepsis, age and heart disease, inflammation around the gallbladder, more stones, dead bowel, surgeon experience
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`genera-267`, draft</sub>
 
 **🔺 Keep waiting or operate when an adhesive blockage has not opened after several days?**
 
@@ -921,8 +977,8 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 **🔺 Look into the airway by scope for a large air leak after chest injury, or keep draining?**
 
 - *When:* Choose tests
-- *Options:* Bronchoscopy now for a torn airway / Second drain and suction / Early camera surgery for a lasting lung leak / Watch a small leak
-- *It depends on:* Size and timing of leak, lung not expanding, air under the skin, coughing blood, ventilator support, days since injury
+- *Options:* Bronchoscopy now for a torn airway / Second drain and suction / Early camera surgery for a lasting lung leak / Open surgery now when the lungs cannot be ventilated
+- *It depends on:* Size and timing of leak, lung not expanding, oxygen level and ability to ventilate, air under the skin, coughing blood, days since injury
 - *AI today:* Early research
 - *Guidance to check:* WTA: lung injury
 - *Documents:* [Western Trauma Association critical decisions in trauma: Lung injury](https://doi.org/10.1097/ta.0000000000005127) (2026)
@@ -940,7 +996,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 
 **🔺 Admit an older adult with several rib fractures to ICU, a ward or send home?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Ward with pain control / ICU or step-down unit / Home with early review
 - *It depends on:* Number of ribs broken, age, oxygen level, breathing volume or cough strength, lung disease, anticoagulant use
 - *AI today:* Validated tools
@@ -1068,7 +1124,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Colon and rectal cancer</b> (8)</summary>
+<summary><b>Colon and rectal cancer</b> (10)</summary>
 
 **🔺 Is local removal through the anus enough for this early rectal cancer?**
 
@@ -1091,16 +1147,6 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Also faced in:* [Oncology](oncology.md)
 - <sub>`genera-061`, reviewed by an AI specialist</sub>
 
-**🔺 Refer for surgery to remove peritoneal spread from colon cancer or continue drugs alone?**
-
-- *When:* Choose treatment
-- *Options:* Refer early to a peritoneal surgery center / Continue drugs and restage before deciding / Drugs or comfort care without major surgery
-- *It depends on:* Extent of spread, tumor type and gene changes, response to chemotherapy, disease outside the abdomen, time since first cancer, fitness and goals
-- *AI today:* Early research
-- *Guidance to check:* NCCN: colon cancer
-- *Documents:* [Consensus guideline for the management of colorectal cancer with peritoneal metastases](https://doi.org/10.1002/cncr.35869) (2025)
-- <sub>`genera-137`, reviewed by an AI specialist</sub>
-
 **🔺 Remove a segment or most of the colon for cancer in Lynch syndrome or with two tumors?**
 
 - *When:* Choose treatment
@@ -1118,7 +1164,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *It depends on:* Edge distance, depth of invasion, grade, vessel invasion, tumor budding, removed whole or in pieces, fitness for surgery
 - *AI today:* Validated tools
 - *Guidance to check:* ASCRS: colon cancer; US Multi-Society Task Force: malignant colorectal polyps
-- *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002323) (2022)
+- *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002323) (2022); [Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps:…](https://doi.org/10.1053/j.gastro.2020.08.050) (2020)
 - <sub>`genera-139`, reviewed by an AI specialist</sub>
 
 **🔺 Resect, stent or divert an obstructing left colon cancer that may be curable?**
@@ -1131,6 +1177,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000002323) (2022)
 - <sub>`genera-060`, reviewed by an AI specialist</sub>
 
+**🔺 Remove the bowel tumor first when colon cancer has spread but causes no blockage or bleeding?**
+
+- *When:* Choose treatment
+- *Options:* Chemotherapy first with the tumor left in place / Remove the bowel tumor first / Plan removal of both tumor and spread
+- *It depends on:* spread removable or not, symptoms, scope passes the tumor, anemia, fitness, response to chemotherapy
+- *AI today:* Early research
+- *Guidance to check:* ASCO: metastatic colorectal cancer; NCCN: colon cancer
+- <sub>`genera-271`, draft</sub>
+
 **🔺 Add a temporary diverting stoma to a low rectal join?**
 
 - *When:* Dose and deliver
@@ -1141,6 +1196,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the…](https://doi.org/10.1097/dcr.0000000000001762) (2020)
 - <sub>`genera-062`, reviewed by an AI specialist</sub>
 
+**🔺 Use robotic, laparoscopic or open surgery for a planned bowel cancer operation?**
+
+- *When:* Dose and deliver
+- *Options:* Laparoscopic / Robotic / Open
+- *It depends on:* tumor site and growth into nearby organs, past belly surgery, body mass index, narrow pelvis, heart and lung fitness, surgeon volume with each method
+- *AI today:* Early research
+- *Guidance to check:* ASCRS: colon cancer; ASCRS: rectal cancer
+- <sub>`genera-272`, draft</sub>
+
 **🔺 Close the temporary ileostomy early, on schedule or after chemotherapy ends?**
 
 - *When:* Hand over and follow up
@@ -1150,6 +1214,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ASCRS: ostomy surgery
 - *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Ostomy…](https://doi.org/10.1097/dcr.0000000000002498) (2022)
 - <sub>`genera-140`, reviewed by an AI specialist</sub>
+
+**🟡 Plan frequent, standard or no follow-up scans after curative bowel cancer surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Regular CT, CEA and colonoscopy for about five years / Colonoscopy only for early stage / Stop scans when relapse would not be treated
+- *It depends on:* stage, high-risk pathology, fitness for treating a relapse, CEA before surgery, complete colonoscopy done, age and wishes
+- *AI today:* Early research
+- *Guidance to check:* ASCRS: colorectal cancer surveillance; NCCN: colon cancer
+- <sub>`genera-276`, draft</sub>
 
 </details>
 
@@ -1212,7 +1285,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 **🔺 Operate early or treat with drugs for diverticulitis in a transplant or steroid patient?**
 
 - *When:* Choose treatment
-- *Options:* Admit for intravenous antibiotics and close surgical review / Operate now / Recover then plan early elective resection
+- *Options:* Admit for intravenous antibiotics and close surgical review / Drain an abscess plus antibiotics / Operate now / Recover then plan early elective resection
 - *It depends on:* Perforation or abscess on CT, steroid and transplant drug doses, days without improvement, white cells unreliable, kidney function, number of attacks
 - *AI today:* Early research
 - *Guidance to check:* ASCRS: left-sided diverticulitis
@@ -1275,7 +1348,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 
 **🟡 Remove, rescan or stop following a gallbladder polyp?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* No follow-up / Repeat ultrasound / Laparoscopic removal
 - *It depends on:* Polyp size and growth, wide base or nearby wall thickening, age, primary sclerosing cholangitis, symptoms or stones, fitness for surgery
 - *AI today:* Early research
@@ -1384,7 +1457,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Going home after surgery</b> (3)</summary>
+<summary><b>Going home after surgery</b> (4)</summary>
 
 **🟡 Continue clot-preventing injections for four weeks after abdominal cancer surgery?**
 
@@ -1415,6 +1488,15 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* CDC: opioid prescribing for pain; FDA: Journavx label
 - *Also faced in:* [Anesthesia and pain](anesthesia-and-pain.md), [Emergency medicine](emergency-medicine.md), [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`genera-038`, reviewed by an AI specialist</sub>
+
+**🟡 Send home the same day after keyhole appendix or gallbladder removal?**
+
+- *When:* Hand over and follow up
+- *Options:* Home the same day with a next-day call / Overnight stay / Admit for antibiotics or a drain
+- *It depends on:* perforation or difficult surgery, pain and vomiting control, heart or lung disease, time of day, bleeding risk, adult at home
+- *AI today:* Early research
+- *Guidance to check:* SAGES: laparoscopic biliary tract surgery; SAGES: appendicitis
+- <sub>`genera-275`, draft</sub>
 
 </details>
 
@@ -1474,7 +1556,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hernia</b> (14)</summary>
+<summary><b>Hernia</b> (16)</summary>
 
 **🔺 Add preventive mesh when making a permanent colostomy?**
 
@@ -1495,6 +1577,25 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* EAST: incarcerated inguinal hernia
 - *Documents:* [Surgical management of incarcerated and strangulated inguinal hernias requiring urgent…](https://doi.org/10.1097/ta.0000000000004740) (2025)
 - <sub>`genera-039`, reviewed by an AI specialist</sub>
+
+**🟡 Scan, examine again or send elsewhere when groin pain suggests a hernia but none is felt?**
+
+- *When:* Choose tests
+- *Options:* Ultrasound with straining / MRI or CT when ultrasound is unclear / Recheck in weeks without a scan / Hip or sports medicine review
+- *It depends on:* lump seen by the patient, pain with strain or hip movement, sex and femoral site, sport, past repair, bowel symptoms
+- *AI today:* Early research
+- *Guidance to check:* ACR: hernia; Americas Hernia Society: groin hernia
+- <sub>`genera-273`, draft</sub>
+
+**🔺 Is the risk of a later hernia high enough to add mesh when closing a midline belly cut?**
+
+- *When:* Risk and prognosis
+- *Options:* Small-bite stitched closure without mesh / Permanent mesh above or behind the muscle / Avoid the midline with a keyhole or side cut
+- *It depends on:* body mass index, aortic aneurysm or connective tissue disease, past hernia, planned or emergency surgery, contamination, smoking and steroids, expected survival
+- *AI today:* Validated tools
+- *Guidance to check:* Americas Hernia Society: abdominal wall closure
+- *Documents:* [Updated guideline for closure of abdominal wall incisions from the European and American…](https://doi.org/10.1093/bjs/znac302) (2022)
+- <sub>`genera-255`, draft</sub>
 
 **🔺 Refer, prepare the muscles or repair locally a belly wall hernia too wide to close?**
 
@@ -1727,7 +1828,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 **🔺 Restart the blood thinner after a bleeding injury outside the brain in an older adult?**
 
 - *When:* Hand over and follow up
-- *Options:* Restart at the usual dose / Low preventive dose first then restart / Delay with a set review date / Stop for good
+- *Options:* Restart at the usual dose / Low preventive dose first then restart / Delay with a set review date / Stop for good, with heart appendage closure considered in atrial fibrillation
 - *It depends on:* Bleeding site and control, reason for the drug and clot risk, days since bleeding stopped, planned surgery, kidney function, repeat falls
 - *AI today:* Early research
 - *Guidance to check:* ACS: geriatric trauma; ACC: bleeding on oral anticoagulants
@@ -1737,7 +1838,21 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Liver and bile duct tumors</b> (2)</summary>
+<summary><b>Liver abscess</b> (1)</summary>
+
+**🔺 Needle, tube drain or surgery for a bacterial liver abscess?**
+
+- *When:* Choose treatment
+- *Options:* Tube drain plus antibiotics / Needle drainage plus antibiotics / Antibiotics alone for small abscesses / Surgery for rupture or failed drainage
+- *It depends on:* size and number, walls inside the cavity, rupture, sepsis, blocked bile duct, response to antibiotics over days, safe needle path
+- *AI today:* Early research
+- *Guidance to check:* SIS: intra-abdominal infection
+- <sub>`genera-268`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Liver and bile duct tumors</b> (3)</summary>
 
 **🔺 Grow the remaining liver before a major resection, or go ahead now?**
 
@@ -1755,7 +1870,18 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *It depends on:* Depth of tumor in the wall, cystic duct edge, bile spill or torn gallbladder, spread on staging scans, fitness, weeks since first operation
 - *AI today:* Early research
 - *Guidance to check:* NCCN: biliary tract cancers; AHPBA: gallbladder cancer
+- *Also faced in:* [Oncology](oncology.md)
 - <sub>`genera-184`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for a liver transplant when bowel cancer spread in the liver can never be removed?**
+
+- *When:* Choose treatment
+- *Options:* Transplant center referral while chemotherapy continues / Chemotherapy alone / Liver artery pump or ablation at an expert center
+- *It depends on:* spread outside the liver, months of response to chemotherapy, BRAF result, primary tumor removed, age and daily function, CEA level, largest tumor size
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Liver transplantation plus chemotherapy versus chemotherapy alone in patients with permanently…](https://doi.org/10.1016/S0140-6736%2824%2901595-2) (2024)
+- <sub>`genera-263`, draft</sub>
 
 </details>
 
@@ -1775,7 +1901,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Major trauma triage</b> (6)</summary>
+<summary><b>Major trauma triage</b> (5)</summary>
 
 **🟡 Screen an injured patient for risky alcohol use and counsel before discharge?**
 
@@ -1824,15 +1950,6 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ACR: major blunt trauma
 - *Documents:* [ACR Appropriateness Criteria® Major Blunt Trauma: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.030) (2026)
 - <sub>`genera-044`, reviewed by an AI specialist</sub>
-
-**🔺 Send a stable adult home from the emergency department after negative trauma scans?**
-
-- *When:* Hand over and follow up
-- *Options:* Home with return advice and early review / Observe for hours and re-examine / Admit to the trauma service
-- *It depends on:* Tenderness on repeat exam, pain controlled and able to walk, intoxication, blood thinner use, age and frailty, responsible adult at home
-- *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`genera-188`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1974,6 +2091,21 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Object in the rectum</b> (1)</summary>
+
+**🔺 Remove a stuck rectal object at the bedside, under anesthesia or through the belly?**
+
+- *When:* Choose treatment
+- *Options:* Bedside removal with sedation / Removal under anesthesia through the anus / Belly surgery for perforation or failed removal / Observe without pulling when drug packets are intact, surgery if they leak or block
+- *It depends on:* belly tenderness or free air, object size and height, glass or sharp edge, possible drug packets, bleeding, hours stuck, assault concern
+- *AI today:* Early research
+- *Guidance to check:* WSES-AAST: anorectal emergencies
+- *Documents:* [Anorectal emergencies: WSES-AAST guidelines](https://doi.org/10.1186/s13017-021-00384-x) (2021)
+- <sub>`genera-269`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Open abdomen</b> (6)</summary>
 
 **🔺 Open the abdomen for rising bladder pressure, or try drainage and fluid removal first?**
@@ -2039,7 +2171,27 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pancreas surgery</b> (5)</summary>
+<summary><b>Pancreas surgery</b> (7)</summary>
+
+**🔺 Is the leak risk low enough to leave out a drain, or pull it early, after pancreas surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Place a drain and remove it early if amylase is low / Keep the drain until output and amylase settle / No drain
+- *It depends on:* gland texture, duct width, tumor type, blood loss, drain amylase on day one, operation type
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Population-Based Assessment of Selective Drain Placement During Pancreatoduodenectomy Using…](https://doi.org/10.1016/j.jamcollsurg.2018.12.007) (2019)
+- <sub>`genera-256`, draft</sub>
+
+**🔺 Is hidden spread likely enough to look inside the belly before pancreatic cancer surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Laparoscopy with washings first / Liver MRI or repeat CT first / Go straight to planned removal
+- *It depends on:* CA 19-9 level, tumor size and site, unclear spots on CT, resectable or borderline, weight loss and pain, bilirubin when CA 19-9 was drawn
+- *AI today:* Early research
+- *Guidance to check:* NCCN: pancreatic adenocarcinoma; SAGES: diagnostic laparoscopy
+- *Documents:* [Staging laparoscopy to detect occult metastases in localized pancreatic cancer: global survey…](https://doi.org/10.1016/j.hpb.2025.12.001) (2026)
+- <sub>`genera-261`, draft</sub>
 
 **🔺 Place a bile duct stent before pancreas surgery for jaundice?**
 
@@ -2385,11 +2537,35 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Recovery after injury</b> (2)</summary>
+
+**🔺 Is the risk of lasting stress or depression high enough to refer before leaving the trauma ward?**
+
+- *When:* Risk and prognosis
+- *Options:* Mental health visit before discharge / Booked referral after discharge / Repeat the screen by phone within weeks / Same-day psychiatric assessment for suicidal thoughts
+- *It depends on:* injury screening score, past mental illness, fear of dying at the time, assault as the cause, suicidal thoughts, support at home
+- *AI today:* Validated tools
+- *Guidance to check:* ACS: mental health screening in trauma
+- *Documents:* [Validation of the Injured Trauma Survivor Screen: An American Association for the Surgery of…](https://doi.org/10.1097/TA.0000000000003079) (2021)
+- <sub>`genera-257`, draft</sub>
+
+**🔺 Is the risk of another shooting or assault high enough to start a violence program before discharge?**
+
+- *When:* Risk and prognosis
+- *Options:* Violence program worker at the bedside now / Social work safety plan and later referral / Delay discharge until a safe place is found
+- *It depends on:* past violent injury, ongoing threat, weapon access, substance use, age, safe place to go, wish to take part
+- *AI today:* Validated tools
+- *Guidance to check:* ACS: hospital-based violence intervention
+- <sub>`genera-258`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Risk before surgery</b> (2)</summary>
 
 **🔺 Go ahead, delay to improve health, or offer a smaller operation given predicted risk?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead / Delay for optimization / Offer smaller procedure or no surgery
 - *It depends on:* Procedure, age, daily function or frailty, heart or lung or kidney disease, urgency, patient goals
 - *AI today:* Validated tools
@@ -2545,7 +2721,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Stoma problems</b> (3)</summary>
+<summary><b>Stoma problems</b> (4)</summary>
 
 **🔺 Admit or treat at home when a new ileostomy puts out too much fluid?**
 
@@ -2566,6 +2742,16 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`genera-241`, reviewed by an AI specialist</sub>
 
+**🟡 Is dehydration risk high enough to set up home fluids or early checks after a new ileostomy?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual teaching and clinic visit / Output diary with blood tests within days / Booked infusion visits or home fluids / Stay until output settles
+- *It depends on:* daily stoma output, creatinine at discharge, diuretic or blood pressure drugs, age, diabetes, ability to measure output at home
+- *AI today:* Validated tools
+- *Guidance to check:* ASCRS: ostomy surgery
+- *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Ostomy…](https://doi.org/10.1097/dcr.0000000000002498) (2022); [Predicting the Risk of Readmission From Dehydration After Ileostomy Formation: The Dehydration…](https://doi.org/10.1097/DCR.0000000000001217) (2018)
+- <sub>`genera-259`, draft</sub>
+
 **🔺 Revise a dark or sunken new stoma tonight or watch it?**
 
 - *When:* Monitor
@@ -2583,7 +2769,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 
 **🟡 Do a camera look inside the belly before treating stomach cancer that seems removable?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Laparoscopy with washings first / Start treatment without laparoscopy / Endoscopic removal of an early tumor
 - *It depends on:* Tumor depth, enlarged nodes, fluid in the belly, spreading cell type, suited to endoscopic removal, fitness
 - *AI today:* Early research
@@ -2633,6 +2819,21 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Surgical safety</b> (1)</summary>
+
+**🔺 X-ray, search again or close when the sponge or instrument count is wrong?**
+
+- *When:* Dose and deliver
+- *Options:* Stop and search the wound and room / X-ray before closing, read at once / Close a dying patient and image as soon as stable
+- *It depends on:* item missing, patient stability, body cavity open, emergency operation, staff change during surgery, X-ray quality, tagged sponges in use
+- *AI today:* Early research
+- *Guidance to check:* AORN: retained surgical items
+- *Documents:* [Guidelines in Practice: Prevention of Unintentionally Retained Surgical Items](https://doi.org/10.1002/aorn.13804) (2022)
+- <sub>`genera-274`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Trauma in pregnancy</b> (4)</summary>
 
 **🔺 Do the CT an injured pregnant woman needs now, or limit imaging?**
@@ -2678,7 +2879,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Wound infection</b> (5)</summary>
+<summary><b>Wound infection</b> (6)</summary>
 
 **🟡 Give bowel cleansing with oral antibiotics before planned colon or rectal surgery?**
 
@@ -2689,6 +2890,16 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 - *Guidance to check:* ASCRS: bowel preparation before colorectal surgery; SIS: bowel preparation before colorectal surgery
 - *Documents:* [American Society of Colon and Rectal Surgeons and Surgical Infection Society Clinical Practice…](https://doi.org/10.1097/dcr.0000000000004578) (2026)
 - <sub>`genera-251`, reviewed by an AI specialist</sub>
+
+**🟡 Is infection risk high enough to use a vacuum dressing or leave the skin open after belly surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Close the skin with a standard dressing / Close the skin with a vacuum dressing / Leave the skin open and close it days later
+- *It depends on:* contamination, emergency surgery, body mass index, diabetes, smoking, length of surgery, stoma nearby
+- *AI today:* Validated tools
+- *Guidance to check:* ASCRS: surgical site infection prevention
+- *Documents:* [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Preventing…](https://doi.org/10.1097/dcr.0000000000003450) (2024); [Does Prophylactic Negative-Pressure Wound Therapy Prevent Surgical Site Infection After…](https://doi.org/10.1007/s00268-023-06908-7) (2023)
+- <sub>`genera-260`, draft</sub>
 
 **🔺 Drain, re-operate or give antibiotics alone for a deep abscess after abdominal surgery?**
 
@@ -2733,27 +2944,30 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 
 ## Documents behind this page
 
-186 of 253 decisions name a document. When one of these changes, the decisions that use it need another look.
+196 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 146 documents</summary>
+<summary>See all 155 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the World Society of Emergency Surgery Jerusalem Guidelines](https://doi.org/10.1001/jamasurg.2025.6218) (2026) | WSES | 6 | AI read the summary |
+| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Ostomy Surgery](https://doi.org/10.1097/dcr.0000000000002498) (2022) | American Society of Colon and Rectal Surgeons | 6 | AI saw it only in search results |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Left-Sided Colonic Diverticulitis](https://doi.org/10.1097/dcr.0000000000004382) (2026) | American Society of Colon and Rectal Surgeons | 6 | AI saw it only in search results |
 | [SAGES guideline for the diagnosis and treatment of appendicitis](https://doi.org/10.1007/s00464-024-10813-y) (2024) | SAGES | 5 | AI read the summary |
 | [The American Association of Endocrine Surgeons Guidelines for Definitive Management of Primary Hyperparathyroidism](https://doi.org/10.1001/jamasurg.2016.2310) (2016) | American Association of Endocrine Surgeons | 5 | AI saw it only in search results |
-| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Ostomy Surgery](https://doi.org/10.1097/dcr.0000000000002498) (2022) | American Society of Colon and Rectal Surgeons | 5 | AI saw it only in search results |
+| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Anorectal Abscess, Fistula-in-Ano, and Rectovaginal Fistula](https://doi.org/10.1097/dcr.0000000000002473) (2022) | American Society of Colon and Rectal Surgeons | 5 | AI saw it only in search results |
 | [American Association for the Surgery of Trauma emergency general surgery guideline summaries 2018: acute appendicitis, acute cholecystitis, acute diverticulitis, acute pancreatitis, and small bowel obstruction](https://doi.org/10.1136/tsaco-2018-000281) (2019) | AAST | 4 | AI read the summary |
 | [Best Practices Guidelines: Management of Chest Wall Injuries](https://www.facs.org/media/qdgliayt/2025_tr_bestpracticesguidelines_chest-wall.pdf) (2025) | ACS | 4 | AI opened the full text |
-| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Anorectal Abscess, Fistula-in-Ano, and Rectovaginal Fistula](https://doi.org/10.1097/dcr.0000000000002473) (2022) | American Society of Colon and Rectal Surgeons | 4 | AI saw it only in search results |
 | [Trauma in pregnancy: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000004661) (2025) | EAST | 4 | AI read the summary |
 | [Western Trauma Association critical decisions in trauma: Management of the open abdomen after damage control surgery](https://doi.org/10.1097/ta.0000000000002389) (2019) | WTA | 4 | AI saw it only in search results |
+| [Adult blunt hepatic injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004141) (2024) | WTA | 3 | AI saw it only in search results |
 | [American Association for the Surgery of Trauma-World Society of Emergency Surgery Guidelines on the diagnosis and management of cervical vascular injuries](https://doi.org/10.1097/ta.0000000000004823) (2026) | AAST and WSES | 3 | AI opened the full text |
 | [American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma: Clinical protocol for damage-control resuscitation for the adult trauma patient](https://doi.org/10.1097/ta.0000000000004088) (2024) | AAST/ACS-COT | 3 | AI read the summary |
+| [American Association for the Surgery of Trauma/American College of Surgeons-Committee on Trauma clinical protocol for blunt splenic injury](https://doi.org/10.1097/ta.0000000000005157) (2026) | AAST and ACS | 3 | AI saw it only in search results |
 | [American Association of Endocrine Surgeons Guidelines for Adrenalectomy: Executive Summary](https://doi.org/10.1001/jamasurg.2022.3544) (2022) | American Association of Endocrine Surgeons | 3 | AI read the summary |
 | [Best Practices Guidelines: Geriatric Trauma Management](https://ww2.facs.org/media/ubyj2ubl/best-practices-guidelines-geriatric-trauma.pdf) (2023) | ACS | 3 | AI opened the full text |
+| [Blunt splenic injury, Emergency Department to discharge: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000003829) (2023) | WTA | 3 | AI saw it only in search results |
 | [Extremity vascular injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004186) (2024) | WTA | 3 | AI saw it only in search results |
 | [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciu444) (2014) | IDSA | 3 | AI read the summary |
 | [SAGES guidelines for the use of laparoscopy during pregnancy](https://doi.org/10.1007/s00464-024-10810-1) (2024) | SAGES | 3 | AI read the summary |
@@ -2768,11 +2982,8 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [Western Trauma Association critical decisions in trauma: Traumatic hemothorax](https://doi.org/10.1097/ta.0000000000005207) (2026) | WTA | 3 | AI read the summary |
 | [ACG Clinical Guideline: Perioperative Risk Assessment and Management in Patients With Cirrhosis](https://doi.org/10.14309/ajg.0000000000003616) (2025) | ACG | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Right Lower Quadrant Pain: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.011) (2022) | ACR | 2 | AI read the summary |
-| [Adult blunt hepatic injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004141) (2024) | WTA | 2 | AI saw it only in search results |
-| [American Association for the Surgery of Trauma/American College of Surgeons-Committee on Trauma clinical protocol for blunt splenic injury](https://doi.org/10.1097/ta.0000000000005157) (2026) | AAST and ACS | 2 | AI saw it only in search results |
 | [American College of Gastroenterology Guidelines: Management of Acute Pancreatitis](https://doi.org/10.14309/ajg.0000000000002645) (2024) | ACG | 2 | AI opened the full text |
 | [American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast](https://doi.org/10.1001/jamasurg.2026.0613) (2026) | American Society of Breast Surgeons; SBI; CAP | 2 | AI read the summary |
-| [Blunt splenic injury, Emergency Department to discharge: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000003829) (2023) | WTA | 2 | AI saw it only in search results |
 | [Clinical practice guidelines for enhanced recovery after colon and rectal surgery from the American Society of Colon and Rectal Surgeons and the Society of American Gastrointestinal and Endoscopic Surgeons](https://doi.org/10.1007/s00464-022-09758-x) (2023) | American Society of Colon and Rectal Surgeons; SAGES | 2 | AI read the summary |
 | [Evaluation and management of blunt cerebrovascular injury: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000002668) (2020) | EAST | 2 | AI read the summary |
 | [Evaluation and management of bowel and mesenteric injuries after blunt trauma: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000003327) (2021) | WTA | 2 | AI saw it only in search results |
@@ -2789,6 +3000,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [Safe cholecystectomy multi-society practice guideline and state-of-the-art consensus conference on prevention of bile duct injury during cholecystectomy](https://doi.org/10.1007/s00464-020-07568-7) (2020) | SAGES, AHPBA and partners | 2 | AI read the summary |
 | [Sentinel Lymph Node Biopsy in Early-Stage Breast Cancer: ASCO Guideline Update](https://doi.org/10.1200/jco-25-00099) (2025) | ASCO | 2 | AI read the summary |
 | [Surgical management of incarcerated and strangulated inguinal hernias requiring urgent surgical intervention: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000004740) (2025) | EAST | 2 | AI opened the full text |
+| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Preventing Surgical Site Infection](https://doi.org/10.1097/dcr.0000000000003450) (2024) | American Society of Colon and Rectal Surgeons | 2 | AI opened the full text |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Rectal Cancer](https://doi.org/10.1097/dcr.0000000000001762) (2020) | American Society of Colon and Rectal Surgeons | 2 | AI saw it only in search results |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Reduction of Venous Thromboembolic Disease in Colorectal Surgery](https://doi.org/10.1097/dcr.0000000000002975) (2023) | American Society of Colon and Rectal Surgeons | 2 | AI saw it only in search results |
 | [Updated APSA Guidelines for the Management of Blunt Liver and Spleen Injuries](https://doi.org/10.1016/j.jpedsurg.2023.03.012) (2023) | APSA | 2 | AI read the summary |
@@ -2813,18 +3025,20 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2026 Guidelines for the Management of Proliferative Lesions With Atypia and Lobular Carcinoma In Situ](https://doi.org/10.1001/jamasurg.2026.3552) (2026) | American Society of Breast Surgeons; SBI; CAP | 1 | AI read the summary |
 | [American Society of Colon and Rectal Surgeons and Surgical Infection Society Clinical Practice Guidelines for the Use of Bowel Preparation in Elective Colon and Rectal Surgery](https://doi.org/10.1097/dcr.0000000000004578) (2026) | American Society of Colon and Rectal Surgeons; Surgical Infection Society | 1 | AI saw it only in search results |
 | [American Society of Hematology 2026 guidelines for immune thrombocytopenia: initial and second-line therapy for adults with primary ITP](https://doi.org/10.1182/bloodadvances.2026021269) (2026) | ASH | 1 | AI opened the full text |
+| [Anorectal emergencies: WSES-AAST guidelines](https://doi.org/10.1186/s13017-021-00384-x) (2021) | WSES | 1 | AI read the summary |
 | [Antibiotic prophylaxis in trauma: Global Alliance for Infection in Surgery, Surgical Infection Society Europe, World Surgical Infection Society, American Association for the Surgery of Trauma, and World Society of Emergency Surgery guidelines](https://doi.org/10.1097/ta.0000000000004233) (2024) | AAST with surgical infection societies | 1 | AI read the summary |
 | [Asymptomatic malrotation: Diagnosis and surgical management: An American Pediatric Surgical Association outcomes and evidence based practice committee systematic review](https://doi.org/10.1016/j.jpedsurg.2015.06.019) (2015) | APSA | 1 | AI read the summary |
 | [Blunt pancreatic trauma: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000003794) (2023) | WTA | 1 | AI read the summary |
 | [Chest Wall Injury Society guidelines for surgical stabilization of rib fractures: Indications, contraindications, and timing](https://doi.org/10.1097/ta.0000000000004750) (2025) | Chest Wall Injury Society | 1 | AI saw it only in search results |
 | [Clinical Policy: Critical Issues in the Evaluation and Management of Emergency Department Patients With Suspected Appendicitis: Approved by ACEP Board of Directors February 1, 2023](https://doi.org/10.1016/j.annemergmed.2023.01.015) (2023) | ACEP | 1 | AI saw it only in search results |
-| [Consensus guideline for the management of colorectal cancer with peritoneal metastases](https://doi.org/10.1002/cncr.35869) (2025) | US peritoneal surface malignancy consensus group | 1 | AI read the summary |
 | [Delirium in surgical and trauma patients requiring intensive care: an American Association for the Surgery of Trauma critical care committee consensus document](https://doi.org/10.1136/tsaco-2026-002569) (2026) | AAST | 1 | AI read the summary |
 | [Diagnosis and management of blunt cerebrovascular injuries: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000005197) (2027) | WTA | 1 | AI saw it only in search results |
 | [Diagnosis and management of traumatic rectal injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004093) (2023) | WTA | 1 | AI saw it only in search results |
+| [Does Prophylactic Negative-Pressure Wound Therapy Prevent Surgical Site Infection After Laparotomy? A Systematic Review and Meta-analysis of Randomized Controlled trials](https://doi.org/10.1007/s00268-023-06908-7) (2023) | World Journal of Surgery meta-analysis | 1 | AI read the summary |
 | [EHS Rapid Guideline: Evidence-Informed European Recommendations on Parastomal Hernia Prevention-With ESCP and EAES Participation](https://doi.org/10.3389/jaws.2023.11549) (2023) | EHS | 1 | AI read the summary |
 | [Early anticoagulant reversal after trauma: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000002979) (2021) | WTA | 1 | AI saw it only in search results |
 | [Emergency department thoracotomy in children: A Pediatric Trauma Society, Western Trauma Association, and Eastern Association for the Surgery of Trauma systematic review and practice management guideline](https://doi.org/10.1097/ta.0000000000003879) (2023) | Pediatric Trauma Society/WTA/EAST | 1 | AI read the summary |
+| [Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps: Recommendations of the US Multi-Society Task Force on Colorectal Cancer](https://doi.org/10.1053/j.gastro.2020.08.050) (2020) | US Multi-Society Task Force | 1 | AI saw it only in search results |
 | [Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop](https://doi.org/10.1002/jbmr.4677) (2022) | Fifth International Workshop (ASBMR) | 1 | AI read the summary |
 | [Evaluation and management of abdominal gunshot wounds: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000002410) (2019) | WTA | 1 | AI saw it only in search results |
 | [Evaluation and management of traumatic pneumothorax: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000003411) (2022) | WTA | 1 | AI read the summary |
@@ -2832,8 +3046,10 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [FDA Licenses First-Ever Freeze-Dried Plasma Product in the U.S.](https://fda.gov/news-events/press-announcements/fda-licenses-first-ever-freeze-dried-plasma-product-us) (2026) | FDA | 1 | AI saw it only in search results |
 | [Factors in the Initial Resuscitation of Patients With Severe Trauma: The FiiRST-2 Randomized Clinical Trial](https://doi.org/10.1001/jamanetworkopen.2025.32702) (2025) | JAMA Network Open (Canadian trial) | 1 | AI read the summary |
 | [Guidelines for the diagnosis and management of Hirschsprung-associated enterocolitis](https://doi.org/10.1007/s00383-017-4065-8) (2017) | APSA | 1 | AI read the summary |
+| [Guidelines in Practice: Prevention of Unintentionally Retained Surgical Items](https://doi.org/10.1002/aorn.13804) (2022) | AORN | 1 | AI read the summary |
 | [Impact of consensus guideline publication on the timing of elective pediatric umbilical hernia repair](https://doi.org/10.1016/j.surg.2023.07.024) (2023) | AAP, as reported in Surgery | 1 | AI read the summary |
 | [Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome](https://doi.org/10.1007/s00134-013-2906-z) (2013) | World Society of the Abdominal Compartment Syndrome | 1 | AI read the summary |
+| [Liver transplantation plus chemotherapy versus chemotherapy alone in patients with permanently unresectable colorectal liver metastases (TransMet): results from a multicentre, open-label, prospective, randomised controlled trial](https://doi.org/10.1016/S0140-6736%2824%2901595-2) (2024) | Lancet (European trial) | 1 | AI read the summary |
 | [Local management of second ipsilateral breast cancer events after primary breast-conserving therapy: an international Delphi consensus](https://doi.org/10.1016/s1470-2045%2826%2900177-4) (2026) | International Delphi panel, US and European societies | 1 | AI read the summary |
 | [Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE](https://doi.org/10.1007/s00330-021-08384-w) (2022) | ESGAR, EAES, EFISDS and ESGE | 1 | AI read the summary |
 | [Management of Ductal Carcinoma In Situ: An Ontario Health (Cancer Care Ontario) Clinical Practice Guideline](https://doi.org/10.3390/curroncol31120569) (2024) | Ontario Health (Cancer Care Ontario) | 1 | AI read the summary |
@@ -2852,8 +3068,10 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [Parastomal Hernia Prevention, Assessment, and Management: A Scoping Review and Consensus-Based Best Practice Recommendations](https://doi.org/10.1097/won.0000000000001255) (2026) | Nurses Specialized in Wound, Ostomy and Continence Canada | 1 | AI read the summary |
 | [Pediatric Trauma Society/American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma clinical protocol for pediatric massive hemorrhage](https://doi.org/10.1097/ta.0000000000005262) (2026) | Pediatric Trauma Society, AAST and ACS | 1 | AI saw it only in search results |
 | [Performance of updated American College of Surgeons field triage guidelines in identifying need for trauma center care](https://doi.org/10.1007/s43678-026-01299-9) (2026) | CJEM (Canadian study) | 1 | AI read the summary |
+| [Population-Based Assessment of Selective Drain Placement During Pancreatoduodenectomy Using the Modified Fistula Risk Score](https://doi.org/10.1016/j.jamcollsurg.2018.12.007) (2019) | US surgical quality database study | 1 | AI read the summary |
 | [Postmastectomy Radiation Therapy: An ASTRO-ASCO-SSO Clinical Practice Guideline](https://doi.org/10.1200/jco-25-01747) (2025) | ASTRO; ASCO; SSO | 1 | AI read the summary |
 | [Posttransfusion Management of RhD-Negative Females of Childbearing Potential Who Receive RhD-Positive Low-Titer Group O Whole Blood and RBCs During Trauma Resuscitation: A Joint Position Statement and Resource Document of the American College of Surgeons Committee on Trauma, Prehospital Blood Transfusion Coalition, National Association of Emergency Medical Services Physicians, Trauma Hemostasis and Oxygenation Research Network, and Allo Hope Foundation](https://doi.org/10.1097/xcs.0000000000002099) (2026) | ACS with NAEMSP and partners | 1 | AI read the summary |
+| [Predicting the Risk of Readmission From Dehydration After Ileostomy Formation: The Dehydration Readmission After Ileostomy Prediction Score](https://doi.org/10.1097/DCR.0000000000001217) (2018) | US surgical quality database study | 1 | AI read the summary |
 | [Prehospital Resuscitation with Type O Whole Blood for Trauma and Hemorrhage](https://doi.org/10.1056/nejmoa2602167) (2026) | New England Journal of Medicine (US trial) | 1 | AI read the summary |
 | [Prehospital Trauma Compendium: Fluid Resuscitation in Trauma - a Position Statement and Resource Document of NAEMSP](https://doi.org/10.1080/10903127.2024.2433146) (2024) | NAEMSP | 1 | AI read the summary |
 | [Prehospital Whole Blood in Traumatic Hemorrhage - A Randomized Controlled Trial](https://doi.org/10.1056/nejmoa2516043) (2026) | New England Journal of Medicine (UK trial) | 1 | AI read the summary |
@@ -2868,7 +3086,7 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [Screening and Behavioral Counseling Interventions to Reduce Unhealthy Alcohol Use in Adolescents and Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2018.16789) (2018) | USPSTF | 1 | AI read the summary |
 | [Screening for blunt cardiac injury: an Eastern Association for the Surgery of Trauma practice management guideline](https://doi.org/10.1097/ta.0b013e318270193a) (2012) | EAST | 1 | AI read the summary |
 | [Society of Surgical Oncology Breast Disease Site Working Group Statement on Contralateral Mastectomy: Indications, Outcomes, and Risks](https://doi.org/10.1245/s10434-024-14893-x) (2024) | Society of Surgical Oncology | 1 | AI read the summary |
-| [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Preventing Surgical Site Infection](https://doi.org/10.1097/dcr.0000000000003450) (2024) | American Society of Colon and Rectal Surgeons | 1 | AI opened the full text |
+| [Staging laparoscopy to detect occult metastases in localized pancreatic cancer: global survey among nine international societies](https://doi.org/10.1016/j.hpb.2025.12.001) (2026) | Nine international surgical societies (survey) | 1 | AI read the summary |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Anal Fissures](https://doi.org/10.1097/dcr.0000000000002664) (2023) | American Society of Colon and Rectal Surgeons | 1 | AI saw it only in search results |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Clostridioides difficile Infection](https://doi.org/10.1097/dcr.0000000000002047) (2021) | American Society of Colon and Rectal Surgeons | 1 | AI saw it only in search results |
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Rectal Cancer 2023 Supplement](https://doi.org/10.1097/dcr.0000000000003057) (2024) | American Society of Colon and Rectal Surgeons | 1 | AI saw it only in search results |
@@ -2879,7 +3097,9 @@ AI could help a physician with 252 of these. The other 1 rest on human judgment.
 | [The use of tranexamic acid in the management of injured patients at risk of hemorrhage: a systematic review and meta-analysis and an Eastern Association for the Surgery of Trauma Practice Management Guideline](https://doi.org/10.1097/ta.0000000000004773) (2025) | EAST | 1 | AI read the summary |
 | [Thromboelastography and rotational thromboelastometry in bleeding patients with coagulopathy: Practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000002944) (2020) | EAST | 1 | AI read the summary |
 | [To pack or plug: American Association for the Surgery of Trauma multicenter evaluation of hemorrhage control interventions in pelvic fracture management](https://doi.org/10.1097/ta.0000000000004856) (2026) | AAST multicenter study | 1 | AI read the summary |
+| [Updated guideline for closure of abdominal wall incisions from the European and American Hernia Societies](https://doi.org/10.1093/bjs/znac302) (2022) | European and American Hernia Societies | 1 | AI read the summary |
 | [Vaccination after spleen embolization: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1016/j.injury.2022.08.006) (2022) | EAST | 1 | AI read the summary |
+| [Validation of the Injured Trauma Survivor Screen: An American Association for the Surgery of Trauma multi-institutional trial](https://doi.org/10.1097/TA.0000000000003079) (2021) | AAST multicenter study | 1 | AI read the summary |
 | [Western Trauma Association critical decisions in trauma: Lung injury](https://doi.org/10.1097/ta.0000000000005127) (2026) | WTA | 1 | AI read the summary |
 | [Western Trauma Association critical decisions in trauma: Penetrating thoracic injury](https://doi.org/10.1097/ta.0000000000004853) (2026) | WTA | 1 | AI saw it only in search results |
 | [Western Trauma Association critical decisions in trauma: Significant blunt cardiac injury](https://doi.org/10.1097/ta.0000000000004929) (2026) | WTA | 1 | AI saw it only in search results |
@@ -2898,10 +3118,12 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Convert a tourniquet to a pressure dressing, or leave it on until surgery? ([Emergency medicine](emergency-medicine.md))
 - Intubate early after a facial burn or smoke exposure when breathing is still comfortable? ([Emergency medicine](emergency-medicine.md))
 - Order abdominal CT in a child after blunt trauma with a mild belly exam? ([Emergency medicine](emergency-medicine.md))
+- Send home after a high-energy crash when all scans are clean? ([Emergency medicine](emergency-medicine.md))
 - Give antibiotics or treat without them for mild acute diverticulitis? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Watch, stop estrogen or remove a liver adenoma found on a scan? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Open surgery or catheter treatment for a blocked gut artery found on CT? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Repair with vein, a synthetic or engineered graft, or a temporary shunt after limb trauma? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
+- Offer surgery to clear colorectal cancer that has spread to the abdominal lining? ([Oncology](oncology.md))
 - Watch a desmoid tumor or start treatment? ([Oncology](oncology.md))
 - Which treatment before surgery for locally advanced, mismatch repair-proficient rectal cancer? ([Oncology](oncology.md))
 - Change the hourly fluid rate when urine output is off target in the first day? ([Plastic surgery and burns](plastic-surgery-and-burns.md))

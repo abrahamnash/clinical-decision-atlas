@@ -1,0 +1,519 @@
+specialty,kind,rating,why
+Allergy and immunology,prevent and screen,covered,"20 rows: infant feeding, vaccines, preventive drugs; checking IgG around B-cell drugs was absent, now added"
+Allergy and immunology,triage and urgency,thin,"8 rows; no phone triage after an allergy shot or a home-treated swelling attack, now added"
+Allergy and immunology,choose a test,covered,"52 rows across allergy, immune, mast cell and eosinophil testing"
+Allergy and immunology,interpret an unclear result,covered,"Patch, venom, food and antibody results present; uncertain immune gene variants were absent, now added"
+Allergy and immunology,diagnose,covered,"Anaphylaxis look-alikes, mast cell activation, enterocolitis and immune deficiency are all present"
+Allergy and immunology,risk and prognosis,thin,Only one stage 5 row before; ten added
+Allergy and immunology,choose a treatment,covered,About 100 rows; main conditions and newly approved drugs present
+Allergy and immunology,"dose, deliver and time",covered,"Shots, epinephrine, immunoglobulin, colchicine and oral immunotherapy dosing present"
+Allergy and immunology,monitor,covered,"Response and side effects covered; sting reaction despite full venom dose was absent, now added"
+Allergy and immunology,stop or step down,covered,"Venom and pollen shots, immunoglobulin, biologics, aspirin and hives drugs all have stopping rows"
+Allergy and immunology,place of care,thin,"Home biologics only; care level after anaphylaxis, desensitization site and home immunoglobulin now added"
+Allergy and immunology,hand over and follow up,thin,"9 rows, mostly devices; follow-up after transplant and shots given elsewhere now added"
+Allergy and immunology,who qualifies,covered,"Transplant, thymus implant, gene therapy and costly targeted drugs present"
+Allergy and immunology,goals of care,missing,No row weighed aims of treatment or comfort care; two added
+Anesthesia and pain,prevent and screen,thin,"Nausea, naloxone and delirium prevention present; warming and lung preparation before surgery absent"
+Anesthesia and pain,triage and urgency,covered,Postpone-or-proceed rows are strong; nobody decided who needs an anesthesia clinic visit
+Anesthesia and pain,choose a test,thin,Only five rows; EEG monitor choice and blood ordering before surgery absent
+Anesthesia and pain,interpret an unclear result,covered,"Carbon dioxide trace, troponin, relaxant monitor, echo and EEG conflicts all present"
+Anesthesia and pain,diagnose,covered,Crisis causes are good; falling oxygen and new ST changes during ordinary surgery absent
+Anesthesia and pain,risk and prognosis,thin,"Nine rows, mostly bed or transfer; no lung, kidney, transfusion, lasting pain or overdose risk"
+Anesthesia and pain,choose a treatment,covered,"Ninety-six rows across airway, blocks, obstetrics, heart, children and chronic pain"
+Anesthesia and pain,"dose, deliver and time",covered,Forty-five rows; ordinary ventilator settings during surgery were the one real hole
+Anesthesia and pain,monitor,covered,"Forty-three rows on crises, recovery and implanted devices"
+Anesthesia and pain,stop or step down,thin,Opioid taper and dantrolene present; epidural stop and repeat spine injections absent
+Anesthesia and pain,place of care,covered,"Surgery center, ICU, transfer and overnight stay rows present; late bed upgrade absent"
+Anesthesia and pain,hand over and follow up,covered,Sixteen rows; pain lasting weeks after surgery and malignant hyperthermia testing absent
+Anesthesia and pain,who qualifies,thin,Stimulator trial and pump present; permanent implant and back pain without surgery absent
+Anesthesia and pain,goals of care,thin,"Resuscitation orders, frailty and blood refusal only; no agreed limit on life support before surgery"
+Cardiology,prevent and screen,covered,"Lipids, aspirin, family screening strong; rhythm screening and early heart failure testing were absent. Added."
+Cardiology,triage and urgency,covered,"Chest pain, fainting, shock, transplant fever, device and limb emergencies present."
+Cardiology,choose a test,covered,Broad; tests after an unexplained cardiac arrest were absent. Added.
+Cardiology,interpret an unclear result,covered,"Troponin, borderline QT, gradients, wedge pressure and AI readings present."
+Cardiology,diagnose,covered,"Mimics of heart attack, constriction, cardiomyopathy and arrhythmia present."
+Cardiology,risk and prognosis,thin,"Fifteen rows, mostly defibrillator choices or severity grading; survival and recovery hardly asked. Ten added."
+Cardiology,choose a treatment,covered,"174 rows; fully blocked arteries, pump-supported stenting and inappropriate sinus tachycardia were absent. Added."
+Cardiology,"dose, deliver and time",covered,"Anticoagulants, diuretics, stent timing present; calcium preparation before stenting was absent. Added."
+Cardiology,monitor,covered,"Drugs, valves, devices and grafts followed; failed resynchronization was absent. Added."
+Cardiology,stop or step down,covered,"Statin, beta blocker, anticoagulant, steroid stopping present; rhythm drug after ablation added."
+Cardiology,place of care,thin,"Transfer, admission and home diuretics present; ICU or ward after a heart attack was absent. Added."
+Cardiology,hand over and follow up,thin,Mostly sport and pregnancy advice; adult handover and return to work were absent. Added.
+Cardiology,who qualifies,covered,"Devices, valves, transplant and costly drugs present; trial referral was absent. Added."
+Cardiology,goals of care,covered,"Shocks off, pump withdrawal, frail valve disease present; turning off pacing was absent. Added."
+Critical care,prevent and screen,thin,"5 rows on lines, clots, ulcers and inhaled antibiotics; no tube choice or procedure-day heparin; two added"
+Critical care,triage and urgency,covered,"8 rows: ward decline, frailty, cancer, transfer and AI sepsis flags; bed shortage was absent, now added"
+Critical care,choose a test,covered,"19 rows; taking an unstable patient to the scanner was absent, now added"
+Critical care,interpret an unclear result,covered,"Catheter position, EEG, echo, pulse pressure variation and lactate are present"
+Critical care,diagnose,covered,"Lung injury, sepsis mimics, line infection, pneumonia, withdrawal and shock causes are present"
+Critical care,risk and prognosis,thin,Only 3 rows in stage 5 before; ten added
+Critical care,choose a treatment,covered,"110 rows across shock, lungs, brain, liver, bleeding and children"
+Critical care,"dose, deliver and time",covered,"43 rows; ventilator, fluid, vasopressor, feeding and glucose targets are present"
+Critical care,monitor,covered,"34 rows; right heart strain in lung injury was absent, now added"
+Critical care,stop or step down,covered,"Steroid, vasopressor, sedative, antibiotic, ECMO and ventilator stopping are present"
+Critical care,place of care,covered,"ICU entry, exit and transfer present; choosing between patients for a bed was absent, now added"
+Critical care,hand over and follow up,thin,"5 rows; children after ICU, distressed relatives and dying at home were absent, now added"
+Critical care,who qualifies,thin,"ECMO referral and donation only; ECMO acceptance, scarce beds and trial consent added"
+Critical care,goals of care,covered,"Limits, time-limited trials, conflict, withdrawal and donation are present"
+Dental and oral health,prevent and screen,covered,"Fluoride, sealants, antibiotic cover, pre-cancer and pre-transplant dental care; hospital tooth brushing was absent, now added"
+Dental and oral health,triage and urgency,covered,"Swelling, bleeding, injury, chest pain, allergy and after-hours calls are all there"
+Dental and oral health,choose a test,covered,"X-rays, cone-beam CT, biopsy, blood tests and nerve tests well spread"
+Dental and oral health,interpret an unclear result,thin,"Few rows: bone level, bitewing shadow, root-tip shadow, benign report that does not fit"
+Dental and oral health,diagnose,covered,"Tooth against sinus, nerve, jaw joint, infection and tumor causes"
+Dental and oral health,risk and prognosis,missing,No stage 5 row existed; 13 added
+Dental and oral health,choose a treatment,covered,"More than half of all rows; root sensitivity, lip mucocele and mouth cuts were absent, now added"
+Dental and oral health,"dose, deliver and time",covered,"Anesthetic limits, pain plans, surgery timing; breathing tube after drainage and dry socket prevention added"
+Dental and oral health,monitor,covered,"Aligners, root shortening, implants, dentures, splints, non-healing sockets"
+Dental and oral health,stop or step down,covered,"Antibiotics, fluoride drops, splints, cancer bone drugs, routine recalls"
+Dental and oral health,place of care,thin,Sedation and bleeding rows only; ICU or ward and office or specialist rows added
+Dental and oral health,hand over and follow up,thin,"Recall intervals good; emergency department to dentist handover was absent, now added"
+Dental and oral health,who qualifies,missing,No row on covered braces or Medicare dental exams; both added
+Dental and oral health,goals of care,covered,"Dementia, advanced illness and repeat anesthetic in children"
+Dermatology,prevent and screen,thin,Skin cancer prevention is good; eczema prevention in newborns was absent. Added.
+Dermatology,triage and urgency,covered,Emergencies strong; referral of baby hemangiomas and filler injury were absent. Added.
+Dermatology,choose a test,covered,Biopsy and blood test choices are broad; sun rash and Sweet syndrome added.
+Dermatology,interpret an unclear result,thin,Only ambiguous mole and AI flag rows; negative immunofluorescence added.
+Dermatology,diagnose,covered,"Main mimics present: cellulitis, pyoderma, pustules, syphilis, steroid withdrawal."
+Dermatology,risk and prognosis,thin,"Nine rows before, mostly tumor tests; nine added, two built on named scores."
+Dermatology,choose a treatment,covered,"Very broad; seborrheic dermatitis, erythema multiforme and inherited scaling were absent. Added."
+Dermatology,"dose, deliver and time",thin,Surgery and vaccines present; light therapy dosing and home light were absent. Added.
+Dermatology,monitor,covered,"Drug safety and failed response covered for acne, eczema, psoriasis, hidradenitis, hair."
+Dermatology,stop or step down,covered,"Psoriasis, hair loss, pemphigus, hedgehog and antibiotic stopping all present."
+Dermatology,place of care,thin,Admission covered; intensive care transfer and remote ward advice were absent. Added.
+Dermatology,hand over and follow up,covered,"Melanoma, squamous, Stevens-Johnson and drug rash follow-up present; scan schedule added."
+Dermatology,who qualifies,covered,"Transplant, gene therapy, biologics, JAK inhibitors and node biopsy eligibility present."
+Dermatology,goals of care,covered,Frail skin cancer and dementia present; fatal drug reaction added.
+"Ear, nose and throat",prevent and screen,thin,"Six rows, half on HPV vaccine; screening relatives for nasopharyngeal cancer was absent, now added"
+"Ear, nose and throat",triage and urgency,covered,"15 rows: bleeding, airway, mastoiditis, sudden deafness, swollen septum and a fallen voice valve"
+"Ear, nose and throat",choose a test,covered,"37 rows across hearing, balance, neck lumps, sinus, swallowing and salivary disease"
+"Ear, nose and throat",interpret an unclear result,thin,"Few rows; benign biopsy of a suspicious ulcer and mismatched hearing tests were absent, now added"
+"Ear, nose and throat",diagnose,thin,"One dizziness row; telling Meniere disease from vestibular migraine was absent, now added"
+"Ear, nose and throat",risk and prognosis,thin,"One stage 5 row, on facial nerve loss; nine added"
+"Ear, nose and throat",choose a treatment,covered,"About 147 rows; benign nose tumors, chronic draining ear and neck malformations were absent, now added"
+"Ear, nose and throat","dose, deliver and time",covered,"Airway method, tube changes, radiation timing, staged thyroid surgery and child pain plans present"
+"Ear, nose and throat",monitor,covered,"20 rows on drugs, tubes, tumors, nerves and late radiation effects; failing free flap sits under plastic surgery"
+"Ear, nose and throat",stop or step down,covered,"Biologics, skull base antibiotics, tinnitus drugs, acid medicine, tumor scans and tracheostomy tubes have stopping rows"
+"Ear, nose and throat",place of care,thin,"Sleep apnea, thyroid and nosebleed covered; care unit after free flap surgery was absent, now added"
+"Ear, nose and throat",hand over and follow up,thin,"Discharge after larynx removal and passing cancer follow-up to primary care were absent, now added"
+"Ear, nose and throat",who qualifies,covered,"Cochlear implants, ear gene therapy, nerve stimulators, biologics and trials all present"
+"Ear, nose and throat",goals of care,covered,"Frail cancer patients, airway blockage and eating at risk present; salvage surgery against comfort care now added"
+Emergency medicine,prevent and screen,thin,"Five rows, mostly bites, HIV and assault; no syphilis, hepatitis C or suicide screening"
+Emergency medicine,triage and urgency,covered,"Triage, ambulance destination, team calls and waiting room rechecks all present"
+Emergency medicine,choose a test,covered,Over fifty rows; child neck injury and babies aged 61 to 90 days were missing
+Emergency medicine,interpret an unclear result,covered,"ECG, troponin, ultrasound, small lung clots and missed fractures covered"
+Emergency medicine,diagnose,covered,"Shock, weakness, dizziness, confusion and collapsed newborn all have rows"
+Emergency medicine,risk and prognosis,thin,"Few rows beyond admit or discharge; fibrillation, leg clot, frailty, violence and last months of life missing"
+Emergency medicine,choose a treatment,covered,"Largest group, and spread well across adults, children and pregnancy"
+Emergency medicine,"dose, deliver and time",covered,"Airway, access, fluids, sedation and weight-based dosing covered"
+Emergency medicine,monitor,covered,"Restraint, sedation, waiting patients and fetal monitoring covered; chest pain monitor removal added"
+Emergency medicine,stop or step down,thin,"Resuscitation and restraint only; stopping antibiotics, monitors and mask support was missing"
+Emergency medicine,place of care,covered,Many disease rows; first hospital bed and children's hospital transfer were missing
+Emergency medicine,hand over and follow up,covered,"Shift change, callbacks and unsafe discharge present; opioid supply and death notification added"
+Emergency medicine,who qualifies,thin,Heart-lung bypass referral only; research without consent was missing
+Emergency medicine,goals of care,covered,"Hospice ambulance calls, unclear wishes, unseen orders and stopping resuscitation covered"
+Endocrinology and diabetes,prevent and screen,thin,Six rows; heart failure testing in diabetes and thyroid checks after childhood neck radiation were absent. Added.
+Endocrinology and diabetes,triage and urgency,thin,Patient-side emergencies present; sorting incoming referrals was absent. Added.
+Endocrinology and diabetes,choose a test,covered,"Adrenal, pituitary, thyroid, bone and diabetes testing all broad."
+Endocrinology and diabetes,interpret an unclear result,covered,"Metanephrines, biotin, mild cortisol excess and sick-day thyroid tests present; high thyroid hormone with unsuppressed TSH added."
+Endocrinology and diabetes,diagnose,covered,"Diabetes type, thyroid storm and soft bone present."
+Endocrinology and diabetes,risk and prognosis,thin,Only four of 243 rows were stage 5. Ten added.
+Endocrinology and diabetes,choose a treatment,covered,"Strongest area; early ovarian failure, severe fat loss and aggressive pituitary tumors were absent. Added."
+Endocrinology and diabetes,"dose, deliver and time",covered,"Insulin, steroids, levothyroxine and desmopressin well covered."
+Endocrinology and diabetes,monitor,covered,"Drug response, side effects and failed treatment covered across glands."
+Endocrinology and diabetes,stop or step down,covered,"Steroids, denosumab, bisphosphonates, insulin, cabergoline and antithyroid drugs present."
+Endocrinology and diabetes,place of care,thin,"Ketoacidosis, high calcium and foot infection present; new type 1 diabetes in a child was absent. Added."
+Endocrinology and diabetes,hand over and follow up,thin,Ten rows; healed foot ulcers and long follow-up after pheochromocytoma were absent. Added.
+Endocrinology and diabetes,who qualifies,covered,"Teplizumab, pumps, islet transplant and growth hormone present; leptin replacement added."
+Endocrinology and diabetes,goals of care,thin,Frailty and pregnancy present; fast-growing thyroid cancer was absent. Added.
+Gastroenterology and liver,prevent and screen,covered,"Cancer screening, varices, peritonitis, hepatitis B and ulcer prevention all present."
+Gastroenterology and liver,triage and urgency,thin,Emergencies covered; sorting new referrals and home care of early confusion were absent. Added.
+Gastroenterology and liver,choose a test,covered,"Broad; low oxygen in cirrhosis, lumps under the lining and very early bowel disease were absent. Added."
+Gastroenterology and liver,interpret an unclear result,covered,"Indeterminate nodule, celiac mismatch, low IgA and indefinite dysplasia present."
+Gastroenterology and liver,diagnose,covered,"Mimics of Crohn's, encephalopathy, drug injury and pouch trouble present."
+Gastroenterology and liver,risk and prognosis,thin,"Eleven of 307 rows were stage 5, mostly transplant. Nine added."
+Gastroenterology and liver,choose a treatment,covered,Strongest area; ampullary growth and liver graft rejection were absent. Added.
+Gastroenterology and liver,"dose, deliver and time",covered,"Fluids, feeding, albumin, infliximab dosing and blood thinner timing present."
+Gastroenterology and liver,monitor,covered,"Response checks, drug levels and failed treatment present; confusion after a shunt was absent. Added."
+Gastroenterology and liver,stop or step down,covered,"Bowel disease drugs, acid drugs, antivirals, steroids and surveillance all have stopping decisions."
+Gastroenterology and liver,place of care,thin,"ICU for pancreatitis present; home care, early discharge and ICU for failing cirrhosis were absent. Added."
+Gastroenterology and liver,hand over and follow up,thin,Mostly endoscopy recall; discharge after cirrhosis or severe colitis was absent. Added.
+Gastroenterology and liver,who qualifies,covered,Transplant well covered; lung complications of cirrhosis and donor offers were absent. Added.
+Gastroenterology and liver,goals of care,thin,Transplant delisting and drains present; early palliative care and scoping near death were absent. Added.
+General surgery and trauma,prevent and screen,covered,"Anal precancer, silent stones, stoma mesh, bowel preparation and alcohol screening present."
+General surgery and trauma,triage and urgency,covered,"Field triage, team activation, stuck hernia and stoma emergencies present."
+General surgery and trauma,choose a test,covered,"Strong for appendix, neck, limb and penetrating injury. Hidden groin hernia added."
+General surgery and trauma,interpret an unclear result,thin,Only five diagnose rows. Normal bedside ultrasound with ongoing shock was absent. Added.
+General surgery and trauma,diagnose,thin,Mostly reached through tests or surgery; little on groin pain without a lump. Added.
+General surgery and trauma,risk and prognosis,thin,Four of 253 rows were stage 5. Eight added.
+General surgery and trauma,choose a treatment,covered,"Very broad. Liver abscess, gallstone blockage, rectal object and rectovaginal fistula were absent. Added."
+General surgery and trauma,"dose, deliver and time",covered,"Operative choices, antibiotic length, clot prevention and vaccine timing present."
+General surgery and trauma,monitor,covered,"Second looks, leaks, rebleeding, chest tubes and open abdomen present."
+General surgery and trauma,stop or step down,covered,"Stopping antibiotics, transfusion, toxin blockers and drains present."
+General surgery and trauma,place of care,thin,Trauma transfer present; emergency surgery transfer and ICU or ward for organ injury absent. Added.
+General surgery and trauma,hand over and follow up,thin,"No cancer follow-up scans, mental health or violence follow-up. Added."
+General surgery and trauma,who qualifies,thin,Peritoneal surgery and watch and wait present; liver transplant for bowel cancer spread absent. Added.
+General surgery and trauma,goals of care,covered,"Frailty, futile transfusion and elder injury present; failure after emergency surgery added."
+Genetics and rare disease,prevent and screen,covered,"Carrier, cancer gene, organ and relative screening broad; breast checks in neurofibromatosis were absent. Added."
+Genetics and rare disease,triage and urgency,covered,Crisis and newborn screen triage strong; sorting genetics referrals was absent. Added.
+Genetics and rare disease,choose a test,covered,"Exome, panel, enzyme and prenatal choices broad; muscle breakdown and Noonan bleeding tests added."
+Genetics and rare disease,interpret an unclear result,covered,"Uncertain variants, mosaics and false positive screens present; newborn genome findings added."
+Genetics and rare disease,diagnose,covered,Mostly single conditions; treatable brain metabolic disease was absent. Added.
+Genetics and rare disease,risk and prognosis,thin,"Ten of 327 rows, four on Gaucher disease. Nine added, including Lynch risk score and recurrence."
+Genetics and rare disease,choose a treatment,covered,"Newest enzymes and gene therapies present; Menkes, Barth and AADC deficiency were absent. Added."
+Genetics and rare disease,"dose, deliver and time",covered,"Infusions, crisis treatment, anesthesia and gene-based dosing present."
+Genetics and rare disease,monitor,covered,"Forty rows; eleven are Gaucher disease, but most major treated conditions have one."
+Genetics and rare disease,stop or step down,covered,"Stopping enzymes, costly drugs and pegvaliase all present."
+Genetics and rare disease,place of care,thin,Home infusion and ICU moves present; birth at a metabolic center for an at-risk baby added.
+Genetics and rare disease,hand over and follow up,thin,No row for an unreachable family or first discharge after a metabolic crisis. Two added.
+Genetics and rare disease,who qualifies,covered,"Gene therapy, liver and stem cell transplant present; heart transplant in multi-organ disease added."
+Genetics and rare disease,goals of care,covered,"Newborn, intensive care and enzyme-stopping talks present; early care planning in stable disease added."
+Geriatrics and palliative care,prevent and screen,covered,"Falls and memory strong; screening for elder abuse and heat danger were missing, now added"
+Geriatrics and palliative care,triage and urgency,covered,"Frailty, abuse, gait and nursing home transfer covered; after-hours hospice calls added"
+Geriatrics and palliative care,choose a test,covered,"Delirium, dementia, falls, incontinence, itch and gait all have a first-test row"
+Geriatrics and palliative care,interpret an unclear result,thin,Few rows read a doubtful result; low memory score during a hospital stay added
+Geriatrics and palliative care,diagnose,covered,"Delirium, grief, psychosis, skin damage and active dying are all present"
+Geriatrics and palliative care,risk and prognosis,thin,"Only 9 rows; recovery after illness, days to live, hip fracture, grief and skin risk added"
+Geriatrics and palliative care,choose a treatment,covered,"Half of all rows; anxiety in serious illness and cancer ascites were absent, now added"
+Geriatrics and palliative care,"dose, deliver and time",covered,"Opioid switching, route, schedule, pump and turning schedule present"
+Geriatrics and palliative care,monitor,covered,Drug review rows are strong; routine checks and oxygen near death added
+Geriatrics and palliative care,stop or step down,covered,"Large stopping section for drugs, devices, feeding and fluids"
+Geriatrics and palliative care,place of care,covered,"Nursing home, hospice and homebound rows good; going home from the ward to die added"
+Geriatrics and palliative care,hand over and follow up,covered,"Discharge, rehabilitation, bereavement and catheter handover present"
+Geriatrics and palliative care,who qualifies,thin,Antibody treatment and hospice only; research without consent and public long-term care added
+Geriatrics and palliative care,goals of care,covered,"CPR, directives, surgery, feeding, time-limited trials and do-not-hospitalize orders present"
+"Heart, chest and vascular surgery",prevent and screen,thin,"Kidney, rhythm and aneurysm prevention present; wound infection prevention before surgery absent. Added."
+"Heart, chest and vascular surgery",triage and urgency,thin,Three rows only; cold leg transfer and readmission after chest surgery absent. Two added.
+"Heart, chest and vascular surgery",choose a test,covered,"Coronary, swallow, clot-source and biopsy choices present; carotid scan before bypass added."
+"Heart, chest and vascular surgery",interpret an unclear result,thin,"Aortic CT and wake-up signs only; graft fluid, graft flow and staple line shadows absent. Added."
+"Heart, chest and vascular surgery",diagnose,thin,Most rows start after diagnosis; popliteal artery entrapment was absent. Added.
+"Heart, chest and vascular surgery",risk and prognosis,thin,"Only four stage 5 rows, mostly aneurysm size. Seven added, four with published scores."
+"Heart, chest and vascular surgery",choose a treatment,covered,"Very strong; gaps were blocked lung veins, aortoiliac disease, lung fungus ball and lung malformation."
+"Heart, chest and vascular surgery","dose, deliver and time",covered,"Timing after antiplatelets, ECMO anticoagulation, spinal drains and staged surgery present."
+"Heart, chest and vascular surgery",monitor,covered,"Early bleeding, leak, ischemia and graft failure well covered."
+"Heart, chest and vascular surgery",stop or step down,thin,Antibiotic and pump stopping present; chest drain and rhythm drug stopping absent. Added.
+"Heart, chest and vascular surgery",place of care,thin,Discharge and ICU hints only; local versus high-volume center choice was absent. Added.
+"Heart, chest and vascular surgery",hand over and follow up,thin,Aneurysm and lung cancer scans present; scans after dissection absent. Added.
+"Heart, chest and vascular surgery",who qualifies,covered,"Transplant listing, donor acceptance, pumps and surgery fitness all present."
+"Heart, chest and vascular surgery",goals of care,covered,"Ruptured aneurysm, gangrene, pump, newborn and child life support decisions present."
+Hematology and transfusion,prevent and screen,thin,"Stroke, penicillin and lysis prevention present; virus prevention after transplant and testing of relatives absent. Added."
+Hematology and transfusion,triage and urgency,covered,"Leukemia, clotting, spleen and hemolysis emergencies present; sudden stop in red cell production added."
+Hematology and transfusion,choose a test,covered,"Clot, bleeding, marrow, amyloid and low count testing choices present."
+Hematology and transfusion,interpret an unclear result,covered,"Ferritin, G6PD, B12, von Willebrand and platelet response results present."
+Hematology and transfusion,diagnose,covered,"Hemolysis, transfusion reaction, chest syndrome and graft-versus-host disease present."
+Hematology and transfusion,risk and prognosis,thin,Only 5 of 253 rows were stage 5. Ten added.
+Hematology and transfusion,choose a treatment,covered,"Broad; Castleman disease, hairy cell leukemia and marginal zone lymphoma were absent. Added."
+Hematology and transfusion,"dose, deliver and time",covered,"Surgery cover, chelation, hydroxyurea and venetoclax start present; bridging before cell therapy added."
+Hematology and transfusion,monitor,covered,"Residual disease, drug side effects and failed response present for most diseases."
+Hematology and transfusion,stop or step down,covered,"Anticoagulant, kinase inhibitor, thrombopoietic drug and maintenance stopping present."
+Hematology and transfusion,place of care,thin,"Lung clot and cell therapy present; leukemia, sickle pain, leg clot and clotting crisis absent. Added."
+Hematology and transfusion,hand over and follow up,thin,Mostly anticoagulant restart; little on life after transplant. Vaccine restart added; late effects still thin.
+Hematology and transfusion,who qualifies,covered,"Transplant, gene therapy, cell therapy and donor choice present; child leukemia transplant added."
+Hematology and transfusion,goals of care,thin,Hospice transfusion and refusal present; intensive care limits and early palliative care absent. Two added.
+Infectious disease,prevent and screen,covered,"31 rows: HIV, tuberculosis, line, transplant, boil, cellulitis and tick prevention, plus resistant organism screening"
+Infectious disease,triage and urgency,covered,"16 rows, including meningitis, malaria, epidural abscess, spotted fever and measles; amebic brain infection was absent, now added"
+Infectious disease,choose a test,covered,"26 rows; when to take a first blood culture on the ward was absent, now added"
+Infectious disease,interpret an unclear result,covered,"Toxin tests, HIV screens, Candida, fungal markers, tuberculosis blood tests and contaminants are all present"
+Infectious disease,diagnose,covered,"Bacterial or viral, outbreak, Lyme rash and early HIV present; bedside diagnosis sits mostly in other specialties"
+Infectious disease,risk and prognosis,thin,Only four stage 5 rows before; nine added
+Infectious disease,choose a treatment,covered,"127 rows; brucellosis and untried fever of unknown origin treatment were absent, now added"
+Infectious disease,"dose, deliver and time",covered,"Oral switch, course length and vancomycin dosing present; voriconazole levels and long babesiosis courses now added"
+Infectious disease,monitor,covered,"Failure, toxicity, persistent cultures and titers present; stewardship review of a live order was absent, now added"
+Infectious disease,stop or step down,covered,"Stopping rules present for pneumonia, abdomen, neutropenia, mold, encephalitis, Pneumocystis and implants"
+Infectious disease,place of care,thin,"Few rows on setting; falciparum malaria, fever with injection drug use and specialist access now added"
+Infectious disease,hand over and follow up,thin,10 rows; risk of return on home antibiotics and return to HIV care now added
+Infectious disease,who qualifies,thin,No rows on phage therapy or organs from donors with HIV; both added
+Infectious disease,goals of care,missing,No row centered on prognosis or end of life; severe encephalitis and HIV drugs in hospice added
+Medication safety and care transitions,prevent and screen,thin,"Clots, bowel care, breathing checks covered; no vaccine or withdrawal prevention row"
+Medication safety and care transitions,triage and urgency,covered,"Rapid response, sepsis flags, family worry, infusion reactions"
+Medication safety and care transitions,choose a test,covered,"Drug levels, gene tests, head CT, ward first steps"
+Medication safety and care transitions,interpret an unclear result,thin,Mistimed levels and low calcium only
+Medication safety and care transitions,diagnose,thin,Rash and allergy labels only; drug fever and drug-caused confusion absent
+Medication safety and care transitions,risk and prognosis,missing,No stage 5 row at all before this check
+Medication safety and care transitions,choose a treatment,covered,"Broad; methotrexate, valproate and water pill interactions were absent"
+Medication safety and care transitions,"dose, deliver and time",covered,"Kidney, liver, weight, pumps, insulin, tubes and shortages all present"
+Medication safety and care transitions,monitor,covered,"INR, potassium, sodium, ECG, steroids, sedation and transplant levels"
+Medication safety and care transitions,stop or step down,covered,"Sedatives, acid blockers, antibiotics, lines, monitors, oxygen"
+Medication safety and care transitions,place of care,covered,"Home hospital, nursing facility, respite, step-down, transfer"
+Medication safety and care transitions,hand over and follow up,covered,"Pending results, nursing facility lists, first week contact"
+Medication safety and care transitions,who qualifies,thin,"Insurer cover only; no costly drug, study drug or long-term acute hospital row"
+Medication safety and care transitions,goals of care,thin,Comfort and ICU refusal covered; nothing starts the talk early by risk
+Nephrology,prevent and screen,covered,"Screening, vaccines, aneurysm checks, prepregnancy advice and procedure antibiotics are all there."
+Nephrology,triage and urgency,covered,"High potassium, sudden creatinine rise, dialysis collapse, transplant fever and lost urine output are there."
+Nephrology,choose a test,covered,"Biopsy, gene tests, stress tests, stone work-up and cancer search are well spread."
+Nephrology,interpret an unclear result,covered,"Borderline eGFR, donor DNA, antibody results, acid-base puzzles and contrast blame are there."
+Nephrology,diagnose,covered,"Cause questions exist for sodium, calcium, kidney injury, acidosis and clotting damage."
+Nephrology,risk and prognosis,thin,"Only 8 of 250 rows, mostly transplant and donor; death, graft loss and bleeding risk absent."
+Nephrology,choose a treatment,covered,"Very full; missing only steroid-resistant adult sclerosis, sickle, HIV and blocked kidney artery."
+Nephrology,"dose, deliver and time",covered,"Dialysis dose, baths, heparin, sodium correction and tacrolimus changes are there."
+Nephrology,monitor,covered,"Drug safety, access, graft and mineral checks are there; blood pressure between sessions was not."
+Nephrology,stop or step down,covered,"Stopping dialysis, immune drugs, tolvaptan and complement blockers is there; failed targeted drugs were not."
+Nephrology,place of care,thin,"No transfer for dialysis, home or ward peritonitis care, or day-case biopsy."
+Nephrology,hand over and follow up,thin,Five rows; no return to the dialysis unit and no move from child to adult care.
+Nephrology,who qualifies,thin,"Transplant is strong; drug trials, frail candidates and combined liver-kidney transplant were missing."
+Nephrology,goals of care,covered,"Starting, refusing, trialing and stopping dialysis are all there, including newborns."
+Neurology and stroke,prevent and screen,thin,"Only four rows, mostly drugs before pregnancy or immune treatment; silent infarct was absent. Added."
+Neurology and stroke,triage and urgency,thin,Ambulance and emergency triage strong; inpatient stroke alerts and sorting clinic referrals were absent. Added.
+Neurology and stroke,choose a test,covered,"Imaging, EEG, antibody, gene and spinal fluid choices are broad; nerve biopsy and cancer search added."
+Neurology and stroke,interpret an unclear result,covered,"EEG, MRI, blood biomarker, antibody and prion test doubts are all present."
+Neurology and stroke,diagnose,covered,"Main mimics are present across stroke, seizure, nerve, cord and movement disorders; global amnesia added."
+Neurology and stroke,risk and prognosis,thin,"Nine rows, four on brain death; bleed growth, surgery outcome, ALS pace and others added."
+Neurology and stroke,choose a treatment,covered,"The deepest part of the list, across every major neurological disease."
+Neurology and stroke,"dose, deliver and time",covered,"Blood pressure, glucose, anticoagulant timing and swallowing problems covered; long-term pressure goal added."
+Neurology and stroke,monitor,covered,"Drug harms, treatment failure, relapse and MRI monitoring covered; checks after thrombolysis added."
+Neurology and stroke,stop or step down,covered,"Stopping seizure, migraine, MS, antithrombotic and antibody drugs present; stopping EEG recording added."
+Neurology and stroke,place of care,thin,"Stroke transfer, first seizure and breathing failure only; beds after thrombolysis and aneurysm bleeds added."
+Neurology and stroke,hand over and follow up,thin,"Driving, disclosure and restart decisions present; child-to-adult epilepsy handover and statin after bleed added."
+Neurology and stroke,who qualifies,covered,"Gene therapy, antibodies, stem cells, stimulators and thrombectomy present; epilepsy surgery odds added."
+Neurology and stroke,goals of care,covered,"Stroke, coma, ALS and Huntington present; advanced Parkinson disease was missing and is added."
+Neurosurgery and spine,prevent and screen,thin,"6 rows; surgical preparation is good, stopping antibiotics after spine surgery was absent, now added"
+Neurosurgery and spine,triage and urgency,thin,"Only 3 rows; a newly found brain mass in the emergency department was absent, now added"
+Neurosurgery and spine,choose a test,covered,"16 rows; marker tests before pineal tumor biopsy were absent, now added"
+Neurosurgery and spine,interpret an unclear result,covered,"Shunt, drain fluid, radiation change, cord compression and brain scan flags are present"
+Neurosurgery and spine,diagnose,covered,"Myelopathy mimics, meningitis after surgery, shunt failure and spasm are present"
+Neurosurgery and spine,risk and prognosis,thin,"Only 6 of 256 rows; worsening, breathing failure, survival and surgical benefit were missing; nine added"
+Neurosurgery and spine,choose a treatment,covered,"142 rows; thoracic disc, arachnoid cyst and ruptured malformation choice were absent, now added"
+Neurosurgery and spine,"dose, deliver and time",covered,"30 rows; blood pressure and tranexamic acid before aneurysm repair were absent, now added"
+Neurosurgery and spine,monitor,covered,"28 rows on pressure, shunts, wounds, scans and nerve changes after surgery"
+Neurosurgery and spine,stop or step down,thin,"Seizure drug and monitor removal present; collar and antibiotic stopping were absent, now added"
+Neurosurgery and spine,place of care,thin,"Transfer present; ICU, ward and same-day discharge choices were missing, now added"
+Neurosurgery and spine,hand over and follow up,thin,"13 rows; driving, restarting blood thinners and failed radiosurgery were absent, now added"
+Neurosurgery and spine,who qualifies,covered,"Stimulators, ultrasound, valves and new drugs present; brain stimulation candidacy now added"
+Neurosurgery and spine,goals of care,covered,"Brain injury, aneurysm, subdural, glioblastoma and frail myelopathy rows are present"
+Nutrition and obesity medicine,prevent and screen,thin,"Five rows; no midlife weight-gain prevention, and no early action on fast infant weight gain."
+Nutrition and obesity medicine,triage and urgency,thin,"Strong overall, but new fever on home intravenous nutrition was absent before blood cultures."
+Nutrition and obesity medicine,choose a test,covered,"Genes, bloods, endoscopy and nutrient panels present; added tube checks in children and muscle checks."
+Nutrition and obesity medicine,interpret an unclear result,covered,"Liver tests, phosphate, zinc, biotin, tube position and diarrhea all present."
+Nutrition and obesity medicine,diagnose,covered,"Malnutrition, obesity by waist, eating disorders and short bowel acidosis present."
+Nutrition and obesity medicine,risk and prognosis,thin,"Seven rows, mostly goals; none used the validated scores for surgery, gastrostomy or short bowel."
+Nutrition and obesity medicine,choose a treatment,covered,"Over 110 rows across drugs, surgery, tubes, intravenous nutrition and vitamins."
+Nutrition and obesity medicine,"dose, deliver and time",covered,"Good ICU, preterm and injection dosing; added feed schedule and ready-made intravenous bags."
+Nutrition and obesity medicine,monitor,covered,Forty rows; added drinking after gastric bypass and strength checks during fast weight loss.
+Nutrition and obesity medicine,stop or step down,covered,"Obesity drugs, teduglutide, intravenous nutrition and tube weaning present; added anorexia step-down."
+Nutrition and obesity medicine,place of care,covered,"Eating disorders, refeeding and home intravenous nutrition present; added surgery center choice."
+Nutrition and obesity medicine,hand over and follow up,thin,No row for lifelong follow-up after weight-loss surgery or going home on tube feeding.
+Nutrition and obesity medicine,who qualifies,covered,"Surgery, transplant, teduglutide and gene-targeted drugs all have candidacy rows."
+Nutrition and obesity medicine,goals of care,covered,"Dementia sits in geriatrics; stroke, cancer, unconsciousness and anorexia are here."
+Obstetrics and gynecology,prevent and screen,covered,"Aspirin, short cervix, cervical screening, vaccines, gene-risk surgery and folic acid rows all present"
+Obstetrics and gynecology,triage and urgency,covered,"Early pregnancy pain, reduced movement, hypertension, hemorrhage, vomiting and labor calls; ruptured ectopic in shock now added"
+Obstetrics and gynecology,choose a test,covered,"35 rows across fetal, bleeding, mass, infertility and infection testing"
+Obstetrics and gynecology,interpret an unclear result,covered,"Fetal tracing, HPV, soft markers, failed DNA screen, dates and placenta type are present"
+Obstetrics and gynecology,diagnose,covered,"Miscarriage, accreta, sepsis, endometriosis and growth restriction present; bowel injury after laparoscopy was absent, now added"
+Obstetrics and gynecology,risk and prognosis,thin,"Only 7 of 313 rows; eight added, from hemorrhage planning to advice on another pregnancy"
+Obstetrics and gynecology,choose a treatment,covered,"183 rows; anemia in pregnancy, requested cesarean, Bartholin gland and absent vagina were missing, now added"
+Obstetrics and gynecology,"dose, deliver and time",covered,"Labor drugs, shoulder dystocia, cerclage and magnesium present; hysteroscopy fluid limit and episiotomy now added"
+Obstetrics and gynecology,monitor,covered,"Methotrexate, molar hormone, fetal testing and mesh follow-up present"
+Obstetrics and gynecology,stop or step down,thin,"Mostly hormone therapy; stopping magnesium, blood pressure tablets and labor antibiotics after birth now added"
+Obstetrics and gynecology,place of care,covered,"Accreta, heart, membrane rupture and preeclampsia rows; higher-level maternity hospital and transfer now added"
+Obstetrics and gynecology,hand over and follow up,thin,Only 5 stage 9 rows; endometrial cancer follow-up now added
+Obstetrics and gynecology,who qualifies,covered,"Fetal surgery, laser, IVF and costly ovarian cancer drugs present; uterus transplant now added"
+Obstetrics and gynecology,goals of care,covered,"Extremely preterm birth, cancer in pregnancy, refusal and triplet reduction present"
+Oncology,prevent and screen,covered,"Most screening sits in other specialties; timing of routine vaccines around cancer treatment was absent, now added"
+Oncology,triage and urgency,thin,"6 rows; no sorting of new referrals and no phone triage for possible adrenal failure on immunotherapy, now added"
+Oncology,choose a test,covered,"Biopsy, gene tests and staging present; brain MRI without symptoms in high-risk breast cancer now added"
+Oncology,interpret an unclear result,covered,"Brain, HER2 and lung questions present; early growth on MRI after glioblastoma treatment was absent, now added"
+Oncology,diagnose,covered,"Immune side effects, trophoblastic disease and unknown primary present; tissue diagnosis sits in pathology"
+Oncology,risk and prognosis,thin,"Only 9 rows before, few about survival or harm; nine added"
+Oncology,choose a treatment,covered,"About 180 rows across tumor types; osteosarcoma was missing entirely, now added"
+Oncology,"dose, deliver and time",covered,"25 rows on schedules, organ failure and timing; dosing in severe obesity was absent, now added"
+Oncology,monitor,covered,Side effects and growth on treatment well covered; osteosarcoma response now added; slow anal cancer response sits in general surgery
+Oncology,stop or step down,covered,"Hormone, bone, anticoagulant and melanoma drugs covered; stopping lung immunotherapy at two years now added"
+Oncology,place of care,thin,"Fever and first bispecific doses only; home, local or cancer center infusion now added"
+Oncology,hand over and follow up,thin,"9 rows, mostly tests and referral; moving survivors to primary care was absent, now added"
+Oncology,who qualifies,thin,"Trials and tumor-infiltrating cells only; proton therapy, early-phase trials and engineered T cells now added"
+Oncology,goals of care,covered,"Hospice, high calcium and consent in dementia here; wider goals talks sit in palliative and primary care"
+Ophthalmology,prevent and screen,covered,"Preterm babies, diabetes, drug toxicity, glaucoma and newborn rows exist; nearsightedness prevention was absent and is added"
+Ophthalmology,triage and urgency,covered,"Strong for red eye, injury and detachment; new distortion and brief vision loss were absent and are added"
+Ophthalmology,choose a test,covered,"Thirty rows across nerve, cornea, retina and uveitis; infant eye wobble added"
+Ophthalmology,interpret an unclear result,covered,"Fields, retinal scans, photos and crowded nerves are all there"
+Ophthalmology,diagnose,thin,Ten rows; no way to settle vision loss that does not match the exam until now
+Ophthalmology,risk and prognosis,thin,Only four of 260 rows before this check; ten added
+Ophthalmology,choose a treatment,covered,"Half of all rows; children's glasses, floaters and surface stem cell failure were absent"
+Ophthalmology,"dose, deliver and time",covered,"Injection spacing, lens power, antibiotic route and same-day surgery are there"
+Ophthalmology,monitor,covered,Forty-one rows; vigabatrin monitoring added
+Ophthalmology,stop or step down,covered,"Injections, steroids, adalimumab, antivirals and glaucoma drops each have a stop row"
+Ophthalmology,place of care,thin,Few admission rows; corneal ulcer admission and cataract surgery setting added
+Ophthalmology,hand over and follow up,thin,Next-day cataract review and handing stable glaucoma to an optometrist were absent; both added
+Ophthalmology,who qualifies,covered,"Gene therapy, cell implant, drug port, artificial cornea and costly infusions are there"
+Ophthalmology,goals of care,covered,Stopping drops or injections and declining more retinal surgery are there
+Orthopedics and sports medicine,prevent and screen,thin,"Hip dysplasia, bone density and knee injury programs present; youth throwing overuse was missing"
+Orthopedics and sports medicine,triage and urgency,covered,"Masses, hand infection, abuse and sideline collapse present; hip fracture transfer and collarbone behind breastbone added"
+Orthopedics and sports medicine,choose a test,covered,Strong on scans; infected bursa sampling and exercise pressure testing added
+Orthopedics and sports medicine,interpret an unclear result,covered,"Infected or loose implant, infant hip ultrasound and limb X-ray rows present"
+Orthopedics and sports medicine,diagnose,covered,"Few rows, but fat embolism, painful knee replacement and hip marrow swelling are there"
+Orthopedics and sports medicine,risk and prognosis,thin,"Only five rows before; survival, tendon healing, nonunion, lasting pain and discharge risk were missing"
+Orthopedics and sports medicine,choose a treatment,covered,Over half of all rows; child bone cyst and ankle cartilage lesion were missing
+Orthopedics and sports medicine,"dose, deliver and time",covered,"Surgery timing, antibiotics and clot prevention well covered"
+Orthopedics and sports medicine,monitor,covered,"Implants, Charcot foot and infection followed; growth plate injury follow-up was missing"
+Orthopedics and sports medicine,stop or step down,thin,"Antibiotics and harness covered; brace weaning, metal removal and hip movement limits added"
+Orthopedics and sports medicine,place of care,thin,"Same-day discharge only; shared geriatric care, transfer and facility planning added"
+Orthopedics and sports medicine,hand over and follow up,thin,Mostly return to sport; fracture clinic need and hip fracture destination added
+Orthopedics and sports medicine,who qualifies,thin,"Spread across implant, cell and growth drug rows; waiting list priority added"
+Orthopedics and sports medicine,goals of care,covered,"Limb salvage, frail joint replacement and lifelong antibiotic rows present"
+Pathology and laboratory,prevent and screen,covered,"Donor screening, exposed lab staff and screening tests present; most sit with blood donors."
+Pathology and laboratory,triage and urgency,covered,"Dangerous cultures, newborn call-backs, downtime and specimen rejection present."
+Pathology and laboratory,choose a test,thin,"Broad, but ordering itself was missing: blood cultures, repeat tests and costly gene tests. Added."
+Pathology and laboratory,interpret an unclear result,covered,"Strongest part: interference, mix-ups, borderline slides and conflicting results."
+Pathology and laboratory,diagnose,covered,Most organs present; testis and high-grade neuroendocrine tumors were absent. Added.
+Pathology and laboratory,risk and prognosis,thin,"Only four of 250 rows, three about the prostate. Eight added."
+Pathology and laboratory,choose a treatment,thin,"Few rows, as expected; donor white cells were absent. Added."
+Pathology and laboratory,"dose, deliver and time",covered,Blood selection and apheresis deep; stem cell collection timing was absent. Added.
+Pathology and laboratory,monitor,covered,"Residual disease, heparin level, drug levels and software drift present."
+Pathology and laboratory,stop or step down,thin,Only plasma exchange and stopping a unit; lifting a blood restriction added.
+Pathology and laboratory,place of care,missing,No row on where apheresis happens or transfer when no machine exists. Two added.
+Pathology and laboratory,hand over and follow up,covered,"Critical calls, corrected reports, recalls and online release present; outside slide review added."
+Pathology and laboratory,who qualifies,thin,Drug-target tests and crossmatch present; donor exclusion by HLA antibody and white cell transfusion added.
+Pathology and laboratory,goals of care,thin,Autopsy consent and shortages only; stopping blood in hopeless bleeding added.
+Pediatrics and newborn care,prevent and screen,covered,"Vaccines, RSV antibody, lead, hearing, hip, metabolic screen and sports checks all present"
+Pediatrics and newborn care,triage and urgency,covered,"Strong: febrile infants, sepsis, blue newborn, abuse, suicide risk; infant whooping cough was missing and is added"
+Pediatrics and newborn care,choose a test,covered,"Largest group; scans, spinal taps, abuse and newborn tests well spread"
+Pediatrics and newborn care,interpret an unclear result,covered,"Bloody taps, clean cultures, urine without white cells, strep carriage, syphilis titers"
+Pediatrics and newborn care,diagnose,covered,"Kawasaki, autism, rheumatic fever and cyclic vomiting present; others sit in neighboring specialties"
+Pediatrics and newborn care,risk and prognosis,thin,Only one stage 5 row before this check; newborn outcome and clot risk choices were absent
+Pediatrics and newborn care,choose a treatment,covered,"Broad; diaphragm hernia support, thick blood and newborn clots were missing and are added"
+Pediatrics and newborn care,"dose, deliver and time",thin,Few rows; oxygen target range and comfort drugs for newborn intubation were absent
+Pediatrics and newborn care,monitor,covered,"Jaundice, bronchiolitis, sepsis, Kawasaki and growth on stimulants covered"
+Pediatrics and newborn care,stop or step down,covered,"Antibiotics, caffeine, oxygen, seizure drugs present; stopping CPAP was missing and is added"
+Pediatrics and newborn care,place of care,thin,Admission rows good; nursery level and specialist center transfer choices were missing
+Pediatrics and newborn care,hand over and follow up,thin,"Good discharge rows; development clinic, home tube feeds and adult handover were missing"
+Pediatrics and newborn care,who qualifies,thin,"ECMO, home ventilation and RSV antibody only; newborn trial entry was missing"
+Pediatrics and newborn care,goals of care,covered,"Very early birth, brain injury, refusal and resuscitation plans; diaphragm hernia added"
+Plastic surgery and burns,prevent and screen,thin,Only four rows; no germ screening before implants and no contracture or scar prevention
+Plastic surgery and burns,triage and urgency,covered,"Burn, hand, face and chemical first-contact decisions are all present"
+Plastic surgery and burns,choose a test,covered,"Implant imaging, flap planning, nerve, hand and cleft tests present"
+Plastic surgery and burns,interpret an unclear result,thin,Unclear implant fluid and a positive swab from a clean burn were absent
+Plastic surgery and burns,diagnose,covered,"Herpes, toxic shock, fat embolism, burn depth and fracture present"
+Plastic surgery and burns,risk and prognosis,thin,"No frailty, implant loss, home clot prevention, scar risk or intensive care risk choices"
+Plastic surgery and burns,choose a treatment,covered,Over half of all rows; giant birth moles and revision nose surgery were absent
+Plastic surgery and burns,"dose, deliver and time",covered,"Burn fluids, pain plans, clot prevention and timing of reconstruction present"
+Plastic surgery and burns,monitor,covered,"Flap, implant, lymphedema, graft and resuscitation checks present"
+Plastic surgery and burns,stop or step down,thin,No stopping of burn antibiotics or flap checks
+Plastic surgery and burns,place of care,covered,"Burn center, home, rehabilitation and office surgery present; intensive care level was missing"
+Plastic surgery and burns,hand over and follow up,thin,"No remote follow-up, and no long review of burned children through growth"
+Plastic surgery and burns,who qualifies,thin,"Hand transplant, lung support and costly skin products only; face transplant absent"
+Plastic surgery and burns,goals of care,thin,Burn admission and leg wounds only; no late change of goals or palliative wound surgery
+Primary care and prevention,prevent and screen,covered,"Very full; atrial fibrillation, drug use and choosing what comes first were absent. Added."
+Primary care and prevention,triage and urgency,covered,"Strong; possible sepsis, a recent faint and choosing the visit type were absent. Added."
+Primary care and prevention,choose a test,covered,Broad; ordinary new anemia and lipoprotein(a) were absent. Added.
+Primary care and prevention,interpret an unclear result,covered,"Liver, thyroid, PSA, calcium score and disagreeing results all present."
+Primary care and prevention,diagnose,covered,Common clinic presentations present; rarer diseases sit in other specialties.
+Primary care and prevention,risk and prognosis,thin,Only 6 of 308 rows were stage 5. Six added.
+Primary care and prevention,choose a treatment,covered,First and next treatments present for the main chronic diseases.
+Primary care and prevention,"dose, deliver and time",thin,Only five rows. Urinary antibiotic length and tablet timing added.
+Primary care and prevention,monitor,covered,"Blood pressure, diabetes, statin, kidney and opioid monitoring present."
+Primary care and prevention,stop or step down,covered,"Deprescribing, tapering and stopping screening are well covered."
+Primary care and prevention,place of care,covered,"Home, clinic, emergency department and hospice choices present."
+Primary care and prevention,hand over and follow up,covered,Good on lost results; specialist hand-back and referral sorting were absent. Added.
+Primary care and prevention,who qualifies,thin,"Surgery and obesity drugs present; trials, insurer refusals and home nursing were absent. Added."
+Primary care and prevention,goals of care,covered,"Refusal, stopping tests, decision maker and resuscitation talks present."
+Psychiatry and addiction,prevent and screen,thin,Only six rows; anxiety and drug use screening and prevention of depression around birth were absent. Three added.
+Psychiatry and addiction,triage and urgency,covered,"Withdrawal, postpartum, eating disorder and crisis rows present; crisis stabilization unit choice added."
+Psychiatry and addiction,choose a test,covered,"First psychosis, panic, clozapine, autism, antidepressant ECG and drug-gene tests present."
+Psychiatry and addiction,interpret an unclear result,covered,"Lithium level, postpartum score, low neutrophils, sodium and withdrawal versus relapse present."
+Psychiatry and addiction,diagnose,covered,Main look-alike diagnoses present; dissociative disorders were absent and are added.
+Psychiatry and addiction,risk and prognosis,thin,"Mostly suicide placement and legal rows; little on relapse, kidney, metabolic, violence or recovery outlook. Nine added."
+Psychiatry and addiction,choose a treatment,covered,"Strongest part; defiant behavior, implanted or home stimulation and injectable opioid treatment added."
+Psychiatry and addiction,"dose, deliver and time",covered,"Lithium targets, buprenorphine starts, methadone, long-acting injections and electroconvulsive therapy settings present."
+Psychiatry and addiction,monitor,covered,"Clozapine, lithium, valproate, sodium, weight, prolactin and movement side effects present."
+Psychiatry and addiction,stop or step down,covered,Most drug classes present; two antipsychotics and intellectual disability tapers added.
+Psychiatry and addiction,place of care,thin,"Admission well covered; distant beds, crisis units and forensic step-down absent. Three added."
+Psychiatry and addiction,hand over and follow up,thin,"Few rows, mostly after suicide attempts; general discharge, opioid withdrawal and program ending added."
+Psychiatry and addiction,who qualifies,thin,"Esketamine, brain surgery and transplant present; implanted vagus stimulator and injectable opioid treatment added."
+Psychiatry and addiction,goals of care,thin,Drinking goals and compulsory feeding present; long-standing anorexia and psychiatric advance directives added.
+"Public health, travel and occupational medicine",prevent and screen,covered,"Over 100 rows on vaccines, exposure, travel and work hazards; smallpox and algae blooms were absent. Added."
+"Public health, travel and occupational medicine",triage and urgency,covered,"Heat, altitude, mass casualty, in-flight illness and overdose clusters present."
+"Public health, travel and occupational medicine",choose a test,covered,"Outbreak, newcomer, water, dust and drug testing choices are broad."
+"Public health, travel and occupational medicine",interpret an unclear result,covered,"Hearing shift, beryllium, blood count, immunity records and drug tests present."
+"Public health, travel and occupational medicine",diagnose,covered,"Asbestosis, work asthma, solvent harm and outbreak confirmation present."
+"Public health, travel and occupational medicine",risk and prognosis,thin,"Seventeen rows, nearly all fitness certificates; none used likely course to set follow-up or outreach. Eight added."
+"Public health, travel and occupational medicine",choose a treatment,thin,"Outbreak actions strong; anthrax, Q fever and adult lead treatment absent. Added."
+"Public health, travel and occupational medicine","dose, deliver and time",thin,"Only three rows by stage, though many sit under prevention; fast hepatitis B schedule added."
+"Public health, travel and occupational medicine",monitor,covered,"Lead, beryllium, benzene, pesticide, dust and drug side effects present."
+"Public health, travel and occupational medicine",stop or step down,thin,Ending outbreaks and opioids present; lifting water notices and ending dust checks absent. Two added.
+"Public health, travel and occupational medicine",place of care,thin,Evacuation and observation present; moving high-risk infection to a special unit absent. Added.
+"Public health, travel and occupational medicine",hand over and follow up,thin,Return to work present; impairment rating and what the employer may know absent. Added.
+"Public health, travel and occupational medicine",who qualifies,thin,"Transplant referral, scarce vaccine and compensation present; bird flu vaccine for exposed workers absent. Added."
+"Public health, travel and occupational medicine",goals of care,thin,Crisis standards and allocation only; nothing on dying abroad or visits in isolation. Two added.
+Pulmonology and sleep,prevent and screen,thin,Only lung cancer CT and Down syndrome sleep testing; no family fibrosis or transplant mold prevention
+Pulmonology and sleep,triage and urgency,thin,"Eight rows, none for a dangerously sleepy driver or a transplant recipient with falling lung tests"
+Pulmonology and sleep,choose a test,covered,"Breathing tests, sleep studies, biopsy routes and scans are well mapped"
+Pulmonology and sleep,interpret an unclear result,covered,"Borderline spirometry, PET, biopsy, pleural fluid and automated sleep scoring are present"
+Pulmonology and sleep,diagnose,covered,Strong for lung scarring and bleeding; chronic lung aspergillosis was absent and is added
+Pulmonology and sleep,risk and prognosis,thin,"Seven rows, mostly clots and nodules; none for fibrosis, pleural infection, asthma or readmission"
+Pulmonology and sleep,choose a treatment,covered,"Largest group, with current drugs, devices and surgery"
+Pulmonology and sleep,"dose, deliver and time",covered,"Oxygen, inhaler device, steroid and antibiotic length, and CPAP pressure setting are present"
+Pulmonology and sleep,monitor,covered,"Side effects, treatment failure and device problems are present across main diseases"
+Pulmonology and sleep,stop or step down,covered,"Asthma, CPAP, inhaled steroid and mycobacterial drugs covered; sarcoidosis and child oxygen added"
+Pulmonology and sleep,place of care,covered,"Asthma, COPD, clots, pneumonia and high carbon dioxide each have one"
+Pulmonology and sleep,hand over and follow up,thin,Mostly transplant referral; missed nodule scans and support after COPD discharge were absent
+Pulmonology and sleep,who qualifies,covered,"Valves, transplant, biologics, nerve stimulators and home ventilation are covered"
+Pulmonology and sleep,goals of care,covered,COPD and ventilator choices present; intubation and early palliative care in fibrosis added
+Radiology,prevent and screen,thin,"Only 4 rows, all breast or liver; lung interval, risk-score breast MRI and stopping high-risk MRI added"
+Radiology,triage and urgency,covered,"Worklist rows sit in stage 4; choosing between two interventional emergencies was absent, now added"
+Radiology,choose a test,covered,"Broad by body part; bowel disease, incomplete colonoscopy and metalwork infection were absent, now added"
+Radiology,interpret an unclear result,covered,"Largest group; CT colonography polyps and software disagreement were absent, now added"
+Radiology,diagnose,covered,"Brain, lung, liver, breast, bone and bowel look-alikes are present"
+Radiology,risk and prognosis,thin,"10 rows, mostly staging or treatment fit; eight on outcome risk added"
+Radiology,choose a treatment,covered,"Drainage, ablation, embolization, vein, dialysis and radioligand choices are present"
+Radiology,"dose, deliver and time",covered,"Contrast, sedation, radioiodine and protocol rows present; high glucose before PET and skin dose limit added"
+Radiology,monitor,covered,"Drains, shunts, filters, access and tumor response are present; MRI in place of repeated CT added"
+Radiology,stop or step down,thin,"Lung nodule scans, drains and filters only; stopping high-risk breast MRI added"
+Radiology,place of care,thin,Radioiodine and contrast reactions only; bed level and transfer for embolization added
+Radiology,hand over and follow up,covered,"Critical results, missed follow-up and discrepancies present; going home after organ biopsy added"
+Radiology,who qualifies,covered,"Lutetium, radioembolization, shunt and amyloid PET rows present; poor kidney function before lutetium added"
+Radiology,goals of care,thin,"Two rows only; draining cancer jaundice, futile rescue shunt and stopping breast MRI added"
+Rehabilitation medicine,prevent and screen,covered,"Clots, bone loss, hips, skin, dysreflexia and contracture-related prevention all present."
+Rehabilitation medicine,triage and urgency,covered,"Dysreflexia, pump failure, breathing weakness, cord compression and sepsis present."
+Rehabilitation medicine,choose a test,covered,"Needle studies, imaging, swallow, gait, bladder and sleep tests present."
+Rehabilitation medicine,interpret an unclear result,covered,"Needle study, urine bacteria, visual field and consciousness exam conflicts present."
+Rehabilitation medicine,diagnose,covered,Main mimics present; hidden awareness in locked-in state was absent. Added.
+Rehabilitation medicine,risk and prognosis,thin,"Only 11 of 246 rows; walking, falls, wound, bladder and transfer risk absent. Eight added."
+Rehabilitation medicine,choose a treatment,covered,"Strongest area; brain injury sleep, poststroke fatigue and trigger points were absent. Added."
+Rehabilitation medicine,"dose, deliver and time",covered,"Toxin dosing, therapy dose, splints, seating and mobilization timing present."
+Rehabilitation medicine,monitor,covered,"Liver tests, bladder pressure, failed toxin response and therapy safety present."
+Rehabilitation medicine,stop or step down,thin,"Clot, bone and tone drugs present; stopping nerve pain drugs was absent. Added."
+Rehabilitation medicine,place of care,covered,"Rehab hospital, nursing facility, long-term acute care, ICU and transfer present."
+Rehabilitation medicine,hand over and follow up,covered,"Work, driving, school and home present; lifelong cord injury recall was absent. Added."
+Rehabilitation medicine,who qualifies,thin,"Pumps, pacing, implants and exoskeletons present; trial entry for spinal stimulators absent. Added."
+Rehabilitation medicine,goals of care,thin,Ventilator refusal and risk feeding present; palliative care alongside rehab absent. Added.
+Rheumatology,prevent and screen,covered,"Eye, lung, heart, clot, fetal and vaccine screening all present."
+Rheumatology,triage and urgency,thin,Patient-side triage present; sorting incoming referrals was absent. Added.
+Rheumatology,choose a test,covered,"Joint, artery, kidney, muscle and antibody testing choices are broad."
+Rheumatology,interpret an unclear result,covered,"ANCA, MRI edema, enzyme and tuberculosis results covered."
+Rheumatology,diagnose,covered,Mimics well covered; relapsing polychondritis and sterile bone inflammation were absent. Added.
+Rheumatology,risk and prognosis,thin,Only one of 252 rows was stage 5. Seven added.
+Rheumatology,choose a treatment,covered,"First, second and rescue drugs present for nearly every major disease."
+Rheumatology,"dose, deliver and time",covered,"Steroid, allopurinol, hydroxychloroquine, vaccine timing and heparin bridging present."
+Rheumatology,monitor,covered,"Blood tests, drug levels, imaging and failed response present."
+Rheumatology,stop or step down,covered,Tapering present for most chronic diseases; children included.
+Rheumatology,place of care,thin,Emergency admission present; infusion site and admission for disabling flares were absent. Added.
+Rheumatology,hand over and follow up,thin,Only four rows; none on hospital discharge after severe disease. One added.
+Rheumatology,who qualifies,thin,"Stem cell, lung transplant and cell therapy present; kidney transplant after lupus absent. Added."
+Rheumatology,goals of care,thin,Pregnancy and frailty present; palliative care and intensive care limits absent. Two added.
+Toxicology and poisoning,prevent and screen,thin,Only 2 rows before; safe home storage for take-home methadone and household lead testing now added
+Toxicology and poisoning,triage and urgency,covered,"26 rows: home or hospital, decontamination, rescue safety and mass exposure"
+Toxicology and poisoning,choose a test,covered,"18 rows across levels, ECG, imaging and metals"
+Toxicology and poisoning,interpret an unclear result,covered,"Nomogram limits, osmol gap, arsenic speciation, post-antibody digoxin and workplace tests present"
+Toxicology and poisoning,diagnose,covered,"Toxic syndromes, withdrawal look-alikes, shared outbreaks and metformin lactate present"
+Toxicology and poisoning,risk and prognosis,thin,"26 rows were nearly all admit or discharge; outlook after carbon monoxide, methanol and opioid overdose now added"
+Toxicology and poisoning,choose a treatment,covered,"111 rows; missing hydroxychloroquine, barbiturate and blood thinner overdose now added"
+Toxicology and poisoning,"dose, deliver and time",covered,"Acetylcysteine, antivenom, insulin, naloxone, atropine and digoxin antibody dosing present"
+Toxicology and poisoning,monitor,covered,"Levels, rebound, recurrence and failed first treatment present"
+Toxicology and poisoning,stop or step down,thin,"Acetylcysteine, fomepizole and vitamin K only; insulin, deferoxamine and bicarbonate stopping now added"
+Toxicology and poisoning,place of care,covered,"Home, ward, ICU and transfer across most poisons; tricyclics and pesticides in adults now added"
+Toxicology and poisoning,hand over and follow up,thin,"14 rows, mostly discharge; heart follow-up after carbon monoxide and restarting digoxin now added"
+Toxicology and poisoning,who qualifies,thin,"Dialysis, hyperbaric and heart-lung support present; lung transplant and organ donation after poisoning now added"
+Toxicology and poisoning,goals of care,thin,Two rows before; prior no-resuscitation order and deep methanol coma now added
+Urology,prevent and screen,covered,"Prostate testing start, interval and stop present; syndrome-based Wilms tumor screening present too."
+Urology,triage and urgency,covered,"Torsion, priapism, sepsis and injury strong; referral sorting and fever after bladder removal were absent. Added."
+Urology,choose a test,covered,Broad; blood in semen and inherited testing in kidney cancer were absent. Added.
+Urology,interpret an unclear result,covered,"Urine cells, tumor markers, biopsy slides and MRI present; repeat testing for lasting microscopic blood added."
+Urology,diagnose,thin,"Few rows name a cause; most diagnosis sits inside triage and test rows, which suits a surgical field."
+Urology,risk and prognosis,thin,"Only 6 of 256 rows. Ten added across cancer, kidney injury, kidney function and transplant."
+Urology,choose a treatment,covered,"Half of all rows; bladder stones, bladder exstrophy and bowel-to-bladder fistula were missing. Added."
+Urology,"dose, deliver and time",covered,"Radiation plan, node removal, instillation timing, blood thinner and antibiotic timing present."
+Urology,monitor,covered,"Cystoscopy interval, surveillance changes, device faults and stone fragments present."
+Urology,stop or step down,covered,"Reflux antibiotic, testosterone, scans and PSA stopping present; stopping a prostate drug added."
+Urology,place of care,thin,Emergency admission present; transfer and same-day discharge after surgery were sparse. Four added.
+Urology,hand over and follow up,covered,Fifteen rows; discharge plan after bladder removal was absent. Added.
+Urology,who qualifies,thin,Device and drug choices present; kidney transplant with bladder disease or watched prostate cancer absent. Added.
+Urology,goals of care,covered,"Blocked kidneys, resistant prostate cancer, penile cancer and frail older men present."

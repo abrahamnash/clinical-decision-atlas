@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dermatology.md)
 
-**248 decisions across 48 clinical problems.** Open a problem to see its decisions, in order of care.
+**270 decisions across 56 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 177 · 🔺 AI informs, physician decides: 71
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 193 · 🔺 AI informs, physician decides: 76
 
-AI could help a physician with 244 of these. The other 4 rest on human judgment.
+AI could help a physician with 266 of these. The other 4 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -125,7 +125,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Actinic keratosis</b> (3)</summary>
+<summary><b>Actinic keratosis</b> (4)</summary>
 
 **🟡 Biopsy a rough scaly lower lip or treat the whole lip first?**
 
@@ -135,6 +135,15 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAD: cutaneous squamous cell carcinoma
 - <sub>`dermat-079`, reviewed by an AI specialist</sub>
+
+**🟡 Leave actinic keratoses untreated in a frail older person?**
+
+- *When:* Risk and prognosis
+- *Options:* Leave and return if a spot grows, bleeds or hurts / Treat only thick or sore spots / Treat the whole area
+- *It depends on:* life expectancy, past squamous skin cancer, thick or sore spots, lip or ear site, immune suppression, distress from treatment
+- *AI today:* Early research
+- *Guidance to check:* AAD: actinic keratosis
+- <sub>`dermat-261`, draft</sub>
 
 **🟡 Treat the whole sun-damaged area, or freeze only the visible actinic keratoses?**
 
@@ -159,7 +168,16 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Atopic dermatitis</b> (13)</summary>
+<summary><b>Atopic dermatitis</b> (14)</summary>
+
+**🟦 Start daily moisturizer from birth in a baby at high risk of eczema?**
+
+- *When:* Prevent and screen
+- *Options:* Daily moisturizer from the first weeks / Moisturizer only if skin is dry / Usual bathing and early review if a rash appears
+- *It depends on:* parent or sibling with eczema, dry skin, preterm birth, skin infection, food allergy in the family, cost and effort
+- *AI today:* Early research
+- *Guidance to check:* AAP: atopic dermatitis
+- <sub>`dermat-264`, draft</sub>
 
 **🔺 Start antivirals at once for painful punched-out sores spreading over eczema?**
 
@@ -291,7 +309,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Autoimmune blistering disease</b> (10)</summary>
+<summary><b>Autoimmune blistering disease</b> (11)</summary>
 
 **🔺 Stop vancomycin when a hospital patient breaks out in tense blisters?**
 
@@ -319,6 +337,15 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`dermat-007`, reviewed by an AI specialist</sub>
+
+**🟡 Accept a negative immunofluorescence biopsy when pemphigoid still looks likely?**
+
+- *When:* Diagnose
+- *Options:* Repeat the biopsy beside a fresh lesion / Add blood antibody tests / Treat as pemphigoid while repeating tests / Look for another diagnosis
+- *It depends on:* biopsy site and transport fluid, blood antibody result, routine biopsy findings, steroid use before biopsy, age, blisters or itch alone
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`dermat-270`, draft</sub>
 
 **🟡 Start dapsone for dermatitis herpetiformis, or rely on a gluten-free diet?**
 
@@ -390,13 +417,13 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Birthmarks and genetic skin disease</b> (5)</summary>
+<summary><b>Birthmarks and genetic skin disease</b> (6)</summary>
 
-**🟡 Image the brain, heart or spine of a baby with a large segmental hemangioma?**
+**🟡 Scan the spine and pelvis of a baby with a large hemangioma over the lower back or buttocks?**
 
 - *When:* Choose tests
-- *Options:* MRI of brain and neck vessels plus heart ultrasound and eye exam first / Spine MRI and pelvic ultrasound for lower-body lesions / Start propranolol cautiously while imaging is arranged / No imaging for a small localized lesion
-- *It depends on:* face or lower back and genital site, size over five centimeters, heart murmur or weak leg pulses, eye findings, skin dimple or tuft over the spine, propranolol planned
+- *Options:* Ultrasound of spine and pelvis first / Spine and pelvis MRI / Ultrasound now, MRI later / No imaging for a small lesion off the midline
+- *It depends on:* crosses the midline, size and segment pattern, skin dimple or tuft, age in weeks, leg movement or bowel and bladder signs, genital or anal changes
 - *AI today:* Early research
 - *Guidance to check:* AAP: infantile hemangiomas
 - *Documents:* [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019)
@@ -442,10 +469,20 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *Documents:* [Consensus Statement for the Management and Treatment of Port-Wine Birthmarks in Sturge-Weber…](https://doi.org/10.1001/jamadermatol.2020.4226) (2021)
 - <sub>`dermat-101`, reviewed by an AI specialist</sub>
 
+**🟡 Start retinoid tablets for a child with severe inherited scaling skin?**
+
+- *When:* Choose treatment
+- *Options:* Moisturizers and bathing only / Retinoid cream on limited areas / Retinoid tablets with regular checks / Clinical trial
+- *It depends on:* gene type, painful cracks or tight skin, overheating, bone growth, blood fats and liver tests, pregnancy potential
+- *AI today:* Early research
+- *Guidance to check:* Pediatric Dermatology Research Alliance: retinoids in ichthyosis
+- *Documents:* [Consensus recommendations for the use of retinoids in ichthyosis and other disorders of…](https://doi.org/10.1111/pde.14408) (2021)
+- <sub>`dermat-273`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Cancer drug rash</b> (1)</summary>
+<summary><b>Cancer drug rash</b> (2)</summary>
 
 **🟡 Start an antibiotic pill before an EGFR-blocking cancer drug causes its acne-like rash?**
 
@@ -455,6 +492,15 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Oncology Nursing Society: cancer treatment skin toxicity; NCCN: non-small cell lung cancer
 - <sub>`dermat-102`, reviewed by an AI specialist</sub>
+
+**🟡 Hold or lower a cancer drug when palms and soles turn red and painful?**
+
+- *When:* Monitor
+- *Options:* Continue with urea cream, steroid cream and padding / Hold until better, then same dose / Hold, then lower the dose / Change drug
+- *It depends on:* drug and dose, trouble walking or gripping, blisters or peeling, fever or infection, cure or control as aim, past dose cuts
+- *AI today:* Early research
+- *Guidance to check:* Oncology Nursing Society: cancer treatment skin toxicity; FDA: capecitabine label
+- <sub>`dermat-276`, draft</sub>
 
 </details>
 
@@ -654,7 +700,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 - *When:* Dose and deliver
 - *Options:* Keep the dose within the weight limit / Lower slowly and watch the skin / Measure a blood level first / Change drug if the eye doctor confirms damage
-- *It depends on:* dose for body weight, years of use, kidney function, latest eye test, past flares on a lower dose, blood drug level
+- *It depends on:* dose for body weight, years of use, kidney function, tamoxifen use, latest eye test, past flares on a lower dose, blood drug level
 - *AI today:* Early research
 - *Guidance to check:* ACR/AAD/RDS/AAO: hydroxychloroquine and retinal toxicity
 - *Documents:* [American College of Rheumatology, American Academy of Dermatology, Rheumatologic Dermatology…](https://doi.org/10.1002/art.41683) (2021)
@@ -720,6 +766,20 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Erythema multiforme</b> (1)</summary>
+
+**🟡 Give daily antiviral pills for erythema multiforme that keeps coming back?**
+
+- *When:* Choose treatment
+- *Options:* Daily antiviral for months / Treat each attack with steroid cream or rinse / Change to another immune or anti-inflammatory drug when antivirals fail
+- *It depends on:* attacks per year, cold sores before attacks, mouth or eye sores, kidney function, recent cough or new drug, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`dermat-271`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Excess sweating and hair</b> (2)</summary>
 
 **🟡 Which hormone tests for a woman with excess facial hair?**
@@ -758,7 +818,21 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hair loss</b> (9)</summary>
+<summary><b>Filler injection injury</b> (1)</summary>
+
+**🔺 Inject hyaluronidase now when skin turns white or mottled after a filler?**
+
+- *When:* Triage
+- *Options:* Hyaluronidase now and repeat until color returns / Hyaluronidase plus emergency eye or stroke transfer / Emergency transfer when the filler cannot be dissolved
+- *It depends on:* minutes since injection, filler type, severe pain, slow skin refill, vision change, weakness or speech trouble
+- *AI today:* Early research
+- *Guidance to check:* ASDS: injectable filler adverse events; FDA: dermal fillers
+- <sub>`dermat-266`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hair loss</b> (10)</summary>
 
 **🟡 Treat scarring scalp hair loss the same day, before the biopsy result returns?**
 
@@ -777,6 +851,15 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`dermat-017`, reviewed by an AI specialist</sub>
+
+**🟡 Offer an oral JAK inhibitor for severe patchy hair loss to an adult with heart or clot risks?**
+
+- *When:* Risk and prognosis
+- *Options:* Steroid injections or contact immunotherapy / Another systemic drug such as dupilumab with eczema or low-dose oral minoxidil if the heart allows / JAK inhibitor only after specialist review finds the risks acceptable, with a review date / Wig and support without a drug
+- *It depends on:* age over 65 and smoking, past heart attack or stroke, past clot or estrogen use, past cancer, serious infection or tuberculosis, eczema or other atopy, percent scalp loss and distress
+- *AI today:* Early research
+- *Guidance to check:* FDA: JAK inhibitor boxed warnings; US expert panel: severe alopecia areata
+- <sub>`dermat-259`, draft</sub>
 
 **🔺 Give an oral JAK inhibitor off label to a child under 12 with near-total hair loss?**
 
@@ -933,6 +1016,21 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Infantile hemangioma</b> (1)</summary>
+
+**🟡 Send a baby with a hemangioma to a specialist within days, or recheck in clinic?**
+
+- *When:* Triage
+- *Options:* Specialist visit within days / Specialist photo review first / Recheck in clinic within weeks / Reassure
+- *It depends on:* age in weeks, near eye or nose or lip or diaper area, size, fast growth, open sore, number of lesions
+- *AI today:* Validated tools
+- *Guidance to check:* AAP: infantile hemangiomas
+- *Documents:* [The Infantile Hemangioma Referral Score: A Validated Tool for Physicians](https://doi.org/10.1542/peds.2019-1628) (2020); [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019)
+- <sub>`dermat-265`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Itch or rash in pregnancy</b> (1)</summary>
 
 **🔺 Measure bile acids or take a skin biopsy for severe itch in late pregnancy?**
@@ -1046,7 +1144,31 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Melanoma</b> (18)</summary>
+<summary><b>Light therapy</b> (2)</summary>
+
+**🟡 Lower, hold or restart the light dose after missed sessions or a burn?**
+
+- *When:* Dose and deliver
+- *Options:* Repeat the last dose / Lower the dose / Hold until redness clears / Start again from the first dose
+- *It depends on:* days since last session, redness and pain, last dose given, skin type, new light-sensitizing drug, lamp type
+- *AI today:* Early research
+- *Guidance to check:* AAD/NPF: psoriasis phototherapy
+- <sub>`dermat-274`, draft</sub>
+
+**🟡 Prescribe a home light unit for psoriasis, or clinic visits?**
+
+- *When:* Dose and deliver
+- *Options:* Home unit with guided dosing / Clinic sessions / Start in clinic, then move home
+- *It depends on:* distance and work hours, able to follow a schedule, past skin cancer, light-sensitizing drugs, body area, insurance cover
+- *AI today:* Early research
+- *Guidance to check:* AAD/NPF: psoriasis phototherapy
+- *Documents:* [Home- vs Office-Based Narrowband UV-B Phototherapy for Patients With Psoriasis: The LITE…](https://doi.org/10.1001/jamadermatol.2024.3897) (2024)
+- <sub>`dermat-275`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Melanoma</b> (19)</summary>
 
 **🟡 Offer inherited gene testing to a person with melanoma in the family?**
 
@@ -1080,7 +1202,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🔺 Do a sentinel node biopsy for melanoma in a frail older person?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Sentinel node biopsy with the wide excision / Wide excision plus node ultrasound follow-up / Wide excision and exams only
 - *It depends on:* Breslow depth and ulceration, life expectancy, fitness for drug treatment if positive, anesthesia risk, swollen nodes on exam or ultrasound, patient wishes
 - *AI today:* Validated tools
@@ -1090,13 +1212,23 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Order a gene expression risk test on a newly removed early melanoma?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Skip the test and use stage / Order before deciding on sentinel node biopsy / Order after to help set follow-up
 - *It depends on:* Breslow depth and ulceration, sentinel node plan or result, stage, patient age, would the result change care, cost to patient
 - *AI today:* Early research
 - *Guidance to check:* AAD: melanoma; NCCN: cutaneous melanoma
 - *Documents:* [Guidelines of care for the management of primary cutaneous melanoma](https://doi.org/10.1016/j.jaad.2018.08.055) (2019); [Expert Consensus on the Use of Prognostic Gene Expression Profiling Tests for the Management…](https://doi.org/10.1007/s13555-022-00709-x) (2022)
 - <sub>`dermat-146`, reviewed by an AI specialist</sub>
+
+**🔺 Is relapse risk high enough for drugs after surgery when the sentinel node deposit is tiny?**
+
+- *When:* Risk and prognosis
+- *Options:* Node ultrasound and exams without drugs / Anti-PD-1 for one year / BRAF-targeted pills if the tumor has the change
+- *It depends on:* deposit size, Breslow depth and ulceration, number of positive nodes, BRAF status, autoimmune disease, view of lasting side effects
+- *AI today:* Early research
+- *Guidance to check:* ASCO: systemic therapy for melanoma; NCCN: cutaneous melanoma
+- *Documents:* [Systemic Therapy for Melanoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.01136) (2023)
+- <sub>`dermat-263`, draft</sub>
 
 **🔺 Amputate the digit or save it for melanoma under the nail?**
 
@@ -1259,7 +1391,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Do sentinel node biopsy and whole-body imaging before treating a new Merkel cell carcinoma?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Sentinel node biopsy plus PET-CT / Imaging only then radiation to nodes / Excision alone
 - *It depends on:* tumor size, palpable nodes, head and neck site, immune suppression, polyomavirus antibody status, fitness for surgery
 - *AI today:* Early research
@@ -1329,8 +1461,8 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 **🔺 Call a surgeon tonight for skin infection with pain out of proportion?**
 
 - *When:* Triage
-- *Options:* Surgical exploration now / Surgeon at bedside plus urgent CT / Antibiotics with hourly recheck
-- *It depends on:* pain beyond the redness, speed of spread, dusky skin or blisters, blood pressure and lactate, diabetes, crackling
+- *Options:* Antibiotics and surgical exploration now / Antibiotics, surgeon at bedside and urgent CT if stable / Antibiotics with marked edges and hourly recheck when signs are weak
+- *It depends on:* pain beyond the redness, speed of spread, dusky skin or blisters, blood pressure and lactate, diabetes or immune suppression, crackling
 - *AI today:* Early research
 - *Guidance to check:* IDSA: skin and soft tissue infections
 - *Documents:* [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014…](https://doi.org/10.1093/cid/ciu444) (2014); [Necrotizing soft-tissue infections survival guide in adult patients: A position statement by…](https://doi.org/10.1097/ta.0000000000004833) (2026)
@@ -1353,7 +1485,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Psoriasis</b> (17)</summary>
+<summary><b>Psoriasis</b> (18)</summary>
 
 **🟡 Refer a person with psoriasis and joint pain to rheumatology?**
 
@@ -1367,7 +1499,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Check heart risk in the skin clinic for a person with moderate to severe psoriasis?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Measure in clinic and start treatment / Measure and send results to primary care / Ask primary care to do all of it / Refer to preventive cardiology
 - *It depends on:* age, blood pressure, cholesterol, A1c or glucose, smoking, body area affected
 - *AI today:* Early research
@@ -1377,7 +1509,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Start a biologic for psoriasis when a blood test shows past hepatitis B?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Start and repeat virus DNA and liver tests / Start with antiviral prevention / Liver specialist first / Use light therapy or acitretin instead
 - *It depends on:* surface antigen, core antibody, virus DNA level, liver enzymes, planned drug class, other immune suppression
 - *AI today:* Early research
@@ -1387,7 +1519,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Test for tuberculosis before or during an interleukin-17 or interleukin-23 blocker?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* No routine test, only ask about risk / Baseline test only / Test at baseline and after new exposure / Chest X-ray and specialist review for a positive test
 - *It depends on:* past tuberculosis or known exposure, country of birth or long travel, other immune suppression, earlier test results, drug class, insurer rule
 - *AI today:* Early research
@@ -1395,10 +1527,19 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *Documents:* [Joint position statement from the National Psoriasis Foundation Medical Board and the…](https://doi.org/10.1016/j.jaad.2025.11.033) (2026)
 - <sub>`dermat-033`, reviewed by an AI specialist</sub>
 
+**🔺 Start a biologic for severe psoriasis in a person treated for cancer in recent years?**
+
+- *When:* Risk and prognosis
+- *Options:* Light therapy, acitretin or apremilast first / Interleukin-17 or interleukin-23 blocker with oncologist agreement / Creams only until relapse risk falls
+- *It depends on:* cancer type and stage, years since treatment ended, relapse risk, cancer drugs now, psoriasis severity and joint disease, oncologist's view
+- *AI today:* Early research
+- *Guidance to check:* AAD/NPF: psoriasis biologics
+- <sub>`dermat-258`, draft</sub>
+
 **🟡 Move from creams to an injected biologic, an oral targeted drug or light therapy for psoriasis?**
 
 - *When:* Choose treatment
-- *Options:* Injected biologic / Oral targeted drug / Light therapy / Methotrexate
+- *Options:* Stay on better creams / Light therapy / Injected biologic / Oral targeted drug or methotrexate
 - *It depends on:* body area, scalp or palm or genital sites, joint disease, inflammatory bowel disease, infection risk, pregnancy plans
 - *AI today:* Early research
 - *Guidance to check:* AAD/NPF: psoriasis treatment; FDA: icotrokinra label
@@ -1834,7 +1975,21 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Severe drug rash</b> (7)</summary>
+<summary><b>Seborrheic dermatitis</b> (1)</summary>
+
+**🟡 Which next treatment for face or scalp flaking that returns after antifungal shampoo?**
+
+- *When:* Choose treatment
+- *Options:* Antifungal cream or shampoo on a schedule / Short course of weak steroid / Roflumilast foam / Calcineurin inhibitor cream
+- *It depends on:* age, face or scalp or chest, hair type and washing routine, HIV or Parkinson disease, steroid use so far, psoriasis or ringworm excluded
+- *AI today:* Early research
+- *Guidance to check:* FDA: roflumilast foam label
+- <sub>`dermat-272`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Severe drug rash</b> (8)</summary>
 
 **🔺 Admit a patient with many blistering fixed drug spots as if it were Stevens-Johnson syndrome?**
 
@@ -1867,13 +2022,22 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🔺 Which organ tests beyond liver and kidney for a drug rash with eosinophilia?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat basic blood and urine tests / Add ECG, troponin and heart ultrasound / Add herpesvirus blood tests / Add chest imaging and pancreas tests
 - *It depends on:* chest pain or breathlessness, blood pressure, culprit drug, eosinophil count, belly pain, headache or confusion
 - *AI today:* Early research
 - *Guidance to check:* International DRESS expert consensus: drug reaction with eosinophilia
 - *Documents:* [Management of Adult Patients With Drug Reaction With Eosinophilia and Systemic Symptoms: A…](https://doi.org/10.1001/jamadermatol.2023.4450) (2024)
 - <sub>`dermat-199`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient with drug rash and eosinophilia to intensive care or a transplant center?**
+
+- *When:* Risk and prognosis
+- *Options:* Intensive care here / Transfer to a liver transplant center / Ward care with daily organ tests and set triggers to move
+- *It depends on:* clotting test and bilirubin, confusion, troponin and heart ultrasound, blood pressure, oxygen level, urine output
+- *AI today:* Early research
+- *Guidance to check:* International DRESS expert consensus: drug reaction with eosinophilia
+- <sub>`dermat-262`, draft</sub>
 
 **🔺 Treat drug rash with eosinophilia with strong creams alone, or whole-body steroids?**
 
@@ -1964,7 +2128,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Skin basal and squamous cancer</b> (21)</summary>
+<summary><b>Skin basal and squamous cancer</b> (24)</summary>
 
 **🟡 Start nicotinamide tablets for a person who keeps getting sun-related skin cancers?**
 
@@ -1997,7 +2161,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Order an MRI for a face squamous cancer that has invaded nerves?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* MRI of the face nerves and skull base / CT of face and nodes / Both MRI and CT / No scan, close exams
 - *It depends on:* nerve width under the microscope, numbness or weakness or pain, named nerve nearby, recurrent tumor, depth, MRI safety and kidney function
 - *AI today:* Early research
@@ -2007,13 +2171,33 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 **🟡 Stage the lymph nodes in high-risk squamous skin cancer when none are felt?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Exam only / Ultrasound or CT of nodes / Sentinel node biopsy
 - *It depends on:* tumor diameter, depth, nerve invasion, poor differentiation, ear or lip site, immune suppression
 - *AI today:* Validated tools
 - *Guidance to check:* AAD: cutaneous squamous cell carcinoma; NCCN: squamous cell skin cancer
 - *Documents:* [Consensus Guidelines for Staging and Surveillance Imaging in Cutaneous Squamous Cell Carcinoma](https://doi.org/10.1001/jamadermatol.2026.2163) (2026); [Guidelines of care for the management of cutaneous squamous cell carcinoma](https://doi.org/10.1016/j.jaad.2017.10.007) (2018)
 - <sub>`dermat-044`, reviewed by an AI specialist</sub>
+
+**🟡 Is a new transplant recipient's skin cancer risk high enough for a full skin exam this year?**
+
+- *When:* Risk and prognosis
+- *Options:* Exam this year / Exam in the next few years / Sun protection and self-checks, exam if something changes
+- *It depends on:* past skin cancer, skin tone and ancestry, age at transplant, sex, heart or lung transplant, years since transplant
+- *AI today:* Validated tools
+- *Guidance to check:* International Immunosuppression and Transplant Skin Cancer Collaborative: skin cancer screening
+- *Documents:* [Skin Cancer Surveillance Program for Solid Organ Transplant Recipients](https://doi.org/10.1001/jamadermatol.2025.3890) (2025)
+- <sub>`dermat-256`, draft</sub>
+
+**🟡 Order a gene expression test to judge spread risk in a high-risk squamous skin cancer?**
+
+- *When:* Risk and prognosis
+- *Options:* Use stage or a clinical risk calculator alone / Order before deciding on radiation / Order to set the scan and visit schedule
+- *It depends on:* tumor diameter and depth, nerve invasion, poor differentiation, immune suppression, clear margins, would the result change care
+- *AI today:* Early research
+- *Guidance to check:* NCCN: squamous cell skin cancer
+- *Documents:* [Evaluating the Clinical Efficacy, Utility, and Role of the 40-Gene Expression Profiling Test…](https://doi.org/10.36849/JDD.9901) (2026)
+- <sub>`dermat-257`, draft</sub>
 
 **🔺 Add immunotherapy after surgery and radiation for high-risk squamous skin cancer?**
 
@@ -2154,7 +2338,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 **🟡 Stop or space out a hedgehog inhibitor when cramps and taste loss set in?**
 
 - *When:* Monitor
-- *Options:* Planned drug breaks / Stop and watch / Stop and remove or radiate what is left / Switch to cemiplimab
+- *Options:* Continue with cramp and nutrition care / Planned drug breaks / Stop, then watch or remove or radiate what is left / Switch to cemiplimab
 - *It depends on:* tumor response so far, weight loss, cramp severity, months on drug, one tumor or Gorlin syndrome, surgery now possible
 - *AI today:* Early research
 - *Guidance to check:* NCCN: basal cell skin cancer; FDA: vismodegib and sonidegib labels
@@ -2169,6 +2353,16 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *Guidance to check:* AAD: basal cell carcinoma; AAD: cutaneous squamous cell carcinoma
 - *Documents:* [Guidelines of care for the management of basal cell carcinoma](https://doi.org/10.1016/j.jaad.2017.10.006) (2018); [Guidelines of care for the management of cutaneous squamous cell carcinoma](https://doi.org/10.1016/j.jaad.2017.10.007) (2018)
 - <sub>`dermat-219`, reviewed by an AI specialist</sub>
+
+**🟡 Scan regularly after a squamous skin cancer is removed when spread risk is high?**
+
+- *When:* Hand over and follow up
+- *Options:* Skin and node exams only / Node ultrasound every few months / CT or PET-CT every few months for a set period
+- *It depends on:* stage and predicted spread risk, nerve invasion, immune suppression, head and neck site, radiation given, kidney function for contrast
+- *AI today:* Validated tools
+- *Guidance to check:* NCCN: squamous cell skin cancer
+- *Documents:* [Consensus Guidelines for Staging and Surveillance Imaging in Cutaneous Squamous Cell Carcinoma](https://doi.org/10.1001/jamadermatol.2026.2163) (2026); [Personalised decision making to predict absolute metastatic risk in cutaneous squamous cell…](https://doi.org/10.1016/j.eclinm.2023.102150) (2023)
+- <sub>`dermat-277`, draft</sub>
 
 </details>
 
@@ -2244,7 +2438,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Skin T-cell lymphoma</b> (7)</summary>
+<summary><b>Skin T-cell lymphoma</b> (8)</summary>
 
 **🔺 Give antibiotics now when skin lymphoma suddenly turns red, weepy and painful?**
 
@@ -2264,6 +2458,15 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *Guidance to check:* NCCN: primary cutaneous lymphomas
 - *Documents:* [Cutaneous T-cell lymphomas and dupilumab for atopic dermatitis: A systematic review and expert…](https://doi.org/10.1111/jdv.70407) (2026)
 - <sub>`dermat-051`, reviewed by an AI specialist</sub>
+
+**🟡 Scan for node or organ spread when mycosis fungoides is first diagnosed?**
+
+- *When:* Risk and prognosis
+- *Options:* Skin and node exam with blood tests only / Add CT or PET-CT / Add scan plus biopsy of an enlarged node
+- *It depends on:* skin area covered, plaques or tumors, enlarged nodes, lymphoma cells in blood, large-cell change, hair follicle type
+- *AI today:* Early research
+- *Guidance to check:* NCCN: primary cutaneous lymphomas
+- <sub>`dermat-260`, draft</sub>
 
 **🔺 Refer for donor stem cell transplant in advanced skin lymphoma, and how soon?**
 
@@ -2318,16 +2521,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Skin vasculitis</b> (4)</summary>
-
-**🔺 Start treatment for suspected calciphylaxis before the biopsy result in a dialysis patient?**
-
-- *When:* Triage
-- *Options:* Stop warfarin, start sodium thiosulfate and pain and wound care now / Deep biopsy first, then treat / Treat as infection or vasculitis while tests return / Comfort-focused care after discussion
-- *It depends on:* painful hard plaques or black crusts, dialysis or kidney function, warfarin use, calcium and phosphate and parathyroid levels, infection signs, wound size and site
-- *AI today:* Early research
-- *Guidance to check:* Local policy
-- <sub>`dermat-232`, reviewed by an AI specialist</sub>
+<summary><b>Skin vasculitis</b> (3)</summary>
 
 **🔺 Treat branching purple or black skin patches as a clotting emergency tonight?**
 
@@ -2359,7 +2553,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Stevens-Johnson syndrome</b> (6)</summary>
+<summary><b>Stevens-Johnson syndrome</b> (7)</summary>
 
 **🔺 Protect the airway early in Stevens-Johnson syndrome with severe mouth and throat sores?**
 
@@ -2384,7 +2578,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 **🔺 Get eye and genital exams on day one of Stevens-Johnson syndrome without symptoms there?**
 
 - *When:* Choose tests
-- *Options:* Eye and genital specialist exams today / Eye exam today and bedside genital check / Transfer where both are available / Call only if symptoms start
+- *Options:* Eye and genital specialist exams today / Eye exam today and bedside genital check / Transfer where both are available
 - *It depends on:* eye redness or membranes, able to report pain, sedated or ventilated, genital sores or painful urination, sex and age, specialist on site
 - *AI today:* Early research
 - *Guidance to check:* Society of Dermatology Hospitalists: Stevens-Johnson syndrome supportive care
@@ -2399,6 +2593,16 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAP: Mycoplasma pneumoniae infection
 - <sub>`dermat-237`, reviewed by an AI specialist</sub>
+
+**🔺 Is the chance of death in toxic epidermal necrolysis high enough to discuss limits of care now?**
+
+- *When:* Risk and prognosis
+- *Options:* Full burn or intensive care, talk again in days / Time-limited trial of intensive care with an agreed review / Comfort-focused care if it fits the person's wishes
+- *It depends on:* age, percent of skin detached, heart rate, blood urea and bicarbonate and glucose, cancer, dialysis, known wishes
+- *AI today:* Validated tools
+- *Guidance to check:* Society of Dermatology Hospitalists: Stevens-Johnson syndrome supportive care
+- *Documents:* [SCORTEN and Alternative Models for Predicting In-Hospital Mortality in Stevens-Johnson…](https://doi.org/10.1111/ijd.70790) (2026)
+- <sub>`dermat-255`, draft</sub>
 
 **🔺 Add an immune drug to supportive care for toxic epidermal necrolysis?**
 
@@ -2419,6 +2623,20 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *Guidance to check:* Society of Dermatology Hospitalists: Stevens-Johnson syndrome supportive care
 - *Documents:* [Society of Dermatology Hospitalists supportive care guidelines for the management of…](https://doi.org/10.1016/j.jaad.2020.02.066) (2020)
 - <sub>`dermat-238`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Sun-related rash</b> (1)</summary>
+
+**🟡 Send a person with a repeated sun rash for light testing, or treat first?**
+
+- *When:* Choose tests
+- *Options:* Treat with sun protection and steroid cream first / Lupus antibodies and porphyrin tests / Light and photopatch testing / Stop a suspect drug and recheck
+- *It depends on:* minutes or hours to onset, fading over summer, drugs and sunscreens used, rash under clothing, lupus signs, pain without rash
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`dermat-268`, draft</sub>
 
 </details>
 
@@ -2531,6 +2749,20 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Sweet syndrome</b> (1)</summary>
+
+**🟡 How far to search for blood cancer after a biopsy shows Sweet syndrome?**
+
+- *When:* Choose tests
+- *Options:* Blood count, smear and usual cancer screening / Add bone marrow exam / Add UBA1 gene test in an older man / Stop a suspect drug and repeat counts
+- *It depends on:* anemia or low platelets, age and sex, large red cells, growth factor or other new drug, recent infection or pregnancy, bowel disease
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`dermat-269`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Syphilis rash</b> (1)</summary>
 
 **🟡 Is a rash on the trunk, palms and soles secondary syphilis that should be treated today?**
@@ -2541,6 +2773,20 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* CDC: syphilis
 - <sub>`dermat-067`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Undiagnosed inpatient rash</b> (1)</summary>
+
+**🔺 Transfer an inpatient with a severe unexplained rash, or manage with remote dermatology advice?**
+
+- *When:* Triage
+- *Options:* Stop suspect drugs at once and transfer now to a burn or dermatology center / Stop suspect drugs, same-day remote advice and biopsy here / Stop suspect drugs, next-day remote advice when stable with no danger signs
+- *It depends on:* skin pain and percent of skin detached, mouth or eye sores, fever or unstable vital signs, new drugs in the past 8 weeks, organ tests, immune suppression, photo quality and biopsy on site
+- *AI today:* Early research
+- *Guidance to check:* AAD: teledermatology
+- <sub>`dermat-267`, draft</sub>
 
 </details>
 
@@ -2641,10 +2887,10 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 
 ## Documents behind this page
 
-150 of 248 decisions name a document. When one of these changes, the decisions that use it need another look.
+158 of 270 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 101 documents</summary>
+<summary>See all 108 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2661,17 +2907,18 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 | [Merkel Cell Carcinoma, Version 1.2018, NCCN Clinical Practice Guidelines in Oncology](https://doi.org/10.6004/jnccn.2018.0055) (2018) | NCCN | 4 | AI read the summary |
 | [Practice guidelines for the diagnosis and management of skin and soft tissue infections: 2014 update by the Infectious Diseases Society of America](https://doi.org/10.1093/cid/ciu444) (2014) | IDSA | 4 | AI read the summary |
 | [Society of Dermatology Hospitalists supportive care guidelines for the management of Stevens-Johnson syndrome/toxic epidermal necrolysis in adults](https://doi.org/10.1016/j.jaad.2020.02.066) (2020) | Society of Dermatology Hospitalists | 4 | AI read the summary |
+| [Systemic Therapy for Melanoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.01136) (2023) | ASCO | 4 | AI read the summary |
 | [Canadian Consensus Guidelines for the Management of Vitiligo](https://doi.org/10.1007/s13555-025-01402-5) (2025) | Canadian expert panel | 3 | AI read the summary |
 | [Chronic Pruritus in Dermatological Practice: Recommendations from the SIDeMaST Skin Allergy Study Group](https://doi.org/10.5826/dpc.16s2a7925) (2026) | Italian dermatology society group | 3 | AI read the summary |
+| [Consensus Guidelines for Staging and Surveillance Imaging in Cutaneous Squamous Cell Carcinoma](https://doi.org/10.1001/jamadermatol.2026.2163) (2026) | US multidisciplinary Delphi panel | 3 | AI read the summary |
 | [Definitive and Postoperative Radiation Therapy for Basal and Squamous Cell Cancers of the Skin: Executive Summary of an American Society for Radiation Oncology Clinical Practice Guideline](https://doi.org/10.1016/j.prro.2019.10.014) (2020) | ASTRO | 3 | AI read the summary |
 | [Expert Recommendations for the Diagnosis, Management and Follow-Up of Atypical Melanocytic Lesions and Melanoma in Special Populations](https://doi.org/10.5826/dpc.16s2a8293) (2026) | GIDO (Italy) | 3 | AI read the summary |
 | [Focused update: Guidelines of care for the management of atopic dermatitis in adults](https://doi.org/10.1016/j.jaad.2025.05.1386) (2025) | American Academy of Dermatology | 3 | AI read the summary |
 | [Guidelines of care for the management of atopic dermatitis in adults with phototherapy and systemic therapies](https://doi.org/10.1016/j.jaad.2023.08.102) (2024) | American Academy of Dermatology | 3 | AI read the summary |
 | [Icotyde (icotrokinra) Receives FDA Approval for Moderate-to-Severe Plaque Psoriasis](https://www.consultant360.com/fda-alerts/icotyde-icotrokinra-receives-fda-approval-moderate-severe-plaque-psoriasis) (2026) | Consultant360 (FDA approval news) | 3 | AI saw it only in search results |
 | [Management of advanced mycosis fungoides and Sézary Syndrome: International Recommendations for systemic treatments and allogeneic hematopoietic cell transplantation from the European Hematology Association, the EORTC Cutaneous Lymphoma Tumours Group, the International Society for Cutaneous Lymphoma, and the Lymphoma Working Party of the EBMT](https://doi.org/10.1002/hem3.70505) (2026) | EHA, EORTC, ISCL and EBMT | 3 | AI read the summary |
-| [Systemic Therapy for Melanoma: ASCO Guideline Update](https://doi.org/10.1200/jco.23.01136) (2023) | ASCO | 3 | AI read the summary |
 | [Canadian Expert Consensus Recommendations on the Use of Photodynamic Therapy in Actinic Keratosis](https://doi.org/10.1007/s13555-026-01949-x) (2026) | Canadian expert panel | 2 | AI read the summary |
-| [Consensus Guidelines for Staging and Surveillance Imaging in Cutaneous Squamous Cell Carcinoma](https://doi.org/10.1001/jamadermatol.2026.2163) (2026) | US multidisciplinary Delphi panel | 2 | AI read the summary |
+| [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019) | AAP | 2 | AI read the summary |
 | [Cutaneous T-cell lymphomas and dupilumab for atopic dermatitis: A systematic review and expert consensus](https://doi.org/10.1111/jdv.70407) (2026) | International expert panel | 2 | AI read the summary |
 | [Delphi Consensus Statement on Treatment of Severe Alopecia Areata in US Adults](https://doi.org/10.1001/jamadermatol.2026.2336) (2026) | US expert panel | 2 | AI read the summary |
 | [Delphi consensus on melasma management by international experts and pigmentary disorders society](https://doi.org/10.1111/jdv.70066) (2026) | Pigmentary Disorders Society | 2 | AI read the summary |
@@ -2696,9 +2943,9 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 | [Antibiotic Prophylaxis for Dermatologic Surgery. Part 1: Indications, Guidelines, and Special Populations](https://doi.org/10.1016/j.jaad.2026.09.053) (2026) | JAAD review | 1 | AI read the summary |
 | [Atopic dermatitis (eczema) guidelines: 2023 American Academy of Allergy, Asthma and Immunology/American College of Allergy, Asthma and Immunology Joint Task Force on Practice Parameters GRADE- and Institute of Medicine-based recommendations](https://doi.org/10.1016/j.anai.2023.11.009) (2024) | AAAAI/ACAAI Joint Task Force | 1 | AI read the summary |
 | [Care of Congenital Melanocytic Nevi in Newborns and Infants: Review and Management Recommendations](https://doi.org/10.1542/peds.2021-051536) (2021) | Pediatric dermatology expert group | 1 | AI read the summary |
-| [Clinical Practice Guideline for the Management of Infantile Hemangiomas](https://doi.org/10.1542/peds.2018-3475) (2019) | AAP | 1 | AI read the summary |
 | [Consensus Statement for the Management and Treatment of Port-Wine Birthmarks in Sturge-Weber Syndrome](https://doi.org/10.1001/jamadermatol.2020.4226) (2021) | US expert panel | 1 | AI read the summary |
 | [Consensus Statement for the Management and Treatment of Sturge-Weber Syndrome: Neurology, Neuroimaging, and Ophthalmology Recommendations](https://doi.org/10.1016/j.pediatrneurol.2021.04.013) (2021) | US expert panel | 1 | AI read the summary |
+| [Consensus recommendations for the use of retinoids in ichthyosis and other disorders of cornification in children and adolescents](https://doi.org/10.1111/pde.14408) (2021) | Pediatric Dermatology Research Alliance | 1 | AI read the summary |
 | [Consensus-Based Recommendations on the Prevention of Squamous Cell Carcinoma in Solid Organ Transplant Recipients: A Delphi Consensus Statement](https://doi.org/10.1001/jamadermatol.2021.3180) (2021) | International Delphi panel | 1 | AI read the summary |
 | [Considerations for Genital Psoriasis Care Across Age Groups: A Modified Delphi Consensus Initiative from the Genital Psoriasis Wellness Consortium](https://doi.org/10.1007/s40257-026-01035-0) (2026) | Genital Psoriasis Wellness Consortium | 1 | AI read the summary |
 | [Dermatofibrosarcoma Protuberans, Version 1.2025, NCCN Clinical Practice Guidelines In Oncology](https://doi.org/10.6004/jnccn.2025.0001) (2025) | NCCN | 1 | AI read the summary |
@@ -2707,6 +2954,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 | [Diagnosis and Management of Tickborne Rickettsial Diseases: Rocky Mountain Spotted Fever and Other Spotted Fever Group Rickettsioses, Ehrlichioses, and Anaplasmosis - United States](https://doi.org/10.15585/mmwr.rr6502a1) (2016) | CDC | 1 | AI read the summary |
 | [Diagnosis and Management of Vulvar Skin Disorders: ACOG Practice Bulletin, Number 224](https://doi.org/10.1097/aog.0000000000003944) (2020) | ACOG | 1 | AI read the summary |
 | [EA6174/STAMP Clinical Trial Results Summary](https://ecog-acrin.org/wp-content/uploads/2026/01/EA6174_ClinTrialResultsSumm_EA-Web_v.12Dec2025.pdf) (2025) | ECOG-ACRIN | 1 | AI saw it only in search results |
+| [Evaluating the Clinical Efficacy, Utility, and Role of the 40-Gene Expression Profiling Test in Assessing Prognosis of Cutaneous Squamous Cell Carcinoma: An Expert Consensus Panel](https://doi.org/10.36849/JDD.9901) (2026) | Expert consensus panel | 1 | AI read the summary |
 | [Evidence-Based Clinical Practice Guidelines for Extramammary Paget Disease](https://doi.org/10.1001/jamaoncol.2021.7148) (2022) | International expert panel | 1 | AI read the summary |
 | [Expert Consensus on the Use of Prognostic Gene Expression Profiling Tests for the Management of Cutaneous Melanoma: Consensus from the Skin Cancer Prevention Working Group](https://doi.org/10.1007/s13555-022-00709-x) (2022) | Skin Cancer Prevention Working Group | 1 | AI read the summary |
 | [FDA Approves Ameluz Red Light PDT for Superficial Basal Cell Carcinoma, news report](https://www.dermatologytimes.com/view/fda-approves-ameluz-red-light-pdt-for-superficial-basal-cell-carcinoma) (2026) | FDA | 1 | AI saw it only in search results |
@@ -2720,6 +2968,7 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 | [Genetic/Familial High-Risk Assessment guidelines](https://www.nccn.org) | NCCN | 1 | AI saw it only in search results |
 | [Guideline No. 452: Diagnosis and Management of Intrahepatic Cholestasis of Pregnancy](https://doi.org/10.1016/j.jogc.2024.102618) (2024) | SOGC | 1 | AI read the summary |
 | [Guidelines for diagnostic testing in adults with presumed atopic dermatitis refractory to treatment](https://doi.org/10.1016/j.jaad.2026.07.039) (2026) | American Academy of Dermatology | 1 | AI read the summary |
+| [Home- vs Office-Based Narrowband UV-B Phototherapy for Patients With Psoriasis: The LITE Randomized Clinical Trial](https://doi.org/10.1001/jamadermatol.2024.3897) (2024) | LITE trial investigators | 1 | AI read the summary |
 | [ISCL/EORTC-CLTG/USCLC recommendations for the diagnosis, staging and treatment of early-stage paediatric mycosis fungoides: a modified Delphi consensus. Part two: treatment](https://doi.org/10.1093/bjd/ljaf198) (2025) | ISCL, EORTC and USCLC | 1 | AI read the summary |
 | [Joint AAD-NPF Guidelines of care for the management and treatment of psoriasis with topical therapy and alternative medicine modalities for psoriasis severity measures](https://doi.org/10.1016/j.jaad.2020.07.087) (2021) | AAD/NPF | 1 | AI read the summary |
 | [Joint position statement from the National Psoriasis Foundation Medical Board and the International Psoriasis Council on routine testing for latent tuberculosis infection prior to and during treatment of psoriasis patients with interleukin 17 or interleukin 23 inhibitors](https://doi.org/10.1016/j.jaad.2025.11.033) (2026) | National Psoriasis Foundation and International Psoriasis Council | 1 | AI read the summary |
@@ -2733,15 +2982,19 @@ AI could help a physician with 244 of these. The other 4 rest on human judgment.
 | [Neonatal epidermolysis bullosa: a clinical practice guideline](https://doi.org/10.1093/bjd/ljae006) (2024) | International EB panel | 1 | AI read the summary |
 | [Nonsurgical skin cancer care: new approvals, news report](https://www.hcplive.com/view/nonsurgical-skin-cancer-care-new-approvals-todd-schlesinger-md) (2026) | FDA | 1 | AI saw it only in search results |
 | [Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2022.07.025) (2022) | CHEST | 1 | AI read the summary |
+| [Personalised decision making to predict absolute metastatic risk in cutaneous squamous cell carcinoma: development and validation of a clinico-pathological model](https://doi.org/10.1016/j.eclinm.2023.102150) (2023) | EClinicalMedicine (validation study) | 1 | AI read the summary |
 | [Practical approaches for diagnosis and management of prurigo nodularis: United States expert panel consensus](https://doi.org/10.1016/j.jaad.2020.07.025) (2021) | United States expert panel | 1 | AI read the summary |
 | [Recommended guidelines for screening for underlying malignancy in extramammary Paget's disease based on anatomic subtype](https://doi.org/10.1016/j.jaad.2024.07.1531) (2025) | Expert panel | 1 | AI read the summary |
 | [Revised diagnostic criteria for neurofibromatosis type 1 and Legius syndrome: an international consensus recommendation](https://doi.org/10.1038/s41436-021-01170-5) (2021) | International NF1 consensus group | 1 | AI read the summary |
+| [SCORTEN and Alternative Models for Predicting In-Hospital Mortality in Stevens-Johnson Syndrome and Toxic Epidermal Necrolysis: A Systematic Review and Meta-Analysis](https://doi.org/10.1111/ijd.70790) (2026) | International Journal of Dermatology (systematic review) | 1 | AI read the summary |
 | [STI treatment guidelines wall chart](https://www.CDC.gov/std/treatment-guidelines/wall-chart.pdf) | CDC | 1 | AI saw it only in search results |
 | [Screening for Skin Cancer: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.4342) (2023) | USPSTF | 1 | AI read the summary |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 1 | AI opened the full text |
+| [Skin Cancer Surveillance Program for Solid Organ Transplant Recipients](https://doi.org/10.1001/jamadermatol.2025.3890) (2025) | Kaiser Permanente Northern California (cohort study) | 1 | AI read the summary |
 | [Society for Maternal-Fetal Medicine Consult Series #53: Intrahepatic cholestasis of pregnancy: Replaces Consult #13, April 2011](https://doi.org/10.1016/j.ajog.2020.11.002) (2021) | SMFM | 1 | AI read the summary |
 | [Summation and recommendations for the safe and effective use of topical and oral minoxidil](https://doi.org/10.1016/j.jaad.2025.04.016) (2025) | US hair expert group | 1 | AI read the summary |
 | [Swiss Practice Recommendations for Chronic Prurigo Including Prurigo Nodularis](https://doi.org/10.1111/ijd.70533) (2026) | International Journal of Dermatology (Swiss experts) | 1 | AI read the summary |
+| [The Infantile Hemangioma Referral Score: A Validated Tool for Physicians](https://doi.org/10.1542/peds.2019-1628) (2020) | Pediatrics (validation study) | 1 | AI read the summary |
 | [The management of encephalitis: clinical practice guidelines by the Infectious Diseases Society of America](https://doi.org/10.1086/589747) (2008) | IDSA | 1 | AI read the summary |
 | [Translating the 2019 AAD-NPF Guidelines of Care for the Management of Psoriasis in Pediatric Patients](https://doi.org/10.12788/cutis.0115) (2020) | Cutis (review of AAD/NPF guideline) | 1 | AI read the summary |
 | [Treatment for central centrifugal cicatricial alopecia-Delphi consensus recommendations](https://doi.org/10.1016/j.jaad.2023.12.073) (2024) | US expert panel | 1 | AI read the summary |
@@ -2758,6 +3011,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 
 - Inject, embolize, operate or use a drug for a painful vascular malformation? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Order an HLA gene test before starting carbamazepine or allopurinol? ([Medication safety and care transitions](medication-safety-and-care-transitions.md))
+- Biopsy painful skin lesions for calciphylaxis, or treat on clinical signs? ([Nephrology](nephrology.md))
 - Do a sentinel node biopsy for a thin melanoma? ([Oncology](oncology.md))
 - Start propranolol for a baby's hemangioma, or watch it? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Treat this burn as deep and unlikely to heal within three weeks on its own? ([Plastic surgery and burns](plastic-surgery-and-burns.md))

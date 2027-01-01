@@ -1,0 +1,25 @@
+neurol-324|Right|Real and still uncertain; cardiovascular history, MRI amyloid signs and APOE drive it, and trial enrollment is offered.|
+neuros-270|Right|Tumor markers can spare a biopsy in secreting germ cell tumors; hydrocephalus and lumbar puncture safety are covered.|
+neuros-267|Needs a fix|Question assumes repair must wait, yet the only no-drug option is early repair; no option covers withholding the drug during an unavoidable delay.|Replace option 1 with two options: "No tranexamic acid; control blood pressure and speed up repair or transfer" / "No tranexamic acid; control blood pressure and monitor closely until the delayed repair". Keep the short-course option.
+neuros-266|Needs a fix|Main reason for implanting is missing: disabling off time or dyskinesia despite good drug treatment. Surgical risk is also missing.|Add to inputs: "daily off time and troublesome dyskinesia despite adjusted drugs" and "surgical risk: brain MRI, blood thinners, frailty". Keep the options, stage and oversight.
+nutrit-265|Right|Common, real problem; hypoglycemia risk, benefits used and cooking space change the plan, and options can be combined.|
+nutrit-257|Right|Real program decision; risk factors, distance and early recovery signs matter, and an overnight stay remains available.|
+nutrit-269|Right|Everyday nutrition support choice; organ failure, electrolyte instability and compounding capacity decide it, and the source fits.|
+nutrit-255|Right|Validated bariatric risk calculators exist; options cover risk treatment, referral and non-surgical care, with the physician deciding.|
+nutrit-262|Right|Matches the WPSI recommendation for women aged 40 to 60 with normal or overweight BMI; low-risk advice.|
+nutrit-267|Right|Real decision with sound facts and options; the NIH source supports toxicity levels better than the admission choice.|
+obstet-329|Right|Standard office decision; size, recurrence, infection and age over 40 correctly separate drainage, marsupialization and biopsy.|
+obstet-322|Right|Real, value-driven choice; kidney health, immunosuppression, carrier law and cost matter, and realistic alternatives are listed.|
+oncolo-301|Needs a fix|Parametrial spread, a main high-risk feature, is missing. Cisplatin option does not separate high from intermediate risk; GOG-263 showed no significant gain.|Change input "nodes and margins" to "nodes, margins and spread into the parametrium". Change option 3 to "Pelvic radiation with cisplatin when nodes, margins or parametrium are positive".
+oncolo-317|Right|Common, unsettled two-year decision; response, toxicity, PD-L1 and preference matter, and stopping, continuing and testing are all offered.|
+oncolo-308|Needs a fix|Vomiting, dizziness and deep tiredness may be adrenal crisis; a call back within a day is unsafe for this caller.|Delete option 3 and replace it with "Same-day oncology clinician assessment, with emergency transfer if worse". Add input "known adrenal or pituitary problem, or missed hydrocortisone". Add to option 1: "do not delay hydrocortisone for test results".
+ophtha-266|Needs a fix|Removal of a blind, painful or unsalvageable eye is a realistic choice after closure but is missing.|Add option "Discuss removal of the eye when there is no light perception and no realistic chance of sight, or it is blind and painful". Add input "pain and light perception on repeat testing after closure".
+ophtha-282|Right|Genuine shared eye and neurology decision; seizure benefit, exposure and testing ability matter, and alternative tests are offered.|
+ophtha-274|Right|Listed facts separate retinal or albinism causes from those needing urgent MRI; the first-test options are realistic.|
+ophtha-275|Right|Positive signs are required, not just normal tests; retinal and brain disease can still be excluded first.|
+ophtha-277|Right|Age, strength, eye turn, unequal eyes and acuity are the correct drivers; the AAO source fits.|
+orthop-270|Right|Established virtual fracture clinic decision; stability, open injury, growth plates and neuropathy are suitable safety checks.|
+orthop-250|Right|Survival models such as PATHFx are validated for this; fixation, durable reconstruction and comfort care are all offered.|
+orthop-254|Right|Validated discharge tools such as RAPT use these facts; options match usual discharge destinations.|
+orthop-265|Right|Current practice question; approach, spine fusion, revision and abductor strength correctly identify dislocation risk.|
+pathol-268|Right|Real apheresis service decision; stability, rate of decline, line and nurse cover determine the safe site.|

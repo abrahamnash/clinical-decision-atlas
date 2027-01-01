@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/radiology.md)
 
-**237 decisions across 50 clinical problems.** Open a problem to see its decisions, in order of care.
+**259 decisions across 52 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 146 · 🔺 AI informs, physician decides: 91
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 156 · 🔺 AI informs, physician decides: 103
 
-AI could help a physician with 235 of these. The other 2 rest on human judgment.
+AI could help a physician with 256 of these. The other 3 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -139,7 +139,17 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Biliary drainage</b> (7)</summary>
+<summary><b>Biliary drainage</b> (8)</summary>
+
+**🔺 Is life expectancy long enough to drain cancer jaundice through the liver, or treat symptoms only?**
+
+- *When:* Risk and prognosis
+- *Options:* Drain or stent through the liver / Endoscopic stent / Itch and comfort treatment without drainage / Short trial of drainage with a review date
+- *It depends on:* weeks or months expected, infection or severe itch, chemotherapy possible if bilirubin falls, level of blockage, ascites, wish to avoid a tube
+- *AI today:* Early research
+- *Guidance to check:* SIR: percutaneous biliary drainage
+- *Documents:* [Society of Interventional Radiology Quality Improvement Standards for Percutaneous…](https://doi.org/10.1016/j.jvir.2020.07.015) (2020)
+- <sub>`radiol-246`, draft</sub>
 
 **🔺 Drain an infected gallbladder by tube in a patient too sick for surgery?**
 
@@ -258,7 +268,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Bone, joint and muscle imaging</b> (4)</summary>
+<summary><b>Bone, joint and muscle imaging</b> (5)</summary>
 
 **🟡 Add gadolinium to an MRI ordered for possible bone infection, or scan without it?**
 
@@ -287,6 +297,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: multiple myeloma
 - <sub>`radiol-083`, reviewed by an AI specialist</sub>
+
+**🟡 Which scan for suspected bone infection around metalwork when MRI is blurred or unsafe?**
+
+- *When:* Choose tests
+- *Options:* Labeled white cell scan with marrow scan / Sugar PET with CT / CT with metal-reducing settings / Sample fluid or bone without another scan
+- *It depends on:* time since surgery, blood markers, wound or sinus, CT or X-ray change, nuclear scan access, fluid that could be sampled
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria on suspected osteomyelitis, septic arthritis or soft tissue infection
+- <sub>`radiol-253`, draft</sub>
 
 **🟡 Go ahead with a joint steroid injection today, or postpone it?**
 
@@ -329,6 +348,40 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Nuclear Regulatory Commission: medical events; FDA: potassium iodide
 - <sub>`radiol-085`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Bowel imaging</b> (3)</summary>
+
+**🟡 Which small bowel scan for a person with known Crohn's disease and new symptoms?**
+
+- *When:* Choose tests
+- *Options:* MR enterography / CT enterography or standard CT when urgent / Bowel ultrasound / Scope without a scan
+- *It depends on:* fever or severe pain, abscess or blockage suspected, age and number of past CT scans, pregnancy, disease site, bowel ultrasound skill on site
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria on Crohn disease; ACG: Crohn's disease in adults
+- *Documents:* [ACG Clinical Guideline: Management of Crohn's Disease in Adults](https://doi.org/10.14309/ajg.0000000000003465) (2025)
+- <sub>`radiol-250`, draft</sub>
+
+**🟡 What next when colonoscopy could not reach the whole colon?**
+
+- *When:* Choose tests
+- *Options:* CT colonography, same day if clean / Repeat colonoscopy with another operator, scope or preparation / Capsule study of the colon / Surgical review for a blocking tumor
+- *It depends on:* reason it stopped, blocking tumor seen, poor bowel preparation, sedation or perforation risk, positive stool test or bleeding, patient preference
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria on colorectal cancer screening
+- <sub>`radiol-251`, draft</sub>
+
+**🟡 Remove a small polyp seen on CT colonography now, or rescan later?**
+
+- *When:* Choose treatment
+- *Options:* Colonoscopy with removal / Repeat CT colonography in up to three years / Return to routine screening for tiny spots
+- *It depends on:* largest polyp size, number of polyps, sure or doubtful finding, age and fitness, family history, blood thinner use
+- *AI today:* Validated tools
+- *Guidance to check:* ACR: C-RADS CT colonography reporting
+- *Documents:* [CT Colonography Reporting and Data System (C-RADS): Version 2023 Update.](https://doi.org/10.1148/radiol.232007) (2024)
+- <sub>`radiol-252`, draft</sub>
 
 </details>
 
@@ -382,7 +435,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ACR: Appropriateness Criteria on head trauma
 - <sub>`radiol-092`, reviewed by an AI specialist</sub>
 
-**🟡 Is a tiny bulge on brain MR angiography an aneurysm that needs more imaging?**
+**🔺 Is a tiny bulge on brain MR angiography an aneurysm that needs more imaging?**
 
 - *When:* Diagnose
 - *Options:* Report as a normal vessel origin and stop / CT angiography / Repeat MR angiography in a year / Catheter angiogram and neurosurgery review
@@ -414,7 +467,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Breast imaging</b> (17)</summary>
+<summary><b>Breast imaging</b> (19)</summary>
 
 **🟡 Add another test to mammography for a woman with very dense breasts?**
 
@@ -445,6 +498,16 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ACR: Appropriateness Criteria on male breast cancer screening
 - *Documents:* [ACR Appropriateness Criteria® Male Breast Cancer Screening](https://doi.org/10.1016/j.jacr.2025.08.040) (2025)
 - <sub>`radiol-096`, reviewed by an AI specialist</sub>
+
+**🔺 Stop yearly breast MRI in an older woman at high inherited risk?**
+
+- *When:* Prevent and screen
+- *Options:* Keep MRI plus mammogram / Mammogram alone / Stop all breast screening after a shared talk
+- *It depends on:* life expectancy, gene variant and age, breast density, other illness, would accept cancer treatment, false alarms so far
+- *AI today:* Human judgment
+- *Guidance to check:* ACR: breast cancer screening in women at higher-than-average risk
+- *Documents:* [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025)
+- <sub>`radiol-260`, draft</sub>
 
 **🟡 Add a mammogram to ultrasound for a breast lump in pregnancy or breastfeeding?**
 
@@ -561,13 +624,23 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Order breast MRI to map cancer extent before breast surgery?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* MRI of both breasts, with biopsy of any new spot before changing surgery / Contrast mammography instead / Mammogram and ultrasound only
 - *It depends on:* breast density, lobular type, size mismatch between exam and scans, gene variant, breast-conserving surgery or partial radiation planned, cancer in a node with no breast tumor seen, delay to surgery
 - *AI today:* Early research
 - *Guidance to check:* ACR: Appropriateness Criteria on invasive breast cancer
 - *Documents:* [ACR Appropriateness Criteria® Imaging of Invasive Breast Cancer](https://doi.org/10.1016/j.jacr.2024.02.021) (2024)
 - <sub>`radiol-106`, reviewed by an AI specialist</sub>
+
+**🟡 Offer breast MRI when a mammogram-based software score puts a woman at high five-year risk?**
+
+- *When:* Risk and prognosis
+- *Options:* Keep routine mammograms / Add breast MRI or contrast mammography / Full risk review and gene counseling first
+- *It depends on:* five-year score from the image, breast density, family history or gene variant, age, tested in women like her, MRI access and false alarm worry
+- *AI today:* Validated tools
+- *Guidance to check:* ACR: breast cancer screening in women at higher-than-average risk
+- *Documents:* [Toward robust mammography-based models for breast cancer risk.](https://doi.org/10.1126/scitranslmed.aba4373) (2021); [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025)
+- <sub>`radiol-240`, draft</sub>
 
 **🟡 Which scan should judge how a breast cancer is shrinking on chemotherapy before surgery?**
 
@@ -783,7 +856,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Choosing contrast</b> (3)</summary>
+<summary><b>Choosing contrast</b> (4)</summary>
 
 **🟡 Which gadolinium agent suits a patient who will need many MRI scans over the years?**
 
@@ -794,6 +867,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ACR: Manual on Contrast Media; FDA: gadoquatrane label
 - *Documents:* [Ambelvist (gadoquatrane) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/219627Orig1s000lbl.pdf) (2026)
 - <sub>`radiol-013`, reviewed by an AI specialist</sub>
+
+**🔺 Which scans still get iodinated contrast when supply runs short?**
+
+- *When:* Choose tests
+- *Options:* Full contrast for emergencies with no other test / Lower dose with changed scanner settings / Scan without contrast, MRI or ultrasound / Postpone routine scans
+- *It depends on:* danger of the suspected illness, would a scan without contrast answer, MRI or ultrasound open, stock and resupply date, dose by weight, can the scan wait
+- *AI today:* Early research
+- *Guidance to check:* ACR: contrast media shortage
+- <sub>`radiol-254`, draft</sub>
 
 **🟡 Give oral contrast before a belly CT, or IV contrast alone?**
 
@@ -818,7 +900,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Choosing the scan</b> (2)</summary>
+<summary><b>Choosing the scan</b> (3)</summary>
 
 **🟡 Approve, change or decline a scan request that does not fit the clinical question?**
 
@@ -838,6 +920,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`radiol-126`, reviewed by an AI specialist</sub>
 
+**🟡 Use MRI in place of CT for a young adult who needs years of repeat belly scans?**
+
+- *When:* Monitor
+- *Options:* MRI without ionizing radiation / Low-dose CT / CT and MRI in turn / Fewer scans with blood tests between
+- *It depends on:* age, number of scans still planned, lung views also needed, MRI access and scan length, kidney function, size of lesion that must be seen
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria
+- <sub>`radiol-259`, draft</sub>
+
 </details>
 
 <details>
@@ -847,7 +938,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 - *When:* Choose tests
 - *Options:* Give a lowest-risk group agent / Unenhanced MRI / Different test
-- *It depends on:* eGFR, dialysis timing, agent safety group, need for contrast, past gadolinium exposure
+- *It depends on:* eGFR and trend, acute kidney injury, dialysis timing, agent safety group, need for contrast, past gadolinium exposure
 - *AI today:* Early research
 - *Guidance to check:* ACR/NKF: gadolinium in kidney disease; FDA: gadolinium contrast labels
 - *Documents:* [Use of Intravenous Gadolinium-based Contrast Media in Patients with Kidney Disease: Consensus…](https://doi.org/10.1148/radiol.2020202903) (2021)
@@ -1130,7 +1221,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Fluoroscopy skin injury</b> (2)</summary>
+<summary><b>Fluoroscopy skin injury</b> (3)</summary>
 
 **🟡 Biopsy a sore on the back that appears weeks after a long fluoroscopy procedure?**
 
@@ -1140,6 +1231,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* FDA: fluoroscopy skin injury; NCRP: fluoroscopically guided interventions
 - <sub>`radiol-144`, reviewed by an AI specialist</sub>
+
+**🔺 Stop or stage a long X-ray guided procedure once skin dose passes the alert level?**
+
+- *When:* Dose and deliver
+- *Options:* Go on with new beam angle and lower settings / Stop and finish another day / Hand over to a second operator / Change to surgery or ultrasound guidance
+- *It depends on:* dose so far, same skin area in the beam, what is left to do, harm of stopping now, recent procedures on the same skin, body size
+- *AI today:* Early research
+- *Guidance to check:* SIR: patient radiation dose management; NCRP: fluoroscopically guided interventions
+- <sub>`radiol-257`, draft</sub>
 
 **🟡 Book a skin check after a long X-ray guided procedure?**
 
@@ -1217,7 +1317,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Which next step for a doubtful spot on a routine scan after head and neck cancer treatment?**
 
-- *When:* Judge risk and stage
+- *When:* Diagnose
 - *Options:* Continue routine scans / Look directly at the lining / Early repeat scan or PET / Biopsy
 - *It depends on:* surface or deep site, uptake on PET, weeks since radiation, change from earlier scans, voice or pain symptoms, treatment still possible
 - *AI today:* Validated tools
@@ -1301,7 +1401,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Image-guided biopsy</b> (2)</summary>
+<summary><b>Image-guided biopsy</b> (4)</summary>
 
 **🟡 Repeat a needle biopsy that found no cancer when the scan still looks suspicious?**
 
@@ -1312,6 +1412,16 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ACR/SIR: image-guided percutaneous needle biopsy
 - <sub>`radiol-159`, reviewed by an AI specialist</sub>
 
+**🟡 Is bleeding likely enough to take a liver biopsy through the neck vein, not the skin?**
+
+- *When:* Risk and prognosis
+- *Options:* Through the skin / Through the neck vein / Drain ascites or correct clotting first / Blood and stiffness tests instead
+- *It depends on:* platelet count and INR, ascites, kidney failure, blood thinner or antiplatelet drug, one lesion or whole-liver disease, pressure reading needed
+- *AI today:* Early research
+- *Guidance to check:* AASLD: liver biopsy; SIR: periprocedural bleeding and thrombotic risk
+- *Documents:* [Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of…](https://doi.org/10.1016/j.jvir.2019.04.017) (2019)
+- <sub>`radiol-244`, draft</sub>
+
 **🔺 Scan, embolize or watch when pain or falling blood count follows a liver or kidney biopsy?**
 
 - *When:* Monitor
@@ -1320,6 +1430,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* SIR: percutaneous needle biopsy quality improvement
 - <sub>`radiol-160`, reviewed by an AI specialist</sub>
+
+**🔺 Send home the same day after a liver or kidney biopsy, or keep overnight?**
+
+- *When:* Hand over and follow up
+- *Options:* Home after hours of observation with return advice / Repeat blood count or ultrasound then decide / Keep overnight
+- *It depends on:* blood pressure and kidney function, platelets and INR, bleeding on the post-biopsy scan, pain or blood in urine, adult at home, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* SIR: percutaneous needle biopsy quality improvement
+- <sub>`radiol-261`, draft</sub>
 
 </details>
 
@@ -1457,6 +1576,30 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Interventional on-call cover</b> (2)</summary>
+
+**🔺 Which patient goes first when two need emergency image-guided treatment and one team is on call?**
+
+- *When:* Triage
+- *Options:* Treat the bleeding or least stable patient first / Call a second team / Bridge one with surgery, endoscopy or bedside drainage / Transfer one patient
+- *It depends on:* blood pressure and transfusion rate, sepsis with a blocked duct or kidney, limb or brain at risk, what can bridge each patient, time to call a second team, transfer time
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`radiol-248`, draft</sub>
+
+**🔺 Transfer a bleeding patient for embolization, or operate here, when no team is on site?**
+
+- *When:* Choose treatment
+- *Options:* Operate or pack here / Transfer now with blood and an escort / Endoscopy or balloon control then transfer / Call in a remote or visiting team
+- *It depends on:* response to transfusion, bleeding site on CT, travel time, surgeon and operating room ready, anticoagulant reversed, blood supply on the journey
+- *AI today:* Early research
+- *Guidance to check:* SIR: transcatheter embolization; CMS: EMTALA
+- *Documents:* [Society of Interventional Radiology Quality Improvement Standards for Percutaneous…](https://doi.org/10.1016/j.jvir.2020.10.022) (2021)
+- <sub>`radiol-249`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Kidney, uterus and scrotum imaging</b> (3)</summary>
 
 **🟡 Order pelvic MRI when ultrasound cannot tell adenomyosis from fibroids?**
@@ -1490,7 +1633,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Liver cancer treatment</b> (10)</summary>
+<summary><b>Liver cancer treatment</b> (12)</summary>
 
 **🟡 Is enhancement around a treated liver tumor live cancer or expected change?**
 
@@ -1501,6 +1644,26 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Guidance to check:* ACR: LI-RADS
 - *Documents:* [Locoregional Therapy of Hepatocellular Carcinoma: Reporting Recommendations from the Liver…](https://doi.org/10.1016/j.jvir.2023.07.032) (2023)
 - <sub>`radiol-172`, reviewed by an AI specialist</sub>
+
+**🔺 Is liver reserve strong enough to radioembolize a whole lobe?**
+
+- *When:* Risk and prognosis
+- *Options:* Treat the whole lobe / Treat only the tumor segment / Treat in stages with liver tests between / Systemic drugs or supportive care
+- *It depends on:* albumin and bilirubin (ALBI grade), Child-Pugh class and ascites, share of liver left untreated, earlier liver treatment, tumor load, performance status
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD: hepatocellular carcinoma; FDA: yttrium-90 microsphere labels
+- *Documents:* [Prognostic Role of Albumin, Bilirubin, and ALBI Scores: Analysis of 1000 Patients with…](https://doi.org/10.3390/cancers11060879) (2019); [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023)
+- <sub>`radiol-242`, draft</sub>
+
+**🟡 Is regrowth likely enough to add embolization before burning a medium-sized liver cancer?**
+
+- *When:* Risk and prognosis
+- *Options:* Heat ablation alone / Embolization then ablation / Surgery or transplant review / Radioembolization of the segment
+- *It depends on:* size over 3 cm, number, nearness to large vessels, liver function, edge and growth pattern, transplant plan
+- *AI today:* Early research
+- *Guidance to check:* ACR: Appropriateness Criteria on management of liver cancer; AASLD: hepatocellular carcinoma
+- *Documents:* [ACR Appropriateness Criteria® Management of Liver Cancer: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.005) (2022); [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023)
+- <sub>`radiol-243`, draft</sub>
 
 **🔺 Burn or cut out a small colorectal cancer spread in the liver?**
 
@@ -1689,7 +1852,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lung nodule</b> (11)</summary>
+<summary><b>Lung nodule</b> (12)</summary>
 
 **🟡 Is this software mark on a lung screening CT a real nodule that belongs in the report?**
 
@@ -1743,7 +1906,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Is a 6 to 15 mm nodule found by chance in an adult suspicious enough to go beyond repeat CT?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat CT / PET scan / Needle or bronchoscopic biopsy / Surgical review
 - *It depends on:* size, edge and location, growth, age and smoking history, emphysema, past cancer
 - *AI today:* Authorized product, such as RevealAI-Lung
@@ -1751,6 +1914,16 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Documents:* [ACR Appropriateness Criteria® Radiologic Management of Pulmonary Nodules and Masses: Update…](https://doi.org/10.1016/j.jacr.2026.01.027) (2026); [Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the…](https://doi.org/10.1148/radiol.2017161659) (2017)
 - *Also faced in:* [Oncology](oncology.md), [Pulmonology and sleep](pulmonology-and-sleep.md)
 - <sub>`radiol-033`, reviewed by an AI specialist</sub>
+
+**🟡 Is lung cancer risk low enough after a clear screening CT to wait longer than a year?**
+
+- *When:* Risk and prognosis
+- *Options:* Yearly CT as scheduled / Longer interval within a study or agreed local protocol / Earlier visit if symptoms appear
+- *It depends on:* nodules on this scan, software risk score from the CT, age and smoking history, emphysema, family history, likely return for later scans
+- *AI today:* Validated tools
+- *Guidance to check:* ACR: Lung-RADS; USPSTF: lung cancer screening
+- *Documents:* [Significance of Image Reconstruction Parameters for Future Lung Cancer Risk Prediction Using…](https://doi.org/10.1097/RLI.0000000000001131) (2025); [ACR Lung-RADS v2022: Assessment Categories and Management Recommendations](https://doi.org/10.1016/j.jacr.2023.09.009) (2024)
+- <sub>`radiol-241`, draft</sub>
 
 **🔺 Keep scanning a part-solid lung nodule, or treat it now, when its solid part grows?**
 
@@ -1936,7 +2109,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Repeat an outside CT with pancreas timing before deciding if a tumor can be removed?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Accept the outside scan / Repeat pancreas-timed CT / Add liver MRI / Look inside with a camera when spread is suspected
 - *It depends on:* weeks since the scan, slice thickness and contrast phase, stent already placed, tumor contact with vessels, unclear liver spots, tumor marker CA 19-9
 - *AI today:* Early research
@@ -1947,7 +2120,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>PET scanning</b> (4)</summary>
+<summary><b>PET scanning</b> (5)</summary>
 
 **🟡 Which scan for possible Alzheimer disease: amyloid PET, tau PET or neither?**
 
@@ -1985,6 +2158,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Validated tools
 - *Guidance to check:* SNMMI: FDG PET in oncology; NCCN: imaging appropriate use criteria
 - <sub>`radiol-037`, reviewed by an AI specialist</sub>
+
+**🟡 Go ahead with a sugar PET when blood glucose is high on arrival?**
+
+- *When:* Dose and deliver
+- *Options:* Scan now and note the limit / Give fluids and wait for a lower level / Fast-acting insulin then delay the tracer for hours / Rebook after better control
+- *It depends on:* glucose level, last insulin and meal, diabetes type, cancer, brain or infection question, urgency of staging, chance to rebook soon
+- *AI today:* Early research
+- *Guidance to check:* SNMMI: FDG PET in oncology
+- <sub>`radiol-256`, draft</sub>
 
 </details>
 
@@ -2092,7 +2274,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🔺 Call the clot response team tonight for right heart strain seen on a lung clot CT?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Call the team now / Phone the treating doctor for troponin and echo, then decide / Routine clot treatment without escalation
 - *It depends on:* right to left heart size ratio, blood pressure and heart rate, oxygen need, troponin and lactate, known lung or heart disease, clot in the main arteries
 - *AI today:* Validated tools
@@ -2137,11 +2319,11 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Radioligand therapy</b> (6)</summary>
+<summary><b>Radioligand therapy</b> (7)</summary>
 
 **🟡 Is prostate-specific PET uptake good enough for lutetium when some tumors do not light up?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed with lutetium / Sugar PET to look for mismatch / Biopsy a tumor without uptake / Choose another treatment
 - *It depends on:* uptake compared with liver, large tumors without uptake, liver spread, sugar PET result, new growth on CT, PSA
 - *AI today:* Validated tools
@@ -2150,7 +2332,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Is receptor PET uptake high enough for lutetium treatment of a neuroendocrine tumor?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed to lutetium dotatate / Get a sugar PET first / Choose another treatment
 - *It depends on:* uptake compared with liver, tumor sites without uptake, tumor grade, mismatch on sugar PET, timing of last somatostatin dose
 - *AI today:* Validated tools
@@ -2177,6 +2359,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *Documents:* [NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026](https://doi.org/10.6004/jnccn.2026.0056) (2026); [Systemic Therapy for Tumor Control in Metastatic Well-Differentiated Gastroenteropancreatic…](https://doi.org/10.1200/jco.23.01529) (2023)
 - <sub>`radiol-062`, reviewed by an AI specialist</sub>
 
+**🟡 Go ahead with lutetium when eGFR is low or a ureter is blocked?**
+
+- *When:* Choose treatment
+- *Options:* Go ahead with closer kidney checks / Relieve the blockage and retest first / Choose another treatment
+- *It depends on:* eGFR and trend, blocked ureter on scan, past cisplatin or single kidney, blood counts, tumor growth rate, other treatments left
+- *AI today:* Early research
+- *Guidance to check:* FDA: lutetium vipivotide tetraxetan label; FDA: lutetium dotatate label
+- <sub>`radiol-258`, draft</sub>
+
 **🟡 Delay, reduce or stop the next lutetium dose when blood counts or eGFR fall?**
 
 - *When:* Monitor
@@ -2199,7 +2390,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Reading worklist</b> (6)</summary>
+<summary><b>Reading worklist</b> (7)</summary>
 
 **🔺 Move a routine adult contrast CT up the queue for a possible unsuspected lung clot?**
 
@@ -2245,6 +2436,15 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 - *AI today:* Authorized product, such as BriefCase-Triage: CARE Multi-triage CT Body
 - *Guidance to check:* ACR: communication of diagnostic imaging findings
 - <sub>`radiol-043`, reviewed by an AI specialist</sub>
+
+**🔺 What to do when reading software flags an urgent finding the radiologist does not see?**
+
+- *When:* Diagnose
+- *Options:* Report own reading and log the mismatch / Second radiologist now / Repeat or add a targeted scan / Phone the team about the doubt
+- *It depends on:* finding type and danger, image quality, software approved for this scan type, symptoms and exam, older scans, second reader on hand
+- *AI today:* Early research
+- *Guidance to check:* ACR: imaging AI quality program
+- <sub>`radiol-255`, draft</sub>
 
 **🔺 Keep, limit or switch off reading software whose misses or false alarms are rising?**
 
@@ -2322,7 +2522,16 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Sedation and procedure complications</b> (2)</summary>
+<summary><b>Sedation and procedure complications</b> (3)</summary>
+
+**🔺 Is decline likely enough after an image-guided procedure to book an ICU or step-down bed?**
+
+- *When:* Risk and prognosis
+- *Options:* Recovery area then ward / Step-down bed / ICU bed / Short-stay observation then home
+- *It depends on:* blood loss or transfusion, sepsis before drainage, vasopressor need, heart and lung disease, sedation or anesthesia used, access site and sheath left in
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`radiol-247`, draft</sub>
 
 **🟡 Give an antibiotic before this image-guided procedure?**
 
@@ -2345,11 +2554,11 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Shunt for portal hypertension</b> (4)</summary>
+<summary><b>Shunt for portal hypertension</b> (5)</summary>
 
 **🔺 Go ahead with a planned liver shunt when the heart echo is borderline?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead / Right heart catheter study first / Treat the heart and reassess / Drainage or transplant instead
 - *It depends on:* ejection fraction, diastolic function, right heart pressure estimate, valve disease, kidney function, reason for the shunt
 - *AI today:* Early research
@@ -2358,13 +2567,23 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🔺 Is the liver strong enough to survive a planned shunt for fluid build-up?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead / Transplant review first / Keep draining fluid / Comfort-focused care
 - *It depends on:* bilirubin and INR, creatinine and sodium, age, past confusion, muscle loss, active infection
 - *AI today:* Validated tools
 - *Guidance to check:* AASLD: transjugular intrahepatic portosystemic shunt
 - *Documents:* [ACR Appropriateness Criteria® Radiologic Management of Portal Hypertension](https://doi.org/10.1016/j.jacr.2021.02.013) (2021)
 - <sub>`radiol-229`, reviewed by an AI specialist</sub>
+
+**🔺 Is survival likely enough to offer a rescue liver shunt when variceal bleeding will not stop?**
+
+- *When:* Risk and prognosis
+- *Options:* Rescue shunt now / Balloon or stent bridge while teams and family decide / Transfer to a transplant center / Comfort-focused care
+- *It depends on:* lactate, MELD score and Child-Pugh class, number of failing organs, balloon or stent holding the bleed, transplant candidacy, patient's known wishes
+- *AI today:* Validated tools
+- *Guidance to check:* AASLD: portal hypertension and varices; ACR: Appropriateness Criteria on radiologic management of portal hypertension
+- *Documents:* [AASLD Practice Guidance on risk stratification and management of portal hypertension and…](https://doi.org/10.1097/hep.0000000000000647) (2024); [ACR Appropriateness Criteria® Radiologic Management of Portal Hypertension](https://doi.org/10.1016/j.jacr.2021.02.013) (2021)
+- <sub>`radiol-245`, draft</sub>
 
 **🔺 Narrow a liver shunt when confusion keeps coming back?**
 
@@ -2474,7 +2693,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 **🟡 Is this fibroid uterus suitable for embolization on MRI, or better treated another way?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Embolization / Myomectomy or hysterectomy / Focused ultrasound or radiofrequency treatment / Further work-up for possible cancer
 - *It depends on:* fibroid position and stalk, size and number, enhancement, adenomyosis or suspicious features, wish for pregnancy, ovarian artery supply
 - *AI today:* Early research
@@ -2551,30 +2770,31 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 
 ## Documents behind this page
 
-151 of 237 decisions name a document. When one of these changes, the decisions that use it need another look.
+162 of 259 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 99 documents</summary>
+<summary>See all 105 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [ACR Manual on Contrast Media](https://ACR.org/-/media/ACR/Files/Clinical-Resources/Contrast_Media.pdf) (2025) | ACR | 11 | AI saw it only in search results |
-| [Society of Interventional Radiology Quality Improvement Standards for Percutaneous Cholecystostomy and Percutaneous Transhepatic Biliary Interventions](https://doi.org/10.1016/j.jvir.2020.07.015) (2020) | SIR | 7 | AI saw it only in search results |
+| [Society of Interventional Radiology Quality Improvement Standards for Percutaneous Cholecystostomy and Percutaneous Transhepatic Biliary Interventions](https://doi.org/10.1016/j.jvir.2020.07.015) (2020) | SIR | 8 | AI saw it only in search results |
 | [American College of Radiology Manual on MR Safety: 2024 Update and Revisions](https://doi.org/10.1148/radiol.241405) (2025) | ACR | 6 | AI read the summary |
+| [ACR Lung-RADS v2022: Assessment Categories and Management Recommendations](https://doi.org/10.1016/j.jacr.2023.09.009) (2024) | ACR | 5 | AI read the summary |
 | [KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update](https://doi.org/10.1053/j.ajkd.2019.12.001) (2020) | NKF | 5 | AI read the summary |
+| [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023) | AASLD | 4 | AI opened the full text |
 | [ACR Appropriateness Criteria® Indolent Lung Cancer](https://doi.org/10.1016/j.jacr.2026.07.003) (2026) | ACR | 4 | AI opened the full text |
+| [ACR Appropriateness Criteria® Management of Liver Cancer: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.005) (2022) | ACR | 4 | AI read the summary |
 | [ACR Appropriateness Criteria® Radiologic Management of Pulmonary Nodules and Masses: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.027) (2026) | ACR | 4 | AI read the summary |
-| [ACR Lung-RADS v2022: Assessment Categories and Management Recommendations](https://doi.org/10.1016/j.jacr.2023.09.009) (2024) | ACR | 4 | AI read the summary |
 | [Navigating Contrast Media Hypersensitivity: Insights From the 2025 ACR-AAAAI Consensus and the 2022 Korean Guidelines](https://doi.org/10.3348/kjr.2025.1000) (2025) | Korean J Radiol editorial | 4 | AI opened the full text |
 | [Society of Interventional Radiology Clinical Practice Guideline for Inferior Vena Cava Filters in the Treatment of Patients with Venous Thromboembolic Disease: Developed in collaboration with the American College of Cardiology, American College of Chest Physicians, American College of Surgeons Committee on Trauma, American Heart Association, Society for Vascular Surgery, and Society for Vascular Medicine](https://doi.org/10.1016/j.jvir.2020.06.014) (2020) | SIR | 4 | AI read the summary |
+| [Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of Thrombotic and Bleeding Risk in Patients Undergoing Percutaneous Image-Guided Interventions-Part II: Recommendations: Endorsed by the Canadian Association for Interventional Radiology and the Cardiovascular and Interventional Radiological Society of Europe](https://doi.org/10.1016/j.jvir.2019.04.017) (2019) | SIR | 4 | AI saw it only in search results |
 | [Society of Interventional Radiology Quality Improvement Standards for Image-Guided Percutaneous Drainage and Aspiration of Abscesses and Fluid Collections](https://doi.org/10.1016/j.jvir.2019.12.001) (2020) | SIR | 4 | AI saw it only in search results |
+| [Society of Interventional Radiology Quality Improvement Standards for Percutaneous Transcatheter Embolization](https://doi.org/10.1016/j.jvir.2020.10.022) (2021) | SIR | 4 | AI saw it only in search results |
 | [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis](https://doi.org/10.1089/thy.2016.0229) (2016) | ATA | 3 | AI read the summary |
 | [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 3 | AI opened the full text |
-| [ACR Appropriateness Criteria® Management of Liver Cancer: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.005) (2022) | ACR | 3 | AI read the summary |
+| [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025) | ACR | 3 | AI read the summary |
 | [Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017](https://doi.org/10.1148/radiol.2017161659) (2017) | Fleischner Society | 3 | AI read the summary |
-| [Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of Thrombotic and Bleeding Risk in Patients Undergoing Percutaneous Image-Guided Interventions-Part II: Recommendations: Endorsed by the Canadian Association for Interventional Radiology and the Cardiovascular and Interventional Radiological Society of Europe](https://doi.org/10.1016/j.jvir.2019.04.017) (2019) | SIR | 3 | AI saw it only in search results |
-| [Society of Interventional Radiology Quality Improvement Standards for Percutaneous Transcatheter Embolization](https://doi.org/10.1016/j.jvir.2020.10.022) (2021) | SIR | 3 | AI saw it only in search results |
-| [AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma](https://doi.org/10.1097/hep.0000000000000466) (2023) | AASLD | 2 | AI opened the full text |
 | [ACG Clinical Guideline: Focal Liver Lesions](https://doi.org/10.14309/ajg.0000000000002857) (2024) | ACG | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Diffuse Lung Disease: 2026 Update](https://doi.org/10.1016/j.jacr.2026.07.004) (2026) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Management of Uterine Fibroids: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.022) (2024) | ACR | 2 | AI read the summary |
@@ -2583,6 +2803,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [ACR Appropriateness Criteria® Pretreatment Detection, Surveillance, and Staging of Prostate Cancer: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.010) (2023) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Radiologic Management of Lower Gastrointestinal Tract Bleeding: 2021 Update](https://doi.org/10.1016/j.jacr.2021.02.018) (2021) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Radiologic Management of Mesenteric Ischemia: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.006) (2022) | ACR | 2 | AI read the summary |
+| [ACR Appropriateness Criteria® Radiologic Management of Portal Hypertension](https://doi.org/10.1016/j.jacr.2021.02.013) (2021) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Right Upper Quadrant Pain: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.011) (2023) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Screening, Locoregional Assessment, and Surveillance of Pancreatic Ductal Adenocarcinoma: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.037) (2025) | ACR | 2 | AI read the summary |
 | [ACR Appropriateness Criteria® Suspected Physical Abuse-Child: Update 2025](https://doi.org/10.1016/j.jacr.2026.02.017) (2026) | ACR | 2 | AI read the summary |
@@ -2595,6 +2816,8 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001415) (2026) | AHA/ACC and partners | 1 | AI read the summary |
 | [2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association](https://doi.org/10.1161/str.0000000000000513) (2026) | AHA/ASA | 1 | AI read the summary |
 | [A Society of Interventional Radiology Practice Guidance Document on Percutaneous Arteriovenous Fistulae for Dialysis Access](https://www.jvir.org/article/S1051-0443%2825%2900539-1/fulltext) (2025) | SIR | 1 | AI saw it only in search results |
+| [AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis](https://doi.org/10.1097/hep.0000000000000647) (2024) | AASLD | 1 | AI saw it only in search results |
+| [ACG Clinical Guideline: Management of Crohn's Disease in Adults](https://doi.org/10.14309/ajg.0000000000003465) (2025) | ACG | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Breast Imaging During Lactation](https://doi.org/10.1016/j.jacr.2026.03.002) (2026) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Breast Imaging During Pregnancy](https://doi.org/10.1016/j.jacr.2025.08.045) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Breast Implant Evaluation: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.013) (2026) | ACR | 1 | AI read the summary |
@@ -2602,7 +2825,6 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [ACR Appropriateness Criteria® Cerebrovascular Diseases-Aneurysm, Vascular Malformation, and Subarachnoid Hemorrhage](https://doi.org/10.1016/j.jacr.2021.08.012) (2021) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Cerebrovascular Diseases-Stroke and Stroke-Related Conditions](https://doi.org/10.1016/j.jacr.2024.02.015) (2024) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Delayed Fracture Healing](https://doi.org/10.1016/j.jacr.2026.11.015) (2026) | ACR | 1 | AI read the summary |
-| [ACR Appropriateness Criteria® Female Breast Cancer Screening: 2025 Update](https://doi.org/10.1016/j.jacr.2025.08.044) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Hearing Loss and/or Vertigo](https://doi.org/10.1016/j.jacr.2018.09.020) (2018) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Imaging After Total Hip Arthroplasty](https://doi.org/10.1016/j.jacr.2023.08.015) (2023) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Imaging for Pulmonary Embolism, Known Clot](https://doi.org/10.1016/j.jacr.2025.02.028) (2025) | ACR | 1 | AI read the summary |
@@ -2615,7 +2837,6 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [ACR Appropriateness Criteria® Monitoring Response to Neoadjuvant Systemic Therapy for Breast Cancer: 2022 Update](https://doi.org/10.1016/j.jacr.2023.02.016) (2023) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Neck Mass-Adenopathy](https://doi.org/10.1016/j.jacr.2019.02.025) (2019) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Parathyroid Adenoma](https://doi.org/10.1016/j.jacr.2021.08.013) (2021) | ACR | 1 | AI read the summary |
-| [ACR Appropriateness Criteria® Radiologic Management of Portal Hypertension](https://doi.org/10.1016/j.jacr.2021.02.013) (2021) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Right Lower Quadrant Pain: 2022 Update](https://doi.org/10.1016/j.jacr.2022.09.011) (2022) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Staging and Follow-Up of Primary Liver Cancer](https://doi.org/10.1016/j.jacr.2025.08.032) (2025) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Supplemental Breast Cancer Screening Based on Breast Density: 2024 Update](https://doi.org/10.1016/j.jacr.2025.02.023) (2025) | ACR | 1 | AI read the summary |
@@ -2632,6 +2853,7 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [Battery Ingestion Triage and Treatment Guideline](https://www.poison.org:443/battery/guideline) (2018) | National Capital Poison Center | 1 | AI saw it only in search results |
 | [BoneView 1.1-US 510(k) K222176](https://www.accessdata.fda.gov/cdrh_docs/pdf22/K222176.pdf) (2023) | FDA | 1 | AI saw it only in search results |
 | [Bosniak Classification of Cystic Renal Masses, Version 2019: An Update Proposal and Needs Assessment](https://doi.org/10.1148/radiol.2019182646) (2019) | Bosniak working group | 1 | AI read the summary |
+| [CT Colonography Reporting and Data System (C-RADS): Version 2023 Update.](https://doi.org/10.1148/radiol.232007) (2024) | C-RADS committee | 1 | AI read the summary |
 | [Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000456) (2024) | AHA | 1 | AI read the summary |
 | [Evaluation and management of blunt cerebrovascular injury: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000002668) (2020) | EAST | 1 | AI read the summary |
 | [Evaluation of individuals with pulmonary nodules: when is it lung cancer? Diagnosis and management of lung cancer, 3rd ed: American College of Chest Physicians evidence-based clinical practice guidelines](https://doi.org/10.1378/chest.12-2351) (2013) | CHEST | 1 | AI read the summary |
@@ -2648,14 +2870,17 @@ AI could help a physician with 235 of these. The other 2 rest on human judgment.
 | [NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026](https://doi.org/10.6004/jnccn.2026.0056) (2026) | NCCN | 1 | AI read the summary |
 | [NI-RADS in posttreatment head and neck cancer surveillance: a framework for standardized imaging with clinical impact](https://doi.org/10.1186/s40644-026-00989-y) (2026) | Review of ACR NI-RADS | 1 | AI read the summary |
 | [PI-QUAL version 2: an update of a standardised scoring system for the assessment of image quality of prostate MRI](https://doi.org/10.1007/s00330-024-10795-4) (2024) | PI-QUAL group | 1 | AI read the summary |
+| [Prognostic Role of Albumin, Bilirubin, and ALBI Scores: Analysis of 1000 Patients with Hepatocellular Carcinoma Undergoing Radioembolization.](https://doi.org/10.3390/cancers11060879) (2019) | Radioembolization cohort authors | 1 | AI read the summary |
 | [Quantitative Coronary Plaque Analysis in Clinical Practice: 2025 ACC Scientific Statement](https://www.acc.org/guidelines/guidelines/2025/12/17/15/14/quantitative-coronary-plaque-analysis-in-clinical-practice) (2025) | ACC | 1 | AI saw it only in search results |
 | [Resource Guide: Surgical Management of Benign or High-Risk Lesions](https://www.breastsurgeons.org/docs/statements/asbrs-high-risk-lesions.pdf) (2024) | American Society of Breast Surgeons | 1 | AI saw it only in search results |
 | [SCMR expert consensus statement for cardiovascular magnetic resonance of patients with a cardiac implantable electronic device](https://doi.org/10.1016/j.jocmr.2024.100995) (2024) | SCMR | 1 | AI saw it only in search results |
 | [SIR Practice Guidance Document on Venous-Origin Chronic Pelvic Pain in Women](https://www.jvir.org/article/S1051-0443%2825%2900794-8/fulltext) (2026) | SIR | 1 | AI saw it only in search results |
 | [Screening for Osteoporosis to Prevent Fractures: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.27154) (2025) | USPSTF | 1 | AI read the summary |
+| [Significance of Image Reconstruction Parameters for Future Lung Cancer Risk Prediction Using Low-Dose Chest Computed Tomography and the Open-Access Sybil Algorithm.](https://doi.org/10.1097/RLI.0000000000001131) (2025) | Sybil developers | 1 | AI read the summary |
 | [Society of Interventional Radiology Multidisciplinary Position Statement on Percutaneous Ablation of Non-small Cell Lung Cancer and Metastatic Disease to the Lungs: Endorsed by the Canadian Association for Interventional Radiology, the Cardiovascular and Interventional Radiological Society of Europe, and the Society of Interventional Oncology](https://doi.org/10.1016/j.jvir.2021.04.024) (2021) | SIR | 1 | AI read the summary |
 | [Symptom Management for Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/op-25-00133) (2026) | ASCO | 1 | AI read the summary |
 | [Systemic Therapy for Tumor Control in Metastatic Well-Differentiated Gastroenteropancreatic Neuroendocrine Tumors: ASCO Guideline](https://doi.org/10.1200/jco.23.01529) (2023) | ASCO | 1 | AI read the summary |
+| [Toward robust mammography-based models for breast cancer risk.](https://doi.org/10.1126/scitranslmed.aba4373) (2021) | Mirai developers | 1 | AI read the summary |
 | [Updated Appropriate Use Criteria for Amyloid and Tau PET: A Report from the Alzheimer's Association and Society for Nuclear Medicine and Molecular Imaging Workgroup](https://doi.org/10.2967/jnumed.124.268756) (2025) | Alzheimer's Association/SNMMI | 1 | AI opened the full text |
 
 </details>
@@ -2677,7 +2902,6 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Get an urgent contrast study or go straight to surgery for green vomiting in a newborn? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Observe, embolize or remove the spleen after blunt spleen injury in an adult? ([General surgery and trauma](general-surgery-and-trauma.md))
 - Operate or observe when breast needle biopsy shows atypia or lobular change? ([General surgery and trauma](general-surgery-and-trauma.md))
-- Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))
 - Clear the clot now for a tense, blue, painful leg from a massive vein clot? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Stent a blocked iliac vein for a swollen or ulcerated leg years after a clot? ([Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md))
 - Add middle meningeal artery embolization to drainage of a chronic subdural hematoma? ([Neurosurgery and spine](neurosurgery-and-spine.md))

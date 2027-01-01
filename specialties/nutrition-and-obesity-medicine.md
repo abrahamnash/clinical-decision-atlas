@@ -4,16 +4,16 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nutrition-and-obesity-medicine.md)
 
-**250 decisions across 30 clinical problems.** Open a problem to see its decisions, in order of care.
+**269 decisions across 30 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 3 · 🟡 AI recommends, physician decides: 149 · 🔺 AI informs, physician decides: 98
+🟦 AI acts, clinician checks: 2 · 🟡 AI recommends, physician decides: 158 · 🔺 AI informs, physician decides: 109
 
-AI could help a physician with 236 of these. The other 14 rest on human judgment.
+AI could help a physician with 255 of these. The other 14 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Adult malnutrition</b> (11)</summary>
+<summary><b>Adult malnutrition</b> (12)</summary>
 
 **🟦 Call the dietitian today after a positive malnutrition screen at admission?**
 
@@ -46,7 +46,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🔺 Delay major elective surgery to treat malnutrition first?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Go ahead with nutrition support / Delay for oral or tube feeding / Delay for intravenous nutrition
 - *It depends on:* weight loss, muscle loss, food intake, cancer timing, operation risk, inflammation
 - *AI today:* Early research
@@ -102,6 +102,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Documents:* [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020)
 - <sub>`nutrit-077`, reviewed by an AI specialist</sub>
 
+**🟡 Which help when a patient on a nutrition plan runs out of food each month?**
+
+- *When:* Choose treatment
+- *Options:* Link to benefits and food programs / Prescribe delivered medical meals or produce / Change the plan and risky diabetes drugs to fit uneven meals
+- *It depends on:* diabetes drugs that cause low sugar, malnutrition or pregnancy, children at home, benefits already used, cooking space, coverage for meals
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in diabetes
+- <sub>`nutrit-265`, draft</sub>
+
 **🟡 Let a malnourished inpatient eat tonight when a fasting test is postponed again?**
 
 - *When:* Monitor
@@ -123,7 +132,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Adult obesity</b> (8)</summary>
+<summary><b>Adult obesity</b> (10)</summary>
 
 **🟡 Refer an adult with obesity to an intensive behavior program, or counsel in clinic?**
 
@@ -133,6 +142,16 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* USPSTF: behavioral weight loss interventions in adults; ADA: standards of care in overweight and obesity
 - <sub>`nutrit-004`, reviewed by an AI specialist</sub>
+
+**🟡 Offer weight-gain prevention counseling to a midlife woman whose weight is still healthy?**
+
+- *When:* Prevent and screen
+- *Options:* Brief food and activity counseling now / Program with several visits / Track weight without counseling
+- *It depends on:* weight trend, age and menopause stage, activity, diabetes in the family or past pregnancy, eating disorder history, sleep and mood
+- *AI today:* Early research
+- *Guidance to check:* Women's Preventive Services Initiative: preventing obesity in midlife women
+- *Documents:* [Preventing Obesity in Midlife Women: A Recommendation From the Women's Preventive Services…](https://doi.org/10.7326/M22-0252) (2022)
+- <sub>`nutrit-262`, draft</sub>
 
 **🟡 Refer an adult with obesity since early childhood for gene testing?**
 
@@ -156,13 +175,23 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🟡 Aim for weight loss or for strength alone in an adult over 65 with obesity and weak muscles?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Strength training and protein with stable weight / Slow weight loss plus strength training / Weight loss medicine plus strength training and protein
 - *It depends on:* walking speed, grip strength, falls, weight-related illness, protein intake, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in overweight and obesity
 - *Documents:* [Pharmacologic treatment of obesity in adults: Standards of care in overweight and obesity](https://doi.org/10.1136/bmjdrc-2025-005729) (2026)
 - <sub>`nutrit-082`, reviewed by an AI specialist</sub>
+
+**🟡 Treat obesity actively now, or watch, when it has caused no illness yet?**
+
+- *When:* Risk and prognosis
+- *Options:* Start active weight treatment now / Prevent further gain with yearly checks / Treat now only if tests or family history show high risk
+- *It depends on:* stage of weight-related harm, body mass index and waist, blood pressure glucose and lipids, family history of diabetes, fitness, patient wishes
+- *AI today:* Validated tools
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- *Documents:* [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in…](https://doi.org/10.1136/bmjdrc-2026-006247) (2026); [Edmonton Obesity Staging System: association with weight history and mortality risk](https://doi.org/10.1139/h11-058) (2011)
+- <sub>`nutrit-254`, draft</sub>
 
 **🟡 Change a long-term drug that is causing weight gain?**
 
@@ -195,7 +224,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🔺 Raise weight again when a patient has asked not to discuss it?**
 
-- *When:* Hand over and follow up
+- *When:* Choose treatment
 - *Options:* Treat today's problem and ask again at a later visit / Ask permission once more because of a new weight-related illness / Offer care aimed at health with no weight goal
 - *It depends on:* reason for today's visit, patient's stated wish, illness made worse by weight, past weight stigma, eating disorder history
 - *AI today:* Human judgment
@@ -292,7 +321,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🟡 Judge weight on a cerebral palsy chart or a standard chart in a child with cerebral palsy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Follow a standard chart plus skinfolds / Follow a cerebral palsy chart by movement level / Start a feeding review despite a normal chart line
 - *It depends on:* movement level, tube fed or not, skinfold or arm size, length measured by segments, pressure wounds, infections in the past year
 - *AI today:* Validated tools
@@ -331,7 +360,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Childhood obesity</b> (9)</summary>
+<summary><b>Childhood obesity</b> (10)</summary>
 
 **🟡 Refer a child under 6 with obesity to a family program, or guide the family in clinic?**
 
@@ -364,13 +393,22 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🟡 Aim for weight loss or steady weight while a child with obesity grows?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Hold weight steady as height increases / Gradual weight loss with supervision / Health habit goals with no weight target
 - *It depends on:* age, growth left, body mass index percentile, weight-related illness, eating behavior, family wishes
 - *AI today:* Early research
 - *Guidance to check:* AAP: childhood obesity evaluation and treatment
 - *Documents:* [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With…](https://doi.org/10.1542/peds.2022-060640) (2023)
 - <sub>`nutrit-097`, reviewed by an AI specialist</sub>
+
+**🟡 Act on fast weight gain in a baby who is not yet overweight, or keep routine checks?**
+
+- *When:* Risk and prognosis
+- *Options:* Feeding and sleep coaching now / Extra growth checks / Routine well-child checks
+- *It depends on:* rise across weight percentiles, birth weight, preterm catch-up growth, parent obesity, formula volume and feeding cues, sleep
+- *AI today:* Early research
+- *Guidance to check:* AAP: prevention of childhood obesity
+- <sub>`nutrit-261`, draft</sub>
 
 **🔺 Delay weight-loss surgery until a teenager finishes growing or puberty?**
 
@@ -425,7 +463,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Choosing weight-loss surgery</b> (8)</summary>
+<summary><b>Choosing weight-loss surgery</b> (11)</summary>
 
 **🟡 Order an upper endoscopy before weight-loss surgery in a patient without symptoms?**
 
@@ -439,13 +477,43 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🔺 Delay weight-loss surgery to treat a risk that can be changed?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed as planned / Delay for treatment and recheck / Choose treatment without surgery
 - *It depends on:* smoking, substance use, unstable mental illness, binge eating, diabetes control, sleep apnea treatment
 - *AI today:* Early research
 - *Guidance to check:* ASMBS: psychosocial evaluation before surgery; AACE: perioperative care of bariatric surgery patients
 - *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
 - <sub>`nutrit-008`, reviewed by an AI specialist</sub>
+
+**🔺 Operate locally, send to a high-volume center, or avoid surgery when predicted risk is high?**
+
+- *When:* Risk and prognosis
+- *Options:* Operate locally after treating risks / Send to a high-volume center / Obesity medicine or endoscopic procedure instead
+- *It depends on:* calculator risk of death or serious complication, body mass index, heart lung and kidney disease, walking ability, past clot, local ICU support
+- *AI today:* Validated tools
+- *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery
+- *Documents:* [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation…](https://doi.org/10.1016/j.soard.2022.08.013) (2022); [Validation and improvement of a highly predictive bariatric surgery mortality risk calculator…](https://doi.org/10.1016/j.soard.2020.02.011) (2020)
+- <sub>`nutrit-255`, draft</sub>
+
+**🔺 Is lasting diabetes remission likely enough to choose a bypass over a sleeve?**
+
+- *When:* Risk and prognosis
+- *Options:* Gastric bypass / Sleeve gastrectomy / Duodenal switch type operation
+- *It depends on:* years with diabetes, number of diabetes drugs, insulin use, A1c, reflux, surgical risk
+- *AI today:* Validated tools
+- *Guidance to check:* ASMBS: indications for metabolic and bariatric surgery; ADA: standards of care in diabetes
+- *Documents:* [Individualized Metabolic Surgery Score: Procedure Selection Based on Diabetes Severity](https://doi.org/10.1097/SLA.0000000000002407) (2017)
+- <sub>`nutrit-256`, draft</sub>
+
+**🔺 Is early trouble unlikely enough to plan same-day discharge after sleeve surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* Plan same-day discharge with next-day contact / Plan an overnight stay / Decide on the day by set criteria
+- *It depends on:* age, kidney disease, reflux, sleep apnea, distance from hospital and help at home, drinking and pulse after surgery
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Risk Factors for Readmission After Same-Day Discharge Sleeve Gastrectomy: a Metabolic and…](https://doi.org/10.1007/s11695-022-05919-y) (2022)
+- <sub>`nutrit-257`, draft</sub>
 
 **🔺 Do weight-loss surgery before, with or after repair of a large belly wall hernia?**
 
@@ -534,7 +602,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Early problems after weight-loss surgery</b> (10)</summary>
+<summary><b>Early problems after weight-loss surgery</b> (11)</summary>
 
 **🔺 Treat poor drinking after weight-loss surgery at an infusion visit or readmit?**
 
@@ -613,6 +681,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Guidance to check:* ASMBS: leak after bariatric surgery
 - <sub>`nutrit-114`, reviewed by an AI specialist</sub>
 
+**🔺 Remove a stomach balloon early when vomiting or belly pain follows placement?**
+
+- *When:* Choose treatment
+- *Options:* Fluids, nausea drugs and thiamine with early review / Urgent X-ray or CT, then decide / Endoscopic removal now / Surgery for a tear or blockage
+- *It depends on:* days since placement, belly swelling or rigidity, fluids kept down, upper belly pain with raised lipase, balloon size on X-ray, acid drug taken
+- *AI today:* Early research
+- *Guidance to check:* FDA: liquid-filled stomach balloon safety warnings; ASMBS: endoscopic weight-loss procedures
+- <sub>`nutrit-266`, draft</sub>
+
 **🟡 Continue clot prevention at home after weight-loss surgery?**
 
 - *When:* Hand over and follow up
@@ -638,7 +715,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 <details>
 <summary><b>Eating disorder medical care</b> (16)</summary>
 
-**🟦 Screen a teenager or adult who has no warning signs for an eating disorder?**
+**🟡 Screen a teenager or adult who has no warning signs for an eating disorder?**
 
 - *When:* Prevent and screen
 - *Options:* Use a short questionnaire / Ask only when weight, growth or mood raises concern / Track weight and growth without screening questions
@@ -776,7 +853,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 - *When:* Hand over and follow up
 - *Options:* Discharge to family-based treatment once stable / Step down to a day or residential program / Stay for more weight gain
-- *It depends on:* vital signs overnight, electrolytes, percent of median weight, meals finished without a tube, family able to lead meals, wait for outpatient therapy
+- *It depends on:* vital signs overnight and electrolytes, suicide risk, percent of median weight, meals finished without a tube, family able to lead meals, wait for outpatient therapy
 - *AI today:* Early research
 - *Guidance to check:* SAHM: restrictive eating disorders
 - *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
@@ -795,11 +872,11 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Eating disorder treatment</b> (6)</summary>
+<summary><b>Eating disorder treatment</b> (7)</summary>
 
 **🔺 Aim to regain weight in atypical anorexia when current weight is normal or high?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Regain toward earlier weight / Hold weight and restore regular eating first / Reassess target every few months
 - *It depends on:* percent and speed of weight lost, pulse and blood pressure, lost periods, earlier growth curve, thoughts about food, obesity-related illness
 - *AI today:* Early research
@@ -809,13 +886,23 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🟡 Set a teenager's target weight from past growth, or from the median for age?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Set it from past growth curve / Start with the median and adjust / Use return of periods or puberty progress as the guide
 - *It depends on:* earlier growth curve, age at puberty, pubertal stage, weight when periods stopped, parents' heights, still growing
 - *AI today:* Early research
 - *Guidance to check:* SAHM: restrictive eating disorders
 - *Documents:* [Medical Management of Restrictive Eating Disorders in Adolescents and Young Adults](https://doi.org/10.1016/j.jadohealth.2022.08.006) (2022)
 - <sub>`nutrit-128`, reviewed by an AI specialist</sub>
+
+**🔺 Is relapse risk low enough to space out visits after weight is restored in anorexia?**
+
+- *When:* Risk and prognosis
+- *Options:* Space out visits with a written relapse plan / Keep frequent visits with weights / Add a day program or more therapy
+- *It depends on:* body mass index at end of treatment, depression, binge or purge pattern, months since discharge, motivation, family support
+- *AI today:* Early research
+- *Guidance to check:* APA: eating disorders
+- *Documents:* [An overview and investigation of relapse predictors in anorexia nervosa: A systematic review…](https://doi.org/10.1002/eat.24059) (2024)
+- <sub>`nutrit-260`, draft</sub>
 
 **🔺 Shift goals toward comfort and function in severe long-lasting anorexia?**
 
@@ -902,7 +989,17 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Feeding tube placement</b> (8)</summary>
+<summary><b>Feeding tube placement</b> (11)</summary>
+
+**🔺 Check a child's new nose feeding tube by stomach acid test or by X-ray?**
+
+- *When:* Choose tests
+- *Options:* Acid test of stomach fluid / X-ray before first use / Acid test first, X-ray when unclear / Remove the tube and place it again
+- *It depends on:* acid-lowering drugs, hard or blind placement, breathing tube or weak cough, test result unclear, past X-ray exposure, coughing or oxygen drop
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: enteral nutrition safe practices
+- *Documents:* [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017)
+- <sub>`nutrit-264`, draft</sub>
 
 **🟡 Reposition a new nose or mouth feeding tube based on its tip position on x-ray?**
 
@@ -913,6 +1010,16 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Guidance to check:* ASPEN: enteral nutrition safe practices
 - *Documents:* [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017)
 - <sub>`nutrit-022`, reviewed by an AI specialist</sub>
+
+**🔺 Is survival likely long enough to place a gastrostomy during this hospital stay?**
+
+- *When:* Risk and prognosis
+- *Options:* Place the gastrostomy now / Keep a nose tube and review in weeks / Careful hand feeding with comfort goals
+- *It depends on:* age, albumin, C-reactive protein, active infection, cause of poor swallowing, patient wishes
+- *AI today:* Validated tools
+- *Guidance to check:* AGA: endoscopic enteral access; ASGE: gastrostomy feeding tubes
+- *Documents:* [Predicting 30-day mortality following PEG insertion: External validation of the Sheffield…](https://doi.org/10.1016/j.clnesp.2021.01.032) (2021)
+- <sub>`nutrit-258`, draft</sub>
 
 **🟡 Feed into the small bowel instead of the stomach?**
 
@@ -983,10 +1090,20 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Documents:* [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes:…](https://doi.org/10.1016/j.gie.2024.08.044) (2025); [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
 - <sub>`nutrit-139`, reviewed by an AI specialist</sub>
 
+**🟡 Run tube feeds all day, overnight or as separate meals?**
+
+- *When:* Dose and deliver
+- *Options:* Continuous pump feeding / Overnight pump feeding / Separate meal-size feeds into the stomach
+- *It depends on:* tube tip in stomach or bowel, aspiration risk, vomiting or diarrhea, insulin timing, therapy and sleep schedule, help at home
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: enteral nutrition safe practices
+- *Documents:* [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017)
+- <sub>`nutrit-268`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Feeding tube problems</b> (11)</summary>
+<summary><b>Feeding tube problems</b> (12)</summary>
 
 **🔺 Accept stomach fluid as proof of position after a child's gastrostomy is replaced, or image it?**
 
@@ -1095,20 +1212,19 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Documents:* [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update)
 - <sub>`nutrit-147`, reviewed by an AI specialist</sub>
 
+**🟡 Send a patient home on new tube feeding, or to a skilled nursing facility?**
+
+- *When:* Hand over and follow up
+- *Options:* Home with supplies and nurse visits / Skilled nursing facility / Stay until stable and trained
+- *It depends on:* feeds tolerated at goal rate, caregiver training, refeeding risk, tube type and who replaces it, home safety, coverage for formula and pump
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: transitions of care in nutrition
+- <sub>`nutrit-273`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>ICU nutrition</b> (9)</summary>
-
-**🟡 Add intravenous nutrition in the first ICU week when tube feeds fall short?**
-
-- *When:* Choose treatment
-- *Options:* Keep tube feeding alone for the first week / Add intravenous nutrition early / Change to small bowel feeding first
-- *It depends on:* days in ICU, percent of target met, prior malnutrition, bowel function, infection risk, expected time to gut feeding
-- *AI today:* Early research
-- *Guidance to check:* ASPEN: nutrition support in critically ill adults; SCCM: nutrition support in critically ill adults
-- *Documents:* [Guidelines for the provision of nutrition support therapy in the adult critically ill patient:…](https://doi.org/10.1002/jpen.2267) (2022)
-- <sub>`nutrit-028`, reviewed by an AI specialist</sub>
+<summary><b>ICU nutrition</b> (8)</summary>
 
 **🔺 Start intravenous nutrition in a critically ill child in the first week when tube feeding fails?**
 
@@ -1215,6 +1331,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ABM: drugs to raise milk supply; FDA: domperidone warning
 - *Documents:* [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013)
+- *Also faced in:* [Medication safety and care transitions](medication-safety-and-care-transitions.md)
 - <sub>`nutrit-157`, reviewed by an AI specialist</sub>
 
 **🟡 Thicken feeds for a baby who spits up often or coughs while feeding?**
@@ -1247,7 +1364,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Intestinal failure</b> (13)</summary>
+<summary><b>Intestinal failure</b> (14)</summary>
 
 **🔺 Treat confusion with acidosis in short bowel as D-lactic acidosis before the level returns?**
 
@@ -1257,6 +1374,16 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AGA: short bowel syndrome
 - <sub>`nutrit-161`, reviewed by an AI specialist</sub>
+
+**🔺 Is a baby with short bowel likely to wean locally, or is an intestinal rehabilitation center needed now?**
+
+- *When:* Risk and prognosis
+- *Options:* Refer to the center now / Share care with the center / Stay local with a set review date
+- *It depends on:* remaining bowel length, ileocecal valve, direct bilirubin, share of feeds tolerated by gut, line infections, distance and family support
+- *AI today:* Validated tools
+- *Guidance to check:* NASPGHAN: pediatric intestinal failure
+- *Documents:* [Early Predictors of Enteral Autonomy in Pediatric Intestinal Failure Resulting From Short…](https://doi.org/10.1002/jpen.1691) (2019)
+- <sub>`nutrit-259`, draft</sub>
 
 **🟡 Change the fat emulsion when a child on intravenous nutrition develops jaundice?**
 
@@ -1379,7 +1506,16 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Intravenous nutrition</b> (12)</summary>
+<summary><b>Intravenous nutrition</b> (14)</summary>
+
+**🔺 Send a patient on home intravenous nutrition to hospital now for new fever or chills?**
+
+- *When:* Triage
+- *Options:* Nearest emergency department now for cultures and antibiotics / Direct admission to the intestinal failure team / Urgent same-day exam and cultures with the infusion held
+- *It depends on:* temperature, chills during the infusion, blood pressure and alertness, line site, age and immune state, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* IDSA: intravascular catheter infection; ASPEN: home parenteral nutrition
+- <sub>`nutrit-263`, draft</sub>
 
 **🟡 Which step first when liver tests rise in an adult on intravenous nutrition?**
 
@@ -1412,7 +1548,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 **🟡 Which fat emulsion for an adult starting intravenous nutrition?**
 
 - *When:* Choose treatment
-- *Options:* Soybean oil / Mixed oil with fish oil / Olive and soybean oil / Delay fat in the first ICU week
+- *Options:* Soybean oil / Mixed oil with fish oil / Olive and soybean oil / Hold fat for now because of very high triglycerides
 - *It depends on:* expected length of treatment, ICU or surgery, liver tests, triglyceride level, egg soy or fish allergy, product supply
 - *AI today:* Early research
 - *Guidance to check:* ASPEN: lipid injectable emulsions; ASPEN: nutrition support in critically ill adults
@@ -1437,6 +1573,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Guidance to check:* ASPEN: lipid injectable emulsion shortage; FDA: drug shortages
 - *Documents:* [2025 Parenteral Nutrition Product Shortage Recommendations: Lipid Injectable Emulsions](https://nutritioncare.org/wp-content/uploads/2024/12/PN-Lipid-Injectable-Emulsion-Product-Shortage-Considerations-2025.pdf) (2025)
 - <sub>`nutrit-174`, reviewed by an AI specialist</sub>
+
+**🟡 Use a ready-made bag or a custom mix for adult intravenous nutrition?**
+
+- *When:* Dose and deliver
+- *Options:* Ready-made multi-chamber bag / Ready-made bag plus separate electrolytes and vitamins / Custom mix by the pharmacy
+- *It depends on:* kidney or liver failure, electrolyte swings, fluid limit, expected days of treatment, protein need, pharmacy mixing capacity
+- *AI today:* Early research
+- *Guidance to check:* ASPEN: parenteral nutrition safety
+- <sub>`nutrit-269`, draft</sub>
 
 **🟡 Cut or change the fat emulsion when triglycerides rise?**
 
@@ -1576,7 +1721,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Late problems after weight-loss surgery</b> (17)</summary>
+<summary><b>Late problems after weight-loss surgery</b> (19)</summary>
 
 **🟡 Give ursodiol to prevent gallstones after weight-loss surgery?**
 
@@ -1738,6 +1883,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Documents:* [American Society for Metabolic and Bariatric Surgery literature review on risk factors,…](https://doi.org/10.1016/j.soard.2024.10.013) (2025)
 - <sub>`nutrit-195`, reviewed by an AI specialist</sub>
 
+**🔺 Which step when drinking rises in the years after gastric bypass?**
+
+- *When:* Monitor
+- *Options:* Counseling with an early recheck / Medicine for alcohol use plus addiction referral / Hospital care with IV thiamine for withdrawal or confusion
+- *It depends on:* drinks per week, past withdrawal or seizures, liver tests, vomiting or poor intake, confusion or unsteady walking, suicidal thoughts
+- *AI today:* Early research
+- *Guidance to check:* ASMBS: alcohol use before and after bariatric surgery
+- <sub>`nutrit-271`, draft</sub>
+
 **🔺 Agree to try for pregnancy soon after weight-loss surgery, or wait?**
 
 - *When:* Hand over and follow up
@@ -1747,6 +1901,16 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *Guidance to check:* ACOG: bariatric surgery and pregnancy; ASMBS: nutrition for the surgical weight loss patient
 - *Documents:* [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines…](https://doi.org/10.1016/j.soard.2016.12.018) (2017)
 - <sub>`nutrit-041`, reviewed by an AI specialist</sub>
+
+**🟡 Keep yearly checks at the surgery center, or hand over to primary care, two years after surgery?**
+
+- *When:* Hand over and follow up
+- *Options:* Hand over with a written lab and supplement plan / Share care with yearly center visits / Stay with the center after bypass or switch operations
+- *It depends on:* operation type, nutrient levels, weight regained, reflux or ulcer, pregnancy plans, travel and missed visits
+- *AI today:* Early research
+- *Guidance to check:* AACE: perioperative care of bariatric surgery patients
+- *Documents:* [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical…](https://doi.org/10.1016/j.soard.2019.10.025) (2020)
+- <sub>`nutrit-272`, draft</sub>
 
 </details>
 
@@ -1883,8 +2047,8 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 **🔺 Stop tube or intravenous nutrition that no longer meets the patient's goals?**
 
-- *When:* Hand over and follow up
-- *Options:* Continue with a review date / Taper or stop with comfort care / Time-limited trial with clear stop points
+- *When:* Monitor
+- *Options:* Continue with a review date and clear stop points / Cut down volume or days to ease symptoms / Stop with comfort care
 - *It depends on:* patient wishes, expected survival, symptoms, benefit so far, surrogate views, faith needs
 - *AI today:* Human judgment
 - *Guidance to check:* ASPEN: ethics of artificial nutrition and hydration; AAHPM: artificial nutrition near the end of life
@@ -1894,7 +2058,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Obesity medicine safety</b> (13)</summary>
+<summary><b>Obesity medicine safety</b> (14)</summary>
 
 **🔺 Admit after a large GLP-1 overdose drawn up from a vial?**
 
@@ -2019,6 +2183,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *AI today:* Human judgment
 - *Guidance to check:* FDA: unapproved GLP-1 products for weight loss
 - <sub>`nutrit-218`, reviewed by an AI specialist</sub>
+
+**🟡 Check strength or body composition during fast weight loss on an obesity medicine?**
+
+- *When:* Monitor
+- *Options:* Grip and chair-rise tests / Body scan for muscle and fat / No test; protein and strength training for everyone
+- *It depends on:* age, speed of weight loss, falls or slow walking, protein intake, strength training, past muscle loss
+- *AI today:* Early research
+- *Guidance to check:* ADA: standards of care in overweight and obesity
+- <sub>`nutrit-270`, draft</sub>
 
 </details>
 
@@ -2415,7 +2588,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Supplement safety</b> (4)</summary>
+<summary><b>Supplement safety</b> (5)</summary>
 
 **🔺 Trust a normal troponin in a patient with chest pain who takes high-dose biotin?**
 
@@ -2444,6 +2617,15 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: warfarin label
 - <sub>`nutrit-244`, reviewed by an AI specialist</sub>
+
+**🔺 Admit, or stop the product and recheck, when a vitamin D overdose raises calcium?**
+
+- *When:* Choose treatment
+- *Options:* Stop vitamin D and calcium and recheck within days / Admit for IV fluid and heart monitoring / Add a steroid or bone drug when calcium stays high
+- *It depends on:* calcium level, confusion or vomiting, kidney function, ECG, vitamin D level and product dose, thiazide or calcium use
+- *AI today:* Early research
+- *Guidance to check:* NIH: vitamin D
+- <sub>`nutrit-267`, draft</sub>
 
 **🔺 Stop all supplements when liver tests rise with no clear cause?**
 
@@ -2587,10 +2769,10 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 
 ## Documents behind this page
 
-171 of 250 decisions name a document. When one of these changes, the decisions that use it need another look.
+181 of 269 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 91 documents</summary>
+<summary>See all 99 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2600,23 +2782,22 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 | [Choosing the Ideal Endoscopic Enteral Access Method: AGA Practice Update (news report)](https://mdedge.com/content/choosing-ideal-endoscopic-enteral-access-method-aga-practice-update) | AGA | 9 | AI saw it only in search results |
 | [AGA Clinical Practice Update on Management of Short Bowel Syndrome: Expert Review](https://gastro.org/?p=70169) (2022) | AGA | 8 | AI saw it only in search results |
 | [ASPEN Consensus Recommendations for Refeeding Syndrome](https://doi.org/10.1002/ncp.10474) (2020) | ASPEN | 7 | AI read the summary |
+| [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical support of patients undergoing bariatric procedures - 2019 update: cosponsored by American Association of Clinical Endocrinologists/American College of Endocrinology, The Obesity Society, American Society for Metabolic &amp; Bariatric Surgery, Obesity Medicine Association, and American Society of Anesthesiologists](https://doi.org/10.1016/j.soard.2019.10.025) (2020) | AACE/TOS/ASMBS/OMA/ASA | 7 | AI read the summary |
 | [American Society for Metabolic and Bariatric Surgery Integrated Health Nutritional Guidelines for the Surgical Weight Loss Patient 2016 Update: Micronutrients](https://doi.org/10.1016/j.soard.2016.12.018) (2017) | ASMBS | 6 | AI read the summary |
 | [Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity](https://doi.org/10.1542/peds.2022-060640) (2023) | AAP | 6 | AI saw it only in search results |
-| [Clinical practice guidelines for the perioperative nutrition, metabolic, and nonsurgical support of patients undergoing bariatric procedures - 2019 update: cosponsored by American Association of Clinical Endocrinologists/American College of Endocrinology, The Obesity Society, American Society for Metabolic &amp; Bariatric Surgery, Obesity Medicine Association, and American Society of Anesthesiologists](https://doi.org/10.1016/j.soard.2019.10.025) (2020) | AACE/TOS/ASMBS/OMA/ASA | 6 | AI read the summary |
+| [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO): Indications for Metabolic and Bariatric Surgery](https://doi.org/10.1016/j.soard.2022.08.013) (2022) | ASMBS/IFSO | 5 | AI read the summary |
 | [Malnutrition, Frailty, and Sarcopenia in Patients With Cirrhosis: 2021 Practice Guidance by the American Association for the Study of Liver Diseases](https://doi.org/10.1002/hep.32049) (2021) | American Association for the Study of Liver Diseases | 5 | AI opened the full text |
-| [2022 American Society for Metabolic and Bariatric Surgery (ASMBS) and International Federation for the Surgery of Obesity and Metabolic Disorders (IFSO): Indications for Metabolic and Bariatric Surgery](https://doi.org/10.1016/j.soard.2022.08.013) (2022) | ASMBS/IFSO | 4 | AI read the summary |
+| [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017) | ASPEN | 4 | AI read the summary |
 | [American Society for Gastrointestinal Endoscopy guideline on gastrostomy feeding tubes: summary and recommendations](https://doi.org/10.1016/j.gie.2024.08.044) (2025) | ASGE | 4 | AI read the summary |
 | [American Society for Metabolic and Bariatric Surgery: postoperative care pathway guidelines for Roux-en-Y gastric bypass](https://doi.org/10.1016/j.soard.2025.01.005) (2025) | ASMBS | 4 | AI read the summary |
 | [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021) | ASPEN | 4 | AI read the summary |
+| [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in Overweight and Obesity-2026](https://doi.org/10.1136/bmjdrc-2026-006247) (2026) | ADA Obesity Association | 4 | AI opened the full text |
 | [The Australasian Society of Parenteral and Enteral Nutrition: Consensus statements on refeeding syndrome](https://doi.org/10.1111/1747-0080.70003) (2025) | AuSPEN | 4 | AI read the summary |
 | [A literature review on reoperative metabolic and bariatric surgery for chronic complications: American Society for Metabolic and Bariatric Surgery Clinical Issues Committee and Surgery Revision Task Force](https://doi.org/10.1016/j.soard.2026.05.004) (2026) | ASMBS | 3 | AI read the summary |
-| [Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2267) (2022) | ASPEN | 3 | AI read the summary |
 | [Joint TOS/OMA/OAC Expert Guidance Statement on the Pharmacological Management of United States Adults With Overweight or Obesity Using the GRADE Approach](https://doi.org/10.1002/oby.70164) (2026) | TOS/OMA/OAC | 3 | AI opened the full text |
-| [Screening, Diagnosis, Evaluation, and Staging of Obesity in Adults: Standards of Care in Overweight and Obesity-2026](https://doi.org/10.1136/bmjdrc-2026-006247) (2026) | ADA Obesity Association | 3 | AI opened the full text |
 | [ASMBS pediatric metabolic and bariatric surgery guidelines, 2018](https://doi.org/10.1016/j.soard.2018.03.019) (2018) | ASMBS | 2 | AI read the summary |
 | [ASMBS position statement on the rationale for performance of upper gastrointestinal endoscopy before and after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2021.03.007) (2021) | ASMBS | 2 | AI read the summary |
 | [ASPEN Lipid Injectable Emulsion Safety Recommendations, Part 1: Background and Adult Considerations](https://doi.org/10.1002/ncp.10496) (2020) | ASPEN | 2 | AI read the summary |
-| [ASPEN Safe Practices for Enteral Nutrition Therapy (Formula: see text)](https://doi.org/10.1177/0148607116673053) (2017) | ASPEN | 2 | AI read the summary |
 | [ASPEN lipid injectable emulsion safety recommendations part 2: Neonate and pediatric considerations](https://doi.org/10.1002/ncp.10778) (2021) | ASPEN | 2 | AI read the summary |
 | [American Society for Metabolic and Bariatric Surgery literature review on risk factors, screening recommendations, and prophylaxis for marginal ulcers after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2024.10.013) (2025) | ASMBS | 2 | AI read the summary |
 | [American Society for Metabolic and Bariatric Surgery statement on the treatment options for patients with non-response and weight recurrence after metabolic and bariatric surgery](https://doi.org/10.1016/j.soard.2026.04.002) (2026) | ASMBS | 2 | AI read the summary |
@@ -2624,6 +2805,7 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 | [Diagnosis, Treatment and Long-Term Management of Vitamin B12 Deficiency in Adults: A Delphi Expert Consensus](https://doi.org/10.3390/jcm13082176) (2024) | International expert Delphi panel | 2 | AI read the summary |
 | [Guidelines for parenteral nutrition in preterm infants: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2550) (2023) | American Society for Parenteral and Enteral Nutrition | 2 | AI read the summary |
 | [Guidelines for replacement of a balloon gastrostomy tube in infants and pediatric patients: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.70080) (2026) | ASPEN | 2 | AI read the summary |
+| [Guidelines for the provision of nutrition support therapy in the adult critically ill patient: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.2267) (2022) | ASPEN | 2 | AI read the summary |
 | [Imcivree now FDA-approved for acquired hypothalamic obesity](https://epocrates.com/online/article/imcivree-now-fda-approved-for-acquired-hypothalamic-obesity) (2026) | epocrates (FDA news) | 2 | AI saw it only in search results |
 | [KDOQI Clinical Practice Guideline for Nutrition in CKD: 2020 Update](https://doi.org/10.1053/j.ajkd.2020.05.006) (2020) | KDOQI and Academy of Nutrition and Dietetics | 2 | AI read the summary |
 | [Optimal clinical management of children receiving dietary therapies for epilepsy: Updated recommendations of the International Ketogenic Diet Study Group](https://doi.org/10.1002/epi4.12225) (2018) | International Ketogenic Diet Study Group | 2 | AI opened the full text |
@@ -2650,17 +2832,21 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 | [American Society for Metabolic and Bariatric Surgery literature review on prevention, diagnosis, and management of internal hernias after Roux-en-Y gastric bypass](https://doi.org/10.1016/j.soard.2023.03.019) (2023) | ASMBS | 1 | AI saw it only in search results |
 | [American Society for Metabolic and Bariatric Surgery position statement on one-anastomosis gastric bypass](https://doi.org/10.1016/j.soard.2023.11.003) (2024) | ASMBS | 1 | AI read the summary |
 | [American Society for Metabolic and Bariatric Surgery review of endobariatric procedures](https://doi.org/10.1016/j.soard.2025.10.001) (2026) | ASMBS | 1 | AI read the summary |
+| [An overview and investigation of relapse predictors in anorexia nervosa: A systematic review and meta-analysis](https://doi.org/10.1002/eat.24059) (2024) | International Journal of Eating Disorders authors | 1 | AI read the summary |
 | [Blenderized tube feedings: Practice recommendations from the American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/ncp.11055) (2023) | ASPEN | 1 | AI read the summary |
 | [Clinical Practice Guideline for Diagnosis and Management of Faltering Weight](https://doi.org/10.1542/peds.2025-075764) (2026) | AAP/NASPGHAN | 1 | AI read the summary |
 | [Clinical practice guidelines for enhanced recovery after colon and rectal surgery from the American Society of Colon and Rectal Surgeons and the Society of American Gastrointestinal and Endoscopic Surgeons](https://doi.org/10.1007/s00464-022-09758-x) (2023) | American Society of Colon and Rectal Surgeons; SAGES | 1 | AI read the summary |
 | [Clinical practice guidelines for the diagnosis and management of intravascular catheter-related infection: 2009 Update by the Infectious Diseases Society of America](https://doi.org/10.1086/599376) (2009) | IDSA | 1 | AI read the summary |
 | [Dietary Interventions to Treat Type 2 Diabetes in Adults with a Goal of Remission: An Expert Consensus Statement from the American College of Lifestyle Medicine](https://doi.org/10.1177/15598276221087624) (2022) | American College of Lifestyle Medicine | 1 | AI read the summary |
 | [Dietary Supplements and Life Stages: Pregnancy - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/) (2026) | NIH Office of Dietary Supplements | 1 | AI saw it only in search results |
+| [Early Predictors of Enteral Autonomy in Pediatric Intestinal Failure Resulting From Short Bowel Syndrome: Development of a Disease Severity Scoring Tool](https://doi.org/10.1002/jpen.1691) (2019) | JPEN authors | 1 | AI read the summary |
+| [Edmonton Obesity Staging System: association with weight history and mortality risk](https://doi.org/10.1139/h11-058) (2011) | Applied Physiology, Nutrition, and Metabolism authors | 1 | AI read the summary |
 | [FDA Requests Removal of Suicidal Behavior and Ideation Warning from Glucagon-Like Peptide-1 Receptor Agonist (GLP-1 RA) Medications](https://www.fda.gov/drugs/drug-safety-communications/fda-requests-removal-suicidal-behavior-and-ideation-warning-glucagon-peptide-1-receptor-agonist-glp) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA approves Glemway, a combination of two peptides, for treatment of obesity](https://www.healio.com/news/endocrinology/20261218/fda-approves-glemway-a-combination-of-two-peptides-for-treatment-of-obesity) (2026) | Healio | 1 | AI saw it only in search results |
 | [GLIM consensus approach to diagnosis of malnutrition: A 5-year update](https://doi.org/10.1002/jpen.2756) (2025) | GLIM (ASPEN and partner societies) | 1 | AI read the summary |
 | [Guidelines for nutrition in adults with head and neck cancer: The American Society for Parenteral and Enteral Nutrition](https://doi.org/10.1002/jpen.70067) (2026) | ASPEN | 1 | AI read the summary |
 | [Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/jc.2016-2118) (2016) | Endocrine Society | 1 | AI saw it only in search results |
+| [Individualized Metabolic Surgery Score: Procedure Selection Based on Diabetes Severity](https://doi.org/10.1097/SLA.0000000000002407) (2017) | Annals of Surgery authors | 1 | AI read the summary |
 | [Infant Botulism Outbreak Linked to Powdered Infant Formula, June 2026](https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-june-2026/index.html) (2026) | CDC | 1 | AI saw it only in search results |
 | [International society of sports nutrition position stand: energy drinks and energy shots](https://doi.org/10.1080/15502783.2023.2171314) (2023) | International Society of Sports Nutrition | 1 | AI read the summary |
 | [Iodine - Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/Iodine) (2026) | NIH Office of Dietary Supplements | 1 | AI saw it only in search results |
@@ -2675,13 +2861,17 @@ AI could help a physician with 236 of these. The other 14 rest on human judgment
 | [Optimal clinical management of children receiving ketogenic parenteral nutrition: a clinical practice guide](https://doi.org/10.1111/dmcn.14306) (2020) | International expert group | 1 | AI read the summary |
 | [Outbreak Investigation of Infant Botulism: Infant Formula (November 2025)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-infant-formula-november-2025) (2025) | FDA | 1 | AI saw it only in search results |
 | [Outbreak Investigation of Infant Botulism: Powdered Infant Formula (June 2026)](https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-infant-botulism-powdered-infant-formula-june-2026) (2026) | FDA | 1 | AI saw it only in search results |
+| [Predicting 30-day mortality following PEG insertion: External validation of the Sheffield Gastrostomy Score and analysis for additional predictors](https://doi.org/10.1016/j.clnesp.2021.01.032) (2021) | Clinical Nutrition ESPEN authors | 1 | AI read the summary |
+| [Preventing Obesity in Midlife Women: A Recommendation From the Women's Preventive Services Initiative](https://doi.org/10.7326/M22-0252) (2022) | Women's Preventive Services Initiative | 1 | AI read the summary |
 | [Prevention, Screening, Diagnosis, and Treatment of Iron Deficiency and Iron Deficiency Anemia in Infants, Children, and Adolescents: Clinical Report](https://doi.org/10.1542/peds.2026-077414) (2026) | AAP | 1 | AI read the summary |
 | [Promoting Human Milk and Breastfeeding for the Very Low Birth Weight Infant: Clinical Report](https://doi.org/10.1542/peds.2025-073625) (2026) | AAP | 1 | AI read the summary |
 | [Providing a Primary Care Medical Home for Children and Youth With Cerebral Palsy](https://doi.org/10.1542/peds.2022-060055) (2022) | AAP | 1 | AI read the summary |
 | [Recognizing and Responding to Medical Neglect: Clinical Report](https://doi.org/10.1542/peds.2026-079368) (2026) | AAP | 1 | AI read the summary |
+| [Risk Factors for Readmission After Same-Day Discharge Sleeve Gastrectomy: a Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program Database Analysis](https://doi.org/10.1007/s11695-022-05919-y) (2022) | Obesity Surgery authors | 1 | AI read the summary |
 | [Screening for Eating Disorders in Adolescents and Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2022.1806) (2022) | US Preventive Services Task Force | 1 | AI read the summary |
 | [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 1 | AI saw it only in search results |
 | [The transfer of drugs and therapeutics into human breast milk: an update on selected topics](https://doi.org/10.1542/peds.2013-1985) (2013) | AAP | 1 | AI read the summary |
+| [Validation and improvement of a highly predictive bariatric surgery mortality risk calculator to include sleeve gastrectomy using MBSAQIP 2015-2017 data](https://doi.org/10.1016/j.soard.2020.02.011) (2020) | Surgery for Obesity and Related Diseases authors | 1 | AI read the summary |
 | [Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline](https://doi.org/10.1210/clinem/dgae290) (2024) | Endocrine Society | 1 | AI read the summary |
 | [Weight stigma and bias: standards of care in overweight and obesity-2025](https://doi.org/10.1136/bmjdrc-2025-004962) (2025) | ADA Obesity Association | 1 | AI read the summary |
 | [clinician.nejm.org (search result gave no article title)](https://clinician.nejm.org/CLINdwNA60014) (2026) | NEJM Clinician | 1 | AI saw it only in search results |
@@ -2695,6 +2885,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Test an infant with severe eczema before peanut is first eaten? ([Allergy and immunology](allergy-and-immunology.md))
 - Which step first for fasting triglycerides over 500 without pancreatitis? ([Cardiology](cardiology.md))
 - Feed at full calories, or deliberately less, in the first ICU week? ([Critical care](critical-care.md))
+- Start parenteral nutrition when tube feeding falls short in the first ICU week? ([Critical care](critical-care.md))
 - Start tube feeding while the patient is still on vasopressors? ([Critical care](critical-care.md))
 - Feed by mouth, by tube or through a vein in acute pancreatitis? ([Gastroenterology and liver](gastroenterology-and-liver.md))
 - Place a feeding tube in advanced dementia when eating declines? ([Geriatrics and palliative care](geriatrics-and-palliative-care.md))

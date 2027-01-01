@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/allergy-and-immunology.md)
 
-**248 decisions across 29 clinical problems.** Open a problem to see its decisions, in order of care.
+**268 decisions across 29 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 207 · 🔺 AI informs, physician decides: 41
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 220 · 🔺 AI informs, physician decides: 48
 
-AI could help a physician with 245 of these. The other 3 rest on human judgment.
+AI could help a physician with 263 of these. The other 5 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -90,13 +90,22 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Allergen immunotherapy</b> (11)</summary>
+<summary><b>Allergen immunotherapy</b> (13)</summary>
 
-**🟡 Offer allergy shots to a patient who has to stay on a beta blocker or ACE inhibitor?**
+**🔺 Send in a patient who phones with hives or wheeze hours after an allergy shot?**
+
+- *When:* Triage
+- *Options:* Epinephrine now and emergency services / Emergency department or same-day visit for hives alone / Antihistamine at home with a call back within the hour for arm swelling only
+- *It depends on:* breathing trouble or faintness, minutes or hours since the shot, swelling only at the arm, asthma control, epinephrine at home, past whole-body reaction
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: allergen immunotherapy; AAAAI/ACAAI: anaphylaxis
+- <sub>`allerg-259`, draft</sub>
+
+**🟡 Offer shots for pollen, mite or pet allergy to a patient who must stay on a beta blocker or ACE inhibitor?**
 
 - *When:* Choose treatment
-- *Options:* Shots after a documented shared decision / Under-the-tongue tablets / Medicines only / Change the heart drug with cardiology agreement
-- *It depends on:* venom or inhaled allergen, earlier sting anaphylaxis, reason for the heart drug, heart and lung reserve, asthma control, tablets available for that allergen, access to supervised care
+- *Options:* Medicines only / Under-the-tongue tablets / Shots after a documented shared decision / Change the heart drug with cardiology agreement
+- *It depends on:* which heart drug, reason for it, heart and lung reserve, asthma control, symptoms despite medicines, tablets available for that allergen, past whole-body reactions
 - *AI today:* Early research
 - *Guidance to check:* AAAAI/ACAAI: allergen immunotherapy; AAAAI/ACAAI: anaphylaxis
 - *Documents:* [2026 Allergen Immunotherapy Practice Parameter Update](https://college.acaai.org/wp-content/uploads/2026/08/2026-Allergen-Immunotherapy-Practice-Parameter-Update.pdf) (2026)
@@ -201,6 +210,15 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI: allergen immunotherapy
 - *Documents:* [2026 Allergen Immunotherapy Practice Parameter Update](https://college.acaai.org/wp-content/uploads/2026/08/2026-Allergen-Immunotherapy-Practice-Parameter-Update.pdf) (2026)
 - <sub>`allerg-083`, reviewed by an AI specialist</sub>
+
+**🟡 Let a family doctor's office give the allergy shots, or keep them in the allergy clinic?**
+
+- *When:* Hand over and follow up
+- *Options:* Allergy clinic only / Family doctor's office once at full dose / Switch to tablets taken at home
+- *It depends on:* past whole-body reactions, build-up or full dose, asthma control, epinephrine and trained staff on site, able to watch the patient after each shot, travel distance, clear vial and dose records
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: allergen immunotherapy
+- <sub>`allerg-261`, draft</sub>
 
 </details>
 
@@ -373,7 +391,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Anaphylaxis</b> (15)</summary>
+<summary><b>Anaphylaxis</b> (16)</summary>
 
 **🔺 Give epinephrine at once to a frail older adult with heart disease and a possible reaction?**
 
@@ -424,6 +442,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI: anaphylaxis
 - *Documents:* [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024)
 - <sub>`allerg-097`, reviewed by an AI specialist</sub>
+
+**🔺 Which level of care after anaphylaxis that needed several epinephrine doses or an infusion?**
+
+- *When:* Risk and prognosis
+- *Options:* Emergency observation area / Monitored ward bed overnight / Intensive care
+- *It depends on:* number of epinephrine doses, low blood pressure or airway swelling, infusion still running, minutes from onset to first epinephrine, trigger known or not, asthma or mast cell disease, beta blocker use
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: anaphylaxis
+- *Documents:* [Incidence, Timing, and Factors Associated with Biphasic Reactions in Children Presenting to…](https://doi.org/10.3390/children13111585) (2026); [Further Evaluation of Factors That May Predict Biphasic Reactions in Emergency Department…](https://doi.org/10.1016/j.jaip.2017.07.020) (2017)
+- <sub>`allerg-249`, draft</sub>
 
 **🟡 Add an antihistamine or steroid once epinephrine has worked, to stop a second wave?**
 
@@ -525,7 +553,17 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Antibody deficiency</b> (16)</summary>
+<summary><b>Antibody deficiency</b> (19)</summary>
+
+**🟡 Check antibody levels before and during rituximab or another B-cell drug?**
+
+- *When:* Prevent and screen
+- *Options:* Baseline level and scheduled repeats / Baseline level and repeat only if infections occur / Baseline with early immunology referral if low
+- *It depends on:* past serious or repeated infections, repeat courses planned, steroid or chemotherapy use, age under 18, blood cancer, lung disease, last IgG level
+- *AI today:* Early research
+- *Guidance to check:* AAAAI: secondary hypogammaglobulinemia
+- *Documents:* [Practical guidance for the diagnosis and management of secondary hypogammaglobulinemia: A Work…](https://doi.org/10.1016/j.jaci.2022.01.025) (2022)
+- <sub>`allerg-266`, draft</sub>
 
 **🔺 See tonight a patient with antibody deficiency on immunoglobulin who phones with fever?**
 
@@ -565,6 +603,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* FDA: immune globulin label; CDC: hepatitis B testing
 - <sub>`allerg-106`, reviewed by an AI specialist</sub>
+
+**🟡 Follow up, or reassure and discharge, a well person found by chance to have almost no IgA?**
+
+- *When:* Risk and prognosis
+- *Options:* Reassure and return only if infections start / Yearly review with repeat levels / Check vaccine responses before deciding
+- *It depends on:* proven infections, IgG and IgM levels, vaccine responses, autoimmune or celiac disease, family history of antibody deficiency, age over 4, anti-seizure drug use
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
+- *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
+- <sub>`allerg-256`, draft</sub>
 
 **🟡 Give immunoglobulin for an isolated low IgG subclass with frequent sinus infections?**
 
@@ -644,6 +692,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAAAI: immunoglobulin use; Canadian NAC on Blood: immunoglobulin shortages
 - <sub>`allerg-112`, reviewed by an AI specialist</sub>
+
+**🟡 Move immunoglobulin treatment from the hospital infusion unit to home?**
+
+- *When:* Dose and deliver
+- *Options:* Stay in the infusion unit / Nurse-given vein infusion at home / Self-given infusion under the skin at home
+- *It depends on:* reactions to past infusions, stable dose and product, clot or kidney risk, vein access, adult helper at home, nurse cover and emergency drugs, insurance rule
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
+- *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
+- <sub>`allerg-262`, draft</sub>
 
 **🟡 Change immunoglobulin treatment after a clot, meningitis-like headache or hemolysis?**
 
@@ -932,7 +990,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Common variable immunodeficiency</b> (9)</summary>
+<summary><b>Common variable immunodeficiency</b> (10)</summary>
 
 **🟡 Add long-term azithromycin to immunoglobulin when bronchiectasis keeps flaring in antibody deficiency?**
 
@@ -1003,6 +1061,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
 - *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
 - <sub>`allerg-137`, reviewed by an AI specialist</sub>
+
+**🟡 Plan closer organ checks when early tests in common variable immunodeficiency point to complications?**
+
+- *When:* Risk and prognosis
+- *Options:* Yearly visit with blood tests / Add scheduled lung function and liver and spleen scans / Refer to a center with lung, liver and blood specialists
+- *It depends on:* naive T-cell count, memory B-cell count, IgM and IgA levels, large spleen or nodes, low platelets or red cells, liver tests, gas transfer
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
+- *Documents:* [Immunologic biomarkers of noninfectious complications and overall survival in common variable…](https://doi.org/10.1016/j.jaci.2025.10.020) (2026); [Multidisciplinary Delphi consensus on malignancy screening in patients with common variable…](https://doi.org/10.3389/fimmu.2026.1897051) (2026)
+- <sub>`allerg-252`, draft</sub>
 
 **🟡 Which next treatment when low platelets return after steroids in common variable immunodeficiency?**
 
@@ -1136,7 +1204,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Drug allergy</b> (19)</summary>
+<summary><b>Drug allergy</b> (20)</summary>
 
 **🟡 Give a vaccine to someone allergic to gelatin, polyethylene glycol or another ingredient?**
 
@@ -1197,7 +1265,18 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* AAAAI/ACAAI: drug allergy
 - *Documents:* [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022)
+- *Also faced in:* [Dental and oral health](dental-and-oral-health.md)
 - <sub>`allerg-150`, reviewed by an AI specialist</sub>
+
+**🟡 Do a rapid drug desensitization in the infusion clinic, on a ward or in intensive care?**
+
+- *When:* Risk and prognosis
+- *Options:* Infusion clinic with one-to-one nursing / Monitored ward bed / Intensive care
+- *It depends on:* severity of the first reaction, low blood pressure or airway swelling then, asthma control, beta blocker use, heart and lung reserve, pregnancy, one-to-one nursing available
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: drug allergy
+- *Documents:* [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022)
+- <sub>`allerg-258`, draft</sub>
 
 **🟡 Challenge or desensitize when a patient with a past sulfa antibiotic rash needs it?**
 
@@ -1334,7 +1413,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Food allergy</b> (19)</summary>
+<summary><b>Food allergy</b> (21)</summary>
 
 **🟡 Add a protein component blood test when a peanut or tree nut test is positive?**
 
@@ -1383,6 +1462,15 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI: food allergy
 - *Documents:* [Food allergy testing guidance and coding](https://college.acaai.org/food-allergy-testing-guidance-and-coding/) (2026)
 - <sub>`allerg-161`, reviewed by an AI specialist</sub>
+
+**🟡 Is a severe reaction likely enough to move a food challenge from the office to a hospital unit?**
+
+- *When:* Risk and prognosis
+- *Options:* Office challenge with trained staff / Hospital unit with IV access ready / Put it off until asthma is controlled
+- *It depends on:* severity of past reactions, asthma control and lung function today, food IgE level, which food, age, trained staff and emergency equipment on site, distance to hospital
+- *AI today:* Early research
+- *Guidance to check:* AAAAI: oral food challenge
+- <sub>`allerg-250`, draft</sub>
 
 **🟡 Avoid all seafood, or only the group that caused an adult's first reaction?**
 
@@ -1468,6 +1556,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* FDA: omalizumab label; AAAAI/ACAAI: food allergy
 - *Documents:* [The use and implementation of omalizumab as food allergy treatment: Consensus-based guidance…](https://doi.org/10.1016/j.jaci.2024.09.031) (2025); [CSACI guidelines for the ethical, evidence-based and patient-oriented clinical practice of…](https://doi.org/10.1186/s13223-020-0413-7) (2020); [With Palforzia Ending, What’s Next for Peanut Allergy Patients?](https://allergyasthmanetwork.org/news/palforzia-discontinued/) (2026)
 - <sub>`allerg-033`, reviewed by an AI specialist</sub>
+
+**🔺 Aim for protection from accidental bites, or for eating the food freely?**
+
+- *When:* Choose treatment
+- *Options:* Avoidance with epinephrine and no treatment / Treatment aimed at bite protection / Oral immunotherapy aimed at full servings
+- *It depends on:* child's and family's wishes, fear and social limits, past severe reaction, chance of outgrowing it, asthma control, daily dosing and visit burden
+- *AI today:* Human judgment
+- *Guidance to check:* CSACI: oral immunotherapy
+- *Documents:* [CSACI guidelines for the ethical, evidence-based and patient-oriented clinical practice of…](https://doi.org/10.1186/s13223-020-0413-7) (2020)
+- <sub>`allerg-263`, draft</sub>
 
 **🟡 Give, cut or skip a home oral immunotherapy dose on a day of fever or hard exercise?**
 
@@ -1566,7 +1664,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hereditary angioedema</b> (16)</summary>
+<summary><b>Hereditary angioedema</b> (18)</summary>
 
 **🟡 Give preventive treatment before dental work or surgery in hereditary angioedema?**
 
@@ -1577,6 +1675,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* Canadian Hereditary Angioedema Network: hereditary angioedema
 - *Documents:* [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026); [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary…](https://doi.org/10.1016/j.waojou.2026.101335) (2026)
 - <sub>`allerg-037`, reviewed by an AI specialist</sub>
+
+**🔺 Go to hospital after treating a swelling attack at home?**
+
+- *When:* Triage
+- *Options:* Emergency department now for any throat or tongue swelling / Stay home with a second dose at hand for a limb attack / Second dose at home, then hospital if no better
+- *It depends on:* throat or tongue involved, minutes since the dose, improving or spreading, second dose at hand, severe belly pain or vomiting, distance from care, past airway tube
+- *AI today:* Early research
+- *Guidance to check:* Canadian Hereditary Angioedema Network: hereditary angioedema
+- *Documents:* [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026); [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary…](https://doi.org/10.1016/j.waojou.2026.101335) (2026)
+- <sub>`allerg-260`, draft</sub>
 
 **🟡 Order complement tests for recurrent swelling without hives?**
 
@@ -1617,6 +1725,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* World Allergy Organization: hereditary angioedema
 - *Documents:* [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary…](https://doi.org/10.1016/j.waojou.2026.101335) (2026)
 - <sub>`allerg-178`, reviewed by an AI specialist</sub>
+
+**🟡 Supply attack drugs at home to a diagnosed person who has never had an attack?**
+
+- *When:* Risk and prognosis
+- *Options:* Supply an attack drug and train now / Supply now and remove triggers such as estrogen / Written plan with the drug held at the nearest hospital
+- *It depends on:* C1 inhibitor function confirmed low, relatives with throat attacks, age, surgery or dental work planned, estrogen or ACE inhibitor exposure, distance from emergency care
+- *AI today:* Early research
+- *Guidance to check:* Canadian Hereditary Angioedema Network: hereditary angioedema
+- *Documents:* [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026); [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary…](https://doi.org/10.1016/j.waojou.2026.101335) (2026)
+- <sub>`allerg-255`, draft</sub>
 
 **🟡 Give C1 inhibitor before childbirth in hereditary angioedema?**
 
@@ -1731,7 +1849,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Hypereosinophilia</b> (5)</summary>
+<summary><b>Hypereosinophilia</b> (6)</summary>
 
 **🟡 Order heart imaging in a patient with very high eosinophils but no heart symptoms?**
 
@@ -1752,6 +1870,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* NCCN: myeloid and lymphoid neoplasms with eosinophilia and tyrosine kinase gene fusions
 - *Documents:* [World Health Organization and International Consensus Classification of eosinophilic…](https://doi.org/10.1002/ajh.27287) (2024)
 - <sub>`allerg-187`, reviewed by an AI specialist</sub>
+
+**🟡 Lower very high eosinophils with drugs before any organ is affected, or watch?**
+
+- *When:* Risk and prognosis
+- *Options:* Watch with organ checks every few months / Treat now to lower the count / Hematology review before deciding
+- *It depends on:* eosinophil count and months raised, troponin and echocardiogram, lung function, PDGFRA gene or abnormal T-cell clone, other blood count changes, drug or worm cause excluded
+- *AI today:* Early research
+- *Guidance to check:* NCCN: myeloid and lymphoid neoplasms with eosinophilia and tyrosine kinase gene fusions
+- *Documents:* [World Health Organization and International Consensus Classification of eosinophilic…](https://doi.org/10.1002/ajh.27287) (2024)
+- <sub>`allerg-257`, draft</sub>
 
 **🟡 Start a blood thinner for a patient with very high eosinophils and no clot yet?**
 
@@ -1870,7 +1998,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 **🟡 Repeat a failed pneumococcal response with another vaccine or lab method before calling it abnormal?**
 
 - *When:* Choose tests
-- *Options:* Accept as abnormal / Repeat in the same lab / Test response to a different vaccine
+- *Options:* Accept as abnormal / Measure stored before and after samples together by one method / Test response to a different vaccine
 - *It depends on:* titers before vaccine, vaccine type given, weeks between samples, same lab used, age under 2, steroid or B-cell drug use
 - *AI today:* Early research
 - *Guidance to check:* AAAAI: vaccine response testing in immunodeficiency; AAAAI/ACAAI/CIS: inborn errors of immunity
@@ -1910,7 +2038,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Inborn errors of immunity</b> (17)</summary>
+<summary><b>Inborn errors of immunity</b> (18)</summary>
 
 **🟡 Add interferon gamma to antibiotic and antifungal prevention in chronic granulomatous disease?**
 
@@ -1981,6 +2109,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
 - *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
 - <sub>`allerg-045`, reviewed by an AI specialist</sub>
+
+**🟡 Treat an immune gene variant of uncertain meaning as the cause of illness?**
+
+- *When:* Diagnose
+- *Options:* Test protein or cell function first / Test parents and affected relatives / Treat by the clinical picture and recheck the variant later
+- *It depends on:* match between gene and illness, protein or cell function test, same variant in affected relatives, how rare the variant is, inheritance pattern, harm of waiting for treatment
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
+- *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
+- <sub>`allerg-264`, draft</sub>
 
 **🟡 Add interferon gamma for spread mycobacterial infection in an inherited interferon pathway defect?**
 
@@ -2141,7 +2279,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Insect sting allergy</b> (8)</summary>
+<summary><b>Insect sting allergy</b> (9)</summary>
 
 **🟡 Test for venom allergy after a sting reaction limited to the skin?**
 
@@ -2183,10 +2321,10 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Documents:* [Stinging insect hypersensitivity: A practice parameter update 2016](https://doi.org/10.1016/j.anai.2016.10.031) (2017)
 - <sub>`allerg-220`, reviewed by an AI specialist</sub>
 
-**🟡 Stop a beta blocker or ACE inhibitor in an older adult starting venom immunotherapy?**
+**🟡 Keep or change a beta blocker or ACE inhibitor in an older adult starting venom immunotherapy?**
 
 - *When:* Choose treatment
-- *Options:* Continue the heart drug and start venom shots / Switch drug class after cardiology input / Stop the heart drug
+- *Options:* Continue the heart drug and start venom shots / Switch drug class with cardiology agreement, then start / Epinephrine and avoidance without venom shots
 - *It depends on:* reason for the heart drug, heart failure or past heart attack, severity of sting reaction, baseline tryptase, sting exposure, alternative drugs
 - *AI today:* Early research
 - *Guidance to check:* AAAAI/ACAAI: stinging insect hypersensitivity
@@ -2212,6 +2350,16 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI: stinging insect hypersensitivity
 - *Documents:* [Stinging insect hypersensitivity: A practice parameter update 2016](https://doi.org/10.1016/j.anai.2016.10.031) (2017); [Venom Anaphylaxis](https://doi.org/10.1016/j.iac.2026.01.006) (2026)
 - <sub>`allerg-050`, reviewed by an AI specialist</sub>
+
+**🟡 Which change after a whole-body sting reaction on full-dose venom shots?**
+
+- *When:* Monitor
+- *Options:* Raise the maintenance dose / Add a missing venom after retesting / Look for mast cell disease and continue for life / Add omalizumab off label
+- *It depends on:* severity of the new reaction, insect identified, venoms in the current mix, baseline tryptase and KIT blood test, doses missed, honeybee allergy, sting exposure at work
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI: stinging insect hypersensitivity
+- *Documents:* [Stinging insect hypersensitivity: A practice parameter update 2016](https://doi.org/10.1016/j.anai.2016.10.031) (2017)
+- <sub>`allerg-265`, draft</sub>
 
 **🟡 Keep carrying epinephrine once on full-dose venom shots, or after finishing them?**
 
@@ -2279,12 +2427,12 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 
 **🟡 Refer a patient with systemic mastocytosis to hematology now, or follow in the allergy clinic?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Follow yearly in the allergy clinic / Shared care with a mast cell center / Urgent hematology review with marrow and organ tests
-- *It depends on:* low blood counts, enlarged liver, spleen or nodes, weight loss or fluid in the belly, fast-rising tryptase, high eosinophils, KIT level in blood
-- *AI today:* Early research
+- *It depends on:* low blood counts, enlarged liver, spleen or nodes, weight loss or fluid in the belly, tryptase level and rise, alkaline phosphatase and beta-2 microglobulin, high eosinophils
+- *AI today:* Validated tools
 - *Guidance to check:* NCCN: systemic mastocytosis
-- *Documents:* [NCCN Guidelines® Insights: Systemic Mastocytosis, Version 3.2024](https://doi.org/10.6004/jnccn.2024.0030) (2024)
+- *Documents:* [NCCN Guidelines® Insights: Systemic Mastocytosis, Version 3.2024](https://doi.org/10.6004/jnccn.2024.0030) (2024); [Proposed global prognostic score for systemic mastocytosis: a retrospective prognostic…](https://doi.org/10.1016/S2352-3026%2820%2930400-2) (2021)
 - <sub>`allerg-226`, reviewed by an AI specialist</sub>
 
 **🟡 Add avapritinib when symptom drugs do not control indolent systemic mastocytosis?**
@@ -2319,7 +2467,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Perioperative allergy</b> (4)</summary>
+<summary><b>Perioperative allergy</b> (5)</summary>
 
 **🔺 Delay surgery for allergy testing after an unexplained reaction to a past anesthetic?**
 
@@ -2360,10 +2508,19 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Documents:* [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024); [Pearls for practice from the 2023 joint task force anaphylaxis practice parameter](https://doi.org/10.1097/mop.0000000000001397) (2025)
 - <sub>`allerg-231`, reviewed by an AI specialist</sub>
 
+**🔺 Avoid heparin, gelatin or an animal tissue valve in alpha-gal syndrome before major surgery?**
+
+- *When:* Choose treatment
+- *Options:* Usual products with the team ready for anaphylaxis / Avoid gelatin products and keep heparin with close watch / Choose non-animal products where a safe one exists
+- *It depends on:* severity of past meat reactions, reactions to dairy or gelatin, past heparin or gelatin tolerated, heparin dose planned, alpha-gal IgE level, fitness for a mechanical valve, urgency
+- *AI today:* Early research
+- *Guidance to check:* CDC: alpha-gal syndrome
+- <sub>`allerg-267`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Severe asthma</b> (10)</summary>
+<summary><b>Severe asthma</b> (11)</summary>
 
 **🟡 Prove inhalers are taken well before starting an asthma biologic?**
 
@@ -2382,6 +2539,15 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* FDA: mepolizumab label; FDA: omalizumab label
 - <sub>`allerg-233`, reviewed by an AI specialist</sub>
+
+**🟡 Step up treatment when symptoms are few but eosinophils and nitric oxide point to attacks ahead?**
+
+- *When:* Risk and prognosis
+- *Options:* Fix inhaler use and recheck in weeks / Raise the inhaled steroid / Start a biologic if attacks continue on good treatment / Keep treatment unchanged with early review
+- *It depends on:* blood eosinophils, exhaled nitric oxide, attacks in the past year, lung function, inhaler use confirmed, smoking, current inhaled steroid dose
+- *AI today:* Early research
+- *Guidance to check:* ATS/ERS: severe asthma
+- <sub>`allerg-251`, draft</sub>
 
 **🟡 Which add-on for severe asthma when eosinophils and nitric oxide are both low?**
 
@@ -2462,7 +2628,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Severe combined immunodeficiency</b> (9)</summary>
+<summary><b>Severe combined immunodeficiency</b> (12)</summary>
 
 **🟡 Recall a newborn for same-day assessment after an abnormal immunodeficiency screen?**
 
@@ -2483,6 +2649,25 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
 - *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
 - <sub>`allerg-058`, reviewed by an AI specialist</sub>
+
+**🔺 Go to transplant now, or clear an active infection first, in severe combined immunodeficiency?**
+
+- *When:* Risk and prognosis
+- *Options:* Treat first and review every few days / Transplant now while treating the infection / Add virus-specific T cells while transplant is arranged
+- *It depends on:* organism and response to treatment, oxygen need, age in months, donor ready, gene and radiation sensitivity, conditioning planned
+- *AI today:* Early research
+- *Guidance to check:* AAAAI/ACAAI/CIS: inborn errors of immunity
+- *Documents:* [Measuring the effect of newborn screening on survival after haematopoietic cell…](https://doi.org/10.1016/S0140-6736%2823%2900731-6) (2023)
+- <sub>`allerg-253`, draft</sub>
+
+**🔺 Is recovery likely enough to offer intensive care to an infant too sick for transplant?**
+
+- *When:* Risk and prognosis
+- *Options:* Time-limited trial with a set review date / Full intensive care as a bridge to transplant / Comfort-focused care with the palliative team
+- *It depends on:* organs failing, virus level and response to drugs, donor and time to transplant, brain injury, response in the first days of ventilation, parents' goals
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: pediatric palliative care
+- <sub>`allerg-254`, draft</sub>
 
 **🔺 Give chemotherapy before transplant in severe combined immunodeficiency, or infuse cells without it?**
 
@@ -2553,6 +2738,15 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 - *Documents:* [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026)
 - <sub>`allerg-244`, reviewed by an AI specialist</sub>
 
+**🟡 Keep a well child at the transplant center years after transplant, or hand care over?**
+
+- *When:* Hand over and follow up
+- *Options:* Yearly visits at the transplant center for life / Shared care with a local immunologist / Local care with written triggers to refer back
+- *It depends on:* T-cell count and donor share, immunoglobulin still needed, gene, chemotherapy received, growth and learning, distance to the center, local immunologist available
+- *AI today:* Early research
+- *Guidance to check:* PIDTC: transplant for severe combined immunodeficiency
+- <sub>`allerg-268`, draft</sub>
+
 </details>
 
 <details>
@@ -2612,38 +2806,38 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 
 ## Documents behind this page
 
-216 of 248 decisions name a document. When one of these changes, the decisions that use it need another look.
+229 of 268 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 75 documents</summary>
+<summary>See all 80 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026) | AAAAI/ACAAI/CIS | 59 | AI opened the full text |
-| [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026) | Canadian Hereditary Angioedema Network | 15 | AI opened the full text |
+| [2025 Inborn errors of immunity practice parameter](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/2025-Inborn-errors-of-immunity-pp.pdf) (2026) | AAAAI/ACAAI/CIS | 62 | AI opened the full text |
+| [The International/Canadian hereditary angioedema guideline](https://doi.org/10.1186/s13223-025-00999-8) (2026) | Canadian Hereditary Angioedema Network | 17 | AI opened the full text |
 | [Anaphylaxis: A 2023 practice parameter update](https://doi.org/10.1016/j.anai.2023.09.015) (2024) | AAAAI/ACAAI | 14 | AI read the summary |
+| [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary angioedema, with consideration of worldwide disparities](https://doi.org/10.1016/j.waojou.2026.101335) (2026) | World Allergy Organization | 14 | AI opened the full text |
 | [The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria](https://doi.org/10.1111/all.70210) (2026) | GA2LEN and partner societies | 14 | AI opened the full text |
-| [The 2025 WAO Guidelines for the classification, diagnosis, and treatment of hereditary angioedema, with consideration of worldwide disparities](https://doi.org/10.1016/j.waojou.2026.101335) (2026) | World Allergy Organization | 12 | AI opened the full text |
 | [2026 Allergen Immunotherapy Practice Parameter Update](https://college.acaai.org/wp-content/uploads/2026/08/2026-Allergen-Immunotherapy-Practice-Parameter-Update.pdf) (2026) | AAAAI/ACAAI | 11 | AI read the summary |
 | [Drug Allergy Practice Parameter Updates to Incorporate Into Your Clinical Practice](https://doi.org/10.1016/j.jaip.2022.12.002) (2023) | J Allergy Clin Immunol Pract | 9 | AI read the summary |
-| [Stinging insect hypersensitivity: A practice parameter update 2016](https://doi.org/10.1016/j.anai.2016.10.031) (2017) | AAAAI/ACAAI | 8 | AI saw it only in search results |
+| [Stinging insect hypersensitivity: A practice parameter update 2016](https://doi.org/10.1016/j.anai.2016.10.031) (2017) | AAAAI/ACAAI | 9 | AI saw it only in search results |
+| [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022) | AAAAI/ACAAI | 7 | AI saw it only in search results |
 | [Chronic Urticaria Guidelines: 2026-2027w AAAAI/ACAAI Joint Task Force (JTF) on Practice Parameters GRADE- and Institute of Medicine-based recommendations](https://doi.org/10.1016/j.anai.2026.11.022) (2026) | AAAAI/ACAAI | 6 | AI read the summary |
 | [Contact dermatitis: a practice parameter-update 2015](https://doi.org/10.1016/j.jaip.2015.02.009) (2015) | AAAAI/ACAAI | 6 | AI read the summary |
-| [Drug allergy: A 2022 practice parameter update](https://doi.org/10.1016/j.jaci.2022.08.028) (2022) | AAAAI/ACAAI | 6 | AI saw it only in search results |
 | [NCCN Guidelines® Insights: Systemic Mastocytosis, Version 3.2024](https://doi.org/10.6004/jnccn.2024.0030) (2024) | NCCN | 6 | AI read the summary |
+| [CSACI guidelines for the ethical, evidence-based and patient-oriented clinical practice of oral immunotherapy in IgE-mediated food allergy](https://doi.org/10.1186/s13223-020-0413-7) (2020) | CSACI | 5 | AI opened the full text |
 | [Pearls for practice from the 2022 joint task force drug allergy practice parameter](https://doi.org/10.1097/mop.0000000000001240) (2023) | Curr Opin Pediatr | 5 | AI read the summary |
 | [Rhinitis 2020: A practice parameter update](https://doi.org/10.1016/j.jaci.2020.07.007) (2020) | AAAAI/ACAAI | 5 | AI read the summary |
+| [World Health Organization and International Consensus Classification of eosinophilic disorders: 2024 update on diagnosis, risk stratification, and management](https://doi.org/10.1002/ajh.27287) (2024) | WHO/ICC classification update | 5 | AI read the summary |
 | [A Consensus Approach to the Primary Prevention of Food Allergy Through Nutrition: Guidance from the American Academy of Allergy, Asthma, and Immunology; American College of Allergy, Asthma, and Immunology; and the Canadian Society for Allergy and Clinical Immunology](https://doi.org/10.1016/j.jaip.2020.11.002) (2021) | AAAAI/ACAAI/CSACI | 4 | AI read the summary |
-| [CSACI guidelines for the ethical, evidence-based and patient-oriented clinical practice of oral immunotherapy in IgE-mediated food allergy](https://doi.org/10.1186/s13223-020-0413-7) (2020) | CSACI | 4 | AI opened the full text |
 | [International consensus guidelines for the diagnosis and management of food protein-induced enterocolitis syndrome: Executive summary-Workgroup Report of the Adverse Reactions to Foods Committee, American Academy of Allergy, Asthma &amp; Immunology](https://doi.org/10.1016/j.jaci.2016.12.966) (2017) | AAAAI | 4 | AI read the summary |
 | [Pearls for practice from the 2023 joint task force anaphylaxis practice parameter](https://doi.org/10.1097/mop.0000000000001397) (2025) | Curr Opin Pediatr | 4 | AI read the summary |
+| [Practical guidance for the diagnosis and management of secondary hypogammaglobulinemia: A Work Group Report of the AAAAI Primary Immunodeficiency and Altered Immune Response Committees](https://doi.org/10.1016/j.jaci.2022.01.025) (2022) | AAAAI | 4 | AI read the summary |
 | [Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses](https://doi.org/10.1183/13993003.00061-2024) (2024) | ISHAM | 4 | AI read the summary |
 | [The role of aspirin desensitization followed by oral aspirin therapy in managing patients with aspirin-exacerbated respiratory disease: A Work Group Report from the Rhinitis, Rhinosinusitis and Ocular Allergy Committee of the American Academy of Allergy, Asthma &amp; Immunology](https://doi.org/10.1016/j.jaci.2020.10.043) (2021) | AAAAI | 4 | AI read the summary |
-| [World Health Organization and International Consensus Classification of eosinophilic disorders: 2024 update on diagnosis, risk stratification, and management](https://doi.org/10.1002/ajh.27287) (2024) | WHO/ICC classification update | 4 | AI read the summary |
 | [Biologic Management in Severe Asthma for Adults: An American College of Chest Physicians Clinical Practice Guideline](https://doi.org/10.1016/j.chest.2025.08.042) (2026) | CHEST | 3 | AI read the summary |
 | [EULAR/PReS endorsed recommendations for the management of familial Mediterranean fever (FMF): 2024 update](https://doi.org/10.1016/j.ard.2025.01.028) (2025) | EULAR/PReS | 3 | AI read the summary |
 | [European Society of Contact Dermatitis Guideline for Diagnostic Patch Testing-Recommendations on Best Practice (Update 2026)](https://doi.org/10.1111/cod.70195) (2026) | European Society of Contact Dermatitis | 3 | AI read the summary |
-| [Practical guidance for the diagnosis and management of secondary hypogammaglobulinemia: A Work Group Report of the AAAAI Primary Immunodeficiency and Altered Immune Response Committees](https://doi.org/10.1016/j.jaci.2022.01.025) (2022) | AAAAI | 3 | AI read the summary |
 | [The 2021 EULAR/American College of Rheumatology points to consider for diagnosis, management and monitoring of the interleukin-1 mediated autoinflammatory diseases: cryopyrin-associated periodic syndromes, tumour necrosis factor receptor-associated periodic syndrome, mevalonate kinase deficiency, and deficiency of the interleukin-1 receptor antagonist](https://doi.org/10.1136/annrheumdis-2021-221801) (2022) | EULAR/ACR | 3 | AI read the summary |
 | [The use and implementation of omalizumab as food allergy treatment: Consensus-based guidance and Work Group Report of the Adverse Reactions to Foods Committee of the American Academy of Allergy, Asthma &amp; Immunology](https://doi.org/10.1016/j.jaci.2024.09.031) (2025) | AAAAI | 3 | AI opened the full text |
 | [Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments](https://doi.org/10.1111/all.70305) (2026) | ARIA-EAACI | 2 | AI read the summary |
@@ -2651,6 +2845,7 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 | [Early introduction is not enough: CSACI statement on the importance of ongoing regular ingestion as a means of food allergy prevention](https://doi.org/10.1186/s13223-023-00814-2) (2023) | CSACI | 2 | AI opened the full text |
 | [Food allergy testing guidance and coding](https://college.acaai.org/food-allergy-testing-guidance-and-coding/) (2026) | ACAAI | 2 | AI saw it only in search results |
 | [International Guideline on the Diagnosis and Management of Pediatric Patients With Hereditary Angioedema](https://doi.org/10.1111/all.70207) (2026) | International HAE steering committee | 2 | AI opened the full text |
+| [Multidisciplinary Delphi consensus on malignancy screening in patients with common variable immunodeficiency](https://doi.org/10.3389/fimmu.2026.1897051) (2026) | Spanish expert panel | 2 | AI read the summary |
 | [OMLYCLO (omalizumab-igec) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761399s004lbl.pdf) (2025) | FDA | 2 | AI saw it only in search results |
 | [Outcomes following treatment for ADA-deficient severe combined immunodeficiency: a report from the PIDTC](https://doi.org/10.1182/blood.2022016196) (2022) | PIDTC | 2 | AI read the summary |
 | [Penicillin Allergy Delabeling Can and Should Be Performed in Pregnant Patients: A Work Group Report of the AAAAI Women's Health in Allergy and Immunology and Adverse Reaction to Drugs, Biologics, and Vaccines Committees](https://doi.org/10.1016/j.jaip.2026.01.046) (2026) | AAAAI | 2 | AI read the summary |
@@ -2681,9 +2876,13 @@ AI could help a physician with 245 of these. The other 3 rest on human judgment.
 | [FDA approves first treatment for children aged 4-11 years with APDS, a rare genetic disorder of the immune system](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-treatment-children-aged-4-11-years-apds-rare-genetic-disorder-immune-system) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA requires Boxed Warning about serious mental health side effects for asthma and allergy drug montelukast (Singulair); advises restricting use for allergic rhinitis](https://www.fda.gov/drugs/drug-safety-communications/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug) (2020) | FDA | 1 | AI saw it only in search results |
 | [FDA requires warning about rare but severe itching after stopping long-term use of oral allergy medicines cetirizine or levocetirizine](https://www.fda.gov/drugs/drug-safety-communications/fda-requires-warning-about-rare-severe-itching-after-stopping-long-term-use-oral-allergy-medicines) (2025) | FDA | 1 | AI saw it only in search results |
+| [Further Evaluation of Factors That May Predict Biphasic Reactions in Emergency Department Anaphylaxis Patients](https://doi.org/10.1016/j.jaip.2017.07.020) (2017) | J Allergy Clin Immunol Pract | 1 | AI read the summary |
 | [IDSA Vaccination of the Immunocompromised Host Guideline Summary](https://www.guidelinecentral.com/guideline/21965/) (2013) | IDSA | 1 | AI saw it only in search results |
+| [Immunologic biomarkers of noninfectious complications and overall survival in common variable immunodeficiency](https://doi.org/10.1016/j.jaci.2025.10.020) (2026) | J Allergy Clin Immunol | 1 | AI read the summary |
+| [Incidence, Timing, and Factors Associated with Biphasic Reactions in Children Presenting to the Emergency Department with Anaphylaxis: A Systematic Review and Meta-Analysis](https://doi.org/10.3390/children13111585) (2026) | Children (Basel) | 1 | AI read the summary |
 | [Integration of Mental Health Care into Food Allergy Practices: A Work Group Report of the AAAAI Integrative Medicine Committee](https://doi.org/10.1016/j.jaip.2025.08.034) (2025) | AAAAI | 1 | AI read the summary |
-| [Multidisciplinary Delphi consensus on malignancy screening in patients with common variable immunodeficiency](https://doi.org/10.3389/fimmu.2026.1897051) (2026) | Spanish expert panel | 1 | AI read the summary |
+| [Measuring the effect of newborn screening on survival after haematopoietic cell transplantation for severe combined immunodeficiency: a 36-year longitudinal study from the Primary Immune Deficiency Treatment Consortium](https://doi.org/10.1016/S0140-6736%2823%2900731-6) (2023) | PIDTC | 1 | AI read the summary |
+| [Proposed global prognostic score for systemic mastocytosis: a retrospective prognostic modelling study](https://doi.org/10.1016/S2352-3026%2820%2930400-2) (2021) | Lancet Haematol | 1 | AI read the summary |
 | [Recommendations for Transitioning Young People with Primary Immunodeficiency Disorders and Autoinflammatory Diseases to Adult Care](https://doi.org/10.1007/s10875-024-01838-y) (2024) | ERN RITA | 1 | AI read the summary |
 | [Supplement approval letter, neffy (epinephrine nasal spray), NDA 214697](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/214697Orig1s002ltr.pdf) (2026) | FDA | 1 | AI saw it only in search results |
 | [The Effects of Early Nutritional Interventions on the Development of Atopic Disease in Infants and Children: The Role of Maternal Dietary Restriction, Breastfeeding, Hydrolyzed Formulas, and Timing of Introduction of Allergenic Complementary Foods](https://doi.org/10.1542/peds.2019-0281) (2019) | AAP | 1 | AI read the summary |

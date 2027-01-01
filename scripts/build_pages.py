@@ -76,15 +76,35 @@ np = len({(r["specialty"], r["problem"]) for r in rows}); st = collections.Count
 B = {"numbers": f"| **{N:,}** | **{len(by)}** | **{np:,}** | **{len(STAGES)}** |\n| :---: | :---: | :---: | :---: |\n| decisions so far | specialties | clinical problems | stages of care |"}
 g = []
 for icon, name, ss in GROUPS:
-    g += ["<details open>" if name == GROUPS[0][1] else "<details>", f"<summary>{icon} <b>{name}</b> ({sum(len(by[s]) for s in ss):,} decisions)</summary>", "", "| Specialty | Decisions | 🟦 | 🟡 | 🔺 |", "| :--- | ---: | ---: | ---: | ---: |"]
+    g += ["<details open>" if name == GROUPS[0][1] else "<details>", f"<summary><b>{name}</b> ({sum(len(by[s]) for s in ss):,} decisions)</summary>", "", "| Specialty | Decisions | AI acts | AI recommends | AI informs |", "| :--- | ---: | ---: | ---: | ---: |"]
     g += [f"| [{s}](specialties/{slug(s)}.md) | {len(by[s])} | " + " | ".join(str(sum(r["oversight"] == k for r in by[s]) or "") for k in "ABC") + " |" for s in ss] + ["", "</details>", ""]
 B["specialties"] = "\n".join(g).strip()
 ng = sum(bool(r["guidelines"]) for r in rows); nd = len({i for r in rows for i in r["guidelines"]})
 B["status"] = "| Checking so far | Decisions |\n| :--- | ---: |\n" + "\n".join(f"| {a} | {n:,} |" for a, n in [("Reviewed by an AI acting as a senior specialist", st["specialist"]), (f"Tied to a named document, mostly guidelines ({nd:,} documents)", ng), ("Draft or challenged only", st["draft"] + st["challenged"]), ("**Reviewed by a clinician**", st["reviewed"])] if n or "clinician" in a)
-R = (ROOT/"README.md").read_text(encoding="utf-8")
+HOME = {"status": "docs/METHODS.md"}            # every other block sits in README.md
 for k, v in B.items():
-    a, b = f"<!-- auto:{k} -->", f"<!-- /auto:{k} -->"
-    if R.count(a) != 1 or R.count(b) != 1: sys.exit(f"README.md needs one {a} … {b}")
-    R = R[:R.index(a)+len(a)] + "\n" + v + "\n" + R[R.index(b):]
-(ROOT/"README.md").write_text(R, encoding="utf-8")
+    f = ROOT/HOME.get(k, "README.md"); R = f.read_text(encoding="utf-8"); a, b = f"<!-- auto:{k} -->", f"<!-- /auto:{k} -->"
+    if R.count(a) != 1 or R.count(b) != 1: sys.exit(f"{f.name} needs one {a} … {b}")
+    f.write_text(R[:R.index(a)+len(a)] + "\n" + v + "\n" + R[R.index(b):], encoding="utf-8")
+# chart: what each stage of care holds
+c = [sum(r["stage"] == k+1 for r in rows) for k in range(9)]; LAB = ["Prevent and screen", "Triage", "Choose tests", "Diagnose", "Risk and prognosis", "Choose treatment", "Dose and deliver", "Monitor", "Hand over and follow up"]
+def kinds(ink, soft, bar):
+    o = [f'<text x="0" y="{y+17}" class="a">{LAB[k]}</text><rect x="210" y="{y}" width="{540*c[k]/max(c):.1f}" height="24" rx="4" fill="{bar}"/><text x="{220+540*c[k]/max(c):.1f}" y="{y+17}" class="b">{c[k]:,}</text>' for k in range(9) for y in [44+34*k]]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 352" role="img" aria-label="Decisions by stage of care: {', '.join(f'{LAB[k]} {c[k]:,}' for k in range(9))}">
+<style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:{ink};font-size:15px}}.t{{font-size:20px;font-weight:600}}.b{{fill:{soft}}}</style>
+<text x="0" y="20" class="t">{N:,} decisions, in the order a patient meets them</text>{"".join(o)}</svg>'''
+(ROOT/"assets/kinds-light.svg").write_text(kinds("#1f2328", "#59636e", "#1f6fb8"), encoding="utf-8"); (ROOT/"assets/kinds-dark.svg").write_text(kinds("#f0f6fc", "#9198a1", "#4b8fd9"), encoding="utf-8")
+# docs/COVERAGE.md: stages by specialty, and the specialist critics' ratings
+KIND = ["prevent and screen", "triage and urgency", "choose a test", "interpret an unclear result", "diagnose", "risk and prognosis", "choose a treatment", "dose, deliver and time", "monitor", "stop or step down", "place of care", "hand over and follow up", "who qualifies", "goals of care"]
+cov = collections.defaultdict(dict)
+for r in csv.DictReader(open(ROOT/"data/coverage.csv", encoding="utf-8")): cov[r["specialty"]][r["kind"]] = r
+T = ["# Coverage", "", "[← Back to the Atlas](../README.md)", "", "## Decisions by stage of care", "", "| Specialty | " + " | ".join(LAB) + " | All |", "| :--- |" + " ---: |"*10]
+for s in listed: T.append(f"| [{s}](../specialties/{slug(s)}.md) | " + " | ".join(str(sum(r["stage"] == k for r in by[s]) or "–") for k in range(1, 10)) + f" | **{len(by[s])}** |")
+T += ["| **All** | " + " | ".join(f"**{n:,}**" for n in c) + f" | **{N:,}** |", "", "A low number isn't always a gap. Some specialties rarely meet that stage.", ""]
+if cov:
+    gap = lambda s: [k for k in KIND if cov[s].get(k, {}).get("rating") in ("thin", "missing")]
+    T += ["## Gaps found in January 2027", "", "One AI critic per specialty, acting as a senior specialist, rated 14 kinds of decision and then added what was missing. These are the ratings **before** the additions. They are not a clinician's review.", "", "| Kind of decision | Covered | Thin | Missing |", "| :--- | ---: | ---: | ---: |"]
+    T += [f"| {k[0].upper()+k[1:]} | " + " | ".join(str(sum(cov[s].get(k, {}).get("rating") == z for s in listed) or "–") for z in ("covered", "thin", "missing")) + " |" for k in KIND]
+    T += ["", "<details>", "<summary><b>What each critic found</b></summary>", "", "| Specialty | Thin or missing before |", "| :--- | :--- |"] + [f"| {s} | {'; '.join(k + (' (missing)' if cov[s][k]['rating'] == 'missing' else '') for k in gap(s)) or 'Nothing'} |" for s in listed] + ["", "</details>", "", "The reasons are in [`data/coverage.csv`](../data/coverage.csv).", ""]
+(ROOT/"docs/COVERAGE.md").write_text("\n".join(T), encoding="utf-8")
 print(len(listed), "specialty pages, chart and README written")

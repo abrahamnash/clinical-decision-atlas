@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/obstetrics-and-gynecology.md)
 
-**313 decisions across 73 clinical problems.** Open a problem to see its decisions, in order of care.
+**334 decisions across 76 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 103 · 🔺 AI informs, physician decides: 210
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 108 · 🔺 AI informs, physician decides: 226
 
-AI could help a physician with 305 of these. The other 8 rest on human judgment.
+AI could help a physician with 324 of these. The other 10 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -27,7 +27,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🟡 What follows a positive HPV test with a normal or mildly abnormal smear?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat HPV test in a year / Colposcopy with biopsy / Dual-stain test to decide
 - *It depends on:* HPV type, smear result, past results, past high-grade change or treatment, age under 25, immune suppression
 - *AI today:* Validated tools
@@ -186,7 +186,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Absent periods</b> (4)</summary>
+<summary><b>Absent periods</b> (5)</summary>
 
 **🟡 Look inside the uterus when periods stop after a procedure or infection there?**
 
@@ -201,8 +201,8 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 **🟡 Which tests for a 15-year-old whose periods have never started?**
 
 - *When:* Choose tests
-- *Options:* Pelvic ultrasound plus hormone tests / Add chromosome test when hormones are high or the womb is absent / Pelvic MRI for a blocked tract / Watch when puberty is progressing late
-- *It depends on:* breast development, height, monthly pelvic pain, vaginal exam, weight and exercise, family pattern
+- *Options:* Pelvic ultrasound plus hormone tests / Add chromosome test when hormones are high or the womb is absent / Pelvic MRI for a blocked tract / Recheck in months only when exam and growth are normal and breasts developed recently
+- *It depends on:* pregnancy test, breast development, height, monthly pelvic pain, vaginal exam, weight and exercise, family pattern
 - *AI today:* Early research
 - *Guidance to check:* ASRM: amenorrhea evaluation; ACOG: menstruation in adolescents as a vital sign
 - *Documents:* [Current evaluation of amenorrhea: a committee opinion](https://doi.org/10.1016/j.fertnstert.2024.02.001) (2024)
@@ -226,6 +226,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Endocrine Society: functional hypothalamic amenorrhea; ACOG: female athlete triad
 - <sub>`obstet-086`, reviewed by an AI specialist</sub>
+
+**🔺 Stretch with dilators or operate when the vagina is absent from birth?**
+
+- *When:* Choose treatment
+- *Options:* Self-dilation with coaching / Surgery at an expert center after dilation fails / No treatment now, with counseling and peer support
+- *It depends on:* patient's own wish and readiness, age, vaginal length, working womb tissue on MRI, kidney or spine defects, emotional support
+- *AI today:* Early research
+- *Guidance to check:* ACOG: mullerian agenesis
+- <sub>`obstet-330`, draft</sub>
 
 </details>
 
@@ -258,7 +267,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🟡 Send an ovarian mass to a gynecologic oncologist, or watch with repeat ultrasound?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Repeat ultrasound / Pelvic MRI / Gynecologic oncology referral / Surgery by general gynecologist
 - *It depends on:* ultrasound risk features, menopausal status, CA-125, free fluid, family history, symptoms
 - *AI today:* Validated tools
@@ -320,6 +329,21 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG: medically indicated late-preterm and early-term deliveries
 - *Documents:* [Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831](https://doi.org/10.1097/aog.0000000000004447) (2021)
 - <sub>`obstet-094`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Anemia in pregnancy</b> (1)</summary>
+
+**🟡 Use iron tablets or iron by vein for iron deficiency anemia in pregnancy?**
+
+- *When:* Choose treatment
+- *Options:* Iron tablets with a repeat count in weeks / Iron by vein after the first trimester / Test for thalassemia, B12 or folate lack first when cell size does not fit
+- *It depends on:* hemoglobin, ferritin, weeks until birth, response to or tolerance of tablets, gut surgery or poor absorption, bleeding risk at birth
+- *AI today:* Early research
+- *Guidance to check:* ACOG: anemia in pregnancy
+- *Documents:* [Anemia in Pregnancy: ACOG Practice Bulletin, Number 233](https://doi.org/10.1097/AOG.0000000000004477) (2021); [Intravenous Ferumoxytol Compared With Oral Ferrous Sulfate for Iron Deficiency Anemia in…](https://doi.org/10.1097/AOG.0000000000006245) (2026)
+- <sub>`obstet-323`, draft</sub>
 
 </details>
 
@@ -386,7 +410,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Blood clots in pregnancy</b> (1)</summary>
+<summary><b>Blood clots in pregnancy</b> (2)</summary>
 
 **🟡 Give preventive heparin during pregnancy after a past clot or with an inherited clotting disorder?**
 
@@ -398,6 +422,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Documents:* [American Society of Hematology 2018 guidelines for management of venous thromboembolism:…](https://doi.org/10.1182/bloodadvances.2018024802) (2018)
 - *Also faced in:* [Hematology and transfusion](hematology-and-transfusion.md)
 - <sub>`obstet-098`, reviewed by an AI specialist</sub>
+
+**🔺 Give heparin after a vaginal birth when several smaller clot risks add up?**
+
+- *When:* Risk and prognosis
+- *Options:* Early walking and fluids without drugs / Leg pumps or heparin until discharge / Heparin continued for weeks at home
+- *It depends on:* body mass index, long bed rest or hospital stay, heavy bleeding or transfusion, infection, preeclampsia or lupus, current bleeding risk, epidural catheter removal time
+- *AI today:* Validated tools
+- *Guidance to check:* ACOG: thromboembolism in pregnancy
+- *Documents:* [Development and validation of risk prediction model for venous thromboembolism in postpartum…](https://doi.org/10.1136/bmj.i6253) (2016)
+- <sub>`obstet-317`, draft</sub>
 
 </details>
 
@@ -782,7 +816,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Ectopic pregnancy</b> (7)</summary>
+<summary><b>Ectopic pregnancy</b> (8)</summary>
 
 **🔺 Bring in a newly pregnant caller tonight for one-sided pain and light bleeding?**
 
@@ -792,6 +826,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACOG: tubal ectopic pregnancy; ACEP: early pregnancy complaints
 - <sub>`obstet-013`, reviewed by an AI specialist</sub>
+
+**🔺 Go straight to surgery for suspected ruptured ectopic pregnancy when blood pressure is falling?**
+
+- *When:* Triage
+- *Options:* Surgery now with blood running / Bedside ultrasound while the operating room is readied / Transfer at once with blood running when no surgeon is on site
+- *It depends on:* pulse and blood pressure, positive pregnancy test, free fluid on bedside ultrasound, fainting or shoulder pain, earlier scan showing a uterine pregnancy, surgeon and blood on site
+- *AI today:* Early research
+- *Guidance to check:* ACOG: tubal ectopic pregnancy; ACEP: early pregnancy complaints
+- <sub>`obstet-324`, draft</sub>
 
 **🔺 What next when the pregnancy test is positive but ultrasound shows no pregnancy anywhere?**
 
@@ -855,7 +898,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Endometrial cancer</b> (5)</summary>
+<summary><b>Endometrial cancer</b> (6)</summary>
 
 **🔺 Map sentinel nodes, remove all pelvic nodes or leave nodes alone in endometrial cancer?**
 
@@ -902,12 +945,21 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 **🔺 Which treatment when endometrial cancer returns?**
 
 - *When:* Choose treatment
-- *Options:* Radiation or surgery for one pelvic site / Platinum chemotherapy with immunotherapy if not given before / Immunotherapy with or without lenvatinib after chemotherapy / Trastuzumab deruxtecan if HER2-positive / Hormone treatment
+- *Options:* Radiation or surgery for one pelvic site / Platinum chemotherapy with immunotherapy if not given before / Immunotherapy with or without lenvatinib after chemotherapy / Trastuzumab deruxtecan if HER2-positive, or hormone treatment if slow-growing
 - *It depends on:* single or many sites, earlier radiation, earlier immunotherapy, mismatch repair and HER2 status, hormone receptors and grade, blood pressure
 - *AI today:* Early research
 - *Guidance to check:* SGO: endometrial cancer; FDA: lenvatinib label
 - *Documents:* [Endometrial cancer: A Society of Gynecologic Oncology evidence-based review and…](https://doi.org/10.1016/j.ygyno.2026.05.006) (2026)
 - <sub>`obstet-138`, reviewed by an AI specialist</sub>
+
+**🟡 Hand follow-up of low-risk endometrial cancer to primary care, or keep specialist visits?**
+
+- *When:* Hand over and follow up
+- *Options:* Shared plan with primary care and a fast route back / Regular gynecologic oncology visits / Patient-led follow-up with symptom teaching
+- *It depends on:* stage, grade and molecular class, treatment given, years since treatment, ability to report bleeding, Lynch syndrome, primary care in place
+- *AI today:* Early research
+- *Guidance to check:* SGO: surveillance after gynecologic cancer
+- <sub>`obstet-335`, draft</sub>
 
 </details>
 
@@ -961,7 +1013,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🔺 Send endometriosis near the ureter or bowel to a specialist surgical team?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer for joint surgery at a specialist center / Drain the kidney urgently, then refer / Hormones with repeat kidney scans / Bowel surgery consult now for blockage
 - *It depends on:* kidney swelling on ultrasound, bowel narrowing, cyclic rectal bleeding, creatinine, past surgery, distance to center
 - *AI today:* Early research
@@ -1214,7 +1266,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🔺 Plan birth at a heart center when the fetus has a heart defect?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Birth at a heart center / Local birth with planned transfer / Birth with a rescue team in the room
 - *It depends on:* defect type, need for prostaglandin, narrowed atrial opening, other anomalies, distance to center, parental goals
 - *AI today:* Early research
@@ -1393,7 +1445,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🔺 Move a pregnant patient with heart disease to a hospital with a cardiac team?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Deliver at expert cardiac center / Shared care locally / Local care with cardiology review
 - *It depends on:* lesion type, valve narrowing, pumping function, prior cardiac event, functional class, mechanical valve
 - *AI today:* Validated tools
@@ -1490,7 +1542,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Infection around birth</b> (4)</summary>
+<summary><b>Infection around birth</b> (5)</summary>
 
 **🔺 Treat a single raised temperature in labor as infection of the womb?**
 
@@ -1530,6 +1582,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* SMFM: sepsis during pregnancy and the puerperium
 - *Documents:* [Society for Maternal-Fetal Medicine Consult Series #67: Maternal sepsis](https://doi.org/10.1016/j.ajog.2023.05.019) (2023)
 - <sub>`obstet-183`, reviewed by an AI specialist</sub>
+
+**🟡 Stop antibiotics once the baby is born after a womb infection in labor?**
+
+- *When:* Monitor
+- *Options:* Stop after a vaginal birth / One more dose after cesarean, then stop / Continue for lasting fever, sepsis or positive blood culture
+- *It depends on:* vaginal or cesarean birth, temperature since birth, blood culture result, signs of sepsis, retained tissue, body mass index
+- *AI today:* Early research
+- *Guidance to check:* ACOG: intraamniotic infection
+- <sub>`obstet-334`, draft</sub>
 
 </details>
 
@@ -1641,7 +1702,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Infertility</b> (13)</summary>
+<summary><b>Infertility</b> (15)</summary>
 
 **🔺 Admit for severe ovarian overstimulation, or drain fluid and manage at home?**
 
@@ -1680,6 +1741,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ASRM: fertility evaluation of infertile women
 - *Documents:* [Fertility evaluation of infertile women: a committee opinion](https://doi.org/10.1016/j.fertnstert.2026.08.686) (2026)
 - <sub>`obstet-196`, reviewed by an AI specialist</sub>
+
+**🔺 Start fertility treatment now, or wait for weight loss first, in severe obesity?**
+
+- *When:* Risk and prognosis
+- *Options:* Start treatment now / Lose weight for an agreed short time, then start / Collect and freeze embryos now, transfer after weight loss
+- *It depends on:* age, ovarian reserve tests, body mass index, diabetes or high blood pressure, sedation risk at egg collection, obesity drug and its stopping time
+- *AI today:* Early research
+- *Guidance to check:* ASRM: obesity and reproduction
+- <sub>`obstet-321`, draft</sub>
 
 **🔺 Freeze eggs now for later use when there is no medical reason?**
 
@@ -1750,6 +1820,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Documents:* [Recurrent implantation failure: a committee opinion](https://doi.org/10.1016/j.fertnstert.2026.03.026) (2026)
 - <sub>`obstet-201`, reviewed by an AI specialist</sub>
 
+**🔺 Refer for a uterus transplant, or plan a gestational carrier, when there is no working womb?**
+
+- *When:* Choose treatment
+- *Options:* Gestational carrier / Referral to a uterus transplant program / Adoption or fostering / No treatment
+- *It depends on:* cause of womb loss or absence, age and egg supply, kidney health and past cancer, ability to take anti-rejection drugs, state law on carriers, cost
+- *AI today:* Human judgment
+- *Guidance to check:* ASRM: uterus transplantation
+- *Documents:* [American Society for Reproductive Medicine position statement on uterus transplantation: a…](https://doi.org/10.1016/j.fertnstert.2018.06.017) (2018)
+- <sub>`obstet-322`, draft</sub>
+
 **🟡 Freeze all embryos and change the trigger drug because of ovarian overstimulation risk?**
 
 - *When:* Dose and deliver
@@ -1819,16 +1899,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Labor and birth</b> (15)</summary>
-
-**🔺 Support a planned home birth, or advise hospital birth?**
-
-- *When:* Prevent and screen
-- *Options:* Home birth with a certified midwife and transfer plan / Birth center or hospital midwife care / Hospital birth because of added risk
-- *It depends on:* previous cesarean, twins or breech, medical conditions, midwife certification, transfer time, patient values
-- *AI today:* Human judgment
-- *Guidance to check:* ACOG: planned home birth
-- <sub>`obstet-206`, reviewed by an AI specialist</sub>
+<summary><b>Labor and birth</b> (17)</summary>
 
 **🟡 Admit in early labor, or send home until contractions strengthen?**
 
@@ -1850,15 +1921,34 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Documents:* [ACOG Committee Opinion No. 766: Approaches to Limit Intervention During Labor and Birth](https://doi.org/10.1097/aog.0000000000003074) (2019); [ACOG Clinical Practice Guideline No. 10:Intrapartum Fetal Heart Rate Monitoring:…](https://doi.org/10.1097/aog.0000000000006049) (2025)
 - <sub>`obstet-208`, reviewed by an AI specialist</sub>
 
+**🔺 Support a planned home birth, or advise hospital birth?**
+
+- *When:* Risk and prognosis
+- *Options:* Home birth with a certified midwife and transfer plan / Birth center or hospital midwife care / Hospital birth because of added risk
+- *It depends on:* previous cesarean, twins or breech, medical conditions, midwife certification, transfer time, patient values
+- *AI today:* Human judgment
+- *Guidance to check:* ACOG: planned home birth
+- <sub>`obstet-206`, reviewed by an AI specialist</sub>
+
 **🔺 How fast must this unplanned cesarean start: within minutes or within the hour?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Immediate cesarean by the fastest safe anesthetic / Cesarean within about 30 minutes / Correct the cause, recheck, then go within the hour
 - *It depends on:* fetal heart tracing and trend, cause such as cord or bleeding, mother's stability, epidural working, last meal, team on site
 - *AI today:* Early research
 - *Guidance to check:* ACOG: intrapartum fetal heart rate monitoring; ACOG/AAP: guidelines for perinatal care
 - *Documents:* [ACOG Clinical Practice Guideline No. 10:Intrapartum Fetal Heart Rate Monitoring:…](https://doi.org/10.1097/aog.0000000000006049) (2025)
 - <sub>`obstet-209`, reviewed by an AI specialist</sub>
+
+**🔺 Plan birth at a higher-level maternity hospital when several maternal conditions add up?**
+
+- *When:* Risk and prognosis
+- *Options:* Birth at the local hospital / Shared care with birth booked at the higher-level hospital / Move all care there now
+- *It depends on:* heart, lung or kidney disease, placenta problem or past uterine surgery, severe obesity, bleeding disorder or sickle cell disease, twins or expected early birth, distance and ability to travel
+- *AI today:* Validated tools
+- *Guidance to check:* ACOG/SMFM: levels of maternal care
+- *Documents:* [Levels of Maternal Care: Obstetric Care Consensus No, 9](https://doi.org/10.1097/AOG.0000000000003383) (2019)
+- <sub>`obstet-319`, draft</sub>
 
 **🔺 Call the induction failed and do a cesarean, or keep going before active labor starts?**
 
@@ -1938,6 +2028,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *AI today:* Human judgment
 - *Guidance to check:* ACOG: refusal of medically recommended treatment during pregnancy
 - <sub>`obstet-213`, reviewed by an AI specialist</sub>
+
+**🔺 Agree to a planned cesarean that a patient asks for without a medical reason?**
+
+- *When:* Choose treatment
+- *Options:* Planned cesarean at 39 weeks or later / Address fear and pain relief, then decide / Plan vaginal birth / Refer to a colleague willing to do it
+- *It depends on:* reason for the request, fear or past birth trauma, number of children wanted, weeks of pregnancy, surgical and anesthesia risk, understanding of the risks
+- *AI today:* Human judgment
+- *Guidance to check:* ACOG: cesarean delivery on maternal request
+- *Documents:* [Birth outcomes following cesarean delivery on maternal request: a population-based cohort study](https://doi.org/10.1503/cmaj.202262) (2021)
+- <sub>`obstet-325`, draft</sub>
 
 **🔺 Reduce or stop oxytocin when contractions come too often?**
 
@@ -2219,8 +2319,8 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 **🟡 Start antibiotics for mild pelvic tenderness before infection tests return?**
 
 - *When:* Choose treatment
-- *Options:* Outpatient antibiotics now / Hospital admission for intravenous antibiotics / Ultrasound first for another cause
-- *It depends on:* tenderness on exam, sexual exposure, pregnancy test, fever, recent intrauterine device, ovarian mass or abscess signs
+- *Options:* Outpatient antibiotics now / Hospital admission for intravenous antibiotics / Antibiotics now plus ultrasound for abscess or another cause
+- *It depends on:* tenderness on exam, sexual exposure, pregnancy test, fever, able to keep tablets down, recent intrauterine device, ovarian mass or abscess signs
 - *AI today:* Early research
 - *Guidance to check:* CDC: sexually transmitted infections treatment
 - *Documents:* [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021)
@@ -2299,7 +2399,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Perineal tears</b> (3)</summary>
+<summary><b>Perineal tears</b> (4)</summary>
 
 **🔺 Vaginal birth or cesarean after an earlier tear through the anal sphincter?**
 
@@ -2320,6 +2420,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG: obstetric lacerations at vaginal delivery
 - *Documents:* [ACOG Practice Bulletin No. 198: Prevention and Management of Obstetric Lacerations at Vaginal…](https://doi.org/10.1097/aog.0000000000002841) (2018)
 - <sub>`obstet-237`, reviewed by an AI specialist</sub>
+
+**🔺 Cut an episiotomy as the baby's head is being born?**
+
+- *When:* Dose and deliver
+- *Options:* No cut, with warm compress and slow birth of the head / Angled cut away from the anus / Change position and ease pushing first
+- *It depends on:* fetal heart tracing, vacuum or forceps in use, tightness of the tissue, past sphincter tear, estimated weight, patient consent
+- *AI today:* Early research
+- *Guidance to check:* ACOG: obstetric lacerations at vaginal delivery
+- *Documents:* [ACOG Practice Bulletin No. 198: Prevention and Management of Obstetric Lacerations at Vaginal…](https://doi.org/10.1097/aog.0000000000002841) (2018)
+- <sub>`obstet-331`, draft</sub>
 
 **🔺 Drain a painful vulvar or vaginal swelling after birth, or watch it?**
 
@@ -2346,7 +2456,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 **🔺 Plan birth at an accreta center when a low placenta lies over a cesarean scar?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Transfer care to accreta center / Repeat imaging first / Local birth with blood bank ready
 - *It depends on:* number of prior cesareans, placental position, ultrasound signs, MRI result, bleeding, distance to center
 - *AI today:* Validated tools
@@ -2465,7 +2575,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Postpartum hemorrhage</b> (9)</summary>
+<summary><b>Postpartum hemorrhage</b> (10)</summary>
 
 **🔺 Call the hemorrhage team on measured blood loss, or wait for changes in pulse and pressure?**
 
@@ -2485,6 +2595,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACOG: postpartum hemorrhage; SOGC: postpartum hemorrhage
 - <sub>`obstet-249`, reviewed by an AI specialist</sub>
+
+**🔺 Crossmatch blood and alert the hemorrhage team before this birth, or keep routine preparation?**
+
+- *When:* Risk and prognosis
+- *Options:* Blood type and antibody screen with routine care / Crossmatch blood and put the team and devices on standby / Move the birth to a hospital with a full blood bank and embolization
+- *It depends on:* low placenta or suspected accreta, hemorrhage at a past birth, hemoglobin and platelets, clotting disorder or blood thinner, twins or very large baby, harmful red cell antibody or refusal of blood
+- *AI today:* Validated tools
+- *Guidance to check:* ACOG: postpartum hemorrhage
+- *Documents:* [Comparison of three antepartum risk assessment tools to predict significant postpartum…](https://doi.org/10.1111/trf.17320) (2023); [Interpretable machine learning predicts postpartum hemorrhage with severe maternal morbidity…](https://doi.org/10.1016/j.ajogmf.2024.101391) (2024)
+- <sub>`obstet-315`, draft</sub>
 
 **🟡 Give iron tablets, iron by vein or blood for low hemoglobin after birth?**
 
@@ -2558,7 +2678,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Preconception care</b> (2)</summary>
+<summary><b>Preconception care</b> (3)</summary>
 
 **🟡 Give standard or high-dose folic acid before conception?**
 
@@ -2580,10 +2700,19 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Documents:* [Preexisting Diabetes and Pregnancy: An Endocrine Society and European Society of Endocrinology…](https://doi.org/10.1210/clinem/dgaf288) (2025)
 - <sub>`obstet-047`, reviewed by an AI specialist</sub>
 
+**🔺 Support or advise against another pregnancy after uterine rupture or accreta with the uterus kept?**
+
+- *When:* Risk and prognosis
+- *Options:* Support pregnancy with early scans and planned early cesarean at an expert center / Delay, image the scar and review / Avoid pregnancy with reliable contraception / Gestational carrier or adoption
+- *It depends on:* site and size of the rupture or repair, months since surgery, scar thickness on imaging, blood lost last time, other children and wishes, access to an expert center
+- *AI today:* Early research
+- *Guidance to check:* ACOG/SMFM: placenta accreta spectrum; ACOG: vaginal birth after cesarean
+- <sub>`obstet-320`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Preeclampsia</b> (12)</summary>
+<summary><b>Preeclampsia</b> (15)</summary>
 
 **🟡 Start low-dose aspirin early in pregnancy to prevent preeclampsia?**
 
@@ -2625,6 +2754,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG: gestational hypertension and preeclampsia
 - *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
 - <sub>`obstet-050`, reviewed by an AI specialist</sub>
+
+**🔺 Move a patient with preeclampsia to a higher-level hospital before birth?**
+
+- *When:* Risk and prognosis
+- *Options:* Stabilize, give magnesium if severe, and transfer before birth / Stay locally with repeat tests and set transfer triggers / Deliver locally when transfer is unsafe, then move mother or baby
+- *It depends on:* weeks of pregnancy, oxygen level and breathlessness, platelets and liver enzymes, creatinine, blood pressure control, fetal condition, local ICU and newborn unit
+- *AI today:* Validated tools
+- *Guidance to check:* ACOG: gestational hypertension and preeclampsia; ACOG/SMFM: levels of maternal care
+- *Documents:* [External Validation of the fullPIERS Risk Prediction Model in a U.S. Cohort of Individuals…](https://doi.org/10.1055/a-2452-8220) (2025); [Levels of Maternal Care: Obstetric Care Consensus No, 9](https://doi.org/10.1097/AOG.0000000000003383) (2019)
+- <sub>`obstet-316`, draft</sub>
 
 **🔺 Deliver at once, or gain a day or two for steroids, in HELLP syndrome before 34 weeks?**
 
@@ -2685,6 +2824,25 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG: gestational hypertension and preeclampsia
 - *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
 - <sub>`obstet-260`, reviewed by an AI specialist</sub>
+
+**🔺 Stop magnesium sooner than a full day after birth in severe preeclampsia?**
+
+- *When:* Monitor
+- *Options:* Continue for the usual full day / Stop early when stable and low risk / Extend after a seizure or lasting symptoms
+- *It depends on:* hours since birth, magnesium given before birth, seizure or HELLP syndrome, blood pressure trend, headache or vision change, urine output and creatinine
+- *AI today:* Early research
+- *Guidance to check:* ACOG: gestational hypertension and preeclampsia
+- *Documents:* [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020)
+- <sub>`obstet-332`, draft</sub>
+
+**🟡 Lower or stop blood pressure tablets as readings fall in the weeks after birth?**
+
+- *When:* Monitor
+- *Options:* Continue and recheck within days / Lower one drug at a time with home readings / Stop and keep measuring / Change to a long-term drug when pressure stays high
+- *It depends on:* home readings, days since birth, dizziness, chronic hypertension before pregnancy, number and dose of drugs, breastfeeding
+- *AI today:* Early research
+- *Guidance to check:* ACOG: gestational hypertension and preeclampsia; ACOG: optimizing postpartum care
+- <sub>`obstet-333`, draft</sub>
 
 **🔺 Discharge after a birth with preeclampsia, and how soon to recheck blood pressure?**
 
@@ -2874,6 +3032,44 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG: vaginal birth after cesarean
 - *Documents:* [ACOG Practice Bulletin No. 205: Vaginal Birth After Cesarean Delivery](https://doi.org/10.1097/aog.0000000000003078) (2019)
 - <sub>`obstet-271`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Problems after gynecologic surgery</b> (1)</summary>
+
+**🔺 Treat worsening belly pain days after gynecologic laparoscopy as bowel injury until proven otherwise?**
+
+- *When:* Diagnose
+- *Options:* CT with contrast and surgical review today / Return to the operating room now / Observe in hospital with repeat exam in hours
+- *It depends on:* pain trend since surgery, pulse and temperature, white cell count and lactate, vomiting or swollen belly, adhesions or heat used at surgery, drain or wound fluid
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`obstet-328`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Problems during uterine procedures</b> (2)</summary>
+
+**🔺 Look inside the abdomen or observe when an instrument goes through the womb wall?**
+
+- *When:* Choose treatment
+- *Options:* Stop and observe with repeat checks / Laparoscopy now / Open surgery for bowel injury or heavy bleeding / Finish emptying the uterus under direct view
+- *It depends on:* instrument used and whether suction or heat was on, bleeding, pulse and blood pressure, belly pain, bowel or fat seen, pregnancy tissue left behind
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`obstet-327`, draft</sub>
+
+**🔺 Stop the hysteroscopy when the body has absorbed too much fluid?**
+
+- *When:* Dose and deliver
+- *Options:* Stop now, check sodium and watch / Finish quickly with minute-by-minute fluid count when below the limit / Stop and treat fluid overload or low sodium in a monitored bed
+- *It depends on:* measured fluid deficit, fluid type with or without salt, blood sodium, heart or kidney disease, oxygen level, work left to do
+- *AI today:* Early research
+- *Guidance to check:* AAGL: hysteroscopic distending media
+- *Documents:* [AAGL Practice Report: Practice Guidelines for the Management of Hysteroscopic Distending Media](https://doi.org/10.1016/j.jmig.2012.12.002) (2013)
+- <sub>`obstet-326`, draft</sub>
 
 </details>
 
@@ -3076,7 +3272,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Stillbirth</b> (4)</summary>
+<summary><b>Stillbirth</b> (5)</summary>
 
 **🔺 Which tests to offer after a stillbirth to find the cause?**
 
@@ -3087,6 +3283,16 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *Guidance to check:* ACOG/SMFM: management of stillbirth
 - *Documents:* [Management of Stillbirth: Obstetric Care Consensus No, 10](https://doi.org/10.1097/aog.0000000000003719) (2020); [Society for Maternal-Fetal Medicine Special Statement: Checklists for management of…](https://doi.org/10.1002/pmf2.70024) (2025)
 - <sub>`obstet-069`, reviewed by an AI specialist</sub>
+
+**🔺 Start regular fetal testing late in pregnancy when risks such as age, obesity or IVF add up?**
+
+- *When:* Risk and prognosis
+- *Options:* Routine visits with advice on fetal movement / Weekly fetal testing until birth / Growth scans, with testing if growth slows / Offer birth at 39 weeks
+- *It depends on:* mother's age, body mass index before pregnancy, IVF, high blood pressure or diabetes, fetal growth and placenta findings, weeks of pregnancy
+- *AI today:* Early research
+- *Guidance to check:* ACOG: outpatient antenatal fetal surveillance
+- *Documents:* [Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion, Number 828](https://doi.org/10.1097/AOG.0000000000004407) (2021)
+- <sub>`obstet-318`, draft</sub>
 
 **🔺 How and when to deliver after a stillbirth is diagnosed?**
 
@@ -3319,7 +3525,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Vaginal and vulvar conditions</b> (5)</summary>
+<summary><b>Vaginal and vulvar conditions</b> (6)</summary>
 
 **🔺 Treat fever, rash and low blood pressure during a period as toxic shock?**
 
@@ -3369,6 +3575,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ACOG: persistent vulvar pain
 - <sub>`obstet-088`, reviewed by an AI specialist</sub>
+
+**🟡 Drain, marsupialize or biopsy a swollen Bartholin gland?**
+
+- *When:* Choose treatment
+- *Options:* Warm soaks and review when small and painless / Cut with a drainage catheter / Marsupialization for repeat swelling / Biopsy or removal when cancer is possible
+- *It depends on:* pain and signs of abscess, size, first or repeat episode, age over 40 or solid area, fever or immune suppression, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`obstet-329`, draft</sub>
 
 </details>
 
@@ -3477,15 +3692,15 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 
 ## Documents behind this page
 
-249 of 313 decisions name a document. When one of these changes, the decisions that use it need another look.
+260 of 334 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 174 documents</summary>
+<summary>See all 185 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Medically Indicated Late-Preterm and Early-Term Deliveries: ACOG Committee Opinion, Number 831](https://doi.org/10.1097/aog.0000000000004447) (2021) | ACOG/SMFM | 12 | AI read the summary |
-| [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 10 | AI read the summary |
+| [Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222](https://doi.org/10.1097/aog.0000000000003891) (2020) | ACOG | 11 | AI read the summary |
 | [2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors](https://doi.org/10.1097/lgt.0000000000000525) (2020) | ASCCP | 7 | AI opened the full text |
 | [Recommendations From the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome](https://doi.org/10.1210/clinem/dgad463) (2023) | International PCOS Network with ASRM | 5 | AI opened the full text |
 | [Sexually Transmitted Infections Treatment Guidelines, 2021](https://doi.org/10.15585/mmwr.rr7004a1) (2021) | CDC | 5 | AI opened the full text |
@@ -3503,6 +3718,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [Society for Maternal-Fetal Medicine Special Statement: Checklists for management of pregnancies complicated by stillbirth](https://doi.org/10.1002/pmf2.70024) (2025) | SMFM | 4 | AI opened the full text |
 | [ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum](https://doi.org/10.1097/aog.0000000000005612) (2024) | ACOG | 3 | AI read the summary |
 | [ACOG Practice Bulletin No. 189: Nausea And Vomiting Of Pregnancy](https://doi.org/10.1097/aog.0000000000002456) (2018) | ACOG | 3 | AI read the summary |
+| [ACOG Practice Bulletin No. 198: Prevention and Management of Obstetric Lacerations at Vaginal Delivery](https://doi.org/10.1097/aog.0000000000002841) (2018) | ACOG | 3 | AI read the summary |
 | [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019) | ACOG | 3 | AI read the summary |
 | [AGA Clinical Practice Update on Pregnancy-Related Gastrointestinal and Liver Disease: Expert Review](https://doi.org/10.1053/j.gastro.2024.06.014) (2024) | AGA | 3 | AI read the summary |
 | [Current evaluation of amenorrhea: a committee opinion](https://doi.org/10.1016/j.fertnstert.2024.02.001) (2024) | ASRM | 3 | AI read the summary |
@@ -3522,7 +3738,6 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [Visually Directed Hysteroscopic Biopsy in the Evaluation of Abnormal Uterine Bleeding and Postmenopausal Bleeding: A Joint Society Practice Guideline](https://doi.org/10.1016/j.jmig.2026.06.018) (2026) | AAGL/ESGE/Global Community on Hysteroscopy | 3 | AI read the summary |
 | [ACOG Clinical Practice Update: Use of Nonsurgical Hemorrhage-Control Devices for Postpartum Hemorrhage Management](https://doi.org/10.1097/aog.0000000000006024) (2025) | ACOG | 2 | AI read the summary |
 | [ACOG Committee Opinion No. 766: Approaches to Limit Intervention During Labor and Birth](https://doi.org/10.1097/aog.0000000000003074) (2019) | ACOG | 2 | AI read the summary |
-| [ACOG Practice Bulletin No. 198: Prevention and Management of Obstetric Lacerations at Vaginal Delivery](https://doi.org/10.1097/aog.0000000000002841) (2018) | ACOG | 2 | AI read the summary |
 | [ACOG Practice Bulletin No. 203: Chronic Hypertension in Pregnancy](https://doi.org/10.1097/aog.0000000000003020) (2019) | ACOG | 2 | AI read the summary |
 | [Committee Opinion No 652: Magnesium Sulfate Use in Obstetrics](https://doi.org/10.1097/aog.0000000000001267) (2016) | ACOG/SMFM | 2 | AI read the summary |
 | [Diagnosis of Endometriosis](https://doi.org/10.1097/aog.0000000000006181) (2026) | ACOG | 2 | AI read the summary |
@@ -3533,6 +3748,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [Guideline No. 393-Diabetes in Pregnancy](https://doi.org/10.1016/j.jogc.2019.03.008) (2019) | SOGC | 2 | AI read the summary |
 | [Guideline No. 410: Prevention, Screening, Diagnosis, and Pregnancy Management for Fetal Neural Tube Defects](https://doi.org/10.1016/j.jogc.2020.11.003) (2021) | SOGC | 2 | AI read the summary |
 | [Guideline No. 449: Diagnosis and Impact of Endometriosis - A Canadian Guideline](https://doi.org/10.1016/j.jogc.2024.102450) (2024) | SOGC | 2 | AI read the summary |
+| [Levels of Maternal Care: Obstetric Care Consensus No, 9](https://doi.org/10.1097/AOG.0000000000003383) (2019) | ACOG/SMFM | 2 | AI read the summary |
 | [Management of Endometrial Hyperplasia: A Comparative Review of Guidelines](https://doi.org/10.3390/cancers17193143) (2025) | Review of ACOG, SOGC and other guidelines | 2 | AI read the summary |
 | [Management of Full-Term Nulliparous Individuals Without a Medical Indication for Delivery: ACOG Clinical Practice Update](https://doi.org/10.1097/aog.0000000000005783) (2025) | ACOG | 2 | AI read the summary |
 | [Management of Stillbirth: Obstetric Care Consensus No, 10](https://doi.org/10.1097/aog.0000000000003719) (2020) | ACOG/SMFM | 2 | AI read the summary |
@@ -3563,6 +3779,7 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes-2027](https://doi.org/10.2337/dc27-s015) (2027) | ADA | 1 | AI read the summary |
 | [2024 Canadian Urological Association guideline: Female stress urinary incontinence](https://doi.org/10.5489/cuaj.8751) (2024) | CUA | 1 | AI saw it only in search results |
 | [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001402) (2026) | ACC/AHA/HRS/ISACHD/SCAI | 1 | AI read the summary |
+| [AAGL Practice Report: Practice Guidelines for the Management of Hysteroscopic Distending Media](https://doi.org/10.1016/j.jmig.2012.12.002) (2013) | AAGL | 1 | AI read the summary |
 | [AASLD ISDA Practice Guideline on treatment of chronic hepatitis B](https://doi.org/10.1097/hep.0000000000001549) (2026) | AASLD and IDSA | 1 | AI read the summary |
 | [ACOG Clinical Practice Update: An Update to Clinical Guidance for Delayed Umbilical Cord Clamping After Birth in Preterm Neonates](https://doi.org/10.1097/aog.0000000000006020) (2025) | ACOG | 1 | AI read the summary |
 | [ACOG Clinical Practice Update: Paternal and Fetal Genotyping in the Management of Alloimmunization in Pregnancy](https://doi.org/10.1097/aog.0000000000005630) (2024) | ACOG | 1 | AI read the summary |
@@ -3575,9 +3792,12 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [ACOG Practice Bulletin No. 206 Summary: Use of Hormonal Contraception in Women With Coexisting Medical Conditions](https://doi.org/10.1097/aog.0000000000003073) (2019) | ACOG | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Clinically Suspected Adnexal Mass, No Acute Symptoms: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.017) (2024) | ACR | 1 | AI read the summary |
 | [ASCO neoadjuvant chemotherapy in ovarian cancer guideline: A SGO endorsement](https://doi.org/10.1016/j.ygyno.2025.12.004) (2026) | SGO | 1 | AI saw it only in search results |
+| [American Society for Reproductive Medicine position statement on uterus transplantation: a committee opinion](https://doi.org/10.1016/j.fertnstert.2018.06.017) (2018) | ASRM | 1 | AI read the summary |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: venous thromboembolism in the context of pregnancy](https://doi.org/10.1182/bloodadvances.2018024802) (2018) | ASH | 1 | AI read the summary |
 | [American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum](https://doi.org/10.1177/10507256261445624) (2026) | ATA | 1 | AI read the summary |
+| [Anemia in Pregnancy: ACOG Practice Bulletin, Number 233](https://doi.org/10.1097/AOG.0000000000004477) (2021) | ACOG | 1 | AI read the summary |
 | [Atosiban versus placebo for threatened preterm birth (APOSTEL 8): a multicentre, randomised controlled trial](https://doi.org/10.1016/s0140-6736%2825%2900295-8) (2025) | Trial | 1 | AI read the summary |
+| [Birth outcomes following cesarean delivery on maternal request: a population-based cohort study](https://doi.org/10.1503/cmaj.202262) (2021) | CMAJ | 1 | AI read the summary |
 | [Breastfeeding Challenges: ACOG Committee Opinion, Number 820](https://doi.org/10.1097/aog.0000000000004253) (2021) | ACOG | 1 | AI read the summary |
 | [CDC Laboratory Recommendations for Syphilis Testing, United States, 2024](https://doi.org/10.15585/mmwr.rr7301a1) (2024) | CDC | 1 | AI opened the full text |
 | [Canadian Network for Mood and Anxiety Treatments 2024 Clinical Practice Guideline for the Management of Perinatal Mood, Anxiety, and Related Disorders: Guide de pratique 2024 du Canadian Network for Mood and Anxiety Treatments pour le traitement des troubles de l'humeur, des troubles anxieux et des troubles connexes périnatals](https://doi.org/10.1177/07067437241303031) (2025) | CANMAT | 1 | AI opened the full text |
@@ -3589,16 +3809,19 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [Closed-Loop Insulin Delivery in Type 1 Diabetes in Pregnancy: The CIRCUIT Randomized Clinical Trial](https://doi.org/10.1001/jama.2025.19578) (2025) | Trial | 1 | AI read the summary |
 | [Committee Opinion No. 688: Management of Suboptimally Dated Pregnancies](https://doi.org/10.1097/aog.0000000000001949) (2017) | ACOG | 1 | AI read the summary |
 | [Committee Opinion No. 719: Multifetal Pregnancy Reduction](https://doi.org/10.1097/aog.0000000000002302) (2017) | ACOG | 1 | AI read the summary |
+| [Comparison of three antepartum risk assessment tools to predict significant postpartum hemorrhage in livebirths](https://doi.org/10.1111/trf.17320) (2023) | Transfusion | 1 | AI read the summary |
 | [Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence](https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1m1bnuLVjvXpcOeS6vt_ANx8RHlvwahSw.pdf) (2025) | ACOG | 1 | AI saw it only in search results |
 | [Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on the Incidence of Shunt-Dependent Hydrocephalus in Infants With Myelomeningocele After Prenatal Versus Postnatal Repair](https://doi.org/10.1093/neuros/nyz262) (2019) | CNS | 1 | AI read the summary |
 | [Consensus Statement from the Society of Gynecologic Oncology of Canada on Folate Receptor α Testing in Ovarian Cancer](https://doi.org/10.3390/curroncol33060330) (2026) | Society of Gynecologic Oncology of Canada | 1 | AI read the summary |
 | [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019) | ACOG | 1 | AI saw it only in search results |
 | [Cytomegalovirus Infection in Pregnancy: A Comparative Review of Guidelines](https://doi.org/10.1097/ogx.0000000000001450) (2025) | Review of guidelines | 1 | AI read the summary |
+| [Development and validation of risk prediction model for venous thromboembolism in postpartum women: multinational cohort study](https://doi.org/10.1136/bmj.i6253) (2016) | BMJ | 1 | AI read the summary |
 | [Diagnosis and Management of Vulvar Skin Disorders: ACOG Practice Bulletin, Number 224](https://doi.org/10.1097/aog.0000000000003944) (2020) | ACOG | 1 | AI read the summary |
 | [Endometrial cancer: A Society of Gynecologic Oncology evidence-based review and recommendations: Part I](https://doi.org/10.1016/j.ygyno.2026.04.004) (2026) | SGO | 1 | AI read the summary |
 | [Evidence-based diagnosis and treatment for uterine septum: a guideline](https://doi.org/10.1016/j.fertnstert.2024.02.033) (2024) | ASRM | 1 | AI read the summary |
 | [Evidence-based outcomes after oocyte cryopreservation for donor oocyte in vitro fertilization and planned oocyte cryopreservation: a guideline](https://doi.org/10.1016/j.fertnstert.2021.02.024) (2021) | ASRM | 1 | AI read the summary |
 | [Evidence-based treatments for couples with unexplained infertility: a guideline](https://doi.org/10.1016/j.fertnstert.2019.10.014) (2020) | ASRM | 1 | AI read the summary |
+| [External Validation of the fullPIERS Risk Prediction Model in a U.S. Cohort of Individuals with Preeclampsia](https://doi.org/10.1055/a-2452-8220) (2025) | Am J Perinatol | 1 | AI read the summary |
 | [FDA Requests Labeling Changes Related to Safety Information to Clarify the Benefit/Risk Considerations for Menopausal Hormone Therapies](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-requests-labeling-changes-related-safety-information-clarify-benefitrisk-considerations) (2025) | FDA | 1 | AI saw it only in search results |
 | [Fetoscopic Endoluminal Tracheal Occlusion for Severe, Left-Sided Congenital Diaphragmatic Hernia: The North American Fetal Therapy Network Fetoscopic Endoluminal Tracheal Occlusion Consortium Experience](https://doi.org/10.1097/aog.0000000000005491) (2024) | NAFTNet | 1 | AI read the summary |
 | [Folic Acid Supplementation to Prevent Neural Tube Defects: US Preventive Services Task Force Reaffirmation Recommendation Statement](https://doi.org/10.1001/jama.2023.12876) (2023) | USPSTF | 1 | AI read the summary |
@@ -3614,7 +3837,10 @@ AI could help a physician with 305 of these. The other 8 rest on human judgment.
 | [Guidelines on Placenta Accreta Spectrum Disorders: A Systematic Review](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2836561) (2025) | JAMA Network Open (review of guidelines) | 1 | AI saw it only in search results |
 | [Immunotherapy Approved for Platinum-resistant Gynecologic Cancers](https://www.aacr.org/patients-caregivers/progress-against-cancer/immunotherapy-approved-for-platinum-resistant-gynecologic-cancers/) (2026) | AACR (news of FDA approval) | 1 | AI saw it only in search results |
 | [Increasing Access to Intrauterine Devices and Contraceptive Implants: ACOG Committee Statement No. 5](https://doi.org/10.1097/aog.0000000000005127) (2023) | ACOG | 1 | AI read the summary |
+| [Indications for Outpatient Antenatal Fetal Surveillance: ACOG Committee Opinion, Number 828](https://doi.org/10.1097/AOG.0000000000004407) (2021) | ACOG | 1 | AI read the summary |
+| [Interpretable machine learning predicts postpartum hemorrhage with severe maternal morbidity in a lower-risk laboring obstetric population](https://doi.org/10.1016/j.ajogmf.2024.101391) (2024) | Am J Obstet Gynecol MFM | 1 | AI read the summary |
 | [Intracytoplasmic sperm injection for nonmale factor indications: a Committee opinion](https://doi.org/10.1016/j.fertnstert.2026.03.032) (2026) | ASRM | 1 | AI read the summary |
+| [Intravenous Ferumoxytol Compared With Oral Ferrous Sulfate for Iron Deficiency Anemia in Pregnancy: A Randomized Controlled Trial](https://doi.org/10.1097/AOG.0000000000006245) (2026) | Trial | 1 | AI read the summary |
 | [Management of Genital Herpes in Pregnancy: ACOG Practice Bulletinacog Practice Bulletin, Number 220](https://doi.org/10.1097/aog.0000000000003840) (2020) | ACOG | 1 | AI read the summary |
 | [Management of Premenstrual Disorders: ACOG Clinical Practice Guideline No. 7](https://doi.org/10.1097/aog.0000000000005426) (2023) | ACOG | 1 | AI read the summary |
 | [Management of genitourinary syndrome of menopause in women with or at high risk for breast cancer: an update of the consensus recommendations from The Menopause Society and The International Society for the Study of Women's Sexual Health](https://doi.org/10.1097/gme.0000000000002974) (2027) | Menopause Society/ISSWSH | 1 | AI saw it only in search results |
@@ -3669,6 +3895,7 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Which protection after chickenpox exposure in a pregnant or immune-suppressed person without immunity? ([Infectious disease](infectious-disease.md))
 - Add immunotherapy or induction chemotherapy to chemoradiation for locally advanced cervical cancer? ([Oncology](oncology.md))
 - Give chemotherapy or observe after complete surgery for stage I ovarian cancer? ([Oncology](oncology.md))
+- Is relapse risk after radical hysterectomy for cervical cancer high enough to add radiation? ([Oncology](oncology.md))
 - Offer a PARP inhibitor after first-line chemotherapy for advanced ovarian cancer? ([Oncology](oncology.md))
 - Which first drugs for metastatic or recurrent endometrial cancer? ([Oncology](oncology.md))
 - Which second drug when cervical cancer grows after chemotherapy and immunotherapy? ([Oncology](oncology.md))

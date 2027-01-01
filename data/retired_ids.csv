@@ -85,3 +85,43 @@ toxico-065,Toxicology and poisoning,Remove a pesticide handler from spraying whe
 urolog-046,Urology,"Choose pelvic floor therapy, a sling or a bulking injection for a woman with stress incontinence?",obstet-298
 urolog-061,Urology,Add a drug when PSA rises on hormone therapy but scans show no metastases?,oncolo-250
 urolog-073,Urology,Remove the kidney first or give chemotherapy first in a child with a kidney tumor?,oncolo-141
+cardio-247,Cardiology,Admit or send home an adult after an unexplained faint seen in the emergency department?,emerge-113
+dental-130,Dental and oral health,"Test, switch drugs or go ahead when a patient reports a local anesthetic allergy?",allerg-150
+dermat-232,Dermatology,Start treatment for suspected calciphylaxis before the biopsy result in a dialysis patient?,nephro-220
+endocr-215,Endocrinology and diabetes,"Start a systemic drug for spreading thyroid cancer that no longer takes up iodine, or watch?",oncolo-079
+endocr-156,Endocrinology and diabetes,"Let a hospital patient keep using their own insulin pump, or change to injections?",medica-089
+gastro-261,Gastroenterology and liver,Which first drug treatment for advanced liver cancer?,oncolo-202
+gastro-129,Gastroenterology and liver,Clear the bowel first or start daily laxative alone in a constipated child?,pediat-128
+gastro-300,Gastroenterology and liver,Send home from the emergency department a patient with a low-risk upper gut bleed?,emerge-119
+genera-137,General surgery and trauma,Refer for surgery to remove peritoneal spread from colon cancer or continue drugs alone?,oncolo-152
+genera-188,General surgery and trauma,Send a stable adult home from the emergency department after negative trauma scans?,emerge-293
+geriat-104,Geriatrics and palliative care,"Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?",neurol-058
+hemato-067,Hematology and transfusion,"Accept the software's suggested white cell types on a digital blood smear, or reclassify them?",pathol-006
+hemato-020,Hematology and transfusion,Is the platelet count safe for an epidural in late pregnancy?,anesth-019
+hemato-179,Hematology and transfusion,Give growth factor when a new medicine has wiped out the neutrophils?,medica-215
+hemato-188,Hematology and transfusion,Give platelets for a brain bleed in a patient who takes aspirin or clopidogrel?,neurol-195
+infect-171,Infectious disease,Pause the anticoagulant after a brain embolus from endocarditis?,cardio-246
+medica-063,Medication safety and care transitions,Stop an oral anticoagulant before surgery with or without heparin cover?,hemato-005
+medica-044,Medication safety and care transitions,Which medicine to cut first in an older adult with falls and many drugs?,geriat-032
+medica-058,Medication safety and care transitions,Which maintenance intravenous fluid for a child admitted to hospital?,pediat-175
+medica-201,Medication safety and care transitions,"Give a drug to raise milk supply, or rely on feeding support?",nutrit-157
+medica-066,Medication safety and care transitions,Raise an antiseizure drug dose as pregnancy lowers the blood level?,neurol-023
+neurol-205,Neurology and stroke,Tell a person who acts out dreams about the future risk of Parkinson disease or dementia?,pulmon-233
+neurol-309,Neurology and stroke,Choose everolimus or surgery for a growing brain tumor in tuberous sclerosis?,geneti-323
+neurol-136,Neurology and stroke,Start a heart drug in a boy with Duchenne before the heart scan shows weakness?,cardio-236
+nutrit-028,Nutrition and obesity medicine,Add intravenous nutrition in the first ICU week when tube feeds fall short?,critic-159
+oncolo-084,Oncology,Operate again when gallbladder cancer is found by chance after gallbladder removal?,genera-184
+ophtha-074,Ophthalmology,Ask for a dilated eye exam in an infant with suspected abusive head injury?,pediat-093
+ophtha-249,Ophthalmology,Do a spinal tap before treating syphilis in the eye as neurosyphilis?,infect-044
+orthop-012,Orthopedics and sports medicine,"Aspirate this feverish child's painful hip tonight, or watch for transient synovitis?",emerge-011
+plasti-217,Plastic surgery and burns,"Titrate burn fluids with bedside computer software, or by a nurse-led protocol?",plasti-042
+plasti-233,Plastic surgery and burns,"Start sitting after pelvic flap surgery, or keep bed rest longer?",rehabi-188
+psychi-142,Psychiatry and addiction,Screen an adult without symptoms for depression at a routine visit?,primar-131
+public-091,"Public health, travel and occupational medicine","Send someone in now for a worker collapsed in a tank, or wait for the rescue team?",toxico-141
+pulmon-217,Pulmonology and sleep,Which treatment for a clot seen floating in the right heart on echo?,cardio-268
+rehabi-055,Rehabilitation medicine,Order MRI and stop running for an athlete with groin or shin pain and normal x-rays?,orthop-008
+rehabi-151,Rehabilitation medicine,Place a feeding tube in motor neuron disease before breathing strength falls further?,neurol-011
+rehabi-238,Rehabilitation medicine,Stop the seizure-prevention drug a week after brain injury when no seizure has occurred?,neuros-070
+rheuma-106,Rheumatology,Refer a person whose back pain began before age 45 to rheumatology?,primar-191
+rheuma-239,Rheumatology,Give steroids before the rheumatology visit for suspected new inflammatory arthritis?,primar-196
+urolog-139,Urology,"Remove the kidney in metastatic kidney cancer before drugs, after drugs or not at all?",oncolo-197

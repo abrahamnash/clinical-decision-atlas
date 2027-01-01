@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/psychiatry-and-addiction.md)
 
-**249 decisions across 40 clinical problems.** Open a problem to see its decisions, in order of care.
+**270 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 127 · 🔺 AI informs, physician decides: 122
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 137 · 🔺 AI informs, physician decides: 133
 
-AI could help a physician with 228 of these. The other 21 rest on human judgment.
+AI could help a physician with 247 of these. The other 23 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -265,7 +265,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Antipsychotic side effects</b> (6)</summary>
+<summary><b>Antipsychotic side effects</b> (7)</summary>
 
 **🟡 Start metformin together with olanzapine or clozapine, before weight rises?**
 
@@ -295,6 +295,16 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* APA: schizophrenia
 - *Documents:* [The American Psychiatric Association Practice Guideline for the Treatment of Patients With…](https://doi.org/10.1176/appi.ajp.2020.177901) (2020)
 - <sub>`psychi-089`, reviewed by an AI specialist</sub>
+
+**🟡 Act now on diabetes and heart risk in a young person with psychosis before weight rises?**
+
+- *When:* Risk and prognosis
+- *Options:* Healthy living program with scheduled tests / Switch to a lower-risk antipsychotic / Add metformin
+- *It depends on:* age and ethnicity, body mass index, smoking, cholesterol and triglycerides, current antipsychotic, family history of diabetes
+- *AI today:* Validated tools
+- *Guidance to check:* APA: schizophrenia; ADA: diabetes and antipsychotic drugs
+- *Documents:* [The psychosis metabolic risk calculator (PsyMetRiC) for young people with psychosis:…](https://doi.org/10.1016/j.lanepe.2022.100493) (2022)
+- <sub>`psychi-254`, draft</sub>
 
 **🔺 Start an antipsychotic when the baseline QT interval is already long?**
 
@@ -329,7 +339,17 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Anxiety disorders</b> (6)</summary>
+<summary><b>Anxiety disorders</b> (7)</summary>
+
+**🟡 Screen an adult under 65 without symptoms for anxiety at a routine visit?**
+
+- *When:* Prevent and screen
+- *Options:* Screen with a brief questionnaire / Ask only when clues appear / Full interview for those at high risk
+- *It depends on:* pregnancy or recent birth, past anxiety or depression, recent stress or loss, alcohol or drug use, long-term illness, access to follow-up care
+- *AI today:* Validated tools
+- *Guidance to check:* USPSTF: anxiety screening in adults
+- *Documents:* [Screening for Anxiety Disorders in Adults: US Preventive Services Task Force Recommendation…](https://doi.org/10.1001/jama.2023.9301) (2023)
+- <sub>`psychi-262`, draft</sub>
 
 **🔺 Test for heart, lung, thyroid or adrenal disease before calling an attack panic?**
 
@@ -437,7 +457,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Bipolar disorder</b> (16)</summary>
+<summary><b>Bipolar disorder</b> (18)</summary>
 
 **🟡 Is this depression bipolar, so an antidepressant alone should be avoided?**
 
@@ -457,6 +477,26 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* CANMAT: bipolar disorder
 - <sub>`psychi-100`, reviewed by an AI specialist</sub>
+
+**🟡 Follow a teenager in a mood clinic when a parent has bipolar disorder and symptoms have begun?**
+
+- *When:* Risk and prognosis
+- *Options:* Family education and return if symptoms change / Regular visits in a mood disorder clinic / Start therapy now with regular visits
+- *It depends on:* age now, brief spells of high mood, depression or anxiety, sleep change, parent's age at onset, substance use
+- *AI today:* Validated tools
+- *Guidance to check:* AACAP: bipolar disorder in children and adolescents
+- *Documents:* [Development and validation of a risk calculator for major mood disorders among the offspring…](https://doi.org/10.1016/j.eclinm.2021.101083) (2021)
+- <sub>`psychi-255`, draft</sub>
+
+**🟡 Start lithium when age and kidney tests suggest a high chance of later kidney disease?**
+
+- *When:* Risk and prognosis
+- *Options:* Start with closer kidney tests / Ask nephrology before starting / Choose another mood drug
+- *It depends on:* age and sex, eGFR now and its past trend, high blood pressure or diabetes, interacting drugs, past or family response to lithium, suicidal behavior
+- *AI today:* Validated tools
+- *Guidance to check:* FDA: lithium label; CANMAT: bipolar disorder
+- *Documents:* [Prediction of individuals at high risk of chronic kidney disease during treatment with lithium…](https://doi.org/10.1186/s12916-021-01964-z) (2021)
+- <sub>`psychi-256`, draft</sub>
 
 **🔺 Stop the antidepressant alone or also start a mood drug when mania appears on treatment?**
 
@@ -531,7 +571,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 - *When:* Monitor
 - *Options:* Switch to another drug before conception / Continue with reliable contraception / Specialist preconception review first
-- *It depends on:* pregnancy plans, contraception, drugs already tried, past severity, risk of relapse on change, folic acid use
+- *It depends on:* pregnancy test now, pregnancy plans and contraception, drugs already tried, past severity, risk of relapse on change, folic acid use
 - *AI today:* Early research
 - *Guidance to check:* FDA: valproate label; ACOG: mental health conditions in pregnancy and postpartum
 - *Documents:* [VA/DoD Clinical Practice Guideline for the Management of Bipolar Disorder: Quick Reference…](https://www.healthquality.va.gov/guidelines/MH/bd/VA-DoD-CPG-BD-Quick-Reference-GuideFinal508.pdf) (2023); [Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum: ACOG…](https://doi.org/10.1097/aog.0000000000005202) (2023)
@@ -705,7 +745,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Capacity and involuntary care</b> (8)</summary>
+<summary><b>Capacity and involuntary care</b> (9)</summary>
 
 **🔺 Admit a 16-year-old who refuses psychiatric care on a parent's consent?**
 
@@ -736,7 +776,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Ask for a firearm removal order for a patient in crisis?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Voluntary off-site storage / Clinician files the petition where state law allows / Ask family or police to seek an order / Admit and address guns before discharge
 - *It depends on:* gun access, threat to self or others, voluntary storage refused, others at home, who may apply under local law, effect on trust
 - *AI today:* Human judgment
@@ -745,7 +785,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Warn a possible victim or police when a patient makes a threat?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Step up treatment and review soon / Admit / Warn the person or police
 - *It depends on:* named target, intent and plan, past violence, psychosis, substance use, local duty-to-protect law
 - *AI today:* Human judgment
@@ -779,6 +819,15 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* SAMHSA: civil commitment; Local policy
 - <sub>`psychi-122`, reviewed by an AI specialist</sub>
 
+**🔺 Write a psychiatric advance directive now, or wait until the patient is more stable?**
+
+- *When:* Hand over and follow up
+- *Options:* Complete a legal directive now / Agree an informal crisis plan / Wait and revisit when capacity is clear
+- *It depends on:* capacity today, treatments that helped or harmed, trusted person to decide, state or provincial law, fear of forced care, time since last crisis
+- *AI today:* Human judgment
+- *Guidance to check:* SAMHSA: psychiatric advance directives
+- <sub>`psychi-274`, draft</sub>
+
 </details>
 
 <details>
@@ -806,7 +855,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Move a patient with catatonia and fever or unstable pulse to ICU for urgent electroconvulsive therapy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* ICU with high-dose lorazepam / ICU plus urgent electroconvulsive therapy / Treat infection or encephalitis alongside
 - *It depends on:* temperature, pulse and blood pressure swings, creatine kinase, recent antipsychotic, infection or encephalitis signs, response to lorazepam
 - *AI today:* Early research
@@ -891,7 +940,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Clozapine</b> (11)</summary>
+<summary><b>Clozapine</b> (12)</summary>
 
 **🟡 Test for Duffy-null status when neutrophils are low before clozapine?**
 
@@ -902,6 +951,16 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* FDA: clozapine label
 - *Documents:* [CLOZAPINE tablet prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c748f8a-73ce-4bd3-aa30-9c66657f06ec) (2025); [Absolute neutrophil count and adverse drug reaction monitoring during clozapine treatment:…](https://doi.org/10.1016/s2215-0366%2825%2900098-7) (2026)
 - <sub>`psychi-131`, reviewed by an AI specialist</sub>
+
+**🟡 Offer clozapine after one failed drug in first-episode psychosis when recovery looks unlikely?**
+
+- *When:* Risk and prognosis
+- *Options:* Second antipsychotic with checked doses / Long-acting injection trial / Clozapine now under specialist care
+- *It depends on:* proof that doses were taken, weeks at full dose, symptoms that remain, time ill before treatment, suicidal behavior or aggression, neutrophil count
+- *AI today:* Early research
+- *Guidance to check:* APA: schizophrenia; FDA: clozapine label
+- *Documents:* [Development and Validation of a Nonremission Risk Prediction Model in First-Episode Psychosis:…](https://doi.org/10.1093/schizbullopen/sgab041) (2021)
+- <sub>`psychi-260`, draft</sub>
 
 **🟡 Start clozapine after two antipsychotics have failed?**
 
@@ -1036,7 +1095,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Admit a patient with delusional jealousy or stalking beliefs, or treat in the community?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Community treatment while living apart / Voluntary admission / Involuntary hold and warning to the named person
 - *It depends on:* threats and past violence, access to the named person, weapons, alcohol or stimulant use, acting on the belief, acceptance of treatment
 - *AI today:* Early research
@@ -1056,17 +1115,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Depression</b> (22)</summary>
-
-**🟡 Screen an adult without symptoms for depression at a routine visit?**
-
-- *When:* Prevent and screen
-- *Options:* Screen with a brief questionnaire / Ask only when concerns arise / Full interview for those at high risk
-- *It depends on:* pregnancy or recent birth, past depression, long-term illness or pain, recent loss or stress, substance use, access to follow-up care
-- *AI today:* Validated tools
-- *Guidance to check:* USPSTF: depression and suicide risk screening in adults; CTFPHC: depression screening in adults
-- *Documents:* [Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force…](https://doi.org/10.1001/jama.2023.9297) (2023); [Recommendation on screening adults for depression using a screening tool](https://doi.org/10.1503/cmaj.250237) (2025)
-- <sub>`psychi-142`, reviewed by an AI specialist</sub>
+<summary><b>Depression</b> (23)</summary>
 
 **🟡 Check an ECG before starting or raising citalopram or escitalopram?**
 
@@ -1120,7 +1169,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Keep severe depression in clinic care, or step up to a day program or hospital?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Clinic with visits within days / Partial hospital or intensive outpatient program / Hospital admission
 - *It depends on:* suicidal intent and plan, food and fluid intake, psychosis, ability to care for self or children, support at home, response to treatment so far
 - *AI today:* Early research
@@ -1196,6 +1245,25 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* CANMAT: major depressive disorder; VA/DoD: major depressive disorder
 - *Documents:* [Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines…](https://doi.org/10.1177/07067437241245384) (2024)
 - <sub>`psychi-151`, reviewed by an AI specialist</sub>
+
+**🔺 Refer for an implanted vagus nerve stimulator after many depression treatments fail?**
+
+- *When:* Choose treatment
+- *Options:* Repeat or maintain magnetic or electroconvulsive treatment / Refer for a vagus nerve stimulator / Refer to a registered trial
+- *It depends on:* number and quality of past trials, response to electroconvulsive therapy, years ill, suicidal thoughts, sleep apnea or heart rhythm problem, insurance or study cover
+- *AI today:* Early research
+- *Guidance to check:* CMS: vagus nerve stimulation for depression; CANMAT: major depressive disorder
+- *Documents:* [Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines…](https://doi.org/10.1177/07067437241245384) (2024)
+- <sub>`psychi-266`, draft</sub>
+
+**🟡 Add an app program or home brain stimulation to usual depression care?**
+
+- *When:* Choose treatment
+- *Options:* Usual medicine or therapy alone / Add a prescription app program / Add home electrical stimulation with remote checks
+- *It depends on:* severity and suicidal thoughts, current antidepressant, skull or brain implant, past mania or seizure, able to use a phone daily, wish to avoid more drugs
+- *AI today:* Early research
+- *Guidance to check:* FDA: digital and home stimulation devices for depression; CANMAT: major depressive disorder
+- <sub>`psychi-267`, draft</sub>
 
 **🔺 Continue ketamine as home lozenges or by video, or only in a monitored clinic?**
 
@@ -1342,7 +1410,35 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Eating disorders</b> (7)</summary>
+<summary><b>Dissociative disorders</b> (1)</summary>
+
+**🔺 Treat voices and lost time as a dissociative disorder or as psychosis?**
+
+- *When:* Diagnose
+- *Options:* Structured dissociation interview and specialist assessment first, including whether both are present / Staged trauma therapy / Antipsychotic and psychosis program referral / EEG and medical tests first
+- *It depends on:* gaps in memory, childhood trauma, organized thinking and insight, seizures or head injury, alcohol or drug blackouts, past response to antipsychotics
+- *AI today:* Early research
+- *Guidance to check:* ISSTD: dissociative identity disorder in adults
+- <sub>`psychi-264`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Driving with mental illness</b> (1)</summary>
+
+**🔺 Stop driving for a time after a manic or psychotic episode?**
+
+- *When:* Risk and prognosis
+- *Options:* Stop until stable at review / Drive with agreed limits / Stop and report where the law requires or allows
+- *It depends on:* insight and judgment now, crashes or risky driving while unwell, sedating drugs, substance use, private or commercial license, state or provincial reporting law
+- *AI today:* Early research
+- *Guidance to check:* Canadian Medical Association: fitness to drive; Local policy
+- <sub>`psychi-261`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Eating disorders</b> (8)</summary>
 
 **🔺 Admit a patient with anorexia to a medical ward?**
 
@@ -1362,6 +1458,16 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* ADA: standards of care in diabetes; APA: eating disorders
 - <sub>`psychi-161`, reviewed by an AI specialist</sub>
+
+**🔺 Aim for full weight recovery or for quality of life in an adult ill with anorexia for many years?**
+
+- *When:* Risk and prognosis
+- *Options:* New recovery-focused treatment / Quality-of-life goals with medical safety limits / Second opinion with palliative and ethics input
+- *It depends on:* full treatment ever received, medical danger now, treatable depression or trauma, capacity to refuse food, years ill and past gains, patient's own goals
+- *AI today:* Human judgment
+- *Guidance to check:* APA: eating disorders; Local policy
+- *Documents:* [Terminal anorexia nervosa cannot currently be identified.](https://doi.org/10.1002/eat.23957) (2023)
+- <sub>`psychi-259`, draft</sub>
 
 **🟡 Add fluoxetine to therapy for bulimia now, or wait to see the effect of therapy?**
 
@@ -1418,7 +1524,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Go ahead or delay treatment after a recent heart attack, stroke or raised brain pressure?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Proceed with cardiac and anesthesia plan / Delay until stable / Get cardiology or neurosurgery review first / Use another treatment
 - *It depends on:* weeks since the event, heart failure or unstable rhythm, brain mass or unrepaired aneurysm, pacemaker or defibrillator, refusal of food or suicidal risk, other treatments left
 - *AI today:* Early research
@@ -1486,7 +1592,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Emergency psychiatric assessment</b> (4)</summary>
+<summary><b>Emergency psychiatric assessment</b> (5)</summary>
 
 **🔺 Assess suicide risk now in an intoxicated patient, or wait until clinically sober?**
 
@@ -1506,6 +1612,16 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* SAMHSA: behavioral health crisis care
 - *Documents:* [2025 National Guidelines for a Behavioral Health Coordinated System of Crisis Care](https://library.samhsa.gov/sites/default/files/national-guidelines-crisis-care-pep24-01-037.pdf) (2025)
 - <sub>`psychi-175`, reviewed by an AI specialist</sub>
+
+**🔺 Take a person in crisis to a crisis stabilization unit or an emergency department?**
+
+- *When:* Triage
+- *Options:* Crisis unit for a short stay / Emergency department / Stay home with mobile crisis follow-up
+- *It depends on:* overdose or injury, abnormal vital signs or confusion, weapon or violence, alcohol or sedative withdrawal risk, suicidal intent, unit open and able to accept
+- *AI today:* Early research
+- *Guidance to check:* SAMHSA: behavioral health crisis care
+- *Documents:* [2025 National Guidelines for a Behavioral Health Coordinated System of Crisis Care](https://library.samhsa.gov/sites/default/files/national-guidelines-crisis-care-pep24-01-037.pdf) (2025)
+- <sub>`psychi-263`, draft</sub>
 
 **🟡 Order blood tests or a head CT before psychiatric admission?**
 
@@ -1530,6 +1646,21 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
+<summary><b>Forensic psychiatry</b> (1)</summary>
+
+**🔺 Release a forensic hospital patient with past serious violence to the community under conditions?**
+
+- *When:* Risk and prognosis
+- *Options:* Stay in hospital and treat / Move to a step-down unit / Conditional release with supervision
+- *It depends on:* past violence and age at first offense, symptom control, insight and doses taken, substance use, housing and supervision, contact with victims
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Violence risk assessment instruments in forensic psychiatric populations: a systematic review…](https://doi.org/10.1016/S2215-0366%2823%2900256-0) (2023)
+- <sub>`psychi-258`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Gambling disorder</b> (2)</summary>
 
 **🟡 Which treatment for an adult with gambling disorder?**
@@ -1549,6 +1680,20 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* FDA: aripiprazole label
 - <sub>`psychi-066`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Intellectual disability</b> (1)</summary>
+
+**🟡 Taper a long-term antipsychotic in an adult with intellectual disability and no psychosis?**
+
+- *When:* Monitor
+- *Options:* Slow taper with behavior support / Treat pain or illness first then taper / Continue with set reviews
+- *It depends on:* why it was started, behavior now, past taper results, weight and abnormal movements, pain or hidden illness, caregiver and behavior support
+- *AI today:* Early research
+- *Guidance to check:* Canadian consensus guidelines: primary care of adults with intellectual and developmental disabilities
+- <sub>`psychi-270`, draft</sub>
 
 </details>
 
@@ -1746,7 +1891,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Opioid use disorder</b> (15)</summary>
+<summary><b>Opioid use disorder</b> (17)</summary>
 
 **🟡 Diagnose opioid use disorder, or only physical dependence, in a patient on long-term prescribed opioids?**
 
@@ -1798,6 +1943,15 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* ASAM: opioid use disorder; SAMHSA: medications for opioid use disorder in the criminal justice system
 - *Documents:* [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused…](https://doi.org/10.1097/adm.0000000000000633) (2020)
 - <sub>`psychi-194`, reviewed by an AI specialist</sub>
+
+**🟡 Offer supervised injectable opioid treatment after methadone and buprenorphine have failed?**
+
+- *When:* Choose treatment
+- *Options:* Improve the methadone or buprenorphine dose / Slow-release oral morphine where approved / Supervised injectable hydromorphone or diacetylmorphine where legal
+- *It depends on:* doses and length of past treatment, fentanyl injecting now, overdoses, sedatives or breathing disease, daily clinic access, law in the state or province
+- *AI today:* Early research
+- *Guidance to check:* CRISM: injectable opioid treatment
+- <sub>`psychi-269`, draft</sub>
 
 **🟡 Allow take-home methadone doses in the first weeks of treatment?**
 
@@ -1897,6 +2051,16 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Documents:* [Management of opioid use disorder: 2024 update to the national clinical practice guideline](https://doi.org/10.1503/cmaj.241173) (2024)
 - <sub>`psychi-203`, reviewed by an AI specialist</sub>
 
+**🔺 Discharge after opioid withdrawal care without starting a long-term medicine?**
+
+- *When:* Hand over and follow up
+- *Options:* Start buprenorphine or methadone before leaving / Naltrexone injection after full withdrawal / Leave with naloxone and fast return when medicine is declined
+- *It depends on:* days since last opioid, past overdose, fentanyl use, reason for declining medicine, clinic visit booked, housing and support
+- *AI today:* Early research
+- *Guidance to check:* ASAM: opioid use disorder; CRISM: opioid use disorder
+- *Documents:* [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused…](https://doi.org/10.1097/adm.0000000000000633) (2020)
+- <sub>`psychi-272`, draft</sub>
+
 </details>
 
 <details>
@@ -1990,11 +2154,26 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
+<summary><b>Psychiatric hospital discharge</b> (1)</summary>
+
+**🔺 Which aftercare for a psychiatric inpatient likely to be readmitted within a month?**
+
+- *When:* Hand over and follow up
+- *Options:* Clinic visit within a week / Home treatment or transition team / Day program / Short extension of stay
+- *It depends on:* past admissions, symptoms at discharge, missed doses, substance use, housing and support, recent suicide attempt
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Predicting early psychiatric readmission with natural language processing of narrative…](https://doi.org/10.1038/tp.2015.182) (2016)
+- <sub>`psychi-273`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Psychiatry in medical illness</b> (3)</summary>
 
 **🔺 List a patient with severe mental illness or a past suicide attempt for heart or lung transplant?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* List with a psychiatric care plan / Treat and reassess before listing / Do not list and offer other care
 - *It depends on:* current stability, treatment adherence, substance use, support person, capacity and understanding, steroid effect on mood
 - *AI today:* Validated tools
@@ -2024,7 +2203,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Psychosis</b> (16)</summary>
+<summary><b>Psychosis</b> (18)</summary>
 
 **🟡 Check blood levels and refills before calling schizophrenia treatment-resistant?**
 
@@ -2057,12 +2236,22 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🟡 Refer a teenager with mild or brief psychotic symptoms to an early psychosis program?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer to early psychosis program / Monitor often with therapy / Treat anxiety or mood first and recheck
 - *It depends on:* symptom severity and change, drop in school function, family history, cannabis use, trauma, suicidal thoughts
 - *AI today:* Validated tools
 - *Guidance to check:* AACAP: schizophrenia in children and adolescents
 - <sub>`psychi-050`, reviewed by an AI specialist</sub>
+
+**🟡 Move to routine care when an early psychosis program ends, or keep specialist follow-up?**
+
+- *When:* Risk and prognosis
+- *Options:* Primary care with a fast return route / Community psychiatry follow-up / Extend early psychosis care
+- *It depends on:* admissions in the past year, symptoms that remain, missed visits or doses, substance use, work or school and family support, patient preference
+- *AI today:* Validated tools
+- *Guidance to check:* VA/DoD: first-episode psychosis and schizophrenia
+- *Documents:* [Development and external validation of an admission risk prediction model after treatment from…](https://doi.org/10.1038/s41398-020-01172-y) (2021)
+- <sub>`psychi-253`, draft</sub>
 
 **🔺 Continue, switch or stop an antipsychotic when a patient with schizophrenia becomes pregnant?**
 
@@ -2173,6 +2362,15 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Documents:* [Clinical Practice Guideline for the Management of First-Episode Psychosis and Schizophrenia:…](https://www.healthquality.va.gov/guidelines/MH/scz/VA-DoD-CPG-Schizophrenia-Provider-Summary-30_final.pdf) (2023); [Pharmacological and Somatic Treatments for First-Episode Psychosis and Schizophrenia: Synopsis…](https://mirecc.va.gov/visn22/Buchanan_et_al_2025_Pharmacological_and_Somatic_Treatments_for_First-Episode_Psychosis_and_Sz_Synopsis_of_VA_DoD_CPG.pdf) (2025)
 - <sub>`psychi-053`, reviewed by an AI specialist</sub>
 
+**🟡 Cut back to one antipsychotic when a stable patient takes two?**
+
+- *When:* Monitor
+- *Options:* Slowly taper the second drug / Continue both with a review date / Move to clozapine alone when illness is resistant
+- *It depends on:* why the second was added, clozapine as one of the two, relapse on past changes, side effects, total dose and QT interval, patient preference
+- *AI today:* Early research
+- *Guidance to check:* APA: schizophrenia; VA/DoD: first-episode psychosis and schizophrenia
+- <sub>`psychi-271`, draft</sub>
+
 **🟡 Refer to an assertive community team instead of clinic care after repeated psychosis admissions?**
 
 - *When:* Hand over and follow up
@@ -2273,7 +2471,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Severe irritability in children</b> (4)</summary>
+<summary><b>Severe irritability in children</b> (5)</summary>
 
 **🔺 Bring a violent, out-of-control child to the emergency department tonight?**
 
@@ -2302,6 +2500,15 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* AAP: ADHD in children and adolescents; AACAP: antipsychotics in children and adolescents
 - <sub>`psychi-231`, reviewed by an AI specialist</sub>
+
+**🟡 Start parent training, school support or ADHD medicine first for a defiant, disruptive child?**
+
+- *When:* Choose treatment
+- *Options:* Parent training / Parent training plus school behavior plan / ADHD medicine plus parent training / Intensive family program
+- *It depends on:* age, aggression or danger, untreated ADHD, trauma or family violence, learning or language problem, parent stress or depression
+- *AI today:* Early research
+- *Guidance to check:* SDBP: complex ADHD; Local policy
+- <sub>`psychi-265`, draft</sub>
 
 **🟡 Taper an antipsychotic given to a child for aggression that has settled?**
 
@@ -2412,7 +2619,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 </details>
 
 <details>
-<summary><b>Suicide risk</b> (9)</summary>
+<summary><b>Suicide risk</b> (10)</summary>
 
 **🔺 Reach out to a patient whom a health record model flags as high suicide risk?**
 
@@ -2425,7 +2632,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Admit, refer to intensive outpatient care or send home an adult with suicidal thoughts?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Home with safety plan and early visit / Intensive outpatient or partial program / Voluntary admission / Involuntary hold
 - *It depends on:* intent and plan, past attempts, psychosis or intoxication, access to guns or other lethal means, support at home, ability to follow a safety plan
 - *AI today:* Early research
@@ -2435,7 +2642,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Let a suicidal teenager go home with family rather than admit?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Home with family safety plan / Home-based crisis team or partial program / Psychiatric admission
 - *It depends on:* intent and plan, past attempts, caregiver supervision and locked guns and medicines, conflict or abuse at home, psychosis or substance use, speed of follow-up
 - *AI today:* Early research
@@ -2446,13 +2653,23 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 **🔺 Send to emergency or finish the assessment in clinic after a positive suicide screen?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Full assessment and safety plan in clinic / Same-day mental health visit / Emergency transfer with escort
 - *It depends on:* plan and intent, recent attempt, psychosis or intoxication, access to guns or pills, someone to stay with them, same-day mental health access
 - *AI today:* Validated tools
 - *Guidance to check:* VA/DoD: suicide risk assessment and management
 - *Documents:* [Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide:…](https://www.healthquality.va.gov/guidelines/MH/srb/VADoD-CPG-Suicide-Risk-Provider-Summary-2024_Final_508.pdf) (2024)
 - <sub>`psychi-240`, reviewed by an AI specialist</sub>
+
+**🔺 Add suicide-focused care in schizophrenia or bipolar disorder when suicidal thoughts are denied?**
+
+- *When:* Risk and prognosis
+- *Options:* Usual care with a planned recheck / Safety plan and home safety steps now / Suicide-focused therapy with closer visits / Review medicines: clozapine in schizophrenia or lithium in bipolar disorder, overdose risk weighed
+- *It depends on:* past self-harm, recent admission, age and sex, alcohol or drug use, current depression, suicide in a parent
+- *AI today:* Validated tools
+- *Guidance to check:* VA/DoD: suicide risk assessment and management
+- *Documents:* [Predicting suicide risk in 137,112 people with severe mental illness in Finland: external…](https://doi.org/10.1038/s41398-023-02422-5) (2023)
+- <sub>`psychi-257`, draft</sub>
 
 **🔺 Use clozapine, ketamine or lithium to lower suicide risk?**
 
@@ -2608,8 +2825,8 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 **🟡 Change the plan when a patient still smokes after several weeks of varenicline?**
 
 - *When:* Monitor
-- *Options:* Extend varenicline / Add nicotine replacement / Switch to combination nicotine replacement / Add intensive counseling
-- *It depends on:* cigarettes per day before and now, doses missed, nausea or sleep problems, weeks taken, craving triggers, nicotine products also used
+- *Options:* Raise the varenicline dose above the label / Add nicotine replacement / Switch to combination nicotine replacement / Extend varenicline with intensive counseling
+- *It depends on:* cigarettes per day before and now, doses missed, nausea or sleep problems, weeks taken, kidney function, nicotine products also used
 - *AI today:* Early research
 - *Guidance to check:* ATS: tobacco dependence treatment in adults
 - *Documents:* [Tobacco Use Treatment: Synopsis of the 2026 U.S. Department of Veterans Affairs and U.S.…](https://doi.org/10.7326/annals-26-01499) (2026)
@@ -2624,6 +2841,21 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 - *Guidance to check:* FDA: clozapine label
 - *Documents:* [CLOZAPINE tablet prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c748f8a-73ce-4bd3-aa30-9c66657f06ec) (2025)
 - <sub>`psychi-071`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Waiting for a psychiatric bed</b> (1)</summary>
+
+**🔺 Send a patient to a distant psychiatric bed tonight, or treat here until one is closer?**
+
+- *When:* Choose treatment
+- *Options:* Transfer to the distant bed / Stay with daily psychiatric treatment / Reassess for a crisis unit or home team
+- *It depends on:* danger and legal status, medical stability, hours waited, family and clinic ties nearby, age or pregnancy needs, safe transport
+- *AI today:* Early research
+- *Guidance to check:* APA: boarding of psychiatric patients; ACEP: adult psychiatric emergencies
+- *Documents:* [Boarding of Mentally Ill Patients in Emergency Departments: American Psychiatric Association…](https://doi.org/10.1176/appi.focus.23022001) (2023)
+- <sub>`psychi-268`, draft</sub>
 
 </details>
 
@@ -2643,20 +2875,20 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 
 ## Documents behind this page
 
-180 of 249 decisions name a document. When one of these changes, the decisions that use it need another look.
+193 of 270 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 85 documents</summary>
+<summary>See all 93 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults: Réseau canadien pour les traitements de l'humeur et de l'anxiété (CANMAT) 2023 : Mise à jour des lignes directrices cliniques pour la prise en charge du trouble dépressif majeur chez les adultes](https://doi.org/10.1177/07067437241245384) (2024) | CANMAT | 19 | AI opened the full text |
+| [Canadian Network for Mood and Anxiety Treatments (CANMAT) 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults: Réseau canadien pour les traitements de l'humeur et de l'anxiété (CANMAT) 2023 : Mise à jour des lignes directrices cliniques pour la prise en charge du trouble dépressif majeur chez les adultes](https://doi.org/10.1177/07067437241245384) (2024) | CANMAT | 20 | AI opened the full text |
 | [Clinical Practice Guideline for the Management of First-Episode Psychosis and Schizophrenia: Provider Summary](https://www.healthquality.va.gov/guidelines/MH/scz/VA-DoD-CPG-Schizophrenia-Provider-Summary-30_final.pdf) (2023) | VA/DoD | 12 | AI opened the full text |
 | [CLOZAPINE tablet prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7c748f8a-73ce-4bd3-aa30-9c66657f06ec) (2025) | FDA | 11 | AI opened the full text |
 | [Canadian Network for Mood and Anxiety Treatments 2024 Clinical Practice Guideline for the Management of Perinatal Mood, Anxiety, and Related Disorders: Guide de pratique 2024 du Canadian Network for Mood and Anxiety Treatments pour le traitement des troubles de l'humeur, des troubles anxieux et des troubles connexes périnatals](https://doi.org/10.1177/07067437241303031) (2025) | CANMAT | 9 | AI opened the full text |
 | [Pharmacological and Somatic Treatments for First-Episode Psychosis and Schizophrenia: Synopsis of the VA/DoD Guidelines](https://mirecc.va.gov/visn22/Buchanan_et_al_2025_Pharmacological_and_Somatic_Treatments_for_First-Episode_Psychosis_and_Sz_Synopsis_of_VA_DoD_CPG.pdf) (2025) | VA/DoD | 9 | AI opened the full text |
+| [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 8 | AI saw it only in search results |
 | [VA/DoD Clinical Practice Guideline for the Management of Bipolar Disorder: Quick Reference Guide](https://www.healthquality.va.gov/guidelines/MH/bd/VA-DoD-CPG-BD-Quick-Reference-GuideFinal508.pdf) (2023) | VA/DoD | 8 | AI opened the full text |
-| [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 7 | AI saw it only in search results |
 | [Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum: ACOG Clinical Practice Guideline No. 5](https://doi.org/10.1097/aog.0000000000005202) (2023) | ACOG | 7 | AI read the summary |
 | [Catatonia: American Psychiatric Association Resource Document](https://doi.org/10.1016/j.jaclp.2025.05.001) (2025) | APA | 6 | AI read the summary |
 | [Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder](https://doi.org/10.1111/bdi.12609) (2018) | CANMAT/ISBD | 5 | AI read the summary |
@@ -2669,6 +2901,7 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 | [Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents](https://doi.org/10.1542/peds.2019-2528) (2019) | AAP | 4 | AI read the summary |
 | [Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits](https://doi.org/10.1007/s11606-025-09499-2) (2025) | ASAM and nine partner societies | 4 | AI opened the full text |
 | [The American Psychiatric Association Practice Guideline for the Treatment of Patients With Eating Disorders](https://doi.org/10.1176/appi.ajp.23180001) (2023) | APA | 4 | AI opened the full text |
+| [2025 National Guidelines for a Behavioral Health Coordinated System of Crisis Care](https://library.samhsa.gov/sites/default/files/national-guidelines-crisis-care-pep24-01-037.pdf) (2025) | SAMHSA | 3 | AI saw it only in search results |
 | [ASAM Clinical Considerations: Buprenorphine Treatment of Opioid Use Disorder for Individuals Using High-potency Synthetic Opioids](https://doi.org/10.1097/adm.0000000000001202) (2023) | ASAM | 3 | AI read the summary |
 | [Absolute neutrophil count and adverse drug reaction monitoring during clozapine treatment: consensus guidelines from a global Delphi panel](https://doi.org/10.1016/s2215-0366%2825%2900098-7) (2026) | Global Delphi panel | 3 | AI read the summary |
 | [Canadian Network for Mood and Anxiety Treatments (CANMAT) and International College of Obsessive-Compulsive Spectrum Disorders (ICOCS) 2025 international guidelines for the management of patients with obsessive-compulsive disorder](https://doi.org/10.1016/j.jpsychires.2025.12.039) (2026) | CANMAT/ICOCS | 3 | AI read the summary |
@@ -2679,8 +2912,8 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 | [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 3 | AI saw it only in search results |
 | [The American Psychiatric Association Practice Guideline for the Treatment of Patients With Borderline Personality Disorder](https://doi.org/10.1176/appi.ajp.24181010) (2024) | APA | 3 | AI saw it only in search results |
 | [The American Psychiatric Association Practice Guideline for the Treatment of Patients With Schizophrenia](https://doi.org/10.1176/appi.ajp.2020.177901) (2020) | APA | 3 | AI saw it only in search results |
-| [2025 National Guidelines for a Behavioral Health Coordinated System of Crisis Care](https://library.samhsa.gov/sites/default/files/national-guidelines-crisis-care-pep24-01-037.pdf) (2025) | SAMHSA | 2 | AI saw it only in search results |
 | [2026 in Review: FDA Approvals, Practice Guidelines, and Label Changes in Psychiatry](https://psychopharmacologyinstitute.com/publication/2026-in-review-fda-approvals-practice-guidelines-and-label-changes-in-psychiatry/) (2026) | Psychopharmacology Institute | 2 | AI opened the full text |
+| [Boarding of Mentally Ill Patients in Emergency Departments: American Psychiatric Association Resource Document](https://doi.org/10.1176/appi.focus.23022001) (2023) | APA | 2 | AI saw it only in search results |
 | [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric Patient in the Emergency Department](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017) | ACEP | 2 | AI saw it only in search results |
 | [Clinical Policy: Critical Issues in the Evaluation and Management of Adult Out-of-Hospital or Emergency Department Patients Presenting With Severe Agitation: Approved by the ACEP Board of Directors, October 6, 2023](https://doi.org/10.1016/j.annemergmed.2023.09.010) (2024) | ACEP | 2 | AI saw it only in search results |
 | [Consensus recommendations for the diagnosis and management of delusional infestation: A Delphi study](https://doi.org/10.1111/jdv.70502) (2026) | European Society for Dermatology and Psychiatry | 2 | AI read the summary |
@@ -2701,12 +2934,14 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 | [AUSTEDO XR and AUSTEDO (deutetrabenazine) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/208082s018,216354s008lbl.pdf) (2025) | FDA | 1 | AI saw it only in search results |
 | [Adult Psychiatric Emergencies policy statement](https://acep.org/patient-care/policy-statements/adult-psychiatric-emergencies) (2023) | ACEP | 1 | AI saw it only in search results |
 | [Assessment and Management of Concurrent Substance Use in Patients Receiving Repetitive Transcranial Magnetic Stimulation for Depressive, Obsessive-Compulsive, Psychotic, and Trauma-Related Disorders: A Delphi Consensus Study and Guideline](https://doi.org/10.1176/appi.ajp.20240403) (2025) | International expert panel | 1 | AI read the summary |
-| [Boarding of Mentally Ill Patients in Emergency Departments: American Psychiatric Association Resource Document](https://doi.org/10.1176/appi.focus.23022001) (2023) | APA | 1 | AI saw it only in search results |
 | [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 1 | AI opened the full text |
 | [COBENFY (xanomeline and trospium chloride) prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216158Orig1s005lbl.pdf) (2026) | FDA | 1 | AI opened the full text |
 | [Caregiver-fabricated illness in a child: a manifestation of child maltreatment](https://doi.org/10.1542/peds.2013-2045) (2013) | AAP | 1 | AI read the summary |
 | [DEA puts kratom products on Schedule I](https://www.epocrates.com/online/article/dea-puts-kratom-products-on-schedule-i) (2026) | HHS, reported by epocrates | 1 | AI saw it only in search results |
 | [Defining Treatment-Resistant Bipolar Depression: Recommendations From the ISBD Task Force](https://doi.org/10.1111/bdi.70048) (2025) | ISBD | 1 | AI read the summary |
+| [Development and Validation of a Nonremission Risk Prediction Model in First-Episode Psychosis: An Analysis of 2 Longitudinal Studies.](https://doi.org/10.1093/schizbullopen/sgab041) (2021) | First-episode psychosis cohort authors, England | 1 | AI read the summary |
+| [Development and external validation of an admission risk prediction model after treatment from early intervention in psychosis services.](https://doi.org/10.1038/s41398-020-01172-y) (2021) | Early intervention cohort authors, England | 1 | AI read the summary |
+| [Development and validation of a risk calculator for major mood disorders among the offspring of bipolar parents using information collected in routine clinical practice.](https://doi.org/10.1016/j.eclinm.2021.101083) (2021) | Canadian and Swiss high-risk offspring cohort authors | 1 | AI read the summary |
 | [FDA Approves Centanafadine for ADHD in Children, Adolescents, and Adults](https://www.psychiatrictimes.com/view/fda-approves-centanafadine-for-adhd-in-children-adolescents-and-adults) (2026) | FDA, reported by Psychiatric Times | 1 | AI saw it only in search results |
 | [FDA Drug Safety Communication: Revised recommendations for Celexa (citalopram hydrobromide) related to a potential risk of abnormal heart rhythms with high doses](https://www.fda.gov/drugs/drugsafety/ucm297391.htm) (2012) | FDA | 1 | AI saw it only in search results |
 | [FDA removes risk evaluation and mitigation strategy (REMS) program for the antipsychotic drug Clozapine](https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine) (2025) | FDA | 1 | AI opened the full text |
@@ -2724,17 +2959,22 @@ AI could help a physician with 228 of these. The other 21 rest on human judgment
 | [Practice Parameter for the Assessment and Treatment of Psychiatric Disorders in Children and Adolescents With Intellectual Disability (Intellectual Developmental Disorder)](https://doi.org/10.1016/j.jaac.2019.11.018) (2020) | AACAP | 1 | AI read the summary |
 | [Practice guideline recommendations summary: Treatment of tics in people with Tourette syndrome and chronic tic disorders](https://doi.org/10.1212/wnl.0000000000007466) (2019) | AAN | 1 | AI read the summary |
 | [Practice guideline: Treatment for insomnia and disrupted sleep behavior in children and adolescents with autism spectrum disorder: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0000000000009033) (2020) | AAN | 1 | AI read the summary |
+| [Predicting early psychiatric readmission with natural language processing of narrative discharge summaries.](https://doi.org/10.1038/tp.2015.182) (2016) | Inpatient depression record study authors | 1 | AI read the summary |
+| [Predicting suicide risk in 137,112 people with severe mental illness in Finland: external validation of the Oxford Mental Illness and Suicide tool (OxMIS).](https://doi.org/10.1038/s41398-023-02422-5) (2023) | OxMIS Finland validation authors | 1 | AI read the summary |
+| [Prediction of individuals at high risk of chronic kidney disease during treatment with lithium for bipolar disorder.](https://doi.org/10.1186/s12916-021-01964-z) (2021) | UK primary care record study authors | 1 | AI read the summary |
 | [Psychosocial Management of First-Episode Psychosis and Schizophrenia: Synopsis of the US Department of Veterans Affairs and US Department of Defense Clinical Practice Guidelines](https://doi.org/10.1093/schbul/sbaf035) (2025) | VA/DoD | 1 | AI read the summary |
-| [Recommendation on screening adults for depression using a screening tool](https://doi.org/10.1503/cmaj.250237) (2025) | CTFPHC | 1 | AI read the summary |
 | [Schedules of Controlled Substances: Temporary Placement of 7-Hydroxymitragynine and Mitragynine (title cut in search result)](https://www.federalregister.gov/documents/2026/10/14/2026-20943/schedules-of-controlled-substances-temporary-placement-of-7--hydroxymitragynine-and-mitragynine) (2026) | DEA | 1 | AI saw it only in search results |
-| [Screening for Depression and Suicide Risk in Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.9297) (2023) | USPSTF | 1 | AI read the summary |
+| [Screening for Anxiety Disorders in Adults: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2023.9301) (2023) | USPSTF | 1 | AI read the summary |
 | [Screening for Depression and Suicide Risk in Children and Adolescents: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2022.16946) (2022) | USPSTF | 1 | AI read the summary |
 | [Stereotactic Radiosurgery Capsulotomy for Intractable Severe Obsessive-Compulsive Disorder: A Systematic Review, Meta-Analysis, and International Stereotactic Radiosurgery Society Practice Guidelines](https://doi.org/10.1227/neu.0000000000003842) (2026) | ISRS | 1 | AI read the summary |
 | [Suicide and Suicide Risk in Adolescents](https://doi.org/10.1542/peds.2023-064800) (2024) | AAP | 1 | AI read the summary |
 | [Telehealth Stimulant Prescribing Survives the DEA's Final Rule, With New Hoops for Psychiatry](https://www.psychiatrictimes.com/view/telehealth-stimulant-prescribing-survives-the-deas-final-rule-with-new-hoops-for-psychiatry) (2026) | DEA, reported by Psychiatric Times | 1 | AI saw it only in search results |
+| [Terminal anorexia nervosa cannot currently be identified.](https://doi.org/10.1002/eat.23957) (2023) | Eating disorder review author | 1 | AI read the summary |
 | [The 2018 ISHLT/APM/AST/ICCAC/STSW Recommendations for the Psychosocial Evaluation of Adult Cardiothoracic Transplant Candidates and Candidates for Long-term Mechanical Circulatory Support](https://doi.org/10.1016/j.psym.2018.04.003) (2018) | ISHLT/APM/AST/ICCAC/STSW | 1 | AI read the summary |
+| [The psychosis metabolic risk calculator (PsyMetRiC) for young people with psychosis: International external validation and site-specific recalibration in two independent European samples.](https://doi.org/10.1016/j.lanepe.2022.100493) (2022) | PsyMetRiC authors | 1 | AI read the summary |
 | [Towards a Safe and Effective Lithium Therapeutic Range for Older Adults With Bipolar Disorder: An ISBD Task Force Systematic Review](https://doi.org/10.1111/bdi.70151) (2026) | ISBD | 1 | AI read the summary |
 | [Trichotillomania and its treatment: an updated review and recommendations](https://doi.org/10.1080/14737175.2025.2557395) (2025) | Research review | 1 | AI read the summary |
+| [Violence risk assessment instruments in forensic psychiatric populations: a systematic review and meta-analysis.](https://doi.org/10.1016/S2215-0366%2823%2900256-0) (2023) | Forensic risk tool review authors | 1 | AI read the summary |
 
 </details>
 
@@ -2751,6 +2991,9 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Diagnose autism in primary care now, or refer a child aged 18 to 72 months to a specialist? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Add medicine to counseling for a teenager who vapes nicotine every day? ([Primary care and prevention](primary-care-and-prevention.md))
+- Ask every adult about drug use, or only when a clue appears? ([Primary care and prevention](primary-care-and-prevention.md))
 - Give brief advice, assess for alcohol use disorder or start treatment after a positive alcohol screen? ([Primary care and prevention](primary-care-and-prevention.md))
+- Give every adult a depression questionnaire, or ask only when clues appear? ([Primary care and prevention](primary-care-and-prevention.md))
+- Refer a well pregnant patient for counseling because her risk of depression is high? ([Primary care and prevention](primary-care-and-prevention.md))
 - Start quit-smoking medicine in a person who is not ready to stop? ([Primary care and prevention](primary-care-and-prevention.md))
 - Treat sudden vomiting and high blood pressure after fentanyl use as medetomidine withdrawal? ([Toxicology and poisoning](toxicology-and-poisoning.md))

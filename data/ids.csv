@@ -67,14 +67,14 @@ allerg-065,Allergy and immunology,Patch test for metal allergy before a joint re
 allerg-066,Allergy and immunology,"Order patch testing for eczema that persists on the hands, face or eyelids?"
 allerg-067,Allergy and immunology,Challenge or desensitize with aspirin when a heart patient reports a past aspirin reaction?
 allerg-068,Allergy and immunology,"Desensitize, rechallenge or switch after an infusion reaction to chemotherapy or an antibody drug?"
-allerg-069,Allergy and immunology,Stop a beta blocker or ACE inhibitor in an older adult starting venom immunotherapy?
+allerg-069,Allergy and immunology,Keep or change a beta blocker or ACE inhibitor in an older adult starting venom immunotherapy?
 allerg-070,Allergy and immunology,Diagnose mast cell activation syndrome in a patient with episodic multisystem symptoms?
 allerg-071,Allergy and immunology,Use an ARB after swelling caused by an ACE inhibitor?
 allerg-072,Allergy and immunology,Which drug for worsening tongue swelling when an ACE inhibitor is the likely cause?
 allerg-073,Allergy and immunology,Which drug trial for repeated swelling without hives when C1 inhibitor is normal?
 allerg-074,Allergy and immunology,Which medicines should stop after face or tongue swelling without hives?
 allerg-075,Allergy and immunology,Discharge a patient once swelling from an ACE inhibitor starts to settle?
-allerg-076,Allergy and immunology,Offer allergy shots to a patient who has to stay on a beta blocker or ACE inhibitor?
+allerg-076,Allergy and immunology,"Offer shots for pollen, mite or pet allergy to a patient who must stay on a beta blocker or ACE inhibitor?"
 allerg-077,Allergy and immunology,"Put one, a few or all positive allergens into the allergy shots?"
 allerg-078,Allergy and immunology,Start allergy shots or tablets in a child of about four to six with allergic nose or asthma?
 allerg-079,Allergy and immunology,"Build up allergy shots by rush, cluster or weekly schedule?"
@@ -247,6 +247,26 @@ allerg-245,Allergy and immunology,"Give a COVID antibody for prevention, vaccine
 allerg-246,Allergy and immunology,Give live vaccines to people who live with a severely immunodeficient patient?
 allerg-247,Allergy and immunology,"Give yellow fever vaccine, a waiver, or advice not to travel to a patient with weak immunity?"
 allerg-248,Allergy and immunology,Which nonlive vaccines to give a patient already on immunoglobulin for antibody deficiency?
+allerg-249,Allergy and immunology,Which level of care after anaphylaxis that needed several epinephrine doses or an infusion?
+allerg-250,Allergy and immunology,Is a severe reaction likely enough to move a food challenge from the office to a hospital unit?
+allerg-251,Allergy and immunology,Step up treatment when symptoms are few but eosinophils and nitric oxide point to attacks ahead?
+allerg-252,Allergy and immunology,Plan closer organ checks when early tests in common variable immunodeficiency point to complications?
+allerg-253,Allergy and immunology,"Go to transplant now, or clear an active infection first, in severe combined immunodeficiency?"
+allerg-254,Allergy and immunology,Is recovery likely enough to offer intensive care to an infant too sick for transplant?
+allerg-255,Allergy and immunology,Supply attack drugs at home to a diagnosed person who has never had an attack?
+allerg-256,Allergy and immunology,"Follow up, or reassure and discharge, a well person found by chance to have almost no IgA?"
+allerg-257,Allergy and immunology,"Lower very high eosinophils with drugs before any organ is affected, or watch?"
+allerg-258,Allergy and immunology,"Do a rapid drug desensitization in the infusion clinic, on a ward or in intensive care?"
+allerg-259,Allergy and immunology,Send in a patient who phones with hives or wheeze hours after an allergy shot?
+allerg-260,Allergy and immunology,Go to hospital after treating a swelling attack at home?
+allerg-261,Allergy and immunology,"Let a family doctor's office give the allergy shots, or keep them in the allergy clinic?"
+allerg-262,Allergy and immunology,Move immunoglobulin treatment from the hospital infusion unit to home?
+allerg-263,Allergy and immunology,"Aim for protection from accidental bites, or for eating the food freely?"
+allerg-264,Allergy and immunology,Treat an immune gene variant of uncertain meaning as the cause of illness?
+allerg-265,Allergy and immunology,Which change after a whole-body sting reaction on full-dose venom shots?
+allerg-266,Allergy and immunology,Check antibody levels before and during rituximab or another B-cell drug?
+allerg-267,Allergy and immunology,"Avoid heparin, gelatin or an animal tissue valve in alpha-gal syndrome before major surgery?"
+allerg-268,Allergy and immunology,"Keep a well child at the transplant center years after transplant, or hand care over?"
 anesth-001,Anesthesia and pain,Give epinephrine for sudden low blood pressure and wheeze soon after induction?
 anesth-002,Anesthesia and pain,Offer a nerve block or implanted spinal pump when cancer pain defies opioids?
 anesth-003,Anesthesia and pain,"Use the epidural, a spinal or general anesthesia for an emergency cesarean?"
@@ -497,6 +517,27 @@ anesth-247,Anesthesia and pain,Which intravenous fluid during a kidney transplan
 anesth-248,Anesthesia and pain,Give a vasopressor or octreotide first for sudden low pressure in carcinoid tumor surgery?
 anesth-249,Anesthesia and pain,Which action first when blood pressure surges during adrenal tumor removal?
 anesth-250,Anesthesia and pain,Which first treatment when blood pressure collapses as the new liver is reperfused?
+anesth-251,Anesthesia and pain,Is a lung complication likely enough to prepare the lungs before major surgery?
+anesth-252,Anesthesia and pain,Is kidney injury likely enough to change drugs and pressure targets before major noncardiac surgery?
+anesth-253,Anesthesia and pain,Is lasting pain or opioid use likely enough to refer to a transitional pain service before surgery?
+anesth-254,Anesthesia and pain,Move a patient with repeated breathing pauses in recovery to a monitored bed instead of the ward?
+anesth-255,Anesthesia and pain,Upgrade a ward bed to step-down or ICU when the operation goes worse than planned?
+anesth-256,Anesthesia and pain,Is overdose likely enough to call a patient on long-term opioids in for team review now?
+anesth-257,Anesthesia and pain,Agree a time limit for life support before high-risk surgery in a frail adult?
+anesth-258,Anesthesia and pain,Is transfusion likely enough to order a type and screen or have red cells ready before surgery?
+anesth-259,Anesthesia and pain,"Which review before the day of surgery: questionnaire, phone call or anesthesia clinic visit?"
+anesth-260,Anesthesia and pain,"Add a brain wave (EEG) monitor to this anesthetic, or rely on gas level and vital signs?"
+anesth-261,Anesthesia and pain,Which ventilator pressure plan for a long keyhole operation in an adult with obesity?
+anesth-262,Anesthesia and pain,Which step first when the oxygen level drops in the middle of an operation under general anesthesia?
+anesth-263,Anesthesia and pain,Which step first when new ST changes appear on the monitor during noncardiac surgery?
+anesth-264,Anesthesia and pain,"Warm the patient before anesthesia starts, or only once surgery begins?"
+anesth-265,Anesthesia and pain,"Send a patient home with a nerve catheter pump, or use a single injection block?"
+anesth-266,Anesthesia and pain,"Stop the epidural and change to tablets today, or keep it another day?"
+anesth-267,Anesthesia and pain,Refill the opioid or look for another cause when pain goes on weeks after surgery?
+anesth-268,Anesthesia and pain,Refer for gene testing or a muscle biopsy after a suspected malignant hyperthermia reaction?
+anesth-269,Anesthesia and pain,Implant a permanent spinal cord stimulator after the trial period?
+anesth-270,Anesthesia and pain,Offer a spinal cord stimulator for chronic back pain when no operation is suitable?
+anesth-271,Anesthesia and pain,Repeat an epidural steroid injection when relief from the last one has worn off?
 cardio-001,Cardiology,Is sudden lung fluid or shock after a heart attack a torn mitral valve or septum needing emergency surgery?
 cardio-002,Cardiology,Which confirming test when a wearable flags possible atrial fibrillation?
 cardio-003,Cardiology,Cardiovert now or wait when atrial fibrillation onset is uncertain?
@@ -563,7 +604,7 @@ cardio-063,Cardiology,"Is low blood pressure after a coronary procedure from hid
 cardio-064,Cardiology,"Delay coronary angiography because of poor kidney function, or go ahead with precautions?"
 cardio-065,Cardiology,Send a gene panel in dilated cardiomyopathy when an acquired cause is also present?
 cardio-066,Cardiology,Offer a defibrillator above the usual ejection fraction cutoff when a high-risk gene variant is found?
-cardio-067,Cardiology,"Is a low-flow alarm on an implanted heart pump due to dehydration, right heart failure, clot or bleeding?"
+cardio-067,Cardiology,"Is a low-flow pump alarm dehydration, bleeding, high blood pressure, right heart failure or clot?"
 cardio-068,Cardiology,Implant a long-term heart pump or wait for a transplant in end-stage heart failure?
 cardio-069,Cardiology,Give antibiotics before this dental procedure to prevent endocarditis?
 cardio-070,Cardiology,Go on to transesophageal echocardiogram when the transthoracic study is negative?
@@ -742,7 +783,6 @@ cardio-243,Cardiology,Give antibiotics alone or operate for an infected heart pu
 cardio-244,Cardiology,Scan the brain before valve surgery in endocarditis when there are no stroke signs?
 cardio-245,Cardiology,Repeat transesophageal echo now when endocarditis patients keep fever or develop heart block?
 cardio-246,Cardiology,Stop or keep anticoagulation when endocarditis causes a stroke in a mechanical valve patient?
-cardio-247,Cardiology,Admit or send home an adult after an unexplained faint seen in the emergency department?
 cardio-248,Cardiology,Stop sport and test the heart after a child or athlete faints during exertion?
 cardio-249,Cardiology,Order a tilt test when repeated faints or possible seizures remain unexplained?
 cardio-250,Cardiology,"Test, record or pace after a faint in a person with bundle branch block?"
@@ -872,6 +912,28 @@ cardio-373,Cardiology,"Treat polymorphic ventricular tachycardia as ischemia, lo
 cardio-374,Cardiology,Keep or stop amiodarone when the thyroid becomes overactive or underactive?
 cardio-375,Cardiology,Let a child or athlete with frequent extra beats keep competing?
 cardio-376,Cardiology,"Reassure, give a drug or ablate for bothersome extra beats in a normal heart?"
+cardio-377,Cardiology,"Place a stable patient in ICU, step-down or a monitored ward after a heart attack?"
+cardio-378,Cardiology,Is stroke risk high enough to anticoagulate atrial fibrillation with only one risk factor?
+cardio-379,Cardiology,Add palliative care now because death within a year looks likely in heart failure?
+cardio-380,Cardiology,Is survival likely enough to start a temporary heart pump in shock after cardiac arrest?
+cardio-381,Cardiology,Is sudden death risk high enough to offer a defibrillator after tetralogy of Fallot repair?
+cardio-382,Cardiology,Start a beta blocker in a long QT gene carrier whose resting QT interval is normal?
+cardio-383,Cardiology,Is recovery likely enough to hold off a long-term pump or transplant in severe peripartum disease?
+cardio-384,Cardiology,Go to angiography or try drugs first when a stress test shows ischemia in stable disease?
+cardio-385,Cardiology,Is the risk of collapse high enough to plan a heart pump during ventricular tachycardia ablation?
+cardio-386,Cardiology,Is benefit likely enough to start a costly amyloid drug in very advanced transthyretin heart disease?
+cardio-387,Cardiology,Screen an older adult with no symptoms for atrial fibrillation?
+cardio-388,Cardiology,Which tests next after a cardiac arrest with open arteries and a normal echocardiogram?
+cardio-389,Cardiology,"Open a coronary artery that has been fully blocked for months, or stay on drugs?"
+cardio-390,Cardiology,Use a heart pump during planned high-risk stenting when the patient is not in shock?
+cardio-391,Cardiology,Which way to prepare a heavily calcified coronary artery before stenting?
+cardio-392,Cardiology,Which fix when heart failure does not improve after resynchronization pacing?
+cardio-393,Cardiology,Which treatment for a fast sinus rhythm with no cause found?
+cardio-394,Cardiology,Stop the rhythm drug once the healing period after ablation is over?
+cardio-395,Cardiology,"Move a teenager with congenital heart disease to adult heart care now, or wait?"
+cardio-396,Cardiology,Clear a person for heavy or safety-critical work after a heart attack?
+cardio-397,Cardiology,Refer a person with inherited heart muscle disease for a gene therapy trial?
+cardio-398,Cardiology,Turn off a pacemaker at the request of a patient who depends on it?
 critic-001,Critical care,"Start dialysis now without an emergency trigger, or watch and wait?"
 critic-002,Critical care,Continuous or intermittent dialysis for this unstable patient?
 critic-003,Critical care,"Is new shadowing in both lungs respiratory distress syndrome, heart failure, or another treatable disease?"
@@ -1112,6 +1174,30 @@ critic-241,Critical care,"Do a tracheostomy early after severe brain injury, or 
 critic-242,Critical care,"Reintubate, or try mask support, when breathing worsens soon after extubation?"
 critic-243,Critical care,Test for a cuff leak and give a steroid before removing the breathing tube?
 critic-244,Critical care,Which kind and length of breathing trial before extubation?
+critic-245,Critical care,Start a kidney protection plan when a urine marker predicts kidney injury within days?
+critic-246,Critical care,"Transfer a comatose cardiac arrest survivor to a cardiac arrest center now, later or not at all?"
+critic-247,Critical care,Is survival likely enough to accept a referred patient for an external artificial lung (ECMO)?
+critic-248,Critical care,Is reintubation likely enough to start mask support straight after removing the breathing tube?
+critic-249,Critical care,Delay intubation to treat shock first when collapse at induction is likely?
+critic-250,Critical care,"Stop brain wave (EEG) monitoring after the first hour, or keep it on because seizures are likely?"
+critic-251,Critical care,Set a ceiling on vasopressors when shock worsens on three drugs?
+critic-252,Critical care,"Move a child in septic shock to an ECMO center early, before drugs have failed?"
+critic-253,Critical care,Which ICU patient to move out tonight when a sicker one needs the bed?
+critic-254,Critical care,Use predicted survival to choose who gets the last ICU bed under crisis standards?
+critic-255,Critical care,Keep or reassign a ventilator when a patient is not improving and others are waiting in a crisis?
+critic-256,Critical care,Change treatment when a heart scan shows right heart strain in severe lung injury?
+critic-257,Critical care,Which way to give oxygen just before emergency intubation?
+critic-258,Critical care,Use a video or a direct laryngoscope for the first intubation attempt in ICU?
+critic-259,Critical care,"Take an unstable ventilated patient to the scanner now, or use bedside tests?"
+critic-260,Critical care,Enroll a critically ill patient who cannot consent in a trial?
+critic-261,Critical care,Move a dying ICU patient home or to hospice before life support stops?
+critic-262,Critical care,"Book thinking, mood and school follow-up for a child leaving intensive care?"
+critic-263,Critical care,Arrange help for a relative in distress during or after a patient's ICU stay?
+critic-264,Critical care,"Restart usual heart and blood pressure medicines before leaving ICU, or wait?"
+critic-265,Critical care,Choose a breathing tube with suction above the cuff when long ventilation is expected?
+critic-266,Critical care,Hold preventive heparin before a bedside tracheostomy or other ICU procedure?
+critic-267,Critical care,"Scope out mucus, or try suction and physiotherapy first, when a ventilated lung lobe collapses?"
+critic-268,Critical care,Drain a simple fluid collection around the lung to help a ventilated patient wean?
 dental-002,Dental and oral health,Give an antibiotic before dental work because of a hip or knee replacement?
 dental-003,Dental and oral health,Hold the space after a child loses a baby molar early?
 dental-004,Dental and oral health,Correct a teenager's or adult's jaw mismatch with braces alone or jaw surgery?
@@ -1143,7 +1229,7 @@ dental-030,Dental and oral health,Limit how many areas to numb in a small child 
 dental-031,Dental and oral health,Give a reversal drug when breathing slows during dental sedation?
 dental-034,Dental and oral health,Plate a broken lower jaw or use wiring or a soft diet?
 dental-035,Dental and oral health,Trust the bone level measured on this X-ray in a patient aged 12 or older and chart the gums fully?
-dental-036,Dental and oral health,Add antibiotics by mouth to deep cleaning for advanced gum disease?
+dental-036,Dental and oral health,Add an antibiotic to deep cleaning for advanced gum disease?
 dental-037,Dental and oral health,Keep a loose tooth with heavy bone loss or extract it?
 dental-038,Dental and oral health,Extract doubtful teeth before starting a bone-strengthening drug for cancer?
 dental-039,Dental and oral health,Pause an osteoporosis drug before extraction?
@@ -1237,7 +1323,6 @@ dental-126,Dental and oral health,Stop routine dental recalls for a person with 
 dental-127,Dental and oral health,"Extract doubtful teeth before an organ or stem cell transplant, or treat only active infection?"
 dental-128,Dental and oral health,"Go ahead, correct first or postpone when glucose is very high or low before dental surgery?"
 dental-129,Dental and oral health,"Treat, postpone or send for care when blood pressure is very high in the dental chair?"
-dental-130,Dental and oral health,"Test, switch drugs or go ahead when a patient reports a local anesthetic allergy?"
 dental-131,Dental and oral health,Do or postpone dental surgery soon after a heart attack or stroke?
 dental-132,Dental and oral health,Limit or leave out epinephrine in the dental anesthetic for a patient with heart disease?
 dental-133,Dental and oral health,"Schedule extraction the day after dialysis, on a dialysis day or at once in hospital?"
@@ -1363,6 +1448,29 @@ dental-252,Dental and oral health,"Which treatment for a swollen, painful gum fl
 dental-253,Dental and oral health,Add a steroid dose around difficult wisdom tooth removal to limit swelling and jaw stiffness?
 dental-254,Dental and oral health,Give an antibiotic around wisdom tooth removal in a healthy adult?
 dental-255,Dental and oral health,Refer for nerve repair or keep watching a lip or tongue still numb after wisdom tooth removal?
+dental-256,Dental and oral health,Add gene-loss or DNA content testing to the dysplasia grade before choosing surgery or watching?
+dental-257,Dental and oral health,"Replan radiation to spare the jaw when predicted jaw bone death risk is high, or accept the plan?"
+dental-258,Dental and oral health,"Set dental checks every 3 or 6 months after head and neck radiation, by jaw bone death risk?"
+dental-259,Dental and oral health,"Send a patient to the ICU, a step-down unit or the ward after drainage of a deep tooth infection?"
+dental-260,Dental and oral health,"Refer to a periodontist at diagnosis or treat here first, given this adult's risk of losing teeth?"
+dental-261,Dental and oral health,"Rest a new bridge or partial denture on a tooth with past gum disease, or extract it first?"
+dental-262,Dental and oral health,Bring a child back every 3 months instead of every 6 because of high decay risk?
+dental-263,Dental and oral health,"Extract an infected tooth during cancer bone-drug treatment, or save the root to avoid jaw bone death?"
+dental-264,Dental and oral health,"Remove a wisdom tooth in the general office or refer, given the expected difficulty?"
+dental-265,Dental and oral health,Do this root canal in the general office or refer to a root canal specialist?
+dental-266,Dental and oral health,"Approve braces as medically necessary for a child, or turn down the request?"
+dental-267,Dental and oral health,"Place dental implants in a jaw that has had radiation, or fit a denture without surgery?"
+dental-268,Dental and oral health,Add early behavioral therapy when new jaw pain looks likely to become long-lasting?
+dental-269,Dental and oral health,"Remove the breathing tube after deep neck drainage, keep it in, or do a tracheostomy?"
+dental-270,Dental and oral health,Add a chlorhexidine rinse or gel around an extraction to prevent dry socket?
+dental-271,Dental and oral health,"Assign staff to brush a hospital patient's teeth to prevent pneumonia, or supply a kit?"
+dental-272,Dental and oral health,"Order a Medicare-covered dental exam before a transplant, valve surgery, dialysis or cancer treatment?"
+dental-273,Dental and oral health,Which follow-up when an adult leaves the emergency department with an untreated toothache?
+dental-274,Dental and oral health,"Stitch a cut tongue or inner lip, or let it heal on its own?"
+dental-275,Dental and oral health,Which plan when a replanted front tooth fuses to bone in a growing child?
+dental-276,Dental and oral health,Which treatment for exposed roots that sting with cold?
+dental-277,Dental and oral health,"Remove a soft fluid-filled lump on the lip now, or wait?"
+dental-278,Dental and oral health,"Operate on a jaw joint that is still overgrowing, or wait for it to stop?"
 dermat-001,Dermatology,Start isotretinoin without waiting for more antibiotic failures?
 dermat-002,Dermatology,Stop the oral antibiotic for acne after a few months?
 dermat-003,Dermatology,"Treat the whole sun-damaged area, or freeze only the visible actinic keratoses?"
@@ -1454,7 +1562,7 @@ dermat-094,Dermatology,"Start strong immune treatment early when pemphigoid scar
 dermat-095,Dermatology,"Repeat rituximab for pemphigus on a schedule, or only when blisters return?"
 dermat-096,Dermatology,Stop a gliptin when a person with diabetes develops pemphigoid?
 dermat-097,Dermatology,Which drug to add when bullous pemphigoid flares each time the steroid is lowered?
-dermat-098,Dermatology,"Image the brain, heart or spine of a baby with a large segmental hemangioma?"
+dermat-098,Dermatology,Scan the spine and pelvis of a baby with a large hemangioma over the lower back or buttocks?
 dermat-099,Dermatology,Order gene tests for a toddler with six or more light brown spots and no other signs?
 dermat-100,Dermatology,Scan the brain of a well newborn with a port-wine birthmark on the forehead?
 dermat-101,Dermatology,Start laser for a facial port-wine birthmark in infancy or wait?
@@ -1588,7 +1696,6 @@ dermat-228,Dermatology,Which drug next when mycosis fungoides grows despite a fi
 dermat-229,Dermatology,Which first body-wide treatment for Sezary syndrome?
 dermat-230,Dermatology,Which first skin treatment for early patches of mycosis fungoides?
 dermat-231,Dermatology,Stop dupilumab when eczema spreads or changes on it?
-dermat-232,Dermatology,Start treatment for suspected calciphylaxis before the biopsy result in a dialysis patient?
 dermat-233,Dermatology,Treat branching purple or black skin patches as a clotting emergency tonight?
 dermat-234,Dermatology,"Which biopsy, and how soon, for new raised purple spots on the legs?"
 dermat-235,Dermatology,Protect the airway early in Stevens-Johnson syndrome with severe mouth and throat sores?
@@ -1611,6 +1718,29 @@ dermat-251,Dermatology,"Leave, freeze or treat with acid an ordinary hand or foo
 dermat-252,Dermatology,Prescribe a home cream or do an office procedure for external genital warts?
 dermat-253,Dermatology,Remove genital warts during pregnancy or wait until after birth?
 dermat-254,Dermatology,"Treat molluscum in a child, or wait for it to clear?"
+dermat-255,Dermatology,Is the chance of death in toxic epidermal necrolysis high enough to discuss limits of care now?
+dermat-256,Dermatology,Is a new transplant recipient's skin cancer risk high enough for a full skin exam this year?
+dermat-257,Dermatology,Order a gene expression test to judge spread risk in a high-risk squamous skin cancer?
+dermat-258,Dermatology,Start a biologic for severe psoriasis in a person treated for cancer in recent years?
+dermat-259,Dermatology,Offer an oral JAK inhibitor for severe patchy hair loss to an adult with heart or clot risks?
+dermat-260,Dermatology,Scan for node or organ spread when mycosis fungoides is first diagnosed?
+dermat-261,Dermatology,Leave actinic keratoses untreated in a frail older person?
+dermat-262,Dermatology,Move a patient with drug rash and eosinophilia to intensive care or a transplant center?
+dermat-263,Dermatology,Is relapse risk high enough for drugs after surgery when the sentinel node deposit is tiny?
+dermat-264,Dermatology,Start daily moisturizer from birth in a baby at high risk of eczema?
+dermat-265,Dermatology,"Send a baby with a hemangioma to a specialist within days, or recheck in clinic?"
+dermat-266,Dermatology,Inject hyaluronidase now when skin turns white or mottled after a filler?
+dermat-267,Dermatology,"Transfer an inpatient with a severe unexplained rash, or manage with remote dermatology advice?"
+dermat-268,Dermatology,"Send a person with a repeated sun rash for light testing, or treat first?"
+dermat-269,Dermatology,How far to search for blood cancer after a biopsy shows Sweet syndrome?
+dermat-270,Dermatology,Accept a negative immunofluorescence biopsy when pemphigoid still looks likely?
+dermat-271,Dermatology,Give daily antiviral pills for erythema multiforme that keeps coming back?
+dermat-272,Dermatology,Which next treatment for face or scalp flaking that returns after antifungal shampoo?
+dermat-273,Dermatology,Start retinoid tablets for a child with severe inherited scaling skin?
+dermat-274,Dermatology,"Lower, hold or restart the light dose after missed sessions or a burn?"
+dermat-275,Dermatology,"Prescribe a home light unit for psoriasis, or clinic visits?"
+dermat-276,Dermatology,Hold or lower a cancer drug when palms and soles turn red and painful?
+dermat-277,Dermatology,Scan regularly after a squamous skin cancer is removed when spread risk is high?
 ear-001,"Ear, nose and throat",Call a child's eardrum bulging on this ear video and arrange a visit?
 ear-002,"Ear, nose and throat","Operate now for acute mastoiditis, or give intravenous antibiotics with ear drainage first?"
 ear-003,"Ear, nose and throat",Explore the nose now for invasive fungal sinusitis in a patient with weak immunity?
@@ -1650,7 +1780,7 @@ ear-036,"Ear, nose and throat","Which HPV vaccine schedule for this person, incl
 ear-037,"Ear, nose and throat","Drain a swollen septum after nasal injury now, or recheck later?"
 ear-038,"Ear, nose and throat","Send an adult's new neck lump for urgent cancer workup, or treat as infection?"
 ear-039,"Ear, nose and throat","Biopsy, scan or watch an enlarged neck node in a child?"
-ear-040,"Ear, nose and throat","Pack, cauterize or observe a nosebleed that continues after firm pressure?"
+ear-040,"Ear, nose and throat","Which nasal packing, dissolvable or removable, when a nosebleed cannot be cauterized?"
 ear-041,"Ear, nose and throat",Investigate persistent outer ear infection as skull base infection?
 ear-042,"Ear, nose and throat",Order a sleep study before tonsillectomy for a child who snores?
 ear-043,"Ear, nose and throat","Which operation, if any, for an adult with sleep apnea who cannot use CPAP?"
@@ -1862,6 +1992,28 @@ ear-248,"Ear, nose and throat","Remove a large vestibular schwannoma fully, or l
 ear-249,"Ear, nose and throat",Try brigatinib when tumors of NF2-related schwannomatosis keep growing?
 ear-250,"Ear, nose and throat",Treat again or wait when a vestibular schwannoma looks bigger after radiosurgery?
 ear-251,"Ear, nose and throat","Which MRI interval for a watched vestibular schwannoma, and when can scans stop?"
+ear-252,"Ear, nose and throat",Is cure likely enough to offer salvage surgery when throat or mouth cancer returns after radiation?
+ear-253,"Ear, nose and throat",Is a late start to radiation after cancer surgery likely enough to book it and add a navigator now?
+ear-254,"Ear, nose and throat",Is airway swelling likely enough to place a tracheostomy during mouth or throat cancer surgery?
+ear-255,"Ear, nose and throat",Is a throat leak likely enough to add a flap when removing the larynx after radiation?
+ear-256,"Ear, nose and throat","Is cancer likely enough after vocal fold dysplasia to treat again, or is regular scoping enough?"
+ear-257,"Ear, nose and throat",Is hearing likely to fade soon enough to treat a small vestibular schwannoma now?
+ear-258,"Ear, nose and throat",Is hearing recovery unlikely enough to move to a hearing device after sudden hearing loss?
+ear-259,"Ear, nose and throat","Is clot risk high enough to give heparin after head and neck cancer surgery, and for how long?"
+ear-260,"Ear, nose and throat",Is low calcium likely enough after whole thyroid removal to start calcium before it falls?
+ear-261,"Ear, nose and throat","Operate, radiate again or use drugs first when nasopharyngeal cancer returns in the same place?"
+ear-262,"Ear, nose and throat",Screen a healthy relative of someone with nasopharyngeal cancer?
+ear-263,"Ear, nose and throat",Inject botulinum toxin for an adult who has never been able to burp?
+ear-264,"Ear, nose and throat",Which next step for an ear that keeps draining through a hole in the eardrum?
+ear-265,"Ear, nose and throat","Remove an inverted papilloma of the nose by scope alone, or add an open approach?"
+ear-266,"Ear, nose and throat",Block the feeding arteries before removing a teenage boy's bleeding nose tumor?
+ear-267,"Ear, nose and throat","Inject, operate, use sirolimus or watch a lymphatic malformation in a young child's neck?"
+ear-268,"Ear, nose and throat",Look for a hidden throat tract when a child has repeated abscesses low on the left neck?
+ear-269,"Ear, nose and throat",Biopsy again when a throat or mouth ulcer looks like cancer but the sample is benign?
+ear-270,"Ear, nose and throat","Accept a hearing test that does not match how the person hears, or test further?"
+ear-271,"Ear, nose and throat","Is repeated spinning with ear symptoms Meniere disease, vestibular migraine or another cause?"
+ear-272,"Ear, nose and throat","Send a patient home after larynx removal, or wait until stoma and feeding care are safe?"
+ear-273,"Ear, nose and throat","Hand follow-up to the family doctor years after head and neck cancer, or keep specialist visits?"
 emerge-001,Emergency medicine,Order abdominal CT in an older adult with vague pain and normal blood tests?
 emerge-002,Emergency medicine,"Treat as heart failure, airway disease or pneumonia when the picture is mixed?"
 emerge-003,Emergency medicine,Give epinephrine when only two mild body systems are involved or the trigger is uncertain?
@@ -2081,7 +2233,7 @@ emerge-218,Emergency medicine,"Treat dizziness or weakness after a dive as bubbl
 emerge-219,Emergency medicine,"Recompress a diver with only mild pain, rash or tiredness, or treat with oxygen locally?"
 emerge-220,Emergency medicine,Recompress a diver with stroke-like signs on surfacing when brain imaging is normal?
 emerge-221,Emergency medicine,Send a diver to a distant chamber by road or by air?
-emerge-222,Emergency medicine,Tell a treated diver when to fly home and whether to dive again?
+emerge-222,Emergency medicine,"Clear a treated diver to dive again, or advise waiting or stopping for good?"
 emerge-223,Emergency medicine,"Protect the neck with a collar after drowning, or put breathing first without one?"
 emerge-224,Emergency medicine,Give antibiotics after drowning when fever or chest shadows appear?
 emerge-225,Emergency medicine,Use mask ventilation or intubate when oxygen stays low after drowning?
@@ -2239,6 +2391,25 @@ emerge-376,Emergency medicine,Reopen the medical workup when a patient waiting f
 emerge-377,Emergency medicine,"Look further for glass, wood or plastic when the X-ray shows nothing?"
 emerge-378,Emergency medicine,Give antibiotics or explore a nail puncture of the foot?
 emerge-379,Emergency medicine,"Repair a cut ear or lip border here, or call a specialist?"
+emerge-380,Emergency medicine,Send home or admit a patient with atrial fibrillation once the heart rate is controlled?
+emerge-381,Emergency medicine,Bring security or a behavior team in early when a patient shows warning signs of violence?
+emerge-382,Emergency medicine,Link an injured young person to a violence prevention program when more violence looks likely?
+emerge-383,Emergency medicine,"Send a newly admitted patient to a ward bed, or to step-down or ICU in case of early decline?"
+emerge-384,Emergency medicine,Call palliative care from the emergency department when death within months looks likely?
+emerge-385,Emergency medicine,"Send home, observe or admit to ICU after heat stroke has been cooled?"
+emerge-386,Emergency medicine,Start a full geriatric assessment during the visit when a quick frailty check is positive?
+emerge-387,Emergency medicine,"Keep a sick child in a general hospital, or transfer early before the child gets worse?"
+emerge-388,Emergency medicine,Book early concussion clinic for a child when lasting symptoms look likely?
+emerge-389,Emergency medicine,Add syphilis and hepatitis C tests to blood already being drawn from an emergency patient?
+emerge-390,Emergency medicine,"Ask every emergency patient about suicide, or only those with a mental health complaint?"
+emerge-391,Emergency medicine,"Image the neck of a child after a crash or fall, or clear it by examination?"
+emerge-392,Emergency medicine,Take blood as well as urine from a well-looking baby aged 61 to 90 days with fever?
+emerge-393,Emergency medicine,Enter an unconscious emergency patient in an approved trial when no family can be reached?
+emerge-394,Emergency medicine,Take a chest pain patient off the heart monitor while tests are still running?
+emerge-395,Emergency medicine,Stop antibiotics before ward handover when another cause now explains the illness?
+emerge-396,Emergency medicine,"Take a patient off mask ventilation in the department, or keep it on for the move upstairs?"
+emerge-397,Emergency medicine,Send an adult home with a short opioid supply for a fracture or other acute pain?
+emerge-398,Emergency medicine,"Tell a relative by phone that a patient has died, or ask them to come in first?"
 endocr-001,Endocrinology and diabetes,"How much extra steroid cover does this patient need for illness, surgery or labor?"
 endocr-002,Endocrinology and diabetes,Which hormone tests or repeat imaging does an adrenal mass found by chance need?
 endocr-003,Endocrinology and diabetes,"Give desmopressin for high urine output after pituitary surgery, or keep observing?"
@@ -2393,7 +2564,6 @@ endocr-152,Endocrinology and diabetes,Add T3 to levothyroxine for lasting tiredn
 endocr-153,Endocrinology and diabetes,Find a cause or raise the dose when TSH stays high on levothyroxine?
 endocr-154,Endocrinology and diabetes,"Postpone surgery, start an insulin infusion or correct and proceed when morning glucose is high?"
 endocr-155,Endocrinology and diabetes,Use a DPP-4 inhibitor or other home drug instead of insulin for mild high glucose in hospital?
-endocr-156,Endocrinology and diabetes,"Let a hospital patient keep using their own insulin pump, or change to injections?"
 endocr-157,Endocrinology and diabetes,"Dose ward insulin from a glucose sensor, or from fingersticks only?"
 endocr-158,Endocrinology and diabetes,"Send a patient home on insulin, or back on the pre-admission diabetes drugs?"
 endocr-159,Endocrinology and diabetes,"Raise the dose, slow the taper or test when aches and fatigue appear while steroids come down?"
@@ -2452,7 +2622,6 @@ endocr-211,Endocrinology and diabetes,"Operate on thyroid cancer found in pregna
 endocr-212,Endocrinology and diabetes,"Operate on, ablate or watch a small neck node with recurrent papillary thyroid cancer?"
 endocr-213,Endocrinology and diabetes,Place a tracheostomy for a narrowing airway in anaplastic thyroid cancer?
 endocr-214,Endocrinology and diabetes,"Start a RET-blocking drug for medullary thyroid cancer, or wait for clear growth on scans?"
-endocr-215,Endocrinology and diabetes,"Start a systemic drug for spreading thyroid cancer that no longer takes up iodine, or watch?"
 endocr-216,Endocrinology and diabetes,Loosen the TSH target in someone treated for differentiated thyroid cancer?
 endocr-217,Endocrinology and diabetes,Stop yearly neck ultrasound once low-risk thyroid cancer shows no sign of disease?
 endocr-218,Endocrinology and diabetes,"Biopsy a thyroid nodule in a child, or follow it with ultrasound?"
@@ -2482,6 +2651,27 @@ endocr-241,Endocrinology and diabetes,Which measure should guide treatment when 
 endocr-242,Endocrinology and diabetes,Give preventive or full-dose heparin in very high glucose crisis?
 endocr-243,Endocrinology and diabetes,"Start insulin with the first fluids, or wait until fluid alone stops lowering glucose?"
 endocr-244,Endocrinology and diabetes,Slow or speed up treatment as glucose and sodium change in very high glucose crisis?
+endocr-245,Endocrinology and diabetes,Cut tonight's insulin in a ward patient who looks likely to have a low glucose?
+endocr-246,Endocrinology and diabetes,Call in an adult with type 2 diabetes now to change drugs before a first severe low?
+endocr-247,Endocrinology and diabetes,Start a bone drug in type 2 diabetes when the fracture score is just under the treatment line?
+endocr-248,Endocrinology and diabetes,Refer for weight-loss surgery now because lasting remission of type 2 diabetes looks likely?
+endocr-249,Endocrinology and diabetes,Start calcium and vitamin D tablets before symptoms when calcium may fall after thyroid removal?
+endocr-250,Endocrinology and diabetes,Stop yearly checks about ten years after pheochromocytoma removal when return looks unlikely?
+endocr-251,Endocrinology and diabetes,Offer full treatment or comfort-focused care when anaplastic thyroid cancer is found?
+endocr-252,Endocrinology and diabetes,"Admit a child with new type 1 diabetes but no ketoacidosis, or start insulin as an outpatient?"
+endocr-253,Endocrinology and diabetes,Start a statin in an adult under 40 with type 1 diabetes?
+endocr-254,Endocrinology and diabetes,Give a steroid injection kit and alert card to someone on long-term steroid tablets?
+endocr-255,Endocrinology and diabetes,Order a yearly heart failure blood test in a person with diabetes and no heart symptoms?
+endocr-256,Endocrinology and diabetes,Order a thyroid ultrasound in a well person who had neck radiation as a child?
+endocr-257,Endocrinology and diabetes,"See this new endocrine referral today, within two weeks, routinely or by e-consult?"
+endocr-258,Endocrinology and diabetes,Draw insulin and drug-screen blood before giving sugar to an adult with an unexplained low?
+endocr-259,Endocrinology and diabetes,Scan the pituitary or order a gene test when thyroid hormone is high but TSH is not low?
+endocr-260,Endocrinology and diabetes,Give replacement hormones or a contraceptive pill when the ovaries stop working before age 40?
+endocr-261,Endocrinology and diabetes,Start leptin replacement in a person with missing body fat and severe insulin resistance?
+endocr-262,Endocrinology and diabetes,Operate on the pancreas when diazoxide fails in a baby with high-insulin low glucose?
+endocr-263,Endocrinology and diabetes,Start temozolomide when a pituitary tumor keeps growing after surgery and radiation?
+endocr-264,Endocrinology and diabetes,"Start steroids at once after pituitary surgery for Cushing disease, or wait for cortisol results?"
+endocr-265,Endocrinology and diabetes,Which follow-up plan once a diabetic foot ulcer has healed?
 gastro-001,Gastroenterology and liver,"Stop a suspected drug and watch, or biopsy, when liver enzymes rise sharply?"
 gastro-002,Gastroenterology and liver,Drain the bile duct tonight or treat with antibiotics until morning?
 gastro-003,Gastroenterology and liver,Transfer now to a transplant center for acute liver injury with confusion or raised INR?
@@ -2608,7 +2798,6 @@ gastro-125,Gastroenterology and liver,Which next step when symptoms continue on 
 gastro-126,Gastroenterology and liver,Test for Hirschsprung disease or treat as ordinary constipation in a baby or child?
 gastro-127,Gastroenterology and liver,Test the pelvic floor before trying another laxative?
 gastro-128,Gastroenterology and liver,Clear hard impacted stool from below or above in an older adult?
-gastro-129,Gastroenterology and liver,Clear the bowel first or start daily laxative alone in a constipated child?
 gastro-130,Gastroenterology and liver,Refer for colon removal when slow-transit constipation resists all treatment?
 gastro-131,Gastroenterology and liver,Which drug next when polyethylene glycol fails for chronic constipation?
 gastro-132,Gastroenterology and liver,"Biopsy, rescan soon or operate for a new mass in chronic pancreatitis?"
@@ -2740,7 +2929,6 @@ gastro-257,Gastroenterology and liver,"Ablate, embolize or radiate a liver cance
 gastro-258,Gastroenterology and liver,List for transplant after shrinking a liver cancer that was outside the usual size limits?
 gastro-259,Gastroenterology and liver,Resect a small liver cancer or go for transplant?
 gastro-260,Gastroenterology and liver,Treat liver cancer or give comfort-focused care when liver function is poor?
-gastro-261,Gastroenterology and liver,Which first drug treatment for advanced liver cancer?
 gastro-262,Gastroenterology and liver,"Which cancer scans, and how often, in primary sclerosing cholangitis?"
 gastro-263,Gastroenterology and liver,Which test next when MRI of the ducts is unclear in suspected sclerosing cholangitis?
 gastro-264,Gastroenterology and liver,Refer for liver transplant for repeated bile duct infections despite a low MELD score?
@@ -2779,7 +2967,6 @@ gastro-296,Gastroenterology and liver,Start rescue treatment when a child with a
 gastro-297,Gastroenterology and liver,Use standard or intensified infliximab dosing as rescue in acute severe colitis?
 gastro-298,Gastroenterology and liver,Stop mesalamine or the thiopurine once an advanced drug controls ulcerative colitis?
 gastro-299,Gastroenterology and liver,Which next step when proctitis persists on rectal mesalamine?
-gastro-300,Gastroenterology and liver,Send home from the emergency department a patient with a low-risk upper gut bleed?
 gastro-301,Gastroenterology and liver,Which endoscopic treatment for a high-risk bleeding ulcer?
 gastro-302,Gastroenterology and liver,"Which endoscopic treatment for upper bleeding from a tear, tumor or abnormal vessel?"
 gastro-303,Gastroenterology and liver,Which acid drug plan after endoscopic treatment of a bleeding ulcer?
@@ -2789,6 +2976,27 @@ gastro-306,Gastroenterology and liver,Which treatment for bleeding stomach varic
 gastro-307,Gastroenterology and liver,Give platelets or plasma before banding for active variceal bleeding?
 gastro-308,Gastroenterology and liver,Which plan to prevent another bleed after a first variceal bleed?
 gastro-309,Gastroenterology and liver,Test for Wilson disease in a young patient with unexplained liver disease or liver failure?
+gastro-310,Gastroenterology and liver,Offer a time-limited intensive care trial when cirrhosis causes several organs to fail?
+gastro-311,Gastroenterology and liver,Prepare or start rescue treatment on day one when severe colitis looks likely to resist steroids?
+gastro-312,Gastroenterology and liver,Move a patient with jaundice from a drug reaction to a transplant center before liver failure develops?
+gastro-313,Gastroenterology and liver,Continue or stop liver cancer scans after hepatitis C is cured?
+gastro-314,Gastroenterology and liver,Scan more often or change drugs after transplant when liver cancer is likely to return?
+gastro-315,Gastroenterology and liver,"Send home soon after endoscopy for a bleeding ulcer, or keep in hospital for up to three days?"
+gastro-316,Gastroenterology and liver,Send home an adult with mild acute pancreatitis from the emergency department?
+gastro-317,Gastroenterology and liver,"Seek transplant priority now for low oxygen from hepatopulmonary syndrome, or recheck first?"
+gastro-318,Gastroenterology and liver,"Accept this donor liver offer now, or wait for another?"
+gastro-319,Gastroenterology and liver,"Book straight to colonoscopy, see in clinic first, or answer with written advice?"
+gastro-320,Gastroenterology and liver,"Treat mild confusion from cirrhosis at home, or bring the patient in?"
+gastro-321,Gastroenterology and liver,Which test first when a patient with cirrhosis has unexplained low oxygen?
+gastro-322,Gastroenterology and liver,"Sample, watch or remove a small lump under the stomach lining found at endoscopy?"
+gastro-323,Gastroenterology and liver,Order gene and immune tests when bowel inflammation starts before age six?
+gastro-324,Gastroenterology and liver,"Remove a growth at the bile duct opening by endoscope, operate or watch?"
+gastro-325,Gastroenterology and liver,"Give steroid pulses for liver graft rejection, or only raise the tacrolimus?"
+gastro-326,Gastroenterology and liver,"Add palliative care now for decompensated cirrhosis, even while transplant is being considered?"
+gastro-327,Gastroenterology and liver,Do an endoscopy or keep to comfort care when gut bleeding starts near the end of life?
+gastro-328,Gastroenterology and liver,Which next step when confusion keeps returning after a shunt (TIPS)?
+gastro-329,Gastroenterology and liver,Which follow-up before a patient leaves hospital after decompensated cirrhosis?
+gastro-330,Gastroenterology and liver,"Send home after a severe colitis flare, or stay until the next treatment is secured?"
 genera-001,General surgery and trauma,Go ahead with emergency surgery when the patient cannot consent and no family is found?
 genera-002,General surgery and trauma,Read this abdominal CT ahead of the queue for possible free air or bowel obstruction?
 genera-003,General surgery and trauma,Offer emergency abdominal surgery or comfort-focused care to a very frail older adult?
@@ -2924,7 +3132,6 @@ genera-133,General surgery and trauma,Delay bowel surgery to taper steroids or l
 genera-134,General surgery and trauma,Remove the colon or continue scope checks when colitis biopsies show dysplasia?
 genera-135,General surgery and trauma,"Stretch, widen or remove a narrowed bowel segment in Crohn's disease?"
 genera-136,General surgery and trauma,Is local removal through the anus enough for this early rectal cancer?
-genera-137,General surgery and trauma,Refer for surgery to remove peritoneal spread from colon cancer or continue drugs alone?
 genera-138,General surgery and trauma,Remove a segment or most of the colon for cancer in Lynch syndrome or with two tumors?
 genera-139,General surgery and trauma,Remove the bowel segment when a polyp taken out by scope contains cancer?
 genera-140,General surgery and trauma,"Close the temporary ileostomy early, on schedule or after chemotherapy ends?"
@@ -2975,7 +3182,6 @@ genera-184,General surgery and trauma,Re-operate when cancer is found in a gallb
 genera-185,General surgery and trauma,Resect bowel when heavy lower gut bleeding continues after scope and embolization?
 genera-186,General surgery and trauma,Screen an injured patient for risky alcohol use and counsel before discharge?
 genera-187,General surgery and trauma,Call the full trauma team or a smaller team from the ambulance report?
-genera-188,General surgery and trauma,Send a stable adult home from the emergency department after negative trauma scans?
 genera-189,General surgery and trauma,"Test for a hidden gullet tear after a penetrating neck wound, or watch?"
 genera-190,General surgery and trauma,Take off the collar or order MRI when an awake patient has a tender neck and normal CT?
 genera-191,General surgery and trauma,"Operate, scan or observe a penetrating neck wound?"
@@ -3042,6 +3248,28 @@ genera-251,General surgery and trauma,Give bowel cleansing with oral antibiotics
 genera-252,General surgery and trauma,"Drain, re-operate or give antibiotics alone for a deep abscess after abdominal surgery?"
 genera-253,General surgery and trauma,Stop preventive antibiotics when the wound is closed or continue after surgery?
 genera-254,General surgery and trauma,Return to surgery at once when pink fluid leaks from a belly wound days after surgery?
+genera-255,General surgery and trauma,Is the risk of a later hernia high enough to add mesh when closing a midline belly cut?
+genera-256,General surgery and trauma,"Is the leak risk low enough to leave out a drain, or pull it early, after pancreas surgery?"
+genera-257,General surgery and trauma,Is the risk of lasting stress or depression high enough to refer before leaving the trauma ward?
+genera-258,General surgery and trauma,Is the risk of another shooting or assault high enough to start a violence program before discharge?
+genera-259,General surgery and trauma,Is dehydration risk high enough to set up home fluids or early checks after a new ileostomy?
+genera-260,General surgery and trauma,Is infection risk high enough to use a vacuum dressing or leave the skin open after belly surgery?
+genera-261,General surgery and trauma,Is hidden spread likely enough to look inside the belly before pancreatic cancer surgery?
+genera-262,General surgery and trauma,"Watch a stable liver or spleen injury in ICU, a step-down bed or the ward?"
+genera-263,General surgery and trauma,Refer for a liver transplant when bowel cancer spread in the liver can never be removed?
+genera-264,General surgery and trauma,"Operate, rescan or look elsewhere when bedside ultrasound is normal but injury shock persists?"
+genera-265,General surgery and trauma,"Reoperate, continue or stop when organs keep failing after emergency abdominal surgery?"
+genera-266,General surgery and trauma,Operate here or transfer for emergency abdominal surgery at a small hospital?
+genera-267,General surgery and trauma,"Remove only the stone, or repair the gallbladder opening too, when a gallstone blocks the bowel?"
+genera-268,General surgery and trauma,"Needle, tube drain or surgery for a bacterial liver abscess?"
+genera-269,General surgery and trauma,"Remove a stuck rectal object at the bedside, under anesthesia or through the belly?"
+genera-270,General surgery and trauma,"Wait, repair or divert for an opening between the rectum and vagina?"
+genera-271,General surgery and trauma,Remove the bowel tumor first when colon cancer has spread but causes no blockage or bleeding?
+genera-272,General surgery and trauma,"Use robotic, laparoscopic or open surgery for a planned bowel cancer operation?"
+genera-273,General surgery and trauma,"Scan, examine again or send elsewhere when groin pain suggests a hernia but none is felt?"
+genera-274,General surgery and trauma,"X-ray, search again or close when the sponge or instrument count is wrong?"
+genera-275,General surgery and trauma,Send home the same day after keyhole appendix or gallbladder removal?
+genera-276,General surgery and trauma,"Plan frequent, standard or no follow-up scans after curative bowel cancer surgery?"
 geneti-001,Genetics and rare disease,Refer a boy for transplant or gene therapy at the first brain MRI change in adrenoleukodystrophy?
 geneti-002,Genetics and rare disease,"Bring in a newborn with an abnormal fat metabolism screen tonight, or repeat the sample as an outpatient?"
 geneti-003,Genetics and rare disease,Add fetal exome sequencing when ultrasound shows anomalies and the microarray is normal?
@@ -3258,7 +3486,7 @@ geneti-221,Genetics and rare disease,"Remove a growing liver adenoma in type I d
 geneti-222,Genetics and rare disease,Add yearly breast MRI to mammograms in a carrier of a moderate-risk gene such as CHEK2 or ATM?
 geneti-223,Genetics and rare disease,"Remove ovaries and tubes in a carrier of PALB2, BRIP1, RAD51C or RAD51D, and when?"
 geneti-224,Genetics and rare disease,Keep breast screening going in a gene carrier who is pregnant or breastfeeding?
-geneti-225,Genetics and rare disease,Biopsy the liver or use a stiffness scan when ferritin is very high in HFE disease?
+geneti-225,Genetics and rare disease,Biopsy the liver or use a stiffness scan when ferritin is above 1000 in HFE disease?
 geneti-226,Genetics and rare disease,Start blood removal in a well person with two C282Y copies and a mildly raised ferritin?
 geneti-227,Genetics and rare disease,Change treatment when a patient on maintenance cannot tolerate regular blood removal?
 geneti-228,Genetics and rare disease,Order a brain MRI in a well child with hereditary hemorrhagic telangiectasia?
@@ -3296,7 +3524,7 @@ geneti-259,Genetics and rare disease,"Admit for glucose before surgery, or allow
 geneti-260,Genetics and rare disease,Offer donor stem cell transplant to a teenager or adult with late-onset disease?
 geneti-261,Genetics and rare disease,Remove the gallbladder when ultrasound shows polyps or a thick wall in this disease?
 geneti-262,Genetics and rare disease,Start diazoxide choline for constant hunger in Prader-Willi syndrome?
-geneti-263,Genetics and rare disease,Start growth hormone before or after a sleep study in an infant with Prader-Willi syndrome?
+geneti-263,Genetics and rare disease,"Start growth hormone in an infant with Prader-Willi syndrome now, or settle sleep breathing first?"
 geneti-264,Genetics and rare disease,Go ahead with sedation for a scan or dental work in a child with Williams syndrome?
 geneti-265,Genetics and rare disease,Order irradiated blood for a newborn's heart surgery before 22q11.2 and T-cell results return?
 geneti-266,Genetics and rare disease,Treat low calcium by vein or by mouth in a newborn with 22q11.2 deletion?
@@ -3356,7 +3584,7 @@ geneti-319,Genetics and rare disease,Add a low-lysine diet to pyridoxine in a ch
 geneti-320,Genetics and rare disease,Screen a longer-surviving child with trisomy 18 or 13 for liver and kidney tumors?
 geneti-321,Genetics and rare disease,Start vigabatrin for an abnormal EEG before any seizure in a baby with tuberous sclerosis?
 geneti-322,Genetics and rare disease,"Use an mTOR drug, surgery or watching for a heart tumor in a newborn with tuberous sclerosis?"
-geneti-323,Genetics and rare disease,"Use everolimus, surgery or embolization for a growing brain or kidney tumor in tuberous sclerosis?"
+geneti-323,Genetics and rare disease,Use everolimus or embolization for a growing or bleeding kidney tumor in tuberous sclerosis?
 geneti-324,Genetics and rare disease,"Test for an inherited cause now, or store DNA, when a patient with cancer is close to death?"
 geneti-325,Genetics and rare disease,"Order RNA testing, family testing or both to settle a suspected splicing variant?"
 geneti-326,Genetics and rare disease,"Treat a low-fraction cancer gene variant in blood as inherited, or as a blood-cell clone?"
@@ -3369,6 +3597,27 @@ geneti-332,Genetics and rare disease,"Repeat brain, spine, eye and adrenal check
 geneti-333,Genetics and rare disease,"Hold, reduce or continue belzutifan when hemoglobin or oxygen level falls?"
 geneti-334,Genetics and rare disease,Move a young person with liver failure and hemolysis to a transplant center before copper tests return?
 geneti-335,Genetics and rare disease,Cut Wilson treatment when blood counts fall or numb feet appear years into therapy?
+geneti-336,Genetics and rare disease,Repair an enlarging artery aneurysm before it ruptures in vascular Ehlers-Danlos syndrome?
+geneti-337,Genetics and rare disease,Advise for or against pregnancy in a woman with vascular Ehlers-Danlos syndrome?
+geneti-338,Genetics and rare disease,Order Lynch gene testing for a person without cancer because relatives had bowel or womb cancer?
+geneti-339,Genetics and rare disease,Freeze eggs early in a woman who carries a fragile X premutation?
+geneti-340,Genetics and rare disease,Offer fetal testing in the next pregnancy when a child's variant was not found in either parent?
+geneti-341,Genetics and rare disease,Refer for heart transplant when the heart fails as part of a genetic disease of many organs?
+geneti-342,Genetics and rare disease,Plan birth at a metabolic center when an older sibling had a severe metabolic disorder?
+geneti-343,Genetics and rare disease,Start care planning while a young person with a progressive genetic disease is still stable?
+geneti-344,Genetics and rare disease,Start yearly breast screening early in a woman with neurofibromatosis type 1?
+geneti-345,Genetics and rare disease,"See a new genetics referral within days, in a routine visit, or answer with written advice?"
+geneti-346,Genetics and rare disease,Order a muscle gene panel after an attack of muscle breakdown?
+geneti-347,Genetics and rare disease,Which bleeding tests before surgery in a person with Noonan syndrome?
+geneti-348,Genetics and rare disease,Try trametinib for severe heart muscle thickening in an infant with Noonan syndrome?
+geneti-349,Genetics and rare disease,"Test cholestanol in a young person with early cataracts, lasting diarrhea or tendon lumps?"
+geneti-350,Genetics and rare disease,Give biotin and thiamine at once to a child with sudden confusion and deep brain changes on MRI?
+geneti-351,Genetics and rare disease,Start copper histidinate before gene results in a baby boy with possible Menkes disease?
+geneti-352,Genetics and rare disease,Offer gene therapy into the brain to a child with AADC deficiency?
+geneti-353,Genetics and rare disease,Start elamipretide in a person with Barth syndrome?
+geneti-354,Genetics and rare disease,Act on a gene finding from newborn genome screening when the baby looks well?
+geneti-355,Genetics and rare disease,Which step when a family cannot be reached after an urgent abnormal newborn screen?
+geneti-356,Genetics and rare disease,"Send a baby home after a first metabolic crisis, or wait until the home plan is secure?"
 geriat-001,Geriatrics and palliative care,"Choose surgery, stent, drain tube or drugs for bowel blockage in advanced cancer?"
 geriat-002,Geriatrics and palliative care,Start a low-dose opioid for breathlessness that persists after treating the cause?
 geriat-003,Geriatrics and palliative care,Add palliative care or hospice while a child still gets disease-directed treatment?
@@ -3380,7 +3629,7 @@ geriat-008,Geriatrics and palliative care,Add brain imaging or a lumbar puncture
 geriat-009,Geriatrics and palliative care,"Is new confusion delirium, dementia, or both?"
 geriat-010,Geriatrics and palliative care,Act on a positive EEG delirium alert in a quiet older ICU patient?
 geriat-011,Geriatrics and palliative care,Give an antipsychotic for dangerous agitation in ward delirium after calming measures fail?
-geriat-012,Geriatrics and palliative care,How likely is amnestic mild cognitive impairment to progress to Alzheimer dementia within five years?
+geriat-012,Geriatrics and palliative care,"Refer now or retest later, given the five-year risk of dementia in memory-type mild impairment?"
 geriat-013,Geriatrics and palliative care,Is it still safe for a person with dementia to live alone?
 geriat-014,Geriatrics and palliative care,Start a cholinesterase inhibitor for newly diagnosed mild dementia?
 geriat-015,Geriatrics and palliative care,Refer a frail older adult with early Alzheimer disease for anti-amyloid antibody treatment?
@@ -3471,7 +3720,6 @@ geriat-100,Geriatrics and palliative care,Search for a cause or accept progressi
 geriat-101,Geriatrics and palliative care,Add memantine as Alzheimer dementia becomes moderate to severe?
 geriat-102,Geriatrics and palliative care,Remove guns from the home of a person with dementia who objects?
 geriat-103,Geriatrics and palliative care,"Treat pneumonia in advanced dementia for cure, or for comfort?"
-geriat-104,Geriatrics and palliative care,"Continue, pause or stop an anti-amyloid antibody when MRI shows brain swelling or bleeding?"
 geriat-105,Geriatrics and palliative care,"Stop or lower a cholinesterase inhibitor when slow pulse, fainting or weight loss appears?"
 geriat-106,Geriatrics and palliative care,Give an antipsychotic for danger in dementia before the surrogate can be reached?
 geriat-107,Geriatrics and palliative care,Hide medicine in food for a person with dementia who refuses it?
@@ -3549,7 +3797,7 @@ geriat-178,Geriatrics and palliative care,Support a patient who plans to stop ea
 geriat-179,Geriatrics and palliative care,Which plan when a patient approved for aid in dying may soon lose swallowing or capacity?
 geriat-180,Geriatrics and palliative care,Screen an older adult with no complaints for memory problems at a yearly visit?
 geriat-181,Geriatrics and palliative care,Which risk factor plan should come first in mild cognitive impairment?
-geriat-182,Geriatrics and palliative care,How wide a search for treatable causes of mild memory loss?
+geriat-182,Geriatrics and palliative care,Which tests for treatable causes of new mild memory loss?
 geriat-183,Geriatrics and palliative care,"Which memory test when language, hearing or little schooling could distort the score?"
 geriat-184,Geriatrics and palliative care,Try a cholinesterase inhibitor for mild cognitive impairment?
 geriat-185,Geriatrics and palliative care,When to recheck someone with mild cognitive impairment?
@@ -3624,6 +3872,25 @@ geriat-253,Geriatrics and palliative care,Give vaginal estrogen to an older woma
 geriat-254,Geriatrics and palliative care,Use prompted toilet trips or pads as the main plan for a nursing home resident who leaks?
 geriat-255,Geriatrics and palliative care,"Advise a high-calorie drink, or richer food and shared meals, for an older adult losing weight?"
 geriat-256,Geriatrics and palliative care,"Keep searching for a cause of weight loss, or stop, in a very frail older adult?"
+geriat-257,Geriatrics and palliative care,"Plan a permanent care home move now, or allow more recovery time, after a disabling hospital stay?"
+geriat-258,Geriatrics and palliative care,"Call distant family to come now, or wait, when death may be only days away?"
+geriat-259,Geriatrics and palliative care,Agree limits on CPR and intensive care before hip fracture surgery when risk of death is high?
+geriat-260,Geriatrics and palliative care,Start grief support before the death when a caregiver's risk of prolonged grief looks high?
+geriat-261,Geriatrics and palliative care,Add extra opioid safeguards when a patient with serious illness is at risk of misuse or diversion?
+geriat-262,Geriatrics and palliative care,Add heel lifts and a preventive foam dressing for an inpatient at high risk of pressure injury?
+geriat-263,Geriatrics and palliative care,Offer palliative radiation when a patient may have only weeks to live?
+geriat-264,Geriatrics and palliative care,Send a hospice nurse tonight or guide by phone when a family reports new distress?
+geriat-265,Geriatrics and palliative care,"Ask every older patient in private about abuse, or only when signs raise concern?"
+geriat-266,Geriatrics and palliative care,Move an older adult without cooling somewhere cooler during a heat wave?
+geriat-267,Geriatrics and palliative care,Enroll a person with dementia who cannot consent in a research study?
+geriat-268,Geriatrics and palliative care,"Which public program for an older adult who needs nursing home level care: PACE, home waiver or nursing home?"
+geriat-269,Geriatrics and palliative care,"Accept a low memory test score from a hospital stay as dementia, or retest after recovery?"
+geriat-270,Geriatrics and palliative care,Try a drug or keep searching when a child with severe brain impairment cries without clear cause?
+geriat-271,Geriatrics and palliative care,Which help for severe anxiety or fear of dying in serious illness?
+geriat-272,Geriatrics and palliative care,Repeat taps or a long-term drain for belly fluid caused by cancer?
+geriat-273,Geriatrics and palliative care,"Stop routine vital signs, blood tests and monitors on the ward when a patient is dying?"
+geriat-274,Geriatrics and palliative care,Wean off oxygen in an unresponsive dying patient who looks comfortable?
+geriat-275,Geriatrics and palliative care,"Take a dying ward patient home today, or stay in hospital?"
 heart-001,"Heart, chest and vascular surgery","Offer a one-time aortic ultrasound to an older woman, or a man who never smoked?"
 heart-002,"Heart, chest and vascular surgery","Transfer a suspected ruptured aneurysm at once, or confirm it on CT locally first?"
 heart-003,"Heart, chest and vascular surgery",Does this abdominal CT angiogram show an aneurysm the vascular team should review now?
@@ -3725,7 +3992,7 @@ heart-100,"Heart, chest and vascular surgery",Choose a mechanical or a tissue va
 heart-101,"Heart, chest and vascular surgery","Enlarge a small aortic root at valve replacement, or fit a smaller valve?"
 heart-102,"Heart, chest and vascular surgery",Keep the patient's own valve when replacing an enlarged aortic root?
 heart-103,"Heart, chest and vascular surgery",Replace a mildly enlarged ascending aorta during surgery on a bicuspid valve?
-heart-104,"Heart, chest and vascular surgery",Which operation for a young adult needing aortic valve replacement who wants to avoid warfarin?
+heart-104,"Heart, chest and vascular surgery","Offer a pulmonary autograft (Ross operation) to a young adult, or fit a manufactured valve?"
 heart-105,"Heart, chest and vascular surgery","Open the chest, seal or watch when the aortic annulus tears during catheter valve placement?"
 heart-106,"Heart, chest and vascular surgery",Delay carotid surgery after a large stroke or bleeding into the stroke?
 heart-107,"Heart, chest and vascular surgery",Offer a procedure or drugs alone for a tight carotid narrowing with no symptoms?
@@ -3875,6 +4142,28 @@ heart-250,"Heart, chest and vascular surgery",Close a new dialysis fistula tonig
 heart-251,"Heart, chest and vascular surgery",Open surgery or catheter treatment for a blocked gut artery found on CT?
 heart-252,"Heart, chest and vascular surgery","Repair or watch an aneurysm of a kidney, liver or gut artery?"
 heart-253,"Heart, chest and vascular surgery",Stent or bypass narrowed gut arteries causing pain after meals and weight loss?
+heart-254,"Heart, chest and vascular surgery",Move a person waiting for heart surgery ahead of their planned date?
+heart-255,"Heart, chest and vascular surgery",Go ahead with open-heart surgery when the predicted risk of death or disability is high?
+heart-256,"Heart, chest and vascular surgery",Is survival likely enough to start heart-lung support (ECMO) when the heart fails after surgery?
+heart-257,"Heart, chest and vascular surgery",Is this baby's risk between single-ventricle operations low enough to go home?
+heart-258,"Heart, chest and vascular surgery","Offer esophagectomy, or chemoradiation alone, when predicted surgical risk is high?"
+heart-259,"Heart, chest and vascular surgery",Is a toe or forefoot amputation likely to heal without restoring blood flow first?
+heart-260,"Heart, chest and vascular surgery","Treat everyone's nose for staph before heart surgery, only carriers, or no one?"
+heart-261,"Heart, chest and vascular surgery",Bring back a patient with fever or breathlessness after lung or esophagus surgery?
+heart-262,"Heart, chest and vascular surgery","Transfer a cold, numb leg at once, or scan it at the local hospital first?"
+heart-263,"Heart, chest and vascular surgery",Scan the neck arteries before planned bypass surgery?
+heart-264,"Heart, chest and vascular surgery",Is calf pain in a young athlete a trapped knee artery rather than a muscle problem?
+heart-265,"Heart, chest and vascular surgery",Redo a bypass graft when flow measured before chest closure is poor?
+heart-266,"Heart, chest and vascular surgery","Is fluid or gas around an aortic graft infection, or normal healing?"
+heart-267,"Heart, chest and vascular surgery","Is a growing shadow at the staple line cancer come back, or scar?"
+heart-268,"Heart, chest and vascular surgery",Operate tonight or stabilize first when a newborn's lung veins are blocked?
+heart-269,"Heart, chest and vascular surgery",Open aortic bypass or stents for blocked aorta and iliac arteries?
+heart-270,"Heart, chest and vascular surgery","Remove, embolize, treat with drugs or watch a fungus ball in a lung cavity?"
+heart-271,"Heart, chest and vascular surgery",Remove or watch a lung malformation found before birth in a well baby?
+heart-272,"Heart, chest and vascular surgery","Refer esophagus removal to a high-volume center, or operate locally?"
+heart-273,"Heart, chest and vascular surgery",Take the chest drain out today or leave it after part of a lung is removed?
+heart-274,"Heart, chest and vascular surgery",Stop amiodarone at the first visit after atrial fibrillation from heart surgery?
+heart-275,"Heart, chest and vascular surgery",Which scan schedule after repair or drug treatment of an aortic dissection?
 hemato-001,Hematology and transfusion,Start all-trans retinoic acid before gene tests confirm suspected promyelocytic leukemia?
 hemato-002,Hematology and transfusion,Offer intensive chemotherapy or lower-intensity treatment to an older adult with acute myeloid leukemia?
 hemato-003,Hematology and transfusion,Change treatment when measurable residual disease is found while in remission?
@@ -3894,7 +4183,6 @@ hemato-016,Hematology and transfusion,Stop heparin and send antibody tests when 
 hemato-017,Hematology and transfusion,Which non-heparin anticoagulant to use while heparin-induced thrombocytopenia is confirmed?
 hemato-018,Hematology and transfusion,Observe or treat a child with very low platelets but only skin bruising?
 hemato-019,Hematology and transfusion,Which second-line treatment when platelets fall as steroids are tapered?
-hemato-020,Hematology and transfusion,Is the platelet count safe for an epidural in late pregnancy?
 hemato-021,Hematology and transfusion,Is a normal ferritin hiding iron deficiency in a patient with chronic inflammation or kidney disease?
 hemato-022,Hematology and transfusion,Switch from oral to intravenous iron?
 hemato-023,Hematology and transfusion,"Is a needle biopsy enough for a suspicious lymph node, or remove the whole node?"
@@ -3939,7 +4227,6 @@ hemato-063,Hematology and transfusion,Add a cell-lowering drug to phlebotomy and
 hemato-064,Hematology and transfusion,Give plasma to correct a mildly raised INR before a procedure in a patient who is not bleeding?
 hemato-065,Hematology and transfusion,Continue transfusions when a patient with advanced blood cancer moves to hospice care?
 hemato-066,Hematology and transfusion,Start exchange transfusion for new stroke signs in sickle cell disease before brain imaging is done?
-hemato-067,Hematology and transfusion,"Accept the software's suggested white cell types on a digital blood smear, or reclassify them?"
 hemato-068,Hematology and transfusion,Add blinatumomab in first remission of B-cell lymphoblastic leukemia when no residual disease is found?
 hemato-069,Hematology and transfusion,Add chemotherapy or gemtuzumab to tretinoin and arsenic for confirmed promyelocytic leukemia?
 hemato-070,Hematology and transfusion,"Go to donor transplant in first remission of acute myeloid leukemia, or finish treatment without it?"
@@ -4051,7 +4338,6 @@ hemato-175,Hematology and transfusion,Which treatment through pregnancy with thr
 hemato-176,Hematology and transfusion,Switch drug or treat the anemia when hemoglobin falls on ruxolitinib for myelofibrosis?
 hemato-177,Hematology and transfusion,Which change when polycythemia vera is not controlled or hydroxyurea is not tolerated?
 hemato-178,Hematology and transfusion,Admit a well-looking infant with fever and long-standing autoimmune neutropenia?
-hemato-179,Hematology and transfusion,Give growth factor when a new medicine has wiped out the neutrophils?
 hemato-180,Hematology and transfusion,"Accept a lifelong mildly low neutrophil count as Duffy-null, or investigate further?"
 hemato-181,Hematology and transfusion,"Refer a child with severe congenital neutropenia for transplant, or stay on growth factor?"
 hemato-182,Hematology and transfusion,Take the home antibiotic supply first or come straight in for fever on a complement blocker?
@@ -4060,7 +4346,6 @@ hemato-184,Hematology and transfusion,Start a complement blocker or keep watchin
 hemato-185,Hematology and transfusion,"Which complement blocker, or a switch, for paroxysmal nocturnal hemoglobinuria?"
 hemato-186,Hematology and transfusion,Give an extra complement blocker dose for new dark urine and falling hemoglobin on treatment?
 hemato-187,Hematology and transfusion,"Is a poor platelet rise after transfusion immune, and are matched platelets needed?"
-hemato-188,Hematology and transfusion,Give platelets for a brain bleed in a patient who takes aspirin or clopidogrel?
 hemato-189,Hematology and transfusion,Give platelets to prevent bleeding at a very low count after chemotherapy or transplant?
 hemato-190,Hematology and transfusion,Look for an inherited cause before treating long-standing low platelets as immune again?
 hemato-191,Hematology and transfusion,"Give plasma or concentrate before surgery in factor XI deficiency, or tranexamic acid alone?"
@@ -4128,6 +4413,29 @@ hemato-252,Hematology and transfusion,"Raise von Willebrand levels before a labo
 hemato-253,Hematology and transfusion,"Which cover for surgery in von Willebrand disease, and for how many days?"
 hemato-254,Hematology and transfusion,Start plasma exchange tonight for blurred vision or nosebleeds before the viscosity result?
 hemato-255,Hematology and transfusion,"Which first treatment for Waldenstrom macroglobulinemia, or keep watching?"
+hemato-256,Hematology and transfusion,Offer a trial of intensive care when new acute leukemia causes lung or kidney failure?
+hemato-257,Hematology and transfusion,Step up infection prevention before CAR-T infusion when long-lasting low counts look likely?
+hemato-258,Hematology and transfusion,"Give aspirin, an anticoagulant or neither when starting lenalidomide-type myeloma treatment?"
+hemato-259,Hematology and transfusion,"Start full-dose, lower-dose or skin-only steroids for new acute graft-versus-host disease?"
+hemato-260,Hematology and transfusion,Start a hypomethylating drug now or watch when myelodysplastic syndrome causes few symptoms?
+hemato-261,Hematology and transfusion,"Send home or admit an adult with a sickle cell pain crisis, given the chance of chest syndrome?"
+hemato-262,Hematology and transfusion,Start monthly red cell exchange in an adult whose sickle cell disease has damaged lungs or kidneys?
+hemato-263,Hematology and transfusion,"Treat a new leg vein clot at home, or admit?"
+hemato-264,Hematology and transfusion,Place a patient with new thrombotic thrombocytopenic purpura in ICU or on a monitored ward?
+hemato-265,Hematology and transfusion,Take a child with acute myeloid leukemia to donor transplant in first remission?
+hemato-266,Hematology and transfusion,Wait for blood counts to recover at home or in hospital after intensive leukemia chemotherapy?
+hemato-267,Hematology and transfusion,Send an adult with a typical sickle cell pain crisis to an infusion center or the emergency department?
+hemato-268,Hematology and transfusion,Transfuse a child with sickle cell disease or spherocytosis whose red cell production suddenly stops?
+hemato-269,Hematology and transfusion,Which first treatment for Castleman disease?
+hemato-270,Hematology and transfusion,"Start a purine drug now for hairy cell leukemia, or hold off when there is infection?"
+hemato-271,Hematology and transfusion,"Treat marginal zone lymphoma of the stomach with antibiotics alone, or add radiation?"
+hemato-272,Hematology and transfusion,"Prevent cytomegalovirus with letermovir after donor transplant, or test often and treat early?"
+hemato-273,Hematology and transfusion,"Restart childhood vaccines now, or wait, after a stem cell transplant?"
+hemato-274,Hematology and transfusion,"Test a healthy relative for a family clotting disorder before the pill, pregnancy or surgery?"
+hemato-275,Hematology and transfusion,"Start a bone-strengthening drug in new myeloma, and which one?"
+hemato-276,Hematology and transfusion,"Bring in palliative care when intensive leukemia treatment or transplant begins, or wait?"
+hemato-277,Hematology and transfusion,Give bridging treatment while CAR-T cells are being made?
+hemato-278,Hematology and transfusion,Which hemoglobin level should trigger regular clinic transfusion in chronic marrow failure?
 infect-001,Infectious disease,Start tuberculosis treatment before the diagnosis is confirmed?
 infect-002,Infectious disease,Stop tuberculosis drugs when liver enzymes rise during treatment?
 infect-003,Infectious disease,Release a tuberculosis patient from airborne isolation?
@@ -4180,7 +4488,7 @@ infect-050,Infectious disease,Which drug for gonorrhea when ceftriaxone cannot b
 infect-051,Infectious disease,Support breastfeeding for a parent with HIV and an undetectable viral load?
 infect-052,Infectious disease,Switch a suppressed patient from daily HIV pills to long-acting injections?
 infect-053,Infectious disease,"Start antibiotics for suspected ventilator pneumonia, and how broad?"
-infect-054,Infectious disease,Order same-day malaria testing for fever after travel to an endemic area?
+infect-054,Infectious disease,"Test for malaria here today, or send elsewhere tonight, for fever after travel to a malaria area?"
 infect-055,Infectious disease,Treat this malaria with IV artesunate or with oral tablets?
 infect-056,Infectious disease,Add antifungal cover when fever persists after 4 to 7 days of antibiotics in neutropenia?
 infect-057,Infectious disease,Screen this admission for Candida auris or carbapenem-resistant bacteria?
@@ -4297,7 +4605,6 @@ infect-167,Infectious disease,"Start antibiotics now in suspected endocarditis, 
 infect-168,Infectious disease,Which tests when endocarditis looks likely but blood cultures stay negative?
 infect-169,Infectious disease,"Add gentamicin, rifampin or both for staph infection of a prosthetic valve?"
 infect-170,Infectious disease,Which drug pair for enterococcal endocarditis?
-infect-171,Infectious disease,Pause the anticoagulant after a brain embolus from endocarditis?
 infect-172,Infectious disease,How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital?
 infect-173,Infectious disease,Send abdominal fluid for culture at the time of drainage or surgery?
 infect-174,Infectious disease,Treat a liver abscess as amebic or bacterial while tests are pending?
@@ -4431,6 +4738,28 @@ infect-301,Infectious disease,"Give antiparasitic drugs for brain cysts from por
 infect-302,Infectious disease,Give antiparasitic treatment for long-standing Chagas disease in an adult?
 infect-303,Infectious disease,Which ivermectin plan for overwhelming strongyloides when the gut is not absorbing?
 infect-304,Infectious disease,"Which treatment for a skin sore from leishmaniasis: watch, local or whole-body?"
+infect-305,Infectious disease,"Admit a patient with falciparum malaria who looks well, or treat at home?"
+infect-306,Infectious disease,Is return to hospital likely enough on home antibiotics to plan closer follow-up or another setting?
+infect-307,Infectious disease,Is a carrier of carbapenem-resistant bacteria at high enough risk to start a newer drug before cultures?
+infect-308,Infectious disease,Is the risk of an immune flare high enough to add prednisone when HIV drugs start during tuberculosis?
+infect-309,Infectious disease,Is the risk of heart infection after acute Q fever high enough to treat for about a year?
+infect-310,Infectious disease,Is recovery from severe infectious encephalitis likely enough to continue long intensive care?
+infect-311,Infectious disease,Is relapse likely enough after a first C. difficile infection to choose the longer fidaxomicin plan?
+infect-312,Infectious disease,"Admit a person who injects drugs with fever and no clear source, or send home?"
+infect-313,Infectious disease,Is a rising adenovirus level after stem cell transplant risky enough to start cidofovir?
+infect-314,Infectious disease,Scope the lungs for mold when a ventilated patient with flu or COVID-19 gets worse?
+infect-315,Infectious disease,Accept a kidney or liver from a donor with HIV for a candidate who has HIV?
+infect-316,Infectious disease,Seek phage therapy for an implant infection that antibiotics and surgery have not cured?
+infect-317,Infectious disease,Use a video infection specialist or transfer the patient for Staph aureus in the blood at a small hospital?
+infect-318,Infectious disease,Try a steroid or tuberculosis drugs for fever of unknown origin before a diagnosis is made?
+infect-319,Infectious disease,"Which drug combination for brucellosis, and for how long?"
+infect-320,Infectious disease,Extend babesiosis treatment beyond the usual course in a person with weak immunity?
+infect-321,Infectious disease,Start treatment for brain-eating ameba before proof in fast-worsening meningitis?
+infect-322,Infectious disease,"Take blood cultures from a feverish ward patient now, sample the likely source, or do both?"
+infect-323,Infectious disease,"Call the prescriber about this antibiotic order today, or leave it alone?"
+infect-324,Infectious disease,"Restart HIV drugs today, or test first, when a person returns after months without treatment?"
+infect-325,Infectious disease,Change the voriconazole dose or the drug after the first blood level?
+infect-326,Infectious disease,"Keep, simplify or stop HIV drugs when a person with HIV enters hospice?"
 medica-001,Medication safety and care transitions,Seek a second source when the admission medication list looks unreliable?
 medica-002,Medication safety and care transitions,Hold home blood pressure drugs in an acutely ill patient on admission?
 medica-003,Medication safety and care transitions,Give an essential home drug by another route when the patient cannot swallow tonight?
@@ -4472,7 +4801,6 @@ medica-039,Medication safety and care transitions,Stop a suspected drug when liv
 medica-040,Medication safety and care transitions,Query a daily methotrexate order before dispensing?
 medica-041,Medication safety and care transitions,Add an antidote or surgical review when a chemotherapy drug leaks from a vein?
 medica-042,Medication safety and care transitions,Go ahead with elective surgery in a patient still taking a GLP-1 drug?
-medica-044,Medication safety and care transitions,Which medicine to cut first in an older adult with falls and many drugs?
 medica-045,Medication safety and care transitions,Use continuous breathing monitoring for an inpatient starting strong opioids?
 medica-046,Medication safety and care transitions,"Allow a fentanyl patch or long-acting opioid, or first prove opioid tolerance?"
 medica-047,Medication safety and care transitions,Give methadone tonight when the clinic dose cannot be confirmed?
@@ -4486,14 +4814,11 @@ medica-054,Medication safety and care transitions,Order an HLA gene test before 
 medica-055,Medication safety and care transitions,Act on a new drug rash as a dangerous reaction needing urgent transfer?
 medica-056,Medication safety and care transitions,Call the rapid response team for a ward patient whose risk score is rising?
 medica-057,Medication safety and care transitions,Start sepsis treatment when a continuous monitor flags a patient nobody suspected?
-medica-058,Medication safety and care transitions,Which maintenance intravenous fluid for a child admitted to hospital?
 medica-059,Medication safety and care transitions,Query a child's dose that falls outside the usual range for weight?
 medica-060,Medication safety and care transitions,Which patients get a scarce drug first when supply cannot cover everyone?
 medica-061,Medication safety and care transitions,Give fluids and medicines by mouth instead of by vein during an intravenous fluid shortage?
 medica-062,Medication safety and care transitions,Substitute a different strength or product when the usual one is unavailable?
-medica-063,Medication safety and care transitions,Stop an oral anticoagulant before surgery with or without heparin cover?
 medica-065,Medication safety and care transitions,Stop a magnesium infusion and give calcium when a pregnant patient becomes drowsy?
-medica-066,Medication safety and care transitions,Raise an antiseizure drug dose as pregnancy lowers the blood level?
 medica-067,Medication safety and care transitions,"Continue, hold or replace a patient's medical cannabis in hospital?"
 medica-068,Medication safety and care transitions,Give a weekly or monthly injection that falls due during an acute illness?
 medica-069,Medication safety and care transitions,"Remove an unlisted skin patch found on admission, or leave it on?"
@@ -4628,7 +4953,6 @@ medica-197,Medication safety and care transitions,"Let a relative interpret toni
 medica-198,Medication safety and care transitions,Discharge today when the patient cannot repeat back the medicine plan?
 medica-199,Medication safety and care transitions,Hold the discharge when the patient or family says it is too soon?
 medica-200,Medication safety and care transitions,Change a man's long-term drug before he and his partner try for a baby?
-medica-201,Medication safety and care transitions,"Give a drug to raise milk supply, or rely on feeding support?"
 medica-202,Medication safety and care transitions,"Start isotretinoin, mycophenolate or valproate in a patient who could become pregnant?"
 medica-203,Medication safety and care transitions,"Treat fever or pain in pregnancy with acetaminophen, another drug or no drug?"
 medica-204,Medication safety and care transitions,Which antibiotic for a bladder infection in pregnancy?
@@ -4670,6 +4994,26 @@ medica-239,Medication safety and care transitions,Dispense an order that could b
 medica-240,Medication safety and care transitions,Drain and wash out the spinal fluid after a wrong drug was injected into the spine?
 medica-241,Medication safety and care transitions,"Give an antidote now, or watch, after a wrong drug or dose reached the patient?"
 medica-242,Medication safety and care transitions,Tell the patient about a drug error that reached them but seems to have done no harm?
+medica-243,Medication safety and care transitions,Is death within a year likely enough to start a care goals talk before discharge?
+medica-244,Medication safety and care transitions,Is loss of independence likely enough to choose a geriatric ward for an older inpatient?
+medica-245,Medication safety and care transitions,Is drug harm after discharge likely enough to arrange pharmacist follow-up at home?
+medica-246,Medication safety and care transitions,Is delirium likely enough to start a full prevention program for this new inpatient?
+medica-247,Medication safety and care transitions,Is kidney injury likely enough to avoid vancomycin with piperacillin-tazobactam?
+medica-248,Medication safety and care transitions,Is a severe low glucose at home likely enough to cut insulin or a sulfonylurea at discharge?
+medica-249,Medication safety and care transitions,Is a dangerous rhythm likely enough to need a heart-monitored bed before a QT drug starts?
+medica-250,Medication safety and care transitions,Is severe alcohol withdrawal likely enough to treat before symptoms start?
+medica-251,Medication safety and care transitions,Is the expected stay and risk enough to keep an inpatient order when a case reviewer objects?
+medica-252,Medication safety and care transitions,"Give an overdue vaccine before discharge, or leave it to the clinic?"
+medica-253,Medication safety and care transitions,"Blame cefepime for new confusion in a patient with weak kidneys, or look for another cause?"
+medica-254,Medication safety and care transitions,"Is lasting fever in a recovering patient from a drug, a hidden infection or another cause?"
+medica-255,Medication safety and care transitions,Give trimethoprim-sulfamethoxazole to a patient taking weekly methotrexate?
+medica-256,Medication safety and care transitions,Allow a short anti-inflammatory course for a patient on an ACE inhibitor and a water pill?
+medica-257,Medication safety and care transitions,Give meropenem to a patient whose seizures are controlled by valproate?
+medica-258,Medication safety and care transitions,Which line for a ward patient who needs vein access beyond a few days?
+medica-259,Medication safety and care transitions,"Continue, hold or unblind a study drug when a trial participant is admitted?"
+medica-260,Medication safety and care transitions,"Give a very costly drug during this stay, or arrange it at an infusion clinic?"
+medica-261,Medication safety and care transitions,Who qualifies for a long-term acute care hospital rather than a nursing facility?
+medica-262,Medication safety and care transitions,Tell a patient not to drive after starting an opioid or sedating drug in hospital?
 nephro-001,Nephrology,Send a patient with a sudden creatinine rise on outpatient labs to the emergency department today?
 nephro-003,Nephrology,"Is acute kidney injury prerenal, intrinsic or obstructive?"
 nephro-004,Nephrology,Start urgent dialysis tonight or continue medical treatment?
@@ -4920,6 +5264,30 @@ nephro-251,Nephrology,"Lower blood pressure alone, or also block complement, whe
 nephro-252,Nephrology,Start a complement inhibitor when kidney injury and low platelets worsen after delivery?
 nephro-253,Nephrology,"Stop the cancer drug alone, or add a complement inhibitor, for gemcitabine-linked kidney damage?"
 nephro-254,Nephrology,Stop the complement inhibitor once atypical hemolytic uremic syndrome is in remission?
+nephro-255,Nephrology,"Act when a computer model warns of coming acute kidney injury on the ward, or wait for creatinine?"
+nephro-256,Nephrology,"Place a tunneled dialysis catheter now, or expect recovery and keep the temporary one, after acute injury?"
+nephro-257,Nephrology,"Plan for dialysis, or put other illness first, when death is likelier than kidney failure?"
+nephro-258,Nephrology,Go ahead with heart surgery that may tip advanced kidney disease into dialysis?
+nephro-259,Nephrology,Start advance care planning and palliative care now in a dialysis patient likely to die within months?
+nephro-260,Nephrology,Step up care when a risk score predicts early loss of a stable-looking kidney transplant?
+nephro-261,Nephrology,"Refer for another transplant or dialysis planning now, as a kidney transplant slowly fails?"
+nephro-262,Nephrology,Plan a kidney biopsy as a day case or an overnight stay?
+nephro-263,Nephrology,"Start immune treatment in a child with IgA nephropathy, or watch, given the predicted risk of decline?"
+nephro-264,Nephrology,"List a frail older adult for a kidney transplant, build strength first, or stay on dialysis?"
+nephro-265,Nephrology,"Transfer tonight to a hospital with dialysis, or keep treating on site, when kidney failure worsens?"
+nephro-266,Nephrology,Treat peritonitis at home or in hospital in a patient on peritoneal dialysis?
+nephro-267,Nephrology,Which next step when adult focal segmental glomerulosclerosis does not respond to steroids?
+nephro-268,Nephrology,"Refer to a drug trial, or start an approved drug first, for glomerular disease that keeps progressing?"
+nephro-269,Nephrology,Start an ACE inhibitor or ARB for albumin in the urine in sickle cell disease?
+nephro-270,Nephrology,"Reopen the artery, or anticoagulate alone, when a kidney artery suddenly blocks?"
+nephro-271,Nephrology,"Offer a liver transplant alone, or liver and kidney together, when both organs are failing?"
+nephro-272,Nephrology,"Biopsy the kidney now, or treat HIV and watch, for heavy urine protein in newly found HIV?"
+nephro-273,Nephrology,How much fluid to replace when urine pours out after a urinary blockage is relieved?
+nephro-274,Nephrology,"Lower the target weight, or add a drug, for high blood pressure between dialysis sessions?"
+nephro-275,Nephrology,Change tenofovir when eGFR or phosphate falls in a person with HIV?
+nephro-276,Nephrology,"Stop, switch or continue a targeted drug when IgA nephropathy still leaks protein after a fair trial?"
+nephro-277,Nephrology,Lower the target weight at the first dialysis session after a hospital stay?
+nephro-278,Nephrology,"Move a young adult with a kidney transplant or on dialysis to adult care now, or wait?"
 neurol-001,Neurology and stroke,Bypass the nearest stroke hospital for a thrombectomy center when a large clot is suspected?
 neurol-002,Neurology and stroke,Add perfusion CT or MRI to select treatment when a stroke is found on waking or late?
 neurol-003,Neurology and stroke,Activate the thrombectomy team on a possible large vessel blockage on CT angiogram?
@@ -5052,7 +5420,6 @@ neurol-132,Neurology and stroke,Give lecanemab by home injection or by infusion 
 neurol-133,Neurology and stroke,Stop the anti-amyloid antibody after amyloid clears or dementia advances?
 neurol-134,Neurology and stroke,Tell a person with dementia the diagnosis when the family asks you not to?
 neurol-135,Neurology and stroke,Add givinostat to steroids in a boy with Duchenne?
-neurol-136,Neurology and stroke,Start a heart drug in a boy with Duchenne before the heart scan shows weakness?
 neurol-137,Neurology and stroke,"Stop, lower or continue steroids when a boy with Duchenne can no longer walk?"
 neurol-138,Neurology and stroke,Choose botulinum toxin or an oral drug for neck dystonia?
 neurol-139,Neurology and stroke,Try levodopa in a child with unexplained limb dystonia before tests are back?
@@ -5121,7 +5488,6 @@ neurol-201,Neurology and stroke,Keep looking for lung cancer when the first ches
 neurol-202,Neurology and stroke,Give human botulism immune globulin to a floppy infant before the stool test is back?
 neurol-203,Neurology and stroke,"Are new jerks in a hospital patient from a drug, kidney failure or seizures?"
 neurol-204,Neurology and stroke,Choose botulinum toxin or nerve surgery for one-sided face twitching (hemifacial spasm)?
-neurol-205,Neurology and stroke,Tell a person who acts out dreams about the future risk of Parkinson disease or dementia?
 neurol-206,Neurology and stroke,Replace potassium by mouth or by vein in sudden paralysis with low potassium?
 neurol-207,Neurology and stroke,"Change migraine prevention before a planned pregnancy, and when?"
 neurol-208,Neurology and stroke,"Start botulinum toxin, a CGRP-targeting drug or an oral drug for chronic migraine?"
@@ -5225,8 +5591,26 @@ neurol-305,Neurology and stroke,Are brief limb-shaking spells from poor blood fl
 neurol-306,Neurology and stroke,"Stop the second antiplatelet drug after about three weeks, or continue longer?"
 neurol-307,Neurology and stroke,Which first drug for trigeminal neuralgia?
 neurol-308,Neurology and stroke,Which step for unexplained white matter spots on an adult's brain MRI?
-neurol-309,Neurology and stroke,Choose everolimus or surgery for a growing brain tumor in tuberous sclerosis?
 neurol-310,Neurology and stroke,Continue trofinetide in Rett syndrome when diarrhea or weight loss appears?
+neurol-311,Neurology and stroke,Is this brain bleed likely enough to keep growing to need an ICU bed or transfer now?
+neurol-312,Neurology and stroke,Is long ventilator support likely enough in Guillain-Barre syndrome to do a tracheostomy early?
+neurol-313,Neurology and stroke,"Is decline likely to be fast enough to bring forward breathing, feeding and end-of-life plans?"
+neurol-314,Neurology and stroke,Is freedom from seizures likely enough to recommend removing the seizure focus?
+neurol-315,Neurology and stroke,Is later epilepsy likely enough to keep a seizure drug going after a first-week stroke seizure?
+neurol-316,Neurology and stroke,"Is bleeding risk low enough to give thrombolysis after recent surgery, injury or internal bleeding?"
+neurol-317,Neurology and stroke,Is a child's risk of lasting concussion symptoms high enough to refer to a specialist clinic early?
+neurol-318,Neurology and stroke,Is Parkinson disease advanced enough to add palliative care or move to hospice?
+neurol-319,Neurology and stroke,Is seizure risk low enough to stop continuous EEG after a short recording without seizures?
+neurol-320,Neurology and stroke,"Call a stroke alert for a hospital inpatient with sudden weakness, speech trouble or confusion?"
+neurol-321,Neurology and stroke,"Which slot suits a new neurology referral: same day, urgent, routine or advice only?"
+neurol-322,Neurology and stroke,"Which bed and how many checks after thrombolysis for a mild, stable stroke?"
+neurol-323,Neurology and stroke,"Is sudden memory loss with repeated questions a harmless spell, a stroke or a seizure?"
+neurol-324,Neurology and stroke,Continue or stop the statin after a lobar brain bleed?
+neurol-325,Neurology and stroke,How low to set the long-term blood pressure goal after a stroke or brain bleed?
+neurol-326,Neurology and stroke,"Move a teenager with childhood epilepsy to adult care now, or wait?"
+neurol-327,Neurology and stroke,Biopsy a nerve before strong immune treatment when vasculitis is suspected?
+neurol-328,Neurology and stroke,Search for hidden cancer after a stroke with no cause found?
+neurol-329,Neurology and stroke,Start aspirin for an old silent brain infarct found by chance on a scan?
 neuros-001,Neurosurgery and spine,"Remove, radiate or watch a meningioma found by chance?"
 neuros-002,Neurosurgery and spine,Screen close relatives of a patient with a ruptured brain aneurysm using a vessel scan?
 neuros-003,Neurosurgery and spine,Does this unruptured aneurysm carry enough rupture risk to repair it?
@@ -5268,7 +5652,7 @@ neuros-039,Neurosurgery and spine,Start clot-prevention heparin soon after a tra
 neuros-040,Neurosurgery and spine,Which treatment next when brain pressure rises despite sedation and head-up position?
 neuros-041,Neurosurgery and spine,Is the spinal fluid from a ventricular drain infected or only inflamed?
 neuros-042,Neurosurgery and spine,"Remove an infected shunt fully, or treat with the shunt in place?"
-neuros-043,Neurosurgery and spine,"Bring in a child with a shunt who has a new headache and vomiting, or watch at home?"
+neuros-043,Neurosurgery and spine,"Send a child with a shunt and new headache and vomiting to emergency now, or to clinic today?"
 neuros-044,Neurosurgery and spine,Is the shunt failing when the ventricles look unchanged on the scan?
 neuros-045,Neurosurgery and spine,Decompress an acute spinal cord injury within the first day?
 neuros-046,Neurosurgery and spine,Raise blood pressure with vasopressors in the first days after spinal cord injury?
@@ -5483,6 +5867,29 @@ neuros-254,Neurosurgery and spine,Brace or fix a seat-belt type flexion injury o
 neuros-255,Neurosurgery and spine,Fix an unstable spine fracture early in a patient with several severe injuries?
 neuros-256,Neurosurgery and spine,"Refer trigeminal neuralgia for surgery now, or try another drug first?"
 neuros-257,Neurosurgery and spine,Which treatment when trigeminal pain comes back after a procedure?
+neuros-258,Neurosurgery and spine,Is the risk of worsening low enough to keep a small traumatic brain bleed out of ICU?
+neuros-259,Neurosurgery and spine,Is the risk of delayed brain ischemia low enough to leave ICU early after aneurysm repair?
+neuros-260,Neurosurgery and spine,"Is surgery safe enough to remove a ruptured arteriovenous malformation, or is radiosurgery better?"
+neuros-261,Neurosurgery and spine,Is seizure freedom likely enough to offer resection when the MRI shows no cause?
+neuros-262,Neurosurgery and spine,Is expected survival long enough to offer open surgery for a brain metastasis?
+neuros-263,Neurosurgery and spine,Is breathing failure likely enough to intubate early after a high neck cord injury?
+neuros-264,Neurosurgery and spine,Is relief likely enough to offer another operation when pain persists after lumbar surgery?
+neuros-265,Neurosurgery and spine,Is the risk of early bleeding or swelling low enough to skip ICU after a planned craniotomy?
+neuros-266,Neurosurgery and spine,Is benefit likely enough to offer brain stimulation after a full Parkinson surgery workup?
+neuros-267,Neurosurgery and spine,Give a short course of tranexamic acid when repair of a ruptured aneurysm must wait?
+neuros-268,Neurosurgery and spine,"Lower high blood pressure before a ruptured aneurysm is repaired, or leave it?"
+neuros-269,Neurosurgery and spine,"Transfer tonight, admit locally or book an urgent clinic for a brain mass on a first scan?"
+neuros-270,Neurosurgery and spine,Test blood and spinal fluid markers before biopsy of a pineal tumor in a child or teenager?
+neuros-271,Neurosurgery and spine,"Operate on a thoracic disc herniation that touches the spinal cord, or watch it?"
+neuros-272,Neurosurgery and spine,"Operate on a brain arachnoid cyst found in a child, or leave it alone?"
+neuros-273,Neurosurgery and spine,"Add bone morphogenetic protein to a lumbar fusion, or use bone graft alone?"
+neuros-274,Neurosurgery and spine,"Stop preventive antibiotics within a day of spine surgery, or continue while the drain stays in?"
+neuros-275,Neurosurgery and spine,"Send home the same day after one-level neck or lumbar surgery, or keep overnight?"
+neuros-276,Neurosurgery and spine,Treat again when an arteriovenous malformation is still open three years after radiosurgery?
+neuros-277,Neurosurgery and spine,Take off the collar when an older adult's odontoid fracture has not healed after three months?
+neuros-278,Neurosurgery and spine,Return to surgery for leftover tumor on the scan just after glioblastoma removal?
+neuros-279,Neurosurgery and spine,Advise when it is safe to drive again after brain tumor surgery?
+neuros-280,Neurosurgery and spine,"Restart a blood thinner after a traumatic brain bleed, and when?"
 nutrit-001,Nutrition and obesity medicine,Call the dietitian today after a positive malnutrition screen at admission?
 nutrit-002,Nutrition and obesity medicine,Delay major elective surgery to treat malnutrition first?
 nutrit-003,Nutrition and obesity medicine,Start tube feeding when a ward patient keeps eating less than half of meals?
@@ -5510,7 +5917,6 @@ nutrit-024,Nutrition and obesity medicine,Which feeding tube suits an adult who 
 nutrit-025,Nutrition and obesity medicine,"Stop feeds and scan for pain, fever or leaking after a new gastrostomy?"
 nutrit-026,Nutrition and obesity medicine,"Replace a gastrostomy that fell out at the bedside, or call for help?"
 nutrit-027,Nutrition and obesity medicine,Change tube feeding when the patient vomits or has a swollen belly?
-nutrit-028,Nutrition and obesity medicine,Add intravenous nutrition in the first ICU week when tube feeds fall short?
 nutrit-030,Nutrition and obesity medicine,Start tube feeding on the first day in a critically ill child?
 nutrit-031,Nutrition and obesity medicine,Start teduglutide in a patient with short bowel who needs intravenous support?
 nutrit-032,Nutrition and obesity medicine,Change the fat emulsion when a child on intravenous nutrition develops jaundice?
@@ -5733,6 +6139,26 @@ nutrit-250,Nutrition and obesity medicine,Treat for niacin lack before tests in 
 nutrit-251,Nutrition and obesity medicine,Treat unsteady walking after nitrous oxide use before vitamin B12 results return?
 nutrit-252,Nutrition and obesity medicine,"Give fat-soluble vitamins as usual tablets, water-mixable form or injection in poor fat absorption?"
 nutrit-253,Nutrition and obesity medicine,Stop a vitamin B6 product when a patient develops numb or burning feet?
+nutrit-254,Nutrition and obesity medicine,"Treat obesity actively now, or watch, when it has caused no illness yet?"
+nutrit-255,Nutrition and obesity medicine,"Operate locally, send to a high-volume center, or avoid surgery when predicted risk is high?"
+nutrit-256,Nutrition and obesity medicine,Is lasting diabetes remission likely enough to choose a bypass over a sleeve?
+nutrit-257,Nutrition and obesity medicine,Is early trouble unlikely enough to plan same-day discharge after sleeve surgery?
+nutrit-258,Nutrition and obesity medicine,Is survival likely long enough to place a gastrostomy during this hospital stay?
+nutrit-259,Nutrition and obesity medicine,"Is a baby with short bowel likely to wean locally, or is an intestinal rehabilitation center needed now?"
+nutrit-260,Nutrition and obesity medicine,Is relapse risk low enough to space out visits after weight is restored in anorexia?
+nutrit-261,Nutrition and obesity medicine,"Act on fast weight gain in a baby who is not yet overweight, or keep routine checks?"
+nutrit-262,Nutrition and obesity medicine,Offer weight-gain prevention counseling to a midlife woman whose weight is still healthy?
+nutrit-263,Nutrition and obesity medicine,Send a patient on home intravenous nutrition to hospital now for new fever or chills?
+nutrit-264,Nutrition and obesity medicine,Check a child's new nose feeding tube by stomach acid test or by X-ray?
+nutrit-265,Nutrition and obesity medicine,Which help when a patient on a nutrition plan runs out of food each month?
+nutrit-266,Nutrition and obesity medicine,Remove a stomach balloon early when vomiting or belly pain follows placement?
+nutrit-267,Nutrition and obesity medicine,"Admit, or stop the product and recheck, when a vitamin D overdose raises calcium?"
+nutrit-268,Nutrition and obesity medicine,"Run tube feeds all day, overnight or as separate meals?"
+nutrit-269,Nutrition and obesity medicine,Use a ready-made bag or a custom mix for adult intravenous nutrition?
+nutrit-270,Nutrition and obesity medicine,Check strength or body composition during fast weight loss on an obesity medicine?
+nutrit-271,Nutrition and obesity medicine,Which step when drinking rises in the years after gastric bypass?
+nutrit-272,Nutrition and obesity medicine,"Keep yearly checks at the surgery center, or hand over to primary care, two years after surgery?"
+nutrit-273,Nutrition and obesity medicine,"Send a patient home on new tube feeding, or to a skilled nursing facility?"
 obstet-001,Obstetrics and gynecology,What follows a positive HPV test with a normal or mildly abnormal smear?
 obstet-002,Obstetrics and gynecology,Sample the uterine lining in a patient under 45 with irregular bleeding?
 obstet-003,Obstetrics and gynecology,Which treatment for a patient bleeding very heavily from the uterus tonight?
@@ -6046,6 +6472,27 @@ obstet-311,Obstetrics and gynecology,Give antibiotics to prolong pregnancy when 
 obstet-312,Obstetrics and gynecology,Start labor now or wait when the waters break at term without contractions?
 obstet-313,Obstetrics and gynecology,Stay in hospital or go home when waters broke early and labor has not begun after 24 weeks?
 obstet-314,Obstetrics and gynecology,Take out the cervical stitch when the waters break before term?
+obstet-315,Obstetrics and gynecology,"Crossmatch blood and alert the hemorrhage team before this birth, or keep routine preparation?"
+obstet-316,Obstetrics and gynecology,Move a patient with preeclampsia to a higher-level hospital before birth?
+obstet-317,Obstetrics and gynecology,Give heparin after a vaginal birth when several smaller clot risks add up?
+obstet-318,Obstetrics and gynecology,"Start regular fetal testing late in pregnancy when risks such as age, obesity or IVF add up?"
+obstet-319,Obstetrics and gynecology,Plan birth at a higher-level maternity hospital when several maternal conditions add up?
+obstet-320,Obstetrics and gynecology,Support or advise against another pregnancy after uterine rupture or accreta with the uterus kept?
+obstet-321,Obstetrics and gynecology,"Start fertility treatment now, or wait for weight loss first, in severe obesity?"
+obstet-322,Obstetrics and gynecology,"Refer for a uterus transplant, or plan a gestational carrier, when there is no working womb?"
+obstet-323,Obstetrics and gynecology,Use iron tablets or iron by vein for iron deficiency anemia in pregnancy?
+obstet-324,Obstetrics and gynecology,Go straight to surgery for suspected ruptured ectopic pregnancy when blood pressure is falling?
+obstet-325,Obstetrics and gynecology,Agree to a planned cesarean that a patient asks for without a medical reason?
+obstet-326,Obstetrics and gynecology,Stop the hysteroscopy when the body has absorbed too much fluid?
+obstet-327,Obstetrics and gynecology,Look inside the abdomen or observe when an instrument goes through the womb wall?
+obstet-328,Obstetrics and gynecology,Treat worsening belly pain days after gynecologic laparoscopy as bowel injury until proven otherwise?
+obstet-329,Obstetrics and gynecology,"Drain, marsupialize or biopsy a swollen Bartholin gland?"
+obstet-330,Obstetrics and gynecology,Stretch with dilators or operate when the vagina is absent from birth?
+obstet-331,Obstetrics and gynecology,Cut an episiotomy as the baby's head is being born?
+obstet-332,Obstetrics and gynecology,Stop magnesium sooner than a full day after birth in severe preeclampsia?
+obstet-333,Obstetrics and gynecology,Lower or stop blood pressure tablets as readings fall in the weeks after birth?
+obstet-334,Obstetrics and gynecology,Stop antibiotics once the baby is born after a womb infection in labor?
+obstet-335,Obstetrics and gynecology,"Hand follow-up of low-risk endometrial cancer to primary care, or keep specialist visits?"
 oncolo-001,Oncology,Biopsy the first suspected metastasis or treat on scan appearances alone?
 oncolo-002,Oncology,Keep going with immunotherapy when the first scan shows growth but the patient feels better?
 oncolo-003,Oncology,"Refer for a clinical trial when standard treatment stops working, or take another path?"
@@ -6053,7 +6500,7 @@ oncolo-004,Oncology,Stop cancer treatment and move to hospice care?
 oncolo-005,Oncology,Give one radiation treatment or a longer course for a painful bone metastasis?
 oncolo-006,Oncology,Is a growing spot in a previously radiated brain area tumor regrowth or radiation damage?
 oncolo-007,Oncology,"Use focused radiation, whole-brain radiation, or a brain-active drug for new brain metastases?"
-oncolo-008,Oncology,Offer tamoxifen or an aromatase inhibitor to a high-risk woman who has never had breast cancer?
+oncolo-008,Oncology,Offer a preventive drug to a high-risk woman who has never had breast cancer?
 oncolo-009,Oncology,Add yearly breast MRI to screening mammography?
 oncolo-010,Oncology,Offer inherited gene testing to a person newly diagnosed with breast cancer?
 oncolo-011,Oncology,Give drug treatment before surgery for HER2-positive or triple-negative breast cancer?
@@ -6126,7 +6573,6 @@ oncolo-080,Oncology,Which treatment for metastatic pheochromocytoma or paragangl
 oncolo-081,Oncology,Which treatment to start first when a fast-growing neck mass is likely anaplastic thyroid cancer?
 oncolo-082,Oncology,Which chemotherapy to give with radiation for localized anal cancer?
 oncolo-083,Oncology,Which first drug treatment for metastatic or unresectable relapsed anal cancer?
-oncolo-084,Oncology,Operate again when gallbladder cancer is found by chance after gallbladder removal?
 oncolo-085,Oncology,Which first treatment for advanced biliary cancer once the bile duct is drained?
 oncolo-086,Oncology,Which second-line treatment for advanced biliary cancer after gemcitabine and cisplatin?
 oncolo-087,Oncology,Which treatment after complete removal of a bile duct or gallbladder cancer?
@@ -6205,7 +6651,7 @@ oncolo-159,Oncology,Which drug when endometrial cancer grows after platinum chem
 oncolo-160,Oncology,Which first drugs for metastatic or recurrent endometrial cancer?
 oncolo-161,Oncology,Which treatment after surgery for early endometrial cancer once the molecular class is known?
 oncolo-162,Oncology,Give nivolumab after chemoradiation and surgery for esophageal or junction cancer?
-oncolo-163,Oncology,"Plan surgery after chemoradiation, or chemoradiation alone, for esophageal squamous cancer?"
+oncolo-163,Oncology,"Plan surgery after drug or radiation treatment, or chemoradiation alone, for esophageal squamous cancer?"
 oncolo-164,Oncology,"Relieve swallowing trouble in incurable esophageal cancer with a stent, radiation or a tube?"
 oncolo-165,Oncology,Use immunotherapy without chemotherapy for operable mismatch repair-deficient stomach cancer?
 oncolo-166,Oncology,Which drug to add to first-line chemotherapy for advanced stomach or junction adenocarcinoma?
@@ -6339,6 +6785,28 @@ oncolo-293,Oncology,"Which treatment for cancer of unknown primary: site-guided,
 oncolo-294,Oncology,Give a hormone blocker or watch after surgery for low-grade endometrial stromal sarcoma?
 oncolo-295,Oncology,Which first treatment for metastatic uterine leiomyosarcoma?
 oncolo-296,Oncology,Radiate the groin or remove more nodes after a positive sentinel node in vulvar cancer?
+oncolo-297,Oncology,Is the risk of an emergency visit high enough to add extra checks during cancer treatment?
+oncolo-298,Oncology,Is expected survival long enough to join an early-phase drug trial?
+oncolo-299,Oncology,Is death within 30 days likely enough to leave out today's cancer treatment?
+oncolo-300,Oncology,Will an older adult live long enough to gain from chemotherapy after cancer surgery?
+oncolo-301,Oncology,Is relapse risk after radical hysterectomy for cervical cancer high enough to add radiation?
+oncolo-302,Oncology,Is a very small node-negative HER2-positive or triple-negative breast cancer risky enough for chemotherapy?
+oncolo-303,Oncology,Is a young child's fully removed stage I kidney tumor low enough risk to leave out chemotherapy?
+oncolo-304,Oncology,Is a high-risk molar pregnancy likely enough to turn into cancer to give preventive chemotherapy?
+oncolo-305,Oncology,Is severe tissue injury too likely to give radiation to a person with active scleroderma or lupus?
+oncolo-306,Oncology,"Give due non-live vaccines before, between or after cancer treatment cycles?"
+oncolo-307,Oncology,"How soon to see a new cancer referral: today, this week or as a routine visit?"
+oncolo-308,Oncology,"Bring in today a patient on immunotherapy who phones with vomiting, dizziness and deep tiredness?"
+oncolo-309,Oncology,Scan the brain in HER2-positive or triple-negative metastatic breast cancer without brain symptoms?
+oncolo-310,Oncology,Is a brighter MRI spot soon after glioblastoma chemoradiation true growth or a treatment effect?
+oncolo-311,Oncology,Use proton therapy instead of standard X-ray radiation for this patient?
+oncolo-312,Oncology,Which chemotherapy with surgery for osteosarcoma that has not spread?
+oncolo-313,Oncology,Change the drugs when surgery shows chemotherapy killed little of an osteosarcoma?
+oncolo-314,Oncology,Refer for engineered T-cell therapy when synovial sarcoma has spread?
+oncolo-315,Oncology,Dose chemotherapy by full body weight or cap it in a person with severe obesity?
+oncolo-316,Oncology,"Give this cancer drug at home, at a nearby clinic or at the cancer center?"
+oncolo-317,Oncology,Stop or continue immunotherapy after two years when metastatic lung cancer is controlled?
+oncolo-318,Oncology,"Move cancer follow-up to the family doctor, share it, or keep it in the cancer clinic?"
 ophtha-001,Ophthalmology,"Start patching or atropine drops now, or try glasses alone first in a child with a weak eye?"
 ophtha-002,Ophthalmology,Treat a painful red eye with haloes and vomiting as acute angle closure before the eye specialist arrives?
 ophtha-003,Ophthalmology,Remove the clear lens or make a laser iris opening for established angle closure?
@@ -6411,7 +6879,6 @@ ophtha-070,Ophthalmology,Recall urgently a patient with proliferative retinopath
 ophtha-071,Ophthalmology,Investigate a new drooping eyelid for nerve or muscle disease before planning surgery?
 ophtha-072,Ophthalmology,"Biopsy an eyelid lump that keeps returning, or treat it as a stye again?"
 ophtha-073,Ophthalmology,"Bring a patient with treated glaucoma back in weeks, in months or in a year?"
-ophtha-074,Ophthalmology,Ask for a dilated eye exam in an infant with suspected abusive head injury?
 ophtha-075,Ophthalmology,"Refer a preschool child after a failed vision or photo screen, or screen again?"
 ophtha-076,Ophthalmology,Which treatment for a weak eye first found after age seven?
 ophtha-077,Ophthalmology,"Step up, switch or taper when a child's weak eye stops improving?"
@@ -6549,7 +7016,7 @@ ophtha-208,Ophthalmology,Which operation when new-vessel glaucoma stays high on 
 ophtha-209,Ophthalmology,Which relief for a painful eye that can no longer see?
 ophtha-210,Ophthalmology,Which test shows whether raised optic nerves are truly swollen or only crowded or holding drusen?
 ophtha-211,Ophthalmology,Which operation when swollen optic nerves threaten sight despite medicine?
-ophtha-212,Ophthalmology,"Recheck fields and nerves within days, weeks or months while raised brain pressure is treated?"
+ophtha-212,Ophthalmology,"Recheck fields and nerves today, within days, weeks or months while raised brain pressure is treated?"
 ophtha-213,Ophthalmology,"Prescribe near-vision drops at age 45 to 60, or choose glasses or surgery?"
 ophtha-214,Ophthalmology,Which operation for severe nearsightedness in an adult who wants to stop wearing glasses?
 ophtha-215,Ophthalmology,Return to the operating room tonight for a laser flap that has moved or wrinkled?
@@ -6586,7 +7053,6 @@ ophtha-245,Ophthalmology,Start an immune drug with the first steroids for birdsh
 ophtha-246,Ophthalmology,Start steroids by mouth for sight-threatening uveitis before infection tests return?
 ophtha-247,Ophthalmology,"Treat an active toxoplasma patch in the retina, or let it settle?"
 ophtha-248,Ophthalmology,Treat one-sided uveitis with high eye pressure as a viral infection?
-ophtha-249,Ophthalmology,Do a spinal tap before treating syphilis in the eye as neurosyphilis?
 ophtha-250,Ophthalmology,Treat the eye alone or the whole body for uveitis at the back of the eye?
 ophtha-251,Ophthalmology,Wait for months without inflammation before cataract surgery in an eye with uveitis?
 ophtha-252,Ophthalmology,Stop adalimumab in a child whose joint-related uveitis has been quiet for two years?
@@ -6599,6 +7065,29 @@ ophtha-258,Ophthalmology,Inject both eyes on the same day?
 ophtha-259,Ophthalmology,Change the drug when fluid stays despite monthly injections?
 ophtha-260,Ophthalmology,Give the next macular injection on time after a recent stroke or heart attack?
 ophtha-261,Ophthalmology,Treat eye inflammation days after a macular injection as infection or as a drug reaction?
+ophtha-262,Ophthalmology,"Is the risk of a torn capsule high enough to change who does this cataract surgery, or where?"
+ophtha-263,Ophthalmology,Is Fuchs dystrophy likely enough to worsen after cataract surgery to add a graft now?
+ophtha-264,Ophthalmology,Is graft rejection likely enough to add immune-suppressing pills after a corneal graft?
+ophtha-265,Ophthalmology,Is this corneal ulcer likely enough to perforate to admit the patient tonight?
+ophtha-266,Ophthalmology,Is useful sight likely enough after a ruptured eye is closed to offer retinal surgery?
+ophtha-267,Ophthalmology,Is a child who isn't nearsighted yet at high enough risk to start prevention?
+ophtha-268,Ophthalmology,Is detachment risk high enough for preventive laser all round the retina in Stickler syndrome?
+ophtha-269,Ophthalmology,Is scarring risk high enough to add methotrexate injections at a first detachment repair?
+ophtha-270,Ophthalmology,Is blindness from glaucoma likely enough in this person's lifetime to justify filtering surgery?
+ophtha-271,Ophthalmology,Sample an eye melanoma for its gene risk class when it is treated?
+ophtha-272,Ophthalmology,"See a person with new distorted central vision within days, or at a routine visit?"
+ophtha-273,Ophthalmology,Send a person whose sight went dark for minutes and then returned to a stroke center today?
+ophtha-274,Ophthalmology,Which first test for a baby whose eyes wobble?
+ophtha-275,Ophthalmology,"Diagnose functional vision loss from positive signs, or keep testing?"
+ophtha-276,Ophthalmology,"Treat an optic pathway tumor in a child, or watch?"
+ophtha-277,Ophthalmology,"Prescribe glasses for a young child's farsightedness, or watch?"
+ophtha-278,Ophthalmology,"Operate, laser or live with floaters that keep bothering someone?"
+ophtha-279,Ophthalmology,"Inject or watch new vessels under the macula in severe myopia, old scars or inflammation?"
+ophtha-280,Ophthalmology,Which next step when the corneal surface keeps tearing open on waking?
+ophtha-281,Ophthalmology,"Rebuild the eye surface with stem cells, or protect it, after a burn or disease destroys them?"
+ophtha-282,Ophthalmology,Keep giving vigabatrin when eye tests are worse or can't be done?
+ophtha-283,Ophthalmology,"Bring a patient in the day after routine cataract surgery, or phone instead?"
+ophtha-284,Ophthalmology,"Hand stable glaucoma care to an optometrist, or keep it in the specialist clinic?"
 orthop-001,Orthopedics and sports medicine,"Start a growth medicine for a child with achondroplasia, and by daily or weekly injection?"
 orthop-002,Orthopedics and sports medicine,Use aspirin or a stronger blood thinner to prevent clots after hip or knee replacement?
 orthop-003,Orthopedics and sports medicine,Send the patient home the same day after hip or knee replacement?
@@ -6610,7 +7099,6 @@ orthop-008,Orthopedics and sports medicine,Stop all weight-bearing and get an MR
 orthop-009,Orthopedics and sports medicine,Hold an athlete with low energy intake out of training after a stress fracture?
 orthop-010,Orthopedics and sports medicine,"Offer surgery now, or a splint or steroid injection first, for carpal tunnel syndrome?"
 orthop-011,Orthopedics and sports medicine,Start a child abuse evaluation for a fracture in a child under three?
-orthop-012,Orthopedics and sports medicine,"Aspirate this feverish child's painful hip tonight, or watch for transient synovitis?"
 orthop-013,Orthopedics and sports medicine,Switch a child with bone infection from intravenous to oral antibiotics now?
 orthop-014,Orthopedics and sports medicine,Explore the artery when a child's hand is pink but pulseless after elbow fracture reduction?
 orthop-015,Orthopedics and sports medicine,"Pin a displaced child's elbow fracture tonight, or safely wait until morning?"
@@ -6847,6 +7335,29 @@ orthop-245,Orthopedics and sports medicine,"Splint, inject or operate for thumb-
 orthop-246,Orthopedics and sports medicine,Which first treatment for arthritis at the base of the thumb?
 orthop-247,Orthopedics and sports medicine,"Order MRI, or biopsy, to tell a cancer fracture from an osteoporotic one?"
 orthop-248,Orthopedics and sports medicine,Operate when an osteoporotic spine fracture causes leg weakness or keeps collapsing?
+orthop-249,Orthopedics and sports medicine,Is early death or confusion likely enough to put a hip fracture patient under shared geriatric care?
+orthop-250,Orthopedics and sports medicine,Is survival likely long enough to justify a durable implant for a limb broken by cancer?
+orthop-251,Orthopedics and sports medicine,"Is the tendon likely enough to heal to offer repair of a large, long-standing cuff tear?"
+orthop-252,Orthopedics and sports medicine,Is a nailed shin fracture unlikely enough to heal that repeat surgery should be planned early?
+orthop-253,Orthopedics and sports medicine,Is lasting pain after knee replacement likely enough to change the plan before surgery?
+orthop-254,Orthopedics and sports medicine,Is a facility stay likely enough after joint replacement to arrange it before surgery?
+orthop-255,Orthopedics and sports medicine,Move a patient up the waiting list for hip or knee replacement?
+orthop-256,Orthopedics and sports medicine,"Keep a hip fracture patient at a small hospital, or transfer for faster surgery?"
+orthop-257,Orthopedics and sports medicine,Send a collarbone pushed behind the breastbone straight to a center with chest surgeons?
+orthop-258,Orthopedics and sports medicine,Cut a young pitcher's throwing or rest for months to prevent arm injury?
+orthop-259,Orthopedics and sports medicine,"Needle a red, swollen elbow bursa before treating it as infected?"
+orthop-260,Orthopedics and sports medicine,"Measure muscle pressures for a runner's tight, painful lower legs?"
+orthop-261,Orthopedics and sports medicine,"Watch, inject or scrape out a bone cyst in a child?"
+orthop-262,Orthopedics and sports medicine,"Rest, drill or graft a cartilage lesion of the ankle bone?"
+orthop-263,Orthopedics and sports medicine,Which first treatment for front knee pain without injury in an active person?
+orthop-264,Orthopedics and sports medicine,"Give antibiotic tablets for a red joint replacement wound, or test for deep infection first?"
+orthop-265,Orthopedics and sports medicine,"Lift movement limits early after hip replacement, or keep them for weeks?"
+orthop-266,Orthopedics and sports medicine,"Scan for early growth arrest after a growth plate fracture, or follow with X-rays?"
+orthop-267,Orthopedics and sports medicine,"Remove plates, nails or screws after the fracture has healed, or leave them in?"
+orthop-268,Orthopedics and sports medicine,Stop or wean the scoliosis brace as growth ends?
+orthop-269,Orthopedics and sports medicine,"Send home, to a rehabilitation hospital or to a nursing facility after hip fracture surgery?"
+orthop-270,Orthopedics and sports medicine,"Discharge a simple, stable fracture with self-care advice, or book a fracture clinic visit?"
+orthop-271,Orthopedics and sports medicine,Let an athlete sprint again after a hamstring strain?
 pathol-001,Pathology and laboratory,"Sign out this ambiguous mole-like lesion, or add gene tests or expert review first?"
 pathol-002,Pathology and laboratory,"Send amyloid tissue for mass spectrometry, or accept stain-based typing?"
 pathol-003,Pathology and laboratory,Report this hospital death to the medical examiner before any autopsy or release of the body?
@@ -7097,6 +7608,29 @@ pathol-249,Pathology and laboratory,Culture a urine sample when few or no white 
 pathol-250,Pathology and laboratory,Add a fentanyl test when the emergency urine drug screen is negative or lacks one?
 pathol-251,Pathology and laboratory,"Which newborn sample to test for drug exposure before birth, or none at all?"
 pathol-252,Pathology and laboratory,Report or recollect a urine drug sample that looks watered down or tampered with?
+pathol-253,Pathology and laboratory,Is transfusion likely enough during surgery to order blood group testing and a crossmatch beforehand?
+pathol-254,Pathology and laboratory,"List a weak HLA antibody as a reason to refuse donors, or keep the donor pool wider?"
+pathol-255,Pathology and laboratory,"Biopsy a deceased donor kidney before offering it, or judge it without a biopsy?"
+pathol-256,Pathology and laboratory,Keep sending blood in massive bleeding when survival now looks very unlikely?
+pathol-257,Pathology and laboratory,Add a liver scarring score and automatic second blood test to routine liver results?
+pathol-258,Pathology and laboratory,"Transfuse in sickle cell disease after a past delayed hemolytic reaction, and with preventive immune drugs?"
+pathol-259,Pathology and laboratory,Phone the obstetrician about a placenta finding that is likely to recur in the next pregnancy?
+pathol-260,Pathology and laboratory,Add a gene panel to the standard risk score in new myelodysplastic syndrome?
+pathol-261,Pathology and laboratory,"Take blood cultures from a stable inpatient with a new fever, or hold off?"
+pathol-262,Pathology and laboratory,Send a broad bacterial gene test when deep tissue cultures stay negative?
+pathol-263,Pathology and laboratory,"Approve, change or decline a costly send-out gene test order?"
+pathol-264,Pathology and laboratory,Block a repeat blood test ordered too soon after the last one?
+pathol-265,Pathology and laboratory,Lift an irradiated-blood requirement years after a transplant or purine drug?
+pathol-266,Pathology and laboratory,"Start stem cell collection today, add a mobilizing drug or wait when the count is low?"
+pathol-267,Pathology and laboratory,Arrange donor white cell transfusions for a life-threatening infection with no neutrophils?
+pathol-268,Pathology and laboratory,"Do this plasma exchange in the ICU, on a ward or in the outpatient unit?"
+pathol-269,Pathology and laboratory,Transfer first or start plasma for suspected thrombotic purpura when this hospital has no exchange machine?
+pathol-270,Pathology and laboratory,"Call a fast-growing pancreas neuroendocrine tumor well differentiated, or a carcinoma?"
+pathol-271,Pathology and laboratory,Report a testis tumor as pure seminoma when the blood alpha-fetoprotein is raised?
+pathol-272,Pathology and laboratory,Which tests to add when a baby has died suddenly and the autopsy looks normal?
+pathol-273,Pathology and laboratory,"Do a full autopsy for a likely overdose death, or an external exam with drug tests?"
+pathol-274,Pathology and laboratory,Which drug-target tests come first for advanced stomach cancer when the biopsy is small?
+pathol-275,Pathology and laboratory,Review outside slides here before major cancer treatment starts?
 pediat-001,Pediatrics and newborn care,Start medicine or parent training first in a preschool child with ADHD?
 pediat-002,Pediatrics and newborn care,Change ADHD medicine when a child on a stimulant eats poorly or grows slowly?
 pediat-003,Pediatrics and newborn care,"Diagnose autism in primary care now, or refer a child aged 18 to 72 months to a specialist?"
@@ -7398,6 +7932,29 @@ pediat-308,Pediatrics and newborn care,Report a teenager's sexual relationship b
 pediat-309,Pediatrics and newborn care,Which next step after a teenager's positive pregnancy test in clinic?
 pediat-310,Pediatrics and newborn care,"Advise locked storage, or removal, of guns kept in a child's home?"
 pediat-311,Pediatrics and newborn care,Order a cholesterol test in a healthy child at the preteen visit?
+pediat-312,Pediatrics and newborn care,"Take the breathing tube out of an extremely preterm baby today, or wait?"
+pediat-313,Pediatrics and newborn care,Act on a rising heart rate pattern score in a preterm baby who still looks well?
+pediat-314,Pediatrics and newborn care,Refer a preterm baby still on a ventilator near term to a specialist lung center?
+pediat-315,Pediatrics and newborn care,Offer heart-lung bypass (ECMO) or comfort care to a newborn with a severe diaphragm hernia?
+pediat-316,Pediatrics and newborn care,"Book a specialist development clinic for a baby leaving intensive care, or routine checks?"
+pediat-317,Pediatrics and newborn care,Give indomethacin on day one to an extremely preterm baby at high risk of a brain bleed?
+pediat-318,Pediatrics and newborn care,"Refer a child with repeated asthma attacks to a specialist, or adjust care in the clinic?"
+pediat-319,Pediatrics and newborn care,"Keep a baby born at 32 to 34 weeks in the local nursery, or move to a higher-level unit?"
+pediat-320,Pediatrics and newborn care,"Give a hospital teenager preventive heparin, or compression and early walking?"
+pediat-321,Pediatrics and newborn care,"Send a baby home between single-ventricle heart operations, or keep in hospital?"
+pediat-322,Pediatrics and newborn care,Admit and treat a young infant with suspected whooping cough before results return?
+pediat-323,Pediatrics and newborn care,Which breathing support first for a newborn with a known diaphragm hernia?
+pediat-324,Pediatrics and newborn care,Give fluid by nose tube or by vein to an infant with bronchiolitis who can't feed enough?
+pediat-325,Pediatrics and newborn care,"Do a partial exchange for a newborn with thick blood, or give fluid and watch?"
+pediat-326,Pediatrics and newborn care,"Give a blood thinner, or watch, for a clot around a newborn's umbilical or central line?"
+pediat-327,Pediatrics and newborn care,"Enroll a sick newborn in a trial in the first hours after birth, and how to ask?"
+pediat-328,Pediatrics and newborn care,Which oxygen target range for an extremely preterm baby on oxygen?
+pediat-329,Pediatrics and newborn care,Which comfort drugs before a planned breathing tube in a newborn?
+pediat-330,Pediatrics and newborn care,"Stop CPAP in a stable preterm baby near 32 weeks, or continue for longer?"
+pediat-331,Pediatrics and newborn care,"Change a preterm baby's umbilical line to a longer-lasting line, or keep it?"
+pediat-332,Pediatrics and newborn care,"Send a preterm baby home on nose tube feeds, or stay until all feeds are by mouth?"
+pediat-333,Pediatrics and newborn care,Who should lead care when a young person with medical complexity leaves pediatrics?
+pediat-334,Pediatrics and newborn care,"Send a well term newborn home one day after birth, or keep for a second day?"
 plasti-001,Plastic surgery and burns,Sample new fluid around a breast implant years after surgery?
 plasti-002,Plastic surgery and burns,Remove textured implants that cause no symptoms?
 plasti-003,Plastic surgery and burns,Order an ultrasound or MRI to look for silent rupture of silicone implants?
@@ -7612,7 +8169,6 @@ plasti-213,Plastic surgery and burns,Raise the dose of clot-preventing shots in 
 plasti-214,Plastic surgery and burns,Start burn fluids with a lower-volume or a higher-volume formula?
 plasti-215,Plastic surgery and burns,Which pain plan for an adult's daily burn dressing changes?
 plasti-216,Plastic surgery and burns,"Check eye pressure during fluid resuscitation of a patient with a burned, swollen face?"
-plasti-217,Plastic surgery and burns,"Titrate burn fluids with bedside computer software, or by a nurse-led protocol?"
 plasti-218,Plastic surgery and burns,Transfuse red cells at a low or a higher hemoglobin level in a burned adult?
 plasti-219,Plastic surgery and burns,Which rescue when a burned patient stays in shock despite far more fluid than planned?
 plasti-220,Plastic surgery and burns,"Offer a hand transplant, or prostheses, after loss of both hands?"
@@ -7628,10 +8184,9 @@ plasti-229,Plastic surgery and burns,"Release the ulnar nerve at the elbow in pl
 plasti-230,Plastic surgery and burns,Which treatment for a painful nerve lump in an amputation stump?
 plasti-231,Plastic surgery and burns,Re-explore tonight for numbness or weakness found just after hand or arm surgery?
 plasti-232,Plastic surgery and burns,Divert stool with a colostomy before a flap near the anus?
-plasti-233,Plastic surgery and burns,"Start sitting after pelvic flap surgery, or keep bed rest longer?"
 plasti-234,Plastic surgery and burns,Which step when a pressure wound flap opens or breaks down?
 plasti-235,Plastic surgery and burns,"Drain frostbite blisters, or leave them?"
-plasti-236,Plastic surgery and burns,What can still help severe frostbite when care starts more than a day after thawing?
+plasti-236,Plastic surgery and burns,Give iloprost for severe frostbite when care starts more than a day after thawing?
 plasti-237,Plastic surgery and burns,Which clot or vessel drug for a child with severe frostbite after rewarming?
 plasti-238,Plastic surgery and burns,Discharge a patient without housing whose frostbite is still healing?
 plasti-239,Plastic surgery and burns,"Cover bare skull after scalp cancer removal with a template, local flap or free flap?"
@@ -7647,6 +8202,28 @@ plasti-248,Plastic surgery and burns,Give a cyanide antidote or hyperbaric oxyge
 plasti-249,Plastic surgery and burns,Refer for an artificial lung (veno-venous ECMO) when smoke injury makes oxygen dangerously low?
 plasti-250,Plastic surgery and burns,Remove a breathing tube placed before transfer once the burned patient reaches the burn center?
 plasti-251,Plastic surgery and burns,"Leave loose skin in place, or remove it and cover the wounds, in toxic epidermal necrolysis?"
+plasti-252,Plastic surgery and burns,"Admit a mid-size burn to intensive care, or to the burn ward?"
+plasti-253,Plastic surgery and burns,"Operate early on a frail older adult's deep burn, or choose smaller surgery or dressings?"
+plasti-254,Plastic surgery and burns,Avoid an implant when the predicted chance of losing it is high?
+plasti-255,Plastic surgery and burns,Is clot risk high enough to continue preventive shots at home after belly flap breast surgery?
+plasti-256,Plastic surgery and burns,"Offer a long free flap operation to a frail older adult, or choose simpler cover?"
+plasti-257,Plastic surgery and burns,Start pressure garments and silicone before a scar thickens when a burn healed slowly?
+plasti-258,Plastic surgery and burns,Go ahead with optional surgery or a piercing in a person who forms keloids?
+plasti-259,Plastic surgery and burns,"Remove a child's very large birth mole in stages, or watch it?"
+plasti-260,Plastic surgery and burns,Sample again or remove the implant when fluid tests for lymphoma are unclear?
+plasti-261,Plastic surgery and burns,Treat a burn wound swab that grows bacteria when the wound looks clean?
+plasti-262,Plastic surgery and burns,Test for nasal staph and clear it before implant breast reconstruction?
+plasti-263,Plastic surgery and burns,"Stop antibiotics for an improving burn infection after a set course, or continue?"
+plasti-264,Plastic surgery and burns,"Keep a free flap patient in intensive care overnight, or send to a trained ward?"
+plasti-265,Plastic surgery and burns,"Space out hourly flap checks after the first days, or keep them hourly?"
+plasti-266,Plastic surgery and burns,Move to comfort care when a large burn stays open after weeks of full treatment?
+plasti-267,Plastic surgery and burns,Operate for comfort on a bleeding or smelly tumor wound that cannot be cured?
+plasti-268,Plastic surgery and burns,"Offer a face transplant, or more standard operations, after severe facial loss?"
+plasti-269,Plastic surgery and burns,"Follow a small burn by photo visits, or in clinic?"
+plasti-270,Plastic surgery and burns,"Review a burned child regularly until growth ends, or discharge once healed?"
+plasti-271,Plastic surgery and burns,Restart home oxygen after a person is burned while smoking on it?
+plasti-272,Plastic surgery and burns,"Redo a disappointing nose shape within months of rhinoplasty, or wait about a year?"
+plasti-273,Plastic surgery and burns,Offer nerve release surgery for chronic migraine that persists despite preventive drugs?
 primar-001,Primary care and prevention,Order a chest X-ray to look for pneumonia in an adult with acute cough?
 primar-002,Primary care and prevention,Withhold a live vaccine because of immune suppression or pregnancy?
 primar-003,Primary care and prevention,"Offer a pneumococcal vaccine now, and which product given past doses?"
@@ -7955,6 +8532,27 @@ primar-307,Primary care and prevention,Switch antibiotics or look for another ca
 primar-308,Primary care and prevention,"Treat vaginal itch or discharge by phone, or swab or examine first?"
 primar-309,Primary care and prevention,What next when vaginal itch goes on but the swabs are normal?
 primar-310,Primary care and prevention,"Advise stopping a daily multivitamin, vitamin E or beta carotene taken to prevent disease?"
+primar-311,Primary care and prevention,Enroll a patient in care management because a score predicts a hospital stay?
+primar-312,Primary care and prevention,Scope the bowel early when software flags falling blood counts before anemia appears?
+primar-313,Primary care and prevention,Is heart failure risk high enough to test an adult with diabetes or hypertension who feels well?
+primar-314,Primary care and prevention,Refer for fast cancer tests when several vague symptoms together raise the risk of cancer?
+primar-315,Primary care and prevention,Avoid or limit an opioid for acute pain when the risk of long-term use is high?
+primar-316,Primary care and prevention,Refer a well pregnant patient for counseling because her risk of depression is high?
+primar-317,Primary care and prevention,Which overdue preventive step comes first when one visit cannot cover them all?
+primar-318,Primary care and prevention,Look for atrial fibrillation in an older adult who feels well?
+primar-319,Primary care and prevention,"Ask every adult about drug use, or only when a clue appears?"
+primar-320,Primary care and prevention,Send an unwell adult with an infection from the clinic to hospital as possible sepsis?
+primar-321,Primary care and prevention,"Send a clinic patient who has just fainted to the emergency department, or assess here?"
+primar-322,Primary care and prevention,"Which visit for a new adult symptom phoned in: office, video, nurse advice or emergency?"
+primar-323,Primary care and prevention,Which tests first for new anemia with normal-sized red cells?
+primar-324,Primary care and prevention,Measure lipoprotein(a) once in an adult having a cholesterol test?
+primar-325,Primary care and prevention,"Appeal, switch or find another route when an insurer refuses a prescribed drug or scan?"
+primar-326,Primary care and prevention,Tell a clinic patient about a trial that seems to match the record?
+primar-327,Primary care and prevention,Give a short or a longer antibiotic course to a woman with a kidney infection treated at home?
+primar-328,Primary care and prevention,"Move blood pressure tablets to bedtime, or keep the morning dose?"
+primar-329,Primary care and prevention,"Answer a specialist referral by electronic consult, or book a visit?"
+primar-330,Primary care and prevention,Take a stable patient back from specialist follow-up into primary care?
+primar-331,Primary care and prevention,Certify a patient for home nursing or therapy under Medicare rules?
 psychi-001,Psychiatry and addiction,"Diagnose ADHD in a child now, or look for another cause of inattention first?"
 psychi-002,Psychiatry and addiction,Diagnose ADHD in an adult who was never diagnosed in childhood?
 psychi-003,Psychiatry and addiction,Choose a standard stimulant or another drug for ADHD?
@@ -8093,7 +8691,6 @@ psychi-138,Psychiatry and addiction,"Prescribe a stimulant, benzodiazepine or bu
 psychi-139,Psychiatry and addiction,"Order skin, blood and drug tests before treating a fixed belief of skin infestation?"
 psychi-140,Psychiatry and addiction,"Admit a patient with delusional jealousy or stalking beliefs, or treat in the community?"
 psychi-141,Psychiatry and addiction,Offer an antipsychotic to a patient sure of infestation who wants only skin treatment?
-psychi-142,Psychiatry and addiction,Screen an adult without symptoms for depression at a routine visit?
 psychi-143,Psychiatry and addiction,Check an ECG before starting or raising citalopram or escitalopram?
 psychi-144,Psychiatry and addiction,"Look for thyroid, sleep apnea, alcohol or drug causes before treating new depression?"
 psychi-145,Psychiatry and addiction,Order a drug-gene test before choosing or changing an antidepressant?
@@ -8204,6 +8801,28 @@ psychi-249,Psychiatry and addiction,Send a teenager with a substance use disorde
 psychi-250,Psychiatry and addiction,"Keep a teenager on buprenorphine long term, or taper once stable?"
 psychi-251,Psychiatry and addiction,Change the plan when a patient still smokes after several weeks of varenicline?
 psychi-252,Psychiatry and addiction,Admit a person using fentanyl with xylazine for a deep or spreading skin wound?
+psychi-253,Psychiatry and addiction,"Move to routine care when an early psychosis program ends, or keep specialist follow-up?"
+psychi-254,Psychiatry and addiction,Act now on diabetes and heart risk in a young person with psychosis before weight rises?
+psychi-255,Psychiatry and addiction,Follow a teenager in a mood clinic when a parent has bipolar disorder and symptoms have begun?
+psychi-256,Psychiatry and addiction,Start lithium when age and kidney tests suggest a high chance of later kidney disease?
+psychi-257,Psychiatry and addiction,Add suicide-focused care in schizophrenia or bipolar disorder when suicidal thoughts are denied?
+psychi-258,Psychiatry and addiction,Release a forensic hospital patient with past serious violence to the community under conditions?
+psychi-259,Psychiatry and addiction,Aim for full weight recovery or for quality of life in an adult ill with anorexia for many years?
+psychi-260,Psychiatry and addiction,Offer clozapine after one failed drug in first-episode psychosis when recovery looks unlikely?
+psychi-261,Psychiatry and addiction,Stop driving for a time after a manic or psychotic episode?
+psychi-262,Psychiatry and addiction,Screen an adult under 65 without symptoms for anxiety at a routine visit?
+psychi-263,Psychiatry and addiction,Take a person in crisis to a crisis stabilization unit or an emergency department?
+psychi-264,Psychiatry and addiction,Treat voices and lost time as a dissociative disorder or as psychosis?
+psychi-265,Psychiatry and addiction,"Start parent training, school support or ADHD medicine first for a defiant, disruptive child?"
+psychi-266,Psychiatry and addiction,Refer for an implanted vagus nerve stimulator after many depression treatments fail?
+psychi-267,Psychiatry and addiction,Add an app program or home brain stimulation to usual depression care?
+psychi-268,Psychiatry and addiction,"Send a patient to a distant psychiatric bed tonight, or treat here until one is closer?"
+psychi-269,Psychiatry and addiction,Offer supervised injectable opioid treatment after methadone and buprenorphine have failed?
+psychi-270,Psychiatry and addiction,Taper a long-term antipsychotic in an adult with intellectual disability and no psychosis?
+psychi-271,Psychiatry and addiction,Cut back to one antipsychotic when a stable patient takes two?
+psychi-272,Psychiatry and addiction,Discharge after opioid withdrawal care without starting a long-term medicine?
+psychi-273,Psychiatry and addiction,Which aftercare for a psychiatric inpatient likely to be readmitted within a month?
+psychi-274,Psychiatry and addiction,"Write a psychiatric advance directive now, or wait until the patient is more stable?"
 public-001,"Public health, travel and occupational medicine","Give live vaccines before starting immune-suppressing treatment, or start treatment now?"
 public-002,"Public health, travel and occupational medicine",Give a COVID-19 vaccine during this pregnancy?
 public-003,"Public health, travel and occupational medicine",Prescribe acetazolamide before this ascent?
@@ -8290,7 +8909,6 @@ public-087,"Public health, travel and occupational medicine",Tighten nonmedical 
 public-088,"Public health, travel and occupational medicine",Which vaccine schedule to follow for a child when AAP and CDC lists differ?
 public-089,"Public health, travel and occupational medicine",Which clot prevention for a long flight in a person at raised risk?
 public-090,"Public health, travel and occupational medicine",Let a patient take a long flight in the first weeks after a leg or lung clot?
-public-091,"Public health, travel and occupational medicine","Send someone in now for a worker collapsed in a tank, or wait for the rescue team?"
 public-092,"Public health, travel and occupational medicine",Send home or admit a worker revived after low oxygen or fumes in a confined space?
 public-093,"Public health, travel and occupational medicine",Seek a dengue vaccine abroad for a person moving to a high-dengue area?
 public-094,"Public health, travel and occupational medicine",Which patients to reach first when a pain or addiction clinic suddenly closes?
@@ -8302,7 +8920,7 @@ public-099,"Public health, travel and occupational medicine",Refer a young stone
 public-100,"Public health, travel and occupational medicine",Treat a positive tuberculosis blood test in a worker with silicosis?
 public-101,"Public health, travel and occupational medicine",Move a coal miner with early dust changes on X-ray to a low-dust job?
 public-102,"Public health, travel and occupational medicine",Give Ebola vaccine before a responder travels to an outbreak?
-public-103,"Public health, travel and occupational medicine",Move a home ventilator patient before a forecast power cut?
+public-103,"Public health, travel and occupational medicine",Which home patients on powered breathing or other devices to call or move first before a forecast power cut?
 public-104,"Public health, travel and occupational medicine",Release an unaccompanied child to an adult who comes forward after a disaster?
 public-105,"Public health, travel and occupational medicine",Tell people near a chemical plant release to stay indoors or leave?
 public-106,"Public health, travel and occupational medicine","Dialyze patients early before a storm, or send them to another city?"
@@ -8455,6 +9073,29 @@ public-252,"Public health, travel and occupational medicine","Keep a worker with
 public-253,"Public health, travel and occupational medicine",Take a nurse or hairdresser with cracked hand eczema off wet work?
 public-254,"Public health, travel and occupational medicine",Give yellow fever vaccine to a person with HIV or on an immune-suppressing drug?
 public-255,"Public health, travel and occupational medicine",Repeat yellow fever vaccine when the last dose was over ten years ago?
+public-256,"Public health, travel and occupational medicine",Which newcomers with a positive tuberculosis blood test get nurse-supported preventive treatment first?
+public-257,"Public health, travel and occupational medicine",Add a return-to-work coordinator early when an injured worker looks likely to stay off for long?
+public-258,"Public health, travel and occupational medicine","Set closer check-ups for a worker whose silicosis is likely to worsen fast, or keep the usual interval?"
+public-259,"Public health, travel and occupational medicine","Clear a driver, pilot or firefighter for duty after a heart attack or stent?"
+public-260,"Public health, travel and occupational medicine",Require a medical review before hot work for a worker at raised risk of heat illness?
+public-261,"Public health, travel and occupational medicine",Open surge beds or postpone planned operations when forecasts show a heavy respiratory virus wave?
+public-262,"Public health, travel and occupational medicine",Run catch-up vaccine clinics in an under-vaccinated community before measles arrives?
+public-263,"Public health, travel and occupational medicine",Send an outreach team to a person's home soon after an overdose they survived?
+public-264,"Public health, travel and occupational medicine",Vaccinate close contacts of a suspected smallpox case before laboratory proof?
+public-265,"Public health, travel and occupational medicine",Add antitoxin to antibiotics for suspected inhaled anthrax before blood cultures return?
+public-266,"Public health, travel and occupational medicine",Move a patient with proven Ebola or a similar infection to a regional special treatment center?
+public-267,"Public health, travel and occupational medicine",Let family visit a patient dying in strict isolation with a dangerous infection?
+public-268,"Public health, travel and occupational medicine","Bring home a traveler who is dying abroad, or arrange comfort care there?"
+public-269,"Public health, travel and occupational medicine",Start doxycycline for suspected Q fever in a farm or slaughter worker before blood tests return?
+public-270,"Public health, travel and occupational medicine","Chelate a lead worker with a high blood level, or stop the exposure and retest?"
+public-271,"Public health, travel and occupational medicine","Offer bird flu vaccine to farm, culling or laboratory workers before it spreads between people?"
+public-272,"Public health, travel and occupational medicine",Which hepatitis B vaccine schedule for a traveler leaving within a month?
+public-273,"Public health, travel and occupational medicine","Lift a boil-water notice now, or wait for more clean samples?"
+public-274,"Public health, travel and occupational medicine",Keep checking a retired miner or stone worker whose chest X-rays have stayed normal?
+public-275,"Public health, travel and occupational medicine",Close a beach or lake for high germ counts or an algae bloom?
+public-276,"Public health, travel and occupational medicine",Change workload first or offer counseling when a clinic team shows burnout?
+public-277,"Public health, travel and occupational medicine","Declare an injured worker fully recovered as far as possible and rate lasting impairment, or treat further?"
+public-278,"Public health, travel and occupational medicine",Which health details to give the employer after a fitness exam?
 pulmon-001,Pulmonology and sleep,Refer severe emphysema for endobronchial valves or lung volume reduction surgery?
 pulmon-002,Pulmonology and sleep,Admit an adult whose asthma attack has only partly improved after initial emergency treatment?
 pulmon-003,Pulmonology and sleep,Order a bronchoprovocation test when asthma is suspected but spirometry is normal?
@@ -8670,7 +9311,6 @@ pulmon-213,Pulmonology and sleep,"Watch a patient with a lung clot and stable bl
 pulmon-214,Pulmonology and sleep,"Dissolve, remove by catheter or support a pregnant patient with shock from a lung clot?"
 pulmon-215,Pulmonology and sleep,Give full anticoagulation to a frail older person with a lung clot and high bleeding risk?
 pulmon-216,Pulmonology and sleep,Which anticoagulant for a lung clot in a person with cirrhosis?
-pulmon-217,Pulmonology and sleep,Which treatment for a clot seen floating in the right heart on echo?
 pulmon-218,Pulmonology and sleep,Suction the clot out or drip clot-dissolving drug by catheter once a procedure is chosen?
 pulmon-219,Pulmonology and sleep,Use a direct oral anticoagulant for lung clot in a person with very high body weight?
 pulmon-220,Pulmonology and sleep,Order repeat CT or echo three months after a lung clot in a person who feels well?
@@ -8704,6 +9344,30 @@ pulmon-247,Pulmonology and sleep,Order a video sleep study or epilepsy monitorin
 pulmon-248,Pulmonology and sleep,"Treat adult sleepwalking with home safety alone, or add another treatment?"
 pulmon-249,Pulmonology and sleep,"Which sleep plan after a person walks, drives or eats asleep on a zolpidem-type drug?"
 pulmon-250,Pulmonology and sleep,Treat new shadows in both lungs in a person who vapes as vaping injury or as infection?
+pulmon-251,Pulmonology and sleep,Is readmission likely enough after a COPD flare-up to arrange extra home support before discharge?
+pulmon-252,Pulmonology and sleep,Is pulmonary fibrosis advanced enough to add palliative care now?
+pulmon-253,Pulmonology and sleep,Is early lung scarring likely enough to progress to start an antifibrotic before decline is proven?
+pulmon-254,Pulmonology and sleep,Is recovery likely enough in pulmonary fibrosis to offer intubation for sudden breathing failure?
+pulmon-255,Pulmonology and sleep,Is death risk from pleural infection high enough for step-down care and an early surgical opinion?
+pulmon-256,Pulmonology and sleep,Is risk still high enough on combination drugs to refer for lung transplant evaluation now?
+pulmon-257,Pulmonology and sleep,Is attack risk high enough to step up treatment when asthma feels controlled?
+pulmon-258,Pulmonology and sleep,Is cancer likely enough in a solid lung nodule to remove it without a biopsy first?
+pulmon-259,Pulmonology and sleep,Is lung risk high enough to delay or change planned non-lung surgery in a person with COPD?
+pulmon-260,Pulmonology and sleep,Is heart or stroke risk high enough to treat moderate or severe sleep apnea without sleepiness?
+pulmon-261,Pulmonology and sleep,Is a bigger bleed likely enough to admit a patient coughing up small amounts of blood?
+pulmon-262,Pulmonology and sleep,Scan a well relative of a person with familial pulmonary fibrosis?
+pulmon-263,Pulmonology and sleep,"Give mold prevention to every new lung recipient, or only when mold is found?"
+pulmon-264,Pulmonology and sleep,Bring in today a lung transplant recipient whose home breathing test has dropped?
+pulmon-265,Pulmonology and sleep,Fast-track a sleep test for a sleepy patient with a near-miss crash or safety-critical job?
+pulmon-266,Pulmonology and sleep,"Is a slowly growing lung cavity chronic aspergillosis, mycobacterial or other fungal infection, or cancer?"
+pulmon-267,Pulmonology and sleep,"Operate, give antifungal drugs or watch a fungal ball in an old lung cavity?"
+pulmon-268,Pulmonology and sleep,"Stop, continue or switch the antifungal after months of treatment for chronic lung aspergillosis?"
+pulmon-269,Pulmonology and sleep,Treat as bronchiolitis obliterans when spirometry falls after donor stem cell transplant?
+pulmon-270,Pulmonology and sleep,Refer for liver transplant because liver disease is causing low blood oxygen?
+pulmon-271,Pulmonology and sleep,Which treatment for an adult's windpipe that collapses on breathing out?
+pulmon-272,Pulmonology and sleep,"Stop, lower or keep methotrexate or infliximab when sarcoidosis has been quiet for a year?"
+pulmon-273,Pulmonology and sleep,"Wean a child off home oxygen by day first, or test overnight before stopping?"
+pulmon-274,Pulmonology and sleep,"Chase, rebook or close a missed follow-up CT for a lung nodule?"
 radiol-001,Radiology,Take out an abscess drain now that the output has fallen?
 radiol-002,Radiology,Does gas in the bowel wall on CT mean dying bowel that needs surgery now?
 radiol-003,Radiology,Drain infected blocked bile ducts by endoscopy or through the liver tonight?
@@ -8941,6 +9605,28 @@ radiol-236,Radiology,"Choose a port, arm line or tunneled line for months of vei
 radiol-237,Radiology,Offer embolization to a woman with fibroids who still hopes for pregnancy?
 radiol-238,Radiology,Place a vena cava filter before major surgery in a person with a past clot but none now?
 radiol-239,Radiology,Which treatment when a vena cava filter is full of clot?
+radiol-240,Radiology,Offer breast MRI when a mammogram-based software score puts a woman at high five-year risk?
+radiol-241,Radiology,Is lung cancer risk low enough after a clear screening CT to wait longer than a year?
+radiol-242,Radiology,Is liver reserve strong enough to radioembolize a whole lobe?
+radiol-243,Radiology,Is regrowth likely enough to add embolization before burning a medium-sized liver cancer?
+radiol-244,Radiology,"Is bleeding likely enough to take a liver biopsy through the neck vein, not the skin?"
+radiol-245,Radiology,Is survival likely enough to offer a rescue liver shunt when variceal bleeding will not stop?
+radiol-246,Radiology,"Is life expectancy long enough to drain cancer jaundice through the liver, or treat symptoms only?"
+radiol-247,Radiology,Is decline likely enough after an image-guided procedure to book an ICU or step-down bed?
+radiol-248,Radiology,Which patient goes first when two need emergency image-guided treatment and one team is on call?
+radiol-249,Radiology,"Transfer a bleeding patient for embolization, or operate here, when no team is on site?"
+radiol-250,Radiology,Which small bowel scan for a person with known Crohn's disease and new symptoms?
+radiol-251,Radiology,What next when colonoscopy could not reach the whole colon?
+radiol-252,Radiology,"Remove a small polyp seen on CT colonography now, or rescan later?"
+radiol-253,Radiology,Which scan for suspected bone infection around metalwork when MRI is blurred or unsafe?
+radiol-254,Radiology,Which scans still get iodinated contrast when supply runs short?
+radiol-255,Radiology,What to do when reading software flags an urgent finding the radiologist does not see?
+radiol-256,Radiology,Go ahead with a sugar PET when blood glucose is high on arrival?
+radiol-257,Radiology,Stop or stage a long X-ray guided procedure once skin dose passes the alert level?
+radiol-258,Radiology,Go ahead with lutetium when eGFR is low or a ureter is blocked?
+radiol-259,Radiology,Use MRI in place of CT for a young adult who needs years of repeat belly scans?
+radiol-260,Radiology,Stop yearly breast MRI in an older woman at high inherited risk?
+radiol-261,Radiology,"Send home the same day after a liver or kidney biopsy, or keep overnight?"
 rehabi-001,Rehabilitation medicine,"Is new pain in a residual limb coming from a nerve lump, infection or poor socket fit?"
 rehabi-002,Rehabilitation medicine,Does this patient have the mobility potential to justify a more advanced prosthetic knee?
 rehabi-003,Rehabilitation medicine,Which treatment first for phantom limb pain?
@@ -8995,7 +9681,6 @@ rehabi-051,Rehabilitation medicine,Which test comes first for a hot swollen thig
 rehabi-052,Rehabilitation medicine,Repeat the head CT when a brain injury patient stops progressing in rehab?
 rehabi-053,Rehabilitation medicine,Give a drug for agitation during recovery from brain injury?
 rehabi-054,Rehabilitation medicine,"Prescribe a manual, power-assist or power wheelchair?"
-rehabi-055,Rehabilitation medicine,Order MRI and stop running for an athlete with groin or shin pain and normal x-rays?
 rehabi-056,Rehabilitation medicine,"Which treatment for a raised, tight burn scar: pressure garment, silicone, injection or laser?"
 rehabi-057,Rehabilitation medicine,"Start moving or walking a patient soon after a skin graft, or keep the limb still?"
 rehabi-058,Rehabilitation medicine,Clear an athlete to return to contact sport after a concussion?
@@ -9090,7 +9775,6 @@ rehabi-147,Rehabilitation medicine,Treat sudden uncontrolled crying or laughing 
 rehabi-148,Rehabilitation medicine,Try a drug for loss of drive after brain injury or stroke when mood is not low?
 rehabi-149,Rehabilitation medicine,Which treatment for depression after a stroke or brain injury?
 rehabi-150,Rehabilitation medicine,"Return to work now, in stages or in a different role after stroke or brain injury?"
-rehabi-151,Rehabilitation medicine,Place a feeding tube in motor neuron disease before breathing strength falls further?
 rehabi-152,Rehabilitation medicine,Is sudden leg weakness in multiple sclerosis a new attack or a flare from heat or infection?
 rehabi-153,Rehabilitation medicine,"Add a wakefulness drug for fatigue in multiple sclerosis, or treat causes and train first?"
 rehabi-154,Rehabilitation medicine,Start dalfampridine for slow walking in multiple sclerosis?
@@ -9127,7 +9811,7 @@ rehabi-184,Rehabilitation medicine,Plan vaginal birth with early epidural or a p
 rehabi-185,Rehabilitation medicine,Continue baclofen and other spasm or nerve pain drugs in pregnancy and breastfeeding?
 rehabi-186,Rehabilitation medicine,"Turn a newly paralyzed patient more often, or lengthen the interval on a better mattress?"
 rehabi-187,Rehabilitation medicine,Send a paralyzed patient with a deep pressure wound and fever to hospital tonight?
-rehabi-188,Rehabilitation medicine,When to let a patient sit again after a sitting-bone wound has closed or had flap surgery?
+rehabi-188,Rehabilitation medicine,When to let a patient sit again after a sitting-bone wound has healed without surgery?
 rehabi-189,Rehabilitation medicine,"Which walking aid: cane, standard walker, wheeled walker or none?"
 rehabi-190,Rehabilitation medicine,Send to clinic therapy or teach a home program after knee replacement?
 rehabi-191,Rehabilitation medicine,"Stop therapy when progress stalls, or keep going?"
@@ -9177,7 +9861,6 @@ rehabi-234,Rehabilitation medicine,Stop or extend the blood thinner after a leg 
 rehabi-235,Rehabilitation medicine,Order x-rays when a confused brain injury patient guards or won't use a limb?
 rehabi-236,Rehabilitation medicine,Test pituitary hormones in a patient with fatigue months after brain injury?
 rehabi-237,Rehabilitation medicine,Refer for a shunt when ventricles look large months after brain injury?
-rehabi-238,Rehabilitation medicine,Stop the seizure-prevention drug a week after brain injury when no seizure has occurred?
 rehabi-239,Rehabilitation medicine,Which drug to prevent repeated sympathetic storming after brain injury?
 rehabi-240,Rehabilitation medicine,"Which way to keep a confused, climbing brain injury patient safe?"
 rehabi-241,Rehabilitation medicine,"Send a brain injury patient home with round-the-clock supervision, part-time checks or neither?"
@@ -9187,6 +9870,25 @@ rehabi-244,Rehabilitation medicine,Prescribe a scooter or a power wheelchair for
 rehabi-245,Rehabilitation medicine,"Which powered seat function to add: tilt, recline or seat lift?"
 rehabi-246,Rehabilitation medicine,"Move a dependent person at home with a lift, a sliding board or by hand?"
 rehabi-247,Rehabilitation medicine,Let a person with failing vision or thinking keep driving a power wheelchair?
+rehabi-248,Rehabilitation medicine,"Plan for independent walking, or a wheelchair-ready home, when a patient can't walk a week after stroke?"
+rehabi-249,Rehabilitation medicine,"Accept this patient to the rehab hospital today, or hold when a bounce back to acute care is likely?"
+rehabi-250,Rehabilitation medicine,Plan a long rehab stay early for a person who can't walk in the first week of Guillain-Barre?
+rehabi-251,Rehabilitation medicine,"Let a rehab inpatient walk alone in the room, or require staff help?"
+rehabi-252,Rehabilitation medicine,Is pressure wound risk high enough to order a special bed and cushion on day one of spinal cord rehab?
+rehabi-253,Rehabilitation medicine,"Settle on long-term catheter care, or wait for bladder recovery, in the first year after cord injury?"
+rehabi-254,Rehabilitation medicine,"Book early spasticity checks for a stroke patient likely to develop it, or wait for referral?"
+rehabi-255,Rehabilitation medicine,"Check for hidden awareness through eye movement before calling a silent, still patient unconscious?"
+rehabi-256,Rehabilitation medicine,"Add palliative care to rehab for advanced multiple sclerosis, Parkinson or muscle disease?"
+rehabi-257,Rehabilitation medicine,Refer a person with long-standing paralysis to an implanted spinal stimulator trial?
+rehabi-258,Rehabilitation medicine,Which help for a broken sleep pattern during brain injury rehab?
+rehabi-259,Rehabilitation medicine,Which first help for fatigue that lasts after a stroke or brain injury?
+rehabi-260,Rehabilitation medicine,Inject or needle a tender muscle knot for neck or shoulder pain that lasts?
+rehabi-261,Rehabilitation medicine,Taper a nerve pain drug after months of stable pain in spinal cord injury or stroke?
+rehabi-262,Rehabilitation medicine,"Keep strict arm limits after open heart surgery, or allow pain-free movement close to the body?"
+rehabi-263,Rehabilitation medicine,"Operate on a growing fluid cavity in the cord years after injury, or keep watching?"
+rehabi-264,Rehabilitation medicine,"Recall a person with long-standing paralysis for a yearly full review, or see only for problems?"
+rehabi-265,Rehabilitation medicine,Send a patient with a mild or moderate stroke home early with a home rehab team?
+rehabi-266,Rehabilitation medicine,"Fit a first artificial arm on a baby born without a hand, or wait?"
 rheuma-001,Rheumatology,Give antibiotics when joint fluid shows crystals and a very high white cell count?
 rheuma-002,Rheumatology,Treat a child's swollen knee as Lyme arthritis without draining it first?
 rheuma-003,Rheumatology,"Is a positive ANCA test true vasculitis, an infection or a drug effect?"
@@ -9266,7 +9968,7 @@ rheuma-076,Rheumatology,Biopsy the joint lining when a swollen joint fails antib
 rheuma-077,Rheumatology,Is a joint that hurts the day after a steroid injection infected or having a flare?
 rheuma-078,Rheumatology,Admit and treat as spread gonorrhea when joint pain comes with pustules and tendon pain?
 rheuma-079,Rheumatology,Drain an infected native joint by repeated needle aspiration or by surgery?
-rheuma-080,Rheumatology,Treat one hot joint in rheumatoid arthritis as a flare without aspirating it?
+rheuma-080,Rheumatology,Which first step for one hot joint in rheumatoid arthritis before calling it a flare?
 rheuma-081,Rheumatology,Which antibiotic should start before culture results in a suspected infected adult joint?
 rheuma-082,Rheumatology,Order whole-body PET-CT for fever of unknown origin after first tests find nothing?
 rheuma-083,Rheumatology,Try steroids for lasting unexplained fever before a diagnosis is made?
@@ -9292,7 +9994,6 @@ rheuma-102,Rheumatology,"Treat mild lung scarring without symptoms in rheumatic 
 rheuma-103,Rheumatology,Which next step when scleroderma lung disease worsens on mycophenolate?
 rheuma-104,Rheumatology,Keep methotrexate for joints after lung scarring is found in rheumatoid arthritis?
 rheuma-105,Rheumatology,Which treatment when UBA1-related disease (VEXAS) cannot come off steroids?
-rheuma-106,Rheumatology,Refer a person whose back pain began before age 45 to rheumatology?
 rheuma-107,Rheumatology,Refer a young adult with spondyloarthritis and a destroyed hip for replacement now?
 rheuma-108,Rheumatology,Which treatment helps when back pain persists but spondyloarthritis looks inactive?
 rheuma-109,Rheumatology,Take an anti-inflammatory drug every day or only when needed for axial spondyloarthritis?
@@ -9425,7 +10126,6 @@ rheuma-235,Rheumatology,Which bone drug first for a person on prednisone who alr
 rheuma-236,Rheumatology,"Stop, continue or switch the bone drug when prednisone ends?"
 rheuma-237,Rheumatology,Biopsy before treating ankle arthritis with tender red shin lumps and swollen chest nodes?
 rheuma-238,Rheumatology,Is arthritis of a few weeks a passing viral illness or early rheumatoid arthritis?
-rheuma-239,Rheumatology,Give steroids before the rheumatology visit for suspected new inflammatory arthritis?
 rheuma-240,Rheumatology,Start hydroxychloroquine for attacks of joint swelling that clear completely within days?
 rheuma-241,Rheumatology,Treat a person with rheumatoid antibodies and joint pain but no joint swelling?
 rheuma-242,Rheumatology,Search widely for cancer at the start of scleroderma?
@@ -9439,6 +10139,28 @@ rheuma-249,Rheumatology,Keep the ACE inhibitor when creatinine keeps rising in s
 rheuma-250,Rheumatology,Go ahead with pregnancy now in a woman with Takayasu arteritis?
 rheuma-251,Rheumatology,Open a narrowed kidney artery or manage with drugs in Takayasu arteritis with high blood pressure?
 rheuma-252,Rheumatology,Step up drugs when a scan shows artery change but the patient with Takayasu arteritis feels well?
+rheuma-253,Rheumatology,Give full immune treatment when ANCA vasculitis has already badly scarred the kidneys?
+rheuma-254,Rheumatology,Choose another plan over a TNF inhibitor when the risk of serious infection is high?
+rheuma-255,Rheumatology,"Prescribe a daily anti-inflammatory in rheumatoid arthritis despite heart, kidney or ulcer risk?"
+rheuma-256,Rheumatology,Start combined or targeted drugs first when new rheumatoid arthritis looks likely to damage joints early?
+rheuma-257,Rheumatology,Set frequent home blood pressure checks for early scleroderma at risk of kidney crisis?
+rheuma-258,Rheumatology,Offer a time-limited intensive care trial when lupus or vasculitis causes several organs to fail?
+rheuma-259,Rheumatology,Start combined immune drugs for anti-MDA5 dermatomyositis before the lungs worsen?
+rheuma-260,Rheumatology,"Refer for a kidney transplant now, or wait for lupus to quiet, after lupus causes kidney failure?"
+rheuma-261,Rheumatology,Is a painful red ear that spares the lobe an infection or relapsing polychondritis?
+rheuma-262,Rheumatology,Place an airway stent or step up immune drugs when relapsing polychondritis narrows the windpipe?
+rheuma-263,Rheumatology,Biopsy the bone in a child with suspected sterile bone inflammation?
+rheuma-264,Rheumatology,Which drug when sterile bone inflammation in a child persists on anti-inflammatory tablets?
+rheuma-265,Rheumatology,"Stop a TNF inhibitor when new numbness, weakness or vision loss appears?"
+rheuma-266,Rheumatology,"Move biologic infusions out of the hospital, or change to self-injection?"
+rheuma-267,Rheumatology,Admit an older adult who cannot walk because of a presumed gout or pseudogout attack?
+rheuma-268,Rheumatology,"Send home after first treatment for new severe vasculitis or lupus, or wait until follow-up is secured?"
+rheuma-269,Rheumatology,Order gene testing when lupus begins in early childhood?
+rheuma-270,Rheumatology,Add palliative care while still treating autoimmune lung disease that keeps worsening?
+rheuma-271,Rheumatology,"Which slot suits a new rheumatology referral: same day, urgent, routine or advice only?"
+rheuma-272,Rheumatology,Order heart MRI in myositis when troponin is raised but there are no heart symptoms?
+rheuma-273,Rheumatology,Which step when rheumatoid arthritis comes with a large spleen and low neutrophils?
+rheuma-274,Rheumatology,Which drug for hand osteoarthritis that flares with swollen finger joints?
 toxico-001,Toxicology and poisoning,"Send a caller reporting an acetaminophen dosing error to hospital, or monitor at home?"
 toxico-002,Toxicology and poisoning,"Rely on the treatment nomogram for this acetaminophen level, or treat or retest without it?"
 toxico-003,Toxicology and poisoning,Refer a patient with acetaminophen liver failure to a transplant center tonight?
@@ -9688,6 +10410,28 @@ toxico-248,Toxicology and poisoning,"Alkalinize the urine or dialyze for 2,4-D w
 toxico-249,Toxicology and poisoning,Shift to comfort care after a large paraquat overdose?
 toxico-250,Toxicology and poisoning,Give oxygen to a patient with paraquat poisoning whose oxygen level is falling?
 toxico-251,Toxicology and poisoning,"Verify a positive workplace urine opiate or amphetamine test, or accept a medical explanation?"
+toxico-252,Toxicology and poisoning,Is delayed brain injury likely enough to scan or keep a patient recovering from carbon monoxide?
+toxico-253,Toxicology and poisoning,Continue full treatment or turn to comfort care in deep coma after methanol poisoning?
+toxico-254,Toxicology and poisoning,Clear an adult for psychiatric care hours after a tricyclic overdose when the ECG looks normal?
+toxico-255,Toxicology and poisoning,ICU or monitored ward for an adult with mild signs after organophosphate exposure?
+toxico-256,Toxicology and poisoning,Is repeat overdose likely enough to start close outreach after a nonfatal opioid overdose?
+toxico-257,Toxicology and poisoning,Move a still-stable patient to a heart-lung support center after a large heart drug overdose?
+toxico-258,Toxicology and poisoning,Refer a paraquat survivor with scarring lungs for lung transplant?
+toxico-259,Toxicology and poisoning,Accept organs for transplant from a person who died of poisoning?
+toxico-260,Toxicology and poisoning,"Refer a young child for developmental help after a high blood lead, or follow at routine visits?"
+toxico-261,Toxicology and poisoning,Which home safety step before methadone or buprenorphine goes home with small children?
+toxico-262,Toxicology and poisoning,Test the children at home when a parent brings lead dust back from work?
+toxico-263,Toxicology and poisoning,"Start epinephrine, early ventilation and diazepam after a large hydroxychloroquine overdose?"
+toxico-264,Toxicology and poisoning,"Dialyze for long coma from phenobarbital poisoning, or continue repeat charcoal and support?"
+toxico-265,Toxicology and poisoning,Which action for a large apixaban or rivaroxaban overdose when nothing is bleeding?
+toxico-266,Toxicology and poisoning,"Treat a pale, cold finger after an accidental epinephrine injector stick, or warm it and watch?"
+toxico-267,Toxicology and poisoning,"Add a steroid or erythropoietin for sight loss after methanol, or standard treatment alone?"
+toxico-268,Toxicology and poisoning,Honor an existing do-not-resuscitate order after a deliberate overdose?
+toxico-269,Toxicology and poisoning,Wean high-dose insulin or the vasopressor first once shock from a heart drug overdose settles?
+toxico-270,Toxicology and poisoning,"Stop deferoxamine in iron poisoning, or continue into a second day?"
+toxico-271,Toxicology and poisoning,Stop bicarbonate once the QRS narrows after a tricyclic overdose?
+toxico-272,Toxicology and poisoning,Book heart follow-up when troponin was raised after carbon monoxide?
+toxico-273,Toxicology and poisoning,"Restart digoxin after recovery from toxicity, or manage without it?"
 urolog-001,Urology,Order inherited and tumor gene testing for a man with metastatic or high-risk prostate cancer?
 urolog-002,Urology,"Treat a child's urinary reflux with observation, daily antibiotics or surgery?"
 urolog-003,Urology,Repeat the resection within weeks for high-grade bladder cancer that has not reached muscle?
@@ -9823,7 +10567,6 @@ urolog-135,Urology,Embolize the kidney for fresh bleeding days after an injury?
 urolog-136,Urology,How to stop sudden bleeding from a kidney tumor tonight?
 urolog-137,Urology,What next when a treated kidney tumor still takes up dye after ablation?
 urolog-138,Urology,Operate on a kidney cancer with tumor clot in the main vein?
-urolog-139,Urology,"Remove the kidney in metastatic kidney cancer before drugs, after drugs or not at all?"
 urolog-140,Urology,Take out part or all of the kidney for a kidney cancer larger than 4 cm?
 urolog-141,Urology,Treat or watch a fatty benign kidney tumor that has not bled?
 urolog-142,Urology,Use focused radiation for a kidney cancer in someone unfit for surgery?
@@ -9944,3 +10687,27 @@ urolog-256,Urology,"Try without a catheter, or keep it until surgery, when reten
 urolog-257,Urology,"Admit after draining a very full bladder, or send home with a catheter?"
 urolog-258,Urology,"Go ahead with vasectomy, or pause, for a man who may want children later?"
 urolog-259,Urology,"Operate on, scan or watch a scrotum that is swelling after vasectomy?"
+urolog-260,Urology,"Is this low-risk prostate cancer safe to watch, or is there good reason to treat it now?"
+urolog-261,Urology,Order a tumor gene activity test when surveillance or treatment is a close call?
+urolog-262,Urology,"Give radiation soon after prostate removal for high-risk findings, or wait for PSA to rise?"
+urolog-263,Urology,Is the risk of return high enough for a course of bladder treatment after a first tumor is removed?
+urolog-264,Urology,Is bleeding likely enough to transfer a stable patient with a severe kidney injury?
+urolog-265,Urology,Send a patient to a kidney specialist before kidney cancer surgery because low eGFR is likely after it?
+urolog-266,Urology,Bring in the kidney team early for a boy with valves because kidney failure is likely?
+urolog-267,Urology,"Order regular scans, or teach self-exam only, when ultrasound shows tiny calcium specks in a testis?"
+urolog-268,Urology,Go ahead with prostate surgery when the bladder may be too weak to empty afterwards?
+urolog-269,Urology,List for kidney transplant now when low-risk prostate cancer is under surveillance?
+urolog-270,Urology,Test or repair the bladder before kidney transplant in a person with past bladder disease?
+urolog-271,Urology,Which first step for fever or rising creatinine in the weeks after bladder removal?
+urolog-272,Urology,Transfer a patient with Fournier gangrene before or after the first operation?
+urolog-273,Urology,Which next step when a newborn keeps bleeding after circumcision?
+urolog-274,Urology,"Which visit does a new urology referral need: this week, within weeks, routine or advice only?"
+urolog-275,Urology,"Order tests for blood in the semen, or reassure?"
+urolog-276,Urology,Offer inherited gene testing to a person with kidney cancer?
+urolog-277,Urology,Treat the enlarged prostate at the same time as removing a bladder stone?
+urolog-278,Urology,"Close an open bladder in the first days of life, or plan a later closure?"
+urolog-279,Urology,"Operate on a hole between bowel and bladder, or manage it without surgery?"
+urolog-280,Urology,Stop one of two prostate drugs once urinary symptoms have settled?
+urolog-281,Urology,Repeat the full workup when microscopic blood continues after a clear first evaluation?
+urolog-282,Urology,Send a patient home the same day after keyhole kidney stone surgery?
+urolog-283,Urology,"Home with routine visits, home with close checks, or a care facility after bladder removal?"

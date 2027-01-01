@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/toxicology-and-poisoning.md)
 
-**249 decisions across 64 clinical problems.** Open a problem to see its decisions, in order of care.
+**271 decisions across 67 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 43 · 🔺 AI informs, physician decides: 206
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 49 · 🔺 AI informs, physician decides: 222
 
-AI could help a physician with 245 of these. The other 4 rest on human judgment.
+AI could help a physician with 266 of these. The other 5 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -47,7 +47,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Refer a patient with acetaminophen liver failure to a transplant center tonight?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* transfer now / call the center and recheck in hours / continue local care
 - *It depends on:* blood pH, lactate, INR trend, creatinine, encephalopathy grade, phosphate
 - *AI today:* Validated tools
@@ -178,7 +178,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Antidepressant overdose</b> (5)</summary>
+<summary><b>Antidepressant overdose</b> (7)</summary>
 
 **🔺 Send to hospital a well young child who may have swallowed one tricyclic tablet?**
 
@@ -192,7 +192,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a well-looking patient after bupropion overdose to watch for late seizures?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* monitored admission / extended emergency observation / discharge to psychiatric care
 - *It depends on:* slow-release product, time since ingestion, tremor or agitation, heart rate, QRS width, seizure history
 - *AI today:* Early research
@@ -202,13 +202,23 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Keep on a heart monitor overnight after a citalopram or venlafaxine overdose with few symptoms?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* overnight monitored bed / several hours with repeat ECG then psychiatric care / ICU
 - *It depends on:* drug and release type, amount, QT and QRS trend, time since ingestion, seizure, potassium and magnesium
 - *AI today:* Early research
 - *Guidance to check:* America's Poison Centers: selective serotonin reuptake inhibitor poisoning; Local policy
 - *Documents:* [Selective serotonin reuptake inhibitor poisoning: An evidence-based consensus guideline for…](https://doi.org/10.1080/15563650701285289) (2007)
 - <sub>`toxico-076`, reviewed by an AI specialist</sub>
+
+**🔺 Clear an adult for psychiatric care hours after a tricyclic overdose when the ECG looks normal?**
+
+- *When:* Risk and prognosis
+- *Options:* clear after a set watch with a normal repeat ECG / overnight monitored bed / ICU
+- *It depends on:* hours since ingestion, QRS and QT trend, heart rate, alertness, seizure, amount and other drugs taken
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [QRS interval in tricyclic antidepressant overdosage: inaccuracy as a toxicity indicator in…](https://doi.org/10.1016/s0196-0644%2887%2980006-9) (1987)
+- <sub>`toxico-254`, draft</sub>
 
 **🔺 Give sodium bicarbonate for a widening QRS after overdose, or keep watching the ECG?**
 
@@ -229,6 +239,30 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* AHA: poisoning in special circumstances of resuscitation; AACT: lipid emulsion in poisoning
 - *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025); [Evidence-based recommendations on the use of intravenous lipid emulsion therapy in poisoning](https://doi.org/10.1080/15563650.2016.1214275) (2016)
 - <sub>`toxico-077`, reviewed by an AI specialist</sub>
+
+**🔺 Stop bicarbonate once the QRS narrows after a tricyclic overdose?**
+
+- *When:* Monitor
+- *Options:* stop and repeat the ECG at set times / continue for more hours / restart if the QRS widens again
+- *It depends on:* QRS trend, blood pH, sodium and potassium, hours stable, seizures, vasopressor need
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`toxico-271`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Antimalarial drug overdose</b> (1)</summary>
+
+**🔺 Start epinephrine, early ventilation and diazepam after a large hydroxychloroquine overdose?**
+
+- *When:* Choose treatment
+- *Options:* all three together early / epinephrine and ventilation with diazepam for seizures only / ICU watch with drugs and airway team ready
+- *It depends on:* amount taken, blood pressure, QRS and QT width, potassium, hours since ingestion, alertness
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Acute chloroquine poisoning: A comprehensive experimental toxicology assessment of the role of…](https://doi.org/10.1111/bph.15101) (2020)
+- <sub>`toxico-263`, draft</sub>
 
 </details>
 
@@ -329,6 +363,20 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Blood thinner overdose</b> (1)</summary>
+
+**🔺 Which action for a large apixaban or rivaroxaban overdose when nothing is bleeding?**
+
+- *When:* Choose treatment
+- *Options:* charcoal plus repeat drug-specific tests / observation with repeat tests alone / clotting factor concentrate now for high bleeding danger
+- *It depends on:* hours since ingestion, amount, kidney function, anti-Xa level, recent fall or head injury, clot risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`toxico-265`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Button battery ingestion</b> (1)</summary>
 
 **🔺 Send for an emergency X-ray, with honey on the way, a child who may have swallowed a button battery?**
@@ -345,11 +393,11 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Calcium or beta blocker overdose</b> (6)</summary>
+<summary><b>Calcium or beta blocker overdose</b> (7)</summary>
 
 **🔺 Admit a well-looking patient after a slow-release calcium channel blocker overdose?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* monitored bed through the late-effect window / ICU admission / shorter watch if immediate-release
 - *It depends on:* drug and release type, time since ingestion, self-harm intent, amount against usual dose, heart rate and blood pressure, heart disease
 - *AI today:* Early research
@@ -408,6 +456,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025)
 - <sub>`toxico-093`, reviewed by an AI specialist</sub>
 
+**🔺 Wean high-dose insulin or the vasopressor first once shock from a heart drug overdose settles?**
+
+- *When:* Monitor
+- *Options:* wean the vasopressor first / wean insulin first / hold both and recheck in hours
+- *It depends on:* heart pumping on ultrasound, vasopressor dose, glucose and potassium, fluid overload, lactate trend, slow-release product
+- *AI today:* Early research
+- *Guidance to check:* AHA: poisoning in special circumstances of resuscitation
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025)
+- <sub>`toxico-269`, draft</sub>
+
 </details>
 
 <details>
@@ -433,7 +491,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a toddler who ate a cannabis edible, or watch in the emergency department until awake?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* watch in the emergency department until back to normal / admit to a monitored ward / admit to ICU
 - *It depends on:* estimated dose for weight, time since eaten, alertness, breathing rate, seizures, product label
 - *AI today:* Early research
@@ -443,7 +501,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Carbon monoxide poisoning</b> (6)</summary>
+<summary><b>Carbon monoxide poisoning</b> (8)</summary>
 
 **🔺 Measure carboxyhemoglobin when several people at one address have headache or nausea?**
 
@@ -464,6 +522,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* ACEP: acute carbon monoxide poisoning
 - *Documents:* [Practical Recommendations for the Evaluation and Management of Cardiac Injury Due to Carbon…](https://doi.org/10.1016/j.jchf.2024.01.001) (2024)
 - <sub>`toxico-097`, reviewed by an AI specialist</sub>
+
+**🟡 Is delayed brain injury likely enough to scan or keep a patient recovering from carbon monoxide?**
+
+- *When:* Risk and prognosis
+- *Options:* discharge with a planned check in weeks / brain MRI before discharge / stay for neurology and rehabilitation review
+- *It depends on:* age, consciousness on arrival, shock, creatine kinase, hyperbaric oxygen given or not, symptoms now
+- *AI today:* Validated tools
+- *Guidance to check:* ACEP: acute carbon monoxide poisoning
+- *Documents:* [Derivation and Validation of a Score for Predicting Poor Neurocognitive Outcomes in Acute…](https://doi.org/10.1001/jamanetworkopen.2022.10552) (2022); [Magnetic resonance imaging for predicting delayed neurologic sequelae caused by carbon…](https://doi.org/10.1097/MD.0000000000031981) (2022)
+- <sub>`toxico-252`, draft</sub>
 
 **🔺 Transfer for hyperbaric oxygen, or give high-flow oxygen locally?**
 
@@ -501,6 +569,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* CDC: carbon monoxide poisoning
 - <sub>`toxico-014`, reviewed by an AI specialist</sub>
+
+**🟡 Book heart follow-up when troponin was raised after carbon monoxide?**
+
+- *When:* Hand over and follow up
+- *Options:* cardiology visit with repeat heart scan / heart MRI or coronary testing first / primary care review only
+- *It depends on:* peak troponin, heart pumping on ultrasound, rhythm trouble, age, known heart disease, chest pain now
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Practical Recommendations for the Evaluation and Management of Cardiac Injury Due to Carbon…](https://doi.org/10.1016/j.jchf.2024.01.001) (2024)
+- <sub>`toxico-272`, draft</sub>
 
 </details>
 
@@ -597,7 +675,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Send home a well person after possible mustard gas exposure?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* observe up to a day for late injury / discharge with urgent return advice / admit to burn and eye care
 - *It depends on:* time since exposure, eye soreness, skin redness, cough or hoarse voice, liquid contact, decontamination done
 - *AI today:* Early research
@@ -617,7 +695,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Childhood poisoning</b> (6)</summary>
+<summary><b>Childhood poisoning</b> (7)</summary>
+
+**🔺 Which home safety step before methadone or buprenorphine goes home with small children?**
+
+- *When:* Prevent and screen
+- *Options:* lockbox with storage teaching / lockbox plus naloxone and teaching / observed clinic doses until storage is safe
+- *It depends on:* children's ages, drug and strength, storage now, past swallowing event, other adults at home, stable treatment
+- *AI today:* Early research
+- *Guidance to check:* ASAM: opioid use disorder; FDA: methadone label
+- <sub>`toxico-261`, draft</sub>
 
 **🔺 Keep a child at home after an accidental exposure, or send to hospital?**
 
@@ -630,7 +717,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a well toddler after possible exposure to an opioid or diabetes tablet?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* admit for monitoring / short observation then recheck / discharge with callback
 - *It depends on:* drug and release type, time since exposure, glucose, breathing rate, reliability of pill count
 - *AI today:* Early research
@@ -639,7 +726,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a well toddler who may have swallowed one heart or blood pressure tablet?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* admit with heart monitoring / set emergency watch then home / home watch if dose is proven small
 - *It depends on:* drug class, slow-release form, highest possible dose for weight, time since exposure, heart rate and pressure, glucose
 - *AI today:* Early research
@@ -680,7 +767,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Transfer a still-well patient to a major center after a colchicine overdose?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* transfer now while stable / admit to local ICU with repeat blood tests / monitored ward with early transfer plan
 - *It depends on:* amount for weight, time since ingestion, kidney and liver function, interacting drugs, vomiting, blood count
 - *AI today:* Early research
@@ -704,7 +791,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit after a deliberate insulin overdose when glucose is normal after treatment?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* admit for frequent glucose checks beyond the insulin's action / emergency observation then recheck / ICU with central dextrose
 - *It depends on:* insulin type and amount, time since injection, dextrose still running, kidney function, food intake, self-harm risk
 - *AI today:* Early research
@@ -713,7 +800,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🟡 Admit after a large dosing error with compounded semaglutide or tirzepatide?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* home care with callbacks for days / emergency observation with fluids / hospital admission
 - *It depends on:* multiple of the intended dose, vomiting, fluid intake, glucose, insulin or sulfonylurea use, kidney function
 - *AI today:* Early research
@@ -743,7 +830,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Digoxin and plant glycoside poisoning</b> (6)</summary>
+<summary><b>Digoxin and plant glycoside poisoning</b> (7)</summary>
 
 **🔺 Give antibody fragments after an acute digoxin overdose while the heart rhythm is still stable?**
 
@@ -805,6 +892,15 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Documents:* [Digoxin-specific antibodies](https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/digoxin-specific-antibodies)
 - <sub>`toxico-122`, reviewed by an AI specialist</sub>
 
+**🟡 Restart digoxin after recovery from toxicity, or manage without it?**
+
+- *When:* Hand over and follow up
+- *Options:* stop for good and watch the heart rate / switch to another rate or heart failure drug / restart lower with early level check
+- *It depends on:* cause of the episode, kidney function, heart rate now, reason for digoxin, interacting drugs, help with medicines
+- *AI today:* Early research
+- *Guidance to check:* FDA: digoxin label
+- <sub>`toxico-273`, draft</sub>
+
 </details>
 
 <details>
@@ -819,6 +915,20 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* AACT: whole-bowel irrigation; Local policy
 - *Documents:* [Position paper update: whole bowel irrigation for gastrointestinal decontamination of overdose…](https://doi.org/10.3109/15563650.2014.989326) (2015)
 - <sub>`toxico-059`, reviewed by an AI specialist</sub>
+
+</details>
+
+<details>
+<summary><b>Epinephrine injector accident</b> (1)</summary>
+
+**🔺 Treat a pale, cold finger after an accidental epinephrine injector stick, or warm it and watch?**
+
+- *When:* Choose treatment
+- *Options:* warmth with repeat checks / nitroglycerin paste / phentolamine injection / urgent hand surgeon review
+- *It depends on:* color and capillary refill, pain and numbness, hours since injection, circulation disease, age, blood pressure
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`toxico-266`, draft</sub>
 
 </details>
 
@@ -897,7 +1007,17 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Heart drug poisoning</b> (2)</summary>
+<summary><b>Heart drug poisoning</b> (3)</summary>
+
+**🔺 Move a still-stable patient to a heart-lung support center after a large heart drug overdose?**
+
+- *When:* Risk and prognosis
+- *Options:* transfer now while stable / local ICU with an early call and agreed transfer triggers / monitored bed with repeat ECG
+- *It depends on:* drug and release type, amount, hours since ingestion, blood pressure trend, QRS width, transfer time
+- *AI today:* Early research
+- *Guidance to check:* AHA: poisoning in special circumstances of resuscitation
+- *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025)
+- <sub>`toxico-257`, draft</sub>
 
 **🔺 Start heart-lung support for poisoning shock that is not responding to drugs?**
 
@@ -945,7 +1065,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit, or stop the product and retest, for liver injury from a supplement?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* stop all products and repeat tests within days / admit and call a liver transplant center / biopsy with steroid trial when autoimmune hepatitis is possible
 - *It depends on:* jaundice, INR, confusion, enzyme pattern and trend, other causes excluded, autoimmune markers
 - *AI today:* Early research
@@ -1015,7 +1135,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Send home after a small hydrofluoric acid splash once the pain settles?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* home with calcium gel and next-day check / watch for several hours / admit with heart monitoring
 - *It depends on:* acid strength, area and site, delay before treatment, pain returning, ECG and calcium, ability to return
 - *AI today:* Early research
@@ -1045,6 +1165,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *It depends on:* space type, victims down, line or harness attached, rescue crew arrival time, gas readings, victim visible and breathing
 - *AI today:* Early research
 - *Guidance to check:* OSHA: permit-required confined spaces
+- *Also faced in:* [Public health, travel and occupational medicine](public-health-travel-and-occupational-medicine.md)
 - <sub>`toxico-141`, reviewed by an AI specialist</sub>
 
 **🔺 Blame low oxygen alone for collapse near helium, nitrogen or dry ice, or test further?**
@@ -1073,7 +1194,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 **🔺 Avoid epinephrine and use a beta blocker for a dangerous rhythm after sniffing solvent?**
 
 - *When:* Choose treatment
-- *Options:* shocks plus beta blocker, epinephrine avoided / shocks plus standard arrest drugs / shocks plus amiodarone or lidocaine
+- *Options:* beta blocker without shocks when a stable pulse is present / shocks plus beta blocker, epinephrine avoided / shocks plus standard arrest drugs / shocks plus amiodarone or lidocaine
 - *It depends on:* pulse or arrest, rhythm on ECG, substance and time, blood pressure, potassium, oxygen level
 - *AI today:* Early research
 - *Guidance to check:* Local policy
@@ -1100,7 +1221,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Iron poisoning</b> (1)</summary>
+<summary><b>Iron poisoning</b> (2)</summary>
 
 **🔺 Start deferoxamine for a child after iron ingestion, or observe?**
 
@@ -1112,6 +1233,15 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Documents:* [Position paper update: whole bowel irrigation for gastrointestinal decontamination of overdose…](https://doi.org/10.3109/15563650.2014.989326) (2015)
 - <sub>`toxico-022`, reviewed by an AI specialist</sub>
 
+**🔺 Stop deferoxamine in iron poisoning, or continue into a second day?**
+
+- *When:* Monitor
+- *Options:* stop and watch for relapse / continue with review every few hours / stop and call a liver center for liver injury
+- *It depends on:* acidosis, alertness and blood pressure, iron level before the drug, liver tests, new breathlessness, kidney function
+- *AI today:* Early research
+- *Guidance to check:* FDA: deferoxamine label
+- <sub>`toxico-270`, draft</sub>
+
 </details>
 
 <details>
@@ -1119,7 +1249,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Discharge a symptom-free worker after irritant gas exposure, or observe for late lung injury?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* discharge with return advice after a brief water-soluble gas exposure / observe for several hours / observe up to a day for phosgene or nitrogen oxides
 - *It depends on:* gas identity and solubility, length and concentration of exposure, oxygen level on exertion, asthma, chest X-ray, poison center advice
 - *AI today:* Early research
@@ -1164,7 +1294,25 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Lead poisoning</b> (3)</summary>
+<summary><b>Lead poisoning</b> (5)</summary>
+
+**🟡 Test the children at home when a parent brings lead dust back from work?**
+
+- *When:* Prevent and screen
+- *Options:* blood lead for young children now / blood lead for everyone at home plus dust control / dust control first with testing if the worker's level is raised
+- *It depends on:* parent's job and blood lead, children's ages, work clothes washed at home, pregnancy in the home, past child lead tests, old paint
+- *AI today:* Early research
+- *Guidance to check:* CDC: take-home lead exposure
+- <sub>`toxico-262`, draft</sub>
+
+**🟡 Refer a young child for developmental help after a high blood lead, or follow at routine visits?**
+
+- *When:* Risk and prognosis
+- *Options:* refer to early intervention now / formal developmental testing now and before school / screening at routine visits
+- *It depends on:* highest blood lead and how long raised, age, speech and behavior now, iron deficiency, family concern, source removed
+- *AI today:* Early research
+- *Guidance to check:* CDC: childhood lead poisoning follow-up; AAP: lead toxicity
+- <sub>`toxico-260`, draft</sub>
 
 **🔺 Chelate a pregnant patient with a very high blood lead, or remove the source and retest?**
 
@@ -1347,7 +1495,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🟡 Refer for hip revision when blood cobalt is raised with a metal-on-metal implant?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* repeat levels and image the hip / heart, thyroid and nerve tests plus orthopedic referral / urgent orthopedic referral for revision
 - *It depends on:* blood cobalt and chromium, hip pain, heart or thyroid changes, hearing or vision change, soft tissue imaging, kidney function
 - *AI today:* Early research
@@ -1373,15 +1521,6 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Documents:* [Radiation Countermeasures for Treatment of Internal Radiation Contamination](https://remm.hhs.gov/Countermeasures.pdf)
 - <sub>`toxico-159`, reviewed by an AI specialist</sub>
 
-**🟡 Remove a worker from cadmium exposure when urine or blood markers rise?**
-
-- *When:* Choose treatment
-- *Options:* continue with repeat monitoring / tighter controls and earlier retest / medical removal from exposure
-- *It depends on:* urine cadmium, blood cadmium, urine beta-2 microglobulin, kidney function, years exposed, smoking
-- *AI today:* Early research
-- *Guidance to check:* OSHA: cadmium standard
-- <sub>`toxico-029`, reviewed by an AI specialist</sub>
-
 **🔺 Start chelation for suspected acute arsenic poisoning before urine results?**
 
 - *When:* Choose treatment
@@ -1390,6 +1529,15 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ATSDR: arsenic toxicity
 - <sub>`toxico-160`, reviewed by an AI specialist</sub>
+
+**🟡 Remove a worker from cadmium exposure when urine or blood markers rise?**
+
+- *When:* Monitor
+- *Options:* continue with repeat monitoring / tighter controls and earlier retest / medical removal from exposure
+- *It depends on:* urine cadmium, blood cadmium, urine beta-2 microglobulin, kidney function, years exposed, smoking
+- *AI today:* Early research
+- *Guidance to check:* OSHA: cadmium standard
+- <sub>`toxico-029`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -1407,7 +1555,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Discharge a well patient after a metformin overdose when the first lactate is normal?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* observe and repeat lactate / admit for monitoring / clear for psychiatric care
 - *It depends on:* amount taken, slow-release product, time since ingestion, kidney function, repeat lactate, vomiting
 - *AI today:* Early research
@@ -1465,7 +1613,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a teenager with vomiting and a racing heart after caffeine tablets or energy drinks?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* monitored emergency observation / hospital admission / discharge with advice once settled
 - *It depends on:* amount and form, heart rate and rhythm, potassium, vomiting, stimulant medicine, heart disease
 - *AI today:* Early research
@@ -1507,7 +1655,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a patient whose vomiting began many hours after eating wild mushrooms?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* admit with liver monitoring / transfer to a transplant center / observe with repeat liver tests
 - *It depends on:* delay to symptoms, liver enzymes, INR, kidney function, hydration, mushroom identification
 - *AI today:* Early research
@@ -1658,7 +1806,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Opioid overdose</b> (4)</summary>
+<summary><b>Opioid overdose</b> (5)</summary>
 
 **🟡 Supply take-home naloxone before discharge to someone who uses any street drug?**
 
@@ -1669,6 +1817,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* CDC: overdose prevention; ASAM: opioid use disorder
 - *Documents:* [The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder](https://doi.org/10.1097/adm.0000000000001299) (2024)
 - <sub>`toxico-032`, reviewed by an AI specialist</sub>
+
+**🟡 Is repeat overdose likely enough to start close outreach after a nonfatal opioid overdose?**
+
+- *When:* Risk and prognosis
+- *Options:* naloxone kit, offer of buprenorphine or methadone, and standard referral / the same plus a clinic visit within days / the same plus frequent peer outreach through the first month / addiction care in hospital before discharge
+- *It depends on:* past overdoses, treatment accepted today, naloxone at home, opioid use disorder medication started or not, sedative or alcohol use, recent jail or hospital release, housing and mental illness
+- *AI today:* Early research
+- *Guidance to check:* ASAM: opioid use disorder
+- *Documents:* [Predicting Mortality Risk After a Hospital or Emergency Department Visit for Nonfatal Opioid…](https://doi.org/10.1007/s11606-020-06405-w) (2021); [One-Year Mortality of Patients After Emergency Department Treatment for Nonfatal Opioid…](https://doi.org/10.1016/j.annemergmed.2019.04.020) (2020)
+- <sub>`toxico-256`, draft</sub>
 
 **🔺 Reverse this overdose with naloxone or with longer-acting nalmefene?**
 
@@ -1755,7 +1913,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pesticide poisoning</b> (4)</summary>
+<summary><b>Pesticide poisoning</b> (5)</summary>
 
 **🔺 Decontaminate a sick pesticide-exposed patient first, or start treatment at the same time?**
 
@@ -1765,6 +1923,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* ATSDR: medical management guidelines for chemical exposures; CDC: chemical emergencies
 - <sub>`toxico-037`, reviewed by an AI specialist</sub>
+
+**🔺 ICU or monitored ward for an adult with mild signs after organophosphate exposure?**
+
+- *When:* Risk and prognosis
+- *Options:* monitored ward with repeated strength and breathing checks / ICU now / discharge after a symptom-free watch for small skin contact
+- *It depends on:* consciousness, QT interval, oxygen level and secretions, muscle strength, product stored in fat, swallowed or skin contact
+- *AI today:* Early research
+- *Guidance to check:* EPA: recognition and management of pesticide poisonings
+- *Documents:* [Recognition and Management of Pesticide Poisonings: Sixth Edition](https://epa.gov/pesticide-worker-safety/recognition-and-management-pesticide-poisonings) (2013); [Glasgow Coma Scale score and QTc interval in the prognosis of organophosphate poisoning](https://doi.org/10.1197/j.aem.2004.03.018) (2004)
+- <sub>`toxico-255`, draft</sub>
 
 **🔺 Add pralidoxime to atropine for organophosphate poisoning?**
 
@@ -1813,7 +1981,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit tonight or repeat counts at home after possible high-dose radiation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* admit to a center with blood cancer or transplant care / observe with blood counts several times a day / home with next-day counts
 - *It depends on:* hours to first vomiting, lymphocyte count trend, location and shielding, burns or trauma, age, pregnancy
 - *AI today:* Validated tools
@@ -1823,7 +1991,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Reassure or refer a pregnant patient after exposure in a radiation accident?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* routine care with reassurance / formal fetal dose estimate and specialist review / counseling on continuing or ending the pregnancy
 - *It depends on:* weeks of pregnancy, estimated dose to the fetus, internal contamination, mother's blood counts, patient wishes, state law
 - *AI today:* Early research
@@ -1876,7 +2044,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Send home a well person after swallowing bromethalin or strychnine bait?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* home watch after a tiny accidental taste / hospital observation for nerve signs / charcoal plus admission
 - *It depends on:* which poison and strength, amount for body weight, self-harm intent, tremor or muscle spasms, hours since swallowing, child
 - *AI today:* Early research
@@ -1952,8 +2120,8 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 **🔺 Intubate a tiring patient with severe salicylate poisoning, or avoid it and dialyze first?**
 
 - *When:* Choose treatment
-- *Options:* avoid intubation and dialyze urgently / intubate with matched high ventilation plus dialysis
-- *It depends on:* breathing effort, blood pH and carbon dioxide, consciousness, time to dialysis, operator skill
+- *Options:* bicarbonate and urgent dialysis while breathing unaided / intubate with matched high ventilation, bicarbonate and dialysis
+- *It depends on:* breathing effort, oxygen level and lung fluid, blood pH and carbon dioxide, consciousness, time to dialysis, operator skill
 - *AI today:* Early research
 - *Guidance to check:* ACMT: salicylate toxicity
 - *Documents:* [Guidance document: management priorities in salicylate toxicity](https://doi.org/10.1007/s13181-013-0362-3) (2015)
@@ -2010,7 +2178,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit to ICU for tingling lips after shellfish or puffer fish, or observe?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* ICU with repeated breathing tests / monitored bed with frequent checks / early intubation before transfer
 - *It depends on:* spread of weakness, breathing capacity trend, swallowing and voice, hours since eating, blood pressure, amount eaten
 - *AI today:* Early research
@@ -2051,7 +2219,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Sedative overdose</b> (1)</summary>
+<summary><b>Sedative overdose</b> (2)</summary>
 
 **🔺 Give flumazenil to a deeply sedated patient after benzodiazepine exposure?**
 
@@ -2062,6 +2230,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* AHA: life-threatening toxicity due to poisoning
 - *Documents:* [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart…](https://doi.org/10.1161/cir.0000000000001380) (2025); [2023 American Heart Association Focused Update on the Management of Patients With Cardiac…](https://doi.org/10.1161/cir.0000000000001161) (2023)
 - <sub>`toxico-066`, reviewed by an AI specialist</sub>
+
+**🔺 Dialyze for long coma from phenobarbital poisoning, or continue repeat charcoal and support?**
+
+- *When:* Choose treatment
+- *Options:* repeat charcoal and ventilator support / dialysis plus repeat charcoal / transfer to a dialysis center
+- *It depends on:* length of coma, need for a ventilator, shock, level trend despite charcoal, bowel function, kidney function
+- *AI today:* Early research
+- *Guidance to check:* EXTRIP: barbiturates
+- *Documents:* [Extracorporeal treatment for barbiturate poisoning: recommendations from the EXTRIP Workgroup](https://doi.org/10.1053/j.ajkd.2014.04.031) (2014)
+- <sub>`toxico-264`, draft</sub>
 
 </details>
 
@@ -2108,7 +2286,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Self-harm overdose</b> (2)</summary>
+<summary><b>Self-harm overdose</b> (4)</summary>
+
+**🔺 Accept organs for transplant from a person who died of poisoning?**
+
+- *When:* Risk and prognosis
+- *Options:* refer and use organs the poison spares / wait for clearance and retest function / decline the organs at risk
+- *It depends on:* poison taken, organs it is known to damage, time since exposure, trend in organ function tests, biopsy or scan findings, recipient urgency
+- *AI today:* Early research
+- *Guidance to check:* OPTN: deceased donor evaluation; Local policy
+- <sub>`toxico-259`, draft</sub>
 
 **🔺 Treat a self-harm patient who refuses the antidote?**
 
@@ -2118,6 +2305,15 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *AI today:* Human judgment
 - *Guidance to check:* State or provincial law: consent and emergency treatment; Local policy
 - <sub>`toxico-044`, reviewed by an AI specialist</sub>
+
+**🔺 Honor an existing do-not-resuscitate order after a deliberate overdose?**
+
+- *When:* Choose treatment
+- *Options:* treat the reversible poisoning fully / time-limited treatment with urgent ethics and family review / comfort care in line with the order
+- *It depends on:* date and reason for the order, chance of full reversal, underlying illness, decision-maker's view, past capacity, state or provincial law
+- *AI today:* Human judgment
+- *Guidance to check:* State or provincial law: advance directives; Local policy
+- <sub>`toxico-268`, draft</sub>
 
 **🟡 Clear an overdose patient for psychiatric care now, or keep medical observation?**
 
@@ -2222,7 +2418,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Discharge a person with a pit viper bite and no swelling, or watch longer?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* discharge after a full watch with normal repeat tests / overnight observation / longer stay for rattlesnakes with nerve venom
 - *It depends on:* hours since bite, snake species, repeat clotting tests, bite site, small child or pregnancy, rattlesnake region with nerve venom
 - *AI today:* Early research
@@ -2350,7 +2546,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Release a well person who swallowed a drug bag into police custody, or keep watching?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* watch in hospital for a set symptom-free period / admit until bag passes / CT first, then decide
 - *It depends on:* drug and wrapping, time swallowed, heart rate and temperature, imaging result, observation possible in custody, reliability
 - *AI today:* Early research
@@ -2425,7 +2621,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Toxic alcohol poisoning</b> (8)</summary>
+<summary><b>Toxic alcohol poisoning</b> (10)</summary>
 
 **🔺 Send in a toddler who swallowed hand sanitizer, or watch at home?**
 
@@ -2454,6 +2650,16 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`toxico-233`, reviewed by an AI specialist</sub>
+
+**🔺 Continue full treatment or turn to comfort care in deep coma after methanol poisoning?**
+
+- *When:* Risk and prognosis
+- *Options:* full treatment for a set period then repeat examination / add brain imaging and specialist outlook review first / comfort care now
+- *It depends on:* depth of coma without sedation, brainstem reflexes, blood pH, brain imaging, breathing arrest, known patient wishes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Prognostic Factors of Outcome in Methanol Poisoning; an 8-year Retrospective Cross-sectional…](https://pubmed.ncbi.nlm.nih.gov/33134965/) (2020)
+- <sub>`toxico-253`, draft</sub>
 
 **🔺 Add dialysis to fomepizole for methanol or ethylene glycol poisoning?**
 
@@ -2492,6 +2698,15 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 - *Guidance to check:* FDA: fomepizole label; AACT: methanol poisoning
 - <sub>`toxico-051`, reviewed by an AI specialist</sub>
 
+**🔺 Add a steroid or erythropoietin for sight loss after methanol, or standard treatment alone?**
+
+- *When:* Choose treatment
+- *Options:* fomepizole, dialysis and folinic acid alone / add high-dose steroid / add erythropoietin with steroid
+- *It depends on:* hours since drinking, visual acuity, optic disc appearance, pH corrected, dialysis done, clot and infection risk
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`toxico-267`, draft</sub>
+
 **🔺 Stop fomepizole when the toxic alcohol level is low but still detectable?**
 
 - *When:* Monitor
@@ -2526,7 +2741,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit a well person who swallowed castor or rosary pea beans?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* home watch with callback after whole beans / emergency observation with repeat blood tests / admission with fluids and bowel clearing
 - *It depends on:* beans chewed or whole, number swallowed, self-harm intent, vomiting or bloody diarrhea, hours since swallowing, home distance
 - *AI today:* Early research
@@ -2597,11 +2812,12 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 **🔺 Admit this overdose patient to ICU, or observe on a monitored ward?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* ICU / monitored ward / emergency observation unit
-- *It depends on:* consciousness, breathing, blood pressure, ECG intervals, substance and release type, age and illnesses
-- *AI today:* Early research
+- *It depends on:* consciousness, breathing, blood pressure, heart rate and ECG intervals, substance and release type, age and illnesses
+- *AI today:* Validated tools
 - *Guidance to check:* SCCM: ICU admission, discharge and triage
+- *Documents:* [Does the ICU Requirement Score allow the poisoned patient to be safely managed without…](https://doi.org/10.1080/15563650.2021.1961145) (2022); [Independent validation of the ICU requirement score in a cohort of acutely poisoned adults](https://doi.org/10.1080/15563650.2017.1401635) (2018)
 - <sub>`toxico-056`, reviewed by an AI specialist</sub>
 
 **🟡 Give activated charcoal to a patient arriving after an overdose?**
@@ -2657,7 +2873,17 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Weedkiller poisoning</b> (5)</summary>
+<summary><b>Weedkiller poisoning</b> (6)</summary>
+
+**🔺 Refer a paraquat survivor with scarring lungs for lung transplant?**
+
+- *When:* Risk and prognosis
+- *Options:* refer once paraquat has cleared / heart-lung support as a bridge while assessed / supportive or comfort care without referral
+- *It depends on:* weeks since swallowing, paraquat cleared from blood and urine, kidney and liver recovery, oxygen need, psychiatric state and support, age
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [Indian Society of Critical Care Medicine Position Statement on the Management of Paraquat…](https://doi.org/10.5005/jp-journals-10071-25250) (2026)
+- <sub>`toxico-258`, draft</sub>
 
 **🔺 Add charcoal blood filtering or immune suppression early after paraquat?**
 
@@ -2727,29 +2953,29 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 
 ## Documents behind this page
 
-147 of 249 decisions name a document. When one of these changes, the decisions that use it need another look.
+159 of 271 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 89 documents</summary>
+<summary>See all 100 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025) | AHA | 14 | AI opened the full text |
+| [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) (2025) | AHA | 16 | AI opened the full text |
 | [Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement](https://doi.org/10.1001/jamanetworkopen.2023.27739) (2023) | America's Poison Centers, AACT, ACMT, CAPCC | 10 | AI read the summary |
 | [Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001380) (2025) | AHA | 10 | AI read the summary |
+| [Recognition and Management of Pesticide Poisonings: Sixth Edition](https://epa.gov/pesticide-worker-safety/recognition-and-management-pesticide-poisonings) (2013) | EPA | 9 | AI saw it only in search results |
 | [Guidelines for the Management of Pit Viper Envenomations in the United States and Canada](https://doi.org/10.1016/j.annemergmed.2026.10.019) (2026) | Expert panel, US and Canada (Annals of Emergency Medicine) | 8 | AI read the summary |
-| [Recognition and Management of Pesticide Poisonings: Sixth Edition](https://epa.gov/pesticide-worker-safety/recognition-and-management-pesticide-poisonings) (2013) | EPA | 8 | AI saw it only in search results |
 | [The ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder](https://doi.org/10.1097/adm.0000000000001299) (2024) | ASAM/AAAP | 8 | AI opened the full text |
 | [Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Pit Viper Envenomations in the United States and Canada: 2026 Update](https://doi.org/10.1177/10806032261451823) (2026) | WMS | 8 | AI read the summary |
 | [Guidance document: management priorities in salicylate toxicity](https://doi.org/10.1007/s13181-013-0362-3) (2015) | ACMT | 5 | AI saw it only in search results |
 | [Medetomidine in the U.S. Illegal Fentanyl Supply Increasing Risk for Overdose and Severe Withdrawal Syndrome (CDCHAN-00527)](https://www.cdc.gov/han/php/notices/han00527.html) (2026) | CDC | 5 | AI saw it only in search results |
+| [Indian Society of Critical Care Medicine Position Statement on the Management of Paraquat Poisoning](https://doi.org/10.5005/jp-journals-10071-25250) (2026) | ISCCM (India) | 4 | AI read the summary |
 | [Position paper update: whole bowel irrigation for gastrointestinal decontamination of overdose patients](https://doi.org/10.3109/15563650.2014.989326) (2015) | AACT and EAPCCT | 4 | AI read the summary |
 | [The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management](https://doi.org/10.1097/adm.0000000000000668) (2020) | ASAM | 4 | AI saw it only in search results |
 | [Acute Liver Failure Guidelines](https://doi.org/10.14309/ajg.0000000000002340) (2023) | ACG | 3 | AI read the summary |
 | [Evidence-based recommendations on the use of intravenous lipid emulsion therapy in poisoning](https://doi.org/10.1080/15563650.2016.1214275) (2016) | AACT lipid workgroup | 3 | AI read the summary |
 | [Extracorporeal Treatment for Lithium Poisoning: Systematic Review and Recommendations from the EXTRIP Workgroup](https://doi.org/10.2215/cjn.10021014) (2015) | EXTRIP | 3 | AI read the summary |
 | [Food Poisoning from Marine Toxins, CDC Yellow Book, 2026 edition](https://pubmed.ncbi.nlm.nih.gov/41818498/) (2025) | CDC | 3 | AI saw it only in search results |
-| [Indian Society of Critical Care Medicine Position Statement on the Management of Paraquat Poisoning](https://doi.org/10.5005/jp-journals-10071-25250) (2026) | ISCCM (India) | 3 | AI read the summary |
 | [Ten Things Physicians and Patients Should Question (Choosing Wisely)](https://www.clintox.org/wp-content/uploads/2016/04/Choosing-Wisely-Recommendations_AACT_ACMT.pdf) (2015) | ACMT and AACT | 3 | AI opened the full text |
 | [The ASAM National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update](https://doi.org/10.1097/adm.0000000000000633) (2020) | ASAM | 3 | AI saw it only in search results |
 | [2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning: An Update to the American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001161) (2023) | AHA | 2 | AI read the summary |
@@ -2760,6 +2986,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 | [Management Modifiers for Treating Radiation Exposure and Contamination](https://remm.hhs.gov/exposurecontam_modifiers.htm) (2022) | HHS REMM | 2 | AI saw it only in search results |
 | [Medical Management Guidelines for Hydrogen Fluoride](https://wwwn.cdc.gov/TSp/MMG/MMGDetails.aspx?mmgid=1142&toxid=250) | ATSDR | 2 | AI saw it only in search results |
 | [New Clinical Policy for Adult Patients with Acute Carbon Monoxide Poisoning (ACEP Now article)](https://www.acepnow.com/article/new-clinical-policy-for-adult-patients-with-acute-carbon-monoxide-poisoning/) (2025) | ACEP | 2 | AI saw it only in search results |
+| [Practical Recommendations for the Evaluation and Management of Cardiac Injury Due to Carbon Monoxide Poisoning](https://doi.org/10.1016/j.jchf.2024.01.001) (2024) | Expert authors (JACC Heart Failure) | 2 | AI read the summary |
 | [Pyridoxine](https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/pyridoxine) | Quebec antidote guide (CIUSSS Capitale-Nationale) | 2 | AI saw it only in search results |
 | [Radiation Exposure: Diagnose and Manage Acute Radiation Syndrome (ARS)](https://remm.hhs.gov/exposureonly.htm) (2026) | HHS REMM | 2 | AI saw it only in search results |
 | [Salicylate poisoning: an evidence-based consensus guideline for out-of-hospital management](https://doi.org/10.1080/15563650600907140) (2007) | America's Poison Centers | 2 | AI read the summary |
@@ -2773,6 +3000,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 | [ACMT and AACT Position Statement: Preventing Occupational Fentanyl and Fentanyl Analog Exposure to Emergency Responders](https://doi.org/10.1007/s13181-017-0628-2) (2017) | ACMT/AACT | 1 | AI saw it only in search results |
 | [ASAM Clinical Considerations: Buprenorphine Treatment of Opioid Use Disorder for Individuals Using High-potency Synthetic Opioids](https://doi.org/10.1097/adm.0000000000001202) (2023) | ASAM | 1 | AI read the summary |
 | [Acetaminophen poisoning: an evidence-based consensus guideline for out-of-hospital management](https://doi.org/10.1080/15563650500394571) (2006) | America's Poison Centers | 1 | AI read the summary |
+| [Acute chloroquine poisoning: A comprehensive experimental toxicology assessment of the role of diazepam](https://doi.org/10.1111/bph.15101) (2020) | Br J Pharmacol | 1 | AI read the summary |
 | [Are high doses of naloxone required for nitazene overdoses?](https://doi.org/10.1136/emermed-2026-216211) (2026) | Emergency Medicine Journal (review) | 1 | AI read the summary |
 | [Arsenic Exposure, Assessment, Toxicity, Diagnosis, and Management: Guidance for Occupational and Environmental Physicians](https://doi.org/10.1097/jom.0000000000001485) (2018) | ACOEM | 1 | AI read the summary |
 | [Atypical antipsychotic medication poisoning: an evidence-based consensus guideline for out-of-hospital management](https://doi.org/10.1080/15563650701665142) (2007) | America's Poison Centers | 1 | AI read the summary |
@@ -2786,8 +3014,10 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 | [Clinical Policy: Critical Issues Related to Opioids in Adult Patients Presenting to the Emergency Department](https://doi.org/10.1016/j.annemergmed.2020.06.049) (2020) | ACEP | 1 | AI read the summary |
 | [Clinical Policy: Critical Issues in the Diagnosis and Management of the Adult Psychiatric Patient in the Emergency Department](https://doi.org/10.1016/j.annemergmed.2017.01.036) (2017) | ACEP | 1 | AI saw it only in search results |
 | [Clinical impact of fomepizole as an adjunct therapy in high-risk acetaminophen overdose](https://doi.org/10.1016/j.ajem.2026.03.014) (2026) | Am J Emerg Med cohort | 1 | AI read the summary |
+| [Derivation and Validation of a Score for Predicting Poor Neurocognitive Outcomes in Acute Carbon Monoxide Poisoning](https://doi.org/10.1001/jamanetworkopen.2022.10552) (2022) | JAMA Netw Open | 1 | AI read the summary |
 | [Digoxin-specific antibodies](https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/digoxin-specific-antibodies) | Quebec antidote guide (CIUSSS Capitale-Nationale) | 1 | AI saw it only in search results |
 | [Diphenhydramine and dimenhydrinate poisoning: an evidence-based consensus guideline for out-of-hospital management](https://doi.org/10.1080/15563650600585920) (2006) | America's Poison Centers | 1 | AI read the summary |
+| [Does the ICU Requirement Score allow the poisoned patient to be safely managed without admission to the intensive care unit? - a validation cohort study](https://doi.org/10.1080/15563650.2021.1961145) (2022) | Clin Toxicol (Phila) | 1 | AI read the summary |
 | [Drug Shortage Alert: Physostigmine](https://lms.sccm.org/AssetListing/SCCM-Resource-Library-69122/Drug-Shortage-Alert-Physostigmine-17819) | SCCM | 1 | AI saw it only in search results |
 | [Early Cessation of Acetylcysteine Treatment After Paracetamol Overdose (NACSTOP 2): A Non-Inferiority Randomised Controlled Trial](https://doi.org/10.5694/mja2.70114) (2026) | Med J Aust trial | 1 | AI read the summary |
 | [Effect of Noninvasive Airway Management of Comatose Patients With Acute Poisoning: A Randomized Clinical Trial](https://doi.org/10.1001/jama.2023.24391) (2023) | JAMA trial | 1 | AI saw it only in search results |
@@ -2795,6 +3025,7 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 | [Extracorporeal Treatment for Metformin Poisoning: Systematic Review and Recommendations From the Extracorporeal Treatments in Poisoning Workgroup](https://doi.org/10.1097/ccm.0000000000001002) (2015) | EXTRIP | 1 | AI read the summary |
 | [Extracorporeal Treatment for Salicylate Poisoning: Systematic Review and Recommendations From the EXTRIP Workgroup](https://doi.org/10.1016/j.annemergmed.2015.03.031) (2015) | EXTRIP | 1 | AI read the summary |
 | [Extracorporeal treatment for acetaminophen poisoning: recommendations from the EXTRIP workgroup](https://doi.org/10.3109/15563650.2014.946994) (2014) | EXTRIP | 1 | AI read the summary |
+| [Extracorporeal treatment for barbiturate poisoning: recommendations from the EXTRIP Workgroup](https://doi.org/10.1053/j.ajkd.2014.04.031) (2014) | EXTRIP | 1 | AI read the summary |
 | [Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup](https://doi.org/10.1186/s13054-022-04227-2) (2023) | EXTRIP | 1 | AI read the summary |
 | [Extracorporeal treatment for poisoning to beta-adrenergic antagonists: systematic review and recommendations from the EXTRIP workgroup](https://doi.org/10.1186/s13054-021-03585-7) (2021) | EXTRIP | 1 | AI read the summary |
 | [Extracorporeal treatment for theophylline poisoning: systematic review and recommendations from the EXTRIP workgroup](https://doi.org/10.3109/15563650.2015.1014907) (2015) | EXTRIP | 1 | AI read the summary |
@@ -2804,20 +3035,26 @@ AI could help a physician with 245 of these. The other 4 rest on human judgment.
 | [FDA Drug Safety Communication: Serious CNS reactions possible when linezolid (Zyvox) is given to patients taking certain psychiatric medications](https://www.fda.gov/Drugs/DrugSafety/ucm265305.htm) (2011) | FDA | 1 | AI saw it only in search results |
 | [FDA Issues Warning About Certain Products Containing Toxic Yellow Oleander](https://www.fda.gov/food/alerts-advisories-safety-information/fda-issues-warning-about-certain-products-containing-toxic-yellow-oleander) (2026) | FDA | 1 | AI saw it only in search results |
 | [FDA alerts health care providers, compounders and patients of dosing errors associated with compounded injectable semaglutide products](https://www.fda.gov/drugs/human-drug-compounding/fda-alerts-health-care-providers-compounders-and-patients-dosing-errors-associated-compounded) | FDA | 1 | AI saw it only in search results |
+| [Glasgow Coma Scale score and QTc interval in the prognosis of organophosphate poisoning](https://doi.org/10.1197/j.aem.2004.03.018) (2004) | Acad Emerg Med | 1 | AI read the summary |
 | [Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol use disorder and cannabinoid hyperemesis syndrome management in the emergency department](https://doi.org/10.1111/acem.14911) (2024) | SAEM | 1 | AI read the summary |
 | [Haemodialysis for lithium poisoning: Translating EXTRIP recommendations into practical guidelines](https://doi.org/10.1111/bcp.14212) (2020) | Br J Clin Pharmacol cohort | 1 | AI read the summary |
 | [Health Advisory: Increase in Nicotine Pouch-Related Cases Reported to U.S. Poison Centers](https://poisoncenters.org/news-alerts/13543426) (2025) | America's Poison Centers | 1 | AI saw it only in search results |
+| [Independent validation of the ICU requirement score in a cohort of acutely poisoned adults](https://doi.org/10.1080/15563650.2017.1401635) (2018) | Clin Toxicol (Phila) | 1 | AI read the summary |
 | [Joint Clinical Practice Guideline on Benzodiazepine Tapering: Considerations When Risks Outweigh Benefits](https://doi.org/10.1007/s11606-025-09499-2) (2025) | ASAM and nine partner societies | 1 | AI opened the full text |
 | [Letter to North Carolina Clinicians on cychlorphine (formal title not shown)](https://www.darenc.gov/home/showpublisheddocument/17435/639166088097300000) (2026) | North Carolina health department | 1 | AI saw it only in search results |
 | [Long-acting anticoagulant rodenticide poisoning: an evidence-based consensus guideline for out-of-hospital management](https://doi.org/10.1080/15563650600795487) (2007) | America's Poison Centers | 1 | AI read the summary |
+| [Magnetic resonance imaging for predicting delayed neurologic sequelae caused by carbon monoxide poisoning: A systematic review and meta-analysis](https://doi.org/10.1097/MD.0000000000031981) (2022) | Medicine (Baltimore) | 1 | AI read the summary |
 | [Managing Internal Radiation Contamination](https://remm.hhs.gov/int_contamination.htm) (2026) | HHS REMM | 1 | AI saw it only in search results |
 | [New "Gas Station Heroin" Tianeptine Product Trend](https://www.fda.gov/consumers/health-fraud-scams/new-gas-station-heroin-tianeptine-product-trend) (2025) | FDA | 1 | AI saw it only in search results |
 | [Notification of Emergency Date Extension for North American Coral Snake Antivenin (Equine) 10 mL Vial](https://www.pfizerhospitalus.com/sites/default/files/news_announcements/Antivenin%20Emergency%20Date%20Extension%20Customer%20Letter%20FINAL%203-2-26.pdf) (2026) | Pfizer with FDA | 1 | AI saw it only in search results |
+| [One-Year Mortality of Patients After Emergency Department Treatment for Nonfatal Opioid Overdose](https://doi.org/10.1016/j.annemergmed.2019.04.020) (2020) | Ann Emerg Med | 1 | AI read the summary |
 | [Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care](https://doi.org/10.1161/cir.0000000000001376) (2025) | AHA | 1 | AI read the summary |
 | [Pediatric and Adult Brain Death/Death by Neurologic Criteria Consensus Guideline](https://doi.org/10.1212/wnl.0000000000207740) (2023) | AAN/AAP/CNS/SCCM | 1 | AI read the summary |
 | [Physostigmine Salicylate Injection shortage detail](https://www.ashp.org/drug-shortages/current-shortages/drug-shortage-detail.aspx?id=721) (2026) | ASHP | 1 | AI saw it only in search results |
 | [Position paper: Single-dose activated charcoal](https://doi.org/10.1081/clt-200051867) (2005) | AACT and EAPCCT | 1 | AI read the summary |
-| [Practical Recommendations for the Evaluation and Management of Cardiac Injury Due to Carbon Monoxide Poisoning](https://doi.org/10.1016/j.jchf.2024.01.001) (2024) | Expert authors (JACC Heart Failure) | 1 | AI read the summary |
+| [Predicting Mortality Risk After a Hospital or Emergency Department Visit for Nonfatal Opioid Overdose](https://doi.org/10.1007/s11606-020-06405-w) (2021) | J Gen Intern Med | 1 | AI read the summary |
+| [Prognostic Factors of Outcome in Methanol Poisoning; an 8-year Retrospective Cross-sectional Study](https://pubmed.ncbi.nlm.nih.gov/33134965/) (2020) | Arch Acad Emerg Med | 1 | AI read the summary |
+| [QRS interval in tricyclic antidepressant overdosage: inaccuracy as a toxicity indicator in emergency settings](https://doi.org/10.1016/s0196-0644%2887%2980006-9) (1987) | Ann Emerg Med | 1 | AI read the summary |
 | [Radiation Countermeasures for Treatment of Internal Radiation Contamination](https://remm.hhs.gov/Countermeasures.pdf) | HHS REMM | 1 | AI saw it only in search results |
 | [Retrospective evaluation of management guidelines for extracorporeal treatment of metformin poisoning](https://doi.org/10.1080/15563650.2022.2156880) (2023) | Clin Toxicol cohort | 1 | AI read the summary |
 | [The predictive value of heart rate in determining clinical course after a bupropion overdose](https://doi.org/10.1080/15563650.2024.2347514) (2024) | Clin Toxicol cohort | 1 | AI read the summary |

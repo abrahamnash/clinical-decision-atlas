@@ -4,16 +4,31 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/plastic-surgery-and-burns.md)
 
-**249 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
+**269 decisions across 33 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 115 · 🔺 AI informs, physician decides: 134
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 119 · 🔺 AI informs, physician decides: 150
 
-AI could help a physician with 244 of these. The other 5 rest on human judgment.
+AI could help a physician with 262 of these. The other 7 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Breast implant problem</b> (10)</summary>
+<summary><b>Birthmarks and genetic skin disease</b> (1)</summary>
+
+**🔺 Remove a child's very large birth mole in stages, or watch it?**
+
+- *When:* Choose treatment
+- *Options:* watch with skin checks and photos / staged removal / tissue expansion then removal / biopsy a new lump first
+- *It depends on:* expected adult size, body site, new lump or color change, brain and spine MRI result, family and child distress, scar and joint effects
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- *Documents:* [(Current recommendations for congenital melanocytic nevi)](https://doi.org/10.1007/s00105-023-05134-5) (2023)
+- <sub>`plasti-259`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Breast implant problem</b> (11)</summary>
 
 **🟡 Sample new fluid around a breast implant years after surgery?**
 
@@ -24,6 +39,16 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* ASPS: breast implant-associated lymphoma; FDA: breast implants
 - *Documents:* [UPDATE: Reports of Squamous Cell Carcinoma (SCC) in the Capsule Around Breast Implants - FDA…](https://www.fda.gov/medical-devices/safety-communications/update-reports-squamous-cell-carcinoma-scc-capsule-around-breast-implants-fda-safety-communication) (2023); [Breast Implant-Associated Malignancies: Current Recommendations for Workup and Management](https://doi.org/10.1097/prs.0000000000012796) (2026)
 - <sub>`plasti-001`, reviewed by an AI specialist</sub>
+
+**🔺 Sample again or remove the implant when fluid tests for lymphoma are unclear?**
+
+- *When:* Diagnose
+- *Options:* repeat sampling with full markers / expert pathology review / biopsy any mass / remove implant and capsule for diagnosis
+- *It depends on:* cell and CD30 results, amount and freshness of sample, fluid returning, mass or thick capsule on imaging, textured implant history, fitness for surgery
+- *AI today:* Early research
+- *Guidance to check:* NCCN: T-cell lymphomas
+- *Documents:* [Best Practices Guideline for the Pathologic Diagnosis of Breast Implant-Associated Anaplastic…](https://doi.org/10.1200/JCO.19.02778) (2020)
+- <sub>`plasti-260`, draft</sub>
 
 **🔺 Go ahead with first breast implants after the boxed warning and checklist talk?**
 
@@ -115,7 +140,16 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Breast reconstruction</b> (17)</summary>
+<summary><b>Breast reconstruction</b> (20)</summary>
+
+**🟡 Test for nasal staph and clear it before implant breast reconstruction?**
+
+- *When:* Prevent and screen
+- *Options:* test and treat carriers / treat everyone without testing / skin wash and standard antibiotic alone
+- *It depends on:* past staph infection, recent hospital stay, implant or mesh planned, past radiation, days until surgery, local infection rate
+- *AI today:* Early research
+- *Guidance to check:* SHEA/IDSA/APIC: surgical site infection prevention
+- <sub>`plasti-262`, draft</sub>
 
 **🟡 Order a CT angiogram before belly tissue breast reconstruction?**
 
@@ -128,13 +162,33 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Offer breast reconstruction now to a patient who smokes, is heavy or has diabetes?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* mastectomy now and reconstruct after risks improve / reconstruct now with clear consent / lower-risk staged plan / aesthetic flat closure
 - *It depends on:* nicotine use, body mass index, blood sugar control, cancer urgency, combined number of risks, implant or flap plan
 - *AI today:* Validated tools
 - *Guidance to check:* Ontario Health: postmastectomy breast reconstruction; ACS: surgical risk calculator
 - *Documents:* [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario…](https://doi.org/10.3390/curroncol32060357) (2025)
 - <sub>`plasti-075`, reviewed by an AI specialist</sub>
+
+**🔺 Avoid an implant when the predicted chance of losing it is high?**
+
+- *When:* Risk and prognosis
+- *Options:* lower the risks first, then implant / own tissue flap / implant with clear consent / aesthetic flat closure
+- *It depends on:* body mass index, smoking, past or planned radiation, planned implant position, diabetes, own tissue available, patient wish
+- *AI today:* Validated tools
+- *Guidance to check:* Ontario Health: postmastectomy breast reconstruction
+- *Documents:* [Risk Prediction of Implant Loss following Implant-Based Breast Reconstruction: A…](https://doi.org/10.1097/PRS.0000000000011929) (2025); [Artificial Intelligence Risk Prediction Tools for Alloplastic Breast Reconstruction](https://doi.org/10.1097/PRS.0000000000012124) (2025)
+- <sub>`plasti-254`, draft</sub>
+
+**🟡 Is clot risk high enough to continue preventive shots at home after belly flap breast surgery?**
+
+- *When:* Risk and prognosis
+- *Options:* stop at discharge / short course at home / extended course at home
+- *It depends on:* Caprini clot risk score, past clot or clotting disorder, tamoxifen use, body mass index, bleeding since surgery, walking ability
+- *AI today:* Validated tools
+- *Guidance to check:* ASPS: preventing venous thromboembolism
+- *Documents:* [Applying the 2005 Caprini Score to Plastic Surgery Patients: A Quality Improvement Project](https://doi.org/10.1097/SAP.0000000000003484) (2023)
+- <sub>`plasti-255`, draft</sub>
 
 **🔺 Keep the nipple or remove it when a mastectomy with reconstruction is planned?**
 
@@ -355,7 +409,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Burn infection</b> (8)</summary>
+<summary><b>Burn infection</b> (10)</summary>
 
 **🟡 Give preventive antibiotics when dead burn tissue is removed in surgery?**
 
@@ -374,6 +428,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`plasti-094`, reviewed by an AI specialist</sub>
+
+**🟡 Treat a burn wound swab that grows bacteria when the wound looks clean?**
+
+- *When:* Diagnose
+- *Options:* no antibiotic and keep watching / change the topical dressing / tissue biopsy for culture / antibiotic for a germ that threatens the graft
+- *It depends on:* germ found, redness pain or graft loss, fever or organ trouble, graft surgery date, burn size, weak immunity
+- *AI today:* Early research
+- *Guidance to check:* ABA: burn sepsis and infection definitions
+- <sub>`plasti-261`, draft</sub>
 
 **🔺 What to do when a burn wound biopsy shows invasive mold?**
 
@@ -430,10 +493,19 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* ABA: burn sepsis and infection definitions
 - <sub>`plasti-009`, reviewed by an AI specialist</sub>
 
+**🟡 Stop antibiotics for an improving burn infection after a set course, or continue?**
+
+- *When:* Monitor
+- *Options:* stop and watch / narrow the drug and set a stop date / continue and search for a hidden source
+- *It depends on:* days treated, source removed or grafted, fever and organ function trend, culture and blood results, resistant germ, open wound left
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-263`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Burn recovery</b> (6)</summary>
+<summary><b>Burn recovery</b> (7)</summary>
 
 **🟡 Biopsy a sore that will not heal in an old burn scar?**
 
@@ -491,10 +563,37 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Documents:* [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022)
 - <sub>`plasti-102`, reviewed by an AI specialist</sub>
 
+**🔺 Restart home oxygen after a person is burned while smoking on it?**
+
+- *When:* Hand over and follow up
+- *Options:* retest need before restarting / restart with fire-stop device and smoking treatment / supervised place to live with oxygen / stop home oxygen
+- *It depends on:* current oxygen level at rest, still smoking, dementia or alcohol use, others living in the home, fire-stop device, patient wishes
+- *AI today:* Human judgment
+- *Guidance to check:* ATS: home oxygen for chronic lung disease
+- <sub>`plasti-271`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Burn scar and keloid</b> (6)</summary>
+<summary><b>Burn scar and keloid</b> (8)</summary>
+
+**🟡 Start pressure garments and silicone before a scar thickens when a burn healed slowly?**
+
+- *When:* Risk and prognosis
+- *Options:* pressure garment plus silicone now / silicone and massage alone / watch and start at the first thickening
+- *It depends on:* weeks taken to heal, grafted or not, burn depth and site, age, past thick scars or skin tone, ability to wear garments
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-257`, draft</sub>
+
+**🟡 Go ahead with optional surgery or a piercing in a person who forms keloids?**
+
+- *When:* Risk and prognosis
+- *Options:* avoid the procedure / go ahead with steroid injections planned / go ahead with early radiation planned in adults / go ahead and watch closely
+- *It depends on:* past keloid sites and number, planned body site, family history, age, reason for the procedure, access to follow-up treatment
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-258`, draft</sub>
 
 **🟡 Add laser treatment to a thick burn scar early, or wait a year?**
 
@@ -554,7 +653,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Burn wound</b> (15)</summary>
+<summary><b>Burn wound</b> (16)</summary>
 
 **🟡 Send a patient with a small burn home, or admit for pain control and dressings?**
 
@@ -579,7 +678,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🟡 Send a person with diabetes and a small foot burn to a burn center?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* burn center or foot team this week with blood flow tests / admit now / home dressings with offloading and early recheck
 - *It depends on:* numbness and foot pulses, burn depth, infection or bone exposure, A1c, ability to stay off the foot, prior ulcer
 - *AI today:* Early research
@@ -699,10 +798,20 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`plasti-117`, reviewed by an AI specialist</sub>
 
+**🟡 Follow a small burn by photo visits, or in clinic?**
+
+- *When:* Hand over and follow up
+- *Options:* photo or video visits / clinic within days / photo visits with one clinic check at two weeks
+- *It depends on:* burn depth and site, age, photo quality and internet access, home dressing help, travel distance, infection or pain signs
+- *AI today:* Early research
+- *Guidance to check:* American Telemedicine Association: teleburn
+- *Documents:* [A Comparison of Teleburn to In-Person Consultation of Pediatric Patients in a Children's…](https://doi.org/10.1093/jbcr/irae011) (2024)
+- <sub>`plasti-269`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Burned child</b> (6)</summary>
+<summary><b>Burned child</b> (7)</summary>
 
 **🔺 Report this toddler's scald as possible abuse?**
 
@@ -760,6 +869,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* AAP: pediatric procedural sedation
 - *Documents:* [Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After…](https://doi.org/10.1542/peds.2019-1000) (2019)
 - <sub>`plasti-121`, reviewed by an AI specialist</sub>
+
+**🟡 Review a burned child regularly until growth ends, or discharge once healed?**
+
+- *When:* Hand over and follow up
+- *Options:* regular review through growth / discharge with open return / local therapist review with photo checks
+- *It depends on:* burn over a joint hand breast or face, grafted area, growth left, scar tightness, school and mood problems, travel distance
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-270`, draft</sub>
 
 </details>
 
@@ -1051,7 +1169,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Cosmetic and body contouring</b> (16)</summary>
+<summary><b>Cosmetic and body contouring</b> (17)</summary>
 
 **🟡 Give blood-thinning shots after a tummy tuck or combined body surgery?**
 
@@ -1083,7 +1201,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Do body contouring now after major weight loss, or wait?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* wait for stable weight / correct nutrition then book / operate now for disabling skin fold / decline
 - *It depends on:* months of stable weight, body mass index, still losing on a GLP-1 drug, protein iron and vitamin levels, smoking or diabetes, rash or movement limits
 - *AI today:* Early research
@@ -1092,7 +1210,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🟡 Do this combined cosmetic operation in an office suite, or in hospital with an overnight stay?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* accredited outpatient facility same day / hospital with overnight monitoring / split into two operations
 - *It depends on:* planned operating time, liposuction volume, body mass index, sleep apnea, anesthesia risk class, clot risk score
 - *AI today:* Early research
@@ -1101,7 +1219,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Go ahead with a tummy tuck or facelift when the nicotine test is positive?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* postpone and retest / smaller operation with less skin lifted / decline / go ahead only after specific consent
 - *It depends on:* cigarettes, vape or patch use, test type and timing, skin flap size, past wound trouble, urgency, diabetes
 - *AI today:* Early research
@@ -1111,7 +1229,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* defer and refer to mental health / proceed after mental health review / decline surgery
 - *It depends on:* screening questionnaire result, distress out of proportion to defect, prior cosmetic procedures, mood and suicide risk, expectations
 - *AI today:* Validated tools
@@ -1166,6 +1284,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* ASDS: injectable filler complications
 - <sub>`plasti-025`, reviewed by an AI specialist</sub>
 
+**🔺 Redo a disappointing nose shape within months of rhinoplasty, or wait about a year?**
+
+- *When:* Choose treatment
+- *Options:* wait and recheck / steroid injection for a swollen tip / early repair for infection or exposed graft / decline more surgery
+- *It depends on:* months since surgery, blocked breathing, swelling still settling, infection or graft showing, number of past operations, body image screen
+- *AI today:* Early research
+- *Guidance to check:* AAO-HNS: rhinoplasty
+- <sub>`plasti-272`, draft</sub>
+
 **🔺 Add more dilute lidocaine during liposuction, or stop at the running total?**
 
 - *When:* Dose and deliver
@@ -1185,10 +1312,10 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`plasti-151`, reviewed by an AI specialist</sub>
 
-**🟡 Treat a drooping lid after cosmetic botulinum toxin, or look for another cause?**
+**🔺 Treat a drooping lid after cosmetic botulinum toxin, or look for another cause?**
 
 - *When:* Monitor
-- *Options:* wait for it to wear off / pressor eye drops / same-day nerve or muscle disease workup
+- *Options:* wait for it to wear off / pressor eye drops / same-day nerve or muscle workup / emergency brain vessel scan for a large pupil or double vision
 - *It depends on:* days since injection, one or both sides, pupil size, double vision, swallowing or arm weakness, eye pressure or heart disease
 - *AI today:* Early research
 - *Guidance to check:* FDA: botulinum toxin labels; FDA: oxymetazoline eye drop label
@@ -1446,7 +1573,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Book gender-related surgery for an adult now, or ask for more assessment first?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* book surgery / fix health risks first / ask for further mental health or team review / defer
 - *It depends on:* assessment letters, capacity and consent, time on hormones for this operation, uncontrolled mental illness, smoking and weight, insurer and state rules
 - *AI today:* Human judgment
@@ -1879,7 +2006,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Major burn</b> (21)</summary>
+<summary><b>Major burn</b> (23)</summary>
 
 **🔺 Send a burned patient with other injuries to a trauma center or a burn center first?**
 
@@ -1914,21 +2041,41 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Offer comfort-focused care instead of full treatment for a burn that few survive?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* full treatment / time-limited trial with set review / comfort-focused care
-- *It depends on:* age, burn size, smoke injury, prior frailty, known wishes, family views
+- *It depends on:* age, burn size, smoke injury, frailty and organ disease, other injuries, known wishes, family views
 - *AI today:* Validated tools
 - *Guidance to check:* ACS: trauma palliative care
+- *Documents:* [Predicting burn mortality: score accuracies and Revised Baux Score recalibration](https://doi.org/10.1093/jbcr/irag189) (2026); [Development and external validation of a mortality prediction model for polytrauma burn…](https://doi.org/10.1016/j.burns.2026.108268) (2027)
 - <sub>`plasti-039`, reviewed by an AI specialist</sub>
 
 **🟡 Trust the referring team's burn size estimate, or re-map it before setting fluids?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* re-map on a body chart now / start on the estimate and re-map on arrival / use image-based mapping plus exam
 - *It depends on:* areas of simple redness, body shape, child body proportions, wound photos, gap between estimates
 - *AI today:* Early research
 - *Guidance to check:* ABA: advanced burn life support; DoD Joint Trauma System: burn care
 - <sub>`plasti-038`, reviewed by an AI specialist</sub>
+
+**🔺 Admit a mid-size burn to intensive care, or to the burn ward?**
+
+- *When:* Risk and prognosis
+- *Options:* intensive care / step-down bed with hourly checks / burn ward with set triggers to move up
+- *It depends on:* burn size and depth, age and frailty, smoke injury, hourly fluid needs, heart or lung disease, ward nurse staffing
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-252`, draft</sub>
+
+**🔺 Operate early on a frail older adult's deep burn, or choose smaller surgery or dressings?**
+
+- *When:* Risk and prognosis
+- *Options:* early full removal and graft / smaller staged operations / dressings and let it heal slowly / comfort-focused care
+- *It depends on:* frailty score before injury, age, burn size and depth, smoke injury, heart lung or kidney disease, patient goals
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Higher Admission Frailty Scores Predict Increased Mortality, Morbidity, and Healthcare…](https://doi.org/10.1093/jbcr/irab221) (2022)
+- <sub>`plasti-253`, draft</sub>
 
 **🟡 Add albumin to salt solution during the first day of burn resuscitation?**
 
@@ -2068,16 +2215,6 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024); [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025)
 - <sub>`plasti-043`, reviewed by an AI specialist</sub>
 
-**🟡 Titrate burn fluids with bedside computer software, or by a nurse-led protocol?**
-
-- *When:* Monitor
-- *Options:* nurse-led hourly protocol / computer advice confirmed by the nurse and doctor / remote burn center direction
-- *It depends on:* burn size, staff experience, hourly urine accuracy, kidney failure or urine-raising drug, patient age and weight, software access
-- *AI today:* Validated tools
-- *Guidance to check:* ABA: burn shock resuscitation
-- *Documents:* [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024)
-- <sub>`plasti-217`, reviewed by an AI specialist</sub>
-
 **🟡 Transfuse red cells at a low or a higher hemoglobin level in a burned adult?**
 
 - *When:* Monitor
@@ -2088,10 +2225,28 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Documents:* [American Burn Association Clinical Practice Guideline on Blood Product Transfusion in Burn Care](https://doi.org/10.1093/jbcr/iraf021) (2025)
 - <sub>`plasti-218`, reviewed by an AI specialist</sub>
 
+**🔺 Move to comfort care when a large burn stays open after weeks of full treatment?**
+
+- *When:* Monitor
+- *Options:* continue full treatment / continue with a set review date / no new organ support / comfort-focused care
+- *It depends on:* open area left, organs failing, repeated infections, donor skin left, known wishes, family view
+- *AI today:* Human judgment
+- *Guidance to check:* ACS: trauma palliative care
+- <sub>`plasti-266`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Microsurgical flap</b> (8)</summary>
+<summary><b>Microsurgical flap</b> (12)</summary>
+
+**🔺 Offer a long free flap operation to a frail older adult, or choose simpler cover?**
+
+- *When:* Risk and prognosis
+- *Options:* free flap after fitness is improved / local or regional flap / skin graft or dermal template / dressings or prosthesis
+- *It depends on:* frailty score, heart and lung disease, nutrition and muscle mass, walking and self-care, what the flap would restore, patient goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-256`, draft</sub>
 
 **🔺 Offer a hand transplant, or prostheses, after loss of both hands?**
 
@@ -2110,6 +2265,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: head and neck cancers
 - <sub>`plasti-221`, reviewed by an AI specialist</sub>
+
+**🔺 Offer a face transplant, or more standard operations, after severe facial loss?**
+
+- *When:* Choose treatment
+- *Options:* more standard flaps / prosthesis / transplant center assessment / no further surgery
+- *It depends on:* eyelid lip and nose function lost, earlier repairs, cancer or infection history, kidney function, mental health and support, reliability with lifelong drugs
+- *AI today:* Early research
+- *Guidance to check:* OPTN: vascularized composite transplant
+- <sub>`plasti-268`, draft</sub>
 
 **🟡 Add aspirin or a heparin drip to keep a free flap open?**
 
@@ -2160,16 +2324,35 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 **🔺 Which cover after a free flap has died?**
 
 - *When:* Monitor
-- *Options:* clean up and second free flap / local or regional flap / skin graft or vacuum dressing / amputation or implant removal
+- *Options:* clean up and second free flap / local or regional flap / skin graft, vacuum dressing or slow healing / amputation or implant removal
 - *It depends on:* reason for failure, exposed bone vessel or implant, infection, vessels left, fitness and nutrition, cancer treatment date
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`plasti-224`, reviewed by an AI specialist</sub>
 
+**🔺 Keep a free flap patient in intensive care overnight, or send to a trained ward?**
+
+- *When:* Monitor
+- *Options:* intensive care / step-down unit / ward with trained flap nurses
+- *It depends on:* flap site, airway swelling or tracheostomy, heart and lung disease, bleeding or low pressure, nurse skill in flap checks, operation length
+- *AI today:* Early research
+- *Guidance to check:* ERAS: head and neck free flap surgery
+- *Also faced in:* [Ear, nose and throat](ear-nose-and-throat.md)
+- <sub>`plasti-264`, draft</sub>
+
+**🔺 Space out hourly flap checks after the first days, or keep them hourly?**
+
+- *When:* Monitor
+- *Options:* space out checks / keep hourly checks / rely on a continuous monitor with fewer bedside checks
+- *It depends on:* days since surgery, earlier flap trouble, flap visible or buried, vessel quality, clotting disorder, monitor signal stable
+- *AI today:* Early research
+- *Guidance to check:* ERAS: head and neck free flap surgery
+- <sub>`plasti-265`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Nerve injury</b> (10)</summary>
+<summary><b>Nerve injury</b> (11)</summary>
 
 **🟡 Which test first for an adult's limp arm after a high-energy crash?**
 
@@ -2218,10 +2401,10 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Guidance to check:* Local policy
 - <sub>`plasti-227`, reviewed by an AI specialist</sub>
 
-**🟡 Operate on a baby's birth-related arm weakness, or keep watching?**
+**🔺 Operate on a baby's birth-related arm weakness, or keep watching?**
 
 - *When:* Choose treatment
-- *Options:* therapy and monthly exam / refer now for nerve surgery / image then decide
+- *Options:* therapy and monthly exam / image and refer to a nerve surgeon now / nerve graft or transfer surgery
 - *It depends on:* age in months, elbow and wrist movement, hand function, eyelid droop, recovery trend
 - *AI today:* Validated tools
 - *Guidance to check:* Canadian OBPI Working Group: obstetrical brachial plexus injury
@@ -2256,6 +2439,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Documents:* [Targeted Muscle Reinnervation Treats Neuroma and Phantom Pain in Major Limb Amputees: A…](https://doi.org/10.1097/sla.0000000000003088) (2019); [Clinical Practice Guideline: The Treatment of Peripheral Nerve Injuries](https://doi.org/10.3238/arztebl.m2024.0071) (2024); [Comprehensive Evidence-Based Guidelines for Implantable Peripheral Nerve Stimulation (PNS) in…](https://pubmed.ncbi.nlm.nih.gov/39565237/) (2024)
 - <sub>`plasti-230`, reviewed by an AI specialist</sub>
 
+**🔺 Offer nerve release surgery for chronic migraine that persists despite preventive drugs?**
+
+- *When:* Choose treatment
+- *Options:* more drug treatment with neurology / test nerve block first / nerve release surgery / no surgery
+- *It depends on:* neurologist-confirmed diagnosis, headache days per month, one fixed trigger site, relief from nerve block or toxin, drugs tried, medication overuse
+- *AI today:* Early research
+- *Guidance to check:* ASPS: migraine headache surgery
+- <sub>`plasti-273`, draft</sub>
+
 **🔺 Re-explore tonight for numbness or weakness found just after hand or arm surgery?**
 
 - *When:* Monitor
@@ -2268,7 +2460,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Pressure injury</b> (4)</summary>
+<summary><b>Pressure injury</b> (3)</summary>
 
 **🔺 Divert stool with a colostomy before a flap near the anus?**
 
@@ -2289,15 +2481,6 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Documents:* [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth…](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025)
 - *Also faced in:* [Rehabilitation medicine](rehabilitation-medicine.md)
 - <sub>`plasti-048`, reviewed by an AI specialist</sub>
-
-**🟡 Start sitting after pelvic flap surgery, or keep bed rest longer?**
-
-- *When:* Monitor
-- *Options:* short timed sits and build up / longer bed rest on special surface / stop and recheck by surgeon
-- *It depends on:* weeks since surgery, wound fully closed, redness after a trial sit, seat cushion and pressure map, spasm, lung or clot risk in bed
-- *AI today:* Early research
-- *Guidance to check:* Paralyzed Veterans of America: pressure ulcers in spinal cord injury
-- <sub>`plasti-233`, reviewed by an AI specialist</sub>
 
 **🔺 Which step when a pressure wound flap opens or breaks down?**
 
@@ -2344,10 +2527,10 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *Also faced in:* [Emergency medicine](emergency-medicine.md)
 - <sub>`plasti-049`, reviewed by an AI specialist</sub>
 
-**🔺 What can still help severe frostbite when care starts more than a day after thawing?**
+**🔺 Give iloprost for severe frostbite when care starts more than a day after thawing?**
 
 - *When:* Choose treatment
-- *Options:* iloprost / hyperbaric oxygen in addition to iloprost / wound care alone and wait for a line
+- *Options:* iloprost / iloprost plus hyperbaric oxygen / wound care alone and wait for a line
 - *It depends on:* hours since thawing, blood flow scan, blister level, bleeding risk, hyperbaric chamber access, infection
 - *AI today:* Early research
 - *Guidance to check:* Wilderness Medical Society: frostbite; FDA: Aurlumyn label
@@ -2376,7 +2559,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 </details>
 
 <details>
-<summary><b>Skin cancer reconstruction</b> (6)</summary>
+<summary><b>Skin cancer reconstruction</b> (7)</summary>
 
 **🔺 Cover bare skull after scalp cancer removal with a template, local flap or free flap?**
 
@@ -2422,6 +2605,15 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 - *AI today:* Early research
 - *Guidance to check:* NCCN: head and neck cancers
 - <sub>`plasti-242`, reviewed by an AI specialist</sub>
+
+**🔺 Operate for comfort on a bleeding or smelly tumor wound that cannot be cured?**
+
+- *When:* Choose treatment
+- *Options:* wound care and odor control / palliative radiation or drug treatment / remove and cover with the simplest flap or graft / stop bleeding through the artery
+- *It depends on:* bleeding pain and smell, expected months of life, tumor near a large vessel, drug or radiation options, fitness, patient goals
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`plasti-267`, draft</sub>
 
 **🔺 Act tonight on a dark or swollen tip of a facial flap?**
 
@@ -2509,7 +2701,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 **🔺 Move a patient with drug-related skin peeling to a burn unit or ICU tonight?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* burn unit / ICU here with skin and eye teams / dermatology ward with twice-daily checks
 - *It depends on:* skin area detached, rate of spread, age, blood urea and glucose, eye and airway involvement, stability
 - *AI today:* Validated tools
@@ -2531,16 +2723,16 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 
 ## Documents behind this page
 
-106 of 249 decisions name a document. When one of these changes, the decisions that use it need another look.
+112 of 269 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 78 documents</summary>
+<summary>See all 87 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [Parameters of Care For Evaluation and Treatment of Individuals with Cleft Lip/Palate and/or Other Craniofacial Conditions](https://acpacares.org/wp-content/uploads/2025/02/2024-ACPA_ParametersOfCare_Final.pdf) (2024) | ACPA | 10 | AI opened the full text |
 | [Postmastectomy Breast Reconstruction in Patients with Non-Metastatic Breast Cancer: An Ontario Health (Cancer Care Ontario) Clinical Practice Guideline](https://doi.org/10.3390/curroncol32060357) (2025) | Ontario Health (Cancer Care Ontario) | 9 | AI opened the full text |
-| [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024) | ABA | 7 | AI read the summary |
+| [American Burn Association Clinical Practice Guidelines on Burn Shock Resuscitation](https://doi.org/10.1093/jbcr/irad125) (2024) | ABA | 6 | AI read the summary |
 | [Guidelines for Burn Patient Referral](https://ameriburn.org/burnreferral) (2025) | ABA | 5 | AI saw it only in search results |
 | [Burn Care, 10 June 2025](https://jts.health.mil/assets/docs/cpgs/Burn_Care_CPG_10_June_2025_ID12_v1.3.pdf) (2025) | DoD Joint Trauma System | 4 | AI saw it only in search results |
 | [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](https://doi.org/10.1007/s11606-026-10968-5) (2026) | AAOS (synopsis) | 3 | AI read the summary |
@@ -2566,6 +2758,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 | [The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity: Executive Summary 2017](https://doi.org/10.1097/aap.0000000000000720) (2018) | ASRA | 2 | AI read the summary |
 | [UPDATE: Reports of Squamous Cell Carcinoma (SCC) in the Capsule Around Breast Implants - FDA Safety Communication](https://www.fda.gov/medical-devices/safety-communications/update-reports-squamous-cell-carcinoma-scc-capsule-around-breast-implants-fda-safety-communication) (2023) | FDA | 2 | AI saw it only in search results |
 | [Xiaflex prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/125338s117lbl.pdf) (2021) | FDA | 2 | AI saw it only in search results |
+| [A Comparison of Teleburn to In-Person Consultation of Pediatric Patients in a Children's Emergency Department](https://doi.org/10.1093/jbcr/irae011) (2024) | Children's hospital cohort | 1 | AI read the summary |
 | [A Frostbite Treatment Guideline for Pediatric Patients](https://doi.org/10.1093/jbcr/iraf166) (2025) | Single children's hospital | 1 | AI read the summary |
 | [A systematic review of patient outcomes for primary pediatric flexor tendon repairs](https://doi.org/10.1016/j.jham.2024.100062) (2024) | Review (J Hand Microsurg) | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Breast Implant Evaluation: Update 2025](https://doi.org/10.1016/j.jacr.2026.01.013) (2026) | ACR | 1 | AI read the summary |
@@ -2578,12 +2771,16 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 | [American Burn Association Guidelines on the Management of Acute Pain in the Adult Burn Patient: A Review of the Literature, a Compilation of Expert Opinion, and Next Steps](https://doi.org/10.1093/jbcr/iraa119) (2020) | ABA | 1 | AI read the summary |
 | [Annual Safety Update for the Pediatric Advisory Committee (PAC), Epicel (cultured epidermal autografts), HDE BH 990200/94](https://fda.gov/media/178539/download) | FDA | 1 | AI saw it only in search results |
 | [Anticancer Agents and Their Impact on Breast Reconstruction: A Guide for Plastic Surgeons Based on Systematic Review and Expert Consensus](https://doi.org/10.1097/prs.0000000000012325) (2026) | US multidisciplinary expert panel | 1 | AI read the summary |
+| [Applying the 2005 Caprini Score to Plastic Surgery Patients: A Quality Improvement Project](https://doi.org/10.1097/SAP.0000000000003484) (2023) | Plastic surgery quality project | 1 | AI read the summary |
+| [Artificial Intelligence Risk Prediction Tools for Alloplastic Breast Reconstruction](https://doi.org/10.1097/PRS.0000000000012124) (2025) | Memorial Sloan Kettering cohort | 1 | AI read the summary |
+| [Best Practices Guideline for the Pathologic Diagnosis of Breast Implant-Associated Anaplastic Large-Cell Lymphoma](https://doi.org/10.1200/JCO.19.02778) (2020) | Expert pathology panel (J Clin Oncol) | 1 | AI read the summary |
 | [CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022](https://doi.org/10.15585/mmwr.rr7103a1) (2022) | CDC | 1 | AI opened the full text |
 | [CDRH Statement: CDRH's Continued Commitment to Breast Implant Safety](https://www.fda.gov/medical-devices/medical-devices-news-and-events/cdrh-statement-cdrhs-continued-commitment-breast-implant-safety) (2024) | FDA | 1 | AI saw it only in search results |
 | [Clinical Practice Guideline: Improving Nasal Form and Function after Rhinoplasty](https://doi.org/10.1177/0194599816683153) (2017) | AAO-HNS | 1 | AI read the summary |
 | [Comprehensive Evidence-Based Guidelines for Implantable Peripheral Nerve Stimulation (PNS) in the Management of Chronic Pain: From the American Society Of Interventional Pain Physicians (ASIPP)](https://pubmed.ncbi.nlm.nih.gov/39565237/) (2024) | ASIPP | 1 | AI read the summary |
 | [Critical Care in Pregnancy](https://www.guidelinecentral.com/guideline/41860/) (2019) | ACOG | 1 | AI saw it only in search results |
 | [Determination That Oxandrin (Oxandrolone) Tablets, 2.5 Milligrams and 10 Milligrams, Were Withdrawn From Sale for Reasons of Safety or Effectiveness](https://regulations.justia.com/regulations/fedreg/2023/09/13/2023-19796.html) (2023) | FDA (Federal Register) | 1 | AI saw it only in search results |
+| [Development and external validation of a mortality prediction model for polytrauma burn patients](https://doi.org/10.1016/j.burns.2026.108268) (2027) | ABA registry model study | 1 | AI read the summary |
 | [Evaluation of novel guidelines for management of burn patients at risk of orbital compartment syndrome](https://doi.org/10.1080/01676830.2026.2730251) (2026) | Single-institution study | 1 | AI read the summary |
 | [FDA approves pediatric indication for NexoBrid for treatment of thermal burns](https://www.healio.com/news/dermatology/20240820/fda-approves-pediatric-indication-for-nexobrid-for-treatment-of-thermal-burns) (2024) | Healio (FDA approval news) | 1 | AI saw it only in search results |
 | [Final Local Coverage Determinations (LCDs) for Certain Skin Substitutes Withdrawn](https://cms.gov/newsroom/fact-sheets/upcoming-update-final-local-coverage-determinations-lcds-certain-skin-substitutes) (2025) | CMS | 1 | AI saw it only in search results |
@@ -2593,6 +2790,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 | [Guidelines for Monitoring and Management of Pediatric Patients Before, During, and After Sedation for Diagnostic and Therapeutic Procedures](https://doi.org/10.1542/peds.2019-1000) (2019) | AAP | 1 | AI read the summary |
 | [Guidelines on interventions to enhance healing of foot ulcers in people with diabetes (IWGDF 2023 update)](https://doi.org/10.1002/dmrr.3644) (2024) | IWGDF | 1 | AI read the summary |
 | [Health-Related Quality-of-Life Outcomes for Upper Blepharoplasty and Blepharoptosis Surgery: A Report by the American Academy of Ophthalmology](https://doi.org/10.1016/j.ophtha.2025.07.014) (2025) | AAO | 1 | AI read the summary |
+| [Higher Admission Frailty Scores Predict Increased Mortality, Morbidity, and Healthcare Utilization in the Elderly Burn Population](https://doi.org/10.1093/jbcr/irab221) (2022) | US burn center cohort | 1 | AI read the summary |
 | [Increased Prophylactic Enoxaparin Dosing Is Associated With Improved Achievement of Target anti-Xa Levels; Implementation of the Western Trauma Association Venous-Thromboembolism Guidelines](https://doi.org/10.1016/j.jss.2025.12.032) (2026) | Burn and trauma center using Western Trauma Association guidelines | 1 | AI read the summary |
 | [Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections](https://doi.org/10.1093/cid/ciag481) (2026) | IDSA | 1 | AI read the summary |
 | [Lipedema World Alliance Delphi Consensus-Based Position Paper on the Definition and Management of Lipedema: Results from the 2023 Lipedema World Congress in Potsdam](https://doi.org/10.1038/s41467-025-68232-z) (2026) | Lipedema World Alliance | 1 | AI read the summary |
@@ -2604,9 +2802,11 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 | [New Clinical Policy for Adult Patients with Acute Carbon Monoxide Poisoning (ACEP Now article)](https://www.acepnow.com/article/new-clinical-policy-for-adult-patients-with-acute-carbon-monoxide-poisoning/) (2025) | ACEP | 1 | AI saw it only in search results |
 | [Plagiocephaly Severity Scale to Aid in Clinical Treatment Recommendations](https://doi.org/10.1097/scs.0000000000003520) (2017) | Cohort (J Craniofac Surg) | 1 | AI read the summary |
 | [Position Statement on Gender Surgery for Children and Adolescents](https://www.plasticsurgery.org/documents/health-policy/positions/2026-gender-surgery-children-adolescents.pdf) (2026) | ASPS | 1 | AI saw it only in search results |
+| [Predicting burn mortality: score accuracies and Revised Baux Score recalibration](https://doi.org/10.1093/jbcr/irag189) (2026) | Quebec burn cohort | 1 | AI read the summary |
 | [Prevention and Treatment of Pressure Ulcers/Injuries: The International Guideline, Fourth Edition](https://www.guidelinecentral.com/insights/june-2025-npiap-pressureulcersinjuries-guideline-timeline/) (2025) | NPIAP/EPUAP/PPPIA | 1 | AI saw it only in search results |
 | [Q2 2026 AI/ML FDA Clearances and De Novos](https://innolitics.com/articles/q-ai-ml-fda-clearances-and-de-novos/) (2026) | Innolitics (FDA device news) | 1 | AI saw it only in search results |
 | [Rayvolve 510(k) K260378](https://fda.innolitics.com/device/K260378) (2026) | FDA record (Innolitics) | 1 | AI saw it only in search results |
+| [Risk Prediction of Implant Loss following Implant-Based Breast Reconstruction: A Population-Based Study](https://doi.org/10.1097/PRS.0000000000011929) (2025) | Dutch Breast Implant Registry study | 1 | AI read the summary |
 | [Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement](https://doi.org/10.1001/jama.2024.5534) (2024) | USPSTF | 1 | AI read the summary |
 | [Society for Perioperative Assessment and Quality Improvement (SPAQI) Consensus Statement on Perioperative Smoking Cessation](https://doi.org/10.1213/ane.0000000000004508) (2020) | SPAQI | 1 | AI read the summary |
 | [Surgery, Needle Fasciotomy, or Collagenase Injection for Dupuytren Contracture : A Randomized Controlled Trial](https://doi.org/10.7326/m23-1485) (2024) | Trial (Annals of Internal Medicine) | 1 | AI read the summary |
@@ -2615,6 +2815,7 @@ AI could help a physician with 244 of these. The other 5 rest on human judgment.
 | [The Management of Posttraumatic Stress Disorder and Acute Stress Disorder: Synopsis of the 2023 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline](https://doi.org/10.7326/m23-2757) (2024) | VA/DoD | 1 | AI read the summary |
 | [The effect of mandibular distraction osteogenesis on airway obstruction and polysomnographic parameters in children with Robin sequence](https://doi.org/10.1016/j.jcms.2018.05.030) (2018) | Cohort (J Craniomaxillofac Surg) | 1 | AI read the summary |
 | [The evaluation of suspected child physical abuse](https://doi.org/10.1542/peds.2015-0356) (2015) | AAP | 1 | AI read the summary |
+| [(Current recommendations for congenital melanocytic nevi)](https://doi.org/10.1007/s00105-023-05134-5) (2023) | German dermatology review | 1 | AI read the summary |
 | [(Interpretation of 2025 American Academy of Orthopaedic Surgeons (AAOS) on Management of Acute Compartment Syndrome Evidence-Based Clinical Practice Guideline)](https://doi.org/10.7507/1002-1892.202603087) (2026) | AAOS (summary by others) | 1 | AI read the summary |
 
 </details>
@@ -2637,3 +2838,4 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Try to save this badly injured leg, or amputate early? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Wash out a swollen, bent finger tonight, or start antibiotics and watch? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Start propranolol for a baby's hemangioma, or watch it? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
+- When to let a patient sit again after a sitting-bone wound has healed without surgery? ([Rehabilitation medicine](rehabilitation-medicine.md))

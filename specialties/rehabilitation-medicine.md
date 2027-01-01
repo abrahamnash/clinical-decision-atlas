@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rehabilitation-medicine.md)
 
-**246 decisions across 45 clinical problems.** Open a problem to see its decisions, in order of care.
+**262 decisions across 45 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 143 · 🔺 AI informs, physician decides: 103
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 154 · 🔺 AI informs, physician decides: 108
 
-AI could help a physician with 233 of these. The other 13 rest on human judgment.
+AI could help a physician with 248 of these. The other 14 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -37,7 +37,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🔺 Aim for walking with a prosthesis, or for wheelchair life, in a frail person after amputation?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Trial of a preparatory prosthesis with a review date / Wheelchair and transfer training as the main aim / Light prosthesis for transfers or looks only
 - *It depends on:* walking before surgery, dialysis or heart failure, one or both legs, memory and learning, transfer ability, personal goals
 - *AI today:* Human judgment
@@ -47,7 +47,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Does this patient have the mobility potential to justify a more advanced prosthetic knee?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Basic knee / Microprocessor knee / Preparatory device then reassess / Wheelchair as main mobility
 - *It depends on:* mobility test score, prior walking, heart and lung fitness, other leg, thinking, falls
 - *AI today:* Validated tools
@@ -237,7 +237,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 **🔺 Stop the pump at once in a drowsy pump patient who is breathing slowly?**
 
 - *When:* Triage
-- *Options:* Support breathing, stop the pump and transfer to ICU / Support breathing and drain the pump reservoir / Head CT and drug screen in parallel with pump check / Lower dose with continuous monitoring
+- *Options:* Support breathing, stop the pump and transfer to ICU / Support breathing and empty the pump reservoir / Same plus spinal fluid removal when severe / Support breathing with head CT and drug screen while the pump is checked
 - *It depends on:* breathing rate and carbon dioxide, last refill, dose change or pump test, other sedatives, seizure or shunt problem, time to a pump team
 - *AI today:* Early research
 - *Guidance to check:* FDA: intrathecal baclofen label
@@ -336,21 +336,6 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Paralyzed Veterans of America: bone health and osteoporosis; FDA: denosumab label
 - <sub>`rehabi-090`, reviewed by an AI specialist</sub>
-
-</details>
-
-<details>
-<summary><b>Bone stress injury</b> (1)</summary>
-
-**🔺 Order MRI and stop running for an athlete with groin or shin pain and normal x-rays?**
-
-- *When:* Choose tests
-- *Options:* MRI now and no weight bearing meanwhile / Relative rest and repeat x-ray / Continue modified training
-- *It depends on:* pain site, pain at night or on hopping, training load change, low energy intake or missed periods, prior stress fracture, bone density
-- *AI today:* Early research
-- *Guidance to check:* ACR: stress fracture imaging appropriateness
-- *Documents:* [ACR Appropriateness Criteria® Stress (Fatigue-Insufficiency) Fracture Including Sacrum…](https://doi.org/10.1016/j.jacr.2024.08.019) (2024); [International Delphi consensus on bone stress injuries in athletes](https://doi.org/10.1136/bjsports-2024-108616) (2025)
-- <sub>`rehabi-055`, reviewed by an AI specialist</sub>
 
 </details>
 
@@ -488,7 +473,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Central pain</b> (1)</summary>
+<summary><b>Central pain</b> (2)</summary>
 
 **🟡 Which drug first for burning nerve pain after spinal cord injury or stroke?**
 
@@ -499,6 +484,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Paralyzed Veterans of America: pain after spinal cord injury; AHA/ASA: adult stroke rehabilitation and recovery
 - *Documents:* [The CanPain SCI clinical practice guidelines for rehabilitation management of neuropathic pain…](https://doi.org/10.1038/s41393-021-00744-z) (2022); [Evaluation and Management of Pain After Spinal Cord Injury](https://pva.org/wp-content/uploads/2021/09/CPG_Pain_digital_FINAL.pdf)
 - <sub>`rehabi-009`, reviewed by an AI specialist</sub>
+
+**🟡 Taper a nerve pain drug after months of stable pain in spinal cord injury or stroke?**
+
+- *When:* Monitor
+- *Options:* Continue the same dose with a review date / Taper slowly with a plan to restart / Lower the dose to ease side effects / Switch to another treatment
+- *It depends on:* pain level and change since starting, drowsiness, falls and swelling, kidney function, seizure history, opioid use, fear of pain return
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-261`, draft</sub>
 
 </details>
 
@@ -547,7 +541,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Refer a child with cerebral palsy to surgery when the hip is moving out of joint?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Orthopedic referral now / Repeat x-ray at shorter interval / Tone treatment with continued surveillance
 - *It depends on:* migration percentage, rate of change, age, gross motor level, pain, spine curve
 - *AI today:* Validated tools
@@ -733,7 +727,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Disorders of consciousness</b> (6)</summary>
+<summary><b>Disorders of consciousness</b> (7)</summary>
 
 **🔺 Treat as minimally conscious when bedside exams conflict after severe brain injury?**
 
@@ -745,9 +739,18 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Documents:* [Practice guideline update recommendations summary: Disorders of consciousness: Report of the…](https://doi.org/10.1212/wnl.0000000000005926) (2018)
 - <sub>`rehabi-016`, reviewed by an AI specialist</sub>
 
+**🔺 Check for hidden awareness through eye movement before calling a silent, still patient unconscious?**
+
+- *When:* Diagnose
+- *Options:* Test eye and blink commands now and set up a yes-no code / Clear sedating drugs then repeat the exam / Brain MRI plus brain wave test
+- *It depends on:* stroke or injury in the brainstem, up and down eye movement, blinking to command, sedating or paralyzing drugs, hearing and language, repeat exam results
+- *AI today:* Early research
+- *Guidance to check:* AAN: disorders of consciousness
+- <sub>`rehabi-255`, draft</sub>
+
 **🔺 Continue life support and rehab when recovery after severe brain injury is still uncertain?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Continue with a set review date / Specialized rehab program / Comfort-focused care
 - *It depends on:* weeks since injury, trauma or oxygen loss cause, exam trend, MRI, patient values, complications
 - *AI today:* Human judgment
@@ -913,7 +916,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Hereditary nerve and muscle rehab</b> (4)</summary>
+<summary><b>Hereditary nerve and muscle rehab</b> (5)</summary>
 
 **🟡 Accept new weakness decades after polio as late decline, or look for another cause?**
 
@@ -923,6 +926,16 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rehabi-127`, reviewed by an AI specialist</sub>
+
+**🔺 Plan a long rehab stay early for a person who can't walk in the first week of Guillain-Barre?**
+
+- *When:* Risk and prognosis
+- *Options:* Start the rehab hospital referral now / Ward therapy and repeat the score in days / Ventilator-capable rehab or long-term acute care / Home with outpatient therapy if walking returns
+- *It depends on:* age, diarrhea before onset, limb strength score, breathing support, blood pressure and heart rate swings, therapy tolerance
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Predicting Outcome in Guillain-Barré Syndrome: International Validation of the Modified…](https://doi.org/10.1212/WNL.0000000000013139) (2022)
+- <sub>`rehabi-250`, draft</sub>
 
 **🔺 Operate on a growing spine curve in a boy with Duchenne who no longer walks?**
 
@@ -1030,6 +1043,20 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
+<summary><b>Limb difference in children</b> (1)</summary>
+
+**🟡 Fit a first artificial arm on a baby born without a hand, or wait?**
+
+- *When:* Choose treatment
+- *Options:* Simple passive arm around the time of sitting / Therapy without a device and regular review / Activity-specific device later when the child asks
+- *It depends on:* age and sitting balance, level of the missing limb, one or both sides, skin feeling used for play, family wishes, access to a children's limb clinic
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-266`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Long COVID and chronic fatigue</b> (3)</summary>
 
 **🔺 Test the heart and lungs before rehab in long COVID with breathlessness or chest pain?**
@@ -1095,7 +1122,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Send a person with back pain and a high risk questionnaire score to psychology-informed therapy?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Usual exercise therapy / Psychology-informed physical therapy / Cognitive behavioral therapy referral / Self-care and rescore in weeks
 - *It depends on:* risk score, fear of movement, low mood, weeks off work, warning signs excluded, therapy access
 - *AI today:* Validated tools
@@ -1228,7 +1255,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Motor neuron disease</b> (2)</summary>
+<summary><b>Motor neuron disease</b> (1)</summary>
 
 **🟡 Does this needle study support motor neuron disease or a treatable mimic?**
 
@@ -1239,20 +1266,10 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* AANEM: multifocal motor neuropathy
 - <sub>`rehabi-064`, reviewed by an AI specialist</sub>
 
-**🔺 Place a feeding tube in motor neuron disease before breathing strength falls further?**
-
-- *When:* Choose treatment
-- *Options:* Feeding tube now / Diet changes and recheck soon / Tube placed with mask ventilation support at a specialist center / No tube, with comfort feeding
-- *It depends on:* lung capacity, weight loss, choking and meal length, mask ventilation use, speed of decline, patient wishes
-- *AI today:* Early research
-- *Guidance to check:* AAN: amyotrophic lateral sclerosis care; ALS Society of Canada: best practice recommendations
-- *Documents:* [Practice parameter update: the care of the patient with amyotrophic lateral sclerosis: drug,…](https://doi.org/10.1212/wnl.0b013e3181bc0141) (2009)
-- <sub>`rehabi-151`, reviewed by an AI specialist</sub>
-
 </details>
 
 <details>
-<summary><b>Multiple sclerosis and Parkinson rehab</b> (3)</summary>
+<summary><b>Multiple sclerosis and Parkinson rehab</b> (4)</summary>
 
 **🔺 Is sudden leg weakness in multiple sclerosis a new attack or a flare from heat or infection?**
 
@@ -1281,10 +1298,19 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* FDA: dalfampridine label
 - <sub>`rehabi-154`, reviewed by an AI specialist</sub>
 
+**🔺 Add palliative care to rehab for advanced multiple sclerosis, Parkinson or muscle disease?**
+
+- *When:* Choose treatment
+- *Options:* Joint rehab and palliative care visits / Goals talk by the rehab team first / Rehab only with agreed triggers for referral / Hospice referral
+- *It depends on:* falling weight or swallowing, repeated chest infections, pain and distress, hospital stays in the past year, caregiver strain, stated wishes
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`rehabi-256`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Neck, shoulder and tendon pain</b> (5)</summary>
+<summary><b>Neck, shoulder and tendon pain</b> (6)</summary>
 
 **🔺 Hold neck manipulation when neck pain comes with a new headache or dizziness?**
 
@@ -1323,6 +1349,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Local policy
 - <sub>`rehabi-158`, reviewed by an AI specialist</sub>
 
+**🟡 Inject or needle a tender muscle knot for neck or shoulder pain that lasts?**
+
+- *When:* Choose treatment
+- *Options:* Exercise and posture work / Dry needling plus exercise / Local anesthetic injection plus exercise / Look for a neck, joint or widespread pain cause
+- *It depends on:* weeks of pain, exercise already tried, arm weakness or numbness, blood thinner use, site over the lung, widespread pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-260`, draft</sub>
+
 **🟡 Advise early movement or a short time in a collar after whiplash with no fracture?**
 
 - *When:* Dose and deliver
@@ -1342,7 +1377,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 - *When:* Triage
 - *Options:* Emergency stroke evaluation / Wrist splint and recheck in weeks / Nerve studies after three weeks / Nerve ultrasound and surgical referral
-- *It depends on:* face or speech change, finger grip with the wrist supported, elbow straightening, numb back of hand, alcohol or deep sleep, vascular risks
+- *It depends on:* time last known well, face or speech change, finger grip with the wrist supported, elbow straightening, numb back of hand, alcohol or deep sleep, vascular risks
 - *AI today:* Early research
 - *Guidance to check:* AHA/ASA: early management of acute ischemic stroke
 - <sub>`rehabi-160`, reviewed by an AI specialist</sub>
@@ -1368,7 +1403,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Follow symptoms or the test grade when a mild nerve study does not fit severe hand numbness?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Refer for release on symptoms / Repeat or widen the nerve study / Steroid injection as a trial / Look for a neck or general nerve cause
 - *It depends on:* nerve test grade, thumb muscle wasting, night waking, response to splint or injection, neck pain, diabetes
 - *AI today:* Early research
@@ -1379,7 +1414,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Neurogenic bladder</b> (7)</summary>
+<summary><b>Neurogenic bladder</b> (8)</summary>
 
 **🟡 What to change when a catheter user keeps getting true urine infections?**
 
@@ -1410,6 +1445,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* IDSA: asymptomatic bacteriuria; AUA: adult neurogenic lower urinary tract dysfunction
 - *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and…](https://doi.org/10.1097/ju.0000000000002235) (2021); [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Treatment and…](https://doi.org/10.1097/ju.0000000000002239) (2021)
 - <sub>`rehabi-024`, reviewed by an AI specialist</sub>
+
+**🟡 Settle on long-term catheter care, or wait for bladder recovery, in the first year after cord injury?**
+
+- *When:* Risk and prognosis
+- *Options:* Intermittent catheters now with planned retesting / Supervised voiding trial with leftover urine checks / Long-term plan now because recovery is unlikely
+- *It depends on:* leg muscle scores, injury completeness, feeling around the anus, months since injury, bladder pressure and leftover urine, kidney swelling
+- *AI today:* Validated tools
+- *Guidance to check:* AUA: adult neurogenic lower urinary tract dysfunction
+- <sub>`rehabi-253`, draft</sub>
 
 **🟡 Choose intermittent catheters or a permanent catheter after spinal cord injury?**
 
@@ -1529,7 +1573,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🔺 Go ahead with planned surgery when lung strength is low in a neuromuscular disease?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Train on mask ventilation and cough assist, then operate / Go ahead with planned ICU mask support / Use regional anesthesia or a smaller operation / Do not operate
 - *It depends on:* lung capacity and cough flow, carbon dioxide, heart pumping function, disease type and unsafe anesthesia drugs, swallowing, benefit of surgery
 - *AI today:* Early research
@@ -1727,7 +1771,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Pressure injury</b> (4)</summary>
+<summary><b>Pressure injury</b> (5)</summary>
 
 **🟡 Change the cushion, the wheelchair or the sitting time when red skin appears over a sitting bone?**
 
@@ -1759,19 +1803,30 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Documents:* [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock…](https://doi.org/10.1097/ccm.0000000000007075) (2026)
 - <sub>`rehabi-187`, reviewed by an AI specialist</sub>
 
-**🟡 When to let a patient sit again after a sitting-bone wound has closed or had flap surgery?**
+**🟡 Is pressure wound risk high enough to order a special bed and cushion on day one of spinal cord rehab?**
+
+- *When:* Risk and prognosis
+- *Options:* Foam mattress and standard cushion with daily skin checks / Pressure-relieving mattress and fitted cushion now / Same plus tilt schedule and limited sitting
+- *It depends on:* help needed for bed to chair transfer, friction and moisture, injury level and completeness, past skin breakdown, nutrition, hours sitting
+- *AI today:* Validated tools
+- *Guidance to check:* Paralyzed Veterans of America: pressure injury prevention and treatment; NPIAP: pressure injury prevention
+- *Documents:* [Determining Pressure Injury Risk on Admission to Inpatient Spinal Cord Injury Rehabilitation:…](https://doi.org/10.1016/j.apmr.2019.04.004) (2019)
+- <sub>`rehabi-252`, draft</sub>
+
+**🟡 When to let a patient sit again after a sitting-bone wound has healed without surgery?**
 
 - *When:* Hand over and follow up
 - *Options:* Short sitting periods built up on a schedule / Extend bed rest and recheck / Fit new seating first, then start sitting
-- *It depends on:* weeks since closure, scar strength and drainage, surgeon plan, spasms and hip range, cushion pressure map, caregiver help
+- *It depends on:* weeks since closure, scar strength and drainage, past breakdown at the site, spasms and hip range, cushion pressure map, caregiver help
 - *AI today:* Early research
 - *Guidance to check:* Paralyzed Veterans of America: pressure injury prevention and treatment
+- *Also faced in:* [Plastic surgery and burns](plastic-surgery-and-burns.md)
 - <sub>`rehabi-188`, reviewed by an AI specialist</sub>
 
 </details>
 
 <details>
-<summary><b>Rehab after fracture or illness</b> (5)</summary>
+<summary><b>Rehab after fracture or illness</b> (6)</summary>
 
 **🟡 Which walking aid: cane, standard walker, wheeled walker or none?**
 
@@ -1790,6 +1845,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* APTA: total knee arthroplasty
 - <sub>`rehabi-190`, reviewed by an AI specialist</sub>
+
+**🟡 Keep strict arm limits after open heart surgery, or allow pain-free movement close to the body?**
+
+- *When:* Dose and deliver
+- *Options:* Strict lifting and reaching limits for a set time / Pain-free movement with arms close to the body / Hold arm loading and call the surgeon
+- *It depends on:* breastbone stability or clicking, wound drainage, weeks since surgery, diabetes and obesity, walker or transfer needs, pain
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-262`, draft</sub>
 
 **🔺 Stop therapy when progress stalls, or keep going?**
 
@@ -1822,7 +1886,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Rehab inpatient complications</b> (7)</summary>
+<summary><b>Rehab inpatient complications</b> (9)</summary>
 
 **🔺 Start a clot prevention drug in a rehab patient who cannot walk after a brain bleed?**
 
@@ -1851,6 +1915,26 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rehabi-196`, reviewed by an AI specialist</sub>
+
+**🔺 Accept this patient to the rehab hospital today, or hold when a bounce back to acute care is likely?**
+
+- *When:* Risk and prognosis
+- *Options:* Accept today / Accept with a medical plan and a check within hours / Keep in acute care and review again tomorrow / Choose a setting with more medical cover
+- *It depends on:* self-care and transfer ability, vital signs and blood tests in the last day, delirium, dialysis, surgical wound problems, unfinished tests or procedures
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation facility coverage
+- *Documents:* [Predicting unplanned acute care transfer from an inpatient rehabilitation facility across…](https://doi.org/10.1097/MRR.0000000000000722) (2026); [Functional Status Predicts Acute Care Readmissions from Inpatient Rehabilitation in the Stroke…](https://doi.org/10.1371/journal.pone.0142180) (2015)
+- <sub>`rehabi-249`, draft</sub>
+
+**🟡 Let a rehab inpatient walk alone in the room, or require staff help?**
+
+- *When:* Risk and prognosis
+- *Options:* Walks alone in the room / Walks with staff only / Alone by day and staff help at night / Staff help plus timed toilet visits and alarm
+- *It depends on:* transfer and step performance, impulsivity and memory, communication problems, past falls, night toilet trips, sedating or seizure drugs
+- *AI today:* Validated tools
+- *Guidance to check:* Local policy
+- *Documents:* [Casa Colina Fall Risk Assessment Scale-Revised: Predicting Falls in Inpatient Rehabilitation…](https://doi.org/10.1016/j.arrct.2022.100233) (2022); [Clinical Characteristics and Outcomes of Inpatient Falls During Inpatient Rehabilitation: A…](https://doi.org/10.1097/PHM.0000000000002262) (2023)
+- <sub>`rehabi-251`, draft</sub>
 
 **🟡 Let a patient carrying C. difficile or a resistant germ use the shared therapy gym?**
 
@@ -1934,7 +2018,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Spasticity</b> (10)</summary>
+<summary><b>Spasticity</b> (11)</summary>
 
 **🔺 Send to emergency care for new swallowing or breathing trouble after botulinum toxin?**
 
@@ -1953,6 +2037,16 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Canadian Stroke Best Practices: stroke rehabilitation; FDA: intrathecal baclofen label
 - <sub>`rehabi-204`, reviewed by an AI specialist</sub>
+
+**🟡 Book early spasticity checks for a stroke patient likely to develop it, or wait for referral?**
+
+- *When:* Risk and prognosis
+- *Options:* Spasticity clinic visit booked within weeks / Tone check added to each therapy visit with a referral trigger / Routine stroke follow-up only
+- *It depends on:* severity of arm and leg weakness, early rise in muscle tone, loss of feeling, bleed or large stroke, pain, who will see the patient after discharge
+- *AI today:* Early research
+- *Guidance to check:* AHA: early poststroke spasticity
+- *Documents:* [Early Recognition and Intervention for Poststroke Spasticity: A Scientific Statement From the…](https://doi.org/10.1161/str.0000000000000515) (2026)
+- <sub>`rehabi-254`, draft</sub>
 
 **🟡 Inject botulinum toxin in the first weeks after stroke, or wait?**
 
@@ -2089,7 +2183,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 </details>
 
 <details>
-<summary><b>Spinal cord injury</b> (17)</summary>
+<summary><b>Spinal cord injury</b> (20)</summary>
 
 **🟡 Stop blood clot prevention drugs some weeks after a new spinal cord injury?**
 
@@ -2149,7 +2243,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🔺 Tell a patient whether walking is likely after the first full exam of a spinal cord injury?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Share a likely range now / Wait and repeat the exam / Refer to peer and psychology support first
 - *It depends on:* motor and sensory grade, pinprick in sacral area, age, time since injury, sedation, patient readiness
 - *AI today:* Validated tools
@@ -2223,7 +2317,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 **🟡 Which route to pregnancy for a man with spinal cord injury who cannot ejaculate?**
 
 - *When:* Choose treatment
-- *Options:* Vibration at home with insemination / Vibration or electrical ejaculation in clinic with blood pressure checks / Surgical sperm retrieval with in vitro fertilization / Donor sperm or adoption advice
+- *Options:* Vibration at home with insemination once shown safe in clinic / Vibration or electrical ejaculation in clinic with blood pressure checks / Surgical sperm retrieval with in vitro fertilization / Donor sperm or adoption advice
 - *It depends on:* injury level, dysreflexia history, semen quality, partner age and fertility, hand function, cost
 - *AI today:* Early research
 - *Guidance to check:* Paralyzed Veterans of America: sexuality and reproductive health
@@ -2238,6 +2332,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Paralyzed Veterans of America: upper limb preservation
 - <sub>`rehabi-221`, reviewed by an AI specialist</sub>
 
+**🔺 Refer a person with long-standing paralysis to an implanted spinal stimulator trial?**
+
+- *When:* Choose treatment
+- *Options:* Registered trial of an implanted stimulator / Skin-surface stimulation with therapy / Continue current rehab without stimulation / Advise against paid unapproved treatment
+- *It depends on:* injury level and completeness, years since injury, infection and skin wounds, dysreflexia, bone density, hopes and travel burden
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-257`, draft</sub>
+
 **🔺 Take out the tracheostomy tube in a person with tetraplegia who is off daytime ventilation?**
 
 - *When:* Dose and deliver
@@ -2247,10 +2350,28 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Paralyzed Veterans of America: respiratory management
 - <sub>`rehabi-222`, reviewed by an AI specialist</sub>
 
+**🔺 Operate on a growing fluid cavity in the cord years after injury, or keep watching?**
+
+- *When:* Monitor
+- *Options:* Repeat exam and MRI at a set interval / Surgery to free the cord and restore fluid flow / Shunt for the cavity / Pain and function care without surgery
+- *It depends on:* new weakness or rising numb level, pain on coughing, cavity growth on MRI, tethered cord, spine alignment, arm function at stake
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-263`, draft</sub>
+
+**🟡 Recall a person with long-standing paralysis for a yearly full review, or see only for problems?**
+
+- *When:* Hand over and follow up
+- *Options:* Yearly full review at a cord injury center / Shared yearly review with the family doctor and video support / Review for new problems only
+- *It depends on:* years since injury, kidney and bladder results, skin history, shoulder pain and function change, access to a cord injury clinic, family doctor experience
+- *AI today:* Early research
+- *Guidance to check:* VA/DoD: spinal cord injury system of care
+- <sub>`rehabi-264`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Stroke rehabilitation</b> (14)</summary>
+<summary><b>Stroke rehabilitation</b> (17)</summary>
 
 **🟡 Add bone density testing to fall prevention for a stroke survivor going home?**
 
@@ -2274,7 +2395,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Aim for recovery of a weak arm, or teach one-handed ways, in the first weeks after stroke?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Intensive practice aimed at recovery / Practice plus one-handed methods / Protect the arm and teach one-handed methods
 - *It depends on:* shoulder and finger movement in first days, stroke severity, age, response to magnetic brain stimulation, sensation, patient goals
 - *AI today:* Validated tools
@@ -2284,7 +2405,7 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🔺 Offer a rehab hospital stay to a stroke patient with earlier dementia or frailty?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Time-limited rehab hospital stay / Slower program in a nursing facility / Home with therapy and caregiver training / Comfort-focused care
 - *It depends on:* function before stroke, ability to follow and carry over steps, delirium, caregiver at home, life expectancy, patient goals
 - *AI today:* Early research
@@ -2294,13 +2415,23 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 **🟡 Send a stroke patient to a rehab hospital or a skilled nursing facility?**
 
-- *When:* Judge risk and stage
+- *When:* Risk and prognosis
 - *Options:* Rehab hospital / Skilled nursing facility / Home with outpatient or telehealth therapy
 - *It depends on:* therapy tolerance, medical complexity, prior function, home support, thinking and memory, number of therapies needed
 - *AI today:* Validated tools
 - *Guidance to check:* AHA/ASA: adult stroke rehabilitation and recovery; CMS: inpatient rehabilitation facility coverage
 - *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026); [Canadian Stroke Best Practice Recommendations: Rehabilitation, Recovery and Community…](https://doi.org/10.1097/phm.0000000000002802) (2026)
 - <sub>`rehabi-047`, reviewed by an AI specialist</sub>
+
+**🔺 Plan for independent walking, or a wheelchair-ready home, when a patient can't walk a week after stroke?**
+
+- *When:* Risk and prognosis
+- *Options:* Full walking program with a set recheck / Walking program plus wheelchair and home set-up now / Transfer and wheelchair training first with a later walking recheck
+- *It depends on:* age, knee straightening strength, sitting and standing balance, walking before stroke, neglect or confusion, home access and helpers
+- *AI today:* Validated tools
+- *Guidance to check:* AHA/ASA: adult stroke rehabilitation and recovery; Canadian Stroke Best Practices: stroke rehabilitation
+- *Documents:* [Temporal External Validation of the TWIST Prediction Tool for Time to Independent Walking…](https://doi.org/10.1177/15459683261417638) (2026); [External Validation of the Walking Independence Prognostic Model TWIST Score After Stroke: A…](https://doi.org/10.1177/15459683261418670) (2026)
+- <sub>`rehabi-248`, draft</sub>
 
 **🟡 Offer another course of therapy to someone long after a stroke, or stop?**
 
@@ -2372,6 +2503,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Documents:* [Canadian Stroke Best Practice Recommendations Rehabilitation, Recovery, and Community…](https://doi.org/10.1097/phm.0000000000002821) (2026); [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026)
 - <sub>`rehabi-048`, reviewed by an AI specialist</sub>
 
+**🟡 Which first help for fatigue that lasts after a stroke or brain injury?**
+
+- *When:* Choose treatment
+- *Options:* Treat sleep, mood, drug or blood causes / Energy planning with graded activity / Fatigue-focused talking therapy / Time-limited wakefulness drug trial
+- *It depends on:* sleep and breathing pauses, depression, sedating drugs, thyroid and blood count, pain, daily activity pattern
+- *AI today:* Early research
+- *Guidance to check:* Canadian Stroke Best Practices: mood, cognition and fatigue; CAN-TBI: rehabilitation of moderate to severe traumatic brain injury
+- <sub>`rehabi-259`, draft</sub>
+
 **🟡 Get a stroke patient out of bed on the first day, or wait?**
 
 - *When:* Dose and deliver
@@ -2391,6 +2531,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Canadian Stroke Best Practices: stroke rehabilitation; AHA/ASA: adult stroke rehabilitation and recovery
 - *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026); [Canadian Stroke Best Practice Recommendations: Rehabilitation, Recovery and Community…](https://doi.org/10.1097/phm.0000000000002802) (2026)
 - <sub>`rehabi-231`, reviewed by an AI specialist</sub>
+
+**🟡 Send a patient with a mild or moderate stroke home early with a home rehab team?**
+
+- *When:* Hand over and follow up
+- *Options:* Home now with a stroke rehab team / Finish the inpatient program first / Home with outpatient therapy
+- *It depends on:* transfers with one helper, medical stability, swallowing and continence, helper at home, distance from the team, thinking and safety
+- *AI today:* Early research
+- *Guidance to check:* Canadian Stroke Best Practices: stroke rehabilitation; AHA/ASA: adult stroke rehabilitation and recovery
+- <sub>`rehabi-265`, draft</sub>
 
 </details>
 
@@ -2488,16 +2637,6 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *Guidance to check:* Local policy
 - <sub>`rehabi-237`, reviewed by an AI specialist</sub>
 
-**🟡 Stop the seizure-prevention drug a week after brain injury when no seizure has occurred?**
-
-- *When:* Choose treatment
-- *Options:* Stop at one week / Continue after a seizure and review later / Brain wave test, then decide / Switch to a less sedating drug if it must continue
-- *It depends on:* seizure since injury, days since injury, penetrating injury or skull surgery, brain wave test result, drug effects on thinking, drug chosen
-- *AI today:* Early research
-- *Guidance to check:* NCS: seizure prophylaxis in traumatic brain injury; BTF: severe traumatic brain injury
-- *Documents:* [Guidelines for Seizure Prophylaxis in Adults Hospitalized with Moderate-Severe Traumatic Brain…](https://doi.org/10.1007/s12028-023-01907-x) (2024)
-- <sub>`rehabi-238`, reviewed by an AI specialist</sub>
-
 **🔺 Which drug to prevent repeated sympathetic storming after brain injury?**
 
 - *When:* Choose treatment
@@ -2506,6 +2645,15 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rehabi-239`, reviewed by an AI specialist</sub>
+
+**🟡 Which help for a broken sleep pattern during brain injury rehab?**
+
+- *When:* Choose treatment
+- *Options:* Daylight, daytime activity and quiet nights / Melatonin added to these / Short trazodone trial / Sleep study for suspected apnea
+- *It depends on:* hours slept by day and night, noise and night care, pain, snoring or breathing pauses, daytime sedating or stimulant drugs, confusion and agitation
+- *AI today:* Early research
+- *Guidance to check:* CAN-TBI: rehabilitation of moderate to severe traumatic brain injury
+- <sub>`rehabi-258`, draft</sub>
 
 **🔺 Which way to keep a confused, climbing brain injury patient safe?**
 
@@ -2599,10 +2747,10 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 
 ## Documents behind this page
 
-146 of 246 decisions name a document. When one of these changes, the decisions that use it need another look.
+149 of 262 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 81 documents</summary>
+<summary>See all 85 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2614,11 +2762,11 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 | [Canadian Stroke Best Practice Recommendations: Rehabilitation, Recovery and Community Participation Following Stroke. Part One: Stroke Rehabilitation Planning for Optimal Care Delivery, 7th Edition Update 2025](https://doi.org/10.1097/phm.0000000000002802) (2026) | Heart and Stroke Foundation of Canada | 5 | AI opened the full text |
 | [Guideline for the management of pre-, intra-, and postpartum care of women with a spinal cord injury](https://doi.org/10.1038/s41393-019-0389-7) (2020) | DMGP (Germany) | 5 | AI read the summary |
 | [Care Pathways (index of current pathways)](https://www.aacpdm.org/publications/care-pathways) | AACPDM | 4 | AI saw it only in search results |
+| [Early Recognition and Intervention for Poststroke Spasticity: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000515) (2026) | AHA | 4 | AI opened the full text |
 | [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and Evaluation](https://doi.org/10.1097/ju.0000000000002235) (2021) | AUA/SUFU | 4 | AI read the summary |
 | [ACR Appropriateness Criteria® Myelopathy: 2026 Update](https://doi.org/10.1016/j.jacr.2026.06.003) (2026) | ACR | 3 | AI read the summary |
 | [Clinical Practice Guidelines (publications list)](https://pva.org/publications/clinical-practice-guidelines) | PVA Consortium for Spinal Cord Medicine | 3 | AI saw it only in search results |
 | [Diagnosis and Treatment of Low Back Pain: Synopsis of the 2021 US Department of Veterans Affairs and US Department of Defense Clinical Practice Guideline](https://doi.org/10.1097/phm.0000000000002356) (2024) | VA/DoD | 3 | AI read the summary |
-| [Early Recognition and Intervention for Poststroke Spasticity: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/str.0000000000000515) (2026) | AHA | 3 | AI opened the full text |
 | [Respiratory Management of Patients With Neuromuscular Weakness: An American College of Chest Physicians Clinical Practice Guideline and Expert Panel Report](https://doi.org/10.1016/j.chest.2023.03.011) (2023) | CHEST | 3 | AI read the summary |
 | [Updated Canadian Clinical Practice Guideline for the Rehabilitation of Adults With Moderate to Severe Traumatic Brain Injury: Behavioral Recommendations](https://doi.org/10.1097/htr.0000000000000973) (2024) | CAN-TBI expert panel | 3 | AI read the summary |
 | [ACR Appropriateness Criteria® Head Trauma: 2021 Update](https://doi.org/10.1016/j.jacr.2021.01.006) (2021) | ACR | 2 | AI read the summary |
@@ -2639,27 +2787,29 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 | [AAOS Clinical Practice Guideline Summary: Management of Osteoarthritis of the Knee (Nonarthroplasty), Third Edition](https://doi.org/10.5435/jaaos-d-21-01233) (2022) | AAOS | 1 | AI read the summary |
 | [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](https://doi.org/10.1007/s11606-026-10968-5) (2026) | AAOS (synopsis) | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 1 | AI read the summary |
-| [ACR Appropriateness Criteria® Stress (Fatigue-Insufficiency) Fracture Including Sacrum Excluding Other Vertebrae: 2024 Update](https://doi.org/10.1016/j.jacr.2024.08.019) (2024) | ACR | 1 | AI read the summary |
 | [Acute Lower Extremity Fracture Management in Chronic Spinal Cord Injury: 2022 Delphi Consensus Recommendations](https://doi.org/10.2106/jbjs.oa.21.00152) (2022) | Delphi panel, JB JS Open Access | 1 | AI read the summary |
 | [American Academy of Orthopaedic Surgeons/ASSH Clinical Practice Guideline Summary Management of Carpal Tunnel Syndrome](https://doi.org/10.5435/jaaos-d-24-01179) (2025) | AAOS/ASSH | 1 | AI opened the full text |
 | [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016) | American Cancer Society | 1 | AI saw it only in search results |
 | [American Society of Hematology 2018 guidelines for management of venous thromboembolism: diagnosis of venous thromboembolism](https://doi.org/10.1182/bloodadvances.2018024828) (2018) | ASH | 1 | AI read the summary |
 | [American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism](https://doi.org/10.1182/bloodadvances.2020001830) (2020) | ASH | 1 | AI read the summary |
 | [Assessment and Treatment of Acute Low Back Pain: A Multidisciplinary Clinical Practice Guideline](https://doi.org/10.1093/pm/pnag110) (2026) | AAPM | 1 | AI read the summary |
+| [Casa Colina Fall Risk Assessment Scale-Revised: Predicting Falls in Inpatient Rehabilitation Facilities.](https://doi.org/10.1016/j.arrct.2022.100233) (2022) | Casa Colina fall scale authors | 1 | AI read the summary |
+| [Clinical Characteristics and Outcomes of Inpatient Falls During Inpatient Rehabilitation: A Case-Control Study.](https://doi.org/10.1097/PHM.0000000000002262) (2023) | Inpatient rehabilitation falls study authors | 1 | AI read the summary |
 | [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury: Approved by ACEP Board of Directors, February 1, 2023 Clinical Policy Endorsed by the Emergency Nurses Association (April 5, 2023)](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023) | ACEP | 1 | AI read the summary |
 | [Clinical Practice Guideline: Early Mobilization and Rehabilitation of Critically Ill Burn Patients](https://doi.org/10.1093/jbcr/irac008) (2023) | American Burn Association authors | 1 | AI read the summary |
 | [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013) | American Academy of Otolaryngology-Head and Neck Surgery | 1 | AI read the summary |
 | [Clinical practice recommendations for positioning of the burn patient](https://doi.org/10.1016/j.burns.2015.10.007) (2016) | Burn rehabilitation specialists | 1 | AI read the summary |
 | [Consensus Statement on Traumatic Brain Injury in First Responders: The 1st International Conference on TBI in First Responders](https://doi.org/10.1097/htr.0000000000001221) (2026) | First responder TBI consensus group | 1 | AI read the summary |
+| [Determining Pressure Injury Risk on Admission to Inpatient Spinal Cord Injury Rehabilitation: A Comparison of the FIM, Spinal Cord Injury Pressure Ulcer Scale, and Braden Scale.](https://doi.org/10.1016/j.apmr.2019.04.004) (2019) | Spinal cord injury rehabilitation study authors | 1 | AI read the summary |
 | [Diagnosis and management of Duchenne muscular dystrophy, part 1: diagnosis, and neuromuscular, rehabilitation, endocrine, and gastrointestinal and nutritional management](https://doi.org/10.1016/s1474-4422%2818%2930024-3) (2018) | DMD Care Considerations Working Group | 1 | AI read the summary |
 | [Durable Medical Equipment (DME) Center: Power Seat Elevation Equipment on Power Wheelchairs](https://www.cms.gov/center/dme.asp) (2023) | CMS | 1 | AI saw it only in search results |
 | [Effectiveness of Prophylactic Interventions in Neurogenic Heterotopic Ossification (NHO): A Systematic Review](https://doi.org/10.7759/cureus.27683) (2022) | Cureus authors | 1 | AI read the summary |
 | [European Stroke Organisation (ESO) guideline on aphasia rehabilitation](https://doi.org/10.1177/23969873241311025) (2025) | European Stroke Organisation | 1 | AI read the summary |
 | [Evaluation and Management of Pain After Spinal Cord Injury](https://pva.org/wp-content/uploads/2021/09/CPG_Pain_digital_FINAL.pdf) | PVA Consortium for Spinal Cord Medicine | 1 | AI saw it only in search results |
 | [Exercise, Diet, and Weight Management During Cancer Treatment: ASCO Guideline](https://doi.org/10.1200/jco.22.00687) (2022) | ASCO | 1 | AI read the summary |
+| [External Validation of the Walking Independence Prognostic Model TWIST Score After Stroke: A Multicenter, Prospective Cohort Study.](https://doi.org/10.1177/15459683261418670) (2026) | TWIST validation authors (Japan) | 1 | AI read the summary |
+| [Functional Status Predicts Acute Care Readmissions from Inpatient Rehabilitation in the Stroke Population.](https://doi.org/10.1371/journal.pone.0142180) (2015) | Uniform Data System study authors | 1 | AI read the summary |
 | [Guideline No. 410: Prevention, Screening, Diagnosis, and Pregnancy Management for Fetal Neural Tube Defects](https://doi.org/10.1016/j.jogc.2020.11.003) (2021) | SOGC | 1 | AI read the summary |
-| [Guidelines for Seizure Prophylaxis in Adults Hospitalized with Moderate-Severe Traumatic Brain Injury: A Clinical Practice Guideline for Health Care Professionals from the Neurocritical Care Society](https://doi.org/10.1007/s12028-023-01907-x) (2024) | NCS | 1 | AI read the summary |
-| [International Delphi consensus on bone stress injuries in athletes](https://doi.org/10.1136/bjsports-2024-108616) (2025) | International expert group | 1 | AI read the summary |
 | [Lower Limb Prostheses LCD (L33787), final](https://www.cgsmedicare.com/jc/pubs/news/2024/07/cope159483b.html) (2024) | CMS (DME MACs) | 1 | AI saw it only in search results |
 | [Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update](https://doi.org/10.1200/jco.24.00541) (2024) | ASCO/SIO | 1 | AI read the summary |
 | [Management of Upper Limb Amputation Rehabilitation: Synopsis of the 2022 US Department of Veterans Affairs and US Department of Defense Clinical Practice Guideline for Acquired Amputation](https://doi.org/10.1097/phm.0000000000002164) (2023) | VA/DoD | 1 | AI read the summary |
@@ -2674,12 +2824,14 @@ AI could help a physician with 233 of these. The other 13 rest on human judgment
 | [Pharmacological and neurosurgical management of cerebral palsy and dystonia: Clinical practice guideline update](https://doi.org/10.1111/dmcn.15921) (2024) | International expert panel | 1 | AI opened the full text |
 | [Physical Therapy Management of Congenital Muscular Torticollis: A 2024 Evidence-Based Clinical Practice Guideline From the American Physical Therapy Association Academy of Pediatric Physical Therapy](https://doi.org/10.1097/pep.0000000000001114) (2024) | APTA | 1 | AI read the summary |
 | [Physical Therapy Management of Older Adults With Hip Fracture](https://doi.org/10.2519/jospt.2021.0301) (2021) | APTA | 1 | AI read the summary |
-| [Practice parameter update: the care of the patient with amyotrophic lateral sclerosis: drug, nutritional, and respiratory therapies (an evidence-based review): report of the Quality Standards Subcommittee of the American Academy of Neurology](https://doi.org/10.1212/wnl.0b013e3181bc0141) (2009) | AAN | 1 | AI read the summary |
+| [Predicting Outcome in Guillain-Barré Syndrome: International Validation of the Modified Erasmus GBS Outcome Score.](https://doi.org/10.1212/WNL.0000000000013139) (2022) | International GBS Outcome Study | 1 | AI read the summary |
+| [Predicting unplanned acute care transfer from an inpatient rehabilitation facility across rehabilitation populations.](https://doi.org/10.1097/MRR.0000000000000722) (2026) | Rural academic rehab facility authors | 1 | AI read the summary |
 | [Prevention and Management of Chemotherapy-Induced Peripheral Neuropathy in Survivors of Adult Cancers: ASCO Guideline Update](https://doi.org/10.1200/jco.20.01399) (2020) | ASCO | 1 | AI read the summary |
 | [Recommendations for Mobilization and Manipulation Treatment and Screening for Vascular Complications in Clinical Practice Guidelines for Neck Pain: A Systematic Review](https://doi.org/10.1093/ptj/pzae179) (2025) | Systematic review, not a guideline | 1 | AI read the summary |
 | [Response to letter to the editor regarding "Multi-Disciplinary collaborative consensus guidance statement on the assessment and treatment of fatigue in patients with Post-Acute sequelae of SARS-CoV-2 infection (PASC)"](https://doi.org/10.1002/pmrj.12719) (2021) | AAPM&amp;R | 1 | AI saw it only in search results |
 | [Risk factors and clinical correlations of heterotopic ossification following spinal cord injury: a systematic review and meta-analysis](https://doi.org/10.1186/s13018-026-06947-5) (2026) | J Orthop Surg Res authors | 1 | AI read the summary |
 | [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://doi.org/10.1097/ccm.0000000000007075) (2026) | SCCM/ESICM | 1 | AI saw it only in search results |
+| [Temporal External Validation of the TWIST Prediction Tool for Time to Independent Walking after Stroke.](https://doi.org/10.1177/15459683261417638) (2026) | TWIST tool authors (single hospital) | 1 | AI read the summary |
 | [The American Society of Pain and Neuroscience (ASPN) Evidence-Based Clinical Guideline of Interventional Treatments for Low Back Pain](https://doi.org/10.2147/jpr.s386879) (2022) | ASPN | 1 | AI read the summary |
 | [The CanPain SCI clinical practice guidelines for rehabilitation management of neuropathic pain after spinal cord injury: 2021 update](https://doi.org/10.1038/s41393-021-00744-z) (2022) | CanPain SCI | 1 | AI read the summary |
 | [The role of Bisphosphonates in the prevention and treatment of Heterotopic Ossification following Spinal Cord Injury: A systematic review](https://doi.org/10.1016/j.injury.2025.112357) (2025) | Injury authors | 1 | AI read the summary |
@@ -2698,14 +2850,18 @@ These decisions come up here too. Each is kept once, on the page of the specialt
 - Treat a swollen, painful limb after injury as complex regional pain syndrome? ([Anesthesia and pain](anesthesia-and-pain.md))
 - Refer to center-based or home-based cardiac rehabilitation after a heart attack or stent? ([Cardiology](cardiology.md))
 - Order a scope or X-ray swallow test before eating after long intubation? ([Critical care](critical-care.md))
+- Book early concussion clinic for a child when lasting symptoms look likely? ([Emergency medicine](emergency-medicine.md))
 - Give antibiotics for bone infection under a pressure ulcer when no flap surgery is planned? ([Infectious disease](infectious-disease.md))
 - Offer gene therapy to a boy with Duchenne muscular dystrophy? ([Neurology and stroke](neurology-and-stroke.md))
+- Plan a feeding tube before breathing weakness makes the procedure unsafe? ([Neurology and stroke](neurology-and-stroke.md))
 - Which step for freezing of gait and falls in Parkinson disease? ([Neurology and stroke](neurology-and-stroke.md))
 - Operate for lumbar stenosis without a slip that limits walking, or keep to exercise therapy? ([Neurosurgery and spine](neurosurgery-and-spine.md))
+- Stop the preventive antiseizure drug early after brain injury or craniotomy with no seizures? ([Neurosurgery and spine](neurosurgery-and-spine.md))
 - Inject, stretch the joint or release a frozen shoulder, or stay with exercise? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Offer surgery now, or a splint or steroid injection first, for carpal tunnel syndrome? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Repair a full-thickness rotator cuff tear early, or try exercise therapy first? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Start a brace for a growing child with a moderate spinal curve? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
+- Stop all weight-bearing and get an MRI now for groin pain in a runner? ([Orthopedics and sports medicine](orthopedics-and-sports-medicine.md))
 - Tell parents their high-risk infant likely has cerebral palsy now, or wait for clearer signs? ([Pediatrics and newborn care](pediatrics-and-newborn-care.md))
 - Offer flap surgery for a deep pelvic pressure wound, or keep to dressings? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
 - Release a tight burn scar now or wait for it to soften? ([Plastic surgery and burns](plastic-surgery-and-burns.md))
