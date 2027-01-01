@@ -31,7 +31,7 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 ## Waiting on Abraham
 
 - Which two or three clinicians could review their own specialty?
-- **Switch on GitHub Pages?** This repo and the toolkit have been public since 1 January 2027, at Abraham's request. GitHub Pages can now serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
+- **Switch on GitHub Pages?** Abraham decided on 1 January 2027 to make this repo and the toolkit public, and flips the switch himself on GitHub. After that, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
 
 ## How the data fits together
 
