@@ -77,7 +77,7 @@ Almost every decision is one of **five kinds**: what is wrong, which treatment, 
 <a href="https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y"><img src="assets/actions.webp" alt="Dots, each a decision, flow from 37 specialties into five kinds of decision" width="100%"></a>
 
 - **AI-CDSS, explained:** [the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y), with open data and hospitals beside it. The [toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) explains what an AI-CDSS is, how its layers fit together, and how to build one well. It also gives [the kind of each decision here](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/explore/actions.csv).
-- **The tools:** each lives in its own repo. So far: [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss) (private for now), for bone disease in Gaucher disease, and [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss), for switching antibiotics from a drip to tablets.
+- **The tools:** each lives in its own repo. So far: [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss), for bone disease in Gaucher disease, and [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss), for switching antibiotics from a drip to tablets.
 
 **Where we are**
 
