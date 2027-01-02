@@ -208,7 +208,7 @@ AI could help a physician with 284 of these. The other 15 rest on human judgment
 
 **🟡 Who arranges hormone tests for an adrenal mass mentioned only in a scan report?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* The ordering doctor orders tests now / Radiology tracking staff refer to endocrinology / Send primary care a request with a due date
 - *It depends on:* finding told to the patient, size and density, high blood pressure or low potassium, who ordered the scan, primary doctor named
 - *AI today:* Early research
@@ -918,7 +918,7 @@ AI could help a physician with 284 of these. The other 15 rest on human judgment
 
 **🟡 Phone, send a home nurse or rebook when a foot ulcer patient misses a wound visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone today and rebook this week / Send a home nurse to look / Ask for a photo and triage it
 - *It depends on:* days since last dressing, cast or boot still on, infection at last visit, transport, lives alone, past amputation
 - *AI today:* Early research
@@ -2041,7 +2041,7 @@ AI could help a physician with 284 of these. The other 15 rest on human judgment
 
 **🟡 Who recalls a patient whose six-monthly denosumab injection is overdue?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse phones and books this week / Pharmacist or home service gives it / Doctor visit to choose another bone drug
 - *It depends on:* weeks overdue, past spine fracture, years on the drug, calcium and vitamin D status, where it was given last
 - *AI today:* Early research
@@ -2519,7 +2519,7 @@ AI could help a physician with 284 of these. The other 15 rest on human judgment
 
 **🟡 Call in an adult with type 2 diabetes now to change drugs before a first severe low?**
 
-- *When:* Risk and prognosis · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Risk and prognosis · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Pharmacist or clinic call now to switch to safer drugs / Add a glucose sensor and rescue glucagon / Review at the next planned visit
 - *It depends on:* past emergency visits for low glucose, insulin use, sulfonylurea use, kidney disease stage, age, A1c
 - *AI today:* Validated tools

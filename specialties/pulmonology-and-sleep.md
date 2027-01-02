@@ -241,7 +241,7 @@ AI could help a physician with 281 of these. The other 30 rest on human judgment
 
 **🟡 Call in an asthma patient whose relief inhaler is being refilled too often?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call in this week / Pharmacist phone check / Refill and book a routine review
 - *It depends on:* refills in the past year, steroid inhaler refills, recent emergency visits, steroid courses, last review date, shared inhaler use
 - *AI today:* Early research
@@ -1767,7 +1767,7 @@ AI could help a physician with 281 of these. The other 30 rest on human judgment
 
 **🟡 Chase, rebook or close a missed follow-up CT for a lung nodule?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse call and scan within weeks / Nodule clinic visit first / Letter to patient and primary care / Close after shared decision
 - *It depends on:* nodule size and type, cancer risk, months overdue, who was told and how, life expectancy and wishes, transport or insurance problems
 - *AI today:* Early research

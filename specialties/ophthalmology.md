@@ -1251,7 +1251,7 @@ AI could help a physician with 315 of these. The other 5 rest on human judgment.
 
 **🟡 Who follows up when a screening photo shows eye disease but no eye visit happened?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Screening program calls / Primary care nurse calls / Eye clinic books directly / Community health worker visit
 - *It depends on:* severity grade, weeks since result, phone and language, insurance and travel, clinic that took the photo
 - *AI today:* Early research
@@ -1883,7 +1883,7 @@ AI could help a physician with 315 of these. The other 5 rest on human judgment.
 
 **🟡 Call, bring in or simplify when records show glaucoma drops were not collected?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Pharmacist or nurse call / Earlier visit / Simpler or cheaper drops / Discuss laser
 - *It depends on:* months without a refill, disease stage, cost, side effects, samples or another pharmacy
 - *AI today:* Early research
@@ -2989,7 +2989,7 @@ AI could help a physician with 315 of these. The other 5 rest on human judgment.
 
 **🟡 Who tracks eye exams when a preterm baby changes hospital or goes home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Sending unit keeps tracking / Receiving unit accepts in writing / Named coordinator books and confirms
 - *It depends on:* date next exam is due, last findings, injection given, receiving unit has an eye doctor, family transport
 - *AI today:* Early research

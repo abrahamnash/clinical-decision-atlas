@@ -1,15 +1,15 @@
-# The ten scaffolds
+# Scaffolds
 
 [← Back to the Atlas](../README.md)
 
-Every decision in medicine asks one of 17 kinds of question. Ten pieces of ready-made code can handle them. We call each one a **scaffold**: plug in your data, and it trains, tests and explains itself.
+Every decision in medicine asks one of 17 kinds of question. So far, **eleven pieces of ready-made code** can handle them. Each one is a **scaffold**: plug in your own data, and it trains, tests and explains itself.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/scaffolds-dark.svg">
-  <img src="../assets/scaffolds-light.svg" alt="The ten scaffolds, how many decisions each one covers, and how many of those have an FDA-authorized product" width="840">
+  <img src="../assets/scaffolds-light.svg" alt="The scaffolds, how many decisions each one covers, and how many of those have an FDA-authorized product" width="840">
 </picture>
 
-**What this shows.** Reading scans and traces is where AI products are. Queues, beds and what a person wants have none we could name.
+**What this shows.** AI products mostly read scans and traces. We could name none for queues and beds, or for what a person wants.
 
 <!-- auto:scaffolds -->
 ### Estimate
@@ -68,7 +68,7 @@ Most often in [pathology and laboratory](../specialties/pathology-and-laboratory
 
 ### Read
 
-**What does this scan, trace or note show?** 668 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/read) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#read)
+**What does this scan, trace or note show?** 675 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/read) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#read)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -78,14 +78,14 @@ Most often in [pathology and laboratory](../specialties/pathology-and-laboratory
 
 ### Allocate
 
-**Who goes next, and who gets the bed?** 322 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/allocate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#allocate)
+**Who goes next, and who gets the bed?** 324 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/allocate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#allocate)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
 | Who goes next | In what order should people be seen, scanned or treated? | Which emergency goes to the operating room first? |
 | Who gets it | Who gets the scarce bed, organ, slot, staff or unit of blood? | Who gets the last intensive care bed? |
 
-Most often in [hospital flow and scheduling](../specialties/hospital-flow-and-scheduling.md), [clinic, records and messages](../specialties/clinic-records-and-messages.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md).
+Most often in [hospital flow and scheduling](../specialties/hospital-flow-and-scheduling.md), [clinic, records and messages](../specialties/clinic-records-and-messages.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md). In use today: BriefCase-Triage: CARE Multi-triage CT Body.
 
 ### Check
 
@@ -100,18 +100,27 @@ Most often in [public health, travel and occupational medicine](../specialties/p
 
 ### Watch
 
-**Is it time to call for help? Who chases this?** 307 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/watch) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#watch)
+**Is it time to call for help?** 155 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/watch) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#watch)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
 | Call for help | Is it time to call a senior, a team or a transfer? | Call the rapid response team now? |
-| Close the loop | Who follows this up, and what happens if nobody does? | Who chases this unread result? |
 
 Most often in [emergency medicine](../specialties/emergency-medicine.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md), [nursing and bedside care](../specialties/nursing-and-bedside-care.md). In use today: Powerful Medical Queen of Hearts.
 
+### Chase
+
+**Who follows this up, and has it been lost?** 144 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/chase) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#chase)
+
+| Kind of choice | It asks | Example |
+| :--- | :--- | :--- |
+| Close the loop | Who follows this up, and what happens if nobody does? | Who chases this unread result? |
+
+Most often in [clinic, records and messages](../specialties/clinic-records-and-messages.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md), [genetics and rare disease](../specialties/genetics-and-rare-disease.md).
+
 ### Agree
 
-**What does this person want?** 592 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/agree) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#agree)
+**What does this person want?** 591 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/agree) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#agree)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -120,23 +129,19 @@ Most often in [emergency medicine](../specialties/emergency-medicine.md), [ambul
 Most often in [geriatrics and palliative care](../specialties/geriatrics-and-palliative-care.md), [nutrition and obesity medicine](../specialties/nutrition-and-obesity-medicine.md), [public health, travel and occupational medicine](../specialties/public-health-travel-and-occupational-medicine.md).
 <!-- /auto:scaffolds -->
 
-## Did the ten emerge, or did we choose them?
+## Why eleven?
 
-Both, so we tested it. A computer grouped the decisions without being told our ten.
+We didn't want to pick a number, so we let the decisions sort themselves and kept to one rule: **a kind earns its own scaffold only if it needs different code.**
 
 | Test | What emerged |
 | :--- | :--- |
-| **By how each of the 17 kinds behaves:** who acts, when, and what the AI must do. 2,090 decisions | Cut into ten groups, six matched ours exactly: **estimate, dose, test, read, allocate, agree** |
-| **By wording alone,** with disease words removed. 12,810 decisions | Anything from 7 to 16 groups was about equally steady, and the groups overlap. Wording alone can't settle the number |
+| **By how each of the 17 kinds behaves:** who acts, when, and what the AI must do. 2,090 decisions | Six stood alone, as we had guessed: **estimate, dose, test, read, allocate, agree** |
+| | **Chase** stood alone too. We had put it inside "watch". It finds what got lost, not who is getting worse, so it became the eleventh |
+| | **Choose and time** came out together. Both compare acting with not acting, so they share one engine. The data they need differs, so they stay two |
+| | "Safe to go ahead" and "who qualifies" came out apart. Both are rules a person can read, so the same code serves both: **check** |
+| **By wording alone,** with disease words removed. 12,810 decisions | Anything from 7 to 16 groups was about equally steady. Wording alone can't settle it |
 
-Four places where the data disagrees with us:
-
-- **Choose and time came out as one group.** Both compare doing something with not doing it, so they share the same engine in the code.
-- **"Safe to go ahead" joined that group too.** "Who qualifies" stood alone. It is closer to paperwork.
-- **"Close the loop"** (who chases this result?) stood apart from "call for help".
-- **"Where and by whom" sat with "call for help",** not with choosing a treatment.
-
-So ten is a working number, not a law of medicine. Run [`scripts/emerge.py`](../scripts/emerge.py) again as decisions are added. If a group keeps standing apart and its decisions need different code, it earns its own scaffold. **Close the loop** is the first in line.
+The number will change as decisions are added. Run [`scripts/emerge.py`](../scripts/emerge.py) to test it again.
 
 ## How the tags were made
 

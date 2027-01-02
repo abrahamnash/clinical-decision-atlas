@@ -636,7 +636,7 @@ AI could help a physician with 301 of these. The other 17 rest on human judgment
 
 **🟡 Phone, rebook or send a letter when a bladder cancer check is missed?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone and book the next list / Offer a closer clinic or transport / Send a tracked letter and tell primary care
 - *It depends on:* last tumor grade, weeks overdue, new blood in urine, reason missed, transport, past missed visits
 - *AI today:* Early research
@@ -1582,7 +1582,7 @@ AI could help a physician with 301 of these. The other 17 rest on human judgment
 
 **🟡 Scan again or accept the report when a patient says the ureteral stone has passed?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Accept and send the stone for testing / Ultrasound with a plain X-ray / Low-dose CT
 - *It depends on:* stone caught and seen, pain gone, first stone size, kidney swelling before, pregnancy or radiation concern, single kidney
 - *AI today:* Early research
@@ -2416,7 +2416,7 @@ AI could help a physician with 301 of these. The other 17 rest on human judgment
 
 **🟡 Who chases a man on surveillance whose PSA, MRI or repeat biopsy is overdue?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse navigator calls and books / Primary care draws PSA at a booked visit / Visit to agree a lighter plan
 - *It depends on:* grade group, months overdue, last PSA trend, reason missed, life expectancy now, who leads follow-up
 - *AI today:* Early research
@@ -3122,7 +3122,7 @@ AI could help a physician with 301 of these. The other 17 rest on human judgment
 
 **🟡 Who calls a patient whose ureteral stent is past its removal date?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Stent tracking nurse calls and books / Send a certified letter and call the emergency contact / Ask primary care or the emergency department to flag the chart
 - *It depends on:* weeks overdue, phone and address valid, missed visits, pregnancy or language barrier, pain or fever, who placed it
 - *AI today:* Early research

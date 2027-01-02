@@ -1542,7 +1542,7 @@ AI could help a physician with 301 of these. The other 9 rest on human judgment.
 
 **🟡 Who starts bone protection after this fracture, and who checks it happened?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Start before discharge by the ward team / Refer to a fracture prevention service / Write to the family doctor and check at a set date
 - *It depends on:* fracture service on site, family doctor in place, drug already taken, kidney function, dental work planned, hospital stay or clinic only
 - *AI today:* Early research
@@ -1896,7 +1896,7 @@ AI could help a physician with 301 of these. The other 9 rest on human judgment.
 
 **🟡 Which patients must be called back after a joint implant is recalled?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Visit and X-ray soon / Letter with advice and a routine check / No visit, correct the record
 - *It depends on:* exact part and lot number, implant still in place, symptoms, last X-ray date, recall advice, current address
 - *AI today:* Early research

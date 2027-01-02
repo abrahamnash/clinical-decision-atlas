@@ -1596,7 +1596,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Who acts on an ICU culture result that comes back after the patient has moved to the ward?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* ICU doctor calls the ward team / Lab or pharmacist calls the current team directly / Ward team takes over from a written pending list
 - *It depends on:* germ and drug match, antibiotic stopped or running, who was named at handover, patient's condition, result flagged or not
 - *AI today:* Early research
@@ -1605,7 +1605,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Who books removal of a vena cava filter placed during the ICU stay?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Placing team tracks and books removal / Blood clot clinic takes over / Discharging doctor books it before the patient leaves
 - *It depends on:* reason for the filter, blood thinner now safe, planned removal date, discharge place, who placed it, patient told
 - *AI today:* Early research

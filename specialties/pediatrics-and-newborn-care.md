@@ -1786,7 +1786,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which steps follow when a baby is given another mother's milk by mistake?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Tell both families and review records / Test the source mother with consent / Ask infectious disease today / Observe only
 - *It depends on:* volume taken, source mother's infection tests, her drugs, baby's age and illness, time since the feed
 - *AI today:* Early research
@@ -2308,7 +2308,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call it Kawasaki disease and treat when a child with long fever lacks the full set of signs?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Give immune globulin and aspirin / Repeat tests and echo / Look for another cause
 - *It depends on:* days of fever, age under 6 months, eye and mouth signs, inflammatory markers, platelets, echo
 - *AI today:* Early research
@@ -2498,7 +2498,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Text, call or visit the home when a baby has missed checkups?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Text and rebook / Phone call by a nurse / Home visit / Speak to child protection
 - *It depends on:* number missed, baby's weight and health risks, vaccines due, past child protection contact, phone and transport, insurance lapse
 - *AI today:* Early research
@@ -2795,7 +2795,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Who chases a failed newborn hearing screen when no retest is on record?**
 
-- *When:* Prevent and screen · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Prevent and screen · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and book the retest / Ask the baby's doctor to do it at the next visit / Hand to the state hearing program
 - *It depends on:* weeks since birth, one or both ears, contacts tried, language, moved area or changed doctor, risk factors
 - *AI today:* Early research
@@ -3494,7 +3494,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Who acts when a mother screens positive for depression at her baby's visit?**
 
-- *When:* Risk and prognosis · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Risk and prognosis · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Same-day crisis assessment / Warm handoff to her doctor / Referral with a call in a week
 - *It depends on:* answer to the self-harm item, score, support at home, current treatment, bond with the baby, her own doctor
 - *AI today:* Early research

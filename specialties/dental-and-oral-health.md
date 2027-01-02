@@ -1144,7 +1144,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Who decides which patients to contact after a failed sterilizer spore test?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Retest and hold packs / Recall packs only / Ask the health department about telling patients
 - *It depends on:* number of failed tests, last good test, loads and packs traceable, type of instruments, cause found
 - *AI today:* Early research
@@ -2499,7 +2499,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Who follows up when a school screening finds decay but no dentist visit happens?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* School nurse call / Mobile or school clinic / Public health case worker / Child protection advice
 - *It depends on:* pain or swelling, weeks since the letter, insurance, parent language, mobile clinic dates
 - *AI today:* Early research
@@ -2678,7 +2678,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Who chases a mouth biopsy result that has not come back?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Dental office calls the lab / Specialist's office / Recall for repeat sample / Call the patient with an update
 - *It depends on:* days since sample, lab receipt, level of worry, patient phone, who did the biopsy
 - *AI today:* Early research

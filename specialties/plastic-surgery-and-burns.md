@@ -162,7 +162,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Who must be contacted first after a breast implant recall or safety notice?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call those with symptoms this week / Letter to all with the model / Trace missing records first
 - *It depends on:* implant model and date, still in place, new swelling or lump, last contact, records complete, pregnancy or moved address
 - *AI today:* Early research
@@ -1346,7 +1346,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟦 Who calls back a child who missed the yearly cleft team visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Coordinator phones and rebooks with transport help / Local clinic sees the child and reports / Ask the family doctor to reach the family
 - *It depends on:* age and next care step due, hearing or speech worry, surgery pending, transport or cost problem, new address, language
 - *AI today:* Human judgment

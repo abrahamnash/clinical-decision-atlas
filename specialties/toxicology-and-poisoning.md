@@ -2295,7 +2295,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which agency should hear about a product that poisoned this patient?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* FDA safety report / Consumer product agency report / State health department / Poison center record only
 - *It depends on:* product type, severity of harm, sample kept, other cases, label and lot, work exposure
 - *AI today:* Early research
@@ -3171,7 +3171,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Who acts on a toxic alcohol level that returns from a distant lab overnight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Treating doctor by direct call / Poison center relays it / ICU charge nurse pages the night doctor
 - *It depends on:* antidote running, expected result time, night cover, dialysis plan, lab phone numbers, patient moved or not
 - *AI today:* Human judgment

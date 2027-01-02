@@ -1,4 +1,4 @@
-"""Do the ten scaffolds emerge by themselves? Needs numpy, scipy and scikit-learn. Prints only, changes nothing.
+"""Do the scaffolds emerge by themselves? Needs numpy, scipy and scikit-learn. Prints only, changes nothing.
 
 1. Groups the 17 kinds of choice by how they behave: type of decision, AI task, stage of care and oversight.
 2. Groups every decision by wording alone. Words tied to a few specialties are removed first, so that groups

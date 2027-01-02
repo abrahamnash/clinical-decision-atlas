@@ -2,7 +2,7 @@
 
 [← Nursing and bedside care](nursing-and-bedside-care.md) · [All specialties](../README.md#specialties) · [Infection prevention →](infection-prevention.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ambulance-and-prehospital-care.md)
+[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)
 
 **120 decisions across 33 clinical problems.** Open a problem to see its decisions, in order of care.
 
@@ -207,7 +207,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🔺 Which time to report as last known well when nobody saw the stroke start?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Report the last confirmed contact / Phone another witness on the way / Report time found and mark onset unknown
 - *It depends on:* last contact with family, bedtime, phone or messages sent, symptoms on waking, witness phone number
 - *AI today:* Early research
@@ -339,7 +339,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🔺 Who stays with the family and body after a death is declared at home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Crew waits for police or coroner / Hand over to hospice or funeral home / Supervisor or chaplain relieves the crew
 - *It depends on:* expected or sudden death, doctor willing to certify, police or coroner needed, family alone, calls waiting, hospice involved
 - *AI today:* Human judgment
@@ -550,7 +550,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🟡 Who makes sure the treating team gets the ambulance record when it is not in the chart?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Crew sends it before leaving / Clerk pulls it from the portal / Nurse phones the crew for key facts
 - *It depends on:* record finished, drugs given by crew, patient moved or admitted, electronic link working, outside hospital transfer
 - *AI today:* Early research
@@ -559,7 +559,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🟡 Phone the hospital back when the crew later finds a handover mistake?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call the treating nurse now / Call the charge nurse or doctor / Correct the record and notify by message
 - *It depends on:* drug, dose or allergy affected, time since handover, patient still there, could change treatment, who took the report
 - *AI today:* Early research
@@ -568,7 +568,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🟡 Who tells the crew that a patient they carried had a contagious infection?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Hospital calls the service's infection officer / Hospital calls the crew directly / Public health traces the crew
 - *It depends on:* germ and how it spreads, protective gear worn, time since the ride, crew names known, treatment window
 - *AI today:* Early research
@@ -1267,7 +1267,7 @@ AI could help a physician with 105 of these. The other 15 rest on human judgment
 
 **🟡 Who checks on a patient left at home, and how soon?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone call next day / Community paramedic visit / Message to the patient's own doctor
 - *It depends on:* reason for the call, still has symptoms, lives alone, own doctor reachable, past calls this month
 - *AI today:* Early research

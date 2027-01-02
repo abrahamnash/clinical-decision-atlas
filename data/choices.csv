@@ -14,5 +14,5 @@ order,What comes first,In what sequence should the steps happen?,"Scan first, or
 escalate,Call for help,"Is it time to call a senior, a team or a transfer?",Call the rapid response team now?,watch
 gate,Safe to go ahead,Is anything in the way of doing this safely?,Safe to start surgery with this blood thinner on board?,check
 qualify,Who qualifies,Does this person meet the rules for it?,Does this person qualify for the new drug?,check
-loop,Close the loop,"Who follows this up, and what happens if nobody does?",Who chases this unread result?,watch
+loop,Close the loop,"Who follows this up, and what happens if nobody does?",Who chases this unread result?,chase
 agree,Agree and explain,"What does the person want, and what must they be told?",Is this person able to refuse treatment?,agree

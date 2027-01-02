@@ -5,8 +5,8 @@ Last updated 2 January 2027. Start here to pick up the work in a new chat.
 ## State
 
 - **Active project.** Version 0.6: 12,810 decisions, 42 fields (five new: hospital flow, nursing, ambulance, infection prevention, clinic and records), 2,785 clinical problems. The everyday and workflow round is finished.
-- **Every decision now carries one of ten scaffolds** (`data/scaffolds.csv`, `docs/SCAFFOLDS.md`). New rows need one: run `python scripts/tag_scaffold.py` before `build.py`. `scripts/emerge.py` tests whether ten is still right. First candidate for an eleventh: close the loop.
-- About 7,300 of the 12,810 decisions name a document. Most of the 2,090 newest name only a body or "Local policy".
+- **Every decision now carries one of eleven scaffolds** (`data/scaffolds.csv`, `docs/SCAFFOLDS.md`). New rows need one: run `python scripts/tag_scaffold.py` before `build.py`. `scripts/emerge.py` tests whether the number is still right.
+- About 7,400 of the 12,810 decisions name a document. Most of the 2,090 newest name only a body or "Local policy".
 - The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
 - **Every specialty now has decisions in all nine stages of care** (`docs/COVERAGE.md`). Risk and prognosis was the gap: 275 before, 595 now.
 - **It does not meet its own bar.** In the blind tests, 82% of the older decisions and 84% of the newest 2,090 were right as written, none were wrong. The bar is 90%. The newest stay marked `draft`. The usual fault: the urgent or safety step is missing from the options.

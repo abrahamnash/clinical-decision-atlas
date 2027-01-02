@@ -588,7 +588,7 @@ AI could help a physician with 300 of these. The other 18 rest on human judgment
 
 **🟡 Call these urine cells suspicious for high-grade cancer, or only atypical?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* report as suspicious for high-grade cancer / report as atypical / report as negative / second cytopathologist
 - *It depends on:* nuclear size and darkness, number of abnormal cells, stones or infection, catheter or washing sample, BCG treatment, past bladder cancer
 - *AI today:* Early research
@@ -1513,7 +1513,7 @@ AI could help a physician with 300 of these. The other 18 rest on human judgment
 
 **🔺 Call cancer on frozen section when removing the organ depends on it, or defer to permanent sections?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* report cancer now / ask for more tissue / defer to permanent sections / get a second pathologist now
 - *It depends on:* confidence of diagnosis, freezing artifact, tissue amount, imaging and prior biopsy, harm of a second operation, second pathologist available
 - *AI today:* Early research
@@ -2702,7 +2702,7 @@ AI could help a physician with 300 of these. The other 18 rest on human judgment
 
 **🔺 Who to call when a critical outpatient result comes back and the doctor cannot be reached?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* covering or on-call doctor / lab doctor calls the patient directly / ambulance or police welfare check
 - *It depends on:* result and speed of danger, covering doctor listed, patient's phone number, known illness, lives alone, hour of day
 - *AI today:* Human judgment
@@ -2720,7 +2720,7 @@ AI could help a physician with 300 of these. The other 18 rest on human judgment
 
 **🟡 Who makes sure an unexpected cancer on a biopsy reaches the patient?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Pathologist phones and records the call / Tracking list with a weekly check / Hand to the cancer navigator
 - *It depends on:* ordering doctor still involved, cancer expected or not, report opened, next visit date, patient portal use, patient contact details
 - *AI today:* Early research
@@ -2801,7 +2801,7 @@ AI could help a physician with 300 of these. The other 18 rest on human judgment
 
 **🟡 Who chases a send-out result that is overdue?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Lab calls the reference lab today / Ask for a new sample now / Tell the clinician and set a new date
 - *It depends on:* days overdue, test purpose, treatment waiting on it, tracking shows arrival, sample left, prescriber on duty
 - *AI today:* Early research

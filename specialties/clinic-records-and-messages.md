@@ -2,7 +2,7 @@
 
 [← Infection prevention](infection-prevention.md) · [All specialties](../README.md#specialties) · [Primary care and prevention →](primary-care-and-prevention.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/clinic-records-and-messages.md)
+[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)
 
 **120 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 
@@ -156,7 +156,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🟡 Which open items must be handed over before a clinician goes on leave?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Hand over by voice and in writing / Send to cover's inbox / Settle before leaving / Set for return date
 - *It depends on:* results pending, unstable patients, refills due, referrals not booked, promised calls, cover's access rights
 - *AI today:* Early research
@@ -452,7 +452,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🟡 What to do after a missed visit: call today, rebook by message, or close?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call the patient today / Send a rebooking message / Ask the clinician to decide / Return to the referrer with a note
 - *It depends on:* reason for the visit, known risk or frailty, open results, drugs needing checks, past missed visits, reason given
 - *AI today:* Early research
@@ -507,7 +507,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🟡 Who carries out the tests and drug changes a specialist suggests in a report?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Primary clinic acts / Specialist acts / Call to agree who acts / Ask the patient to book a joint plan visit
 - *It depends on:* wording of the report, who can order and interpret, urgency, next specialist visit, monitoring needed, patient's understanding
 - *AI today:* Early research
@@ -662,7 +662,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🟡 What next when a patient has not opened an important portal message?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone the patient / Send a letter / Contact a permitted relative / Resend with an alert
 - *It depends on:* importance of the content, days unopened, time limit for action, other contact details, past portal use, permitted contacts
 - *AI today:* Early research
@@ -883,7 +883,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🟡 Take over refills of a medicine that another specialist started?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Take over with an agreed plan / Bridge until the specialist replies / Send back to the specialist / Book a visit to review the need
 - *It depends on:* who monitors it, familiarity with the drug, last specialist visit, tests due, written shared plan, days of supply left
 - *AI today:* Human judgment
@@ -983,7 +983,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🔺 Who acts on a result when the clinician who ordered it is away or has left?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Covering clinician / Patient's primary clinician / Medical director or on-call clinician / Ordering clinician by phone
 - *It depends on:* urgency, named cover, patient's primary clinician, clinic or hospital test, cover rules, patient contact details
 - *AI today:* Early research
@@ -1001,7 +1001,7 @@ AI could help a physician with 87 of these. The other 33 rest on human judgment.
 
 **🔺 Act on a copied result for a test somebody else ordered?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Act and tell the orderer / Confirm the orderer has it / Call the patient if nobody has acted / File with a note
 - *It depends on:* urgency, whether the orderer has seen it, prior agreement, own patient or not, drugs affected, time since release
 - *AI today:* Early research

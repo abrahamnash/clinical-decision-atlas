@@ -387,7 +387,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🔺 Who contacts at-risk relatives: the patient, the clinic or a public health program?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Patient with a family letter / Clinic contacts with permission / Public health program / Repeat reminder at next visit
 - *It depends on:* patient's consent, family closeness, urgency of the condition, relatives' location, language, state program available
 - *AI today:* Early research
@@ -569,7 +569,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🟡 Call it Alzheimer disease when an adult with Down syndrome over 40 is losing skills?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat reversible causes and retest / Diagnose and offer a dementia drug / Brain MRI and memory clinic review with biomarkers
 - *It depends on:* own past level of skills, new seizures, sleep apnea, thyroid and B12, hearing and vision, recent loss or low mood
 - *AI today:* Validated tools
@@ -602,7 +602,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🟡 Who carries a drug-gene result into the next hospital's or pharmacy's record?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Pharmacist enters it as a lasting alert / Send a letter to the pharmacy / Give the patient a card and ask to confirm
 - *It depends on:* result format, laboratory certified or consumer test, drugs likely to be used, shared record system, patient card or app
 - *AI today:* Early research
@@ -1628,7 +1628,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🔺 Which step recovers a missed weekly blood test after gene therapy?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call today and book local tests / Home nurse draw / Bring to the center / Send to emergency care now if unwell
 - *It depends on:* weeks since treatment, last liver tests, steroid dose, family distance, local laboratory, symptoms now, product given
 - *AI today:* Early research
@@ -1679,7 +1679,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🟡 Who follows a gene test still pending when a baby leaves intensive care?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Genetics clinic owns it / Newborn unit doctor owns it / Named nurse tracks it with a due date
 - *It depends on:* ordering doctor, expected date, family contact details, next clinic visit, chance of urgent treatment, primary doctor told
 - *AI today:* Early research
@@ -1688,7 +1688,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🔺 Who should receive a gene result that arrives after the patient has died?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Tell the named contact / Tell the legal representative / Seek ethics or privacy advice first
 - *It depends on:* named contact on the consent form, legal representative, benefit to relatives, state law, patient's stated wishes
 - *AI today:* Human judgment
@@ -4135,7 +4135,7 @@ AI could help a physician with 361 of these. The other 31 rest on human judgment
 
 **🟡 Send this variant and the patient's findings to a public database?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Submit without personal details / Ask for consent first / Do not submit
 - *It depends on:* variant class, rare or known, consent wording, risk of identifying the person, data complete, already submitted
 - *AI today:* Early research

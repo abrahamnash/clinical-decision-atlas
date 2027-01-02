@@ -2638,7 +2638,7 @@ AI could help a physician with 427 of these. The other 13 rest on human judgment
 
 **🟡 Who books the repeat echo that decides on a defibrillator after months of drug treatment?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Heart failure clinic books it before discharge / Device clinic tracks it on a registry / Primary care books it with a written due date
 - *It depends on:* date drugs reached best dose, last ejection fraction, cause of weak heart, clinic that holds the patient, missed visits, interest in a device
 - *AI today:* Early research
@@ -2699,7 +2699,7 @@ AI could help a physician with 427 of these. The other 13 rest on human judgment
 
 **🟡 Who follows up a lung nodule seen on a heart CT?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Heart clinic orders the follow-up scan and tells the patient / Named lung nodule clinic takes over / Primary care takes over after confirmed acceptance
 - *It depends on:* nodule size and type, smoking history, who ordered the scan, whether the patient was told, lung nodule clinic available, old chest scans
 - *AI today:* Early research
@@ -3359,7 +3359,7 @@ AI could help a physician with 427 of these. The other 13 rest on human judgment
 
 **🟡 Which step for a patient whose home device monitor has stopped sending data?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Send a reminder message / Phone and troubleshoot the monitor / Book an in-person device check / Ask family or the primary clinic to help find the patient
 - *It depends on:* days since last signal, pacing dependence, recent alerts, lead or battery under advisory, phone contact working, moved or died
 - *AI today:* Early research

@@ -1565,7 +1565,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Who chases the weekly blood tests when home antibiotic results have not arrived?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clinic nurse calls the home agency / Pharmacist calls the patient and lab / Send the patient to a walk-in lab today
 - *It depends on:* drug in use, days overdue, last kidney function and blood count, home nurse agency, working phone number, clinic date
 - *AI today:* Human judgment
@@ -1702,7 +1702,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Who acts when a donor culture turns positive after the organ is already implanted?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Transplant team changes treatment today / Organ procurement group alerts the other centers / Infection team reviews and watches without change
 - *It depends on:* germ and sensitivities, site of the donor culture, recipient's current antibiotics, organ received, other recipients, time since surgery
 - *AI today:* Human judgment
@@ -2696,7 +2696,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Call back tonight a patient sent home whose blood culture has turned positive?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* return now for exam and treatment / visit next morning with repeat cultures / phone advice only for a likely contaminant in a well patient
 - *It depends on:* organism or Gram stain, number of positive bottles, current symptoms by phone, valve, line or implant, weak immunity, antibiotic already given
 - *AI today:* Early research
@@ -3125,7 +3125,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when a patient with a positive gonorrhea or syphilis test can't be reached?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Try another agreed contact route / Ask health department staff to find the patient / Send a letter with no result shown
 - *It depends on:* test result, pregnancy, days since the result, contact attempts made, consent for messages, partners at risk
 - *AI today:* Human judgment

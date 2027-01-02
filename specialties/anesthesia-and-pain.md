@@ -89,7 +89,7 @@ AI could help a physician with 295 of these. The other 21 rest on human judgment
 
 **🟡 Hand over this running anesthetic now, or stay until the end?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Stay to the end / Hand over with a checklist now / Overlap until a stable point
 - *It depends on:* time left, stage of surgery, hours worked, patient stability, skill of the relief, next case waiting
 - *AI today:* Early research
@@ -567,7 +567,7 @@ AI could help a physician with 295 of these. The other 21 rest on human judgment
 
 **🟡 Who calls a day-surgery patient the next day, and what if nobody answers?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse call then emergency contact / Automated message with nurse backup / Anesthesia team call for block patients
 - *It depends on:* operation, nerve block or catheter, living alone, language, sleep apnea, calls already tried
 - *AI today:* Early research
@@ -2577,7 +2577,7 @@ AI could help a physician with 295 of these. The other 21 rest on human judgment
 
 **🟡 Who follows up an abnormal preoperative test that won't stop surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Anesthesia clinic books it / Written handover to the family doctor / Surgeon's team reviews at the first visit
 - *It depends on:* test and size of the change, family doctor or none, patient told, symptoms, cancer or heart risk
 - *AI today:* Early research

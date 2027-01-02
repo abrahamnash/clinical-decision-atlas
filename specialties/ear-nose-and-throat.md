@@ -351,7 +351,7 @@ AI could help a physician with 307 of these. The other 3 rest on human judgment.
 
 **🟡 Who adds a difficult airway alert to this patient's chart, bracelet and letters?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Surgeon before leaving the operating room / Anesthesiologist / Ward nurse at admission / Joint review before adding one
 - *It depends on:* reason for difficulty, neck breather or not, mask ventilation possible, last successful method, other hospitals used
 - *AI today:* Early research
@@ -1632,7 +1632,7 @@ AI could help a physician with 307 of these. The other 3 rest on human judgment.
 
 **🟦 Call in a hearing aid user who stopped coming, or leave it to them?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone call / Remote adjustment visit / Ask family or care home / Leave on routine reminders
 - *It depends on:* hours of use logged, lives alone, memory problems, repairs due, last hearing test date
 - *AI today:* Early research
@@ -2074,7 +2074,7 @@ AI could help a physician with 307 of these. The other 3 rest on human judgment.
 
 **🟡 Who chases a neck lump biopsy result when referrer and ENT each think the other has it?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ordering clinician / ENT clinic nurse / Cancer navigator / Laboratory calls both teams
 - *It depends on:* days since sample, who ordered it, result status, patient contact, next visit booked
 - *AI today:* Early research
@@ -2097,7 +2097,7 @@ AI could help a physician with 307 of these. The other 3 rest on human judgment.
 
 **🟡 Who traces a baby who never returned after a failed newborn hearing screen?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* State program / Family doctor at the next visit / Birth hospital / Home visiting nurse
 - *It depends on:* age, number of contact tries, phone or address change, next well-child visit, state program access
 - *AI today:* Early research

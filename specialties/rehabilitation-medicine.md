@@ -920,7 +920,7 @@ AI could help a physician with 289 of these. The other 15 rest on human judgment
 
 **🟡 Who checks that a home equipment order has arrived and fits before the patient leaves?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Delay discharge for the key item / Go home and the supplier delivers the same day / Lend hospital stock / Therapist checks fit at the first home visit
 - *It depends on:* items not delivered, discharge date, supplier confirmation, training still needed, weekend discharge, item needed for safe transfers
 - *AI today:* Early research
@@ -1734,7 +1734,7 @@ AI could help a physician with 289 of these. The other 15 rest on human judgment
 
 **🟦 What to do when a therapy patient misses two visits in a row?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and rebook / Offer video or a different time / Tell the referring doctor / Close the case with a way back
 - *It depends on:* reason for missing, recent surgery or stiffness risk, transport or cost trouble, past attendance, referrer aware, waiting list
 - *AI today:* Early research
@@ -2263,7 +2263,7 @@ AI could help a physician with 289 of these. The other 15 rest on human judgment
 
 **🟦 Who makes sure outpatient therapy really starts after discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ward clerk books before discharge / Case manager calls within a week / Clinic calls and refers back if no reply / Switch to home therapy
 - *It depends on:* first visit booked, days since discharge, transport, insurer approval, phone working, risk of losing function
 - *AI today:* Early research

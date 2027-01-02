@@ -308,7 +308,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Who tells the patient about an aneurysm seen by chance, and arranges the clinic visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ordering doctor tells the patient and refers / Radiology sends it straight to an aneurysm clinic / A tracking nurse calls until a visit is booked
 - *It depends on:* who ordered the scan, patient told or not, aneurysm size and site, new headache, family doctor on record, days since the report
 - *AI today:* Early research
@@ -813,7 +813,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which step for a loose, painful or weeping halo pin?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clean and review in clinic within days / Tighten once in clinic / Move the pin / Admit for antibiotics and a scan
 - *It depends on:* number of pins affected, days since placement, pus or spreading redness, new neck pain or movement, bone thickness or age, headache or fever
 - *AI today:* Early research

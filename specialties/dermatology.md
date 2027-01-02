@@ -2611,7 +2611,7 @@ AI could help a physician with 300 of these. The other 5 rest on human judgment.
 
 **🟡 Which step when a skin biopsy result has not come back on time?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* call the laboratory and trace the sample / wait for special stains with a set date / tell the patient and rebiopsy
 - *It depends on:* days since biopsy, suspected melanoma, proof that the laboratory received it, courier log, patient contact details, scar still visible
 - *AI today:* Early research
@@ -2620,7 +2620,7 @@ AI could help a physician with 300 of these. The other 5 rest on human judgment.
 
 **🟡 Which step when a patient with a skin cancer result cannot be reached?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* try other numbers and the portal / certified letter and referring doctor / home visit or welfare contact
 - *It depends on:* cancer type and thickness, number and kind of contact attempts, emergency contact on file, referring doctor, interpreter need, housing
 - *AI today:* Early research

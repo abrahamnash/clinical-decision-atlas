@@ -2,7 +2,7 @@
 
 [← Hospital flow and scheduling](hospital-flow-and-scheduling.md) · [All specialties](../README.md#specialties) · [Ambulance and prehospital care →](ambulance-and-prehospital-care.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nursing-and-bedside-care.md)
+[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)
 
 **113 decisions across 39 clinical problems.** Open a problem to see its decisions, in order of care.
 
@@ -662,7 +662,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🟡 Who acts when an infusion bag will run out before pharmacy sends the next one?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ask pharmacy to send it urgently / Borrow from approved ward stock / Ask the prescriber for a bridging plan
 - *It depends on:* time left, drug and harm from a gap, pharmacy queue, stock on the ward, dose change due, line status
 - *AI today:* Early research
@@ -731,7 +731,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🟡 Who chases a blood sample sent hours ago with no result?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse calls the lab now / Draw it again / Clerk checks tracking and reports back
 - *It depends on:* time sent, urgency, lab received it or not, sample type, decision waiting, shift change
 - *AI today:* Early research
@@ -777,7 +777,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🟡 Which unfinished tasks must be said aloud at shift change, not only written?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Say it and get a repeat-back / Written task list only / Finish it before leaving
 - *It depends on:* deadline, harm if missed, results pending, patient unstable, calls awaiting reply, new orders
 - *AI today:* Early research
@@ -859,7 +859,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🟡 Who confirms that dressings, oxygen or feeds reached the home after discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ward clerk calls the supplier / Home nurse checks at first visit / Patient calls if nothing comes by a set time
 - *It depends on:* item, harm if missing, supplier, delivery date, patient able to call, weekend
 - *AI today:* Early research
@@ -1184,7 +1184,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🔺 Who goes back to check that a worsening patient improved after treatment?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Bedside nurse rechecks at a set time and calls / Doctor returns at an agreed time / Rapid response nurse follows up
 - *It depends on:* time of treatment, expected response, warning score, shift change due, doctor's other calls, limits of care
 - *AI today:* Early research
@@ -1216,7 +1216,7 @@ AI could help a physician with 103 of these. The other 10 rest on human judgment
 
 **🟡 Is this wound healing on track, or stalled enough to change the plan?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Keep the plan and measure weekly / Change the dressing or off-loading / Refer to a wound clinic
 - *It depends on:* size trend, tissue color, fluid and smell, pressure and blood flow, nutrition, weeks of treatment
 - *AI today:* Early research

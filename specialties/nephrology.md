@@ -751,7 +751,7 @@ AI could help a physician with 288 of these. The other 26 rest on human judgment
 
 **🟦 Phone, mail a lab order or wait for the next visit when a repeat eGFR was never done?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Mail or message a lab order / Phone and book the test / Add it to a visit already booked soon
 - *It depends on:* first eGFR and its fall, urine albumin known, diabetes or high blood pressure, next visit date, earlier messages unread
 - *AI today:* Early research
@@ -1137,7 +1137,7 @@ AI could help a physician with 288 of these. The other 26 rest on human judgment
 
 **🔺 Who acts on a positive blood culture when the dialysis patient has already gone home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* On-call kidney doctor sends the patient to the emergency department / Dialysis nurse recalls the patient today for antibiotics and repeat cultures / Ask emergency contacts or police to find the patient
 - *It depends on:* germ seen on first stain, number of positive bottles, catheter or fistula, fever now, dose already given, phone contact works
 - *AI today:* Human judgment
@@ -2834,7 +2834,7 @@ AI could help a physician with 288 of these. The other 26 rest on human judgment
 
 **🟡 Phone, visit or send a welfare check when a dialysis patient misses a session and is silent?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call the patient and emergency contact / Send a social worker or nurse to visit / Ask police for a welfare check today
 - *It depends on:* days since last dialysis, usual potassium and fluid gain, past missed sessions, lives alone, emergency contact reached
 - *AI today:* Early research

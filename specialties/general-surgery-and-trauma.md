@@ -1959,7 +1959,7 @@ AI could help a physician with 308 of these. The other 16 rest on human judgment
 
 **🟡 Who tells an injured patient about an unrelated lump seen on the trauma scan, and books follow-up?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Trauma team tells the patient and books the test / Trauma team tells the patient and hands over to a named family doctor / Ask the specialist to see the patient before discharge
 - *It depends on:* size and look of the lump, known before or not, patient awake or not, family doctor named, length of stay
 - *AI today:* Early research

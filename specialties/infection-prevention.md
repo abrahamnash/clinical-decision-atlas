@@ -2,7 +2,7 @@
 
 [← Ambulance and prehospital care](ambulance-and-prehospital-care.md) · [All specialties](../README.md#specialties) · [Clinic, records and messages →](clinic-records-and-messages.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/infection-prevention.md)
+[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)
 
 **108 decisions across 31 clinical problems.** Open a problem to see its decisions, in order of care.
 
@@ -331,7 +331,7 @@ AI could help a physician with 98 of these. The other 10 rest on human judgment.
 
 **🟡 Who tells patients who went home before the infection exposure was found?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Hospital team phones each patient / Primary care told with a clear deadline / Health department traces those not reached
 - *It depends on:* contact details, treatment window, risk level, language, primary care known, health department role
 - *AI today:* Human judgment
@@ -340,7 +340,7 @@ AI could help a physician with 98 of these. The other 10 rest on human judgment.
 
 **🟡 Who tells the next facility when a resistant organism result arrives after transfer?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Infection prevention phones the facility / The ordering team calls and sends the result / Automatic alert with a call to confirm
 - *It depends on:* organism, time since transfer, facility type, ambulance exposed, who ordered the test, health department reporting
 - *AI today:* Early research
@@ -824,7 +824,7 @@ AI could help a physician with 98 of these. The other 10 rest on human judgment.
 
 **🟦 What next when an exposed worker misses the follow-up blood tests?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Send another private reminder / Phone and offer a test on shift / Close after documented tries if the source was negative
 - *It depends on:* source results, days overdue, test due, symptoms, worker's reasons, agency or student status
 - *AI today:* Early research
@@ -958,7 +958,7 @@ AI could help a physician with 98 of these. The other 10 rest on human judgment.
 
 **🔺 Tell past patients after scopes or instruments were not properly disinfected?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Tell all and offer tests / Risk review first with a set deadline / Tell only those with a real risk
 - *It depends on:* which step failed, number treated, real chance of infection, time since, tests and treatment available, health department advice
 - *AI today:* Human judgment

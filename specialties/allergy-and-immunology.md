@@ -666,7 +666,7 @@ AI could help a physician with 302 of these. The other 6 rest on human judgment.
 
 **🟡 Who makes sure a patient seen in emergency for anaphylaxis gets epinephrine and an allergy visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* allergy clinic calls and books / emergency team pharmacist follows up / primary care takes it with a dated task
 - *It depends on:* prescription filled, trained on the device, likely trigger, referral received, phone or language barrier, past severe reactions
 - *AI today:* Early research
@@ -1636,7 +1636,7 @@ AI could help a physician with 302 of these. The other 6 rest on human judgment.
 
 **🟡 Which step when a cleared penicillin allergy comes back in the record?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* delete it with a note in every record / call the pharmacy and family doctor / recheck the history for a new reaction first
 - *It depends on:* test date and report seen, which record shows it, new reaction since, pharmacy list, patient's own belief, other drugs in the class
 - *AI today:* Early research
@@ -1921,7 +1921,7 @@ AI could help a physician with 302 of these. The other 6 rest on human judgment.
 
 **🟡 Which step when a child passed a food challenge but is not eating the food?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* coach small regular servings / dietitian or psychology visit / supervised feeding visit / return to full avoidance after review
 - *It depends on:* weeks since the pass, which food, dislike or fear, parent confidence, tiny reactions reported, allergy label still in the school record
 - *AI today:* Early research

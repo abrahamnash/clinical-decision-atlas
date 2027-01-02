@@ -2599,7 +2599,7 @@ AI could help a physician with 351 of these. The other 17 rest on human judgment
 
 **🟡 What to do when a patient's safety blood test or brain MRI is overdue on a high-risk drug?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Send a reminder and keep supplying / Supply a short amount until the test is done / Pause the next dose and call the patient
 - *It depends on:* weeks overdue, drug and its main danger, last result trend, number of reminders sent, doses left at home, risk of rebound if stopped
 - *AI today:* Early research
@@ -3396,7 +3396,7 @@ AI could help a physician with 351 of these. The other 17 rest on human judgment
 
 **🟡 Who acts when a home heart monitor reports atrial fibrillation weeks after a stroke?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Monitor clinic calls the patient the same day / Send to the stroke team inbox with a deadline / Send to the family doctor with direct confirmation
 - *It depends on:* ordering doctor still involved, length of the episode, current antithrombotic, recent brain bleed, patient reached by phone, next visit date
 - *AI today:* Early research

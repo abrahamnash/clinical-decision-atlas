@@ -669,7 +669,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who tracks when a temporary bile duct or pancreas stent must come out?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Book removal before discharge / Add to a stent register with reminders / Hand over in writing to the home hospital
 - *It depends on:* stent type, date placed, next procedure booked, symptoms of blockage, hospital where placed, contact details
 - *AI today:* Early research
@@ -1184,7 +1184,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who tells the patient the polyp result and sets the recall date?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Endoscopist calls the patient / Nurse sends a letter with the recall date / Clinic visit for cancer or an unclear result
 - *It depends on:* pathology result, number and size of polyps, bowel preparation quality, cancer found or not, family doctor named, portal use
 - *AI today:* Early research
@@ -1476,7 +1476,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Call belly pain after colonoscopy a burn syndrome, trapped gas or a perforation?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* CT now / surgery now for peritonitis / bowel rest, antibiotics and observation / discharge with return advice
 - *It depends on:* heat used and polyp site, hours since the procedure, fever and pulse, rigid abdomen, free air or fluid on CT, white cell count
 - *AI today:* Early research
@@ -1637,7 +1637,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Chase, rebook or close a surveillance colonoscopy the patient did not attend?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and rebook now / Send a letter and alert the family doctor / Ask a clinician whether it is still needed
 - *It depends on:* reason for the test, last findings, years overdue, age and health, contact attempts, reason for missing
 - *AI today:* Early research
@@ -2455,7 +2455,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Call back a patient with cirrhosis whose six-month liver scan is overdue?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and book now / Send a reminder and recheck in two weeks / Ask a clinician whether scans should continue
 - *It depends on:* months overdue, last scan quality, alpha-fetoprotein trend, fitness for treatment, contact attempts, transport
 - *AI today:* Early research
@@ -2617,7 +2617,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which waiting-list patients need new blood tests now to keep their score current?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Order tests today / Book tests before the deadline / Use valid results from another hospital
 - *It depends on:* score level, date of last tests, renewal deadline, recent hospital stay, dialysis, travel to a lab
 - *AI today:* Human judgment

@@ -987,7 +987,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Phone the family doctor as well as sending the discharge summary?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone today / Send a flagged summary only / Ask a nurse to arrange the visit and confirm receipt
 - *It depends on:* tests pending, urgent action within days, new high-risk drug, social worry, doctor reachable, summary ready
 - *AI today:* Early research
@@ -1005,7 +1005,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Who cancels old prescriptions when a drug is stopped or changed in hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Prescriber sends an electronic cancel / Pharmacist phones the pharmacy / Nurse tells the patient and family doctor as well
 - *It depends on:* refills left, automatic refill or mail order, harm if both are taken, electronic cancel available, pharmacy known, helper at home
 - *AI today:* Early research
@@ -1310,7 +1310,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Which patients must be contacted after a drug lot is recalled?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call every exposed patient today / Write to patients and family doctors / Remove stock only
 - *It depends on:* recall class, lot records, dates given, drug still at home, harm expected, other supply available
 - *AI today:* Human judgment
@@ -2674,7 +2674,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Who acts on test results still pending at discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Hospital team keeps the task / Named clinic accepts it / Delay discharge for the result
 - *It depends on:* what the result could change, expected date, harm of a missed result, clinic access, patient reachable, drug started on a guess
 - *AI today:* Early research
@@ -2692,7 +2692,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Which step when a discharge drug was never picked up from the pharmacy?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call the patient today / Fix cover or change the drug with the prescriber / Arrange home delivery
 - *It depends on:* drug and harm from missing it, days since discharge, cost or cover problem, transport, old supply at home, phone contact
 - *AI today:* Early research
@@ -2701,7 +2701,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Who corrects a drug list error found after the patient has gone home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Discharging team calls the patient now / Pharmacist cancels and replaces the prescription / Family doctor told and corrects at the next visit
 - *It depends on:* drug and possible harm, doses already taken, prescriber on duty, pharmacy filled it or not, home nurse or facility involved, patient reachable
 - *AI today:* Human judgment
@@ -2966,7 +2966,7 @@ AI could help a physician with 257 of these. The other 35 rest on human judgment
 
 **🟡 Give an overdue vaccine before discharge, or leave it to the clinic?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Give before discharge / Book a clinic or pharmacy date / Delay until recovery or the end of immune treatment
 - *It depends on:* vaccines due by age and illness, past doses in the registry, present fever or severe illness, immune-suppressing drugs, past vaccine reaction, chance of a clinic visit
 - *AI today:* Early research

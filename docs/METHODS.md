@@ -47,7 +47,7 @@ Two more limits:
 
 **Coverage round** (January 2027): one [specialist critic](../prompts/deep/5_critic.md) for each of the 37 specialties rated 14 kinds of decision as covered, thin or missing. They added 807 decisions, corrected 193 and retired 40. Risk and prognosis was the clear gap, thin or missing in every specialty. They also judged 925 older decisions: 773 (84%) were right as they stood. Ratings are in [Coverage](COVERAGE.md).
 
-**Everyday and workflow round** (January 2027): [16 agents](../prompts/everyday.md), acting as doctors, nurses, pharmacists, dispatchers and clerks, walked through the protocols, lists and queues of 42 fields, five of them new. They wrote 2,106 decisions. We dropped 16 repeats. Before this, only 33 of 10,720 decisions were tagged as who goes next; now it is 322 of 12,810. Most of these name only a body or "Local policy", because few guidelines cover daily work. The same round tagged every decision with its [scaffold](SCAFFOLDS.md).
+**Everyday and workflow round** (January 2027): [16 agents](../prompts/everyday.md), acting as doctors, nurses, pharmacists, dispatchers and clerks, walked through the protocols, lists and queues of 42 fields, five of them new. They wrote 2,106 decisions. We dropped 16 repeats. Before this, only 33 of 10,720 decisions were tagged as who goes next; now it is 324 of 12,810. Most of these name only a body or "Local policy", because few guidelines cover daily work. The same round tagged every decision with its [scaffold](SCAFFOLDS.md).
 
 All of these were AI agents. What each one changed, and couldn't check, is in [`reports/`](../reports/).
 

@@ -1223,7 +1223,7 @@ AI could help a physician with 305 of these. The other 6 rest on human judgment.
 
 **🟡 Which vaccines to give at today's rheumatology visit, and who gives the rest?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* give due nonlive vaccines now / send a dated request to pharmacy or family doctor / delay one vaccine until drug timing fits
 - *It depends on:* vaccine record, current steroid dose, next B-cell drug date, live vaccine needed, stock in clinic, pharmacy or family doctor access
 - *AI today:* Early research
@@ -1548,7 +1548,7 @@ AI could help a physician with 305 of these. The other 6 rest on human judgment.
 
 **🟡 Which step when a child with arthritis misses an eye screening visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* rebook at the usual interval / call the family and book within days / social work or transport help / same-day eye visit
 - *It depends on:* uveitis risk group, past eye inflammation, weeks overdue, recent drug stop, reason for missing, red or sore eye now
 - *AI today:* Early research
@@ -1750,7 +1750,7 @@ AI could help a physician with 305 of these. The other 6 rest on human judgment.
 
 **🟡 Which step when yearly hydroxychloroquine eye screening is overdue?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* refill and book the scan / short refill tied to a date / call and arrange a ride or nearer clinic / urgent eye visit for symptoms
 - *It depends on:* years on the drug, dose for body weight, kidney disease, last scan quality, sight symptoms, reason it was missed
 - *AI today:* Early research
@@ -2584,7 +2584,7 @@ AI could help a physician with 305 of these. The other 6 rest on human judgment.
 
 **🟡 Escalate treatment when the disease score stays high but no joint is swollen?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep drugs and treat pain and sleep / Ultrasound before deciding / Escalate treatment
 - *It depends on:* swollen versus tender joint count, C-reactive protein, ultrasound findings, sleep and mood, widespread pain, joint damage
 - *AI today:* Early research

@@ -803,7 +803,7 @@ AI could help a physician with 347 of these. The other 12 rest on human judgment
 
 **🟡 How hard to chase a patient who missed an infusion or radiation visit?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Same-day nurse call / Navigator or social worker outreach / Rebook by automated message / Ask family or local services to check on them
 - *It depends on:* curable or not, visits missed so far, sick or hospitalized, transport or money trouble, wish to stop treatment, working phone number
 - *AI today:* Early research
@@ -821,7 +821,7 @@ AI could help a physician with 347 of these. The other 12 rest on human judgment
 
 **🟡 Who follows up a finding unrelated to the cancer on a staging scan?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Oncology team orders the next step / Send to the family doctor with a dated request / Refer to the right specialist / Record it with no follow-up because of the cancer outlook
 - *It depends on:* type and size of the finding, cancer outlook, family doctor known, earlier scans, test already booked, patient told
 - *AI today:* Early research
@@ -2765,7 +2765,7 @@ AI could help a physician with 347 of these. The other 12 rest on human judgment
 
 **🟡 Who checks that a newly prescribed cancer pill arrived, was started and is taken correctly?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clinic pharmacist call within days / Nurse call before the first blood test / Specialty pharmacy call with a report back to clinic
 - *It depends on:* pharmacy type, delivery date, cover approved, pill burden and schedule, memory or language needs, first blood test date
 - *AI today:* Early research

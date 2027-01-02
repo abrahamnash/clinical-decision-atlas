@@ -2491,7 +2491,7 @@ AI could help a physician with 271 of these. The other 43 rest on human judgment
 
 **🟡 What next when the pharmacist's monthly drug review advice gets no reply?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Phone the prescriber today / Take it to the medical director / Repeat in the next report / Close with a recorded reason
 - *It depends on:* possible harm if ignored, days waiting, drug involved, prescriber reached, resident's condition now, earlier refusal on file
 - *AI today:* Early research
@@ -3049,7 +3049,7 @@ AI could help a physician with 271 of these. The other 43 rest on human judgment
 
 **🟡 Which step makes sure portable medical orders reach the ambulance crew and hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Send with the patient and call ahead / Upload to registry and chart / Confirm with the patient or agent that the form is current / Replace and void the old form
 - *It depends on:* form signed and valid, where the original is kept, state registry, upcoming transfer, earlier form still in the chart, who the agent is
 - *AI today:* Early research

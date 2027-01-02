@@ -158,7 +158,7 @@ AI could help a physician with 280 of these. The other 36 rest on human judgment
 
 **🟡 Call lung scarring in a former asbestos worker asbestosis, or look for another cause?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose asbestosis from exposure and CT / Review by an interstitial lung disease team with blood tests / Lung biopsy
 - *It depends on:* dose and years since exposure, CT pattern, plaques, joint or autoimmune signs, lung-damaging drugs, lung function
 - *AI today:* Early research
@@ -482,7 +482,7 @@ AI could help a physician with 280 of these. The other 36 rest on human judgment
 
 **🟡 What to do when a contact in daily symptom monitoring stops answering?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Text again today / Phone another household member / Visit or ask local partners / Issue a legal order
 - *It depends on:* disease and days since exposure, last symptom report, lives with someone at high risk, phone or language problem, travel plans
 - *AI today:* Early research
@@ -571,7 +571,7 @@ AI could help a physician with 280 of these. The other 36 rest on human judgment
 
 **🟡 What next when a person with a reportable infection cannot be reached?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Try the clinic or pharmacy record / Visit the home / Send a letter and close after a set time / Ask another health department to trace
 - *It depends on:* disease and contacts at risk, treatment confirmed by the clinic, calls and texts tried, home address, safety at home, language
 - *AI today:* Early research
@@ -1247,7 +1247,7 @@ AI could help a physician with 280 of these. The other 36 rest on human judgment
 
 **🟡 Who chases a baby born to a mother with hepatitis B who missed the blood test after the vaccines?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clinic books the blood test / Program nurse phones and visits / Hand over to another county or state / Finish vaccines first
 - *It depends on:* age now, vaccine doses on record, clinic named, family moved, language, last contact
 - *AI today:* Early research

@@ -27,7 +27,7 @@
   ],
   "properties": {
     "scaffold": {
-      "enum": ["estimate", "choose", "time", "dose", "test", "read", "allocate", "check", "watch", "agree"]
+      "enum": ["estimate", "choose", "time", "dose", "test", "read", "allocate", "check", "watch", "chase", "agree"]
     },
     "scaffold_by": {
       "enum": ["computer", "specialist", "clinician"]

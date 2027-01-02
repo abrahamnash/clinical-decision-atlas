@@ -482,7 +482,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟡 Who chases a woman called back for more breast pictures who has not come?**
 
-- *When:* Prevent and screen · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Prevent and screen · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Imaging center calls again / Clinic nurse phones and books / Clinician speaks to her directly / Certified letter and recorded refusal
 - *It depends on:* level of concern in the report, days since the callback, phone and language details, cost or transport barrier, reminders already tried, next step booked elsewhere
 - *AI today:* Early research
@@ -938,7 +938,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟦 What next for a patient who never sent back the stool test kit?**
 
-- *When:* Prevent and screen · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Prevent and screen · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Send a new kit / Phone with help to do it / Offer another test at the next visit / Stop reminders this cycle
 - *It depends on:* reminders already sent, address and language correct, past screening, family history, age and health, reason given
 - *AI today:* Early research
@@ -965,7 +965,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟡 Escalate when a positive stool test has not been followed by colonoscopy?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Expedite colonoscopy / Address barriers and rebook / Document informed refusal
 - *It depends on:* weeks since the result, stool test type, reason for delay, fitness for colonoscopy, recent colonoscopy, new symptoms
 - *AI today:* Early research
@@ -1919,7 +1919,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟡 Who needs a next-day call after being sent home with an infection?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call next day / Call in two to three days / Patient calls if worse / Book a recheck visit
 - *It depends on:* how unwell at the visit, age and other illness, diagnosis uncertain, lives alone, understood the warning signs, test results awaited
 - *AI today:* Early research
@@ -2609,7 +2609,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟡 Which overdue preventive step comes first when one visit cannot cover them all?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Treat smoking or blood pressure first / Give vaccines and mailed kits by standing order today / Patient's priority first and the rest booked
 - *It depends on:* expected benefit for this person, age and life expectancy, smoking and blood pressure, which steps are overdue, patient's own priority, steps a nurse or mailed kit can cover
 - *AI today:* Early research
@@ -2714,7 +2714,7 @@ AI could help a physician with 348 of these. The other 23 rest on human judgment
 
 **🟡 Escalate a referral that still has no appointment or report weeks later?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call the specialist for an earlier slot / Send elsewhere / Electronic consult meanwhile / Cancel because it is no longer needed
 - *It depends on:* reason and urgency, date sent, specialist wait, new or worse symptoms, insurance approval, patient still wants it
 - *AI today:* Early research

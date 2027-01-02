@@ -416,7 +416,7 @@ AI could help a physician with 284 of these. The other 26 rest on human judgment
 
 **🟦 Who orders and acts on overdue weight, sugar and lipid checks on an antipsychotic?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* test in the psychiatric clinic today / send a clear request to primary care / pharmacist-led monitoring visit
 - *It depends on:* months since last results, a regular primary care doctor, drug's metabolic risk, last abnormal value, chance to test at today's visit, patient willing
 - *AI today:* Early research
@@ -1273,7 +1273,7 @@ AI could help a physician with 284 of these. The other 26 rest on human judgment
 
 **🟡 Call depression treatment resistant after two failed drugs, or recheck the diagnosis first?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Recheck diagnosis and quality of past trials / Refer now for brain stimulation or esketamine / Shift the main goal to daily function and symptom control
 - *It depends on:* doses and weeks actually taken, past mania or hypomania, alcohol or drug use, trauma or personality disorder, thyroid or sleep disease, psychotherapy tried
 - *AI today:* Early research
@@ -2333,7 +2333,7 @@ AI could help a physician with 284 of these. The other 26 rest on human judgment
 
 **🟡 Which step when a methadone take-home bottle check comes up short?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Review safety and keep take-homes / Fewer take-homes with more support / Observed dosing for now with a review date / Urgent check if sedated or overdose is suspected, with naloxone supplied
 - *It depends on:* explanation given, signs of sedation or withdrawal, doses missing, home theft or pressure, past checks, overdose risk if the plan changes, cravings at the present dose
 - *AI today:* Early research
@@ -2466,7 +2466,7 @@ AI could help a physician with 284 of these. The other 26 rest on human judgment
 
 **🟡 Which step when a patient misses the first visit after a psychiatric discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* call and rebook within days / home or outreach visit / ask the crisis team or police for a welfare check
 - *It depends on:* suicide risk at discharge, medicine supply left, housing or phone contact, family contact allowed, past dropout, reason for missing
 - *AI today:* Early research
@@ -2699,7 +2699,7 @@ AI could help a physician with 284 of these. The other 26 rest on human judgment
 
 **🟡 Who goes after a patient who missed a long-acting antipsychotic injection visit?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* clinic nurse phones and rebooks / outreach team visits with the injection / prescriber reviews and alerts the crisis team
 - *It depends on:* days overdue for this product, early warning signs, court order, past relapse speed and danger, phone or housing, tablets at home
 - *AI today:* Early research

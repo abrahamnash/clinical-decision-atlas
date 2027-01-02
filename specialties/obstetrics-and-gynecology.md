@@ -67,7 +67,7 @@ AI could help a physician with 365 of these. The other 14 rest on human judgment
 
 **🟡 How hard to chase a patient who missed a colposcopy or repeat test?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Text and portal reminder / Personal call and rebook / Letter plus navigator or outreach visit
 - *It depends on:* risk level of the result, time overdue, pregnancy, contacts tried, language or transport barriers, cover lapsed
 - *AI today:* Early research
@@ -1612,7 +1612,7 @@ AI could help a physician with 365 of these. The other 14 rest on human judgment
 
 **🟦 Who follows up when a patient misses the pregnancy glucose test, and how?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and rebook this week / Do it at the next visit / Offer another testing method
 - *It depends on:* weeks of pregnancy, diabetes risk factors, reason it was missed, next visit date, ability to travel or tolerate the drink
 - *AI today:* Early research
@@ -2230,7 +2230,7 @@ AI could help a physician with 365 of these. The other 14 rest on human judgment
 
 **🔺 Call the induction failed and do a cesarean, or keep going before active labor starts?**
 
-- *When:* Choose treatment · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue oxytocin with membranes broken / Pause to rest, then restart / Cesarean for failed induction
 - *It depends on:* hours of oxytocin since membranes broke, dilation, fetal heart tracing, fever, previous births, patient wishes
 - *AI today:* Early research
@@ -3008,7 +3008,7 @@ AI could help a physician with 365 of these. The other 14 rest on human judgment
 
 **🔺 Who acts when home blood pressure readings stop arriving after birth?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Text and call today / Nurse home visit / Ask an emergency contact to check / Bring in today
 - *It depends on:* last readings, severity of preeclampsia, days since birth, drugs started, symptoms reported, phone or cuff problem
 - *AI today:* Early research
@@ -3613,7 +3613,7 @@ AI could help a physician with 365 of these. The other 14 rest on human judgment
 
 **🟡 Who acts on a urine or genital culture that returns after discharge from obstetric triage?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and treat today / Send to the prenatal clinic with a due time / Confirm current drug covers it and record
 - *It depends on:* germ and drug sensitivity, treatment already given, allergy, weeks of pregnancy, working phone number, next visit
 - *AI today:* Early research

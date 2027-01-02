@@ -2,7 +2,7 @@
 
 [← Nutrition and obesity medicine](nutrition-and-obesity-medicine.md) · [All specialties](../README.md#specialties) · [Nursing and bedside care →](nursing-and-bedside-care.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/hospital-flow-and-scheduling.md)
+[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)
 
 **117 decisions across 56 clinical problems.** Open a problem to see its decisions, in order of care.
 
@@ -187,7 +187,7 @@ AI could help a physician with 110 of these. The other 7 rest on human judgment.
 
 **🟡 Who makes sure a boarded patient gets home medicines, meals and ward checks on time?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Emergency nurse from a boarder checklist / Assigned inpatient nurse / Pharmacist-led medicine check
 - *It depends on:* inpatient orders active, time-critical home medicines, patients per nurse, pharmacist available, hours already boarded
 - *AI today:* Early research
@@ -417,7 +417,7 @@ AI could help a physician with 110 of these. The other 7 rest on human judgment.
 
 **🟦 Which patient should the daily huddle chase because nothing has moved today?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Chase the blocked test / Chase the consult / Ask the team for a plan / Move to discharge
 - *It depends on:* test or consult ordered but not done, hours past target, no plan note, medically ready, team responsible
 - *AI today:* Early research
@@ -1200,7 +1200,7 @@ AI could help a physician with 110 of these. The other 7 rest on human judgment.
 
 **🟡 Who makes sure a canceled procedure is booked again in time?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Scheduler with a dated worklist / Surgeon's office nurse / Referring team until rebooked
 - *It depends on:* urgency, reason for cancellation, drugs stopped for the procedure, clinic or ward patient, date limit for harm
 - *AI today:* Early research
@@ -1306,7 +1306,7 @@ AI could help a physician with 110 of these. The other 7 rest on human judgment.
 
 **🟡 Who tells the patient and carries out each tumor board decision?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Presenting doctor / Cancer nurse navigator / Treating specialist named at the meeting
 - *It depends on:* named doctor recorded, patient's next visit, referral needed, action overdue, patient still in hospital
 - *AI today:* Early research

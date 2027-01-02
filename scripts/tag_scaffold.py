@@ -8,6 +8,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 def rule(r):
     """strong wording rules; None when unsure"""
     st,k,q,opt,t=str(r['stage']),r['kind'],r['question'],r['options'].lower(),r['ai_task']; l=q.lower(); w=l.split(); a=w[0]; has=lambda p:re.search(p,l)
+    if has(r'^(who (acts|chases|follows|checks|makes sure|calls)|call back)\b|\b(not been followed|still pending|lost to follow-up|never came back)\b'): return 'loop'
     if k=='goal' or has(r'\b(consent|refus|capacity|wishes|goals of care|do not resuscitate|advance (care|directive)|comfort care)\b'): return 'agree'
     if k=='advice' or a in('tell','teach','explain','counsel','discuss','talk','advise'): return 'agree'
     if k=='legal': return 'qualify'

@@ -205,7 +205,7 @@ AI could help a physician with 304 of these. The other 10 rest on human judgment
 
 **🟡 Who chases an aneurysm patient who missed the yearly scan?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Vascular office calls and rebooks / Primary care takes over after confirmed acceptance / Registry books the scan and alerts both / Agree to stop scans with the patient
 - *It depends on:* last size and growth, months overdue, working phone and address, frailty and wish for repair, who ordered the last scan
 - *AI today:* Early research
@@ -2228,7 +2228,7 @@ AI could help a physician with 304 of these. The other 10 rest on human judgment
 
 **🟡 Who acts on a lung cancer pathology report that arrives after discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Surgeon calls and books oncology / Cancer board coordinator tracks until seen / Share at the surgical visit with oncology booked the same day
 - *It depends on:* stage higher than expected, margin clear or not, gene tests pending, visit date, oncologist named, patient told
 - *AI today:* Early research
@@ -2935,7 +2935,7 @@ AI could help a physician with 304 of these. The other 10 rest on human judgment
 
 **🟡 Who contacts patients carrying a recalled stent graft or heart valve?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Implanting team phones and books imaging / Hospital device office sends letters and tracks replies / Current cardiologist or surgeon tells the patient after a confirmed handover
 - *It depends on:* model and serial number match, where the implant was done, type and urgency of the fault, last imaging, current address
 - *AI today:* Human judgment

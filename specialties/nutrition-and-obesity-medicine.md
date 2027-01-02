@@ -1374,7 +1374,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which backup when home intravenous nutrition supplies do not arrive tonight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Arrange emergency delivery / Run home fluids already supplied / Come to hospital for fluids tonight
 - *It depends on:* days of supply left, output from gut, can drink, past low glucose, delivery time promised, local hospital stock
 - *AI today:* Human judgment
@@ -1383,7 +1383,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Who acts on abnormal blood results from a patient on home intravenous nutrition?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nutrition team changes the next bag / Infusion pharmacist calls the prescriber today / Send to the emergency department
 - *It depends on:* how abnormal, symptoms, next bag already mixed, who ordered the test, on-call doctor named
 - *AI today:* Early research
@@ -2151,7 +2151,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Phone, mail or ask primary care when yearly vitamin tests are overdue after surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Mail or message a lab order / Phone those at high risk first / Ask primary care to draw them at a booked visit
 - *It depends on:* operation type, years since tests, past low levels, pregnancy plans, numbness or anemia, still seen by surgeon
 - *AI today:* Early research

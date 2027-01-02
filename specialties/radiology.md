@@ -1685,7 +1685,7 @@ AI could help a physician with 290 of these. The other 6 rest on human judgment.
 
 **🟡 Who owns a scan follow-up advised in the emergency department for a patient with no family doctor?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Radiology tracking team / Emergency follow-up nurse / New primary care clinic / Specialist clinic directly
 - *It depends on:* risk of the finding, due date, insurance, working phone, tracking program on site
 - *AI today:* Early research
@@ -2666,7 +2666,7 @@ AI could help a physician with 290 of these. The other 6 rest on human judgment.
 
 **🔺 Which unread adult chest, abdomen or pelvis CT should the radiologist open first?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Open the flagged scan now / Open the sicker patient's scan first / Keep queue order
 - *It depends on:* software flag and finding type, patient location, vital signs, clinical question, time waiting
 - *AI today:* Authorized product, such as BriefCase-Triage: CARE Multi-triage CT Body
@@ -2734,7 +2734,7 @@ AI could help a physician with 290 of these. The other 6 rest on human judgment.
 
 **🔺 Who tells the patient when the ordering clinician cannot be reached about an urgent finding?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Covering clinician / Radiologist calls the patient / Emergency department physician / Medical director on call
 - *It depends on:* time since first call, seriousness, covering clinician, patient phone and language, chain of command
 - *AI today:* Human judgment

@@ -11,7 +11,7 @@
 [**Explore the map**](https://abrahamnash.github.io/clinical-decision-atlas/) &nbsp;·&nbsp; [Scaffolds](docs/SCAFFOLDS.md) &nbsp;·&nbsp; [Fields](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
 
 <!-- auto:numbers -->
-| **12,810** | **42** | **2,785** | **10** |
+| **12,810** | **42** | **2,785** | **11** |
 | :---: | :---: | :---: | :---: |
 | decisions so far | fields of medicine | clinical problems | scaffolds that fit them |
 <!-- /auto:numbers -->
@@ -27,16 +27,16 @@ Most medical AI starts with a model and then looks for a use. **The Atlas starts
 
 For each one it records the choices, the facts that separate them, the guidance behind them, how ready AI is, and how much say AI should have. That shows where a tool would change care, and where it wouldn't.
 
-## Ten scaffolds for all of medicine
+## Scaffolds: one design for each kind of decision
 
-Cardiovert or medicate? Who gets the last bed? Is this scan normal? Every decision is one of ten kinds, and each kind has [ready-made code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds).
+Cardiovert or medicate? Who gets the last bed? Is this scan normal? So far, eleven designs cover them all, and each is [ready-made code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds).
 
 <a href="docs/SCAFFOLDS.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/scaffolds-dark.svg">
-  <img src="assets/scaffolds-light.svg" alt="The ten scaffolds: estimate, choose, time, dose, test, read, allocate, check, watch and agree. How many decisions each covers, and how many have an FDA-authorized product." width="840">
+  <img src="assets/scaffolds-light.svg" alt="The scaffolds: estimate, choose, time, dose, test, read, allocate, check, watch, chase and agree. How many decisions each covers, and how many have an FDA-authorized product." width="840">
 </picture></a>
 
-[What each one does, and whether ten is the right number](docs/SCAFFOLDS.md).
+[What each one does, and why eleven](docs/SCAFFOLDS.md).
 
 ## Explore
 
@@ -88,7 +88,7 @@ Many good tools are built in research and never reach a patient. The Atlas gives
 
 | | Where |
 | :--- | :--- |
-| **Technology:** ten scaffolds that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
+| **Technology:** scaffolds that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
 | **Research, hospitals and code,** by specialty | [Landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) |
 | **Open data** to build and test on | [Open data](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data) |
 | **What exists** for each problem | [Tools, studies, data, code and hospitals](https://abrahamnash.github.io/ai-cdss-toolkit/matches/) |

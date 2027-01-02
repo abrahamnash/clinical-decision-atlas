@@ -341,7 +341,7 @@ AI could help a physician with 306 of these. The other 11 rest on human judgment
 
 **🟡 What next when a patient on warfarin keeps missing INR checks?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nurse call and same-week test / Home testing or visiting nurse / Ask the prescriber to change the drug / Written warning with copy to the prescriber
 - *It depends on:* weeks overdue, last INR, reason for the clot drug, transport or money trouble, reachable by phone, suited to another drug
 - *AI today:* Early research
@@ -1351,7 +1351,7 @@ AI could help a physician with 306 of these. The other 11 rest on human judgment
 
 **🟡 Who makes sure the cause of iron loss is found once iron is ordered?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Refer to gastroenterology now / Refer to gynecology / Family doctor with a dated recall / Hematology keeps and tracks it
 - *It depends on:* age and sex, periods, bowel symptoms, past scopes, blood thinner use, family doctor in place
 - *AI today:* Early research
@@ -3204,7 +3204,7 @@ AI could help a physician with 306 of these. The other 11 rest on human judgment
 
 **🟡 Who decides at three months whether the blood thinner goes on, and how is it booked?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Hematology or clot clinic visit / Family doctor visit with a written plan / Pharmacist review by phone
 - *It depends on:* cause of the clot, cancer, bleeding events, family doctor in place, prescription end date, clinic waiting time
 - *AI today:* Early research

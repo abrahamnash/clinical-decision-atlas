@@ -838,7 +838,7 @@ AI could help a physician with 419 of these. The other 20 rest on human judgment
 
 **🟡 Who orders the second antibiotic dose when an infected patient is still waiting for a bed?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Emergency doctor orders it now / Admitting team orders it now / Pharmacist schedules it under protocol
 - *It depends on:* first dose time, drug half-life, kidney function, admitting orders in place, who is responsible, expected wait
 - *AI today:* Early research
@@ -3713,7 +3713,7 @@ AI could help a physician with 419 of these. The other 20 rest on human judgment
 
 **🔺 Which next step when a patient sent home with a dangerous result does not answer?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Try family, clinic and pharmacy now / Ask police for a welfare check / Keep calling on a set schedule and send a letter
 - *It depends on:* danger of the result, hours since discharge, other contacts, known address, living alone, clinic or pharmacy on file
 - *AI today:* Human judgment
@@ -4743,7 +4743,7 @@ AI could help a physician with 419 of these. The other 20 rest on human judgment
 
 **🔺 Call back tonight a patient who left before being seen?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call now and ask to return / Welfare check by police or ambulance / Next-day call or clinic message
 - *It depends on:* triage complaint and vital signs, abnormal results, age or dependence, suicide risk, working phone number
 - *AI today:* Early research
@@ -4808,7 +4808,7 @@ AI could help a physician with 419 of these. The other 20 rest on human judgment
 
 **🔺 Call back a discharged patient when a culture or final imaging read differs from the plan?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and bring back tonight / Call and change treatment by phone / Message primary care for follow-up
 - *It depends on:* result and organism, treatment given at the visit, age and immune status, symptoms by phone, working phone number, primary care access
 - *AI today:* Early research
