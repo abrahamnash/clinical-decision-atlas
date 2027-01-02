@@ -2,7 +2,7 @@
 
 [← Geriatrics and palliative care](geriatrics-and-palliative-care.md) · [All specialties](../README.md#specialties) · [Toxicology and poisoning →](toxicology-and-poisoning.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/public-health-travel-and-occupational-medicine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/public-health-travel-and-occupational-medicine.md)
 
 **316 decisions across 85 clinical problems.** Open a problem to see its decisions, in order of care.
 

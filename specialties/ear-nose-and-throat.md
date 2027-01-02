@@ -2,7 +2,7 @@
 
 [← Ophthalmology](ophthalmology.md) · [All specialties](../README.md#specialties) · [Dental and oral health →](dental-and-oral-health.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ear-nose-and-throat.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/ear-nose-and-throat.md)
 
 **310 decisions across 57 clinical problems.** Open a problem to see its decisions, in order of care.
 

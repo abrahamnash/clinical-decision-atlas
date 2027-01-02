@@ -2,7 +2,7 @@
 
 [← Medication safety and care transitions](medication-safety-and-care-transitions.md) · [All specialties](../README.md#specialties) · [Hospital flow and scheduling →](hospital-flow-and-scheduling.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nutrition-and-obesity-medicine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/nutrition-and-obesity-medicine.md)
 
 **306 decisions across 37 clinical problems.** Open a problem to see its decisions, in order of care.
 

@@ -2,7 +2,7 @@
 
 [← Infectious disease](infectious-disease.md) · [All specialties](../README.md#specialties) · [Dermatology →](dermatology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/oncology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/oncology.md)
 
 **359 decisions across 65 clinical problems.** Open a problem to see its decisions, in order of care.
 

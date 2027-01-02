@@ -2,7 +2,7 @@
 
 [← Clinic, records and messages](clinic-records-and-messages.md) · [All specialties](../README.md#specialties) · [Emergency medicine →](emergency-medicine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/primary-care-and-prevention.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/primary-care-and-prevention.md)
 
 **371 decisions across 115 clinical problems.** Open a problem to see its decisions, in order of care.
 

@@ -2,7 +2,7 @@
 
 [← Public health, travel and occupational medicine](public-health-travel-and-occupational-medicine.md) · [All specialties](../README.md#specialties) · [Cardiology →](cardiology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/toxicology-and-poisoning.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/toxicology-and-poisoning.md)
 
 **316 decisions across 82 clinical problems.** Open a problem to see its decisions, in order of care.
 

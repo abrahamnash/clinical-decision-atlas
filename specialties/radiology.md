@@ -2,7 +2,7 @@
 
 [← Rehabilitation medicine](rehabilitation-medicine.md) · [All specialties](../README.md#specialties) · [Pathology and laboratory →](pathology-and-laboratory.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/radiology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/radiology.md)
 
 **296 decisions across 66 clinical problems.** Open a problem to see its decisions, in order of care.
 

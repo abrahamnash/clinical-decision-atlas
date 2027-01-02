@@ -2,7 +2,7 @@
 
 [← Toxicology and poisoning](toxicology-and-poisoning.md) · [All specialties](../README.md#specialties) · [Pulmonology and sleep →](pulmonology-and-sleep.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/cardiology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/cardiology.md)
 
 **440 decisions across 63 clinical problems.** Open a problem to see its decisions, in order of care.
 

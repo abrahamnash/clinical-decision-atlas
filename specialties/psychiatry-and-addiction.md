@@ -2,7 +2,7 @@
 
 [← Neurology and stroke](neurology-and-stroke.md) · [All specialties](../README.md#specialties) · [Ophthalmology →](ophthalmology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/psychiatry-and-addiction.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/psychiatry-and-addiction.md)
 
 **310 decisions across 52 clinical problems.** Open a problem to see its decisions, in order of care.
 

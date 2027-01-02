@@ -2,7 +2,7 @@
 
 [← Dermatology](dermatology.md) · [All specialties](../README.md#specialties) · [Orthopedics and sports medicine →](orthopedics-and-sports-medicine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/general-surgery-and-trauma.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/general-surgery-and-trauma.md)
 
 **324 decisions across 67 clinical problems.** Open a problem to see its decisions, in order of care.
 

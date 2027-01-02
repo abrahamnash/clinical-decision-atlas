@@ -2,7 +2,7 @@
 
 [← Pathology and laboratory](pathology-and-laboratory.md) · [All specialties](../README.md#specialties) · [Medication safety and care transitions →](medication-safety-and-care-transitions.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/genetics-and-rare-disease.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/genetics-and-rare-disease.md)
 
 **392 decisions across 112 clinical problems.** Open a problem to see its decisions, in order of care.
 

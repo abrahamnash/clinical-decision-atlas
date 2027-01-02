@@ -2,7 +2,7 @@
 
 [← Allergy and immunology](allergy-and-immunology.md) · [All specialties](../README.md#specialties) · [Oncology →](oncology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/infectious-disease.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/infectious-disease.md)
 
 **359 decisions across 76 clinical problems.** Open a problem to see its decisions, in order of care.
 

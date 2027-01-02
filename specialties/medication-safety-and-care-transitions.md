@@ -2,7 +2,7 @@
 
 [← Genetics and rare disease](genetics-and-rare-disease.md) · [All specialties](../README.md#specialties) · [Nutrition and obesity medicine →](nutrition-and-obesity-medicine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/medication-safety-and-care-transitions.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/medication-safety-and-care-transitions.md)
 
 **292 decisions across 60 clinical problems.** Open a problem to see its decisions, in order of care.
 

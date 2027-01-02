@@ -2,7 +2,7 @@
 
 [← Heart, chest and vascular surgery](heart-chest-and-vascular-surgery.md) · [All specialties](../README.md#specialties) · [Plastic surgery and burns →](plastic-surgery-and-burns.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurosurgery-and-spine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/neurosurgery-and-spine.md)
 
 **321 decisions across 58 clinical problems.** Open a problem to see its decisions, in order of care.
 

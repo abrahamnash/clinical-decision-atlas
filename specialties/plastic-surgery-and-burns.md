@@ -2,7 +2,7 @@
 
 [← Neurosurgery and spine](neurosurgery-and-spine.md) · [All specialties](../README.md#specialties) · [Urology →](urology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/plastic-surgery-and-burns.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/plastic-surgery-and-burns.md)
 
 **310 decisions across 48 clinical problems.** Open a problem to see its decisions, in order of care.
 

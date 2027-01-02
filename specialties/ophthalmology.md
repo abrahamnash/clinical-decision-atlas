@@ -2,7 +2,7 @@
 
 [← Psychiatry and addiction](psychiatry-and-addiction.md) · [All specialties](../README.md#specialties) · [Ear, nose and throat →](ear-nose-and-throat.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/ophthalmology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/ophthalmology.md)
 
 **320 decisions across 80 clinical problems.** Open a problem to see its decisions, in order of care.
 

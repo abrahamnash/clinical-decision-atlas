@@ -2,7 +2,7 @@
 
 [← Urology](urology.md) · [All specialties](../README.md#specialties) · [Anesthesia and pain →](anesthesia-and-pain.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/obstetrics-and-gynecology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/obstetrics-and-gynecology.md)
 
 **379 decisions across 97 clinical problems.** Open a problem to see its decisions, in order of care.
 

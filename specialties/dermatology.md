@@ -2,7 +2,7 @@
 
 [← Oncology](oncology.md) · [All specialties](../README.md#specialties) · [General surgery and trauma →](general-surgery-and-trauma.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dermatology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/dermatology.md)
 
 **305 decisions across 62 clinical problems.** Open a problem to see its decisions, in order of care.
 

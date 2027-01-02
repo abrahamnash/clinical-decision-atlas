@@ -2,7 +2,7 @@
 
 [← Pediatrics and newborn care](pediatrics-and-newborn-care.md) · [All specialties](../README.md#specialties) · [Public health, travel and occupational medicine →](public-health-travel-and-occupational-medicine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/geriatrics-and-palliative-care.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/geriatrics-and-palliative-care.md)
 
 **314 decisions across 73 clinical problems.** Open a problem to see its decisions, in order of care.
 

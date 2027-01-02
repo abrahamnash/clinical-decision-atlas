@@ -2,7 +2,7 @@
 
 [← Gastroenterology and liver](gastroenterology-and-liver.md) · [All specialties](../README.md#specialties) · [Endocrinology and diabetes →](endocrinology-and-diabetes.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/nephrology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/nephrology.md)
 
 **314 decisions across 48 clinical problems.** Open a problem to see its decisions, in order of care.
 

@@ -1,5 +1,9 @@
 <div align="center">
 
+<!--repos-->
+**1. The decisions** &nbsp;→&nbsp; [2. The code](https://github.com/abrahamnash/ai-cdss-toolkit) &nbsp;→&nbsp; tools: [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss), [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss)
+<!--/repos-->
+
 <a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them." width="100%"></a>
 
 **An open map of the decisions made in medicine, and the kind of AI each one needs.**
@@ -89,7 +93,7 @@ Many good tools are built in research and never reach a patient. The Atlas gives
 | | Where |
 | :--- | :--- |
 | **Technology:** scaffolds that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
-| **Research, hospitals and code,** by specialty | [Landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) |
+| **Research, hospitals and code,** by specialty | [Landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/library/landscape) |
 | **Open data** to build and test on | [Open data](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data) |
 | **What exists** for each problem | [Tools, studies, data, code and hospitals](https://abrahamnash.github.io/ai-cdss-toolkit/matches/) |
 | **Our tools**, each for one decision | [Projects](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/projects) |

@@ -2,7 +2,7 @@
 
 [← Plastic surgery and burns](plastic-surgery-and-burns.md) · [All specialties](../README.md#specialties) · [Obstetrics and gynecology →](obstetrics-and-gynecology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/urology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/urology.md)
 
 **318 decisions across 61 clinical problems.** Open a problem to see its decisions, in order of care.
 

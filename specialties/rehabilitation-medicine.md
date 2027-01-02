@@ -2,7 +2,7 @@
 
 [← Dental and oral health](dental-and-oral-health.md) · [All specialties](../README.md#specialties) · [Radiology →](radiology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rehabilitation-medicine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/rehabilitation-medicine.md)
 
 **304 decisions across 54 clinical problems.** Open a problem to see its decisions, in order of care.
 

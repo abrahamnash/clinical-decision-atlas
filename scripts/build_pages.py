@@ -34,7 +34,7 @@ for n, s in enumerate(listed):
     for r in R: P[r["problem"]].append(r)
     prev, nxt = listed[n-1], listed[(n+1) % len(listed)]
     L = [f"# {s}", "", f"[← {prev}]({slug(prev)}.md) · [All specialties](../README.md#specialties) · [{nxt} →]({slug(nxt)}.md)", "",
-         f"[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/{slug(s)}.md)" if s not in GROUPS[-1][2] else "[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)", "",
+         f"[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/{slug(s)}.md)" if s not in GROUPS[-1][2] else "[What already exists for these decisions](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)", "",
          f"**{len(R)} decisions across {len(P)} clinical problems.** Open a problem to see its decisions, in order of care.", "",
          " · ".join(f"{MARK[k]} {WHO[k]}: {sum(r['oversight'] == k for r in R)}" for k in "ABC"), "",
          f"AI could help a physician with {sum(r['maturity'] > 0 for r in R)} of these. The other {sum(r['maturity'] == 0 for r in R)} rest on human judgment.", "",

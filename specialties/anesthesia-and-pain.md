@@ -2,7 +2,7 @@
 
 [← Obstetrics and gynecology](obstetrics-and-gynecology.md) · [All specialties](../README.md#specialties) · [Critical care →](critical-care.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/anesthesia-and-pain.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/anesthesia-and-pain.md)
 
 **316 decisions across 58 clinical problems.** Open a problem to see its decisions, in order of care.
 

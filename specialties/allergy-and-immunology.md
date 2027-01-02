@@ -2,7 +2,7 @@
 
 [← Rheumatology](rheumatology.md) · [All specialties](../README.md#specialties) · [Infectious disease →](infectious-disease.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/allergy-and-immunology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/allergy-and-immunology.md)
 
 **308 decisions across 32 clinical problems.** Open a problem to see its decisions, in order of care.
 

@@ -2,7 +2,7 @@
 
 [← Critical care](critical-care.md) · [All specialties](../README.md#specialties) · [Psychiatry and addiction →](psychiatry-and-addiction.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/neurology-and-stroke.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/neurology-and-stroke.md)
 
 **368 decisions across 68 clinical problems.** Open a problem to see its decisions, in order of care.
 

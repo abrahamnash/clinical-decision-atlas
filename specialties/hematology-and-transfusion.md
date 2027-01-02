@@ -2,7 +2,7 @@
 
 [← Endocrinology and diabetes](endocrinology-and-diabetes.md) · [All specialties](../README.md#specialties) · [Rheumatology →](rheumatology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/hematology-and-transfusion.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/hematology-and-transfusion.md)
 
 **317 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 

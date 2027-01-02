@@ -2,7 +2,7 @@
 
 [← Ear, nose and throat](ear-nose-and-throat.md) · [All specialties](../README.md#specialties) · [Rehabilitation medicine →](rehabilitation-medicine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/dental-and-oral-health.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/dental-and-oral-health.md)
 
 **312 decisions across 53 clinical problems.** Open a problem to see its decisions, in order of care.
 

@@ -2,7 +2,7 @@
 
 [← Cardiology](cardiology.md) · [All specialties](../README.md#specialties) · [Gastroenterology and liver →](gastroenterology-and-liver.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pulmonology-and-sleep.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/pulmonology-and-sleep.md)
 
 **311 decisions across 47 clinical problems.** Open a problem to see its decisions, in order of care.
 

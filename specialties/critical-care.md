@@ -2,7 +2,7 @@
 
 [← Anesthesia and pain](anesthesia-and-pain.md) · [All specialties](../README.md#specialties) · [Neurology and stroke →](neurology-and-stroke.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/critical-care.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/critical-care.md)
 
 **305 decisions across 62 clinical problems.** Open a problem to see its decisions, in order of care.
 

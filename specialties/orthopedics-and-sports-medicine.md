@@ -2,7 +2,7 @@
 
 [← General surgery and trauma](general-surgery-and-trauma.md) · [All specialties](../README.md#specialties) · [Heart, chest and vascular surgery →](heart-chest-and-vascular-surgery.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/orthopedics-and-sports-medicine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/orthopedics-and-sports-medicine.md)
 
 **310 decisions across 87 clinical problems.** Open a problem to see its decisions, in order of care.
 

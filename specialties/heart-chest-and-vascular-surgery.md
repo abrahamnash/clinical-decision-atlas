@@ -2,7 +2,7 @@
 
 [← Orthopedics and sports medicine](orthopedics-and-sports-medicine.md) · [All specialties](../README.md#specialties) · [Neurosurgery and spine →](neurosurgery-and-spine.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/heart-chest-and-vascular-surgery.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/heart-chest-and-vascular-surgery.md)
 
 **314 decisions across 56 clinical problems.** Open a problem to see its decisions, in order of care.
 

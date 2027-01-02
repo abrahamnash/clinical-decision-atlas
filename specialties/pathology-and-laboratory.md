@@ -2,7 +2,7 @@
 
 [← Radiology](radiology.md) · [All specialties](../README.md#specialties) · [Genetics and rare disease →](genetics-and-rare-disease.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pathology-and-laboratory.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/pathology-and-laboratory.md)
 
 **318 decisions across 73 clinical problems.** Open a problem to see its decisions, in order of care.
 

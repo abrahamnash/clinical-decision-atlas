@@ -2,7 +2,7 @@
 
 [← Primary care and prevention](primary-care-and-prevention.md) · [All specialties](../README.md#specialties) · [Pediatrics and newborn care →](pediatrics-and-newborn-care.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/emergency-medicine.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/emergency-medicine.md)
 
 **439 decisions across 174 clinical problems.** Open a problem to see its decisions, in order of care.
 

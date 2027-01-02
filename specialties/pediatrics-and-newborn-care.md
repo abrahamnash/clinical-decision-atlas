@@ -2,7 +2,7 @@
 
 [← Emergency medicine](emergency-medicine.md) · [All specialties](../README.md#specialties) · [Geriatrics and palliative care →](geriatrics-and-palliative-care.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/pediatrics-and-newborn-care.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/pediatrics-and-newborn-care.md)
 
 **366 decisions across 120 clinical problems.** Open a problem to see its decisions, in order of care.
 

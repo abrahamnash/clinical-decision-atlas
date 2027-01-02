@@ -6,7 +6,7 @@ Run it after the toolkit's landscape changes. Writes map/hospitals.html and data
 """
 import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-page = (pathlib.Path(sys.argv[1])/"landscape/map.html").read_text(encoding="utf-8")
+page = (pathlib.Path(sys.argv[1])/"library/landscape/map.html").read_text(encoding="utf-8")
 D = json.JSONDecoder().raw_decode(page[page.index("const D=")+8:])[0]
 run = {i for i, t in enumerate(D["t"]) if t[2]}
 cities, seen = [], set()

@@ -2,7 +2,7 @@
 
 [← Hematology and transfusion](hematology-and-transfusion.md) · [All specialties](../README.md#specialties) · [Allergy and immunology →](allergy-and-immunology.md)
 
-[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rheumatology.md)
+[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/landscape/specialties/rheumatology.md)
 
 **311 decisions across 46 clinical problems.** Open a problem to see its decisions, in order of care.
 
