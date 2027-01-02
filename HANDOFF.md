@@ -4,7 +4,7 @@ Last updated 2 January 2027. Start here to pick up the work in a new chat.
 
 ## State
 
-- **Active project.** Version 0.5: 10,712 decisions, 37 specialties, 2,103 clinical problems. The deep pass and the January 2027 coverage round are finished.
+- **Active project.** Version 0.5: 10,720 decisions, 37 specialties, 2,106 clinical problems. The deep pass and the January 2027 coverage round are finished.
 - 7,169 decisions (67%) name at least one of about 3,250 documents. The rest name only a body, or "Local policy".
 - The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
 - **Every specialty now has decisions in all nine stages of care** (`docs/COVERAGE.md`). Risk and prognosis was the gap: 275 before, 595 now.

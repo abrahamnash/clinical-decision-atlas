@@ -10,8 +10,8 @@
 | Checking so far | Decisions |
 | :--- | ---: |
 | Reviewed by an AI acting as a senior specialist | 9,905 |
-| Tied to a named document, mostly guidelines (3,244 documents) | 7,170 |
-| Draft or challenged only | 807 |
+| Tied to a named document, mostly guidelines (3,247 documents) | 7,176 |
+| Draft or challenged only | 815 |
 | **Reviewed by a clinician** | 0 |
 <!-- /auto:status -->
 

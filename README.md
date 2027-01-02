@@ -11,7 +11,7 @@
 [**Explore the map**](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP) &nbsp;·&nbsp; [Specialties](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
 
 <!-- auto:numbers -->
-| **10,712** | **37** | **2,103** | **9** |
+| **10,720** | **37** | **2,106** | **9** |
 | :---: | :---: | :---: | :---: |
 | decisions so far | specialties | clinical problems | stages of care |
 <!-- /auto:numbers -->
@@ -147,11 +147,11 @@ Each page lists its clinical problems, and each problem opens into its decisions
 </details>
 
 <details>
-<summary><b>Surgery and procedures</b> (2,512 decisions)</summary>
+<summary><b>Surgery and procedures</b> (2,520 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 273 |  | 41 | 232 |
+| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 281 |  | 42 | 239 |
 | [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 270 | 2 | 97 | 171 |
 | [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 273 | 1 | 28 | 244 |
 | [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 279 |  | 40 | 239 |

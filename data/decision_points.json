@@ -139862,6 +139862,336 @@
   "reviewed_by": null
  },
  {
+  "id": "genera-277",
+  "specialty": "General surgery and trauma",
+  "problem": "Emergency surgery queue",
+  "stage": 2,
+  "stage_name": "Triage",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Which emergency patient goes next when two need the only free operating room?",
+  "inputs": [
+   "hours left before each patient's safe limit",
+   "blood pressure and signs of sepsis",
+   "bleeding or blocked blood supply",
+   "expected length of each operation",
+   "what can safely hold each patient",
+   "time to open another room"
+  ],
+  "options": [
+   "Operate first on the patient closest to harm",
+   "Open a second room or call in another team",
+   "Hold one safely with antibiotics, drainage or blood and operate in turn",
+   "Transfer one patient"
+  ],
+  "ai_task": "recommend",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": "WSES",
+    "topic": "timing in acute care surgery"
+   }
+  ],
+  "guidelines": [
+   "doc-3475"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-278",
+  "specialty": "General surgery and trauma",
+  "problem": "Emergency surgery queue",
+  "stage": 2,
+  "stage_name": "Triage",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Interrupt the planned list for this emergency, or wait for the next free room?",
+  "inputs": [
+   "safe limit for the emergency",
+   "trend in vital signs",
+   "time until a room frees up",
+   "urgency of the planned patient who would be moved",
+   "whether that patient was canceled before",
+   "staff and equipment needed"
+  ],
+  "options": [
+   "Use the next room that opens, moving a planned patient",
+   "Wait with set rechecks and a latest start time",
+   "Open an extra room"
+  ],
+  "ai_task": "recommend",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": "WSES",
+    "topic": "timing in acute care surgery"
+   }
+  ],
+  "guidelines": [
+   "doc-3475"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-279",
+  "specialty": "General surgery and trauma",
+  "problem": "Emergency surgery queue",
+  "stage": 8,
+  "stage_name": "Monitor",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Move a patient up the emergency surgery list because they are getting worse while waiting?",
+  "inputs": [
+   "heart rate and blood pressure trend",
+   "lactate",
+   "pain that is spreading or worsening",
+   "urine output",
+   "hours waited against the safe limit",
+   "new imaging"
+  ],
+  "options": [
+   "Operate now",
+   "Move up and recheck within the hour",
+   "Keep the place and recheck at a set time",
+   "Return to the surgeon to rethink the plan"
+  ],
+  "ai_task": "predict",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": "WSES",
+    "topic": "timing in acute care surgery"
+   }
+  ],
+  "guidelines": [
+   "doc-3475"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-280",
+  "specialty": "General surgery and trauma",
+  "problem": "Surgical waiting list",
+  "stage": 5,
+  "stage_name": "Risk and prognosis",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Move a patient up the planned surgery waiting list because waiting has become riskier?",
+  "inputs": [
+   "diagnosis and agreed priority level",
+   "weeks waited",
+   "emergency visits while waiting",
+   "pain and lost function",
+   "cancer or organ at risk",
+   "other illnesses",
+   "missed contact because of language or distance"
+  ],
+  "options": [
+   "Move up now",
+   "Same place with a set review date",
+   "Treat or support while waiting",
+   "Refer to a hospital with a shorter wait"
+  ],
+  "ai_task": "predict",
+  "maturity": 2,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": "ACS",
+    "topic": "medically necessary time-sensitive procedures"
+   }
+  ],
+  "guidelines": [
+   "doc-3476"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-281",
+  "specialty": "General surgery and trauma",
+  "problem": "Surgical waiting list",
+  "stage": 9,
+  "stage_name": "Hand over and follow up",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Who gets the first new date when several operations were canceled?",
+  "inputs": [
+   "safe limit for each condition",
+   "days since cancellation",
+   "number of earlier cancellations",
+   "tests or blood thinner plans that will expire",
+   "travel and home support",
+   "intensive care bed needed"
+  ],
+  "options": [
+   "Rebook by risk of delay, within a week when the condition is time-limited",
+   "Rebook by longest wait when risk is equal",
+   "Send to another hospital with space"
+  ],
+  "ai_task": "recommend",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": "WSES",
+    "topic": "timing in acute care surgery"
+   }
+  ],
+  "guidelines": [
+   "doc-3475"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-282",
+  "specialty": "General surgery and trauma",
+  "problem": "Operating room day plan",
+  "stage": 7,
+  "stage_name": "Dose and deliver",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "How long should the room be booked for this operation?",
+  "inputs": [
+   "planned procedure and likely extra steps",
+   "surgeon's own past times",
+   "body size",
+   "earlier surgery in the same area",
+   "anesthesia type",
+   "teaching case or not"
+  ],
+  "options": [
+   "Book the predicted time",
+   "Book extra time when the prediction is uncertain",
+   "Split a long case or add a second surgeon"
+  ],
+  "ai_task": "predict",
+  "maturity": 2,
+  "oversight": "B",
+  "sources": [
+   {
+    "key": "MSKCC",
+    "topic": "surgical duration prediction trial"
+   }
+  ],
+  "guidelines": [
+   "doc-3477"
+  ],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-283",
+  "specialty": "General surgery and trauma",
+  "problem": "Operating room day plan",
+  "stage": 7,
+  "stage_name": "Dose and deliver",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Which patient should go first on tomorrow's planned list?",
+  "inputs": [
+   "diabetes or long fasting risk",
+   "child or person with dementia",
+   "latex allergy",
+   "resistant infection",
+   "same-day discharge planned",
+   "intensive care bed needed",
+   "chance the case runs long"
+  ],
+  "options": [
+   "Child, diabetes or latex allergy early",
+   "Long or uncertain case first with a fixed backup plan",
+   "Resistant infection last when this is safe",
+   "Order by bed and equipment needs"
+  ],
+  "ai_task": "recommend",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": null,
+    "topic": "Local policy"
+   }
+  ],
+  "guidelines": [],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
+  "id": "genera-284",
+  "specialty": "General surgery and trauma",
+  "problem": "Operating room day plan",
+  "stage": 6,
+  "stage_name": "Choose treatment",
+  "kind": "defer",
+  "kind_name": "Deferment",
+  "question": "Which planned operation should be canceled when the day is running late?",
+  "inputs": [
+   "harm from waiting for each patient",
+   "earlier cancellations",
+   "hours already fasted",
+   "travel and support at home",
+   "expected length",
+   "staff hours and beds left"
+  ],
+  "options": [
+   "Run late to finish",
+   "Move a case to another room or team",
+   "Cancel the patient with least harm from waiting and give a new date today"
+  ],
+  "ai_task": "recommend",
+  "maturity": 1,
+  "oversight": "C",
+  "sources": [
+   {
+    "key": null,
+    "topic": "Local policy"
+   }
+  ],
+  "guidelines": [],
+  "fda_example": null,
+  "jurisdiction": [
+   "US"
+  ],
+  "status": "draft",
+  "reviewed_by": null
+ },
+ {
   "id": "geneti-155",
   "specialty": "Genetics and rare disease",
   "problem": "Abnormal prenatal screen",

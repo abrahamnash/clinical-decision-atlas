@@ -3270,6 +3270,14 @@ genera-273,General surgery and trauma,"Scan, examine again or send elsewhere whe
 genera-274,General surgery and trauma,"X-ray, search again or close when the sponge or instrument count is wrong?"
 genera-275,General surgery and trauma,Send home the same day after keyhole appendix or gallbladder removal?
 genera-276,General surgery and trauma,"Plan frequent, standard or no follow-up scans after curative bowel cancer surgery?"
+genera-277,General surgery and trauma,Which emergency patient goes next when two need the only free operating room?
+genera-278,General surgery and trauma,"Interrupt the planned list for this emergency, or wait for the next free room?"
+genera-279,General surgery and trauma,Move a patient up the emergency surgery list because they are getting worse while waiting?
+genera-280,General surgery and trauma,Move a patient up the planned surgery waiting list because waiting has become riskier?
+genera-281,General surgery and trauma,Who gets the first new date when several operations were canceled?
+genera-282,General surgery and trauma,How long should the room be booked for this operation?
+genera-283,General surgery and trauma,Which patient should go first on tomorrow's planned list?
+genera-284,General surgery and trauma,Which planned operation should be canceled when the day is running late?
 geneti-001,Genetics and rare disease,Refer a boy for transplant or gene therapy at the first brain MRI change in adrenoleukodystrophy?
 geneti-002,Genetics and rare disease,"Bring in a newborn with an abnormal fat metabolism screen tonight, or repeat the sample as an outpatient?"
 geneti-003,Genetics and rare disease,Add fetal exome sequencing when ultrasound shows anomalies and the microarray is normal?

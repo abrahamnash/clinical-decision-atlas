@@ -4,11 +4,11 @@
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/general-surgery-and-trauma.md)
 
-**273 decisions across 51 clinical problems.** Open a problem to see its decisions, in order of care.
+**281 decisions across 54 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 41 · 🔺 AI informs, physician decides: 232
+🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 42 · 🔺 AI informs, physician decides: 239
 
-AI could help a physician with 272 of these. The other 1 rest on human judgment.
+AI could help a physician with 280 of these. The other 1 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -1325,6 +1325,41 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Emergency surgery queue</b> (3)</summary>
+
+**🔺 Which emergency patient goes next when two need the only free operating room?**
+
+- *When:* Triage
+- *Options:* Operate first on the patient closest to harm / Open a second room or call in another team / Hold one safely with antibiotics, drainage or blood and operate in turn / Transfer one patient
+- *It depends on:* hours left before each patient's safe limit, blood pressure and signs of sepsis, bleeding or blocked blood supply, expected length of each operation, what can safely hold each patient, time to open another room
+- *AI today:* Early research
+- *Guidance to check:* WSES: timing in acute care surgery
+- *Documents:* [The new timing in acute care surgery (new TACS) classification: a WSES Delphi consensus study](https://doi.org/10.1186/s13017-023-00499-3) (2023)
+- <sub>`genera-277`, draft</sub>
+
+**🔺 Interrupt the planned list for this emergency, or wait for the next free room?**
+
+- *When:* Triage
+- *Options:* Use the next room that opens, moving a planned patient / Wait with set rechecks and a latest start time / Open an extra room
+- *It depends on:* safe limit for the emergency, trend in vital signs, time until a room frees up, urgency of the planned patient who would be moved, whether that patient was canceled before, staff and equipment needed
+- *AI today:* Early research
+- *Guidance to check:* WSES: timing in acute care surgery
+- *Documents:* [The new timing in acute care surgery (new TACS) classification: a WSES Delphi consensus study](https://doi.org/10.1186/s13017-023-00499-3) (2023)
+- <sub>`genera-278`, draft</sub>
+
+**🔺 Move a patient up the emergency surgery list because they are getting worse while waiting?**
+
+- *When:* Monitor
+- *Options:* Operate now / Move up and recheck within the hour / Keep the place and recheck at a set time / Return to the surgeon to rethink the plan
+- *It depends on:* heart rate and blood pressure trend, lactate, pain that is spreading or worsening, urine output, hours waited against the safe limit, new imaging
+- *AI today:* Early research
+- *Guidance to check:* WSES: timing in acute care surgery
+- *Documents:* [The new timing in acute care surgery (new TACS) classification: a WSES Delphi consensus study](https://doi.org/10.1186/s13017-023-00499-3) (2023)
+- <sub>`genera-279`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Gallbladder disease</b> (13)</summary>
 
 **🔺 Remove a gallbladder with silent stones because of another risk?**
@@ -2171,6 +2206,39 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Operating room day plan</b> (3)</summary>
+
+**🔺 Which planned operation should be canceled when the day is running late?**
+
+- *When:* Choose treatment
+- *Options:* Run late to finish / Move a case to another room or team / Cancel the patient with least harm from waiting and give a new date today
+- *It depends on:* harm from waiting for each patient, earlier cancellations, hours already fasted, travel and support at home, expected length, staff hours and beds left
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`genera-284`, draft</sub>
+
+**🟡 How long should the room be booked for this operation?**
+
+- *When:* Dose and deliver
+- *Options:* Book the predicted time / Book extra time when the prediction is uncertain / Split a long case or add a second surgeon
+- *It depends on:* planned procedure and likely extra steps, surgeon's own past times, body size, earlier surgery in the same area, anesthesia type, teaching case or not
+- *AI today:* Validated tools
+- *Guidance to check:* MSKCC: surgical duration prediction trial
+- *Documents:* [Effect of a Predictive Model on Planned Surgical Duration Accuracy, Patient Wait Time, and Use…](https://doi.org/10.1001/jamasurg.2020.6361) (2021)
+- <sub>`genera-282`, draft</sub>
+
+**🔺 Which patient should go first on tomorrow's planned list?**
+
+- *When:* Dose and deliver
+- *Options:* Child, diabetes or latex allergy early / Long or uncertain case first with a fixed backup plan / Resistant infection last when this is safe / Order by bed and equipment needs
+- *It depends on:* diabetes or long fasting risk, child or person with dementia, latex allergy, resistant infection, same-day discharge planned, intensive care bed needed, chance the case runs long
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`genera-283`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Pancreas surgery</b> (7)</summary>
 
 **🔺 Is the leak risk low enough to leave out a drain, or pull it early, after pancreas surgery?**
@@ -2834,6 +2902,31 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 </details>
 
 <details>
+<summary><b>Surgical waiting list</b> (2)</summary>
+
+**🔺 Move a patient up the planned surgery waiting list because waiting has become riskier?**
+
+- *When:* Risk and prognosis
+- *Options:* Move up now / Same place with a set review date / Treat or support while waiting / Refer to a hospital with a shorter wait
+- *It depends on:* diagnosis and agreed priority level, weeks waited, emergency visits while waiting, pain and lost function, cancer or organ at risk, other illnesses, missed contact because of language or distance
+- *AI today:* Validated tools
+- *Guidance to check:* ACS: medically necessary time-sensitive procedures
+- *Documents:* [Medically Necessary, Time-Sensitive Procedures: Scoring System to Ethically and Efficiently…](https://doi.org/10.1016/j.jamcollsurg.2020.04.011) (2020)
+- <sub>`genera-280`, draft</sub>
+
+**🔺 Who gets the first new date when several operations were canceled?**
+
+- *When:* Hand over and follow up
+- *Options:* Rebook by risk of delay, within a week when the condition is time-limited / Rebook by longest wait when risk is equal / Send to another hospital with space
+- *It depends on:* safe limit for each condition, days since cancellation, number of earlier cancellations, tests or blood thinner plans that will expire, travel and home support, intensive care bed needed
+- *AI today:* Early research
+- *Guidance to check:* WSES: timing in acute care surgery
+- *Documents:* [The new timing in acute care surgery (new TACS) classification: a WSES Delphi consensus study](https://doi.org/10.1186/s13017-023-00499-3) (2023)
+- <sub>`genera-281`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Trauma in pregnancy</b> (4)</summary>
 
 **🔺 Do the CT an injured pregnant woman needs now, or limit imaging?**
@@ -2944,10 +3037,10 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 
 ## Documents behind this page
 
-196 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
+202 of 281 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 155 documents</summary>
+<summary>See all 158 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2959,6 +3052,7 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 | [The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Anorectal Abscess, Fistula-in-Ano, and Rectovaginal Fistula](https://doi.org/10.1097/dcr.0000000000002473) (2022) | American Society of Colon and Rectal Surgeons | 5 | AI saw it only in search results |
 | [American Association for the Surgery of Trauma emergency general surgery guideline summaries 2018: acute appendicitis, acute cholecystitis, acute diverticulitis, acute pancreatitis, and small bowel obstruction](https://doi.org/10.1136/tsaco-2018-000281) (2019) | AAST | 4 | AI read the summary |
 | [Best Practices Guidelines: Management of Chest Wall Injuries](https://www.facs.org/media/qdgliayt/2025_tr_bestpracticesguidelines_chest-wall.pdf) (2025) | ACS | 4 | AI opened the full text |
+| [The new timing in acute care surgery (new TACS) classification: a WSES Delphi consensus study](https://doi.org/10.1186/s13017-023-00499-3) (2023) | WSES | 4 | AI read the summary |
 | [Trauma in pregnancy: A systematic review, meta-analysis, and practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000004661) (2025) | EAST | 4 | AI read the summary |
 | [Western Trauma Association critical decisions in trauma: Management of the open abdomen after damage control surgery](https://doi.org/10.1097/ta.0000000000002389) (2019) | WTA | 4 | AI saw it only in search results |
 | [Adult blunt hepatic injury: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000004141) (2024) | WTA | 3 | AI saw it only in search results |
@@ -3037,6 +3131,7 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 | [Does Prophylactic Negative-Pressure Wound Therapy Prevent Surgical Site Infection After Laparotomy? A Systematic Review and Meta-analysis of Randomized Controlled trials](https://doi.org/10.1007/s00268-023-06908-7) (2023) | World Journal of Surgery meta-analysis | 1 | AI read the summary |
 | [EHS Rapid Guideline: Evidence-Informed European Recommendations on Parastomal Hernia Prevention-With ESCP and EAES Participation](https://doi.org/10.3389/jaws.2023.11549) (2023) | EHS | 1 | AI read the summary |
 | [Early anticoagulant reversal after trauma: A Western Trauma Association critical decisions algorithm](https://doi.org/10.1097/ta.0000000000002979) (2021) | WTA | 1 | AI saw it only in search results |
+| [Effect of a Predictive Model on Planned Surgical Duration Accuracy, Patient Wait Time, and Use of Presurgical Resources: A Randomized Clinical Trial](https://doi.org/10.1001/jamasurg.2020.6361) (2021) | MSKCC | 1 | AI read the summary |
 | [Emergency department thoracotomy in children: A Pediatric Trauma Society, Western Trauma Association, and Eastern Association for the Surgery of Trauma systematic review and practice management guideline](https://doi.org/10.1097/ta.0000000000003879) (2023) | Pediatric Trauma Society/WTA/EAST | 1 | AI read the summary |
 | [Endoscopic Recognition and Management Strategies for Malignant Colorectal Polyps: Recommendations of the US Multi-Society Task Force on Colorectal Cancer](https://doi.org/10.1053/j.gastro.2020.08.050) (2020) | US Multi-Society Task Force | 1 | AI saw it only in search results |
 | [Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop](https://doi.org/10.1002/jbmr.4677) (2022) | Fifth International Workshop (ASBMR) | 1 | AI read the summary |
@@ -3060,6 +3155,7 @@ AI could help a physician with 272 of these. The other 1 rest on human judgment.
 | [Management of asymptomatic, well-differentiated PNETs: results of the Delphi consensus process of the Americas Hepato-Pancreato-Biliary Association](https://doi.org/10.1016/j.hpb.2018.09.020) (2019) | AHPBA | 1 | AI read the summary |
 | [Management of rhabdomyolysis: A practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1016/j.amjsurg.2021.11.022) (2022) | EAST | 1 | AI read the summary |
 | [Management of the open abdomen: A systematic review with meta-analysis and practice management guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000003683) (2022) | EAST | 1 | AI read the summary |
+| [Medically Necessary, Time-Sensitive Procedures: Scoring System to Ethically and Efficiently Manage Resource Scarcity and Provider Risk During the COVID-19 Pandemic](https://doi.org/10.1016/j.jamcollsurg.2020.04.011) (2020) | ACS | 1 | AI read the summary |
 | [Necrotizing soft-tissue infections survival guide in adult patients: A position statement by the Global Alliance for Infections in Surgery](https://doi.org/10.1097/ta.0000000000004833) (2026) | Global Alliance for Infections in Surgery | 1 | AI read the summary |
 | [Non-surgical management and analgesia strategies for older adults with multiple rib fractures: A systematic review, meta-analysis, and joint practice management guideline from the Eastern Association for the Surgery of Trauma and the Chest Wall Injury Society](https://doi.org/10.1097/ta.0000000000003830) (2023) | EAST/Chest Wall Injury Society | 1 | AI read the summary |
 | [Optimal timing of initial debridement for necrotizing soft tissue infection: A Practice Management Guideline from the Eastern Association for the Surgery of Trauma](https://doi.org/10.1097/ta.0000000000001857) (2018) | EAST | 1 | AI read the summary |

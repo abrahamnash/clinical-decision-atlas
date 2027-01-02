@@ -23,7 +23,7 @@
 | [Infectious disease](../specialties/infectious-disease.md) | 31 | 17 | 28 | 14 | 13 | 133 | 25 | 53 | 10 | **324** |
 | [Oncology](../specialties/oncology.md) | 5 | 8 | 9 | 8 | 18 | 183 | 27 | 46 | 10 | **314** |
 | [Dermatology](../specialties/dermatology.md) | 7 | 27 | 44 | 9 | 18 | 111 | 10 | 35 | 9 | **270** |
-| [General surgery and trauma](../specialties/general-surgery-and-trauma.md) | 5 | 8 | 25 | 6 | 12 | 129 | 34 | 37 | 17 | **273** |
+| [General surgery and trauma](../specialties/general-surgery-and-trauma.md) | 5 | 10 | 25 | 6 | 13 | 130 | 36 | 38 | 18 | **281** |
 | [Orthopedics and sports medicine](../specialties/orthopedics-and-sports-medicine.md) | 5 | 8 | 31 | 7 | 11 | 139 | 31 | 28 | 10 | **270** |
 | [Heart, chest and vascular surgery](../specialties/heart-chest-and-vascular-surgery.md) | 5 | 5 | 12 | 6 | 10 | 170 | 16 | 40 | 9 | **273** |
 | [Neurosurgery and spine](../specialties/neurosurgery-and-spine.md) | 6 | 4 | 17 | 12 | 15 | 143 | 33 | 31 | 18 | **279** |
@@ -43,7 +43,7 @@
 | [Genetics and rare disease](../specialties/genetics-and-rare-disease.md) | 28 | 18 | 65 | 25 | 17 | 113 | 29 | 40 | 13 | **348** |
 | [Medication safety and care transitions](../specialties/medication-safety-and-care-transitions.md) | 7 | 7 | 13 | 6 | 10 | 67 | 54 | 49 | 41 | **254** |
 | [Nutrition and obesity medicine](../specialties/nutrition-and-obesity-medicine.md) | 6 | 15 | 15 | 16 | 15 | 116 | 30 | 43 | 13 | **269** |
-| **All** | **535** | **552** | **1,193** | **743** | **595** | **4,343** | **848** | **1,343** | **560** | **10,712** |
+| **All** | **535** | **554** | **1,193** | **743** | **596** | **4,344** | **850** | **1,344** | **561** | **10,720** |
 
 A low number isn't always a gap. Some specialties rarely meet that stage.
 
