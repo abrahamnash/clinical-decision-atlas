@@ -4,13 +4,13 @@
 
 | Stage | It means |
 | --- | --- |
-| `idea` | You have picked a decision |
-| `runs on invented people` | You made a kit with `python -m cdss new` |
-| `working prototype on examples` | A clinician can try it |
-| `run on N real anonymous records` | Tested, with totals shared |
-| `silent in a hospital` | It answers, and nobody sees it yet |
+| `idea` | Someone has picked a decision |
+| `runs on made-up people` | Made with `python -m cdss new` |
+| `working prototype` | A clinician can try it |
+| `run on N real anonymous records` | Tested, with the totals shared |
+| `silent run in a hospital` | It answers, and nobody sees it |
 | `trial` | A fair test with patients |
 
-**To add yours:** open an issue with "Claim a decision", or send a pull request with one new line. Say what help you want.
+**To add yours,** [claim a decision](https://github.com/abrahamnash/clinical-decision-atlas/issues/new?template=claim-a-decision.yml) or send one new line. Say what help you want.
 
 The hard part is rarely the code. It is finding a clinician who says "yes, that is the question". Ask for one early.

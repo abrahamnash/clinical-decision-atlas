@@ -7,9 +7,9 @@ Everything is generated from the plain text files in `data/deep/`, one line per 
 ```bash
 python scripts/build.py         # check every row, write JSON and CSV
 python scripts/build_map.py     # rebuild the 3D map
-python scripts/build_pages.py   # rebuild the specialty pages and this page's tables
+python scripts/build_pages.py   # rebuild the specialty pages, the charts and the generated tables
 python scripts/build_site.py    # rebuild the landing page, index.html
-python scripts/build_hero.py    # redraw the moving picture above
+python scripts/build_hero.py    # redraw the picture at the top of the README
 ```
 
 They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](../data/decision_points.json) and [`.csv`](../data/decision_points.csv).
@@ -21,10 +21,10 @@ They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](..
 | `inputs` | What the choice depends on |
 | `kind` | One of ten decision types from [DICTUM](https://doi.org/10.1136/bmjopen-2015-010098) |
 | `ai_task` | What an AI would do, such as predict, detect or recommend |
-| `clinical_task` | What a clinician would call it, such as investigation, diagnosis or dose. Worked out from `scaffold` and `kind` |
-| `scaffold`, `scaffold_by` | Which of the [scaffolds](SCAFFOLDS.md) fits it, and who said so. Kept in [`scaffolds.csv`](../data/scaffolds.csv) |
+| `scaffold`, `scaffold_by` | Which of the [eleven clinical tasks](SCAFFOLDS.md) it is, by its code name, and who said so. Kept in [`scaffolds.csv`](../data/scaffolds.csv) |
+| `clinical_task` | The same in words. It splits treatment in three: medicine, procedure, and place of care |
 | `maturity` | How ready AI is, from 0 (human judgment) to 3 (an FDA-authorized product) |
-| `oversight` | A: AI acts, clinician checks. B: AI recommends, clinician decides. C: AI informs, clinician decides |
+| `oversight` | How far AI should go. A: it acts, and a clinician checks samples. B: it recommends. C: it informs. In B and C the clinician decides |
 | `sources` | The body whose guidance should be checked |
 | `guidelines` | The documents it rests on, listed in [`guidelines.csv`](../data/guidelines.csv). Empty when none was found |
 | `status` | How far it has been checked. Only a clinician can set `reviewed` |

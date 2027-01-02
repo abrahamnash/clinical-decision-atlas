@@ -1,36 +1,36 @@
-# How to help
+# Three easy ways in
 
-You don't need to be both a doctor and a programmer. Pick the line that fits you.
+You don't need to be both a clinician and a programmer.
 
-| You are | The most useful thing you can do | How long |
+| | What to do | Time |
 | --- | --- | --- |
-| **A clinician** | Correct ten decisions in your own specialty. Open an issue: "Correct a decision" | 30 minutes |
-| **A clinician with a problem** | Tell us which decision gets missed or delayed where you work: "Claim a decision" | 5 minutes |
-| **A developer** | Turn one decision into a kit, then make one invented part real | An evening to start |
-| **A researcher** | Add a study or a dataset to the [toolkit's library](https://github.com/abrahamnash/ai-cdss-toolkit) | 30 minutes |
-| **From a hospital** | Say which decision you would let a tool answer silently, with nobody seeing it | 5 minutes |
+| **1. Correct a decision** | Pick one in [your own specialty](specialties/README.md) and [say what is wrong](https://github.com/abrahamnash/clinical-decision-atlas/issues/new?template=correct-a-decision.yml) | 10 minutes |
+| **2. Add what's missing** | Found a paper, open project or dataset that helps with a decision? Add one row to [`sources.csv`](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/library/by-task/sources.csv) in the Toolkit | 10 minutes |
+| **3. Build a tool, or a stronger engine** | [Claim a decision](https://github.com/abrahamnash/clinical-decision-atlas/issues/new?template=claim-a-decision.yml), then follow the steps below | An evening to start |
 
-## Build something
+**From a hospital?** [Tell us which decision costs you most](https://github.com/abrahamnash/clinical-decision-atlas/issues/new?template=partner.yml), in beds, time or harm.
+
+## Correct a decision
+
+- **Wrong or missing:** give its ID, such as `orthop-050`, what is wrong, and a link to the guidance.
+- **You would let AI go further, or less far:** say which level, and why. Disagreement is worth recording.
+- **Changing the data yourself:** edit the one line in `data/deep/`, then run the [five scripts](docs/DATA.md). Only a clinician may set a decision to `reviewed`. Give your specialty and country.
+
+## Build a tool
 
 ```
-git clone https://github.com/abrahamnash/ai-cdss-toolkit && pip install -e ai-cdss-toolkit
+git clone https://github.com/abrahamnash/ai-cdss-toolkit
+cd ai-cdss-toolkit
+pip install -e .
 python -m cdss find "your problem"
 python -m cdss new <id>
-cd <id> && python run.py --page
 ```
 
-Then follow the eight steps in the kit's README. Put it in your own repo, and add a line to [`community/tools.csv`](community/tools.csv).
-
-## Fix a decision
-
-- **Wrong or missing:** give its `id`, what is wrong, and a link to the guidance.
-- **A rating you disagree with:** say which level you would give and why. Disagreement is worth recording.
-- **Reviewing:** clinicians can change `status` to `reviewed`. Give your specialty and country.
+Open `results/screen.html` in the new folder to see it, and follow its README. Keep it in your own repo, and add a line to [`community/tools.csv`](community/tools.csv).
 
 ## Rules
 
-1. Write decisions in your own words. Don't paste guideline text, tables or flowcharts.
+1. Write decisions in your own words. Never paste guideline text, tables or flowcharts.
 2. Give the document, its year and a link for every source.
 3. Never add patient information, even if it looks anonymous.
-4. Say what is invented. A number without a source is a placeholder.
-5. Only a clinician may mark something as reviewed by a clinician.
+4. Say what is made up. A number without a source is a placeholder.

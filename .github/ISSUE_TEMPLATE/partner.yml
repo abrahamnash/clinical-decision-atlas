@@ -1,9 +1,9 @@
-name: Work with us
-description: For health systems, insurers, public bodies, and research groups with a tool that has stalled
-labels: [partner]
+name: Tell us which decision costs you most
+description: For hospitals, insurers, public bodies, and research groups with a tool that has stalled
+labels: [hospital]
 body:
   - type: dropdown
-    attributes: {label: "Who are you?", options: ["Hospital or health system", "Insurer or payer", "Government or public body", "Research group with a tool", "Company", "Other"]}
+    attributes: {label: "Who are you?", options: ["Hospital or health system", "Insurer", "Government or public body", "Research group with a tool", "Other"]}
     validations: {required: true}
   - type: textarea
     attributes: {label: "Which decision matters most to you?", description: "In your own words. Add its id if you know it, such as infect-027"}

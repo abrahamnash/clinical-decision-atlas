@@ -1,7 +1,8 @@
 """Draw assets/hero.svg, the moving picture at the top of README.md.
 
 GitHub runs no scripts in a readme, but it does play CSS animation inside an SVG image. About one decision in five is drawn,
-and each dot flies between the same four pictures as the landing page.
+and each dot flies between four pictures. On the left, one real decision is joined to its choices by a thin line.
+The colours and type are those of brand.py in ai-cdss-toolkit. GitHub blocks web fonts in pictures, so most people see their own system font.
 """
 import itertools, json, math, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
@@ -9,8 +10,8 @@ from build import ROOT, SHORT, load
 rows, errs = load()
 if errs: sys.exit("\n".join(errs))
 rows.sort(key=lambda r: (r["specialty"], r["problem"].lower()))
-W, H, X, Y, w, h = 1280, 680, 560, 20, 700, 640
-sp = sorted({r["specialty"] for r in rows}); S = len(sp); COL = {"A": "#4b93e0", "B": "#c89a1c", "C": "#e25577"}
+W, H, X, Y, w, h = 1280, 720, 560, 20, 700, 640
+sp = sorted({r["specialty"] for r in rows}); S = len(sp); COL = {"A": "#5b9df0", "B": "#e0ae3a", "C": "#f0616d"}; INK, SOFT, LINE = "#f3f0e9", "#a7adb4", "#2a3038"; SHOWN = "orthop-050"
 def fib(i, n):
     y = 1-2*(i+.5)/n; t = i*2.39996; q = math.sqrt(1-y*y); return [math.cos(t)*q, y, math.sin(t)*q]
 seed = 7
@@ -66,26 +67,33 @@ for la, lo, k, nm in hosp["cities"]:
     if b[2] > W-4 or len(cb) > 10 or any(b[0] < q[2] and b[2] > q[0] and b[1] < q[3] and b[3] > q[1] for q in cb): continue
     cb.append(b); cities += f'<text x="{x:.0f}" y="{y+6:.0f}">{nm}</text>'
 who = "".join(f'<g transform="translate({max(cen[o], X+46):.0f} {cy+R["C"]*ds+46:.0f})" text-anchor="middle"><text class="n" style="fill:{COL[o]}">{tot[o]:,}</text><text y="30">{t}</text></g>' for o, t in [("A", "AI acts"), ("B", "AI recommends"), ("C", "AI informs")])
-TOUR = [("By specialty", f"{len(rows):,} decisions so far"), ("Through the patient’s journey", "From screening to follow-up"), ("By how far AI should go", "Act, recommend, or only inform"), ("Around the world", f"{hosp['studies']:,} studies of clinical AI, running now")]
-tour = "".join(f'<g transform="translate(48 {392+i*62})"><g class="off"><text class="t">{a}</text><text class="u" y="25">{b}</text></g><g class="s{i}"><path d="M-22-19v50" stroke="#f3f0e9" stroke-width="3"/><text class="t" fill="#fff">{a}</text><text class="u" y="25" fill="#d5d2cb">{b}</text></g></g>' for i, (a, b) in enumerate(TOUR))
+TOUR = [f"{len(rows):,} decisions in {S} specialties", "In the order a patient meets them", "By how far AI should go", f"{hosp['studies']:,} running studies of clinical AI, in {hosp.get('cities_n', len(hosp['cities'])):,} cities"]
+tour = "".join(f'<text class="u s{i}" x="{X+w/2:.0f}" y="696" text-anchor="middle">{t}</text>' for i, t in enumerate(TOUR))
+one = next(r for r in rows if r["id"] == SHOWN); q1, q2 = one["question"].split(", ", 1); opts = one["options"]; y0 = 404; ys = [y0+92+46*i for i in range(len(opts))]   # the lit chain: one decision, its choices, and how far AI should go
+GO = {"A": ("M-7-7h14v14H-7z", "AI acts. A clinician checks samples."), "B": ("M7 0A7 7 0 1 1-7 0 7 7 0 1 1 7 0", "AI recommends. The clinician decides."), "C": ("M0-8 8 7H-8z", "AI informs. The clinician decides.")}[one["oversight"]]
+paths = [f"M56 {y0+8}V{y-14}Q56 {y} 70 {y}H84" for y in ys]
+chain = "".join(f'<path d="{d}" fill="none" stroke="{INK}" stroke-opacity=".45" stroke-width="1.5"/><path class="lit" pathLength="100" d="{d}" fill="none" stroke="{INK}" stroke-width="2.5" stroke-linecap="round" style="animation-delay:{i*2.2:.1f}s"/><circle cx="90" cy="{ys[i]}" r="5" fill="#0b0e12" stroke="{INK}" stroke-width="1.5"/><text class="u" x="108" y="{ys[i]+6}" style="fill:{INK}">{opts[i].replace("&", "&amp;")}</text>' for i, d in enumerate(paths))
+chain = f'{chain}<circle cx="56" cy="{y0}" r="8" fill="{INK}"/><text class="t" x="80" y="{y0+1}">{q1},</text><text class="t" x="80" y="{y0+28}">{q2}</text><path d="{GO[0]}" fill="{COL[one["oversight"]]}" transform="translate(56 {ys[-1]+56})"/><text class="u" x="80" y="{ys[-1]+62}">{GO[1]}</text>'
 show = "\n".join(f"@keyframes s{i}{{{z}}}.s{i}{{animation:s{i} 26s linear infinite;opacity:{int(i == 0)}}}" for i, z in enumerate(["0%,19%{opacity:1}22%,97%{opacity:0}100%{opacity:1}", "0%,23%{opacity:0}26%,44%{opacity:1}47%,100%{opacity:0}", "0%,48%{opacity:0}51%,69%{opacity:1}72%,100%{opacity:0}", "0%,73%{opacity:0}76%,94%{opacity:1}97%,100%{opacity:0}"]))
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Clinical Decision Atlas. Medicine is a chain of decisions. We're mapping all of them. Thousands of dots, each a decision, move between four pictures: a network of specialties, layers of the patient's journey, three groups by how far AI should go, and a world map of hospitals testing clinical AI.">
-<style>text{{font-family:"Public Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#f3f0e9;paint-order:stroke;stroke:#0b0e12;stroke-width:4px;stroke-linejoin:round}}
-.h{{font-family:Newsreader,"Iowan Old Style",Georgia,serif;font-size:57px;font-weight:500;letter-spacing:-.8px}}.w{{font-family:Newsreader,"Iowan Old Style",Georgia,serif;font-size:24px;font-weight:500}}.n{{font-family:Newsreader,"Iowan Old Style",Georgia,serif;font-size:40px;font-weight:500}}.t{{font-size:21px}}.u{{font-size:18px;font-weight:400}}.off text{{fill:#8b9199}}
+svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="Clinical Decision Atlas. We start with the decision. One decision, {one['question'].rstrip('?')}, is joined to its choices by a thin line. Thousands of dots, each a decision, move between four pictures: a network of specialties, layers of the patient's journey, three groups by how far AI should go, and a world map of studies of clinical AI.">
+<style>text{{font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:{INK};paint-order:stroke;stroke:#0b0e12;stroke-width:4px;stroke-linejoin:round}}
+.h{{font-size:66px;letter-spacing:-2px}}.w{{font-size:23px;letter-spacing:-.3px}}.n{{font-size:40px;letter-spacing:-1px}}.t{{font-size:22px;letter-spacing:-.2px}}.u{{font-size:18.5px;font-weight:400;fill:{SOFT}}}
+.lit{{stroke-dasharray:14 100;stroke-dashoffset:14;animation:l 6.6s linear infinite}}@keyframes l{{0%{{stroke-dashoffset:14}}30%,100%{{stroke-dashoffset:-100}}}}
 .A,.B,.C{{transform:translate(var(--a));opacity:var(--o);animation:m 26s cubic-bezier(.6,0,.3,1) var(--t) infinite}}.A{{--f:{COL["A"]};fill:var(--f)}}.B{{--f:{COL["B"]};fill:var(--f)}}.C{{--f:{COL["C"]};fill:var(--f)}}
 .x{{animation:m 26s cubic-bezier(.6,0,.3,1) var(--t) infinite,x 26s linear infinite}}
 @keyframes m{{0%,19%,100%{{transform:translate(var(--a))}}25%,44%{{transform:translate(var(--b))}}50%,69%{{transform:translate(var(--c))}}75%,94%{{transform:translate(var(--d))}}}}
-.p{{animation:m 26s cubic-bezier(.6,0,.3,1) var(--t) infinite,p 26s linear infinite}}@keyframes p{{0%,70%,98%,100%{{fill:var(--f)}}75%,95%{{fill:#6fb0f5}}}}
+.p{{animation:m 26s cubic-bezier(.6,0,.3,1) var(--t) infinite,p 26s linear infinite}}@keyframes p{{0%,70%,98%,100%{{fill:var(--f)}}75%,95%{{fill:{INK}}}}}
 @keyframes x{{0%,69%,98%,100%{{opacity:var(--o)}}73%,95%{{opacity:0}}}}
 {show}
 @media(prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style>
-<rect width="{W}" height="{H}" rx="18" fill="#0b0e12"/>
+<rect width="{W}" height="{H}" rx="14" fill="#0b0e12"/>
 <path class="s3" d="{land}" fill="#1f262f"/><g class="s0"><path d="{spokes}" stroke="#8d97a5" stroke-opacity=".28" fill="none"/></g><path class="s1" d="{rings}" stroke="#59606a" stroke-opacity=".6" fill="none"/>
 <g>{"".join(out)}</g>
-<g class="s0"><g fill="#f3f0e9">{hubdots}</g>{"".join(names)}</g><g class="s1">{stages}</g><g class="s2">{who}</g><g class="s3">{cities}</g>
+<g class="s0"><g fill="{INK}">{hubdots}</g>{"".join(names)}</g><g class="s1">{stages}</g><g class="s2">{who}</g><g class="s3">{cities}</g>
 <g transform="translate(48 58)"><path d="M0-13h14v14H0z" fill="{COL["A"]}"/><circle cx="31" cy="-6" r="7.5" fill="{COL["B"]}"/><path d="M55-14 63 1H47z" fill="{COL["C"]}"/><text class="w" x="78" y="2">Clinical Decision Atlas</text></g>
-<text class="h" x="46" y="168">Medicine is a chain</text><text class="h" x="46" y="230">of decisions. We’re</text><text class="h" x="46" y="292">mapping all of them.</text>
-{tour}</svg>
+<text class="h" x="45" y="176">We start with</text><text class="h" x="45" y="246">the decision.</text>
+<text class="u" x="48" y="302" style="font-size:20px">Clinical AI for the work physicians do. We map</text><text class="u" x="48" y="330" style="font-size:20px">each decision, then build one tool for it.</text>
+{chain}{tour}</svg>
 '''
 (ROOT/"assets/hero.svg").write_text(svg, encoding="utf-8")
 print("assets/hero.svg written,", len(dots), "dots,", len(svg)//1024, "KB")

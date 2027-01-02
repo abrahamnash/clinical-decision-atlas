@@ -3,7 +3,7 @@ description: Something in the Atlas is wrong, missing or out of date
 labels: [decision]
 body:
   - type: input
-    attributes: {label: "Decision id", description: "Such as infect-027. Leave blank if it is missing from the Atlas"}
+    attributes: {label: "Decision id", description: "Such as orthop-050. Leave blank if it is missing from the Atlas"}
   - type: textarea
     attributes: {label: "What is wrong, and what should it say?"}
     validations: {required: true}

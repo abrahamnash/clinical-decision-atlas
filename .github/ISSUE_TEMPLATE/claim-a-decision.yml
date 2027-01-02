@@ -1,4 +1,4 @@
-name: Claim a decision
+name: Build a tool for a decision
 description: You want to build a tool for one, or you want someone else to
 labels: [build]
 body:
@@ -6,7 +6,7 @@ body:
     attributes: {label: "Decision id", description: "Find one with: python -m cdss find <words>"}
     validations: {required: true}
   - type: dropdown
-    attributes: {label: "What are you offering?", options: ["I will build it", "I am a clinician and can check it", "I would try it in my hospital", "I just want it to exist"]}
+    attributes: {label: "What are you offering?", options: ["I will build it", "I am a clinician and can check it", "I would like to see it tried where I work", "I just want it to exist"]}
     validations: {required: true}
   - type: textarea
     attributes: {label: "Why does this decision matter where you work?"}

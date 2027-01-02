@@ -4,6 +4,11 @@
 
 ## Decisions by stage of care
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/kinds-dark.svg">
+  <img src="../assets/kinds-light.svg" alt="Decisions in the Atlas by stage of care" width="840">
+</picture>
+
 | Specialty | Prevent and screen | Triage | Choose tests | Diagnose | Risk and prognosis | Choose treatment | Dose and deliver | Monitor | Hand over and follow up | All |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [Primary care and prevention](../specialties/primary-care-and-prevention.md) | 64 | 42 | 52 | 39 | 12 | 73 | 11 | 48 | 30 | **371** |
