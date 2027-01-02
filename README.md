@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them." width="100%"></a>
+<a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them." width="100%"></a>
 
 **An open map of the decisions clinicians make, and where decision support can help.**
 
@@ -8,7 +8,7 @@
 [![Code: MIT](https://img.shields.io/badge/code-MIT-1f6fb8)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-1f6fb8)](https://creativecommons.org/licenses/by/4.0/)
 
-[**Explore the map**](https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP) &nbsp;·&nbsp; [Specialties](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
+[**Explore the map**](https://abrahamnash.github.io/clinical-decision-atlas/) &nbsp;·&nbsp; [Specialties](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
 
 <!-- auto:numbers -->
 | **10,720** | **37** | **2,106** | **9** |
@@ -40,22 +40,22 @@ Every stage of care, from prevention to follow-up, in all 37 specialties.
 
 ## Explore
 
-<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/atlas.gif" alt="The network in 3D. It flies from medicine into cardiology, then heart attack, then one decision with its options." width="100%"></a>
+<a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/atlas.gif" alt="The network in 3D. It flies from medicine into cardiology, then heart attack, then one decision with its options." width="100%"></a>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/layers.gif" alt="The layers view. Nine rings run from prevention at the top to follow-up at the bottom." width="100%"></a>
+<a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/layers.gif" alt="The layers view. Nine rings run from prevention at the top to follow-up at the bottom." width="100%"></a>
 <br/><b>By stage of care.</b> The same decisions in the order a patient meets them.
 </td>
 <td width="50%" valign="top">
-<a href="https://claude.ai/artifact/V3DEGAwnC7PU1YgPWvdzvP"><img src="assets/hospitals.gif" alt="A world map of cities where hospitals are studying clinical AI." width="100%"></a>
+<a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/hospitals.gif" alt="A world map of cities where hospitals are studying clinical AI." width="100%"></a>
 <br/><b>By hospital.</b> 1,294 running studies of clinical AI, in 862 cities.
 </td>
 </tr>
 </table>
 
-The live page is in private preview. To run the Atlas yourself, choose **Code**, **Download ZIP**, unzip, and open `index.html`. Nothing to install.
+You can also run it yourself: choose **Code**, **Download ZIP**, unzip, and open `index.html`. Nothing to install.
 
 ## From a decision to care
 
@@ -80,6 +80,8 @@ Many good tools are built in research and never reach a patient. The Atlas gives
 | **Technology:** reusable designs that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
 | **Research, hospitals and code,** by specialty | [Landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) |
 | **Open data** to build and test on | [Open data](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data) |
+| **What exists** for each problem | [Tools, studies, data, code and hospitals](https://abrahamnash.github.io/ai-cdss-toolkit/matches/) |
+| **Our tools**, each for one decision | [Projects](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/projects) |
 | **Worked examples** | [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss) · [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss) |
 | **Who is building what** | [Community list](community/tools.csv) |
 
