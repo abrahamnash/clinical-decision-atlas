@@ -17,7 +17,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start regular bladder pressure checks in this ICU patient?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* check now and every few hours / check once and recheck if worse / examine only
 - *It depends on:* large-volume fluid, recent abdominal surgery or injury, severe pancreatitis or burn, falling urine output, rising ventilator pressure, tense belly
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which step before surgery for rising belly pressure with early organ trouble?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* empty stomach and bowel with deeper sedation / drain fluid by catheter / short trial of paralysis / call the surgeon now
 - *It depends on:* bladder pressure trend, ascites or blood on ultrasound, bowel gas, sedation depth, fluid balance, recent surgery
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Raise ventilator pressures or treat the belly first when a tense abdomen drops oxygen?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* lower the belly pressure / raise end-expiratory pressure and accept a higher plateau / head-up position with paralysis / do both and call the surgeon
 - *It depends on:* bladder pressure, plateau and driving pressure, oxygenation, blood pressure, body position, lung injury
 - *AI today:* Early research
@@ -52,7 +52,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Is this patient likely enough to pull out the breathing tube to change the plan tonight?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Plan extubation sooner / Closer watching with a sitter or family / Treat pain and adjust sedation / Re-secure the tube and keep the plan
 - *It depends on:* agitation score, hands reaching for the tube, sedation being lowered, earlier tube removal, tube fixing, ready to extubate
 - *AI today:* Early research
@@ -66,7 +66,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start a kidney protection plan when a urine marker predicts kidney injury within days?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start the full plan of drug review, guided fluids and close checks / usual care with daily creatinine / repeat the marker in hours
 - *It depends on:* urine marker result, shock or sepsis, recent major surgery, kidney-harming drugs, baseline eGFR, urine output
 - *AI today:* Validated tools
@@ -76,7 +76,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start dialysis now without an emergency trigger, or watch and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now / wait with daily triggers / diuretic challenge
 - *It depends on:* potassium, pH, urea, fluid overload, urine output trend, bleeding risk
 - *AI today:* Early research
@@ -86,7 +86,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Who gets the last dialysis machine when two ICU patients need it?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Run shorter shared sessions for both / Treat the more immediate threat first and hold the other with drugs / Use another dialysis method / Transfer one
 - *It depends on:* potassium and acid level, lung fluid, blood pressure stability, suited to shorter shared sessions, machine due free, transfer possible
 - *AI today:* Early research
@@ -95,7 +95,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continuous or intermittent dialysis for this unstable patient?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continuous / intermittent / prolonged intermittent
 - *It depends on:* vasopressor dose, brain swelling, potassium urgency, clotting, staffing
 - *AI today:* Early research
@@ -105,7 +105,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 How fast to remove fluid during continuous dialysis in a patient on a vasopressor?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* slow steady removal / faster removal with more vasopressor / no net removal for now
 - *It depends on:* vasopressor dose, fluid overload, body weight, oxygen need, lactate, pressure during earlier removal
 - *AI today:* Early research
@@ -114,7 +114,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which vein for a temporary dialysis catheter in ICU?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* right neck vein / groin vein / left neck vein
 - *It depends on:* clotting, body mass, neck lines or tracheostomy, future fistula need, ability to lie flat, mobility
 - *AI today:* Early research
@@ -123,7 +123,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 What to change when the dialysis circuit keeps clotting?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* move or replace the catheter / change the anticoagulant / change flow or dilution settings / switch to intermittent dialysis
 - *It depends on:* filter life, catheter site and flow, access pressures, filtration fraction, platelets, current anticoagulant
 - *AI today:* Early research
@@ -137,7 +137,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Place a brain pressure monitor in acute liver failure with deep coma?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* no monitor, use exam, CT and noninvasive tests / pressure monitor after clotting support / monitor only if transplant is planned
 - *It depends on:* coma depth, pupils, clotting, platelets, transplant plan, ability to follow by exam or ultrasound
 - *AI today:* Early research
@@ -147,7 +147,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continue full organ support in acute-on-chronic liver failure when transplant is not an option?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full support while a trigger is treated / time-limited trial / no new organ support / comfort-focused care
 - *It depends on:* number of failing organs, trend over several days, reversible trigger, infection, firm transplant decision, patient's wishes
 - *AI today:* Early research
@@ -157,7 +157,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Correct a high INR before a line or procedure in liver failure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* go ahead without plasma / give products guided by clot-strength test / fibrinogen or platelets only / plasma
 - *It depends on:* procedure bleeding risk, active bleeding, platelets, fibrinogen, clot-strength test, volume overload
 - *AI today:* Early research
@@ -167,7 +167,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate now for worsening confusion in acute liver failure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* intubate now / hourly checks without intubation / intubate before transfer
 - *It depends on:* confusion grade and pace, airway reflexes, agitation, ammonia, brain swelling signs, transfer planned
 - *AI today:* Early research
@@ -177,7 +177,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start continuous dialysis or plasma exchange for high ammonia before kidneys fail?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continuous dialysis now / plasma exchange / both / wait for a kidney trigger
 - *It depends on:* ammonia level and trend, confusion grade, kidney function, transplant listing, blood pressure, local service
 - *AI today:* Early research
@@ -187,7 +187,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start hypertonic saline to prevent brain swelling in acute liver failure?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* raise sodium with hypertonic saline / keep sodium normal and watch / single dose of mannitol or saline only if signs appear
 - *It depends on:* confusion grade, ammonia, sodium now, kidney failure, vasopressor need, pupils
 - *AI today:* Early research
@@ -202,7 +202,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Is new shadowing in both lungs respiratory distress syndrome, heart failure, or another treatable disease?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as ARDS / diurese / bronchoscopy / CT chest
 - *It depends on:* onset timing, oxygenation ratio, echo, fluid balance, infection signs, drug or immune exposure
 - *AI today:* Early research
@@ -211,7 +211,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is survival likely enough to accept a referred patient for an external artificial lung (ECMO)?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* accept and send a retrieval team / advise further ventilator steps and review in hours / decline and support local talks on goals
 - *It depends on:* age and function before illness, immune suppression, days ventilated and cause of lung failure, oxygen level on current settings, prone positioning and muscle relaxant already tried, other organ failure, recent brain bleed or other bar to blood thinners
 - *AI today:* Validated tools
@@ -221,7 +221,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Drain, or watch, air found around the lung of a ventilated patient?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Chest tube now / Needle or finger decompression first if collapsing / Lower airway pressure and repeat imaging
 - *It depends on:* blood pressure, size on imaging, airway pressure, rise in oxygen need, air under the skin, planned transfer or prone turn
 - *AI today:* Early research
@@ -230,7 +230,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Refer for an external artificial lung (veno-venous ECMO) in refractory respiratory failure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now / Prone, paralysis and higher end-expiratory pressure first / Continue ventilator care without referral
 - *It depends on:* oxygenation ratio, pH, days ventilated, age, reversibility, bleeding risk
 - *AI today:* Validated tools
@@ -240,7 +240,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start a corticosteroid course in respiratory distress syndrome?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start a steroid course early / Withhold and treat the cause / Test for influenza and fungus before deciding
 - *It depends on:* cause of lung injury, days since onset, influenza or fungal infection, shock, glucose, immune suppression
 - *AI today:* Early research
@@ -250,7 +250,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start a paralytic infusion in early severe respiratory distress syndrome?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Paralytic infusion with deep sedation / Intermittent paralytic doses / Light sedation without paralysis / Deeper sedation only
 - *It depends on:* oxygenation ratio, ventilator dyssynchrony, sedation depth, plateau pressure, hours since onset
 - *AI today:* Early research
@@ -260,7 +260,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Try an inhaled lung vessel dilator in an adult whose oxygen stays dangerously low?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short trial and stop if no response / Prone and paralysis first / Refer for external lung support without a trial
 - *It depends on:* oxygenation ratio, right heart failure, prone and paralysis already tried, kidney function, time to an ECMO center, methemoglobin
 - *AI today:* Early research
@@ -269,7 +269,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Turn the patient prone, or optimize the ventilator longer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prone now / Optimize pressure and sedation then reassess / Refer for ECMO when prone is unsafe
 - *It depends on:* oxygenation ratio, hours since intubation, unstable spine, open abdomen, pregnancy, staffing
 - *AI today:* Early research
@@ -279,7 +279,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which next step for a ventilated child whose severe respiratory distress syndrome is getting worse?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Optimize lung-protective ventilation with muscle relaxant / Trial of inhaled nitric oxide / Rescue prone positioning or high-frequency ventilation / Refer for ECMO
 - *It depends on:* oxygenation index, driving pressure, days ventilated, air leak, heart function, immune status
 - *AI today:* Early research
@@ -289,7 +289,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Accept high carbon dioxide from small breaths, or change treatment as blood pH falls?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Accept within pH limits / Raise breathing rate and cut dead space / Give bicarbonate selectively / Refer for external lung support
 - *It depends on:* blood pH and trend, right heart strain, raised brain pressure, pregnancy, potassium, child or adult
 - *AI today:* Early research
@@ -299,7 +299,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Lower the breath size further when plateau pressure stays high despite standard settings?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* lower tidal volume / accept / change end-expiratory pressure / prone
 - *It depends on:* plateau pressure, driving pressure, predicted body weight, pH, carbon dioxide, brain injury
 - *AI today:* Early research
@@ -309,7 +309,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which way to set end-expiratory pressure in moderate to severe lung injury?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Higher-pressure table without recruitment maneuvers / Titrate to driving pressure or lung compliance / Guide by esophageal pressure / Keep pressure lower
 - *It depends on:* oxygenation ratio, oxygen gain after a pressure change, driving pressure, blood pressure and right heart function, body weight, air leak
 - *AI today:* Early research
@@ -319,7 +319,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continue external lung support when the lungs are not recovering after weeks?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue with a set review date / Transfer for lung transplant evaluation / Move to comfort care
 - *It depends on:* days on support, lung compliance trend, scarring on CT, other organ failure, transplant eligibility, patient wishes
 - *AI today:* Human judgment
@@ -329,7 +329,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Lower, stop or change blood thinning when a patient on external lung support bleeds?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Lower the target / Stop and run without anticoagulant / Change to a direct thrombin inhibitor / Keep dose and treat a local site
 - *It depends on:* bleeding site and rate, circuit clotting, clotting tests and platelets, blood flow through circuit, recent clot, platelet fall from heparin
 - *AI today:* Early research
@@ -338,7 +338,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Remove fluid with a diuretic, or wait, once shock is settling?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Diuretic to a negative balance / Stop extra fluids only / Wait while shock continues / Remove fluid by dialysis if urine output fails
 - *It depends on:* vasopressor need, cumulative fluid balance, oxygen need, creatinine and urine output, lactate, sodium
 - *AI today:* Early research
@@ -347,7 +347,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Turn a prone patient back early when a complication develops?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Turn back at once / Treat in the prone position / Finish a shortened session
 - *It depends on:* type of problem, breathing tube position, blood pressure and rhythm, oxygen gain since turning, hours prone, trained staff present
 - *AI today:* Early research
@@ -356,7 +356,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 What to change first when a patient and the ventilator are out of step?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust trigger, flow or breath time / Treat pain and deepen sedation / Change ventilator mode / Give a paralytic
 - *It depends on:* mismatch type on waveforms, breath stacking, delivered breath size, breathing drive and acidosis, pain or anxiety, sedation score
 - *AI today:* Early research
@@ -365,7 +365,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Change treatment when a heart scan shows right heart strain in severe lung injury?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* lower airway pressure and carbon dioxide / turn prone / add a vasopressor or inhaled lung vessel dilator / scan for a lung clot first
 - *It depends on:* right heart size on echo, driving and plateau pressure, carbon dioxide and pH, oxygenation ratio, vasopressor dose, chance of a lung clot
 - *AI today:* Early research
@@ -374,7 +374,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop the paralytic infusion today, or run it another day?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop now and keep deep sedation briefly / Pause as a test and restart only if needed / Continue another day with twitch checks
 - *It depends on:* oxygen level and ventilator pressures, fighting the ventilator when lightened, days on it, face-down sessions, muscle risk from steroids
 - *AI today:* Early research
@@ -384,7 +384,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop further face-down sessions now that oxygen has improved?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and watch face up / Do one more session / Stop now and set a level to restart
 - *It depends on:* oxygen level hours after turning back, ventilator pressures, how many sessions so far, pressure sores, staff for turning
 - *AI today:* Early research
@@ -398,7 +398,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Order an arterial blood gas when the oximeter looks fine but the patient does not?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Arterial blood gas with co-oximetry / Move or change the probe and recheck / Continue and trend
 - *It depends on:* skin pigmentation, blood flow to the finger, carbon monoxide or methemoglobin risk, breathing effort, lactate, waveform quality
 - *AI today:* Early research
@@ -407,7 +407,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Delay intubation to treat shock first when collapse at induction is likely?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start a vasopressor or fluid then intubate / intubate now with a vasopressor running / bridge with mask or high-flow oxygen while treating shock / awake intubation
 - *It depends on:* blood pressure and heart rate, vasopressor need, right heart function, oxygen level, blood pH, time the airway can wait
 - *AI today:* Early research
@@ -417,7 +417,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Ask an awake patient on high-flow oxygen to lie prone, or intubate?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Awake prone sessions with a review time / High-flow oxygen without turning / Intubate now
 - *It depends on:* cause such as COVID-19, oxygen need, breathing effort, alertness, ability to turn unaided, hours without improvement
 - *AI today:* Early research
@@ -426,7 +426,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Escalate an infant with bronchiolitis failing high-flow oxygen to mask pressure support or intubation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continuous airway pressure / intubate / continue high-flow with timed review
 - *It depends on:* breathing rate and effort, apnea episodes, oxygen need, carbon dioxide level, age and prematurity, feeding
 - *AI today:* Early research
@@ -435,7 +435,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate a child with severe croup, or give more nebulized epinephrine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat nebulized epinephrine after steroid / High-flow oxygen or heliox as a bridge / Controlled intubation by an airway expert
 - *It depends on:* stridor at rest, tiredness, alertness, oxygen level, response to doses given, toxic look with thick secretions
 - *AI today:* Early research
@@ -445,7 +445,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate now, or continue high-flow oxygen or mask ventilation a little longer?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* intubate / continue high-flow oxygen with a timed review / change to mask ventilation
 - *It depends on:* breathing rate, oxygen saturation to inspired oxygen ratio, effort, alertness, secretions, trend
 - *AI today:* Validated tools
@@ -455,7 +455,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Ketamine or etomidate to induce an unstable patient for emergency intubation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ketamine / etomidate / resuscitate before induction
 - *It depends on:* blood pressure, shock type, catecholamine exhaustion, adrenal risk, brain injury
 - *AI today:* Early research
@@ -465,7 +465,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Offer mask breathing support to a patient who does not want intubation?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Time-limited trial aimed at recovery / Mask or high-flow oxygen for comfort only / Oxygen and medicine for breathlessness without a mask
 - *It depends on:* reversible cause, patient's goals, distress, alertness, mask tolerance, frailty
 - *AI today:* Human judgment
@@ -474,7 +474,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Stop mask support and intubate a child with acute lung injury after a trial?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Intubate / Continue with a timed review / Change mask, mode or light sedation
 - *It depends on:* hours on mask support, breathing and heart rate trend, oxygen saturation to inspired oxygen ratio, alertness, other organ failure, immune deficiency
 - *AI today:* Early research
@@ -484,7 +484,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which first breathing support for low oxygen without high carbon dioxide?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-flow nasal oxygen / CPAP or mask pressure support / Helmet support where staff are trained / Standard oxygen with close review
 - *It depends on:* likely cause such as heart failure or pneumonia, breathing effort, oxygenation ratio, alertness and secretions, immune suppression, blood pressure
 - *AI today:* Early research
@@ -494,7 +494,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Use a video or a direct laryngoscope for the first intubation attempt in ICU?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* video with a stylet or bougie / direct with video ready / flexible scope with the patient awake
 - *It depends on:* operator experience, difficult airway signs, blood or vomit in the airway, neck movement, oxygen reserve, devices at the bedside
 - *AI today:* Early research
@@ -503,7 +503,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Scope out mucus, or try suction and physiotherapy first, when a ventilated lung lobe collapses?**
 
-- *When:* Choose treatment · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose treatment · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* check the tube, then suction and physiotherapy / bronchoscopy now / physiotherapy now and bronchoscopy if no better in hours
 - *It depends on:* size and speed of oxygen drop, breathing tube position, airway gas pattern on X-ray, cough strength, brain pressure, platelets
 - *AI today:* Early research
@@ -512,7 +512,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Keep a patient on high-flow oxygen on the ward, in step-down or in ICU?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ward with set call limits / Step-down unit / ICU
 - *It depends on:* oxygen setting and trend, breathing rate, tiredness or confusion, nurse ratio, intubation an option, infection isolation
 - *AI today:* Early research
@@ -521,7 +521,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which oxygen saturation target for this adult on oxygen or a ventilator?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Middle range avoiding extremes / Lower range for carbon dioxide retainers / Highest oxygen for carbon monoxide or gas-filled spaces
 - *It depends on:* carbon dioxide retention, acute brain injury or heart attack, carbon monoxide exposure, pregnancy, oximeter reliability, lung injury severity
 - *AI today:* Early research
@@ -530,7 +530,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which way to give oxygen just before emergency intubation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* mask pressure support / high-flow nasal oxygen / standard mask when neither is safe or ready
 - *It depends on:* oxygenation ratio, alertness, vomiting risk, face injury or secretions, equipment at the bedside, right heart function
 - *AI today:* Early research
@@ -540,7 +540,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 How to help a restless patient who keeps pulling off the breathing mask?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change mask, settings or coaching / Light dexmedetomidine with close monitoring / Swap to high-flow oxygen / Intubate
 - *It depends on:* alertness, oxygen and carbon dioxide trend, vomiting risk, mask fit and leak, pain or withdrawal, treatment limits
 - *AI today:* Early research
@@ -549,7 +549,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Is the breathing tube correctly placed on chest X-ray, or should it be moved?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* leave / withdraw / advance / repeat image
 - *It depends on:* tip to carina distance, neck position, breath sounds, carbon dioxide trace, oxygenation
 - *AI today:* Authorized product, such as Critical Care Suite 2.0
@@ -563,7 +563,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Widen this patient's alarm limits, or keep the unit default?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Adjust the limits within policy and record why / Fix the sensor and keep the default / Switch off a duplicate alert only
 - *It depends on:* number of false alarms, usual heart rate or oxygen level, recent events, treatment target, sensor contact, nurse's distance
 - *AI today:* Early research
@@ -577,7 +577,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give protamine for bleeding on heparin, or stop the drug and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* full protamine / partial protamine for injected heparin / stop heparin and watch
 - *It depends on:* heparin type, hours since last dose, bleeding site and rate, kidney function, fish or protamine allergy, clot or circuit risk
 - *AI today:* Early research
@@ -586,7 +586,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Reverse a factor Xa blocker in life-threatening bleeding now that andexanet is off the US market?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* four-factor prothrombin complex / activated prothrombin complex / charcoal if just taken plus prothrombin complex / supportive care and bleeding control only
 - *It depends on:* drug and last dose time, bleeding site, kidney function, clot risk, drug level if available, urgent surgery planned
 - *AI today:* Early research
@@ -596,7 +596,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which reversal for life-threatening bleeding on dabigatran when kidneys are failing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* idarucizumab / prothrombin complex if no antidote / antidote then dialysis for rebound / stop the drug and control bleeding
 - *It depends on:* last dose time, kidney function, clotting or drug level, bleeding site, antidote in stock, clot risk
 - *AI today:* Early research
@@ -606,7 +606,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which treatment for major bleeding after thrombolysis given for a lung clot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop drugs and give fibrinogen source / antifibrinolytic drug / protamine plus fibrinogen source / transfuse and control the site only
 - *It depends on:* bleeding site, minutes since drug, fibrinogen, heparin running, blood pressure and right heart strain, clot removal options
 - *AI today:* Early research
@@ -620,7 +620,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is this low arterial line reading true or a faulty line?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as real and call for help / Level, flush and compare with the cuff / Replace the line
 - *It depends on:* arm cuff reading, pulse and alertness, shape of the trace, transducer height, air or kink in the line, sudden or slow change
 - *AI today:* Early research
@@ -629,7 +629,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Take the arterial line out today?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove today / Keep another day and review / Move to another site
 - *It depends on:* pressure drugs off, blood gases still needed, number of blood draws, hand or foot color, days in place, arm cuff reliable
 - *AI today:* Early research
@@ -643,7 +643,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is this odd blood result real, or diluted by the infusion line?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Redraw from another site before treating / Treat now and redraw at once / Accept the result
 - *It depends on:* sample taken from a line, drug or fluid running through it, other results shifted together, last values, patient's condition
 - *AI today:* Early research
@@ -652,7 +652,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Draw another blood gas after this ventilator change, or trust the monitors?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw in about half an hour / Use oxygen and exhaled carbon dioxide trends / Use a vein sample
 - *It depends on:* size of the change, carbon dioxide risk, oximeter trace quality, lung disease severity, line in place, blood already drawn today
 - *AI today:* Early research
@@ -661,7 +661,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Repeat the lactate in a few hours, later or not at all?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat in a few hours / Repeat only if the patient worsens / Stop checking and follow the bedside signs
 - *It depends on:* first value, skin refill and blood pressure, change in drugs or fluid, liver disease, epinephrine or albuterol use
 - *AI today:* Early research
@@ -675,7 +675,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which fix when the breathing tube cuff keeps leaking?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Check depth and reposition the tube / Reset cuff pressure and recheck often / Repair the pilot line / Change the tube over a guide with airway help
 - *It depends on:* cuff pressure now, tube depth, air needed each hour, ventilator pressures, pilot balloon damage, difficult airway
 - *AI today:* Early research
@@ -684,7 +684,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Retape a child's loose breathing tube now, or wait for a second person?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Hold the tube and call for help now / Retape with two trained staff / Settle the child first then retape
 - *It depends on:* how far it has slipped, child's movement, wet or peeling tape, helper minutes away, airway difficulty, oxygen level
 - *AI today:* Early research
@@ -693,7 +693,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use a heated humidifier or a simple moisture filter on this ventilator?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Moisture filter / Heated humidifier / Change now and review in a day
 - *It depends on:* thickness of secretions, expected days on the ventilator, body temperature, air leak, small breaths, carbon dioxide level
 - *AI today:* Early research
@@ -707,7 +707,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Call the ICU attending at home now, or try the agreed next step first?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call now / Take the agreed step and call at a set time if no better / Ask the in-house senior to the bedside first
 - *It depends on:* speed of change, failed first treatment, procedure or airway likely, junior's experience, written call triggers, family asking for a decision
 - *AI today:* Early research
@@ -716,7 +716,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is the remote ICU doctor's guidance enough, or must someone come to the bedside?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Manage by video / Start by video while a doctor travels in / Call the in-house emergency team now
 - *It depends on:* hands-on procedure needed, camera view and data working, bedside staff skill, speed of decline, minutes until a doctor arrives
 - *AI today:* Early research
@@ -730,7 +730,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Transfer a comatose cardiac arrest survivor to a cardiac arrest center now, later or not at all?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now / stabilize then transfer / treat locally with remote specialist advice (an early guess at brain recovery alone must not block transfer)
 - *It depends on:* ST elevation on ECG and likely cause, witnessed arrest and rhythm, minutes to pulse, shock, function before arrest, known treatment limits, transport time
 - *AI today:* Early research
@@ -740,7 +740,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Order head-to-pelvis CT early when the cause of cardiac arrest is unknown?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* head-to-pelvis CT now / head CT only / coronary angiography first / echo and bedside tests first
 - *It depends on:* ECG, story before collapse, trauma during resuscitation, anticoagulant use, stability, catheter lab plan
 - *AI today:* Early research
@@ -750,7 +750,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Judge the brain outlook now, or wait and test more, in coma after cardiac arrest?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for sedation to clear and re-examine / complete several test types then meet the family / continue support and retest when results conflict
 - *It depends on:* hours since arrest, sedative and paralytic clearance, pupil and corneal reflexes, EEG pattern, blood marker of nerve injury, CT or MRI findings
 - *AI today:* Early research
@@ -760,7 +760,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give preventive antibiotics to an adult in coma after cardiac arrest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotics and watch / short preventive course / treat proven or likely pneumonia
 - *It depends on:* aspiration seen, shockable rhythm, cooling planned, chest X-ray, resistant organism risk, oxygen need
 - *AI today:* Early research
@@ -770,7 +770,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Cut the oxygen straight after the pulse returns, or wait for a reliable reading?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* full oxygen until a reliable reading then lower / lower at once / adjust by blood gas
 - *It depends on:* pulse oximeter signal, skin perfusion, skin tone, blood gas, lung injury, transport ahead
 - *AI today:* Early research
@@ -780,7 +780,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which blood pressure target in the first day after the pulse returns?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard mean pressure target / higher target for the brain / lower target for a failing heart
 - *It depends on:* usual blood pressure, heart function, brain oxygen reading, vasopressor dose, urine output, arrhythmia
 - *AI today:* Early research
@@ -790,7 +790,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which temperature plan for a child still in coma after cardiac arrest?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* active fever prevention at normal temperature / cooling then normal temperature / monitor and treat fever only
 - *It depends on:* age, time since arrest, in or out of hospital, current temperature, bleeding, shock
 - *AI today:* Early research
@@ -799,7 +799,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which temperature target for an adult still comatose after cardiac arrest?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* cool to a low target / mild cooling / normal temperature with active fever prevention
 - *It depends on:* arrest rhythm, time to pulse, bleeding, shock, current temperature, hours since arrest
 - *AI today:* Early research
@@ -809,7 +809,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 How to stop shivering during temperature control after cardiac arrest?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* skin warming and acetaminophen / magnesium or low-dose sedative / deeper sedation / muscle relaxant with EEG
 - *It depends on:* severity of shivering, sedation depth, blood pressure, kidney function, EEG running, exam timing
 - *AI today:* Early research
@@ -823,7 +823,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate a patient in shock from left heart failure, or try mask pressure support first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* mask pressure support / early intubation with vasopressor ready / high-flow oxygen while treating the cause
 - *It depends on:* alertness, effort, blood pressure, lung fluid, right heart function, planned catheter or surgery
 - *AI today:* Early research
@@ -833,7 +833,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Try weaning veno-arterial ECMO today, or give the heart more time?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* weaning trial with echo today / continue and retry / discuss long-term pump or transplant
 - *It depends on:* pulse pressure, ejection fraction at low flow, inotrope dose, lung oxygenation, right heart function, circuit complications
 - *AI today:* Early research
@@ -842,7 +842,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 What to do when the lungs flood and the heart stops ejecting on veno-arterial ECMO?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* lower flow and add inotrope or vasodilator / balloon pump / microaxial pump / surgical or transseptal drain
 - *It depends on:* aortic valve opening, arterial pulse, left ventricle size, lung fluid, ECMO flow, clot in the heart
 - *AI today:* Early research
@@ -851,7 +851,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which fix when the head and right arm turn blue on groin veno-arterial ECMO?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* raise ventilator support / add a venous return cannula / move the arterial cannula / switch to veno-venous ECMO
 - *It depends on:* right-hand oxygen level, heart recovery, lung function, ventilator settings, cannula position, brain oxygen reading
 - *AI today:* Early research
@@ -865,7 +865,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Remove the central line today, or keep it for ongoing need?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* remove / keep / swap for midline or peripheral
 - *It depends on:* current infusions, peripheral access, days in place, infection signs, dialysis need
 - *AI today:* Early research
@@ -874,7 +874,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is new fever with a central line in place a line infection that needs line removal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* remove now / keep and treat / culture and wait
 - *It depends on:* paired blood cultures, exit site, organism, shock, other sources, line type
 - *AI today:* Early research
@@ -884,7 +884,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use a new neck line after an ultrasound check, or wait for the chest X-ray?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* use after ultrasound check / wait for X-ray / pressure waveform or blood gas first
 - *It depends on:* side and site, wire seen in vein, bubble test in right heart, lung sliding, drug urgency, operator skill
 - *AI today:* Early research
@@ -893,7 +893,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Place a long arm line, a midline or a small neck line when kidney disease is advanced?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* small tunneled neck line / midline / long arm line / standard hand or forearm vein
 - *It depends on:* eGFR, future fistula arm, days of treatment, drug type, vasopressor need, clot history
 - *AI today:* Early research
@@ -903,7 +903,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Transfer for hyperbaric oxygen or give supportive care after air enters through a central line?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* oxygen, positioning and support only / support plus drawing air out through the line / transfer for hyperbaric oxygen once stable
 - *It depends on:* brain signs, pulse and blood pressure, minutes since event, air in right heart on echo, line still in place, chamber distance
 - *AI today:* Early research
@@ -913,7 +913,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Treat a blocked central line lumen with a clot-dissolving drug, or replace the line?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* reposition and flush / clot-dissolving drug in the lumen / replace the line / remove if not needed
 - *It depends on:* flush or draw failure, drug precipitate, position on X-ray, arm swelling, active bleeding, need for other lumens
 - *AI today:* Early research
@@ -922,7 +922,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which central vein and line type for a critically ill infant or child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* neck vein / groin vein / arm long line / bone needle until stable
 - *It depends on:* age and weight, clotting, heart anatomy, expected days, vasopressor need, ultrasound skill
 - *AI today:* Early research
@@ -936,7 +936,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give blood thinner injections to prevent clots, or use compression devices for now?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-molecular-weight heparin / unfractionated heparin / compression devices only / hold all and review daily
 - *It depends on:* active bleeding, platelets, recent brain bleed or surgery, kidney function, planned procedure, prior heparin reaction
 - *AI today:* Early research
@@ -946,7 +946,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give preventive heparin when liver failure has raised the INR?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* preventive heparin / compression devices / hold and review daily
 - *It depends on:* platelets, active or recent bleeding, varices, fibrinogen, kidney function, immobility
 - *AI today:* Early research
@@ -956,7 +956,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Hold preventive heparin before a bedside tracheostomy or other ICU procedure?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give on time / skip one dose and restart the same day / use compression devices until safe
 - *It depends on:* procedure bleeding risk, clot history, time of last dose, kidney function, platelets, doses already missed
 - *AI today:* Early research
@@ -965,7 +965,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which change when a new clot forms despite preventive heparin in ICU?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treatment-dose heparin / non-heparin drug and antibody test / vena cava filter if bleeding / remove the line and treat
 - *It depends on:* missed doses, platelet trend, clot site and line, weight and kidney function, bleeding risk, cancer
 - *AI today:* Early research
@@ -979,7 +979,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start a laxative for an ICU patient with no bowel movement for days?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start a laxative by tube / Give a suppository or enema / Scan the belly first / Stop constipating drugs and watch
 - *It depends on:* days since last stool, opioid dose, belly swelling and bowel sounds, vomiting, recent gut surgery, rectal exam
 - *AI today:* Early research
@@ -993,7 +993,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Offer an ICU trial to a patient with advanced cancer and new organ failure?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* time-limited ICU trial / full ICU care / ward care with limits / comfort-focused care
 - *It depends on:* cancer treatment options left, function before illness, organs failing, reversible cause or drug side effect, patient's wishes, oncologist's view
 - *AI today:* Early research
@@ -1002,7 +1002,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Test for hemophagocytic syndrome when inflammation looks out of proportion in ICU?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* send the full test set now / send ferritin first / treat sepsis and recheck in a day
 - *It depends on:* ferritin, falling cell counts, liver tests, triglycerides and fibrinogen, spleen size, infection already found
 - *AI today:* Validated tools
@@ -1012,7 +1012,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Move a patient with worsening cell therapy side effects to ICU before organs fail?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU now / monitored oncology bed with timed review / ward with oncology team review
 - *It depends on:* side effect grade, blood pressure after fluid, oxygen need, alertness score, days since infusion, response to first drugs
 - *AI today:* Early research
@@ -1022,7 +1022,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give steroids before a lymphoma biopsy in a crashing patient with hemophagocytic syndrome?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* steroids now and biopsy same day / biopsy first if within hours / infection treatment only until results
 - *It depends on:* pace of organ failure, enlarged nodes or marrow target, how soon biopsy can happen, infection, clotting, earlier steroids
 - *AI today:* Early research
@@ -1037,7 +1037,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 How to screen for delirium when the ICU patient is deaf, sedated or speaks another language?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Lighten sedation and retest / Interpreter, writing or picture version / Observation-based checklist over the shift / Specialist exam
 - *It depends on:* sedation score, hearing or vision loss, language, dementia, aphasia, hearing aids available
 - *AI today:* Early research
@@ -1046,7 +1046,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Order head CT or EEG for an ICU patient who stays confused or fails to wake?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* head CT / EEG / both / wait for drug clearance
 - *It depends on:* focal signs, anticoagulation, sedative clearance, liver or kidney failure, subtle twitching
 - *AI today:* Early research
@@ -1055,7 +1055,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Change sedatives, or add an antipsychotic, for delirium in a critically ill child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Family presence, sleep and mobility / Cut or replace benzodiazepine / Short antipsychotic trial with ECG checks
 - *It depends on:* benzodiazepine exposure, delirium score, withdrawal signs, pain, QT interval, danger to tubes and lines
 - *AI today:* Early research
@@ -1065,7 +1065,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give an antipsychotic for ICU delirium with distress, or rely on non-drug care?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* non-drug care / short antipsychotic trial / dexmedetomidine / treat the cause
 - *It depends on:* danger to self or lines, QT interval, pain, sleep, withdrawal risk, Parkinson disease
 - *AI today:* Early research
@@ -1075,7 +1075,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give melatonin for poor sleep in ICU, or change only light, noise and care timing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Non-drug sleep care alone / Add melatonin at night / Restart a home sleep drug
 - *It depends on:* liver function, night care interruptions, pain, sedatives given, home sleep drugs, delirium risk
 - *AI today:* Early research
@@ -1085,7 +1085,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Use wrist restraints when an agitated patient keeps reaching for the breathing tube?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Remove unneeded tubes and lines / Sitter, mitts or family presence / Short restraint with an order and regular review / Treat pain or adjust sedation
 - *It depends on:* need for the tube today, danger if pulled, cause of agitation, bedside sitter or family, past trauma, other methods tried
 - *AI today:* Human judgment
@@ -1099,7 +1099,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate a drowsy, tiring patient with severe ketoacidosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep breathing unaided and treat the acid / short high-flow or mask support / intubate and match the high breathing rate
 - *It depends on:* blood pH, carbon dioxide against expected, alertness, vomiting, potassium, cause such as pneumonia
 - *AI today:* Early research
@@ -1108,7 +1108,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Treat suspected brain swelling in a child with diabetic ketoacidosis before any imaging?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hyperosmolar therapy now / hyperosmolar therapy plus urgent CT / close neurological checks only
 - *It depends on:* headache or falling alertness, slowing heart rate, rising blood pressure, age, sodium trend, fluid given
 - *AI today:* Early research
@@ -1118,7 +1118,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Keep insulin at the same rate once glucose falls but ketones remain?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* add dextrose and keep the rate / add dextrose and lower the rate / add more concentrated dextrose
 - *It depends on:* ketone level, anion gap, glucose, potassium, normal-glucose form or SGLT2 drug, dextrose already running
 - *AI today:* Early research
@@ -1128,7 +1128,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which rate and salt content of fluid for a child with ketoacidosis once shock is treated?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* slower even replacement / faster replacement / stop and treat brain swelling / raise fluid sodium
 - *It depends on:* blood pH, urea, estimated fluid loss, sodium trend, age, headache or drowsiness
 - *AI today:* Early research
@@ -1142,7 +1142,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Hold a family meeting in the first days, or wait until the outlook is clearer?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Meet now and plan a second meeting / Give short daily updates and set a date / Meet with palliative care present
 - *It depends on:* risk of death or lasting disability, family's understanding, conflict or distress, decisions due soon, legal decision-maker reachable, interpreter needed
 - *AI today:* Human judgment
@@ -1156,7 +1156,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Let a child or overnight relative stay at the bedside in ICU?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Allow with preparation and a support person / Offer a short or video visit / Delay until a set time and explain why
 - *It depends on:* patient's wish, infection risk to either, child's preparation, procedures planned, room space, past conflict or safety concern
 - *AI today:* Human judgment
@@ -1171,7 +1171,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which comes first for a crashing new admission: scan, central line or antibiotics?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Antibiotics by arm vein then the scan / Line first then the scan / Scan first with drugs running by arm vein
 - *It depends on:* blood pressure on current drugs, likely infection, working arm veins, airway safety, a finding that would change surgery, distance to the scanner
 - *AI today:* Early research
@@ -1185,7 +1185,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Cut hidden fluid from drug bags and maintenance drips when the balance keeps rising?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Stop maintenance fluid / Use standard stronger drug mixes / Move drugs to the feeding tube / Keep as is and recheck tomorrow
 - *It depends on:* daily balance and swelling, volume from each infusion, sodium level, kidney function, central line for stronger mixes, tube feeding volume
 - *AI today:* Early research
@@ -1199,7 +1199,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Allow a higher glucose target in ICU when diabetes was poorly controlled before?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* usual ICU target / higher target / usual target with closer monitoring
 - *It depends on:* A1c, current glucose range, brain injury, hypoglycemia so far, wound or infection, steroid use
 - *AI today:* Early research
@@ -1209,7 +1209,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Change from the insulin infusion to injected insulin today?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give basal insulin first then stop the infusion / keep the infusion / stop and use correction doses only
 - *It depends on:* infusion rate over the last day, feeding route and plan, vasopressor dose, glucose stability, kidney function, steroid dose
 - *AI today:* Early research
@@ -1219,7 +1219,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give insulin to a critically ill child with high glucose, or remove the cause and watch?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* cut dextrose load and recheck / insulin infusion with a moderate target / no change and recheck
 - *It depends on:* glucose level and duration, dextrose load, steroid or epinephrine use, age, diabetes or ketones, hypoglycemia risk
 - *AI today:* Early research
@@ -1229,7 +1229,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start an insulin infusion for high glucose in ICU, and how tight a target range?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* insulin infusion with moderate target / injections with wider target / watch and recheck
 - *It depends on:* glucose readings, diabetes history, feeding plan, steroid use, hypoglycemia risk, kidney function
 - *AI today:* Validated tools
@@ -1239,7 +1239,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which insulin plan after a low glucose during an ICU insulin infusion?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give dextrose, pause, restart lower / give dextrose and change to injections / give dextrose and stop insulin while testing for liver or adrenal failure
 - *It depends on:* sample source, feeding or dialysis just stopped, infusion rate, liver or kidney failure, adrenal risk, mental state
 - *AI today:* Early research
@@ -1249,7 +1249,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Check glucose every hour, or space it out on the insulin infusion?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every hour / Every two hours while steady / More often for now after a low or feed change
 - *It depends on:* last three readings, recent rate change, feeding started or stopped, low reading today, pressure drugs, sample from finger or line
 - *AI today:* Early research
@@ -1263,7 +1263,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Escalate cooling when core temperature stays high despite ice water or evaporation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue and stop shivering with sedation / add cold fluid by vein / cooling catheter / cool blood through dialysis or a bypass circuit
 - *It depends on:* core temperature trend, minutes elapsed, shivering, blood pressure, seizures, clotting, equipment on site
 - *AI today:* Early research
@@ -1273,7 +1273,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Send an avalanche victim in cardiac arrest for heart-lung rewarming, or stop?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer with ongoing compressions / standard resuscitation locally / stop resuscitation
 - *It depends on:* burial time, blocked airway, core temperature, potassium, fatal injury, travel time to a bypass center
 - *AI today:* Validated tools
@@ -1282,7 +1282,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Use heart-lung support for lung failure after drowning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* protective ventilation with higher end-expiratory pressure / turn prone / refer for lung support (ECMO) / limit treatment for severe brain injury
 - *It depends on:* oxygenation ratio, time under water, brain outlook, water temperature, lung-protective settings tried, infection
 - *AI today:* Early research
@@ -1296,7 +1296,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Scan for hidden bleeding when hemoglobin falls in an ICU patient on heparin?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* hold heparin and scan now / repeat hemoglobin within hours / endoscopy for suspected gut bleeding
 - *It depends on:* size and speed of fall, blood pressure, flank or thigh pain, recent groin puncture, fluid given, heparin level
 - *AI today:* Early research
@@ -1305,7 +1305,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Activate massive transfusion for a bleeding child, or give weight-based blood step by step?**
 
-- *When:* Choose treatment · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Choose treatment · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* activate massive transfusion / weight-based red cells and recheck / whole blood if available
 - *It depends on:* weight, blood volume already lost, heart rate and pressure for age, mechanism, clotting tests, whole blood available
 - *AI today:* Early research
@@ -1315,7 +1315,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Activate massive transfusion now, or give red cells guided by tests?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* activate massive transfusion / targeted transfusion / control bleeding and reassess
 - *It depends on:* bleeding rate, blood pressure, heart rate, mechanism, lactate, clotting results
 - *AI today:* Validated tools
@@ -1325,7 +1325,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start a vasopressor in bleeding shock while blood is still going in?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* blood and bleeding control alone / low-dose vasopressor as a bridge / vasopressin / treat a second cause of shock
 - *It depends on:* blood given so far, bleeding controlled or not, brain injury, sedation or sepsis as a second cause, heart function
 - *AI today:* Early research
@@ -1334,7 +1334,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give calcium by a fixed schedule or by measured level during massive transfusion?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* calcium after a set number of units / calcium by repeated ionized level / early calcium before the first level
 - *It depends on:* units given, ionized calcium, liver function, blood warmth, QT interval, digoxin use
 - *AI today:* Early research
@@ -1349,7 +1349,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Change the fluid when sodium climbs as glucose falls in hyperosmolar crisis?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay on isotonic fluid / change to a more dilute fluid / slow the infusion / add water by feeding tube
 - *It depends on:* corrected sodium trend, osmolality fall per hour, mental state, volume status, urine output, heart function
 - *AI today:* Early research
@@ -1364,7 +1364,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Control rate, restore rhythm or only treat the trigger for new atrial fibrillation in sepsis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat trigger and watch / rate control drug / amiodarone / electrical cardioversion
 - *It depends on:* blood pressure, heart rate, vasopressor dose, heart function, electrolytes, stroke and bleeding risk
 - *AI today:* Early research
@@ -1374,7 +1374,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start full anticoagulation for atrial fibrillation that first appeared during sepsis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* clot prevention dose only and recheck rhythm later / full anticoagulation now / decide at ICU discharge
 - *It depends on:* stroke risk score, bleeding risk, hours in rhythm, platelets, planned procedures, cardioversion planned
 - *AI today:* Early research
@@ -1384,7 +1384,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which drug to slow fast atrial fibrillation in a patient on a vasopressor?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* amiodarone / short-acting beta blocker / digoxin / magnesium and treat the trigger first
 - *It depends on:* blood pressure, ejection fraction, vasopressor type and dose, potassium and magnesium, thyroid disease, clot risk
 - *AI today:* Early research
@@ -1394,7 +1394,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop dexmedetomidine when the heart rate falls, or accept the slow rate?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* lower the dose and watch / stop and change sedative / accept if well perfused / atropine or pacing for poor perfusion
 - *It depends on:* blood pressure, lactate or urine output, heart block on ECG, other slowing drugs, loading dose given, sedation need
 - *AI today:* Early research
@@ -1408,7 +1408,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Hold a new ICU patient in the emergency room, or use a recovery room bed?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Recovery room with an ICU nurse / Emergency room with the ICU team in charge / Move an ICU patient out first / Transfer to another hospital
 - *It depends on:* ventilator or infusions, nurse skill in each area, hours until an ICU bed, isolation need, operating list demand
 - *AI today:* Early research
@@ -1417,7 +1417,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which ICU patient to move out tonight when a sicker one needs the bed?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* move the lowest-risk patient to step-down / treat the new patient where they are with ICU staff / transfer the new patient to another hospital / open an extra staffed bed
 - *It depends on:* readmission risk of each patient, hours off vasopressors, airway and secretion needs, ward nurse staffing, step-down beds, treatment limits
 - *AI today:* Early research
@@ -1426,7 +1426,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Use predicted survival to choose who gets the last ICU bed under crisis standards?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* independent triage team decides with a survival score / transfer or open overflow space first / first come, first served / random choice between equals
 - *It depends on:* chance of surviving with ICU care, chance without it, reversible illness, patient's wishes, state crisis rules, score bias by race or disability, beds elsewhere
 - *AI today:* Early research
@@ -1436,7 +1436,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Keep or reassign a ventilator when a patient is not improving and others are waiting in a crisis?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* keep with a set review time / independent triage team reviews for reassignment / transfer or find another device / move to comfort care if the patient would want it
 - *It depends on:* crisis standards formally active, organ failure trend, days since start, outlook of those waiting, patient's wishes, transfer options, appeal process
 - *AI today:* Human judgment
@@ -1451,7 +1451,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟦 Is today's note complete enough to bill critical care time?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Bill critical care / Return the note for missing facts / Bill an ordinary hospital visit
 - *It depends on:* organ threat described, minutes recorded, procedures counted separately, trainee and attending roles, overlap with another doctor
 - *AI today:* Human judgment
@@ -1465,7 +1465,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Move a deteriorating ward patient to ICU now, or treat on the ward with early review?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* admit to ICU / step-up unit / stay on ward with timed review
 - *It depends on:* early warning score trend, oxygen need, lactate, treatment limits, ward nurse staffing, response to first treatment
 - *AI today:* Authorized product, such as eCARTv5
@@ -1475,7 +1475,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Offer ICU to a very frail older adult with a reversible acute illness?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full ICU care / time-limited ICU trial / ward care with limits / comfort-focused care
 - *It depends on:* frailty before illness, reversibility, patient's stated wishes, organs failing, expected function afterward
 - *AI today:* Early research
@@ -1484,7 +1484,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Transfer to a higher-level center tonight, or stabilize locally first?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now / stabilize then transfer / stay with remote specialist support
 - *It depends on:* specialist treatment needed, ventilator settings, vasopressor dose, transport time, crew skill
 - *AI today:* Early research
@@ -1493,7 +1493,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which step when a rapid response call finds dementia, organ failure and no treatment limits on file?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* stabilize while calling family / ICU with early goals review / ward treatment without intubation / comfort-focused care
 - *It depends on:* function before illness, reversible cause, family reachable, any earlier wishes, distress now, pace of decline
 - *AI today:* Early research
@@ -1503,7 +1503,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Keep daily blood tests and chest X-rays in a stable ICU patient, or order only when needed?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* only for a specific question / fewer tests with small tubes / keep daily tests
 - *It depends on:* dialysis or infusion changes, bleeding, hemoglobin trend, new symptoms, ventilator changes, recent abnormal result
 - *AI today:* Early research
@@ -1512,7 +1512,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Take an unstable ventilated patient to the scanner now, or use bedside tests?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* scan now with a full escort / bedside ultrasound or X-ray instead / stabilize first and recheck within hours / treat without a scan
 - *It depends on:* vasopressor dose and trend, oxygen and pressure needs, what the scan could change, bedside ultrasound findings, escort team, time away from ICU
 - *AI today:* Early research
@@ -1521,7 +1521,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Get a ventilated patient sitting or standing today, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* active movement out of bed / exercises in bed / passive movement only / wait and review tomorrow
 - *It depends on:* oxygen need, vasopressor dose, alertness, unstable fracture, lines or ECMO, staff available
 - *AI today:* Early research
@@ -1531,7 +1531,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Discharge from ICU today, or keep another night given readmission risk?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* discharge to ward / step-down unit / stay in ICU
 - *It depends on:* time off vasopressors, oxygen need, secretion load, mental state, ward capability, time of day
 - *AI today:* Validated tools
@@ -1540,7 +1540,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟦 Refer an ICU survivor for post-intensive care follow-up of thinking, mood and strength?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU recovery clinic / rehabilitation referral / primary care follow-up only
 - *It depends on:* length of ventilation, delirium days, weakness, prior mental illness, home support
 - *AI today:* Early research
@@ -1549,7 +1549,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop acid suppression, antipsychotics and sedatives before the patient leaves ICU?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop all without a lasting reason / taper sedatives with an end date / continue with a named review date
 - *It depends on:* reason each was started, still ventilated or bleeding risk, home medicines, delirium today, days on sedative, QT interval
 - *AI today:* Early research
@@ -1559,7 +1559,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Book thinking, mood and school follow-up for a child leaving intensive care?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU follow-up clinic / rehabilitation and development referral / primary care check with a school plan
 - *It depends on:* age, days ventilated, brain injury or arrest, new loss of function, delirium or drug withdrawal, family stress
 - *AI today:* Early research
@@ -1568,7 +1568,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Arrange help for a relative in distress during or after a patient's ICU stay?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU diary and planned follow-up call / mental health referral / bereavement service after a death / same-day crisis care
 - *It depends on:* past mental illness, sudden or traumatic event, role in decisions, sleep loss or panic, thoughts of suicide, support at home
 - *AI today:* Early research
@@ -1577,7 +1577,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Restart usual heart and blood pressure medicines before leaving ICU, or wait?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart one at a time now / send a dated restart plan to the ward / leave stopped until follow-up
 - *It depends on:* blood pressure trend, hours off vasopressors, kidney function, potassium, reason for each medicine, swallowing
 - *AI today:* Early research
@@ -1586,7 +1586,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Send a ready patient out of ICU tonight, or wait for daylight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Move now with a full handover and early check / Move first thing tomorrow / Move to step-down tonight
 - *It depends on:* hours stable, sicker patient waiting, ward staffing at night, tracheostomy or oxygen needs, handover to a named doctor, delirium
 - *AI today:* Early research
@@ -1596,7 +1596,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Who acts on an ICU culture result that comes back after the patient has moved to the ward?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* ICU doctor calls the ward team / Lab or pharmacist calls the current team directly / Ward team takes over from a written pending list
 - *It depends on:* germ and drug match, antibiotic stopped or running, who was named at handover, patient's condition, result flagged or not
 - *AI today:* Early research
@@ -1605,7 +1605,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Who books removal of a vena cava filter placed during the ICU stay?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Placing team tracks and books removal / Blood clot clinic takes over / Discharging doctor books it before the patient leaves
 - *It depends on:* reason for the filter, blood thinner now safe, planned removal date, discharge place, who placed it, patient told
 - *AI today:* Early research
@@ -1619,7 +1619,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give preventive mouth, gut or inhaled antibiotics to ventilated patients?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no preventive antibiotics / mouth and gut paste with a short IV course / inhaled aminoglycoside / short IV course after brain injury
 - *It depends on:* expected ventilator days, unit resistance rates, brain injury, C. difficile rates, known resistant colonization, monitoring of resistance
 - *AI today:* Early research
@@ -1628,7 +1628,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Choose a breathing tube with suction above the cuff when long ventilation is expected?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* suction tube at first intubation / standard tube / keep the current tube and use other prevention steps
 - *It depends on:* expected ventilator days, tube already in place, airway difficulty, airway size, local pneumonia rate, tube in stock
 - *AI today:* Early research
@@ -1637,7 +1637,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Take a simple tube sample or a bronchoscopy sample for suspected ventilator pneumonia?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* tube suction sample / blind small-volume lavage / bronchoscopic lavage
 - *It depends on:* oxygen need, immune suppression, bleeding risk, antibiotics already started, earlier culture, bronchoscopist available
 - *AI today:* Early research
@@ -1647,7 +1647,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which scan next for ICU fever when cultures and chest X-ray show no source?**
 
-- *When:* Choose tests · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose tests · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* bedside ultrasound of belly and chest / CT of the recent surgery site / vein ultrasound / whole-body PET CT
 - *It depends on:* recent surgery, belly signs, liver tests, lines, sinus tubes, stability for transport
 - *AI today:* Early research
@@ -1657,7 +1657,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Culture this new ICU fever, or watch when the cause looks obvious?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Examine and send blood cultures now / Examine and watch for some hours / Target one site with a single test
 - *It depends on:* recent surgery or drug, temperature and trend, lines and days in place, new pressure drug need, weak immune system, last cultures
 - *AI today:* Early research
@@ -1667,7 +1667,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Does new fever with a changed chest X-ray mean ventilator-associated pneumonia?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* start antibiotics / sample and wait / treat other cause
 - *It depends on:* shock, oxygenation change, secretions, chest X-ray, airway culture, days ventilated
 - *AI today:* Early research
@@ -1677,7 +1677,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Cover resistant staph and Pseudomonas empirically in this new ICU infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cover both / Cover Pseudomonas only / Cover resistant staph only / Narrow cover / Hold until cultures, only if no shock
 - *It depends on:* prior cultures, recent antibiotics, local resistance, shock, nasal screen, allergy
 - *AI today:* Early research
@@ -1687,7 +1687,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Treat thick secretions and fever in a ventilated patient when the chest X-ray is clear?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotics and re-image / short antibiotic course / inhaled antibiotic
 - *It depends on:* oxygen trend, sputum culture, shock, white cells, lung ultrasound, immune suppression
 - *AI today:* Early research
@@ -1697,7 +1697,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Treat yeast grown from a breathing tube sample?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antifungal / look for spread first / start antifungal
 - *It depends on:* immune status, other body sites growing yeast, blood culture, recent gut surgery, shock, biomarker result
 - *AI today:* Early research
@@ -1707,7 +1707,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop or narrow antibiotics now that cultures and procalcitonin are back?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop / narrow / continue
 - *It depends on:* culture result, procalcitonin trend, treatment days, source control, organ function
 - *AI today:* Validated tools
@@ -1717,7 +1717,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 What next when ventilator pneumonia is no better after three days of antibiotics?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat deep sample and change drugs / CT chest for abscess or empyema / look for another cause and hold drugs steady
 - *It depends on:* culture and resistance, dose for size and kidneys, new shadows, pleural fluid, other fever source, immune status
 - *AI today:* Early research
@@ -1726,7 +1726,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟦 Is this ICU lung event reportable under the national ventilator surveillance rules?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Report the event / Record as not meeting the rules / Send to infection prevention for a second review
 - *It depends on:* days on the ventilator, daily lowest oxygen and pressure settings, stable period before, temperature or white cells, new antibiotic days
 - *AI today:* Validated tools
@@ -1740,7 +1740,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Continue tube feeding while a ventilated patient is turned prone?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue at the same rate / lower rate with a stomach-emptying drug / feed past the stomach / pause only for the turn
 - *It depends on:* feeding tube position, vomiting, vasopressor dose, sedation and paralysis, prone session length, earlier aspiration
 - *AI today:* Early research
@@ -1749,7 +1749,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Feed at full calories, or deliberately less, in the first ICU week?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* low-dose feeding then build up / full target early / target set by measured energy use
 - *It depends on:* nutrition state before illness, day of illness, vasopressor dose, phosphate level, body mass index, gut tolerance
 - *AI today:* Early research
@@ -1760,7 +1760,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Raise, keep or limit protein for a critically ill patient with kidney injury?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard ICU protein / higher protein during continuous dialysis / lower protein until kidneys recover
 - *It depends on:* kidney injury stage, dialysis type, urea trend, muscle loss, nitrogen losses from wounds or drains, day of illness
 - *AI today:* Early research
@@ -1769,7 +1769,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start parenteral nutrition when tube feeding falls short in the first ICU week?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* keep trying tube feeding and wait / supplemental parenteral nutrition now / full parenteral nutrition for a non-working gut
 - *It depends on:* nutrition state before illness, days of low intake, gut function, vasopressor dose, line access and infection risk, glucose control
 - *AI today:* Early research
@@ -1780,7 +1780,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start tube feeding while the patient is still on vasopressors?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* low-rate feeding / hold until stable / full feeding
 - *It depends on:* vasopressor dose and trend, lactate, gut ischemia signs, bowel continuity, nutrition risk
 - *AI today:* Early research
@@ -1790,7 +1790,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop tube feeding hours before a planned extubation, or feed until the tube comes out?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* feed until extubation / hold feeds for a few hours / suction the stomach then extubate
 - *It depends on:* chance of reintubation, difficult airway, stomach volume, swallowing risk, insulin infusion running, time feeds already lost
 - *AI today:* Early research
@@ -1799,7 +1799,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Restart tube feeding at the full rate after a procedure, or build it up?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart at the earlier rate / Restart low and raise every few hours / Hold and examine the belly / Use a daily volume target to catch up
 - *It depends on:* hours stopped, tolerance before, belly swelling or vomiting, pressure drug dose, gut surgery, insulin still running
 - *AI today:* Early research
@@ -1813,7 +1813,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Enroll a critically ill patient who cannot consent in a trial?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* ask the surrogate / use the approved emergency exception / wait until the patient can decide / do not enroll
 - *It depends on:* chance of regaining capacity, surrogate available, risk and likely benefit, time window, earlier stated wishes, ethics board terms
 - *AI today:* Human judgment
@@ -1827,7 +1827,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Whose drug chart should the ICU pharmacist review first?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Review now and call the team / Review before rounds / Review later today
 - *It depends on:* number of infusions, kidney or liver function change, dialysis or ECMO, high-risk drugs, new admission, pharmacist score for drug complexity
 - *AI today:* Validated tools
@@ -1836,7 +1836,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which ICU patient should the team see first on morning rounds?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* See the sickest first / See patients ready to leave first / See time-fixed decisions first / Go in bed order
 - *It depends on:* getting worse overnight, possible to leave today, breathing trial passed, family or procedure time fixed, new admission waiting, unanswered night question
 - *AI today:* Early research
@@ -1850,7 +1850,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Accept another hospital's ICU transfer request tonight, redirect it or advise by phone?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Accept now / Accept and hold with phone support until a bed opens / Redirect to a nearer able hospital / Advise and keep locally
 - *It depends on:* service missing at the sender, illness severity, bed and nurse free here, distance and weather, patient's goals, harm from waiting
 - *AI today:* Early research
@@ -1864,7 +1864,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Add vasopressin and a steroid to epinephrine during an in-hospital arrest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* epinephrine alone / add vasopressin and steroid / steroid only for adrenal failure
 - *It depends on:* rhythm, minutes to first epinephrine, steroid dependence, septic or adrenal cause, ICU or ward
 - *AI today:* Early research
@@ -1874,7 +1874,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start compressions face down or turn the patient first when a proned patient arrests?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start face down, then turn when staff are ready / turn at once / shock face down if rhythm allows
 - *It depends on:* breathing tube present, staff at the bedside, minutes to turn, rhythm, chest or spine surgery, arterial trace
 - *AI today:* Early research
@@ -1883,7 +1883,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start heart-lung bypass (ECMO) during cardiac arrest not responding to standard resuscitation?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start ECMO resuscitation / continue standard resuscitation / stop efforts
 - *It depends on:* witnessed arrest, rhythm, minutes of resuscitation, age, reversible cause, team on site
 - *AI today:* Early research
@@ -1893,7 +1893,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate now, place a supraglottic airway or keep bag-mask breathing during a ward arrest?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bag-mask / supraglottic airway / intubate without stopping compressions
 - *It depends on:* quality of mask breaths, vomiting, operator skill, minutes into arrest, rhythm, likely cause
 - *AI today:* Early research
@@ -1908,7 +1908,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which drugs may share a line when an ICU patient has too few ports?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Run compatible drugs together / Retime short infusions / Change a drug to the gut / Place another line
 - *It depends on:* drugs and concentrations, compatibility data, pressure drug needing its own line, blood or nutrition running, tablet form possible
 - *AI today:* Early research
@@ -1917,7 +1917,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Change the vasopressor bag with overlapping pumps, or by a quick swap?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Overlap two pumps / Quick swap by two nurses / Ask for a larger or stronger bag next time
 - *It depends on:* dose and dependence, minutes left in the bag, spare pump and port, past pressure dips at changes, staff present
 - *AI today:* Early research
@@ -1931,7 +1931,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Set a no-resuscitation or no-intubation order for this admission?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full code / no resuscitation / no intubation / defer pending discussion
 - *It depends on:* capacity, advance directive, surrogate, illness trajectory, patient's goals
 - *AI today:* Human judgment
@@ -1941,7 +1941,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continue life support when weaning has failed for weeks and the patient stays dependent?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* long-term acute care hospital / more weeks of ICU weaning / tracheostomy with set goals / stop and give comfort care
 - *It depends on:* age and function before illness, brain recovery, kidney failure, other organs, patient's values, long-term care options
 - *AI today:* Validated tools
@@ -1950,7 +1950,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continue organ support, or shift to comfort care when recovery looks unlikely?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* continue / time-limited trial / withdraw and give comfort care
 - *It depends on:* patient's known values, prognosis, organs failing, response to treatment, family understanding
 - *AI today:* Human judgment
@@ -1960,7 +1960,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Extend a time-limited ICU trial at its review date, or stop?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* stop and give comfort care / extend to a new set date / continue without adding new support / full continued treatment
 - *It depends on:* agreed signs of success, organ failure trend, new complications, patient's values, surrogate understanding, expected function
 - *AI today:* Early research
@@ -1969,7 +1969,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Provide, limit or refuse ICU treatment the team thinks will not help an adult?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* more meetings with palliative care / ethics review process / transfer to a willing hospital / treat while the process runs
 - *It depends on:* chance of benefit, patient's stated values, surrogate's reasons, second opinion, state law, time available
 - *AI today:* Human judgment
@@ -1979,7 +1979,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Seek ethics or court review when parents and the team disagree on life support for a child?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* continue with more meetings / ethics consult / transfer to willing team / court review
 - *It depends on:* prognosis, burden of treatment, parents' reasons, child's own views, second opinion, state law
 - *AI today:* Human judgment
@@ -1988,7 +1988,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give comfort drugs before the ventilator is withdrawn, or only when distress appears?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give before and adjust to distress / ready at bedside and give at first distress / raise existing infusions first
 - *It depends on:* alertness, breathing effort, current opioid and sedative doses, expected distress, paralytic still active, family wishes
 - *AI today:* Early research
@@ -1998,7 +1998,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which hormone or pressor for a brain-dead donor whose blood pressure is falling?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids and vasopressin / norepinephrine / steroid / thyroid hormone only if heart stays weak
 - *It depends on:* volume status, urine output and sodium, heart function on echo, current pressor dose, organs planned, consent
 - *AI today:* Early research
@@ -2008,7 +2008,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Stop the ventilator at the request of an awake, capable patient who depends on it?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* honor after capacity check with comfort drugs / treat depression or pain and revisit soon / offer a time-limited change of plan / ethics consult
 - *It depends on:* decision capacity, depression or pain, understanding of outlook, consistency of request, reversible burdens, state law
 - *AI today:* Human judgment
@@ -2017,7 +2017,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Call the organ donation organization now, before a decision to stop life support is final?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* call now and let them judge suitability / call as soon as trigger signs appear / call and delay withdrawal until they reply
 - *It depends on:* brain injury severity, planned withdrawal, brainstem reflexes, donor registration, local trigger criteria, coroner case
 - *AI today:* Early research
@@ -2027,7 +2027,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Plan donation after circulatory death when death within the time limit is uncertain?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* plan donation with a comfort care fallback / bedside check of breathing drive first / comfort care without donation
 - *It depends on:* breathing drive off support, ventilator and vasopressor needs, brain injury, age, family wishes, authorization on file
 - *AI today:* Validated tools
@@ -2037,7 +2037,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Move a dying ICU patient home or to hospice before life support stops?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay in ICU with comfort care / palliative care unit or ward / hospice house / home with a hospice and transport team
 - *It depends on:* patient's wishes, likely survival time after stopping, ventilator and vasopressor needs, travel distance, symptom support at home, family readiness
 - *AI today:* Human judgment
@@ -2051,7 +2051,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Send this ICU patient to a scan with a nurse alone, or a full transport team?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Nurse and transporter with monitor / Nurse and respiratory therapist / Add a doctor able to manage the airway / Delay until steadier
 - *It depends on:* ventilator settings, infusions for blood pressure, airway security, recent instability, distance and time away, agitation
 - *AI today:* Early research
@@ -2066,7 +2066,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Investigate new limb weakness in ICU, or start rehabilitation for critical illness weakness?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Urgent brain or spine MRI / Nerve and muscle studies / Rehabilitation and repeat strength testing
 - *It depends on:* one-sided or symmetrical, sensory level, reflexes, face or eye weakness, steroid or paralytic exposure, muscle enzyme level
 - *AI today:* Early research
@@ -2075,7 +2075,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Choose tracheostomy or mask ventilation for nerve or muscle disease that prevents weaning?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Extubate to mask support with cough assist / Tracheostomy / Keep the tube while treatment works / Comfort-focused care
 - *It depends on:* expected recovery, swallowing and secretions, cough strength, hours of support needed, home caregivers, patient's wishes
 - *AI today:* Human judgment
@@ -2085,7 +2085,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate electively in Guillain-Barré or myasthenic crisis as breathing capacity falls?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* elective intubation / mask ventilation trial in myasthenia / ICU watch with serial measures
 - *It depends on:* vital capacity trend, neck and bulbar weakness, cough, carbon dioxide, pace of weakness
 - *AI today:* Validated tools
@@ -2100,7 +2100,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Order urgent brain imaging when a patient stays drowsy or weak after an eclamptic seizure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT now / MRI with vein images / treat pressure and check magnesium, then recheck soon
 - *It depends on:* focal signs, minutes since seizure, blood pressure, platelets, magnesium level, headache onset
 - *AI today:* Early research
@@ -2110,7 +2110,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which cause to treat first in shock around birth when visible bleeding doesn't explain it?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* look for hidden bleeding / treat as sepsis / treat as clot, amniotic embolism or heart failure / treat a high spinal block
 - *It depends on:* minutes since birth or epidural, belly pain, fever, chest symptoms, clotting results, bedside heart and belly ultrasound
 - *AI today:* Early research
@@ -2119,7 +2119,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Deliver the baby to help a ventilated mother, or continue the pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue with daily team review / deliver for fetal or obstetric reasons only / deliver now for the mother's sake
 - *It depends on:* gestation, fetal tracing, cause of lung failure, ventilator trend, clotting, reversible illness
 - *AI today:* Early research
@@ -2129,7 +2129,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Turn a pregnant patient with severe lung injury face down?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* prone with belly supported / side-lying position / optimize the ventilator first / refer for lung support (ECMO)
 - *It depends on:* gestation and belly size, oxygenation ratio, fetal tracing, staff trained in padding, airway security, delivery plan
 - *AI today:* Early research
@@ -2138,7 +2138,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which support next when the right heart fails after amniotic fluid embolism?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* norepinephrine with an inotrope / add an inhaled lung-vessel dilator / heart-lung support (ECMO) / more blood products first
 - *It depends on:* right heart on echo, blood pressure, oxygen level, clotting failure and bleeding, delivery done, ECMO team on site
 - *AI today:* Early research
@@ -2148,7 +2148,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Accept high carbon dioxide or lower oxygen in a ventilated pregnant patient?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* aim for normal pregnancy gases / accept mild high carbon dioxide with fetal monitoring / refer for lung support (ECMO)
 - *It depends on:* gestation, oxygen saturation, carbon dioxide and pH, plateau pressure, fetal tracing, lung injury severity
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Does this child with infection have organ dysfunction that makes it sepsis needing ICU care?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as sepsis in ICU / treat on ward with timed review / look for another cause
 - *It depends on:* breathing support, blood pressure for age, lactate, platelets, alertness, immune status
 - *AI today:* Validated tools
@@ -2173,7 +2173,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Move a child in septic shock to an ECMO center early, before drugs have failed?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now / send a retrieval team to assess / stay with hourly review and the center on the phone
 - *It depends on:* vasopressor dose and trend, lactate trend, heart function on echo, oxygen need, immune suppression or cancer, travel time and team
 - *AI today:* Early research
@@ -2182,7 +2182,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give fluid boluses to a child with sepsis when intensive care is hours away?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* bolus with recheck each time / maintenance fluid only / early vasopressor and transfer
 - *It depends on:* low blood pressure for age, skin refill, liver size, breathing effort, severe anemia or malnutrition, transfer time
 - *AI today:* Early research
@@ -2192,7 +2192,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give hydrocortisone to a child whose septic shock resists fluid and vasopressors?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hydrocortisone / no steroid / stress dose only for known or likely adrenal failure
 - *It depends on:* vasopressor dose, steroid use before illness, brain or adrenal disease, purpura, etomidate given, glucose
 - *AI today:* Early research
@@ -2202,7 +2202,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start epinephrine, norepinephrine or more fluid in a child with septic shock?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* epinephrine / norepinephrine / further fluid bolus
 - *It depends on:* age, warm or cold extremities, liver size, lactate, fluid given, heart function
 - *AI today:* Early research
@@ -2212,7 +2212,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start veno-arterial ECMO for a child in septic shock not responding to anything else?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue maximal treatment / start or transfer for ECMO / set limits with the family
 - *It depends on:* heart function, weight, bleeding or low platelets, lactate trend, days ventilated, distance to an ECMO center
 - *AI today:* Early research
@@ -2222,7 +2222,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which drug to add when a child in septic shock is on a high catecholamine dose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* vasopressin / inodilator such as milrinone / raise the current drug / second catecholamine
 - *It depends on:* heart function on echo, warm or cold skin, blood pressure, rhythm, kidney function, blood calcium
 - *AI today:* Early research
@@ -2232,7 +2232,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Accept a lower oxygen saturation in a ventilated child once septic shock is controlled?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* lower range / usual higher range / adjust by blood gas
 - *It depends on:* time since shock, brain injury, heart defect, lung hypertension, anemia, skin tone and sensor accuracy
 - *AI today:* Early research
@@ -2242,7 +2242,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start a vasopressor through a peripheral vein in a child, or wait for central access?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* peripheral vein now / bone needle / central line first
 - *It depends on:* blood pressure for age, vein size and site, drug strength, monitoring of the site, operator skill, transfer time
 - *AI today:* Early research
@@ -2257,7 +2257,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which treatment for wide-complex rhythm and shock from a sodium channel blocker overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* sodium bicarbonate boluses / add lipid emulsion / vasopressors and refer for ECMO / lidocaine for persisting arrhythmia
 - *It depends on:* drug taken, width of the main ECG complex, blood pH, seizures, blood pressure, sodium level
 - *AI today:* Early research
@@ -2272,7 +2272,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Change the breathing mask or pad the skin when the nose is getting sore?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rotate to another mask shape / Add a thin dressing and loosen straps / Give breaks on high-flow oxygen
 - *It depends on:* skin color and breakdown, hours a day on the mask, leak, breaks possible, other mask shapes in stock, mask support still vital
 - *AI today:* Early research
@@ -2286,7 +2286,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* systemic thrombolysis / catheter treatment / surgical removal / anticoagulation alone
 - *It depends on:* blood pressure, clinical severity category, right heart strain, recent surgery, stroke history, catheter service
 - *AI today:* Early research
@@ -2297,7 +2297,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 What next when shock persists after a clot-dissolving drug for a lung clot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* catheter clot removal / surgical clot removal / veno-arterial ECMO as a bridge / repeat clot-dissolving drug
 - *It depends on:* hours since the drug, vasopressor dose, right heart function, bleeding, clot location, team on site
 - *AI today:* Early research
@@ -2307,7 +2307,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Pause heparin during a clot-dissolving drug for a lung clot, and restart it when?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* pause and restart when clotting time falls / continue throughout / switch to injected heparin later
 - *It depends on:* drug and dose, heparin type and last dose, clotting time, bleeding, body weight, catheter in place
 - *AI today:* Early research
@@ -2321,7 +2321,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Treat agitation after long sedation as drug withdrawal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Restart and taper more slowly / Add dexmedetomidine or clonidine / Look for infection, pain or low oxygen first
 - *It depends on:* days on opioid or benzodiazepine, speed of dose cuts, sweating, dilated pupils or diarrhea, fever, home alcohol or drug use, delirium screen
 - *AI today:* Early research
@@ -2330,7 +2330,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use propofol or dexmedetomidine for continuous sedation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* propofol / dexmedetomidine / pain relief first without sedative / benzodiazepine
 - *It depends on:* heart rate, blood pressure, triglycerides, depth needed, extubation timing, alcohol withdrawal
 - *AI today:* Early research
@@ -2340,7 +2340,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which main sedative for a ventilated child after pain is treated?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dexmedetomidine / Midazolam / Ketamine / Short propofol use near extubation
 - *It depends on:* age, heart rate and blood pressure, expected days, delirium, heart disease or mitochondrial disease, depth needed
 - *AI today:* Early research
@@ -2350,7 +2350,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Add ketamine or another non-opioid when opioid needs keep rising in ICU?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add low-dose ketamine / Add acetaminophen or nerve-pain drug / Nerve block or epidural / Raise or change the opioid
 - *It depends on:* pain score or behavior scale, bowel function, liver and kidney function, prior opioid use, psychosis or heart disease, pain source
 - *AI today:* Early research
@@ -2359,7 +2359,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Set light or deep sedation for this ventilated patient today?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* light target / deep target / daily interruption
 - *It depends on:* ventilator synchrony, oxygenation, brain pressure, paralysis, agitation, seizure
 - *AI today:* Early research
@@ -2369,7 +2369,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Stop propofol when acid, muscle enzymes or blood fats rise?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and change sedative now / Lower dose and repeat tests if only fats are raised / Look for another cause while changing drug
 - *It depends on:* dose and hours of infusion, lactate and pH, creatine kinase, heart rhythm, triglycerides, vasopressor or steroid use
 - *AI today:* Early research
@@ -2378,7 +2378,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Taper opioid and sedative infusions slowly or stop them in a child after prolonged sedation?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* scheduled taper / switch to enteral drugs then taper / stop and monitor
 - *It depends on:* days on infusion, cumulative dose, withdrawal score, age, extubation plan, feeding route
 - *AI today:* Validated tools
@@ -2388,7 +2388,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use a processed EEG monitor, or bedside signs, for sedation depth during paralysis?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Add a processed EEG monitor / Deep sedation confirmed before paralysis, then vital signs / Pause the paralytic to recheck depth
 - *It depends on:* paralytic type and length, sedative dose, blood pressure and tearing, seizure risk, monitor available, kidney or liver failure
 - *AI today:* Early research
@@ -2403,7 +2403,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Act on an AI sepsis flag in an adult before the team suspects infection?**
 
-- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Triage · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* bedside review with cultures and lactate now / review and dismiss with a documented reason / start sepsis treatment
 - *It depends on:* flag time and factors shown, vital sign trend, lactate, possible infection source, recent surgery or trauma, other explanation for the changes
 - *AI today:* Authorized product, such as Bayesian Health Sepsis Flagging Device
@@ -2413,7 +2413,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is this organ dysfunction due to sepsis or a non-infectious mimic?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as sepsis / rapid workup before antibiotics / treat the alternative cause
 - *It depends on:* temperature, white cells, procalcitonin, lactate, suspected source, recent surgery or pancreatitis
 - *AI today:* Authorized product, such as Sepsis ImmunoScore
@@ -2423,7 +2423,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Does sepsis in pregnancy or after birth need ICU and early delivery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU without delivery / deliver after stabilizing / high-dependency obstetric care
 - *It depends on:* gestation, source, lactate, blood pressure, fetal tracing, uterine infection
 - *AI today:* Early research
@@ -2432,7 +2432,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Set a ceiling on vasopressors when shock worsens on three drugs?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* keep raising with a set review time / hold at a ceiling without new support / refer for mechanical support / comfort-focused care
 - *It depends on:* combined vasopressor dose and trend, lactate trend, reversible cause or source still to treat, organs failing, limb or gut ischemia, patient's wishes
 - *AI today:* Early research
@@ -2441,7 +2441,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Add albumin when a septic patient has already had large volumes of crystalloid?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* crystalloid alone / add albumin / stop fluid and raise the vasopressor
 - *It depends on:* fluid given so far, cirrhosis, serum albumin, brain injury, oxygen need, vasopressor dose
 - *AI today:* Early research
@@ -2451,7 +2451,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Add dobutamine, switch to epinephrine or give neither when sepsis weakens the heart?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add dobutamine to norepinephrine / switch to epinephrine alone / no inotrope and repeat echo / refer for mechanical support
 - *It depends on:* ejection fraction now and before, lactate, skin refill, heart rate and rhythm, blood pressure, outflow obstruction
 - *AI today:* Early research
@@ -2461,7 +2461,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Add vasopressin as a second agent as the norepinephrine dose climbs?**
 
-- *When:* Choose treatment · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Choose treatment · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* add vasopressin / keep raising norepinephrine / add epinephrine
 - *It depends on:* norepinephrine dose, heart rate, gut or finger ischemia, heart function, urine output
 - *AI today:* Early research
@@ -2471,7 +2471,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Go for source control within hours, or keep stabilizing first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent surgery / percutaneous drainage / stabilize then reassess
 - *It depends on:* infection source, vasopressor dose, clotting, drainage options, surgical fitness, trend
 - *AI today:* Early research
@@ -2481,7 +2481,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start hydrocortisone in septic shock with an ongoing vasopressor need?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* hydrocortisone alone / hydrocortisone plus fludrocortisone / no steroid
 - *It depends on:* vasopressor dose and duration, source control, prior steroid use, glucose, uncontrolled fungal infection
 - *AI today:* Early research
@@ -2491,7 +2491,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Treat a vasopressor leak into the skin with an injected antidote, or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* move the infusion and inject phentolamine / move the infusion and use terbutaline or nitrate paste / move the infusion and watch closely
 - *It depends on:* drug leaked, volume, minutes since leak, skin blanching, hand or foot circulation, blood pressure
 - *AI today:* Early research
@@ -2500,7 +2500,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Try blood filtering or plasma exchange for septic shock that is not responding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* no filtering and optimize standard care / filtering only within a trial / plasma exchange as rescue
 - *It depends on:* source control done, endotoxin level if available, platelets, vasopressor dose, trial available, bleeding risk
 - *AI today:* Early research
@@ -2510,7 +2510,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use a balanced salt solution or normal saline for the first fluid in septic shock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* balanced crystalloid / normal saline / start saline then switch as chloride rises
 - *It depends on:* sodium and chloride, potassium, kidney function, brain injury, liver failure, blood pH
 - *AI today:* Early research
@@ -2520,7 +2520,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which drug to add when norepinephrine plus vasopressin still fails in septic shock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* epinephrine / angiotensin II / methylene blue or hydroxocobalamin / re-check source and reversible causes first
 - *It depends on:* heart function, heart rhythm, lactate, recent clots, kidney replacement, serotonin drugs or G6PD deficiency
 - *AI today:* Early research
@@ -2530,7 +2530,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Accept a lower mean blood pressure target in an older adult with septic shock?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* lower target range / standard target / short trial of a higher target
 - *It depends on:* age, long-standing hypertension, urine output, lactate, vasopressor dose, new arrhythmia or limb ischemia
 - *AI today:* Early research
@@ -2540,7 +2540,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give more fluid after the first resuscitation, or raise the vasopressor instead?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* more crystalloid / increase vasopressor / remove fluid
 - *It depends on:* leg-raise response, lactate trend, capillary refill, oxygen need, heart function, kidney failure
 - *AI today:* Early research
@@ -2550,7 +2550,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give the beta-lactam as a long infusion or as short repeated doses in sepsis?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* loading dose then long infusion / short repeated doses / long infusion guided by drug levels
 - *It depends on:* organism and resistance, kidney function, dialysis, seizure risk, line access, drug stability
 - *AI today:* Early research
@@ -2560,7 +2560,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Keep giving fluid or vasopressor when lactate stays high but skin refill has recovered?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hold treatment steady and recheck / search for gut ischemia or another cause / give more only if fluid-responsive
 - *It depends on:* capillary refill time, lactate trend, epinephrine or metformin use, liver failure, belly signs, fluid response test
 - *AI today:* Early research
@@ -2570,7 +2570,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop hydrocortisone at once or taper it when septic shock has resolved?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop at once / short taper / continue as replacement and test the adrenal glands
 - *It depends on:* days on steroid, hours off vasopressors, steroid use before illness, glucose, etomidate use, ongoing lung disease
 - *AI today:* Early research
@@ -2579,7 +2579,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Taper norepinephrine or vasopressin first as septic shock settles?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* norepinephrine down first / vasopressin off first / lower both by turns
 - *It depends on:* current doses, blood pressure trend, heart rate, urine output, sodium, finger or gut ischemia
 - *AI today:* Early research
@@ -2593,7 +2593,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which cause to act on first when lactate climbs without low blood pressure?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* stop the likely drug and give thiamine / urgent CT for dead bowel / treat hidden shock or sepsis / recheck after seizure or beta-agonist wears off
 - *It depends on:* metformin, linezolid or beta-agonist use, propofol dose, belly pain, liver function, poor nutrition, seizure
 - *AI today:* Early research
@@ -2602,7 +2602,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for life-threatening high calcium, or rely on fluids and drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids with calcitonin and a bone drug / urgent low-calcium dialysis plus drugs / comfort-focused care
 - *It depends on:* calcium level, coma or arrhythmia, kidney function, urine output, heart failure, cause and outlook
 - *AI today:* Early research
@@ -2612,7 +2612,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give sodium bicarbonate for severe metabolic acidosis with kidney injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* bicarbonate infusion / no bicarbonate and treat the cause / start dialysis
 - *It depends on:* blood pH, kidney injury stage, lactate, ability to breathe off carbon dioxide, sodium and fluid overload, ionized calcium
 - *AI today:* Early research
@@ -2623,7 +2623,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Replace low phosphate by vein, or by tube, when it may be weakening breathing?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* by vein / by feeding tube / add phosphate to dialysis fluid / replace and slow the feeding increase
 - *It depends on:* phosphate level, failed breathing trials, feeding start date, kidney function, calcium, dialysis running
 - *AI today:* Early research
@@ -2638,7 +2638,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is confusion lasting past the fifth day still alcohol withdrawal, or something else?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* taper sedatives and treat as ICU delirium / head CT, EEG or spinal tap / high-dose thiamine / treat infection or liver confusion
 - *It depends on:* last drink, sedative dose total, fever, focal signs, liver function, eye movements, sodium
 - *AI today:* Early research
@@ -2647,7 +2647,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate for alcohol withdrawal, or keep sedating with the patient's own airway?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* add another sedative without intubation / intubate and deepen sedation / pause sedatives and support breathing
 - *It depends on:* sedative dose so far, breathing and carbon dioxide, secretions, agitation, pneumonia or injury, liver disease
 - *AI today:* Early research
@@ -2657,7 +2657,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use phenobarbital or escalating benzodiazepines for severe alcohol withdrawal in ICU?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* benzodiazepine by symptoms / phenobarbital / add dexmedetomidine / intubate with propofol
 - *It depends on:* withdrawal score, benzodiazepine dose so far, airway, liver disease, prior withdrawal seizures or delirium
 - *AI today:* Early research
@@ -2672,7 +2672,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which rescue when a ventilated patient with asthma does not improve on standard drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ketamine infusion / Inhaled anesthetic gas / Paralytic infusion / Refer for external lung support
 - *It depends on:* blood pH, trapped air, blood pressure, potassium and lactate, gas delivery equipment, distance to an ECMO center
 - *AI today:* Early research
@@ -2681,7 +2681,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which step next for a child with severe asthma not improving on continuous inhaled treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* IV magnesium / IV beta-agonist infusion / Mask pressure support / Intubate
 - *It depends on:* work of breathing, oxygen need, carbon dioxide, alertness, treatments given, prior ICU intubation
 - *AI today:* Early research
@@ -2691,7 +2691,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Accept high carbon dioxide in ventilated asthma, or push ventilation higher?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Slow rate with long breath out and accept / Deepen sedation or paralyze to slow breathing / Raise ventilation cautiously / Refer for external lung support
 - *It depends on:* plateau pressure, trapped air at end of breath, blood pH, blood pressure, brain injury, pregnancy
 - *AI today:* Early research
@@ -2700,7 +2700,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 What to do first when blood pressure falls in a ventilated asthma patient?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Disconnect and let trapped air out / Decompress a collapsed lung / Give fluid and vasopressor / Lower breathing rate
 - *It depends on:* trapped air on waveform, breath sounds and lung sliding, plateau pressure, recent sedative dose, fluid status, rhythm
 - *AI today:* Early research
@@ -2715,7 +2715,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Place a brain pressure monitor in a comatose patient with severe head injury?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* pressure monitor / ventricular drain / serial exams and CT only
 - *It depends on:* coma score, CT findings, pupils, clotting, planned surgery, sedation needs
 - *AI today:* Early research
@@ -2725,7 +2725,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Add deeper therapy or operate when brain pressure stays uncontrolled in a child with head injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* more hyperosmolar therapy / barbiturate coma / decompressive surgery / drain spinal fluid
 - *It depends on:* brain pressure trend, pupils, CT, sodium and osmolality, blood pressure, hours since injury
 - *AI today:* Early research
@@ -2736,7 +2736,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Raise the breathing rate briefly for signs of brain herniation?**
 
-- *When:* Choose treatment · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Choose treatment · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Brief hyperventilation as a bridge / Osmotic drug and surgery without it / Mild longer lowering with brain oxygen monitoring
 - *It depends on:* pupil change, brain pressure, carbon dioxide level, minutes to surgery or osmotic drug, brain oxygen, hours since injury
 - *AI today:* Early research
@@ -2746,7 +2746,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Transfuse at a higher hemoglobin level after acute brain injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfuse at the usual lower level / Transfuse at a higher level / Decide by brain oxygen or symptoms
 - *It depends on:* hemoglobin, brain oxygen reading, heart disease, active bleeding, lung injury or fluid overload, blood refusal
 - *AI today:* Early research
@@ -2755,7 +2755,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Use a cooling device to keep temperature normal after severe brain injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fever drugs with treatment of the cause / Device with shivering control / Treat fever only when brain pressure rises
 - *It depends on:* temperature trend, brain pressure, infection workup, shivering, days since injury, liver function
 - *AI today:* Early research
@@ -2764,7 +2764,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which last-line step for brain pressure in an adult when skull surgery is not chosen?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Barbiturate infusion / Mild cooling / Recheck CT for a surgical lesion / Limit treatment after family meeting
 - *It depends on:* response to a test dose, blood pressure and heart function, drainable clot, brain function on EEG, infection, days since injury
 - *AI today:* Early research
@@ -2774,7 +2774,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Hold sodium at a raised target, or give salt only when brain pressure rises?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Symptom-based boluses / Sodium target with frequent checks / Keep sodium normal and avoid falls
 - *It depends on:* cause of injury, pressure trend, current sodium and chloride, kidney function, heart failure, swelling on CT
 - *AI today:* Early research
@@ -2784,7 +2784,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Pause sedation for a neurological exam while brain pressure is monitored?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause now with a stop rule / Wait for longer stable pressure / Repeat CT and pupil checks instead
 - *It depends on:* brain pressure level and hours stable, treatment tier used, CT findings, pupils, seizures, oxygen and ventilator needs
 - *AI today:* Early research
@@ -2799,7 +2799,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Extubate to mask ventilation in COPD after a failed breathing trial?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Extubate directly to mask ventilation / Continue invasive weaning / Tracheostomy
 - *It depends on:* cause of flare settling, carbon dioxide during trial, cough and secretions, alertness, mask tolerance, prior failed extubation
 - *AI today:* Early research
@@ -2808,7 +2808,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Offer intubation, or mask support as the limit, in very severe COPD?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Full support including intubation / Intubation for a time-limited trial / Mask support as the limit / Comfort care
 - *It depends on:* patient's stated wishes, function before the flare, prior ventilation and recovery, reversible trigger, frailty, home oxygen or ventilator use
 - *AI today:* Human judgment
@@ -2817,7 +2817,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which ventilator change first when a COPD patient is trapping air?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lower rate or breath size / Shorten breath in / Add outside pressure to ease triggering / Treat wheeze and secretions
 - *It depends on:* end-breath trapped pressure, plateau pressure, blood pH and usual carbon dioxide, missed breaths, blood pressure, wheeze
 - *AI today:* Early research
@@ -2826,7 +2826,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Intubate when mask ventilation has not lowered carbon dioxide in a COPD flare?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intubate / Adjust mask and pressures then recheck soon / High-flow oxygen if the mask is not tolerated / Comfort-focused care when that is the wish
 - *It depends on:* blood pH after one to two hours, breathing rate, alertness, heart rate, mask leak and secretions, treatment limits
 - *AI today:* Validated tools
@@ -2840,7 +2840,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start antibiotics when dying pancreas tissue and new organ failure appear but infection is unproven?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* culture, scan and start now / culture and scan, hold antibiotics / treat another infection source
 - *It depends on:* day of illness, gas on CT, blood cultures, procalcitonin, other infection sites, shock
 - *AI today:* Early research
@@ -2850,7 +2850,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Keep giving fluid or start removing it after the first day of severe pancreatitis?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* small boluses only if responsive / stop fluid / diuretic / dialysis to remove fluid
 - *It depends on:* fluid balance, oxygen need, bladder pressure, leg-raise response, urine output, vasopressor dose
 - *AI today:* Early research
@@ -2865,7 +2865,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Move a child with severe pneumonia to ICU or a children's hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pediatric ICU now / Ward with high-flow oxygen and early review / Transfer to a children's center
 - *It depends on:* breathing effort, oxygen need, alertness, blood pressure, large effusion, age and other illness
 - *AI today:* Early research
@@ -2874,7 +2874,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Wash out the lung by bronchoscopy when ICU pneumonia has no germ found?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bronchoscopy with lung wash / Deep sample through the breathing tube / CT chest first / Continue treatment and review
 - *It depends on:* immune suppression, oxygen need, already intubated, days without improvement, platelets, tests already negative
 - *AI today:* Early research
@@ -2883,7 +2883,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Add a macrolide or a fluoroquinolone to the first antibiotic in severe pneumonia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta-lactam plus macrolide / Beta-lactam plus fluoroquinolone / Infectious disease advice on a substitute when both are unsafe
 - *It depends on:* QT interval, Legionella exposure, drug allergy, myasthenia, recent antibiotics, aortic aneurysm, shock or ventilator need
 - *AI today:* Early research
@@ -2892,7 +2892,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give corticosteroids for severe community-acquired pneumonia needing ICU?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hydrocortisone course / no steroid / test for influenza first
 - *It depends on:* oxygen or ventilator need, shock, influenza or fungal cause, glucose, immune status, hours since arrival
 - *AI today:* Early research
@@ -2908,7 +2908,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Does the bedside EEG show ongoing silent seizures needing treatment escalation?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* escalate antiseizure drugs / continue monitoring / expert EEG review
 - *It depends on:* EEG seizure burden, consciousness, sedatives, cause, drug levels
 - *AI today:* Authorized product, such as Ceribell ClarityPro
@@ -2918,7 +2918,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Stop brain wave (EEG) monitoring after the first hour, or keep it on because seizures are likely?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop after a low-risk first hour / continue for a day or more / stop and repeat a short recording if anything changes
 - *It depends on:* seizure before monitoring, periodic or sharp discharges, alertness, acute brain injury, sedatives being lowered, monitors available
 - *AI today:* Validated tools
@@ -2928,7 +2928,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start an anesthetic infusion for seizures continuing after two drugs, or try a third drug first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* anesthetic infusion with intubation / another antiseizure drug / EEG then decide
 - *It depends on:* seizure duration, convulsive or silent, airway, blood pressure, cause, prior drugs given
 - *AI today:* Early research
@@ -2939,7 +2939,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which addition when seizures return each time the anesthetic is lowered?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ketogenic diet by tube / Add ketamine / Immune treatment when no cause is found / Restart the infusion and change drugs
 - *It depends on:* cause known or not, propofol use, fatty acid disorder or pancreatitis, feeding tolerance, blood pressure, antibody results
 - *AI today:* Early research
@@ -2949,7 +2949,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which infusion first for seizures that need a drug coma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Midazolam / Propofol / Ketamine / Pentobarbital
 - *It depends on:* blood pressure, heart function, child or adult, liver disease, mitochondrial disease, expected length
 - *AI today:* Early research
@@ -2958,7 +2958,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Continue or limit treatment after weeks of seizures that resist anesthetics?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full treatment with a review date / Transfer to an epilepsy center / Set limits or move to comfort care
 - *It depends on:* underlying cause, MRI damage, age and prior function, complications, treatments still untried, patient's known values
 - *AI today:* Human judgment
@@ -2968,7 +2968,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Start lowering the anesthetic infusion after a seizure-free day, or hold it longer?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Taper now under continuous EEG / Hold for longer then taper / Add or raise other seizure drugs before tapering
 - *It depends on:* hours seizure-free on EEG, cause treated, other seizure drugs at target level, complications of coma, seizures on earlier wean, drug and dose
 - *AI today:* Early research
@@ -2982,7 +2982,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Give or continue acid suppression to prevent stress bleeding in this ICU patient?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-dose acid suppression / tube feeding alone / stop now that risk has passed
 - *It depends on:* clotting problem, shock, chronic liver disease, tube feeding, ventilation, C. difficile or pneumonia risk
 - *AI today:* Early research
@@ -2997,7 +2997,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Do a bedside heart ultrasound before giving more fluid in shock of unclear cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ultrasound now / treat empirically first / formal echocardiogram
 - *It depends on:* blood pressure, neck veins, lung sounds, heart history, response to first fluid, operator skill
 - *AI today:* Early research
@@ -3007,7 +3007,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Scan the belly with contrast for rising lactate on vasopressors despite kidney injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiography now / surgical exploration without a scan / treat other causes and re-examine soon
 - *It depends on:* belly signs, feeding intolerance, vasopressor dose, atrial fibrillation or aortic disease, kidney function, stability for transport
 - *AI today:* Early research
@@ -3016,7 +3016,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Act on a high pulse pressure variation by giving fluid, or test another way first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* give a fluid bolus / leg-raise test with flow measurement / echo first / give no fluid
 - *It depends on:* breath size, spontaneous breaths, heart rhythm, belly pressure, right heart function, lung stiffness
 - *AI today:* Validated tools
@@ -3026,7 +3026,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Does bedside echo show a low ejection fraction that changes how this shock is treated?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as cardiogenic / treat as mixed shock / look for another cause
 - *It depends on:* ejection fraction, prior echo, lactate, skin temperature, ECG, vasopressor dose
 - *AI today:* Authorized product, such as Caption Interpretation Automated Ejection Fraction
@@ -3036,7 +3036,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Decompress the chest at once when shock follows a central line or ventilator change?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* decompress now / bedside ultrasound first / chest X-ray first / disconnect ventilator and let the chest empty
 - *It depends on:* time since procedure, side, breath sounds, airway pressure, lung sliding on ultrasound, fluid around the heart
 - *AI today:* Early research
@@ -3045,7 +3045,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 What to add when anaphylactic shock persists on an epinephrine infusion?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* more fluid / glucagon for beta blocker use / norepinephrine or vasopressin / call the ECMO team
 - *It depends on:* beta blocker use, fluid given, heart function on echo, airway swelling, trigger still running, rhythm
 - *AI today:* Early research
@@ -3056,7 +3056,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Place an arterial line, or manage a low-dose vasopressor with a cuff?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* arterial line now / frequent cuff readings with set triggers for a line
 - *It depends on:* vasopressor dose and trend, blood gas needs, rhythm, arm size, bleeding risk, hand circulation
 - *AI today:* Early research
@@ -3066,7 +3066,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Act on a predicted low blood pressure alert before pressure actually falls?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluid bolus / start vasopressor / inotrope / watch and recheck
 - *It depends on:* alert score, stroke volume, vascular tone, recent sedation change, bleeding risk
 - *AI today:* Authorized product, such as Acumen Hypotension Prediction Index
@@ -3080,7 +3080,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Take the urinary catheter out while the ICU patient is still on diuretics?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove and use an outside collection device / Remove and weigh pads or use a bottle / Keep with a reason and review tomorrow
 - *It depends on:* hourly urine truly changes care, pressure drugs, skin wounds, able to use a bottle or outside device, earlier retention
 - *AI today:* Early research
@@ -3094,7 +3094,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Which step first when the ventilator alarms and oxygen is falling?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Disconnect and give breaths by bag / Pass a suction catheter and check the tube / Treat a collapsed lung / Change the ventilator
 - *It depends on:* chest rising or not, high or low pressure alarm, carbon dioxide trace, tube depth, breath sounds on both sides, power or gas supply
 - *AI today:* Early research
@@ -3108,7 +3108,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Order a scope or X-ray swallow test before eating after long intubation?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Bedside swallow screen then diet / Scope or X-ray swallow study / Tube feed and rescreen next day
 - *It depends on:* days intubated, voice change, cough on water, alertness, prior stroke or neck disease, tracheostomy
 - *AI today:* Early research
@@ -3118,7 +3118,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which cause to look for first when breathing trials keep failing?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Heart echo during a trial, then diuretic or heart treatment / Ultrasound of the diaphragm and nerve tests / Bronchoscopy or airway treatment / Correct sedation and salts first
 - *It depends on:* blood pressure rise and fluid balance, wheeze or secretions, diaphragm movement, limb weakness, phosphate and bicarbonate, anxiety or delirium
 - *AI today:* Early research
@@ -3127,7 +3127,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Is reintubation likely enough to start mask support straight after removing the breathing tube?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* preventive mask support / preventive high-flow oxygen / mask support alternating with high-flow oxygen / standard oxygen with close watch
 - *It depends on:* age, heart or lung disease, carbon dioxide during the breathing trial, cough and secretions, failed trials, body mass, days ventilated
 - *AI today:* Early research
@@ -3137,7 +3137,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Do a tracheostomy early after severe brain injury, or try extubation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Trial of extubation despite low alertness / Early tracheostomy / Wait and reassess / Comfort-focused extubation
 - *It depends on:* cough and gag, secretions, level of response, brainstem injury, expected recovery, prior or family-stated wishes
 - *AI today:* Early research
@@ -3146,7 +3146,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Do a tracheostomy, or wait longer for extubation?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* tracheostomy / keep waiting / extubate with no reintubation
 - *It depends on:* days ventilated, failed trials, neurological outlook, bleeding risk, patient's goals
 - *AI today:* Early research
@@ -3155,7 +3155,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Reintubate, or try mask support, when breathing worsens soon after extubation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reintubate without delay / Short mask support trial in COPD or heart failure / High-flow oxygen with a fixed review time
 - *It depends on:* hours since extubation, breathing effort, cause such as COPD or heart failure, alertness, secretions, stridor
 - *AI today:* Early research
@@ -3164,7 +3164,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Replace the tube after a patient pulls it out, or watch without it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oxygen or high-flow with close watch / Mask pressure support / Reintubate now
 - *It depends on:* breathing effort, oxygen need before removal, alertness and cough, sedation level, stage of weaning, difficult airway
 - *AI today:* Early research
@@ -3173,7 +3173,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Test for a cuff leak and give a steroid before removing the breathing tube?**
 
-- *When:* Choose treatment · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose treatment · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Remove tube without testing when risk is low / Leak test then steroid if it fails / Steroid without testing when risk is high
 - *It depends on:* days intubated, tube size, traumatic or repeat intubation, female sex, leak volume, child or adult
 - *AI today:* Early research
@@ -3183,7 +3183,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Drain a simple fluid collection around the lung to help a ventilated patient wean?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove fluid with a diuretic first / drain under ultrasound / leave and rescan
 - *It depends on:* size on ultrasound, oxygenation ratio, failed breathing trials, fluid balance, fever, platelets and clotting
 - *AI today:* Early research
@@ -3192,7 +3192,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Which kind and length of breathing trial before extubation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short trial with pressure support / T-piece or CPAP without extra support / Longer trial when risk is high
 - *It depends on:* past failed trials, heart failure or lung disease, muscle weakness, days ventilated, child or adult, risk of extubation failure
 - *AI today:* Early research
@@ -3202,7 +3202,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Do this tracheostomy at the ICU bedside or in the operating room?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bedside needle technique / Bedside open surgery / Operating room / Delay until safer
 - *It depends on:* neck anatomy and past surgery, clotting, oxygen and pressure settings, risk of moving, scope and skilled team at hand
 - *AI today:* Early research
@@ -3211,7 +3211,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🔺 Extubate after a passed breathing trial when cough or alertness is weak?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* extubate / extubate to preventive mask or high-flow support / delay
 - *It depends on:* cough strength, secretions, mental state, days ventilated, cuff leak, heart failure
 - *AI today:* Early research
@@ -3221,7 +3221,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Start a spontaneous breathing trial this morning?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* trial today / reduce sedation first / wait and rescreen tomorrow
 - *It depends on:* oxygen need, end-expiratory pressure, vasopressor dose, alertness, cause resolving
 - *AI today:* Early research
@@ -3231,7 +3231,7 @@ AI could help a physician with 288 of these. The other 17 rest on human judgment
 
 **🟡 Take the breathing tube out tonight, or wait for the morning team?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Extubate now with the team ready / Rest overnight and extubate early / Wait for anesthesia to be present
 - *It depends on:* breathing trial passed, expected difficult airway, airway staff in house overnight, cough and alertness, bed pressure, recent extubation failure
 - *AI today:* Early research

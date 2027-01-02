@@ -16,6 +16,9 @@ TASKS = {"recommend","predict","classify","detect","segment","optimise","extract
 SHORT = {"Primary care and prevention": "Primary care", "Emergency medicine": "Emergency", "Neurology and stroke": "Neurology", "Pulmonology and sleep": "Lungs and sleep", "Endocrinology and diabetes": "Endocrine", "Nephrology": "Kidney", "Gastroenterology and liver": "Gut and liver", "Infectious disease": "Infection", "Hematology and transfusion": "Hematology", "Genetics and rare disease": "Rare disease", "Obstetrics and gynecology": "Ob-gyn", "Pediatrics and newborn care": "Pediatrics", "Psychiatry and addiction": "Psychiatry", "General surgery and trauma": "Surgery", "Anesthesia and pain": "Anesthesia", "Orthopedics and sports medicine": "Orthopedics", "Ear, nose and throat": "Ear, nose, throat", "Pathology and laboratory": "Pathology", "Geriatrics and palliative care": "Older adults", "Medication safety and care transitions": "Medication safety", "Allergy and immunology": "Allergy", "Neurosurgery and spine": "Neurosurgery", "Heart, chest and vascular surgery": "Heart surgery", "Plastic surgery and burns": "Plastics, burns", "Rehabilitation medicine": "Rehab", "Toxicology and poisoning": "Poisoning", "Dental and oral health": "Dental", "Public health, travel and occupational medicine": "Public health", "Nutrition and obesity medicine": "Nutrition", "Hospital flow and scheduling": "Hospital flow", "Nursing and bedside care": "Nursing", "Ambulance and prehospital care": "Ambulance", "Clinic, records and messages": "Clinic and records"}
 # the scaffolds: each kind of choice is handled by one piece of ready-made code in ai-cdss-toolkit
 SCAFFOLDS = {"estimate": "How likely is it?", "choose": "This or that?", "time": "Start, wait, stop, or check again when?", "dose": "How much, and when to adjust?", "test": "Would one more test change the plan?", "read": "What does this scan, trace or note show?", "allocate": "Who goes next, and who gets the bed?", "check": "Is it safe, and do they qualify?", "watch": "Is it time to call for help?", "chase": "Who follows this up, and has it been lost?", "agree": "What does this person want?"}
+# what a clinician would call it, in the order a patient meets it: key -> (name, short name, scaffold). "Choose" is split in three, by the kind of decision
+CLINICAL = {"estimate": ("Risk and prognosis", "estimate"), "test": ("Investigation", "test"), "read": ("Diagnosis", "read"), "medicine": ("Choice of medicine", "choose"), "procedure": ("Surgery, procedure or other care", "choose"), "time": ("Start, stop or wait", "time"), "dose": ("Dose", "dose"), "check": ("Safety and eligibility", "check"), "agree": ("Consent and goals of care", "agree"), "place": ("Admit, refer or discharge", "choose"), "allocate": ("Beds and waiting lists", "allocate"), "watch": ("Getting worse", "watch"), "chase": ("Follow-up", "chase")}
+def clinical(r): return r["scaffold"] if r["scaffold"] != "choose" else {"drug": "medicine", "contact": "place"}.get(r["kind"], "procedure")
 def load():
     rows, errs, n = [], [], collections.Counter()
     ids = {(r["specialty"], r["question"]): r["id"] for r in csv.DictReader(open(ROOT/"data/ids.csv", encoding="utf-8"))}
@@ -55,7 +58,8 @@ def load():
     tag = {r["id"]: r for r in csv.DictReader(open(ROOT/"data/scaffolds.csv", encoding="utf-8"))}
     for r in rows:
         t = tag.get(r["id"], {}); r["scaffold"] = t.get("scaffold"); r["scaffold_by"] = t.get("tagged_by")
-        if r["scaffold"] not in SCAFFOLDS: errs.append(f"{r['id']}: no scaffold. Run python scripts/tag_scaffold.py")
+        if r["scaffold"] in SCAFFOLDS: r["clinical_task"] = CLINICAL[clinical(r)][0]
+        else: errs.append(f"{r['id']}: no scaffold. Run python scripts/tag_scaffold.py")
     dup = [k for k, c in collections.Counter(r["question"].lower() for r in rows).items() if c > 1]
     if dup: errs.append(f"duplicate questions: {dup}")
     return rows, errs
@@ -77,4 +81,4 @@ if __name__ == "__main__":
         for r in rows: w.writerow([" / ".join(v) if k == "options" else "; ".join(v) if k in ("inputs","jurisdiction","guidelines") else "; ".join((s["key"]+": " if s["key"] else "")+s["topic"] for s in v) if k == "sources" else v for k, v in r.items()])
     c = lambda k: dict(sorted(collections.Counter(r[k] for r in rows).items()))
     print(len(rows), "decision points in", len({r["specialty"] for r in rows}), "specialties;", len({(r["specialty"], r["problem"]) for r in rows if r["problem"]}), "clinical problems")
-    for k in ("status","stage","scaffold","kind","ai_task","maturity","oversight"): print(k, c(k))
+    for k in ("status","stage","scaffold","clinical_task","kind","ai_task","maturity","oversight"): print(k, c(k))

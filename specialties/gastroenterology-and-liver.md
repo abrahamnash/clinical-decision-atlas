@@ -17,7 +17,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Biopsy the liver through the skin, through the neck vein, or not at all when blood tests leave doubt?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No biopsy, repeat tests / Biopsy through the skin / Biopsy through the neck vein with pressure readings
 - *It depends on:* INR and platelet count, ascites, autoimmune markers, elastography result, whether the result would change treatment, need for pressure readings
 - *AI today:* Early research
@@ -28,7 +28,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next for a raised alkaline phosphatase with otherwise near-normal liver enzymes?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Confirm the liver as source first / Ultrasound, then MRI of the bile ducts / Mitochondrial antibody test / Bone work-up
 - *It depends on:* age and pregnancy, gamma-glutamyl transferase, bilirubin, bone pain or known cancer, itch or colitis, recent drugs
 - *AI today:* Early research
@@ -38,7 +38,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop a suspected drug and watch, or biopsy, when liver enzymes rise sharply?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop drug and repeat tests / Liver biopsy / Admit / Start steroids for autoimmune hepatitis
 - *It depends on:* Enzyme pattern, bilirubin and INR, drug and supplement timeline, viral serology, autoimmune markers, ultrasound
 - *AI today:* Validated tools
@@ -48,7 +48,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Move a patient with jaundice from a drug reaction to a transplant center before liver failure develops?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Frequent outpatient blood tests with a named contact / Admit locally with daily INR and transplant center advice / Transfer to a transplant center early
 - *It depends on:* bilirubin and INR trend, MELD score, albumin, other serious illness, culprit drug known and stopped, any confusion
 - *AI today:* Validated tools
@@ -58,7 +58,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 How often to repeat liver tests after stopping a suspected drug?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every two to three days / Weekly until falling / Monthly until normal
 - *It depends on:* size of the enzyme rise, bilirubin, INR, symptoms, days since stopping, past liver disease
 - *AI today:* Early research
@@ -72,7 +72,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Look for a hidden cancer before treating new achalasia in an older adult?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* proceed with achalasia treatment / CT of chest and abdomen / endoscopic ultrasound with sampling / repeat endoscopy with deep biopsies
 - *It depends on:* age, months of symptoms, amount of weight loss, resistance to passing the scope, smoking, uneven narrowing on barium
 - *AI today:* Early research
@@ -82,7 +82,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next for suspected achalasia when endoscopy shows no blockage?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* manometry plus timed barium swallow / balloon probe during endoscopy / stop opioids then test / esophageal biopsies first
 - *It depends on:* trouble with liquids as well as solids, regurgitation, opioid use, biopsies already taken, past stomach or reflux surgery, tolerance of a nasal tube
 - *AI today:* Early research
@@ -92,7 +92,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat or repeat tests when manometry shows blocked outflow but not achalasia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch and repeat tests off opioids / barium swallow and balloon probe / botulinum toxin or dilation / myotomy in selected patients
 - *It depends on:* swallowing symptoms, opioid use, barium emptying, balloon probe result, hiatal hernia or past surgery, spasm on manometry
 - *AI today:* Early research
@@ -102,7 +102,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment for achalasia: balloon dilation, endoscopic myotomy or surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pneumatic dilation / Peroral endoscopic myotomy / Surgical myotomy with fundoplication / Botulinum toxin if unfit
 - *It depends on:* Manometry subtype, age, surgical fitness, prior treatment, reflux risk, esophageal dilation
 - *AI today:* Early research
@@ -112,7 +112,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment when trouble swallowing returns after achalasia treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* pneumatic dilation / repeat myotomy by endoscope or surgery / treat reflux and stretch a stricture / surgical review for esophagectomy
 - *It depends on:* earlier treatment type, timed barium emptying, balloon probe result, reflux narrowing on endoscopy, esophagus width, surgical fitness
 - *AI today:* Early research
@@ -127,7 +127,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Drain the bile duct tonight or treat with antibiotics until morning?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Antibiotics plus emergency drainage tonight / Antibiotics plus ERCP within 24 to 48 hours / Antibiotics plus skin-route or ultrasound-guided drainage when ERCP fails
 - *It depends on:* Blood pressure, mental status, lactate, response to antibiotics, clotting, altered anatomy
 - *AI today:* Validated tools
@@ -137,7 +137,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Clear the stones now or only drain the duct in a very ill patient with cholangitis?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* sphincter cut and stone removal in one session / stent only and return later / drainage through the skin when endoscopy is not possible
 - *It depends on:* blood pressure and vasopressors, clotting, blood thinner use, stone size and number, breathing support, expected procedure time
 - *AI today:* Early research
@@ -147,7 +147,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop antibiotics soon after drainage or give a longer course for cholangitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop within days of good drainage / full course for bloodstream infection / extend until drainage or abscess is controlled
 - *It depends on:* drainage complete or stones left, fever and white cell trend, blood culture organism, liver abscess, heart valve disease, immune suppression
 - *AI today:* Early research
@@ -162,7 +162,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Admit or follow with daily blood tests when stool shows Shiga toxin E. coli?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for IV fluids and daily counts / Daily clinic blood tests with return advice / Transfer to a center with dialysis
 - *It depends on:* Age, days since diarrhea began, platelet and hemoglobin trend, creatinine, urine output, ability to drink and return
 - *AI today:* Early research
@@ -172,7 +172,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Send stool tests or treat without testing in acute diarrhea?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No test and oral fluids / Stool culture or gene panel with Shiga toxin test / C. difficile test alone after recent antibiotics / Parasite tests when illness lasts two weeks
 - *It depends on:* Blood in stool, fever, days of illness, age and immune state, recent antibiotics or hospital stay, outbreak or food-handling job
 - *AI today:* Early research
@@ -188,7 +188,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Transfer now to a transplant center for acute liver injury with confusion or raised INR?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer to a transplant center ICU now / Local ICU while the transplant center advises / Admit with INR and mental state checks every few hours if no confusion
 - *It depends on:* INR trend, encephalopathy grade, cause, acetaminophen level and timing, pH and lactate, pregnancy
 - *AI today:* Validated tools
@@ -199,7 +199,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 List urgently for transplant or wait for recovery in acute liver failure?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* List now at highest urgency / Continue ICU care and reassess every few hours / Do not list and turn to comfort care
 - *It depends on:* cause and acetaminophen level, age, INR and bilirubin, pH and lactate, coma grade, signs of brain death or severe infection
 - *AI today:* Validated tools
@@ -209,7 +209,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give IV acetylcysteine in acute liver failure that acetaminophen did not cause?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start acetylcysteine now / Treat the cause and give supportive care only / Start while acetaminophen is being excluded, then stop
 - *It depends on:* adult or child, confusion grade, cause such as drug injury or hepatitis, INR trend, fluid overload, time to transplant center
 - *AI today:* Early research
@@ -219,7 +219,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start acyclovir before herpes results in acute liver failure without a clear cause?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start acyclovir now and stop if tests are negative / Send herpes tests and wait / Urgent biopsy through the neck vein alongside treatment
 - *It depends on:* fever and low white cells, very high enzymes with little jaundice, pregnancy, immune suppression, skin or genital sores, turnaround time of the test
 - *AI today:* Early research
@@ -234,7 +234,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Order a CT on arrival for suspected acute pancreatitis, or wait?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat and reassess without an early CT / CT now when the diagnosis is unclear or the patient is collapsing / CT or MRI if no better after two to three days
 - *It depends on:* diagnosis still in doubt, lipase level, rigid belly or shock, progress after two to three days, kidney function, pregnancy
 - *AI today:* Early research
@@ -244,7 +244,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next when first tests show no cause for acute pancreatitis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat gallbladder ultrasound / endoscopic ultrasound or MRI of the ducts / add gene testing with counseling / observe after one mild attack
 - *It depends on:* first or repeat attack, age over 40, family history, gallbladder still present, alcohol and smoking, calcium and triglycerides
 - *AI today:* Early research
@@ -254,7 +254,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Move a patient with acute pancreatitis to ICU or keep on the ward?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ward care / Step-down monitoring / ICU transfer
 - *It depends on:* Persistent organ failure, urea nitrogen trend, hematocrit, inflammatory response, age, oxygen need
 - *AI today:* Validated tools
@@ -264,7 +264,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Send home an adult with mild acute pancreatitis from the emergency department?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with a next-day call and early clinic visit / Observe for up to a day, then decide / Admit to the ward
 - *It depends on:* guarding on exam, hematocrit and creatinine, inflammatory response, pain control and drinking by mouth, gallstones or very high triglycerides, help at home
 - *AI today:* Validated tools
@@ -273,7 +273,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Add insulin or plasma exchange for pancreatitis caused by very high triglycerides?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fasting, fluids and repeat triglycerides / insulin infusion with glucose / plasma exchange
 - *It depends on:* triglyceride level and fall in the first day, glucose and ketones, organ failure, calcium and lactate, pregnancy, potassium
 - *AI today:* Early research
@@ -284,7 +284,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Do an urgent ERCP or hold off in gallstone pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent ERCP for cholangitis / MRI or endoscopic ultrasound first when a stone is suspected / medical care without a duct procedure
 - *It depends on:* fever or other signs of cholangitis, bilirubin trend, duct width and stone on imaging, organ failure, pregnancy, altered anatomy
 - *AI today:* Early research
@@ -294,7 +294,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Drain infected pancreatic necrosis now or hold on with antibiotics?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Antibiotics and delay / Endoscopic drainage / Percutaneous drainage / Step-up necrosectomy
 - *It depends on:* Weeks since onset, sepsis or organ failure, walled-off collection on CT, gas in collection, gastric outlet obstruction
 - *AI today:* Early research
@@ -304,7 +304,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Watch or drain a walled-off collection that is not infected after pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch with repeat imaging / endoscopic drainage / drainage through the skin / surgical drainage
 - *It depends on:* pain or weight loss, blocked stomach or bile duct, weeks since onset, solid debris inside, false aneurysm on CT, growth on repeat scan
 - *AI today:* Early research
@@ -314,7 +314,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which procedure first for sudden bleeding in a patient with necrotizing pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* CT angiography then embolization / straight to angiography when unstable / upper endoscopy first / emergency surgery when embolization fails
 - *It depends on:* shock, blood in drain or vomit, stent or drain in place and for how long, false aneurysm on CT, stomach varices, blood thinner use
 - *AI today:* Early research
@@ -324,7 +324,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Feed by mouth, by tube or through a vein in acute pancreatitis?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-fat solid food by mouth within a day or two / stomach or small bowel tube feeding / intravenous nutrition only when the gut cannot be used
 - *It depends on:* severity and organ failure, nausea or vomiting, bowel not moving, blocked stomach outlet, days without food, aspiration risk
 - *AI today:* Early research
@@ -335,7 +335,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which fluid, and how fast, on the first day of acute pancreatitis?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* moderate lactated Ringer's rate with frequent rechecks / add boluses for low volume / slow or stop fluids for overload
 - *It depends on:* blood pressure and pulse, urea nitrogen and hematocrit trend, urine output, heart or kidney disease, oxygen need, hours since onset
 - *AI today:* Early research
@@ -345,7 +345,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Slow, stop or continue intravenous fluid after the first day of pancreatitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and drink freely / Slow the rate and recheck in hours / Continue with close checks
 - *It depends on:* urine output, blood urea trend, lung crackles or oxygen need, oral intake, heart or kidney disease, blood pressure
 - *AI today:* Early research
@@ -355,7 +355,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which long-term treatment to prevent another attack after high-triglyceride pancreatitis?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-fat diet with diabetes and alcohol treatment / add a fibrate or prescription omega-3 / add olezarsen, or plozasiran for inherited chylomicronemia
 - *It depends on:* fasting triglycerides after recovery, inherited chylomicron disorder, diabetes control, alcohol use, estrogen or other culprit drug, number of attacks
 - *AI today:* Early research
@@ -370,7 +370,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer a time-limited intensive care trial when cirrhosis causes several organs to fail?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Full intensive care with urgent transplant review / Time-limited trial with a set review day / Ward care without life support / Comfort-focused care
 - *It depends on:* number of failing organs, trigger such as infection or bleeding, CLIF-C ACLF score and its trend, transplant candidacy, function before illness, patient wishes
 - *AI today:* Validated tools
@@ -385,7 +385,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Accept a patient with steroid-resistant alcohol-related hepatitis for transplant without months of sobriety?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transplant evaluation now with addiction care / Medical care and reassess after a sober period / Palliative care alongside or instead
 - *It depends on:* Lille score and MELD trend, first liver decompensation or not, insight and family support, past failed treatment, other drug use, infection
 - *AI today:* Validated tools
@@ -395,7 +395,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Add IV acetylcysteine to steroids in severe alcohol-related hepatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroid plus acetylcysteine / Steroid alone / Supportive care and nutrition when steroids are unsafe
 - *It depends on:* MELD score, kidney injury, infection risk, fluid overload, day of steroid treatment, monitored bed
 - *AI today:* Early research
@@ -405,7 +405,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give prednisolone to a patient newly admitted with jaundice from heavy drinking?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prednisolone / Supportive care and nutrition only / Treat infection first then reassess / Early transplant referral
 - *It depends on:* MELD score, Maddrey score, active infection, GI bleeding, kidney injury, hepatitis B status
 - *AI today:* Validated tools
@@ -415,7 +415,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Continue or stop steroids at day 4 to 7 in severe alcohol-related hepatitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue to 28 days / Stop steroids / Early transplant evaluation / Palliative care
 - *It depends on:* Lille score, bilirubin change, infection, kidney function, GI bleeding
 - *AI today:* Validated tools
@@ -430,7 +430,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove a growth at the bile duct opening by endoscope, operate or watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic removal with a pancreatic stent / Local surgical removal through the duodenum for a benign growth the endoscope cannot remove / Pancreas head surgery for cancer or deep duct spread / Repeat endoscopy with biopsies, or a stent only when unfit
 - *It depends on:* biopsy grade, size, spread into the ducts on endoscopic ultrasound, jaundice, familial polyposis, surgical fitness
 - *AI today:* Early research
@@ -444,7 +444,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Biopsy the liver before starting steroids for suspected autoimmune hepatitis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Biopsy first, then treat / Start steroids now and biopsy within days / Biopsy through the neck vein when clotting is poor
 - *It depends on:* IgG level and autoantibodies, INR and confusion, ascites, recent drugs or supplements, infection, days until biopsy is possible
 - *AI today:* Early research
@@ -454,7 +454,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give steroids or only stop the drug when liver injury after a new drug looks autoimmune?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the drug and watch / Biopsy, then decide / Short steroid course with planned withdrawal / Long-term immune suppression
 - *It depends on:* bilirubin and INR, enzyme trend since stopping, known culprit such as nitrofurantoin or minocycline, IgG and autoantibodies, biopsy scarring
 - *AI today:* Early research
@@ -464,7 +464,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Try steroids or go straight to transplant listing in autoimmune hepatitis with a rising INR?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroid trial with an early stop rule while transplant evaluation runs / Transplant listing without steroids / Comfort-focused care when transplant is not possible
 - *It depends on:* confusion, INR and bilirubin trend over days, MELD score, active infection, age and other illness, distance to a transplant center
 - *AI today:* Validated tools
@@ -474,7 +474,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which first treatment for newly diagnosed autoimmune hepatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prednisone plus azathioprine / Budesonide plus azathioprine / Prednisone plus mycophenolate / Prednisone alone
 - *It depends on:* cirrhosis, jaundice or acute severe onset, thiopurine enzyme test, pregnancy plans, diabetes or weak bones, past cancer
 - *AI today:* Early research
@@ -484,7 +484,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Change autoimmune hepatitis drugs before and during pregnancy?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue azathioprine with or without low-dose steroid / Switch off mycophenolate and delay conception until stable / Low-dose steroid alone
 - *It depends on:* current mycophenolate, months in remission, cirrhosis and varices, azathioprine tolerance, weeks of pregnancy, past flare after birth
 - *AI today:* Early research
@@ -494,7 +494,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop treatment after years of normal liver tests in autoimmune hepatitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue low-dose treatment / Biopsy first and stop only if quiet / Taper off with monthly blood tests at first
 - *It depends on:* years of normal enzymes and IgG, past relapse, cirrhosis, biopsy inflammation, drug harms, pregnancy plans
 - *AI today:* Early research
@@ -504,7 +504,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which step when liver enzymes stay high on prednisone and azathioprine for autoimmune hepatitis?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Check adherence and levels, and adjust the dose / Repeat biopsy to recheck the diagnosis / Switch azathioprine to mycophenolate / Switch to or add tacrolimus
 - *It depends on:* missed doses and thiopurine levels, IgG trend, months on treatment, fatty liver or bile duct disease, drug side effects, pregnancy plans
 - *AI today:* Early research
@@ -519,7 +519,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Biopsy first or try steroids when a swollen pancreas may be autoimmune or cancer?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* endoscopic ultrasound biopsy first / short steroid trial with early rescan after a cancer-negative biopsy / surgery when cancer cannot be excluded
 - *It depends on:* mass or duct shape on imaging, IgG4 level, other organs involved, blood marker CA 19-9, inflammatory bowel disease, biopsy result so far
 - *AI today:* Early research
@@ -529,7 +529,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment when type 1 autoimmune pancreatitis relapses or steroids cannot be stopped?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat steroid course / start inebilizumab / start rituximab / add azathioprine or mycophenolate
 - *It depends on:* organs involved, number of relapses, diabetes or bone loss on steroids, hepatitis B status, infections and antibody levels, pregnancy plans
 - *AI today:* Early research
@@ -543,7 +543,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Screen this patient with chronic reflux for Barrett's esophagus?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* One-time endoscopy / Swallowable cell-collection device / No screening
 - *It depends on:* Reflux duration, age and sex, race, obesity, smoking, family history
 - *AI today:* Validated tools
@@ -553,7 +553,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Ablate or keep surveying Barrett's with confirmed low-grade dysplasia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic eradication therapy / Intensive surveillance / Resect visible lesion then reassess
 - *It depends on:* Second pathologist agreement, persistence on repeat biopsy, segment length, visible lesions, life expectancy, patient preference
 - *AI today:* Early research
@@ -563,7 +563,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which removal method for a visible lump in Barrett's with high-grade dysplasia or early cancer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* mucosal resection then ablation of the rest / submucosal dissection then ablation of the rest / surgical review for deep invasion / symptom care or watching if unfit
 - *It depends on:* lump size and surface, suspected depth, scar or ulcer, biopsy grade, fitness, local expertise
 - *AI today:* Early research
@@ -573,7 +573,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat biopsies soon or keep the usual interval when Barrett's is indefinite for dysplasia?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* raise the acid drug and repeat biopsies in months / expert pathology review before deciding / resect a visible lump / usual surveillance interval
 - *It depends on:* second expert pathology review, active inflammation, acid drug dose and adherence, visible lump, segment length, p53 stain result
 - *AI today:* Early research
@@ -583,7 +583,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat again, change method or watch when Barrett's persists or returns after ablation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* control reflux and ablate again / switch to freezing treatment / resect the visible area / watch with biopsies
 - *It depends on:* site of the remaining tissue, current dysplasia grade, visible lump, number of sessions, reflux control on testing, life expectancy
 - *AI today:* Early research
@@ -593,7 +593,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Set the next endoscopy for Barrett's without dysplasia, or stop surveillance?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* three-year recall / five-year recall / early repeat after a poor exam / stop surveillance
 - *It depends on:* segment length, earlier biopsy results, quality of the last exam, age and life expectancy, fitness for treatment, patient preference
 - *AI today:* Early research
@@ -608,7 +608,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Watch, stop estrogen or remove a liver adenoma found on a scan?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop hormones and rescan in months / Resection / Embolization for bleeding / Biopsy when MRI is unclear
 - *It depends on:* size, sex, estrogen or anabolic steroid use, subtype features on MRI, bleeding or pain, pregnancy plans
 - *AI today:* Early research
@@ -624,7 +624,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which sampling next when brushings of a bile duct narrowing show no cancer?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* direct duct scope with biopsy / endoscopic ultrasound biopsy / repeat brushing plus forceps biopsy / surgery without tissue proof
 - *It depends on:* level of the narrowing, mass or lymph nodes on imaging, blood marker CA 19-9, IgG4 level, transplant or surgery candidate, tests already done
 - *AI today:* Early research
@@ -634,7 +634,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Plastic, covered metal or bare metal stent for a blocked lower bile duct?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* covered metal stent / bare metal stent for proven cancer / plastic stent as a short bridge
 - *It depends on:* cancer proven by tissue, benign cause possible, surgery date, life expectancy, gallbladder present, past stent failure
 - *AI today:* Early research
@@ -644,7 +644,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stent or operate when chronic pancreatitis narrows the bile duct?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* covered metal stent / several plastic stents / bypass or pancreas head surgery / watch liver tests when no symptoms
 - *It depends on:* jaundice or cholangitis, alkaline phosphatase trend, cancer excluded, pancreas head mass or stones, ability to return for stent care, surgical fitness
 - *AI today:* Early research
@@ -654,7 +654,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment for bile duct narrowing after a liver transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* ERCP with covered metal stent / ERCP with several plastic stents / drainage through the skin / surgical repair or repeat transplant
 - *It depends on:* narrowing at the join or in many ducts, liver artery open, duct-to-duct or bowel join, time since transplant, cholangitis, liver tests
 - *AI today:* Early research
@@ -669,7 +669,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who tracks when a temporary bile duct or pancreas stent must come out?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Book removal before discharge / Add to a stent register with reminders / Hand over in writing to the home hospital
 - *It depends on:* stent type, date placed, next procedure booked, symptoms of blockage, hospital where placed, contact details
 - *AI today:* Early research
@@ -683,7 +683,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 ERCP directly or MRI or endoscopic ultrasound first for a suspected bile duct stone?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ERCP directly / MRI bile duct imaging or endoscopic ultrasound first / Gallbladder surgery with duct imaging during it / Gallbladder surgery without duct tests when risk is low
 - *It depends on:* Bilirubin, duct diameter, stone seen on ultrasound, cholangitis, age, altered anatomy
 - *AI today:* Validated tools
@@ -693,7 +693,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Clear silent bile duct stones in a frail older adult, or leave them?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* ERCP and stone clearance / long-term stent / leave the stones with a plan for fever or jaundice
 - *It depends on:* past cholangitis or pancreatitis, liver tests, life expectancy, sedation risk, blood thinner use, patient wishes
 - *AI today:* Human judgment
@@ -703,7 +703,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Cut the bile duct sphincter for belly pain after gallbladder removal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat as gut-brain pain without ERCP / endoscopic ultrasound or MRI first / sphincter cut when the duct is wide and enzymes rise
 - *It depends on:* duct width, liver enzymes during pain, pain pattern, stone excluded by MRI or ultrasound, opioid use, pancreatitis risk
 - *AI today:* Early research
@@ -712,7 +712,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Do an ERCP now or delay for bile duct stones in a pregnant patient?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* ERCP now with little or no X-ray / MRI without contrast or endoscopic ultrasound first / supportive care and delay until safer
 - *It depends on:* cholangitis or pancreatitis, weeks of pregnancy, stone proven by ultrasound or MRI, bilirubin trend, fetal condition, obstetric support
 - *AI today:* Early research
@@ -722,7 +722,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which route to bile duct stones after gastric bypass surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* ultrasound-guided route through the old stomach / keyhole surgery-assisted ERCP / balloon-scope ERCP / drainage through the skin
 - *It depends on:* type of bypass and limb length, gallbladder still present, cholangitis, time since bypass, fear of weight regain, local expertise
 - *AI today:* Early research
@@ -732,7 +732,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which technique for a bile duct stone too large to pull out?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* large-balloon stretch after a sphincter cut / laser or shock wave through a duct scope / plastic stent and planned return / surgical duct clearance
 - *It depends on:* stone size against duct width, narrowing below the stone, clotting and blood thinners, infection, past failed attempts, gallbladder surgery planned
 - *AI today:* Early research
@@ -747,7 +747,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 When to start the second half of the bowel preparation for an early colonoscopy?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Very early that morning / Late the evening before / Move to a later appointment
 - *It depends on:* arrival time, travel time, fasting cutoff, past poor preparation, sleep and toilet access, diabetes drugs
 - *AI today:* Human judgment
@@ -757,7 +757,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which step when the patient keeps vomiting the bowel preparation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pause and restart slower with a nausea drug / Switch to another preparation / Stop and come in for assessment
 - *It depends on:* amount kept down, belly pain or swelling, dizziness, kidney or heart disease, stool color so far, hours until the test
 - *AI today:* Human judgment
@@ -766,7 +766,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give bowel preparation by nose tube when an inpatient can't drink enough?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Coach with split smaller amounts / Place a nose tube with the head raised / Postpone or choose another test
 - *It depends on:* swallowing safety, alertness, vomiting, blockage ruled out, varices or recent nose surgery, urgency of the test
 - *AI today:* Human judgment
@@ -780,7 +780,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Name repeated vomiting attacks as cannabis-related or as cyclic vomiting syndrome?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* label cannabis-related and support stopping / label cyclic vomiting and plan prevention / treat both while cannabis is stopped / look for another cause
 - *It depends on:* years and frequency of cannabis use, migraine history, length and timing of attacks, months free after stopping cannabis, well between attacks, pregnancy test
 - *AI today:* Early research
@@ -790,7 +790,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start daily prevention for cyclic vomiting, or treat attacks only?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* attack drugs only / tricyclic / topiramate / aprepitant
 - *It depends on:* attacks per year, emergency visits, QT interval, mood and suicide risk, kidney stones, pregnancy plans
 - *AI today:* Early research
@@ -800,7 +800,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug when standard anti-nausea drugs fail in a severe repeated-vomiting attack?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* haloperidol or droperidol / triptan or aprepitant / capsaicin cream on the abdomen / short-term benzodiazepine with fluids
 - *It depends on:* QT interval and potassium, cannabis use, migraine history, hours since onset, sedatives or opioids taken, pregnancy
 - *AI today:* Early research
@@ -815,7 +815,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test a well relative or a child with type 1 diabetes or Down syndrome for celiac disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood test now / Gene test first / Test only if symptoms appear / Repeat blood tests at intervals
 - *It depends on:* Closeness of the relative, age, growth and iron level, bone or fertility problems, past negative test date, family wishes
 - *AI today:* Early research
@@ -825,7 +825,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for celiac disease by gluten challenge or gene test when a patient already avoids gluten?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene test first to rule it out / Gluten challenge then blood tests and biopsy / Stay gluten-free without a diagnosis
 - *It depends on:* Weeks off gluten, severity of past reactions, past blood tests, family history, wish for a firm diagnosis, pregnancy or growth concerns
 - *AI today:* Early research
@@ -835,7 +835,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Diagnose celiac disease from blood tests alone, without a biopsy?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose without biopsy / Upper endoscopy with duodenal biopsies / Repeat serology on gluten / HLA testing
 - *It depends on:* Tissue transglutaminase level, endomysial antibody, age, IgA level, gluten intake, symptoms
 - *AI today:* Validated tools
@@ -845,7 +845,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start a gluten-free diet when celiac blood tests are positive but the biopsy is normal?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Expert review or repeat biopsies including the bulb / Keep eating gluten and recheck / Gluten-free diet with follow-up
 - *It depends on:* Antibody level and repeat result, endomysial antibody, number and site of biopsies, gluten eaten before the scope, symptoms or anemia, gene test
 - *AI today:* Early research
@@ -855,7 +855,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Use IgG tests or go to biopsy when low IgA makes the celiac blood test unreliable?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* IgG-based celiac tests then biopsy if positive / Biopsy straight away / Gene test to rule it out
 - *It depends on:* Total IgA level, strength of suspicion, age, gluten intake, infections suggesting wider antibody loss, anemia or weight loss
 - *AI today:* Early research
@@ -865,7 +865,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start budesonide for refractory celiac disease or look for lymphoma first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Open-capsule budesonide with nutrition support / CT or MRI plus capsule study before steroids / Refer to an expert center
 - *It depends on:* Lymphocyte type on flow and gene tests, weight loss or fever, albumin, pain or obstruction, bleeding, scan and capsule findings
 - *AI today:* Early research
@@ -875,7 +875,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which next step when symptoms continue on a gluten-free diet?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Dietitian review and gluten exposure tests / Repeat upper scope with biopsies / Tests for microscopic colitis, overgrowth and pancreas failure
 - *It depends on:* Proof of the first diagnosis, antibody trend, dietitian review, gluten peptides in stool or urine, weight loss, drugs such as olmesartan
 - *AI today:* Early research
@@ -890,7 +890,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Test for Hirschsprung disease or treat as ordinary constipation in a baby or child?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* rectal biopsy through surgical referral / contrast enema first / treat as functional and review / emergency care for bowel infection
 - *It depends on:* first stool passed after two days of life, swollen belly, green vomit, fever or explosive stool, poor growth, Down syndrome
 - *AI today:* Early research
@@ -900,7 +900,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test the pelvic floor before trying another laxative?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* pressure test with balloon expulsion then biofeedback if abnormal / one more laxative trial first / transit study when pelvic floor tests are normal
 - *It depends on:* straining or blocked feeling, need for hand help, rectal exam during push, laxatives tried, childbirth or nerve injury, prolapse
 - *AI today:* Early research
@@ -910,7 +910,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Clear hard impacted stool from below or above in an older adult?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* hand removal and a safe enema / polyethylene glycol by mouth or tube / CT and surgical review for blockage or perforation
 - *It depends on:* rigid or swollen belly, fever, stool felt in the rectum, vomiting or poor swallow, kidney or heart disease, blood thinner use
 - *AI today:* Early research
@@ -919,7 +919,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Refer for colon removal when slow-transit constipation resists all treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* more drug combinations and support / trial stoma first / colon removal with small bowel joined to rectum
 - *It depends on:* slow transit proven, pelvic floor problem excluded, stomach and small bowel function, pain or bloating as main complaint, mental health, drug combinations tried
 - *AI today:* Early research
@@ -929,7 +929,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug next when polyethylene glycol fails for chronic constipation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add senna or bisacodyl / linaclotide or plecanatide / prucalopride / lubiprostone
 - *It depends on:* stool form and frequency, pelvic floor problem, pain or bloating, constipating drugs, kidney disease, heart history
 - *AI today:* Early research
@@ -944,7 +944,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Biopsy, rescan soon or operate for a new mass in chronic pancreatitis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* endoscopic ultrasound biopsy / repeat pancreas-protocol scan within weeks / surgery without biopsy when suspicion is high
 - *It depends on:* weight loss or jaundice, blood marker CA 19-9, duct cut off at the mass, change from old scans, IgG4 level, fitness for surgery
 - *AI today:* Early research
@@ -954,7 +954,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order a stool elastase test or start enzymes at once for suspected fat malabsorption?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* stool elastase on a formed sample / start enzymes now when pancreas loss is proven / look for a bowel cause first
 - *It depends on:* known pancreas disease or surgery, weight loss, fatty stools, watery sample, diabetes, celiac or bowel disease
 - *AI today:* Early research
@@ -964,7 +964,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer surgery early or endoscopic treatment first for a painful blocked pancreatic duct?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* drainage or partial removal surgery / shock wave and endoscopic stone clearance / keep drug treatment and abstinence support
 - *It depends on:* stone size, number and site, duct width and strictures, months on opioids, fitness for surgery, portal vein clot, patient preference
 - *AI today:* Early research
@@ -974,7 +974,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove the whole pancreas with islet transplant for disabling chronic pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue medical and pain team care / drainage or partial removal / whole-pancreas removal with islet transplant
 - *It depends on:* inherited cause, failed drug and duct treatment, own insulin production, past pancreas surgery, opioid dependence, ability to manage diabetes
 - *AI today:* Human judgment
@@ -984,7 +984,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug step before opioids for painful chronic pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* acetaminophen or an anti-inflammatory with help to stop smoking and alcohol / add pregabalin or a nerve-pain antidepressant / antioxidant trial / short opioid trial with a stop date
 - *It depends on:* pain pattern and severity, blocked duct on imaging, alcohol and smoking, kidney and liver function, depression or poor sleep, current opioid use
 - *AI today:* Early research
@@ -999,7 +999,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start long-term antibiotics to prevent peritonitis in a patient with ascites?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Daily antibiotic / Short course during bleeding or hospital stay only / No preventive antibiotic
 - *It depends on:* past peritonitis, ascites protein level, creatinine and sodium, bilirubin, current gut bleeding, resistant germs or C. difficile
 - *AI today:* Early research
@@ -1009,7 +1009,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Tap the ascites on admission in a patient with cirrhosis, even without fever?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Diagnostic paracentesis now / Ultrasound-guided tap within hours / Start antibiotics first when a tap cannot be done safely
 - *It depends on:* New or worsening ascites, encephalopathy, kidney injury, abdominal pain, clotting concerns, GI bleeding
 - *AI today:* Early research
@@ -1020,7 +1020,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer a shunt (TIPS) or keep draining refractory ascites?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat large-volume paracentesis with albumin / TIPS / Transplant evaluation / Palliative drain
 - *It depends on:* Paracentesis frequency, MELD score and bilirubin, prior encephalopathy, heart function, age, transplant candidacy
 - *AI today:* Validated tools
@@ -1030,7 +1030,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Place a long-term abdominal drain for ascites near the end of life?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat taps in clinic / Long-term drain at home / Medicines only under hospice care
 - *It depends on:* life expectancy, tap frequency and travel burden, transplant and shunt ruled out, infection risk, home nursing, patient wishes
 - *AI today:* Human judgment
@@ -1040,7 +1040,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start antibiotics and albumin for suspected spontaneous bacterial peritonitis after the tap?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Third-generation cephalosporin plus albumin / Broad-spectrum antibiotic plus albumin / Antibiotic without albumin / Await culture
 - *It depends on:* Ascitic fluid neutrophil count, creatinine, bilirubin, recent antibiotic or hospital exposure, shock, prior prophylaxis
 - *AI today:* Early research
@@ -1050,7 +1050,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment for chest fluid from cirrhosis that keeps coming back?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat chest taps with salt limit and water pills / Shunt (TIPS) / Transplant evaluation / Tunneled chest catheter for comfort
 - *It depends on:* oxygen level and breathlessness, infected fluid, MELD score, past encephalopathy, heart function, transplant candidacy
 - *AI today:* Early research
@@ -1060,7 +1060,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment for low blood sodium in a patient with cirrhosis and ascites?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop water pills and limit water / IV albumin / Concentrated saline in ICU
 - *It depends on:* sodium level and speed of fall, seizures or drowsiness, volume status, water pills and laxatives, creatinine, days to transplant
 - *AI today:* Early research
@@ -1070,7 +1070,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give platelets or plasma before draining ascites in a patient with poor clotting tests?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Drain without blood products / Correct only a severe abnormality first / Delay and ask a blood specialist
 - *It depends on:* platelet count, INR, active bleeding, widespread clotting disorder signs, kidney failure, ultrasound view
 - *AI today:* Human judgment
@@ -1080,7 +1080,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give IV albumin when a tap removes five liters or less?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No albumin / Give albumin / Remove less fluid today
 - *It depends on:* volume removed, blood pressure, creatinine, blood sodium, infected fluid, lung congestion
 - *AI today:* Early research
@@ -1090,7 +1090,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop the beta-blocker, the water pills or both when blood pressure or kidney function falls in ascites?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop water pills and keep the beta-blocker / Lower the beta-blocker, or band varices instead / Stop both, give albumin and look for infection
 - *It depends on:* systolic blood pressure, creatinine change, blood sodium and potassium, new infection or bleeding, recent variceal bleed, banding possible
 - *AI today:* Early research
@@ -1100,7 +1100,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Bring forward a booked ascites drainage when the patient calls with a tight belly?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Drain today / Send to the emergency department / Keep the booked slot with advice
 - *It depends on:* days since last drainage, fever or belly pain, breathlessness, confusion, urine output, next free slot
 - *AI today:* Early research
@@ -1109,7 +1109,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Change the water pills after this week's weight and blood tests in cirrhosis?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise the dose / Keep the dose / Lower or hold and recheck within days
 - *It depends on:* weight change, leg swelling, sodium, potassium, creatinine, dizziness or cramps
 - *AI today:* Early research
@@ -1124,7 +1124,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Does this live colonoscopy image contain a possible polyp the endoscopist should inspect?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Stop and inspect the flagged area / Continue withdrawal
 - *It depends on:* Lesion shape and surface, bowel prep quality, location, white-light mode, mucosal inflammation, withdrawal speed
 - *AI today:* Authorized product, such as GI Genius
@@ -1134,7 +1134,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat as serrated polyposis when many serrated polyps have been found over time?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* clear all polyps then frequent colonoscopy / keep the usual polyp interval / gene testing when another syndrome fits / surgery when polyps cannot be cleared
 - *It depends on:* lifetime number of serrated polyps, size and location, polyps near the rectum only, adenoma count, family history, expert pathology review
 - *AI today:* Early research
@@ -1144,7 +1144,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove a large flat colon polyp piecemeal, en bloc or by surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer to an expert center for piecemeal endoscopic resection / En bloc submucosal dissection / Surgical resection / Leave it when life expectancy is short
 - *It depends on:* Size, surface pattern, signs of deep invasion, location, prior attempts, surgical fitness and life expectancy
 - *AI today:* Early research
@@ -1154,7 +1154,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove again by scope, refer or operate when polyp tissue returns at the scar?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat endoscopic removal / refer to an expert endoscopy center / full-thickness removal / bowel surgery
 - *It depends on:* size of regrowth, scarring, biopsy result, number of past attempts, location, surgical fitness
 - *AI today:* Early research
@@ -1164,7 +1164,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Remove or leave a tiny growth flagged by computer detection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* cold snare removal and pathology / photograph and leave a clearly harmless rectal growth / leave a false alert
 - *It depends on:* size, surface pattern, rectal or higher location, confidence of optical diagnosis, bleeding risk, past polyps
 - *AI today:* Validated tools
@@ -1174,7 +1174,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 When should the next colonoscopy be after polyp removal?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Within 6 months / 1 year / 3 to 5 years / 7 to 10 years
 - *It depends on:* Number and size of polyps, histology, complete or piecemeal removal, bowel prep quality, family history, age
 - *AI today:* Validated tools
@@ -1184,7 +1184,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who tells the patient the polyp result and sets the recall date?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Endoscopist calls the patient / Nurse sends a letter with the recall date / Clinic visit for cancer or an unclear result
 - *It depends on:* pathology result, number and size of polyps, bowel preparation quality, cancer found or not, family doctor named, portal use
 - *AI today:* Early research
@@ -1198,7 +1198,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Refer for genetic testing for hereditary colorectal cancer?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Genetics referral with multigene panel test / Tumor testing first / No testing
 - *It depends on:* Age at diagnosis, family history of colorectal and endometrial cancer, polyp count, tumor mismatch repair result, PREMM5 score
 - *AI today:* Validated tools
@@ -1208,7 +1208,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start colonoscopy screening early in an adult with cystic fibrosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* colonoscopy at the early cystic fibrosis age / start sooner after transplant / stool test when colonoscopy is refused or unsafe / defer
 - *It depends on:* age, organ transplant, bowel symptoms, past polyps, bowel cleansing needs, lung health and life expectancy
 - *AI today:* Early research
@@ -1217,7 +1217,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop screening or polyp surveillance colonoscopy in an older adult?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue / Stop / Switch to stool test for screening only / Shared decision visit
 - *It depends on:* Age, life expectancy, prior screening results, highest-risk polyp found, frailty, patient values
 - *AI today:* Validated tools
@@ -1227,7 +1227,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat or look elsewhere when colonoscopy is normal after a positive stool test?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* return to routine interval / early repeat when the exam was poor / upper endoscopy for iron lack or symptoms
 - *It depends on:* bowel preparation quality, colon fully seen, type of stool test, iron deficiency, upper gut symptoms, family history
 - *AI today:* Early research
@@ -1242,7 +1242,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat new ulcers in the last small bowel loop as Crohn's disease, or rule out look-alikes first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as Crohn's disease / Stop anti-inflammatory pills and repeat the scope / Send tissue and chest imaging for tuberculosis before any steroid
 - *It depends on:* Anti-inflammatory pill use, tuberculosis exposure and test result, granulomas or caseation on biopsy, ulcer pattern and length on scan, symptom duration, perianal disease
 - *AI today:* Early research
@@ -1252,7 +1252,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start IV steroids or call the surgeon first for acute bowel obstruction in Crohn's disease?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Bowel rest, tube drainage and IV steroids with surgical review / Bowel rest and drainage without steroids / Urgent surgery
 - *It depends on:* Signs of strangulation or perforation, active inflammation on CT, abscess on CT, widened bowel above the narrowing, C-reactive protein, earlier resections
 - *AI today:* Early research
@@ -1262,7 +1262,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Drain, give antibiotics alone or operate for an abscess in Crohn's disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Needle drainage plus antibiotics / Antibiotics alone with early repeat scan / Urgent surgery plus antibiotics
 - *It depends on:* Abscess size and safe needle route, signs of sepsis, free perforation, narrowing or fistula nearby, steroid or biologic use, nutrition
 - *AI today:* Early research
@@ -1272,7 +1272,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Intensify drugs, balloon dilate or operate for a symptomatic Crohn's narrowing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start or optimize an advanced drug / Balloon dilation by scope plus drug treatment / Refer for resection or widening surgery
 - *It depends on:* Inflammation in the wall on scan, length of narrowing, widened bowel above it, reach by scope, abscess or fistula next to it, earlier dilation or surgery
 - *AI today:* Early research
@@ -1282,7 +1282,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start an advanced therapy early rather than steroids alone in new Crohn's disease?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Early anti-TNF with or without immunomodulator / Anti-interleukin-23 or other biologic / Steroid course with close review / Early ileocecal resection for limited disease
 - *It depends on:* Age at onset, disease extent, perianal or penetrating disease, deep ulcers, smoking, infection and cancer history
 - *AI today:* Early research
@@ -1292,7 +1292,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat mild Crohn's disease limited to a short segment, or watch it closely?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short ileal-release budesonide course then reassess / No drug with planned calprotectin and repeat scope / Crohn's exclusion diet with dietitian review / Advanced drug because of high-risk features
 - *It depends on:* Ulcer depth on scope, age at diagnosis, length and site of disease, perianal disease or narrowing, calprotectin and C-reactive protein, patient preference
 - *AI today:* Early research
@@ -1302,7 +1302,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Use exclusive liquid nutrition instead of steroids to induce remission in a child with Crohn's?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exclusive liquid nutrition / Partial liquid nutrition with the Crohn's exclusion diet / Steroids / Early anti-TNF
 - *It depends on:* Growth and puberty stage, disease location, perianal disease, ability to tolerate formula, severity, deep ulcers
 - *AI today:* Early research
@@ -1312,7 +1312,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which advanced drug first for moderate to severe Crohn's disease in this adult?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab or adalimumab / Risankizumab, guselkumab or mirikizumab / Ustekinumab or vedolizumab / Upadacitinib when an anti-TNF failed or is unsuitable
 - *It depends on:* Fistula or perianal disease, earlier advanced drugs, infection and cancer history, heart failure or nerve disease, joint or skin disease, pregnancy plans
 - *AI today:* Early research
@@ -1322,7 +1322,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment once a complex perianal Crohn's fistula is drained?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab with antibiotics and a seton / Another advanced drug with a seton / Surgical closure once the rectum is healed / Diverting stoma for uncontrolled disease
 - *It depends on:* Undrained pus on pelvic MRI, seton in place, rectal inflammation, earlier anti-TNF and drug level, bowel control, wish to avoid a stoma
 - *AI today:* Early research
@@ -1332,7 +1332,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Add a thiopurine or methotrexate when starting infliximab for Crohn's disease, or use it alone?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab plus thiopurine / Infliximab plus methotrexate / Infliximab alone with drug level checks
 - *It depends on:* Antibodies to an earlier anti-TNF, age and sex, Epstein-Barr virus status, thiopurine enzyme gene result, pregnancy plans, past thiopurine use
 - *AI today:* Early research
@@ -1342,7 +1342,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Change treatment for ulcers still seen on scope when a Crohn's patient feels well?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise the dose or optimize by drug level / Switch drug class / Continue and repeat calprotectin and scope
 - *It depends on:* Ulcer size and extent, calprotectin and C-reactive protein, drug level and antibodies, months on current drug, healing on scan, options left
 - *AI today:* Early research
@@ -1352,7 +1352,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Step up treatment for slow growth in a child with Crohn's disease who has few symptoms?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start or optimize an anti-TNF or ustekinumab / Liquid nutrition course with dietitian / Repeat scope and scan before changing drugs / Refer to endocrinology when inflammation is controlled
 - *It depends on:* Growth speed over time, puberty stage, bone age, calprotectin and scope findings, steroid exposure, food intake
 - *AI today:* Early research
@@ -1362,7 +1362,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop the anti-TNF, stop the thiopurine or keep both in long steroid-free Crohn's remission?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep both / Stop the thiopurine only / Stop the anti-TNF with close calprotectin checks
 - *It depends on:* Healing on scope and scan, calprotectin, years in remission, earlier surgery or fistula, age and lymphoma risk, drug levels
 - *AI today:* Early research
@@ -1372,7 +1372,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Try another class, combine two advanced drugs or operate after two classes fail in Crohn's disease?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch to an unused class / Combine two advanced drugs at an expert center / Resect limited disease then prevent return / Enter a clinical trial
 - *It depends on:* Active inflammation proven, reason each drug failed, drug levels, short removable segment, infection risk, trial access
 - *AI today:* Early research
@@ -1382,7 +1382,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start a biologic after Crohn's bowel resection or wait for colonoscopy at 6 to 12 months?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start anti-TNF or vedolizumab early / Colonoscopy at 6 to 12 months then decide / Observe
 - *It depends on:* Smoking, penetrating disease, prior resections, residual disease, prior biologic failure, perianal disease
 - *AI today:* Early research
@@ -1397,7 +1397,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Add palliative care now for decompensated cirrhosis, even while transplant is being considered?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Add palliative care alongside liver care / Liver team leads the goals talk and symptom care / Hospice referral when transplant is ruled out and wanted care is comfort
 - *It depends on:* symptoms such as pain, itch or cramps, hospital stays this year, MELD score, transplant status, caregiver strain, patient goals
 - *AI today:* Human judgment
@@ -1407,7 +1407,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which follow-up before a patient leaves hospital after decompensated cirrhosis?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clinic visit and blood tests within a week / Nurse calls plus a booked day-unit tap / Home nursing or a care facility / Stay until safe follow-up is arranged
 - *It depends on:* cause of admission, creatinine and sodium trend, confusion and caregiver support, need for repeat taps, new water pill or lactulose dose, travel and phone access
 - *AI today:* Early research
@@ -1421,7 +1421,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give antibiotics or treat without them for mild acute diverticulitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotic with review in days / Oral antibiotic at home / Admit for IV antibiotic and repeat imaging
 - *It depends on:* abscess or perforation on CT, fever and white cell count, immune suppression, frailty and other illness, ability to drink and return, pregnancy
 - *AI today:* Early research
@@ -1437,7 +1437,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for H. pylori or go straight to endoscopy for new upper abdominal pain?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Noninvasive H. pylori test and treat / Endoscopy / Trial of acid suppression
 - *It depends on:* Age, alarm features, family history of gastric cancer, NSAID use, country of birth
 - *AI today:* Early research
@@ -1447,7 +1447,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment next for functional dyspepsia when an acid drug has not helped?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-dose tricyclic / prokinetic drug / psychological therapy / stop drugs and use diet and reassurance
 - *It depends on:* pain or fullness as main symptom, H. pylori result, anxiety or depression, QT interval, age and other drugs, constipation
 - *AI today:* Early research
@@ -1462,7 +1462,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which emergency goes to the endoscopy room first tonight?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Go first now / Go next after stabilizing / Wait for the morning list
 - *It depends on:* bleeding and blood pressure, food stuck and drooling, infected blocked duct, airway protected or not, fasting state, staff and room free
 - *AI today:* Human judgment
@@ -1476,7 +1476,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Call belly pain after colonoscopy a burn syndrome, trapped gas or a perforation?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* CT now / surgery now for peritonitis / bowel rest, antibiotics and observation / discharge with return advice
 - *It depends on:* heat used and polyp site, hours since the procedure, fever and pulse, rigid abdomen, free air or fluid on CT, white cell count
 - *AI today:* Early research
@@ -1486,7 +1486,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Close a hole noticed during endoscopy through the scope, or stop and call surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* endoscopic closure with antibiotics and surgical review / surgery now / stent when closure is not possible
 - *It depends on:* seen at once or later, size and site, blood pressure, belly signs, bowel cleanliness, skill and devices on hand
 - *AI today:* Early research
@@ -1496,7 +1496,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Repeat colonoscopy or watch when bleeding starts days after polyp removal?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* admit and watch / repeat colonoscopy with clip or heat / CT angiography and embolization if unstable / home with return advice if stopped
 - *It depends on:* blood pressure and pulse, still bleeding now, polyp size and removal method, blood thinner use, hemoglobin fall, days since the procedure
 - *AI today:* Early research
@@ -1506,7 +1506,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Repeat the endoscopy, embolize or watch when bleeding follows a bile duct sphincter cut?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* support and watch / repeat endoscopy with injection, heat or clip / covered metal stent / catheter embolization
 - *It depends on:* blood pressure and transfusions, hours since ERCP, blood thinner and clotting, cholangitis or blocked duct, earlier hemostasis, bypass anatomy
 - *AI today:* Early research
@@ -1520,7 +1520,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Do this endoscopy in an outpatient center, or in a hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Outpatient center / Hospital outpatient unit / Hospital with an anesthesia team
 - *It depends on:* sleep apnea and body size, heart or lung disease, past sedation trouble, large polyp expected, blood thinner, home support
 - *AI today:* Early research
@@ -1529,7 +1529,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which patients get the limited anesthesia-supported endoscopy slots?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Anesthesia slot / Nurse-given sedation slot / No sedation or light sedation by choice
 - *It depends on:* sleep apnea, opioid or sedative use, past failed sedation, length of the procedure, aspiration risk, heart or lung disease
 - *AI today:* Early research
@@ -1538,7 +1538,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Go ahead with sedated endoscopy when the patient has eaten or drunk too late?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Delay some hours today / Rebook / Go ahead with a protected airway
 - *It depends on:* what was taken and when, urgency, slow stomach emptying, GLP-1 drug use, sedation depth, room time later today
 - *AI today:* Human judgment
@@ -1547,7 +1547,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Go ahead when a patient arrives for sedated endoscopy without an escort home?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Do it without sedation / Wait for an escort or arranged medical ride / Rebook
 - *It depends on:* sedation planned, who can be called, urgency, distance and transport, living alone, unit observation space
 - *AI today:* Human judgment
@@ -1556,7 +1556,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Go ahead, change the test or postpone when a patient is high risk for sedation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* anesthesia team with airway plan / unsedated or thin-scope exam / imaging or stool test instead / postpone and treat the risk
 - *It depends on:* urgency of the endoscopy, heart and lung reserve, airway and sleep apnea, recent food or GLP-1 drug, frailty, likely effect on care
 - *AI today:* Early research
@@ -1565,7 +1565,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Standard or intensified bowel preparation before this colonoscopy?**
 
-- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Dose and deliver · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Low-volume split-dose prep / Extended or higher-volume prep / Same-day prep for an afternoon slot / Add low-residue diet and navigator calls
 - *It depends on:* Prior poor prep, constipation, opioid or GLP-1 drug use, diabetes, kidney or heart disease, appointment time
 - *AI today:* Validated tools
@@ -1575,7 +1575,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop or continue a blood thinner before endoscopy with possible polyp removal?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue / Hold without bridging / Hold with bridging / Defer elective procedure
 - *It depends on:* Drug and last dose, procedure bleeding risk, valve or recent stent, stroke risk, kidney function
 - *AI today:* Early research
@@ -1585,7 +1585,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop the second antiplatelet drug or postpone endoscopy after a recent coronary stent?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* postpone a non-urgent procedure / hold the second drug and keep aspirin / go ahead on both drugs / diagnostic exam now and remove polyps later
 - *It depends on:* weeks since the stent, stent reason and site, bleeding risk of the procedure, urgency, blood thinner use, cardiologist advice
 - *AI today:* Early research
@@ -1595,7 +1595,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Continue, clean more or rebook when bowel preparation is poor on the day?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wash and continue / more preparation and scope the same or next day / rebook with a changed preparation / switch to another test
 - *It depends on:* area that can be seen, reason for the exam, time of last dose, positive stool test, constipation or opioid use, travel and support
 - *AI today:* Early research
@@ -1605,7 +1605,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop the colonoscopy when a lightly sedated patient asks to stop?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop and withdraw now / Pause and relieve pain and ask again / Finish only the urgent safety step and then stop
 - *It depends on:* how clearly the patient asks, sedation depth, wishes agreed beforehand, pain cause, step in progress, safe exit point
 - *AI today:* Human judgment
@@ -1619,7 +1619,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who should be moved up the colonoscopy waiting list this week?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Move to the next two weeks / Keep the booked date / Ask a clinician to review the referral
 - *It depends on:* positive stool test and date, bleeding, low iron, weight loss, family risk, days waiting
 - *AI today:* Early research
@@ -1628,7 +1628,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Who should be offered an endoscopy slot cancelled at short notice?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Offer to the most urgent ready patient / Offer a test needing no bowel preparation / Hold the slot for an inpatient
 - *It depends on:* urgency, bowel preparation possible in time, blood thinner plan, escort available, distance, sedation type
 - *AI today:* Early research
@@ -1637,7 +1637,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Chase, rebook or close a surveillance colonoscopy the patient did not attend?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and rebook now / Send a letter and alert the family doctor / Ask a clinician whether it is still needed
 - *It depends on:* reason for the test, last findings, years overdue, age and health, contact attempts, reason for missing
 - *AI today:* Early research
@@ -1651,7 +1651,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Take biopsies when the esophagus looks normal in a patient with food sticking?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* biopsies at several levels now / no biopsies when another cause is clear / stop the acid drug and scope again with biopsies
 - *It depends on:* past food impaction, asthma or other allergy, age, acid drug or steroid use now, other cause seen, clotting risk
 - *AI today:* Early research
@@ -1661,7 +1661,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Move to dupilumab or try another step when swallowed steroids fail in eosinophilic esophagitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* correct technique or change steroid form / dupilumab / elimination diet / dilation plus a new anti-inflammatory treatment
 - *It depends on:* how the steroid is taken, current biopsy count, narrowing on endoscopy, asthma or eczema, age and weight, coverage
 - *AI today:* Early research
@@ -1671,7 +1671,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment for eosinophilic esophagitis, and does a narrowing need stretching as well?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Proton pump inhibitor or swallowed steroid / Elimination diet / Dupilumab / Endoscopic dilation plus anti-inflammatory treatment
 - *It depends on:* stricture or narrow esophagus on endoscopy, prior treatment response, age and weight, asthma or eczema, ability to follow a diet, growth in a child
 - *AI today:* Early research
@@ -1682,7 +1682,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Continue, lower or stop treatment once eosinophilic esophagitis has healed?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue the same treatment / lower to the least that keeps healing / switch treatment for side effects / stop with a planned recheck
 - *It depends on:* latest biopsies, earlier relapse off treatment, narrowing, yeast infection or low cortisol, growth in a child, patient preference
 - *AI today:* Early research
@@ -1692,7 +1692,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat endoscopy to check healing when eosinophilic esophagitis symptoms are gone?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* endoscopy with biopsies / less invasive cell or office test where available / follow symptoms only
 - *It depends on:* time since treatment change, earlier narrowing, foods still avoided or chewed long, child or adult, earlier mismatch of symptoms and biopsies
 - *AI today:* Early research
@@ -1707,7 +1707,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Biopsy the liver or rely on blood and stiffness tests before drug treatment for fatty liver inflammation?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Treat on noninvasive tests / Add a second noninvasive test / Liver biopsy
 - *It depends on:* liver stiffness, blood fibrosis score, agreement between tests, platelet count, other liver disease suspected, active alcohol use
 - *AI today:* Validated tools
@@ -1717,7 +1717,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order an alcohol blood marker when drinking history and fatty liver tests do not fit?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Questionnaire alone / Add a blood or urine alcohol marker with consent / Ask again and involve family
 - *It depends on:* reported drinks per week, enzyme ratio, red cell size, planned drug or surgery, patient consent, past alcohol disorder
 - *AI today:* Early research
@@ -1727,7 +1727,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Refer to hepatology after a raised FIB-4 score in fatty liver disease?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat FIB-4 in 1 to 3 years / Elastography or blood fibrosis test / Refer to hepatology
 - *It depends on:* FIB-4 value, age, liver stiffness, diabetes, platelet count, alcohol intake
 - *AI today:* Validated tools
@@ -1737,7 +1737,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer weight-loss surgery to a patient with obesity and cirrhosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Weight-loss drug first / Surgery at a center with liver expertise / Surgery at or after transplant / No surgery
 - *It depends on:* decompensation, varices or high portal pressure, BMI and diabetes, alcohol intake, transplant candidacy, center experience
 - *AI today:* Early research
@@ -1747,7 +1747,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start resmetirom or semaglutide for fatty liver inflammation with scarring?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Resmetirom / Semaglutide / Lifestyle and metabolic care only / Trial referral
 - *It depends on:* Fibrosis stage, cirrhosis excluded, diabetes and weight, alcohol intake, gallbladder disease or pancreatitis, statin use
 - *AI today:* Early research
@@ -1757,7 +1757,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Continue, change or stop a fatty liver drug after a year when tests have barely improved?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue and retest / Switch drug class / Stop and focus on weight and metabolic care
 - *It depends on:* change in liver enzymes and stiffness, weight change, side effects or gallstones, missed doses, new cirrhosis, alcohol intake
 - *AI today:* Early research
@@ -1772,7 +1772,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Admit this gut bleed to ICU, a step-down unit or the ward?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU / Step-down unit / Ward with frequent checks
 - *It depends on:* blood pressure and pulse, hemoglobin fall, ongoing bleeding, cirrhosis, age and other illness, scope timing
 - *AI today:* Early research
@@ -1781,7 +1781,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 When can a patient eat after endoscopy for a bleeding ulcer?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Clear fluids today / Soft food today / Wait a day before eating
 - *It depends on:* ulcer appearance, treatment given, chance of repeat scope, nausea, alertness after sedation, diabetes
 - *AI today:* Human judgment
@@ -1790,7 +1790,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 How often to repeat the blood count once gut bleeding seems to have stopped?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every six to eight hours / Once or twice a day / Only for new signs
 - *It depends on:* last stool color, pulse and blood pressure, scope findings, last transfusion, heart disease, blood thinner restarted
 - *AI today:* Early research
@@ -1799,7 +1799,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Call the endoscopist back tonight when black stools continue after ulcer treatment?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call now / Repeat the blood count and review within two hours / Watch for expected old blood
 - *It depends on:* pulse and blood pressure, hemoglobin trend, fresh blood or old, hours since endoscopy, ulcer appearance, blood thinner on board
 - *AI today:* Early research
@@ -1813,7 +1813,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for H. pylori in an adult who has no ulcer or indigestion?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* stool or breath test / endoscopy with biopsies / no test
 - *It depends on:* parent or sibling with stomach cancer, infected household member, birth region, low platelets, unexplained iron deficiency, long-term aspirin or anti-inflammatory use
 - *AI today:* Early research
@@ -1823,7 +1823,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for antibiotic resistance or treat again without it after two failed H. pylori courses?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* resistance test on stool or biopsy, then matched drugs / unused regimen without testing / check penicillin allergy first / stop treating after shared discussion
 - *It depends on:* regimens already used, doses missed, penicillin allergy, stool or biopsy resistance testing available, ulcer or cancer risk, QT interval
 - *AI today:* Early research
@@ -1833,7 +1833,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Do the H. pylori breath or stool test today when an acid drug is still being taken?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Test today and trust only a positive / Stop the drug and rebook / Bridge with an H2 blocker or antacid and rebook
 - *It depends on:* days since last acid drug, recent antibiotics, recent bleeding ulcer, symptoms if stopped, first test or cure check, travel
 - *AI today:* Human judgment
@@ -1842,7 +1842,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat H. pylori found by chance in a child without an ulcer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no treatment after discussion / treat by resistance result / wait for resistance testing first
 - *It depends on:* reason for the endoscopy, resistance test result, relative with stomach cancer, age, likely adherence, family preference
 - *AI today:* Early research
@@ -1852,7 +1852,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which H. pylori regimen for this adult, as a first course or after a failed course?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Optimized bismuth quadruple therapy / Rifabutin triple therapy / Vonoprazan with amoxicillin / Susceptibility-guided therapy
 - *It depends on:* Previous regimens and antibiotics, penicillin allergy status, macrolide exposure, susceptibility test result, QT risk and drug interactions, adherence
 - *AI today:* Early research
@@ -1862,7 +1862,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test, and when, to confirm that H. pylori is cured?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* stool antigen or breath test after a drug-free gap / biopsies at a planned endoscopy / delay the test because the acid drug cannot stop
 - *It depends on:* days since antibiotics, acid drug use, safe to stop the acid drug, recent ulcer bleed, repeat endoscopy already planned
 - *AI today:* Early research
@@ -1877,7 +1877,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat mild confusion from cirrhosis at home, or bring the patient in?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust lactulose at home with a call within a day / Same-day clinic exam and blood tests / Emergency department or admission now
 - *It depends on:* able to swallow and rouse easily, black stool or fever, fall or head injury, bowel movements per day, new sedative or opioid, reliable caregiver
 - *AI today:* Early research
@@ -1886,7 +1886,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for hidden encephalopathy in a patient with cirrhosis who seems well?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Bedside test and give lactulose if abnormal / Lactulose trial without testing / No test, ask again at each visit
 - *It depends on:* falls or minor crashes, driving or safety-critical job, sleep change, caregiver report, vision and schooling, past episode
 - *AI today:* Validated tools
@@ -1896,7 +1896,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat confusion in cirrhosis as hepatic encephalopathy or look for another cause first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Lactulose and precipitant search / Urgent head CT / Airway protection in ICU
 - *It depends on:* Prior episodes, infection or bleeding, focal signs or fall, sodium and glucose, sedative or alcohol use, response to lactulose
 - *AI today:* Early research
@@ -1906,7 +1906,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which next step when confusion keeps returning after a shunt (TIPS)?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat triggers and optimize drugs / Narrow or close the shunt / Block a large natural shunt found on CT / Transplant evaluation
 - *It depends on:* missed lactulose or rifaximin, trigger such as infection or constipation, reason the shunt was placed, shunt width and pressure, other large natural shunts on CT, MELD score, transplant candidacy
 - *AI today:* Early research
@@ -1915,7 +1915,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give lactulose by mouth, nose tube or enema to a drowsy patient with cirrhosis?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* By mouth with supervision / By nose tube / By enema
 - *It depends on:* alertness and gag, swallowing test, recent banding or varices, bowel blockage, staff available, airway plan
 - *AI today:* Human judgment
@@ -1924,7 +1924,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Add rifaximin after an encephalopathy episode in a patient already taking lactulose?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add rifaximin / Adjust lactulose and treat the trigger only / Look for a large side vein before adding drugs
 - *It depends on:* bowel movements per day, missed doses, trigger such as infection or bleeding, earlier episodes, shunt present, insurance cover
 - *AI today:* Early research
@@ -1934,7 +1934,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Raise, lower or hold the next lactulose dose from today's stool count?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise or repeat sooner / Keep the same / Lower or hold and replace fluid
 - *It depends on:* stools in the past day, alertness, stool consistency, sodium and kidney function, belly swelling, intake
 - *AI today:* Early research
@@ -1949,7 +1949,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give antiviral prophylaxis before immune-suppressing drugs in current or past hepatitis B?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start entecavir or tenofovir prophylaxis / Monitor DNA and enzymes every 1 to 3 months
 - *It depends on:* Surface antigen, core antibody, viral DNA, drug class such as anti-CD20, steroid dose and duration, liver enzymes
 - *AI today:* Early research
@@ -1960,7 +1960,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start an antiviral tonight for a severe hepatitis B flare with jaundice?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start entecavir or tenofovir now and call a transplant center / Supportive care with labs every day / Wait for the viral DNA level
 - *It depends on:* INR and bilirubin, confusion, recent antiviral or chemotherapy stop, new infection or flare, delta co-infection, distance to transplant center
 - *AI today:* Early research
@@ -1970,7 +1970,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start antiviral treatment or monitor in chronic hepatitis B?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start entecavir or tenofovir / Monitor every 3 to 6 months / Assess fibrosis first
 - *It depends on:* Viral DNA level, ALT, fibrosis stage, age and e-antigen status, family history of liver cancer, pregnancy
 - *AI today:* Early research
@@ -1981,7 +1981,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start bulevirtide for chronic hepatitis delta in a patient with hepatitis B?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Bulevirtide with hepatitis B antiviral if needed / Pegylated interferon / Hepatitis B antiviral and monitoring only / Transplant evaluation
 - *It depends on:* delta virus RNA, liver enzymes, Child-Pugh class, daily injection feasible, risk of sudden stopping, HIV co-infection
 - *AI today:* Early research
@@ -1991,7 +1991,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop the antiviral after years of undetectable hepatitis B virus?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue long term / Stop after surface antigen loss / Planned stop with close monitoring if no cirrhosis
 - *It depends on:* surface antigen lost or not, e-antigen status, cirrhosis or past liver failure, years undetectable, ability to attend checks, delta or HIV co-infection
 - *AI today:* Early research
@@ -2006,7 +2006,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start simplified hepatitis C treatment now, or refer to a specialist?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Same-day start before all results are back / Simplified primary care treatment after baseline tests / Specialist-directed regimen / Shared decision on treating during or after pregnancy
 - *It depends on:* Cirrhosis or decompensation, prior treatment, hepatitis B or HIV, drug interactions, pregnancy, risk of loss to follow-up
 - *AI today:* Early research
@@ -2017,7 +2017,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat hepatitis C before or after transplant in decompensated cirrhosis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat now without a protease inhibitor / Transplant first, then treat / Treat and re-evaluate need for transplant
 - *It depends on:* MELD score, expected wait, liver cancer, eGFR, willingness to accept an infected donor liver, ascites and encephalopathy
 - *AI today:* Early research
@@ -2027,7 +2027,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat hepatitis C in a child from age three now, or wait until older?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat now / Wait with yearly checks / Refer to a pediatric liver center first
 - *It depends on:* child's age and ability to swallow pills or pellets, genotype, liver scarring, drug interactions, other illness such as cancer or HIV, insurance cover
 - *AI today:* Early research
@@ -2037,7 +2037,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment after a first hepatitis C drug course has failed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sofosbuvir, velpatasvir and voxilaprevir / Glecaprevir and pibrentasvir with sofosbuvir and ribavirin / Repeat the first course for new infection
 - *It depends on:* earlier drugs and missed doses, relapse or new infection, genotype, cirrhosis or decompensation, eGFR, resistance test
 - *AI today:* Early research
@@ -2047,7 +2047,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Continue, extend or restart hepatitis C tablets after missed days?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue and finish as planned / Continue and extend / Stop and refer for a new plan
 - *It depends on:* days missed in a row, week of treatment, cirrhosis, virus type, past treatment, virus level now
 - *AI today:* Human judgment
@@ -2057,7 +2057,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which people with untreated hepatitis C should be called back first?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Call this week / Message and book a treatment visit / Repeat the virus test first
 - *It depends on:* scarring score, date of last virus test, pregnancy plans, drug use risk, cover in place, working contact details
 - *AI today:* Early research
@@ -2071,7 +2071,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give albumin for a day, or start a vasoconstrictor now, for kidney injury in cirrhosis with ascites?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Albumin and recheck at 24 hours / Balanced salt fluid for true volume loss / Vasoconstrictor now / Stop fluids and remove excess fluid
 - *It depends on:* volume status and lung edema, creatinine rise, recent bleeding or large tap, infection, urine sediment and protein, oxygen saturation
 - *AI today:* Early research
@@ -2081,7 +2081,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give terlipressin or another vasoconstrictor once hepatorenal syndrome is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Terlipressin with albumin / Norepinephrine in ICU / Midodrine plus octreotide / No vasoconstrictor
 - *It depends on:* oxygen saturation, creatinine level, heart or limb or gut ischemia, ICU bed, severity of multi-organ failure, transplant listing
 - *AI today:* Early research
@@ -2091,7 +2091,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer dialysis for hepatorenal syndrome when transplant is not an option?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Time-limited dialysis trial / No dialysis, comfort-focused care / Second transplant center opinion first
 - *It depends on:* MELD score, reversible trigger, chance of later transplant, blood pressure tolerance, patient goals, expected time to live
 - *AI today:* Human judgment
@@ -2101,7 +2101,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Continue, raise or stop terlipressin when creatinine has not fallen as hoped?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise the dose / Continue the same dose / Stop and plan dialysis or comfort care
 - *It depends on:* creatinine change from baseline, days on treatment, oxygen saturation, chest or belly or limb pain, volume overload, transplant date
 - *AI today:* Early research
@@ -2116,7 +2116,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Add a biologic to prevent colitis returning when a checkpoint inhibitor is restarted?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Restart with vedolizumab or infliximab cover / Restart alone with close checks / Do not restart
 - *It depends on:* Severity of first colitis, healing on scope or calprotectin, drug class to be restarted, biologic needed before, cancer response so far, other treatment options
 - *AI today:* Early research
@@ -2126,7 +2126,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scope before treating new diarrhea on a checkpoint inhibitor, or start steroids now?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Infection tests plus early sigmoidoscopy with biopsies / Start steroids and scope within days / Supportive care and calprotectin for mild symptoms / CT first for severe pain
 - *It depends on:* Stools per day over usual, blood or fever, C. difficile and stool infection tests, calprotectin, single or combined immunotherapy, abdominal pain on exam
 - *AI today:* Early research
@@ -2136,7 +2136,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Choose infliximab or vedolizumab for immunotherapy colitis that resists steroids?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab / Vedolizumab / JAK inhibitor or stool microbe transplant at an expert center after both fail / Surgery for perforation
 - *It depends on:* Deep ulcers on scope, liver inflammation from the same drug, active infection, speed of decline, other organs affected, cancer type and plan
 - *AI today:* Early research
@@ -2147,7 +2147,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Hold the checkpoint inhibitor and start steroids or a biologic for immunotherapy diarrhea?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Supportive care and continue / Hold drug and start steroids / Add infliximab or vedolizumab / Admit for IV steroids
 - *It depends on:* Stools per day over baseline, blood in stool, endoscopic ulcers, infection tests, response to steroids at 3 days, combination immunotherapy
 - *AI today:* Early research
@@ -2157,7 +2157,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Watch, start steroids or add a second drug for liver inflammation on a checkpoint inhibitor?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold immunotherapy and repeat tests / Start steroids / Add mycophenolate or tacrolimus / Liver biopsy for an unclear cause
 - *It depends on:* Enzyme level and speed of rise, bilirubin and INR, viral hepatitis tests, new liver tumor or bile duct change on scan, other drugs, response after 3 days of steroid
 - *AI today:* Early research
@@ -2172,7 +2172,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 How soon should the next cancer surveillance colonoscopy be in long-standing colitis?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* 1 year / 2 to 3 years / 5 years / Refer for resection or colectomy
 - *It depends on:* Disease duration and extent, primary sclerosing cholangitis, prior dysplasia, inflammation, family history, exam quality
 - *AI today:* Early research
@@ -2182,7 +2182,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which patients phoning with a bowel flare should be seen first this week?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Emergency department today / Flare clinic within days / Stool test first with a nurse call
 - *It depends on:* stools and bleeding, fever or pulse, weight loss, recent steroid use, current drug, pregnancy
 - *AI today:* Early research
@@ -2191,7 +2191,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order gene and immune tests when bowel inflammation starts before age six?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Immune blood tests and gene panel or exome now / Immune blood tests first, then genes if abnormal / Treat as usual and test if the course is severe
 - *It depends on:* age at onset, severe perianal disease, repeated or unusual infections, related parents or affected sibling, poor growth, response to usual drugs
 - *AI today:* Early research
@@ -2200,7 +2200,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scope first or adjust treatment on calprotectin when bowel symptoms return?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Treat as a flare on markers alone / Scope or bowel ultrasound first / Look for a non-inflammatory cause
 - *It depends on:* Severity of symptoms, calprotectin and C-reactive protein, stool infection tests, colitis or Crohn's disease, surgery in the past, time since last scope
 - *AI today:* Early research
@@ -2210,7 +2210,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Keep, switch or pause the bowel drug after a new or recent cancer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vedolizumab, ustekinumab or an anti-interleukin-23 drug / Keep or restart an anti-TNF with oncology agreement / Stop the thiopurine / Pause and watch while on chemotherapy
 - *It depends on:* Cancer type and stage, time since cancer treatment, planned chemotherapy or immunotherapy, thiopurine or anti-TNF use, bowel disease activity, past melanoma or lymphoma
 - *AI today:* Early research
@@ -2220,7 +2220,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Pick one drug for both bowel and joint, skin or eye disease, or treat them separately?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anti-TNF for both / JAK inhibitor for both / Ustekinumab or anti-interleukin-23 drug when psoriasis coexists / Keep the bowel drug and add local or specialist treatment
 - *It depends on:* Joint pattern and spine pain, painful red eye, skin ulcers, whether symptoms follow bowel flares, current drug, heart and clot risk
 - *AI today:* Early research
@@ -2230,7 +2230,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which advanced drug in an older adult with colitis or Crohn's who has heart, clot or infection risk?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vedolizumab / Risankizumab, guselkumab, mirikizumab or ustekinumab / Anti-TNF without a thiopurine / JAK inhibitor with clot and heart risk control
 - *It depends on:* Frailty, past heart attack, stroke or clot, smoking, serious infections, heart failure, disease severity and fistula
 - *AI today:* Early research
@@ -2240,7 +2240,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Continue or stop a biologic or small-molecule drug before and during pregnancy?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue through pregnancy / Switch before conception / Stop now with specialist review
 - *It depends on:* Specific drug, disease activity, trimester, previous flare on stopping, conception plans, methotrexate or JAK inhibitor use
 - *AI today:* Early research
@@ -2250,7 +2250,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give heparin to prevent clots in a hospital patient whose colitis is bleeding?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Preventive-dose heparin / Leg compression until heavy bleeding settles / Heparin extended after discharge for high clot risk
 - *It depends on:* Amount of bleeding and hemoglobin trend, blood pressure, platelet count, eGFR, past clot, planned surgery
 - *AI today:* Early research
@@ -2260,7 +2260,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Check anti-TNF drug levels on a schedule or only when control slips?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Check early and at set times / Check only when symptoms or markers rise / Check before lowering the dose or stopping the partner drug
 - *It depends on:* Infliximab or adalimumab, disease severity, thiopurine partner, past antibodies, weight and albumin, point in treatment
 - *AI today:* Early research
@@ -2269,7 +2269,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Keep immune-suppressing drugs going when a colitis flare tests positive for C. difficile?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat C. difficile and continue current drugs / Treat C. difficile and step up colitis treatment / Treat the flare alone when only colonized / Admit and rescope for no response
 - *It depends on:* Toxin result as well as gene test, severity of colitis, steroid dose, first or repeat infection, symptoms after 2 to 3 days of treatment, cytomegalovirus on biopsy
 - *AI today:* Early research
@@ -2279,7 +2279,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Lower, stop or keep the thiopurine when blood counts or liver enzymes change?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Stop now and recheck counts / Lower the dose / Low dose with allopurinol under close checks / Continue and repeat blood tests
 - *It depends on:* White cell count and speed of fall, liver enzyme rise, thiopurine metabolite levels, gene result, fever, allopurinol or mesalamine use
 - *AI today:* Early research
@@ -2288,7 +2288,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Raise the dose, add a drug or switch class when response to an anti-TNF is lost?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Intensify dose / Add immunomodulator / Switch within class / Switch class
 - *It depends on:* Trough level, antidrug antibodies, calprotectin, infection excluded, stricture, previous drug exposure
 - *AI today:* Early research
@@ -2297,7 +2297,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Refill a thiopurine when blood tests are overdue in bowel disease?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Short refill with tests this week / Full refill after tests today / Hold and see for symptoms
 - *It depends on:* weeks overdue, past low counts, recent dose change, fever or bruising, enzyme gene result, ease of testing
 - *AI today:* Human judgment
@@ -2306,7 +2306,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Move a young adult with bowel disease to adult care now, or wait?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer with a joint visit and summary / Delay until remission / Stay longer with a set readiness plan
 - *It depends on:* Disease activity, knowledge of own drugs, missed visits, mood, planned move or study, adult clinic access
 - *AI today:* Early research
@@ -2320,7 +2320,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Do both upper and lower endoscopy for iron deficiency anemia without gut symptoms?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Both endoscopies same session / Noninvasive tests and iron trial first / Colonoscopy only / Iron treatment without endoscopy
 - *It depends on:* Sex and menopausal status, ferritin, age and frailty, family history of colorectal cancer, celiac serology, H. pylori result
 - *AI today:* Early research
@@ -2335,7 +2335,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start blood removal for raised ferritin with hemochromatosis genes, or look for another cause?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start regular blood removal / Liver stiffness test or biopsy first / Treat alcohol or metabolic cause and recheck / Iron-binding drug when blood removal is unsafe
 - *It depends on:* ferritin and transferrin saturation, gene result, alcohol use and fatty liver, liver enzymes and stiffness, anemia or heart disease, joint pain or diabetes
 - *AI today:* Early research
@@ -2350,7 +2350,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Make a positive diagnosis of irritable bowel syndrome or keep investigating?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose and treat now / Limited blood and stool tests / Colonoscopy with biopsies
 - *It depends on:* Symptom pattern, age, alarm features, celiac serology, fecal calprotectin, family history
 - *AI today:* Validated tools
@@ -2360,7 +2360,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Add a gut-brain drug, gut-directed therapy or both for lasting irritable bowel pain?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* tricyclic antidepressant / gut-directed psychological therapy / both together / antispasmodic or peppermint oil
 - *It depends on:* stool pattern, anxiety or depression, sleep, heart rhythm and other drugs, access to a therapist, opioid use
 - *AI today:* Early research
@@ -2370,7 +2370,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start, avoid or stop a low-FODMAP diet for irritable bowel syndrome?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* time-limited restriction with a dietitian / gentle advice and soluble fiber instead / stop and reintroduce foods
 - *It depends on:* symptoms linked to meals, past or current eating disorder, weight loss, access to a dietitian, weeks already restricted, money for food
 - *AI today:* Early research
@@ -2380,7 +2380,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug next for constipation-type irritable bowel after an osmotic laxative?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* linaclotide or plecanatide / lubiprostone / tenapanor / stay on the laxative and add an antispasmodic
 - *It depends on:* pain and bloating, diarrhea on past drugs, pregnancy plans, kidney disease, pelvic floor problem, cost and coverage
 - *AI today:* Early research
@@ -2390,7 +2390,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug next for diarrhea-type irritable bowel when loperamide is not enough?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* rifaximin / tricyclic antidepressant / eluxadoline / alosetron for severe disease in women
 - *It depends on:* pain or loose stool as main problem, gallbladder removed, alcohol use or past pancreatitis, sex, past ischemic colitis or constipation, heart rhythm risk
 - *AI today:* Early research
@@ -2405,7 +2405,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start six-monthly liver cancer surveillance in chronic liver disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Ultrasound with alpha-fetoprotein / MRI or CT when ultrasound views are poor / No surveillance
 - *It depends on:* Cirrhosis or fibrosis stage, hepatitis B status, age and family history, Child-Pugh class, transplant candidacy, life expectancy
 - *AI today:* Validated tools
@@ -2415,7 +2415,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Biopsy, treat or re-image an indeterminate liver nodule found in a patient with cirrhosis?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Repeat contrast imaging in 3 to 6 months / Second imaging modality / Biopsy / Tumor board for treatment
 - *It depends on:* Nodule size, arterial enhancement and washout, LI-RADS category, alpha-fetoprotein, growth, transplant candidacy
 - *AI today:* Validated tools
@@ -2425,7 +2425,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order MRI or CT when alpha-fetoprotein is rising but the ultrasound is normal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Contrast MRI or CT now / Repeat both tests in about 3 months
 - *It depends on:* size of rise over two tests, ultrasound image quality, active hepatitis, pregnancy or testis tumor, cirrhosis, past liver nodule
 - *AI today:* Early research
@@ -2435,7 +2435,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Continue or stop liver cancer scans after hepatitis C is cured?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue ultrasound and alpha-fetoprotein every 6 months / Retest scarring, then decide / Stop scans when scarring was never advanced
 - *It depends on:* liver scarring before cure, platelet count, stiffness now, age and sex, alcohol use and diabetes, aMAP or FIB-4 score
 - *AI today:* Validated tools
@@ -2445,7 +2445,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop liver cancer surveillance in a frail older adult or in advanced cirrhosis?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop surveillance / Continue every 6 months / Settle transplant candidacy first
 - *It depends on:* life expectancy, Child-Pugh class, transplant candidacy, fitness for any cancer treatment, patient wishes
 - *AI today:* Early research
@@ -2455,7 +2455,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Call back a patient with cirrhosis whose six-month liver scan is overdue?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and book now / Send a reminder and recheck in two weeks / Ask a clinician whether scans should continue
 - *It depends on:* months overdue, last scan quality, alpha-fetoprotein trend, fitness for treatment, contact attempts, transport
 - *AI today:* Early research
@@ -2469,7 +2469,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scope for varices during pregnancy in a woman with cirrhosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Endoscopy in the second trimester with banding if large / Beta-blocker without endoscopy / No endoscopy after a recent clear one
 - *It depends on:* weeks of pregnancy, last endoscopy date, platelet count and spleen size, current beta-blocker, past bleed, fetal growth
 - *AI today:* Early research
@@ -2479,7 +2479,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Arrange urgent delivery for suspected acute fatty liver of pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent delivery with obstetric and ICU care / Transfer to transplant-capable center / Monitor and repeat labs in hours
 - *It depends on:* Swansea criteria count, glucose and INR, creatinine, encephalopathy, platelet count and blood pressure, gestational age
 - *AI today:* Validated tools
@@ -2494,7 +2494,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which test first when liver tests rise in a liver transplant recipient?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Artery and vein ultrasound now / MRI of the bile ducts / Liver biopsy / Adjust drug level and repeat tests
 - *It depends on:* days since transplant, enzyme pattern, fever or jaundice, drug level and missed doses, bile duct type, recent antiviral or antifungal
 - *AI today:* Early research
@@ -2504,7 +2504,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Decline, delay or accept a frail patient for liver transplant?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Accept and list now / Exercise and nutrition program, then retest / Decline and offer palliative care
 - *It depends on:* frailty test score, muscle loss, how much is due to liver disease, heart and lung disease, MELD trend, home support
 - *AI today:* Validated tools
@@ -2514,7 +2514,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Refer this patient with cirrhosis for liver transplant evaluation now?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now / Treat cause and reassess / Palliative care alongside or instead
 - *It depends on:* MELD 3.0 score, first decompensation, liver cancer within criteria, alcohol use, heart and lung disease, social support
 - *AI today:* Validated tools
@@ -2524,7 +2524,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scan more often or change drugs after transplant when liver cancer is likely to return?**
 
-- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Risk and prognosis · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No routine scans when risk is very low / Liver and chest scans every 6 months / Closer scans plus lower tacrolimus or a switch to everolimus
 - *It depends on:* alpha-fetoprotein at transplant, vessel invasion in the removed liver, number and size of live tumors, RETREAT score, kidney function, tacrolimus level
 - *AI today:* Validated tools
@@ -2534,7 +2534,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Accept this donor liver offer now, or wait for another?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Accept now / Accept only if machine perfusion testing is satisfactory / Decline and stay listed / Move to a living donor plan
 - *It depends on:* MELD score and speed of decline, donor age and liver fat, donation after circulatory death, expected cold time, machine perfusion available, liver cancer progression
 - *AI today:* Validated tools
@@ -2543,7 +2543,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Reopen the liver artery or list again when it clots after transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent reopening by surgery or catheter / Urgent repeat transplant listing / Watch with bile duct drainage
 - *It depends on:* days since transplant, graft function, bile duct damage or abscess, collateral flow, kidney function, donor availability
 - *AI today:* Early research
@@ -2553,7 +2553,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Seek a living donor or wait for a deceased donor liver?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Living donor evaluation while staying listed / Wait for a deceased donor / Split or higher-risk deceased donor offer
 - *It depends on:* MELD score and wait-list risk, liver cancer, donor size and anatomy, portal vein clot, donor's free choice, center experience
 - *AI today:* Early research
@@ -2563,7 +2563,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give steroid pulses for liver graft rejection, or only raise the tacrolimus?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise tacrolimus and recheck in days / High-dose IV steroids, then a taper / Add mycophenolate or everolimus / Antithymocyte globulin when steroids fail
 - *It depends on:* biopsy grade, bilirubin and enzyme trend, tacrolimus level and missed doses, active infection, time since transplant, original liver disease
 - *AI today:* Early research
@@ -2573,7 +2573,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Lower or replace tacrolimus when kidney function falls after liver transplant?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Lower tacrolimus and add mycophenolate / Lower tacrolimus and add everolimus / Lower tacrolimus alone / Look for another kidney cause first
 - *It depends on:* eGFR trend and urine protein, tacrolimus level, months since transplant, past rejection, wound or hernia repair planned, pregnancy plans
 - *AI today:* Early research
@@ -2583,7 +2583,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Lower, keep or stop immune suppression in a child doing well years after liver transplant?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Keep the current dose / Lower slowly with frequent blood tests / Biopsy first, then lower / Supervised full withdrawal at an expert center
 - *It depends on:* years since transplant, liver enzymes and IgG, biopsy findings, past rejection, kidney function and infections, original disease
 - *AI today:* Early research
@@ -2593,7 +2593,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Take a worsening patient off the transplant list and move to comfort care?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stay listed with a set review time / Inactivate and treat, then reassess / Delist with palliative care
 - *It depends on:* failing organs and ventilator need, uncontrolled infection, days in ICU, chance of reversal, patient's stated wishes, transplant team view
 - *AI today:* Early research
@@ -2608,7 +2608,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Does this patient qualify for extra waiting-list points because the score understates the risk?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Apply for standard extra points / Write a case for special review / Keep the calculated score
 - *It depends on:* liver cancer size and number, lung complication, repeated bile duct infection, treatment response, test dates, regional review board rules
 - *AI today:* Human judgment
@@ -2617,7 +2617,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which waiting-list patients need new blood tests now to keep their score current?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Order tests today / Book tests before the deadline / Use valid results from another hospital
 - *It depends on:* score level, date of last tests, renewal deadline, recent hospital stay, dialysis, travel to a lab
 - *AI today:* Human judgment
@@ -2626,7 +2626,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Tell the transplant center tonight that a listed patient has been admitted here?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the center now / Message the coordinator in the morning / Ask for transfer
 - *It depends on:* reason for admission, infection, kidney function change, confusion, current score, likely organ offer
 - *AI today:* Human judgment
@@ -2640,7 +2640,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scope now or repeat stool tests for lasting diarrhea in advanced HIV or after a transplant?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Upper and lower scope with biopsies / Repeat targeted stool tests / Lower mycophenolate with the transplant team and review
 - *It depends on:* CD4 count or transplant type and date, mycophenolate dose, stool gene panel and parasite tests, blood cytomegalovirus level, weight loss, eGFR
 - *AI today:* Early research
@@ -2650,7 +2650,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start with blood and stool tests or go straight to colonoscopy for diarrhea over four weeks?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Blood and stool tests first / Colonoscopy with biopsies / Stop a likely drug or food cause and review
 - *It depends on:* Age and past screening, bleeding or weight loss, night-time stools, new drugs, family history, calprotectin and celiac result
 - *AI today:* Early research
@@ -2660,7 +2660,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for bile acid diarrhea or try a binder without testing?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood or stool bile acid test first / Trial of a bile acid binder / Antidiarrheal alone when much ileum is missing
 - *It depends on:* Gallbladder removal, ileum removed or inflamed, pelvic radiation, blood or stool test available, timing of other drugs, triglycerides
 - *AI today:* Early research
@@ -2670,7 +2670,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop a suspected drug such as metformin or olmesartan, or investigate the diarrhea first?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop or swap the drug and review / Change to a slow-release form / Upper scope with biopsies plus stopping the drug
 - *It depends on:* Start date and dose changes, weight loss, celiac blood tests, low potassium or magnesium, need for the drug, magnesium or sweetener intake
 - *AI today:* Early research
@@ -2684,7 +2684,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Discharge an adult whose rectal bleeding has stopped for outpatient colonoscopy?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Discharge with outpatient colonoscopy / Admit for observation / Admit for inpatient colonoscopy
 - *It depends on:* Oakland score, hemoglobin, anticoagulant use, age and comorbidity, recent colonoscopy
 - *AI today:* Validated tools
@@ -2694,7 +2694,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Look for an upper source first when bright red rectal bleeding comes with low blood pressure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* upper endoscopy first / CT angiography first / colonoscopy after preparation
 - *It depends on:* blood pressure and pulse, urea to creatinine ratio, earlier ulcer or varices, aspirin or anti-inflammatory use, aortic graft, CT result
 - *AI today:* Early research
@@ -2704,7 +2704,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Embolize, clip or operate when CT angiography shows active colon bleeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* catheter embolization / colonoscopy with clip or band / surgery / supportive care with repeat scan if bleeding stops
 - *It depends on:* blood pressure and transfusions, site and cause, time since the scan, kidney function, bowel blood supply, local teams
 - *AI today:* Early research
@@ -2714,7 +2714,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment for rectal bleeding caused by past pelvic radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe and avoid straining / sucralfate enemas / argon plasma coagulation / topical formalin or hyperbaric oxygen
 - *It depends on:* hemoglobin and transfusions, months since radiation, blood thinner use, other cause excluded by scope, ulcer or fistula, earlier treatment
 - *AI today:* Early research
@@ -2723,7 +2723,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Restart a blood thinner or aspirin after a colon bleed, and when?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart early in hospital / restart after about a week / switch drug or refer for a device / stop for good
 - *It depends on:* reason for the drug, stroke or stent risk, bleeding cause and treatment, days since bleeding stopped, earlier bleeds, anti-inflammatory use
 - *AI today:* Early research
@@ -2738,7 +2738,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Sample, watch or remove a small lump under the stomach lining found at endoscopy?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Leave a typical fatty lump alone / Endoscopic ultrasound with biopsy / Repeat ultrasound at an interval / Refer for endoscopic or surgical removal
 - *It depends on:* size, layer and edges on endoscopic ultrasound, ulcer or bleeding, growth since last exam, soft yellow look of fat, fitness for surgery
 - *AI today:* Early research
@@ -2753,7 +2753,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which test first when a patient with cirrhosis has unexplained low oxygen?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Chest X-ray and drain any fluid first / Bubble echocardiogram with arterial blood gas / CT of the lung arteries for a possible clot
 - *It depends on:* sudden or gradual onset, oxygen lying and sitting up, fluid around the lungs or ascites, smoking or lung disease, leg swelling or past clot, transplant candidacy
 - *AI today:* Early research
@@ -2762,7 +2762,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Seek transplant priority now for low oxygen from hepatopulmonary syndrome, or recheck first?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now and request priority points / Home oxygen with repeat blood gases every few months / Symptom-focused care when transplant is unsafe or unwanted
 - *It depends on:* arterial oxygen on room air, speed of fall, shunt size on bubble echocardiogram, other lung disease, MELD score, transplant fitness
 - *AI today:* Early research
@@ -2777,7 +2777,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Order CT angiography now for severe abdominal pain out of proportion to the exam?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiography now / Straight to surgery when guarding and unstable / Colonoscopy for suspected colon ischemia / Supportive care and serial exams
 - *It depends on:* Atrial fibrillation or recent clot, vascular disease, lactate, guarding on exam, vasopressor use, bloody diarrhea
 - *AI today:* Early research
@@ -2787,7 +2787,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Call a surgeon, give antibiotics or just observe in colon ischemia?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluids, bowel rest and repeat exams / Add antibiotics and surgical review / Urgent surgery
 - *It depends on:* Right colon involved, guarding on exam, blood pressure and heart rate, lactate and hemoglobin, gas in the bowel wall, CT angiography of the arteries
 - *AI today:* Early research
@@ -2797,7 +2797,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give a blood thinner alone or add clot removal for a new mesenteric vein clot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Heparin then a longer oral blood thinner / Heparin plus catheter clot treatment / Heparin plus urgent surgery
 - *It depends on:* Guarding or dead bowel on CT, extent of clot, change after 1 to 2 days, bleeding risk or varices, cirrhosis, cancer or clotting disorder
 - *AI today:* Early research
@@ -2812,7 +2812,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Take biopsies from a normal-looking colon in long-lasting watery diarrhea?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Biopsies from right and left colon / Biopsies from the left colon only / No biopsies and treat as irritable bowel
 - *It depends on:* Age and sex, night-time stools, weight loss, use of anti-inflammatory pills, acid blockers or antidepressants, celiac disease, calprotectin
 - *AI today:* Early research
@@ -2821,7 +2821,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop a suspected culprit drug first or start budesonide for microscopic colitis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop or swap the suspected drug / Stop the drug and give budesonide / Budesonide while the needed drug continues / Loperamide or bismuth for mild symptoms
 - *It depends on:* Start date of the drug against symptoms, need for that drug, stools per day, weight loss, bone and diabetes risk, smoking
 - *AI today:* Early research
@@ -2830,7 +2830,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which plan when microscopic colitis returns after budesonide or does not respond to it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lowest-dose budesonide long term / Repeat a short course / Bile acid binder / Biologic or JAK inhibitor for resistant disease
 - *It depends on:* Relapse or no response, number of relapses, celiac and bile acid tests, culprit drugs still taken, bone density, age
 - *AI today:* Early research
@@ -2844,7 +2844,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Work up urgently for biliary atresia in a baby still jaundiced after two weeks?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Fractionated bilirubin today / Urgent pediatric liver referral / Treat infection or metabolic disease at once while referring / Liver biopsy and cholangiogram
 - *It depends on:* Direct bilirubin, stool color, age in days, weight gain, INR and glucose, ultrasound findings
 - *AI today:* Early research
@@ -2854,7 +2854,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 List for liver transplant now or keep watching after the Kasai operation?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* refer and list for transplant now / start evaluation and boost nutrition / keep watching with regular labs
 - *It depends on:* bilirubin three months after surgery, growth failure, ascites or varices, repeated cholangitis, PELD score, lung vessel complications
 - *AI today:* Validated tools
@@ -2864,7 +2864,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start a bile acid transport blocker for severe itch in inherited childhood cholestasis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* ursodiol, cholestyramine or rifampin first / maralixibat or odevixibat / surgical bile diversion / transplant referral
 - *It depends on:* gene result, age and weight, itch and sleep loss, diarrhea, fat-soluble vitamin levels, cirrhosis or decompensation
 - *AI today:* Early research
@@ -2873,7 +2873,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Admit for IV antibiotics when a child has fever after the Kasai operation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for IV antibiotics now / admit, add imaging for abscess or blockage and treat / same-day tests with the liver team when another source is clear
 - *It depends on:* temperature and appearance, stool color, bilirubin and liver enzyme rise, other infection source, blood culture, past cholangitis
 - *AI today:* Early research
@@ -2887,7 +2887,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Book straight to colonoscopy, see in clinic first, or answer with written advice?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Urgent direct colonoscopy / Clinic visit first / Missing tests first, then decide / Written advice to the referring clinician
 - *It depends on:* positive stool blood test, bleeding or iron deficiency, weight loss, calprotectin result, date and quality of last colonoscopy, sedation or blood thinner risk
 - *AI today:* Early research
@@ -2901,7 +2901,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Check for a narrowing before giving a swallowed capsule?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* go ahead with the capsule / dissolvable test capsule first / CT or MRI enterography instead
 - *It depends on:* Crohn's disease, long-term anti-inflammatory use, past abdominal radiation or surgery, blockage symptoms, urgency of the study, willingness for surgery if stuck
 - *AI today:* Early research
@@ -2911,7 +2911,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat endoscopy or go to capsule study when both scopes were normal but bleeding continues?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat upper or lower endoscopy / capsule study / CT enterography / urgent angiography if unstable
 - *It depends on:* quality of the first scopes, visible or hidden bleeding, blood pressure, hemoglobin fall, blood thinner use, age
 - *AI today:* Early research
@@ -2921,7 +2921,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which frames of this small bowel capsule study show a suspected bleeding lesion to review?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Review flagged frames then the full video / Device-assisted enteroscopy for a confirmed lesion / Repeat capsule or CT enterography if incomplete
 - *It depends on:* Flagged image appearance, active blood seen, study completeness, transfusion need, anticoagulant use
 - *AI today:* Authorized product, such as NaviCam ProScan
@@ -2931,7 +2931,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which next step when small bowel vessel malformations keep bleeding after endoscopic treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat enteroscopy treatment with iron / octreotide / thalidomide under pregnancy safeguards / valve replacement review
 - *It depends on:* transfusions per month, severity of aortic stenosis, blood thinner need, pregnancy potential, nerve damage, inherited telangiectasia signs
 - *AI today:* Early research
@@ -2941,7 +2941,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order an X-ray when a swallowed camera capsule has not been seen to pass?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray now / Wait and check at two weeks / CT scan for pain or blockage
 - *It depends on:* days since swallowing, video reached the colon or not, belly pain or vomiting, known narrowing, planned MRI, past surgery
 - *AI today:* Human judgment
@@ -2955,7 +2955,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Watch, sample or remove an incidental pancreatic cyst?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* MRI surveillance / Endoscopic ultrasound with sampling / Surgical referral / No surveillance
 - *It depends on:* Cyst size and growth, main duct diameter, solid component, jaundice or pancreatitis, age and fitness, family history
 - *AI today:* Validated tools
@@ -2966,7 +2966,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Operate or watch when a mucin-producing cyst widens the main pancreatic duct?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* partial pancreas removal / endoscopic ultrasound sampling then decide / close MRI checks / no surgery and symptom care
 - *It depends on:* main duct width, solid nodule, jaundice or pancreatitis, high-grade cells on sampling, age and fitness, diabetes risk after removal
 - *AI today:* Early research
@@ -2976,7 +2976,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Stop checking a small, stable pancreatic cyst in an older adult?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* stop checks after shared discussion / keep MRI checks at a longer interval / keep the current interval
 - *It depends on:* age, other serious illness, cyst size and growth over five years, worrisome features, fitness for surgery, patient wishes
 - *AI today:* Early research
@@ -2991,7 +2991,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start pancreatic cancer screening in a relative or gene carrier?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* yearly MRI and endoscopic ultrasound at an expert center / gene testing and counseling first / wait until the starting age / no screening
 - *It depends on:* number of affected close relatives, gene found and its risk, age and youngest family case, hereditary pancreatitis, fitness for surgery, access to an expert center
 - *AI today:* Early research
@@ -3001,7 +3001,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scan the pancreas of an older adult with new diabetes and weight loss?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* pancreas-protocol CT now / recheck weight and glucose within weeks / treat diabetes with no scan
 - *It depends on:* age at onset, weight change, speed of glucose rise, body mass index before onset, back or belly pain, family history
 - *AI today:* Validated tools
@@ -3010,7 +3010,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next for painless jaundice with wide ducts and no mass on CT?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* endoscopic ultrasound with biopsy / MRI of the bile ducts / ERCP with sampling when drainage is needed
 - *It depends on:* level of blockage, both ducts widened, blood marker CA 19-9, IgG4 level, fever, weight loss
 - *AI today:* Early research
@@ -3025,7 +3025,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which stomach protection when a patient needs both an anti-inflammatory and heart aspirin?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* avoid the anti-inflammatory and treat pain another way / COX-2 selective drug plus proton pump inhibitor / nonselective drug plus proton pump inhibitor
 - *It depends on:* earlier ulcer or bleed, age, blood thinner or steroid use, kidney and heart disease, H. pylori result, other pain options
 - *AI today:* Early research
@@ -3034,7 +3034,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test for a gastrin-making tumor when an ulcer has no H. pylori or pain-pill cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat H. pylori test and drug history first / fasting gastrin with stomach acid level / gastrin on the acid drug plus tumor imaging
 - *It depends on:* number and site of ulcers, diarrhea, high calcium or family endocrine tumors, H. pylori test done on acid drug, hidden aspirin use, danger of stopping the acid drug
 - *AI today:* Early research
@@ -3043,7 +3043,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment for a stomach outlet blocked by ulcer disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* stomach drainage and acid suppression first / balloon dilation / surgery / endoscopic bypass or stent
 - *It depends on:* cancer excluded by biopsy, swelling or scar, H. pylori and pain-pill use, blood salts and nutrition, earlier dilations, surgical fitness
 - *AI today:* Early research
@@ -3052,7 +3052,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat endoscopy to prove a stomach ulcer has healed?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat endoscopy with biopsies after treatment / no repeat when low risk / repeat now if biopsies were missing or doubtful
 - *It depends on:* biopsies taken and adequate, ulcer size and edges, clear cause found, symptoms after treatment, age and birth region, fitness
 - *AI today:* Early research
@@ -3066,7 +3066,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give an anticoagulant or watch a portal vein clot in a patient with cirrhosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anticoagulant now / Watch with a scan every 3 months / Shunt (TIPS) to reopen the vein
 - *It depends on:* age of clot and percent blocked, gut veins involved or gut ischemia, clot growth, transplant candidacy, varices treated, platelet count
 - *AI today:* Early research
@@ -3076,7 +3076,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which next step when blocked liver veins do not improve on an anticoagulant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Open or stent the vein / Shunt (TIPS) / Urgent transplant listing / Continue the anticoagulant and water pills
 - *It depends on:* liver failure or INR rise, ascites and kidney function, length of the narrowing, underlying blood cancer, days on treatment, transplant candidacy
 - *AI today:* Early research
@@ -3091,7 +3091,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give rectal indomethacin or place a pancreatic stent to prevent pancreatitis after ERCP?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rectal indomethacin alone / Indomethacin plus pancreatic stent / Indomethacin plus IV fluids / Stent or IV fluids when indomethacin is unsafe
 - *It depends on:* Prior post-ERCP pancreatitis, difficult cannulation, pancreatic duct wire passes, age and sex, suspected sphincter dysfunction, kidney function or drug allergy
 - *AI today:* Early research
@@ -3101,7 +3101,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Send home or admit a patient with belly pain in the hours after ERCP?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe and recheck lipase then home / admit for fluids and pain control / urgent CT for perforation
 - *It depends on:* pain severity and spread, lipase a few hours after, fever or crackling skin, sphincter cut or difficult access, vital signs, distance from hospital
 - *AI today:* Early research
@@ -3115,7 +3115,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat new pouch symptoms with antibiotics now or look inside first?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Short antibiotic course / Pouch scope with biopsies first / Pelvic MRI for leak or abscess
 - *It depends on:* First or repeat episode, bleeding or fever, C. difficile test, cuff pain, months since surgery, anti-inflammatory pill use
 - *AI today:* Early research
@@ -3125,7 +3125,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat as cuff inflammation, Crohn's-like disease or a surgical problem when pouch trouble persists?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Rectal mesalamine or steroid for the cuff / Advanced drug for Crohn's-like disease / Dilate a narrowing / Refer to a pouch surgeon
 - *It depends on:* Site of ulcers on scope, bowel above the pouch, fistula and its timing after surgery, narrowing, MRI for leak, emptying difficulty
 - *AI today:* Early research
@@ -3135,7 +3135,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which treatment when pouch inflammation returns soon after antibiotics or stops responding?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long-term low-dose or rotating antibiotics / Advanced drug / Budesonide course / Probiotic when antibiotics still work
 - *It depends on:* Relapse or no response, relapses per year, C. difficile and cytomegalovirus tests, antibiotic side effects, scope findings, bile duct disease
 - *AI today:* Early research
@@ -3150,7 +3150,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next when primary biliary cholangitis is suspected but the mitochondrial antibody is negative?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Disease-specific antinuclear antibodies / MRI of the bile ducts / Liver biopsy
 - *It depends on:* alkaline phosphatase level and duration, antinuclear antibody pattern, IgM and IgG, bile ducts on imaging, colitis, drug exposure
 - *AI today:* Early research
@@ -3160,7 +3160,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Add a second drug when ursodiol has not normalized liver tests in primary biliary cholangitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue ursodiol and recheck / Add elafibranor or seladelpar / Add off-label fibrate / Transplant referral
 - *It depends on:* Alkaline phosphatase, bilirubin, cirrhosis and decompensation, itch, ursodiol dose and duration, fibrate interactions
 - *AI today:* Validated tools
@@ -3170,7 +3170,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which drug next for itch that disturbs sleep in primary biliary cholangitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cholestyramine / Linerixibat / Rifampin with liver test checks / Naltrexone or sertraline
 - *It depends on:* itch score, bilirubin and cirrhosis, diarrhea or belly pain, drugs already tried, timing of other tablets, current second-line drug
 - *AI today:* Early research
@@ -3185,7 +3185,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Ablate, embolize or radiate a liver cancer that cannot be resected or transplanted?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Thermal ablation / Chemoembolization / Radioembolization or focused radiation / Drug treatment instead
 - *It depends on:* tumor number and size, site near vessels or bile ducts, portal vein invasion, Child-Pugh class and bilirubin, performance status, transplant listing
 - *AI today:* Early research
@@ -3195,7 +3195,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 List for transplant after shrinking a liver cancer that was outside the usual size limits?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* List after a period of stability / More tumor treatment, then reassess / Drug treatment without transplant
 - *It depends on:* starting tumor size and number, response after treatment, alpha-fetoprotein, months of stability, vein invasion, liver function
 - *AI today:* Validated tools
@@ -3205,7 +3205,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Resect a small liver cancer or go for transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Resection / Transplant listing with bridging treatment / Ablation when unfit for either
 - *It depends on:* portal hypertension, Child-Pugh class and MELD score, tumor number and size, remaining liver volume, alpha-fetoprotein, living donor
 - *AI today:* Early research
@@ -3215,7 +3215,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat liver cancer or give comfort-focused care when liver function is poor?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort-focused care / Treat the liver disease and reassess / Reduced-intensity cancer treatment
 - *It depends on:* Child-Pugh class, performance status, reversible cause of decline, transplant candidacy, symptoms, patient goals
 - *AI today:* Human judgment
@@ -3230,7 +3230,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which cancer scans, and how often, in primary sclerosing cholangitis?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI of ducts and liver every six to twelve months / ultrasound at the same interval / no scans for small-duct disease or young patients
 - *It depends on:* age, large-duct or small-duct disease, time since diagnosis, ulcerative colitis, cirrhosis, gallbladder polyp
 - *AI today:* Early research
@@ -3240,7 +3240,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which test next when MRI of the ducts is unclear in suspected sclerosing cholangitis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat high-quality MRI / liver biopsy for small-duct disease or overlap / ERCP only when treatment is needed
 - *It depends on:* MRI quality, alkaline phosphatase, IgG4 level, inflammatory bowel disease, past bile duct surgery or stones, autoimmune features
 - *AI today:* Early research
@@ -3250,7 +3250,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Refer for liver transplant for repeated bile duct infections despite a low MELD score?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer to a transplant center now / treat narrowing and reassess / preventive antibiotics while evaluated
 - *It depends on:* infections per year and resistant germs, narrowing that can be stretched, bilirubin, suspected bile duct cancer, itch and quality of life, fitness
 - *AI today:* Early research
@@ -3260,7 +3260,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Do an ERCP for a tight bile duct narrowing in sclerosing cholangitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* ERCP with brushing and balloon stretch / add a short-term stent / repeat MRI soon and no procedure
 - *It depends on:* new itch, jaundice or fever, bilirubin change, blood marker CA 19-9, change on MRI, transplant candidate, past brush results
 - *AI today:* Early research
@@ -3270,7 +3270,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start, continue or stop ursodiol in primary sclerosing cholangitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no ursodiol and regular review / one-year trial then judge the response / stop / refer to a clinical trial
 - *It depends on:* alkaline phosphatase after a year, symptoms, dose taken, cirrhosis, side effects, clinical trial open
 - *AI today:* Early research
@@ -3285,7 +3285,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Test acid exposure off or on treatment when heartburn persists despite a daily acid drug?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* correct the timing or double the dose first / endoscopy with biopsies, then acid test off the drug / acid and impedance test on the drug
 - *It depends on:* timing and dose of the pill, earlier endoscopy result, past proof of reflux, main symptom, trouble swallowing, surgery being considered
 - *AI today:* Early research
@@ -3295,7 +3295,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Blame reflux for a chronic cough or hoarse voice, or look for another cause?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* look for lung, nose and throat causes first / reflux test off treatment / time-limited acid drug trial / stop the acid drug after a failed trial
 - *It depends on:* heartburn or regurgitation present, smoking, ACE inhibitor use, lung and throat exam results, response to earlier acid drug, reflux test result
 - *AI today:* Early research
@@ -3305,7 +3305,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give acid suppression to an infant with frequent spitting up?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reassure and change feeding / Trial cow's milk protein elimination / Time-limited acid suppression / Investigate other cause
 - *It depends on:* Weight gain, feeding refusal, blood in stool, bilious or projectile vomiting, age at onset, prematurity
 - *AI today:* Early research
@@ -3314,7 +3314,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer surgery or an endoscopic repair for proven reflux, or stay on medicine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* lowest effective acid drug / surgical fundoplication or magnetic ring / endoscopic fundoplication, with hernia repair if needed / gastric bypass when obesity also needs treatment
 - *It depends on:* proof of reflux on testing, hiatal hernia size, manometry result, response to acid drug, body mass index, patient preference
 - *AI today:* Early research
@@ -3324,7 +3324,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Switch from a proton pump inhibitor to a potassium-competitive blocker, or stay?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay and correct timing or dose / switch to vonoprazan / add bedtime H2 blocker or alginate / test for reflux before any change
 - *It depends on:* esophagitis grade, healing on last endoscopy, night symptoms, how the current pill is taken, kidney and liver function, coverage and cost
 - *AI today:* Early research
@@ -3334,7 +3334,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Try a proton pump inhibitor for typical heartburn or do endoscopy first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Empirical acid suppression trial / Endoscopy first / Cardiac evaluation first
 - *It depends on:* Alarm symptoms, age, symptom duration, chest pain needing cardiac workup, Barrett's risk factors
 - *AI today:* Early research
@@ -3344,7 +3344,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which drug next when heartburn in pregnancy persists despite diet and antacids?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* sucralfate / H2 blocker / proton pump inhibitor / check for preeclampsia or gallstones first
 - *It depends on:* trimester, symptom severity, bleeding or trouble swallowing, blood pressure and upper abdominal pain, drugs already tried, iron tablets
 - *AI today:* Early research
@@ -3354,7 +3354,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Repeat endoscopy after treating severe esophagitis, or continue treatment without another look?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat endoscopy after a healing course / continue treatment without repeat endoscopy / repeat early with biopsies if cancer is possible
 - *It depends on:* esophagitis grade, ulcer or narrowing, suspected Barrett's under the inflammation, biopsies taken, symptoms on treatment, fitness
 - *AI today:* Early research
@@ -3364,7 +3364,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop or step down a long-term proton pump inhibitor?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue / Step down to lowest dose / Switch to on-demand / Stop
 - *It depends on:* Original indication, erosive esophagitis grade, Barrett's, antiplatelet or NSAID use, prior ulcer bleed, patient preference
 - *AI today:* Early research
@@ -3379,7 +3379,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Order a stomach emptying test now, or first stop drugs that slow the stomach?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop the drugs if safe then do a four-hour test / test now on current drugs / treat without testing / endoscopy or imaging first
 - *It depends on:* opioid use, GLP-1 drug, cannabis, glucose on the test day, blockage excluded by endoscopy, severity of vomiting
 - *AI today:* Early research
@@ -3389,7 +3389,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start metoclopramide or another treatment for confirmed slow stomach emptying?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* time-limited metoclopramide with movement checks / short course of erythromycin / anti-nausea drug only / small-particle diet and glucose control first
 - *It depends on:* age, movement disorder or antipsychotic use, QT interval and interacting drugs, kidney function, diabetes control, planned weeks of use
 - *AI today:* Early research
@@ -3399,7 +3399,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which procedure, if any, when slow stomach emptying resists drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* revise drugs and diet without a procedure / endoscopic pyloric myotomy / gastric electrical stimulator / jejunal feeding tube, with stomach venting if needed
 - *It depends on:* vomiting or pain as main symptom, emptying result off opioids, cause such as diabetes or surgery, weight loss, glucose control, expert center
 - *AI today:* Early research
@@ -3414,7 +3414,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Breath test, treat without testing or look elsewhere for suspected small bowel overgrowth?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Glucose or lactulose breath test / Antibiotic trial when risk is high / Test for another cause first
 - *It depends on:* Past bowel surgery or narrowing, diabetes or scleroderma, vitamin B12 level, weight loss or fatty stool, opioid use, earlier antibiotic response
 - *AI today:* Early research
@@ -3424,7 +3424,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give another antibiotic course or correct the cause when small bowel overgrowth returns?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat the underlying cause / Repeat or change the antibiotic / Planned repeat courses with nutrition support / Recheck the diagnosis
 - *It depends on:* Time to relapse, narrowing or blind loop, opioid or acid blocker use, poor bowel movement, weight and vitamin levels, antibiotic side effects
 - *AI today:* Early research
@@ -3439,7 +3439,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Offer screening endoscopy for stomach cancer to a well adult at higher risk?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* screening endoscopy with mapping biopsies / H. pylori stool or breath test only / no screening
 - *It depends on:* parent or sibling with stomach cancer, birth in a high-incidence region, H. pylori history, inherited cancer syndrome, age and fitness, patient preference
 - *AI today:* Early research
@@ -3449,7 +3449,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove the stomach or keep watching in a healthy CDH1 gene carrier?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* preventive total gastrectomy / yearly endoscopy with many biopsies / delay surgery with a set review date
 - *It depends on:* family history of diffuse stomach cancer, age, cancer cells on biopsies, nutrition and mental health, pregnancy plans, access to an expert center
 - *AI today:* Early research
@@ -3459,7 +3459,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove stomach dysplasia by endoscope, look again or operate?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer for one-piece endoscopic removal / repeat high-quality endoscopy with mapping / surgery / watch if unfit
 - *It depends on:* visible edge, dysplasia grade confirmed by expert, lesion size and ulcer, active H. pylori, signs of deep invasion, fitness
 - *AI today:* Early research
@@ -3469,7 +3469,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Remove, sample or leave stomach polyps found at endoscopy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* biopsy polyps and nearby lining / remove the largest or suspicious polyps / leave typical fundic gland polyps / genetics referral for many polyps
 - *It depends on:* number and size, surface appearance, long-term acid drug, H. pylori result, polyposis in the family, nearby thinning or metaplasia
 - *AI today:* Early research
@@ -3479,7 +3479,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Recall for endoscopy in autoimmune gastritis, or follow blood tests only?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* individual endoscopy recall / vitamin B12 and iron checks only / remove or sample visible nodules then set recall
 - *It depends on:* pernicious anemia, extent of thinning or metaplasia, earlier carcinoid or polyp, relative with stomach cancer, H. pylori status, age and fitness
 - *AI today:* Early research
@@ -3489,7 +3489,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Recall for repeat endoscopy or discharge after intestinal metaplasia is found in the stomach?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* three-year recall / early repeat with mapping biopsies / no recall after H. pylori is treated / stop because of frailty
 - *It depends on:* extent and subtype, number of sites biopsied, relative with stomach cancer, ancestry and birth region, H. pylori status, fitness for treatment
 - *AI today:* Validated tools
@@ -3504,7 +3504,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Treat loose or overflow stool first, or test the anal muscles, for new leakage?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* clear overflow or firm the stool then review / anal pressure test and ultrasound / colonoscopy for alarm features / emergency spine MRI
 - *It depends on:* rectal exam and impacted stool, diarrhea or culprit drug, childbirth or surgery history, leg weakness or numb saddle area, rectal bleeding, dementia
 - *AI today:* Early research
@@ -3514,7 +3514,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which step when stool leakage continues after diet, loperamide and biofeedback?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* sacral nerve stimulation / sphincter repair / anal insert or bulking injection / stoma
 - *It depends on:* muscle gap on ultrasound, time since injury, nerve damage or spinal disease, stool form, daily impact, fitness and preference
 - *AI today:* Early research
@@ -3529,7 +3529,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove a swallowed button battery or stuck food immediately, or wait?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Emergency endoscopy within 2 hours / Endoscopy within 24 hours / Observe for passage
 - *It depends on:* Object type and size, location on X-ray, time since swallowing, drooling, child's age, bleeding
 - *AI today:* Early research
@@ -3545,7 +3545,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 See new trouble swallowing today, within two weeks or as a routine referral?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* same-day emergency care / urgent endoscopy within two weeks / routine referral
 - *It depends on:* can swallow saliva, weeks of worsening, weight loss, age, vomiting blood, dehydration
 - *AI today:* Early research
@@ -3554,7 +3554,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start with endoscopy or a barium X-ray for new trouble swallowing?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* endoscopy with biopsies / barium swallow first then endoscopy / swallow study with a speech therapist
 - *It depends on:* where food sticks, solids or liquids, past radiation or throat surgery, weight loss, blood thinner use, coughing while eating
 - *AI today:* Early research
@@ -3564,7 +3564,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Treat for yeast first or do endoscopy for painful swallowing in a patient with low immunity?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* fluconazole trial then review in days / endoscopy with biopsies now / admit for fluids and early endoscopy
 - *It depends on:* CD4 count or immune-suppressing drug, mouth thrush, able to drink, fever, bleeding, earlier antifungal use
 - *AI today:* Early research
@@ -3574,7 +3574,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which step next for a benign esophageal stricture that narrows again after dilation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat dilation with stronger acid suppression / steroid injection with dilation / cut the ring or scar by endoscope / temporary stent
 - *It depends on:* cause of the stricture, number of dilations, widest size reached, length, anti-inflammatory pill use, acid drug adherence
 - *AI today:* Early research
@@ -3588,7 +3588,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Admit a patient with a severe ulcerative colitis flare for intravenous steroids?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for IV steroids with infection tests and early scope / Oral steroids with review in days / Urgent outpatient sigmoidoscopy
 - *It depends on:* Bloody stools per day, heart rate and temperature, hemoglobin, C-reactive protein, belly tenderness or colon dilation, failure of oral steroids
 - *AI today:* Validated tools
@@ -3598,7 +3598,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Operate now for a widening colon, heavy bleeding or a rigid abdomen in severe colitis?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency colectomy / Immediate CT with surgeon at the bedside / Continue drugs with repeat exam and films within hours when no guarding
 - *It depends on:* Colon width on X-ray, abdominal guarding, blood pressure and heart rate, free air on CT, units transfused, change since steroids began
 - *AI today:* Early research
@@ -3608,7 +3608,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Prepare or start rescue treatment on day one when severe colitis looks likely to resist steroids?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* IV steroids alone with a planned day 3 review / IV steroids with rescue drug tests and surgical review done on day one / Early advanced drug alongside steroids at an expert center
 - *It depends on:* albumin and C-reactive protein, ulcer severity on scope, stools per day, earlier steroid or biologic failure, infection tests, colon width
 - *AI today:* Validated tools
@@ -3618,7 +3618,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Choose planned colectomy or another drug when several classes have failed in ulcerative colitis?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Colectomy with pouch / Colectomy with permanent ileostomy / Switch to an unused class / Combined drugs or trial
 - *It depends on:* Drug classes left, steroid dependence, dysplasia, fertility plans, bowel control, patient's goals and view of a stoma
 - *AI today:* Human judgment
@@ -3628,7 +3628,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give budesonide, prednisone or an advanced drug when colitis flares on full-dose mesalamine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Colon-release budesonide / Prednisone with a set taper / Start an advanced drug with or without a short steroid bridge
 - *It depends on:* Severity and weight loss, extent, infection tests, steroid courses in the past year, diabetes or bone disease, age at onset
 - *AI today:* Early research
@@ -3638,7 +3638,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Give mesalamine by rectum, by mouth or both for mild to moderate ulcerative colitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rectal mesalamine alone / Oral plus rectal mesalamine / Oral mesalamine alone / Add budesonide early
 - *It depends on:* How far inflammation reaches, stool frequency and bleeding, eGFR, ability to use enemas, dose already tried, missed doses
 - *AI today:* Early research
@@ -3648,7 +3648,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give rescue drugs or operate when IV steroids fail in a pregnant patient with severe colitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab / Cyclosporine / Colectomy with the obstetric team present
 - *It depends on:* Weeks of pregnancy, fetal condition, stools per day and C-reactive protein, colon dilation, earlier infliximab, infection tests
 - *AI today:* Early research
@@ -3658,7 +3658,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Remove the colon or try a second rescue drug when the first fails in acute severe colitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Colectomy with ileostomy / JAK inhibitor / Infliximab or cyclosporine, whichever was not used
 - *It depends on:* Days since rescue began, C-reactive protein and albumin, colon dilation, drug used first, infection and nutrition, patient's view of a stoma
 - *AI today:* Early research
@@ -3668,7 +3668,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start rescue therapy or call for colectomy when IV steroids fail by day 3 to 5?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Infliximab / Cyclosporine / JAK inhibitor / Colectomy
 - *It depends on:* Stool frequency, C-reactive protein, albumin, colon dilation, prior biologic failure, C. difficile or CMV result
 - *AI today:* Validated tools
@@ -3678,7 +3678,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start rescue treatment when a child with acute severe colitis scores high on day 3 to 5?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Infliximab / Cyclosporine or tacrolimus / Continue IV steroids to day 5 with daily scoring / Colectomy
 - *It depends on:* Pediatric activity score on days 3 and 5, C. difficile and cytomegalovirus tests, colon width, earlier infliximab, albumin, growth and nutrition
 - *AI today:* Validated tools
@@ -3687,7 +3687,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which advanced therapy first for moderate to severe ulcerative colitis after mesalamine fails?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Infliximab or vedolizumab / Anti-interleukin-23 or ustekinumab / JAK inhibitor / Ozanimod or etrasimod
 - *It depends on:* Prior biologic exposure, severity, age and clot or heart risk, pregnancy plans, extraintestinal disease, infection history
 - *AI today:* Early research
@@ -3697,7 +3697,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Use standard or intensified infliximab dosing as rescue in acute severe colitis?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard schedule / Higher first dose or early second dose / Colectomy instead of more drug
 - *It depends on:* Albumin, C-reactive protein and its fall after the first dose, body weight, stools per day, infection, colon dilation or perforation
 - *AI today:* Early research
@@ -3707,7 +3707,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Escalate treatment for persistent inflammation on tests when the patient feels well?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Optimize current drug / Switch drug class / Repeat endoscopy first / Continue and recheck
 - *It depends on:* Fecal calprotectin, endoscopic score, histology, drug level and antibodies, adherence, treatment risks
 - *AI today:* Early research
@@ -3717,7 +3717,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop mesalamine or the thiopurine once an advanced drug controls ulcerative colitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop mesalamine / Stop the thiopurine but keep the anti-TNF / Keep the combination
 - *It depends on:* Which advanced drug, months in steroid-free remission, scope healing, anti-TNF level and antibodies, age and lymphoma risk, pill burden
 - *AI today:* Early research
@@ -3727,7 +3727,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which next step when proctitis persists on rectal mesalamine?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add oral mesalamine / Rectal steroid course / Tacrolimus suppository / Start an advanced drug
 - *It depends on:* Missed doses, stool and sexually transmitted infection tests, constipation above the inflamed area, scope and biopsy result, earlier drugs, effect on daily life
 - *AI today:* Early research
@@ -3737,7 +3737,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Send home after a severe colitis flare, or stay until the next treatment is secured?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with a dated infusion and a review within two weeks / Stay another day on oral drugs / Give the next dose before leaving
 - *It depends on:* stools per day and bleeding, C-reactive protein trend, stable on oral steroids, next infusion date and insurance approval, clot risk, access to urgent review
 - *AI today:* Early research
@@ -3752,7 +3752,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Send home soon after endoscopy for a bleeding ulcer, or keep in hospital for up to three days?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home the same or next day for a low-risk ulcer / Ward care through the high-risk rebleeding days / Monitored bed when unstable or very frail
 - *It depends on:* ulcer appearance, endoscopic treatment given, Rockall score, hemoglobin and pulse trend, other serious illness, blood thinner restart
 - *AI today:* Validated tools
@@ -3761,7 +3761,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Repeat endoscopy, embolize or operate when an ulcer rebleeds after endoscopic treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Second endoscopic treatment / Transcatheter embolization / Surgery
 - *It depends on:* Hemodynamic stability, ulcer size and location, quality of first treatment, surgical fitness, interventional radiology access
 - *AI today:* Early research
@@ -3771,7 +3771,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Reverse the anticoagulant or only hold it in a patient with acute gut bleeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold the drug only / Prothrombin complex concentrate / Idarucizumab if the drug is dabigatran
 - *It depends on:* Drug and last dose, INR or drug level, hemodynamic instability, kidney function, mechanical valve or recent clot, endoscopy timing
 - *AI today:* Early research
@@ -3781,7 +3781,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Scope urgently overnight or wait until the patient is resuscitated and scope the next day?**
 
-- *When:* Choose treatment · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose treatment · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Endoscopy within 12 hours / Endoscopy within 24 hours after resuscitation / CT angiography or embolization first
 - *It depends on:* Hemodynamic response to resuscitation, ongoing hematemesis, suspected varices, comorbidity, team and airway availability
 - *AI today:* Early research
@@ -3791,7 +3791,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Transfuse red cells now or hold at a restrictive threshold in acute gut bleeding?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Hold transfusion and recheck / Transfuse to a restrictive target / Massive transfusion protocol
 - *It depends on:* Hemoglobin, hemodynamic instability, ongoing bleeding, coronary disease, cirrhosis, pace of hemoglobin fall
 - *AI today:* Early research
@@ -3801,7 +3801,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which endoscopic treatment for a high-risk bleeding ulcer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* heat or clips, with injection if needed / over-the-scope clip / hemostatic powder as a bridge / embolization
 - *It depends on:* active bleeding, vessel or stuck clot, ulcer size and scarring, site near a large artery, view obtained, earlier failed treatment
 - *AI today:* Early research
@@ -3811,7 +3811,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which endoscopic treatment for upper bleeding from a tear, tumor or abnormal vessel?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* band or clip / hemostatic powder / heat treatment / no endoscopic treatment
 - *It depends on:* cause seen at endoscopy, active bleeding, visible vessel, size and site, cancer treatment plans, clotting
 - *AI today:* Early research
@@ -3821,7 +3821,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Do an endoscopy or keep to comfort care when gut bleeding starts near the end of life?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort care with sedation ready / Transfusion and drugs without endoscopy / One endoscopy with agreed limits / Full treatment
 - *It depends on:* stated wishes or surrogate, expected survival before the bleed, distress from bleeding, likely treatable source, sedation risk, place of care wanted
 - *AI today:* Human judgment
@@ -3830,7 +3830,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which acid drug plan after endoscopic treatment of a bleeding ulcer?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continuous infusion / intermittent high-dose treatment / high-dose oral drug / once-daily oral drug for low-risk ulcers
 - *It depends on:* ulcer appearance, treatment used, rebleeding risk, able to swallow, drug interactions, planned blood thinner restart
 - *AI today:* Early research
@@ -3840,7 +3840,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Restart aspirin or an anticoagulant after an ulcer bleed, and when?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue aspirin or restart it once bleeding is controlled / Restart the anticoagulant within days / Delay restart / Stop for good if the reason is weak
 - *It depends on:* Primary or secondary prevention, stent or mechanical valve, stroke risk, ulcer appearance, hemostasis achieved, H. pylori status
 - *AI today:* Early research
@@ -3855,7 +3855,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Scope and band varices in a child with portal hypertension who has never bled?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Watch and treat only if bleeding occurs / Screening endoscopy with banding of large varices / Refer for bypass surgery of a blocked portal vein
 - *It depends on:* cause such as biliary atresia or portal vein clot, child's size, spleen size and platelet count, distance from hospital, transplant timing, family wishes
 - *AI today:* Early research
@@ -3865,7 +3865,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Start a beta-blocker, scope for varices or only monitor in compensated cirrhosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start carvedilol or another beta-blocker / Screening endoscopy with banding of large varices / Monitor with yearly stiffness and platelets
 - *It depends on:* Liver stiffness, platelet count, varices or collaterals on imaging, blood pressure and heart rate, asthma, cause of liver disease controlled
 - *AI today:* Validated tools
@@ -3875,7 +3875,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Offer an early shunt (TIPS) within days of controlling a variceal bleed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early TIPS / Drugs plus repeat banding / Rescue TIPS only if bleeding recurs
 - *It depends on:* Child-Pugh class, active bleeding at endoscopy, encephalopathy, heart function, bilirubin, transplant candidacy
 - *AI today:* Validated tools
@@ -3886,7 +3886,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Start a vasoactive drug and antibiotics before endoscopy in a bleeding patient who may have cirrhosis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Octreotide plus antibiotic now / Proton pump inhibitor alone until endoscopy / Add balloon or stent bridge if uncontrolled
 - *It depends on:* Known or suspected cirrhosis, hematemesis, blood pressure, ascites or jaundice, platelet count, allergy history
 - *AI today:* Early research
@@ -3896,7 +3896,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which rescue when variceal bleeding continues despite banding and drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rescue shunt (TIPS) / Balloon tube as a bridge / Esophageal stent as a bridge / Repeat endoscopy
 - *It depends on:* shock and blood loss rate, airway protected, hours since balloon placed, MELD score and lactate, portal vein clot, distance to shunt service
 - *AI today:* Early research
@@ -3906,7 +3906,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Which treatment for bleeding stomach varices?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic glue, with or without coils / Shunt (TIPS) / Catheter blockage of the side vein / Balloon tube as a bridge
 - *It depends on:* site in the stomach, side vein from spleen to kidney on CT, past encephalopathy, ascites, portal or splenic vein clot, local skill
 - *AI today:* Early research
@@ -3917,7 +3917,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Give platelets or plasma before banding for active variceal bleeding?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* None, go to endoscopy / Platelets or fibrinogen only / Clot-strength test to guide products / Plasma within massive transfusion
 - *It depends on:* bleeding still active, platelet count, fibrinogen, INR, volume overload, anticoagulant use
 - *AI today:* Early research
@@ -3927,7 +3927,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Which plan to prevent another bleed after a first variceal bleed?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta-blocker plus repeat banding / Banding alone / Beta-blocker alone / Shunt (TIPS)
 - *It depends on:* early shunt already placed, blood pressure and creatinine, ascites, past encephalopathy, portal vein clot, transplant candidacy
 - *AI today:* Early research
@@ -3937,7 +3937,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 Stop the vasoactive drip early, or finish the full course after banding?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop after two days / Run for the full course / Stop once an early shunt is done
 - *It depends on:* bleeding stopped, liver disease severity, active bleeding at endoscopy, early shunt planned, drug side effects, line access
 - *AI today:* Early research
@@ -3947,7 +3947,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🟡 How soon to repeat variceal banding after the last session?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Two to four weeks / Four to eight weeks / Recheck at three to six months once gone
 - *It depends on:* size of remaining varices, banding ulcers, recent bleeding, beta-blocker use, platelet count, liver disease severity
 - *AI today:* Human judgment
@@ -3962,7 +3962,7 @@ AI could help a physician with 336 of these. The other 26 rest on human judgment
 
 **🔺 Test for Wilson disease in a young patient with unexplained liver disease or liver failure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Ceruloplasmin, urine copper and eye exam / Liver copper measure or gene test / Urgent transplant center call for liver failure / No further testing
 - *It depends on:* age, ceruloplasmin, hemolysis with low alkaline phosphatase, eye ring or neurologic signs, urine copper, family history
 - *AI today:* Validated tools

@@ -21,6 +21,7 @@ They need only Python 3.9 or later. Ready-made data: [`decision_points.json`](..
 | `inputs` | What the choice depends on |
 | `kind` | One of ten decision types from [DICTUM](https://doi.org/10.1136/bmjopen-2015-010098) |
 | `ai_task` | What an AI would do, such as predict, detect or recommend |
+| `clinical_task` | What a clinician would call it, such as investigation, diagnosis or dose. Worked out from `scaffold` and `kind` |
 | `scaffold`, `scaffold_by` | Which of the [scaffolds](SCAFFOLDS.md) fits it, and who said so. Kept in [`scaffolds.csv`](../data/scaffolds.csv) |
 | `maturity` | How ready AI is, from 0 (human judgment) to 3 (an FDA-authorized product) |
 | `oversight` | A: AI acts, clinician checks. B: AI recommends, clinician decides. C: AI informs, clinician decides |

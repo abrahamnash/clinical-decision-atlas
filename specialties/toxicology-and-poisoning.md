@@ -17,7 +17,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Send a caller reporting an acetaminophen dosing error to hospital, or monitor at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer to emergency department / home monitoring with callback / no follow-up needed
 - *It depends on:* exposure pattern, time elapsed, symptoms, intent, age and weight, liver risk factors
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Take a second acetaminophen level when the first falls below the treatment line?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat the level after some hours / no treatment and no repeat / start acetylcysteine and repeat
 - *It depends on:* slow-release product, opioid or anticholinergic taken too, time of first level, amount, symptoms
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Draw the acetaminophen level now, or wait until it can be interpreted?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw now only / Wait for the set time / Draw now and again at the set time
 - *It depends on:* time of swallowing, certainty of that time, staggered doses, slow-release product, symptoms, delay before treatment
 - *AI today:* Early research
@@ -47,7 +47,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Rely on the treatment nomogram for this acetaminophen level, or treat or retest without it?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* use the nomogram / repeat the level / treat without the nomogram
 - *It depends on:* certainty of ingestion time, single or repeated intake, slow-release product, co-ingested drugs, liver enzymes
 - *AI today:* Early research
@@ -57,7 +57,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Refer a patient with acetaminophen liver failure to a transplant center tonight?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now / call the center and recheck in hours / continue local care
 - *It depends on:* blood pH, lactate, INR trend, creatinine, encephalopathy grade, phosphate
 - *AI today:* Validated tools
@@ -67,7 +67,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give acetylcysteine after repeated excess acetaminophen use over several days?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* start acetylcysteine / repeat blood tests and hold / stop acetaminophen only
 - *It depends on:* acetaminophen level, liver enzymes, symptoms, alcohol use, fasting, age
 - *AI today:* Early research
@@ -77,7 +77,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Start acetylcysteine sooner in pregnancy than the usual treatment line advises?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* usual treatment line plus obstetric review / start at once plus obstetric review / repeat level then decide
 - *It depends on:* level against time, week of pregnancy, time since ingestion, liver enzymes, vomiting, fetal status
 - *AI today:* Early research
@@ -87,7 +87,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give acetylcysteine by mouth or by vein?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* By mouth / By vein / Start by vein and switch to mouth
 - *It depends on:* vomiting, liver failure signs, pregnancy, asthma or past reaction, vein access, expected length of stay
 - *AI today:* Early research
@@ -97,7 +97,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Escalate beyond standard acetylcysteine in a very large acetaminophen overdose?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard regimen / higher acetylcysteine dosing alone / higher dosing plus fomepizole / higher dosing, fomepizole and dialysis
 - *It depends on:* acetaminophen level against time, amount taken, acidosis and lactate, mental state, kidney function, slow-release product
 - *AI today:* Early research
@@ -107,7 +107,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Use a shorter acetylcysteine course in a low-risk acetaminophen overdose?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard full course / shorter course with blood tests before stopping / standard course stopped early after normal tests
 - *It depends on:* amount taken, time to treatment, liver enzymes at start, repeat level and enzymes, single or repeated intake
 - *AI today:* Early research
@@ -117,7 +117,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which fix when an acetylcysteine bag ran late, stopped or ran too fast?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Resume at the planned rate / Recalculate the remaining dose / Pause and call the poison center
 - *It depends on:* minutes lost or dose given in error, which bag, liver tests, drug level, patient weight, reaction signs
 - *AI today:* Human judgment
@@ -126,7 +126,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Restart acetylcysteine after flushing, hives or wheeze during the infusion?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* pause, treat and restart slower / keep running with an antihistamine for flushing only / switch to oral acetylcysteine
 - *It depends on:* breathing and blood pressure, asthma, infusion stage, time since overdose, liver risk, able to swallow
 - *AI today:* Early research
@@ -136,7 +136,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Stop acetylcysteine at the end of the protocol, or keep it running?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop now / continue and repeat blood tests / continue and call a liver center
 - *It depends on:* acetaminophen level, liver enzyme trend, INR, mental state, creatinine, symptoms
 - *AI today:* Early research
@@ -151,7 +151,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat hallucinations with clear thinking as withdrawal, or as delirium tremens or psychosis?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* benzodiazepine or phenobarbital with ward watch / ICU care for delirium tremens / psychiatric review plus withdrawal care
 - *It depends on:* orientation and attention, fever and heart rate, hours since last drink, past psychosis, other drugs, infection signs
 - *AI today:* Early research
@@ -161,7 +161,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give treatment-dose thiamine for possible Wernicke encephalopathy, or preventive doses only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treatment-dose intravenous thiamine / preventive thiamine
 - *It depends on:* eye movements, gait, confusion, poor nutrition, vomiting, past bariatric surgery
 - *AI today:* Early research
@@ -171,7 +171,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Use phenobarbital or a benzodiazepine for moderate to severe alcohol withdrawal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* benzodiazepine / phenobarbital plus benzodiazepine / phenobarbital alone
 - *It depends on:* withdrawal severity, admission planned or not, past severe withdrawal, liver disease, breathing risk, sedatives already given
 - *AI today:* Early research
@@ -181,7 +181,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dose by withdrawal score in a patient who is septic, confused or cannot talk?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* observer-rated sedation scale / scheduled doses with bedside review / expert review with move to ICU
 - *It depends on:* ability to answer, fever or infection, heart drugs, brain injury, sedation level, drinking history
 - *AI today:* Early research
@@ -196,7 +196,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give physostigmine, rivastigmine or sedation alone for anticholinergic delirium?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* benzodiazepine or dexmedetomidine alone / rivastigmine plus sedation if needed / physostigmine if in-date stock exists
 - *It depends on:* delirium severity, QRS width, heart rate, seizures, asthma, in-date physostigmine in stock
 - *AI today:* Early research
@@ -211,7 +211,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send to hospital a well young child who may have swallowed one tricyclic tablet?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ambulance to the emergency department / home watch with callback / no referral once the risk window has passed
 - *It depends on:* drug and strength, weight, time since ingestion, drowsiness, heart or seizure disorder, other drugs
 - *AI today:* Early research
@@ -221,7 +221,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a well-looking patient after bupropion overdose to watch for late seizures?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* monitored admission / extended emergency observation / discharge to psychiatric care
 - *It depends on:* slow-release product, time since ingestion, tremor or agitation, heart rate, QRS width, seizure history
 - *AI today:* Early research
@@ -231,7 +231,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep on a heart monitor overnight after a citalopram or venlafaxine overdose with few symptoms?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* overnight monitored bed / several hours with repeat ECG then psychiatric care / ICU
 - *It depends on:* drug and release type, amount, QT and QRS trend, time since ingestion, seizure, potassium and magnesium
 - *AI today:* Early research
@@ -241,7 +241,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Clear an adult for psychiatric care hours after a tricyclic overdose when the ECG looks normal?**
 
-- *When:* Risk and prognosis · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Risk and prognosis · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* clear after a set watch with a normal repeat ECG / overnight monitored bed / ICU
 - *It depends on:* hours since ingestion, QRS and QT trend, heart rate, alertness, seizure, amount and other drugs taken
 - *AI today:* Early research
@@ -251,7 +251,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give sodium bicarbonate for a widening QRS after overdose, or keep watching the ECG?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* bicarbonate now / repeat ECG within minutes / bicarbonate plus intubation
 - *It depends on:* QRS width and change, heart rhythm, blood pressure, seizures, blood pH, potassium
 - *AI today:* Early research
@@ -261,7 +261,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which rescue when bicarbonate no longer controls rhythm or shock after a tricyclic overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* lidocaine / lipid emulsion / heart-lung support
 - *It depends on:* QRS width, blood pH, rhythm, blood pressure on vasopressor, seizures, heart-lung support access
 - *AI today:* Early research
@@ -271,7 +271,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop bicarbonate once the QRS narrows after a tricyclic overdose?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and repeat the ECG at set times / continue for more hours / restart if the QRS widens again
 - *It depends on:* QRS trend, blood pH, sodium and potassium, hours stable, seizures, vasopressor need
 - *AI today:* Early research
@@ -285,7 +285,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which antidotes should this hospital stock, and which can it borrow?**
 
-- *When:* Prevent and screen · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Prevent and screen · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Stock a full course here / Stock a starting dose and borrow the rest / Share stock by written agreement
 - *It depends on:* local poisons and snakes, hours until needed, travel time to a partner, cost and expiry, patient numbers, storage
 - *AI today:* Early research
@@ -295,7 +295,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Move the antidote to the patient, or the patient to the antidote?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Courier the antidote here / Transfer the patient now / Send both to meet on the way
 - *It depends on:* stability for travel, time to each option, need for ICU or dialysis, vials at the other site, weather, staff skill
 - *AI today:* Human judgment
@@ -304,7 +304,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Who gets the last vials of a scarce antidote?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Sickest patient likely to benefit / Smaller first dose for two patients / Transfer one patient to a stocked hospital
 - *It depends on:* severity, chance of benefit, other treatments, vials needed for a full course, next delivery, another patient arriving
 - *AI today:* Human judgment
@@ -313,7 +313,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Use an antidote past its labeled date when no other is in reach?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use it with consent and a record / Get fresh stock from a partner / Use another treatment first
 - *It depends on:* danger of the poisoning, official date extension or none, storage record, look of the solution, time to fresh stock
 - *AI today:* Early research
@@ -327,7 +327,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start epinephrine, early ventilation and diazepam after a large hydroxychloroquine overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* all three together early / epinephrine and ventilation with diazepam for seizures only / ICU watch with drugs and airway team ready
 - *It depends on:* amount taken, blood pressure, QRS and QT width, potassium, hours since ingestion, alertness
 - *AI today:* Early research
@@ -342,7 +342,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep at home a child who swallowed someone else's antipsychotic tablet?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch with callbacks / emergency department by car / ambulance
 - *It depends on:* drug and strength, amount, age, drowsiness, time since ingestion, whether the family will be asleep
 - *AI today:* Early research
@@ -352,7 +352,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which vasopressor when fluids fail for low blood pressure after a quetiapine or clozapine overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* norepinephrine / phenylephrine / norepinephrine plus vasopressin
 - *It depends on:* blood pressure, heart rate, QT interval, heart pumping on ultrasound, co-ingested drugs, line access
 - *AI today:* Early research
@@ -361,7 +361,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give take-home anticholinergic tablets after an injection settles an antipsychotic muscle spasm?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* short take-home course / no tablets with return advice / short course plus antipsychotic review
 - *It depends on:* drug half-life or long-acting injection, throat involvement, age, glaucoma or urine retention, past episodes
 - *AI today:* Early research
@@ -375,7 +375,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep repeating valproate levels when the first is low and the patient looks well?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat levels and ammonia until clearly falling / one repeat then decide / observe by symptoms alone
 - *It depends on:* coated or extended-release product, time since ingestion, amount, drowsiness, ammonia, bowel function
 - *AI today:* Early research
@@ -384,7 +384,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for severe carbamazepine poisoning, or continue charcoal and support?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dialysis plus repeat charcoal / repeat charcoal and support alone / transfer to a dialysis center
 - *It depends on:* repeated seizures, dangerous rhythm, need for a ventilator, level trend despite charcoal, bowel stoppage
 - *AI today:* Early research
@@ -394,7 +394,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give bicarbonate for a wide QRS after a carbamazepine or lamotrigine overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* bicarbonate with repeat ECG / close repeat ECG only / bicarbonate, then lipid emulsion if the patient collapses
 - *It depends on:* QRS width and change, rhythm, blood pressure, seizures, blood pH, potassium
 - *AI today:* Early research
@@ -404,7 +404,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give levocarnitine for a raised ammonia level after a valproate overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* intravenous levocarnitine / repeat ammonia and observe / levocarnitine plus dialysis
 - *It depends on:* consciousness, ammonia trend, valproate level, liver enzymes, age under two, known metabolic disease
 - *AI today:* Early research
@@ -414,7 +414,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Repeat charcoal doses in a drowsy patient with a rising carbamazepine level?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat charcoal with a safe airway / intubate then give repeat charcoal / withhold charcoal and support
 - *It depends on:* airway protection, bowel sounds, level trend, slow-release product, vomiting, seizures
 - *AI today:* Early research
@@ -424,7 +424,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Hold phenytoin or lower it when a patient becomes unsteady after a dose or drug change?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* hold with repeat levels then restart lower / lower the dose without a gap / switch to another seizure drug
 - *It depends on:* total and free level, albumin, new interacting drug, seizure control, falls, home support
 - *AI today:* Early research
@@ -438,7 +438,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which action for a large apixaban or rivaroxaban overdose when nothing is bleeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* charcoal plus repeat drug-specific tests / observation with repeat tests alone / clotting factor concentrate now for high bleeding danger
 - *It depends on:* hours since ingestion, amount, kidney function, anti-Xa level, recent fall or head injury, clot risk
 - *AI today:* Early research
@@ -452,7 +452,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send for an emergency X-ray, with honey on the way, a child who may have swallowed a button battery?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* emergency X-ray with honey on the way / emergency X-ray without honey for infants or late presenters / ambulance for bleeding or breathing trouble
 - *It depends on:* battery size, age, time since swallowing, swallowing or breathing symptoms, magnet also swallowed, honey at hand
 - *AI today:* Early research
@@ -468,7 +468,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a well-looking patient after a slow-release calcium channel blocker overdose?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* monitored bed through the late-effect window / ICU admission / shorter watch if immediate-release
 - *It depends on:* drug and release type, time since ingestion, self-harm intent, amount against usual dose, heart rate and blood pressure, heart disease
 - *AI today:* Early research
@@ -478,7 +478,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add glucagon after a beta blocker overdose, or go straight to high-dose insulin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* vasopressor plus glucagon trial / vasopressor plus high-dose insulin / glucagon while insulin is prepared
 - *It depends on:* heart rate, blood pressure on vasopressor, vomiting and airway risk, glucagon supply, time to prepare insulin
 - *AI today:* Early research
@@ -488,7 +488,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for atenolol or sotalol poisoning when the kidneys are failing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dialysis plus drug treatment / drug treatment and pacing without dialysis / transfer to a dialysis center
 - *It depends on:* which beta blocker, kidney function, heart rate and blood pressure on treatment, repeated torsades, blood pressure tolerance
 - *AI today:* Early research
@@ -498,7 +498,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which rescue when amlodipine leaves the vessels wide open but the heart pumps well?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-dose insulin with calcium / Raise norepinephrine and add vasopressin / Add methylene blue / Prepare heart-lung support
 - *It depends on:* heart pumping on ultrasound, vasopressor doses, serotonin drug use, G6PD status, lung fluid, lactate
 - *AI today:* Early research
@@ -508,7 +508,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which treatment first for low blood pressure after a calcium channel blocker overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* vasopressor plus calcium / vasopressor, calcium and early high-dose insulin / fluids and calcium with rapid recheck
 - *It depends on:* heart pumping on ultrasound, heart rate, drug taken, glucose and potassium, central line access, digoxin use
 - *AI today:* Early research
@@ -519,7 +519,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Raise the insulin rate or add another drug when shock persists after a calcium channel blocker overdose?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* raise the insulin rate / add or raise a vasopressor / call a heart-lung support center while raising both
 - *It depends on:* heart pumping on ultrasound, current insulin rate, glucose, potassium, fluid overload, lactate trend
 - *AI today:* Early research
@@ -529,7 +529,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Wean high-dose insulin or the vasopressor first once shock from a heart drug overdose settles?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* wean the vasopressor first / wean insulin first / hold both and recheck in hours
 - *It depends on:* heart pumping on ultrasound, vasopressor dose, glucose and potassium, fluid overload, lactate trend, slow-release product
 - *AI today:* Early research
@@ -544,7 +544,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Check INR in a synthetic cannabinoid user who has no bleeding?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* INR now / INR now and again in two days / no test with clear return advice
 - *It depends on:* local alerts on tainted product, bruising, time since use, pregnancy, blood thinner use, ability to return
 - *AI today:* Early research
@@ -553,7 +553,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Scan the head of a very sleepy toddler, or test the urine for cannabis first?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* urine cannabis test with close watch / head CT now / head CT plus infection tests
 - *It depends on:* glucose, known edibles at home, bruises or injury signs, fever, seizures, focal signs, breathing
 - *AI today:* Early research
@@ -562,7 +562,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a toddler who ate a cannabis edible, or watch in the emergency department until awake?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch in the emergency department until back to normal / admit to a monitored ward / admit to ICU
 - *It depends on:* estimated dose for weight, time since eaten, alertness, breathing rate, seizures, product label
 - *AI today:* Early research
@@ -576,7 +576,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Measure carboxyhemoglobin when several people at one address have headache or nausea?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* oxygen and blood co-oximetry for everyone exposed / blood co-oximetry for the sickest, others if raised / handheld screen for all with blood test for symptoms or raised readings
 - *It depends on:* shared symptoms, heating or engine source, season, pregnancy, fainting, time since leaving
 - *AI today:* Early research
@@ -586,7 +586,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Order heart tests after carbon monoxide poisoning when there is no chest pain?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG and troponin for all but mild cases / add echocardiography or heart MRI when raised / test only with symptoms
 - *It depends on:* fainting or coma, exposure length, age and heart disease, ECG, blood pressure, carboxyhemoglobin
 - *AI today:* Early research
@@ -596,7 +596,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Is delayed brain injury likely enough to scan or keep a patient recovering from carbon monoxide?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* discharge with a planned check in weeks / brain MRI before discharge / stay for neurology and rehabilitation review
 - *It depends on:* age, consciousness on arrival, shock, creatine kinase, hyperbaric oxygen given or not, symptoms now
 - *AI today:* Validated tools
@@ -606,7 +606,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Transfer for hyperbaric oxygen, or give high-flow oxygen locally?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* high-flow oxygen locally / transfer for hyperbaric oxygen / discuss with a chamber first
 - *It depends on:* loss of consciousness, neurologic or heart injury signs, carboxyhemoglobin level, pregnancy, time since exposure, distance to chamber
 - *AI today:* Early research
@@ -616,7 +616,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Use hyperbaric oxygen for a pregnant patient who looks well after carbon monoxide?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* hyperbaric transfer / longer high-flow oxygen with fetal monitoring / joint call with chamber and obstetrics first
 - *It depends on:* carboxyhemoglobin, weeks of pregnancy, fetal heart tracing, fainting at any time, hours since exposure, transfer time
 - *AI today:* Early research
@@ -625,7 +625,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Book memory and mood testing weeks after carbon monoxide poisoning?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* planned visit at about a month for all / visit only if symptoms appear / early neuropsychology and rehabilitation referral
 - *It depends on:* fainting or coma, age, hyperbaric oxygen given, new memory or walking trouble, work or driving demands, family report
 - *AI today:* Early research
@@ -634,7 +634,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge a recovered patient before the carbon monoxide source has been found?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* discharge to another address / hold until the home is cleared / psychiatric evaluation
 - *It depends on:* source inspection, other occupants, safe place to stay, symptoms, self-harm intent
 - *AI today:* Early research
@@ -643,7 +643,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Book heart follow-up when troponin was raised after carbon monoxide?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* cardiology visit with repeat heart scan / heart MRI or coronary testing first / primary care review only
 - *It depends on:* peak troponin, heart pumping on ultrasound, rhythm trouble, age, known heart disease, chest pain now
 - *AI today:* Early research
@@ -658,7 +658,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Start regular endoscopy for cancer many years after a caustic esophageal injury?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start regular endoscopy / endoscopy only for new symptoms / one baseline check then decide
 - *It depends on:* years since injury, narrowing present, new trouble swallowing, smoking and alcohol, age, fitness for treatment
 - *AI today:* Early research
@@ -667,7 +667,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Do early endoscopy after caustic ingestion, or CT or observation?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* endoscopy within a day / contrast CT first / observe and test swallowing
 - *It depends on:* drooling, stridor, abdominal signs, intent, product type, age
 - *AI today:* Early research
@@ -677,7 +677,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give a short course of steroids to a child with a severe caustic esophageal burn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no steroids / short high-dose course with acid blocker / steroids only for airway swelling
 - *It depends on:* burn grade on endoscopy, perforation signs, infection, days since injury, airway swelling
 - *AI today:* Early research
@@ -686,7 +686,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Operate now when CT suggests dead gut wall after a caustic swallow?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* emergency removal of dead tissue / endoscopy to confirm first / ICU with repeat CT in hours
 - *It depends on:* wall enhancement on CT, free air, shock, lactate, belly signs, patient wishes
 - *AI today:* Early research
@@ -695,7 +695,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start stretching a caustic esophageal narrowing early, or wait for healing?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* first dilation after healing / early gentle dilation / feeding tube and wait / surgical replacement
 - *It depends on:* weeks since injury, swallowing ability, narrowing length and number, weight loss, perforation history, age
 - *AI today:* Early research
@@ -709,7 +709,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give nerve agent injectors in the field before the agent is known?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* atropine plus pralidoxime injector now / add a benzodiazepine injector for seizures / decontaminate and watch when only the eyes are affected
 - *It depends on:* pinpoint pupils, secretions and wheeze, twitching or seizures, several victims at once, age and weight, injector supply
 - *AI today:* Early research
@@ -719,7 +719,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Lock the entrance and decontaminate outside when chemical victims walk in?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* lock down and decontaminate outside in full protective gear / undress patients outside while the team assembles / bring in after undressing when only gas was involved
 - *It depends on:* number arriving, visible liquid or smell, staff symptoms, trained team and respirators ready, sickest patient's needs
 - *AI today:* Early research
@@ -728,7 +728,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Undress and wipe dry, or shower, a crowd exposed to an unknown chemical?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* undress and dry wipe / undress, dry wipe then shower / shower at once for caustic or powder exposure
 - *It depends on:* liquid or vapor, burning or caustic agent, minutes since exposure, water and shelter, air temperature, people who cannot walk
 - *AI today:* Early research
@@ -737,7 +737,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Call a school fainting outbreak a stress reaction, or keep looking for a poison?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as a release until air readings are clear / basic tests, calm separation and return to class / full environmental investigation
 - *It depends on:* spread by sight or by room, objective signs, oxygen and carbon monoxide readings, smell reported, air sampling, quick recovery
 - *AI today:* Early research
@@ -746,7 +746,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send home a well person after possible mustard gas exposure?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe up to a day for late injury / discharge with urgent return advice / admit to burn and eye care
 - *It depends on:* time since exposure, eye soreness, skin redness, cough or hoarse voice, liquid contact, decontamination done
 - *AI today:* Early research
@@ -755,7 +755,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give naloxone to a responder who feels faint after touching suspected fentanyl?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* assess and observe without naloxone / naloxone and breathing support when breathing is slow / look for heat illness, heart cause or panic
 - *It depends on:* breathing rate, pupils, consciousness, skin or airborne contact, heat and exertion, chest pain or fast breathing
 - *AI today:* Early research
@@ -770,7 +770,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Put the room or ambulance back in use after a contaminated patient?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Reopen after washing / Air out and recheck / Close and call the hazardous materials team
 - *It depends on:* chemical and its form, skin or vapor risk, cleaning done, air flow, staff symptoms, other rooms free
 - *AI today:* Human judgment
@@ -784,7 +784,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which home safety step before methadone or buprenorphine goes home with small children?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* lockbox with storage teaching / lockbox plus naloxone and teaching / observed clinic doses until storage is safe
 - *It depends on:* children's ages, drug and strength, storage now, past swallowing event, other adults at home, stable treatment
 - *AI today:* Early research
@@ -793,7 +793,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep a child at home after an accidental exposure, or send to hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home observation with callback / emergency department by car / emergency medical services
 - *It depends on:* product and strength, worst-case exposure, age and weight, symptoms, caregiver reliability, travel time
 - *AI today:* Early research
@@ -802,7 +802,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a well toddler after possible exposure to an opioid or diabetes tablet?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for monitoring / short observation then recheck / discharge with callback
 - *It depends on:* drug and release type, time since exposure, glucose, breathing rate, reliability of pill count
 - *AI today:* Early research
@@ -811,7 +811,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a well toddler who may have swallowed one heart or blood pressure tablet?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit with heart monitoring / set emergency watch then home / home watch if dose is proven small
 - *It depends on:* drug class, slow-release form, highest possible dose for weight, time since exposure, heart rate and pressure, glucose
 - *AI today:* Early research
@@ -820,7 +820,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Try naloxone in a drowsy child with a slow heart rate after clonidine or eye drops?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* naloxone trial plus airway support / touch and airway support alone / atropine or fluids for poor circulation / intubate
 - *It depends on:* breathing, heart rate, blood pressure, pupils, product involved, opioid possibly present
 - *AI today:* Early research
@@ -829,7 +829,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Flavor it, use a stomach tube or skip it when a child refuses charcoal?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Mix with a drink and retry / Give by stomach tube / Skip it and observe
 - *It depends on:* danger of the poison, time since swallowing, alertness, vomiting, antidote available, child's distress
 - *AI today:* Human judgment
@@ -838,7 +838,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 What next when a caregiver watching a poisoned child at home cannot be reached?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* send emergency services to the home / ask police for a welfare check / keep calling and try other contacts
 - *It depends on:* product and worst-case dose, hours into risk window, last known symptoms, other contacts, distance to care
 - *AI today:* Early research
@@ -847,7 +847,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which callback time suits a child kept at home after a possible poisoning?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Early callback within hours / Callback at the time of peak effect / Next-day callback / No callback with clear warning signs
 - *It depends on:* substance and time to peak effect, amount, age, symptoms now, caregiver able to watch, distance to hospital
 - *AI today:* Early research
@@ -856,7 +856,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Report a young child's drug exposure to child protection services?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* report now / social work review then decide / home safety teaching without report
 - *It depends on:* child's age, substance, home storage, repeated events, delay in seeking care, reporting law
 - *AI today:* Human judgment
@@ -870,7 +870,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Transfer a still-well patient to a major center after a colchicine overdose?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now while stable / admit to local ICU with repeat blood tests / monitored ward with early transfer plan
 - *It depends on:* amount for weight, time since ingestion, kidney and liver function, interacting drugs, vomiting, blood count
 - *AI today:* Early research
@@ -879,7 +879,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop colchicine when a kidney patient gets diarrhea or weakness after a new antibiotic?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and admit for blood count and muscle enzymes / stop with next-day blood tests / lower the dose and change the antibiotic
 - *It depends on:* kidney and liver function, interacting drug such as clarithromycin, muscle strength, blood count, muscle enzymes
 - *AI today:* Early research
@@ -894,7 +894,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit after a deliberate insulin overdose when glucose is normal after treatment?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for frequent glucose checks beyond the insulin's action / emergency observation then recheck / ICU with central dextrose
 - *It depends on:* insulin type and amount, time since injection, dextrose still running, kidney function, food intake, self-harm risk
 - *AI today:* Early research
@@ -903,7 +903,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Admit after a large dosing error with compounded semaglutide or tirzepatide?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home care with callbacks for days / emergency observation with fluids / hospital admission
 - *It depends on:* multiple of the intended dose, vomiting, fluid intake, glucose, insulin or sulfonylurea use, kidney function
 - *AI today:* Early research
@@ -913,7 +913,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add octreotide for repeated low glucose after a sulfonylurea, or continue dextrose alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* dextrose plus octreotide and food / repeat dextrose doses with food and frequent checks / continuous dextrose infusion alone
 - *It depends on:* glucose trend, relapse after dextrose, kidney function, drug duration, age, able to eat
 - *AI today:* Early research
@@ -923,7 +923,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start dextrose in a well child after one sulfonylurea tablet, or feed and check glucose?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* food with frequent glucose checks / dextrose infusion / dextrose for a low glucose, with octreotide if it recurs
 - *It depends on:* glucose trend, age, time since ingestion, slow-release product, overnight fasting, monitoring available
 - *AI today:* Early research
@@ -937,7 +937,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Call in the dialysis team now, before a poisoned patient clearly needs it?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Call the team in now / Place them on standby / Repeat levels and decide at a set time
 - *It depends on:* drug level trend, acid level, mental state, kidney function, hours needed to set up, transfer distance
 - *AI today:* Early research
@@ -951,7 +951,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antibody fragments after an acute digoxin overdose while the heart rhythm is still stable?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give antibody now / charcoal and repeat potassium, ECG and level with antibody at the bedside / transfer to a center holding antibody
 - *It depends on:* potassium, rhythm on ECG, amount swallowed, time since ingestion, timing of the digoxin level, age
 - *AI today:* Early research
@@ -961,7 +961,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give calcium for high potassium when digoxin poisoning is suspected?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* antibody first and hold calcium / slow calcium with ECG monitoring plus antibody / insulin with glucose until antibody arrives
 - *It depends on:* ECG pattern, potassium, acute or long-term digoxin use, kidney failure, delay until antibody arrives
 - *AI today:* Early research
@@ -970,7 +970,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give digoxin antibody after someone swallows oleander, foxglove or toad venom?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give antibody / monitor with repeat ECG and potassium / charcoal plus monitoring
 - *It depends on:* plant or product, rhythm, potassium, vomiting, digoxin test result and its limits, antibody stock
 - *AI today:* Early research
@@ -980,7 +980,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give digoxin antibody fragments to an older adult with long-term digoxin toxicity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give antibody fragments / stop digoxin and monitor / temporary pacing while antidote comes
 - *It depends on:* rhythm and heart rate, potassium, kidney function, digoxin level timing, symptoms, need for digoxin
 - *AI today:* Early research
@@ -991,7 +991,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give a full antibody dose or smaller repeated doses when the digoxin amount is unknown?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* full empiric dose / smaller dose repeated by response / dose calculated from level and weight
 - *It depends on:* acute or long-term exposure, unstable rhythm, potassium, weight, need for digoxin in heart failure, antibody stock
 - *AI today:* Early research
@@ -1001,7 +1001,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Act on a very high digoxin level measured after antibody treatment?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* follow ECG and potassium and disregard the total level / send a free digoxin level / repeat antibody for returning toxicity
 - *It depends on:* total or free level, time since antibody, rhythm, potassium trend, symptoms, kidney failure or dialysis
 - *AI today:* Early research
@@ -1011,7 +1011,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Restart digoxin after recovery from toxicity, or manage without it?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop for good and watch the heart rate / switch to another rate or heart failure drug / restart lower with early level check
 - *It depends on:* cause of the episode, kidney function, heart rate now, reason for digoxin, interacting drugs, help with medicines
 - *AI today:* Early research
@@ -1025,7 +1025,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Skip the next dose, watch or come in after a double dose of a medicine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Skip the next dose and carry on / Watch at home with a callback / Go to hospital now
 - *It depends on:* drug and size of the extra dose, age, kidney disease, symptoms, other medicines, time since taken
 - *AI today:* Early research
@@ -1039,7 +1039,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Operate on a person carrying swallowed drug packets, or use bowel irrigation and observe?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* whole-bowel irrigation with monitoring / surgery now / naloxone infusion and ICU for an opioid leak / observe until packets pass
 - *It depends on:* drug type, signs of packet leak, bowel obstruction, packet count on CT, packets passed, time since swallowing
 - *AI today:* Early research
@@ -1054,7 +1054,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat a pale, cold finger after an accidental epinephrine injector stick, or warm it and watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* warmth with repeat checks / nitroglycerin paste / phentolamine injection / urgent hand surgeon review
 - *It depends on:* color and capillary refill, pain and numbness, hours since injection, circulation disease, age, blood pressure
 - *AI today:* Early research
@@ -1068,7 +1068,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which drug plan for severe gamma-hydroxybutyrate withdrawal in hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* high-dose benzodiazepine / benzodiazepine plus baclofen / phenobarbital / pharmaceutical oxybate taper
 - *It depends on:* daily amount and dosing interval, last dose, delirium, breathing, past withdrawal seizures, kidney function
 - *AI today:* Early research
@@ -1077,7 +1077,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Continue prescribed oxybate in a narcolepsy patient admitted with a breathing problem?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* hold and watch for withdrawal / continue with monitoring / continue at a lower dose
 - *It depends on:* nightly dose and years of use, carbon dioxide level, opioids or sedatives, sleep apnea, alertness, supply rules
 - *AI today:* Early research
@@ -1086,7 +1086,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Move to ICU when gamma-hydroxybutyrate withdrawal delirium outlasts large sedative doses?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU with propofol or dexmedetomidine / add phenobarbital on a monitored ward / continue the current plan with hourly review
 - *It depends on:* sedatives given so far, temperature, creatine kinase, breathing, agitation, hours since last use
 - *AI today:* Early research
@@ -1100,7 +1100,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which tests for a teenager who took cough medicine to get high?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* acetaminophen level plus ECG / acetaminophen, salicylate, ECG and pregnancy test / watch without tests if a single-drug product is proven
 - *It depends on:* product ingredients, amount, time, self-harm intent, muscle tone and clonus, antidepressant use
 - *AI today:* Early research
@@ -1109,7 +1109,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Accept hallucinations lasting beyond a day as drug effect, or look for another cause?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* medical delirium workup / psychiatric admission / observe another day and retest
 - *It depends on:* orientation, fever, substance and usual duration, family or past psychosis, repeated use, neurologic signs
 - *AI today:* Early research
@@ -1118,7 +1118,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give a sedative for a frightening mushroom or acid trip, or calm support only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* calm support in a quiet room / benzodiazepine plus support / antipsychotic added
 - *It depends on:* danger to self or others, temperature, heart rate, other drugs, past psychosis or mania, quiet space and sitter
 - *AI today:* Early research
@@ -1127,7 +1127,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give concentrated saline for confusion with low sodium after ecstasy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* concentrated saline now / restrict fluids and recheck within hours / concentrated saline plus head CT
 - *It depends on:* sodium level, seizure or coma, water intake, temperature, head injury, hours since use
 - *AI today:* Early research
@@ -1142,7 +1142,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Move a still-stable patient to a heart-lung support center after a large heart drug overdose?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer now while stable / local ICU with an early call and agreed transfer triggers / monitored bed with repeat ECG
 - *It depends on:* drug and release type, amount, hours since ingestion, blood pressure trend, QRS width, transfer time
 - *AI today:* Early research
@@ -1152,7 +1152,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start heart-lung support for poisoning shock that is not responding to drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now / transfer to a capable center / continue maximal drug treatment
 - *It depends on:* vasopressor needs, lactate, rhythm, expected drug clearance, bleeding risk, center access
 - *AI today:* Early research
@@ -1162,7 +1162,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which treatment for a long QT with runs of torsades after a drug overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* magnesium and potassium correction / faster pacing or isoproterenol added / shock for a sustained rhythm / stop QT drugs and monitor only
 - *It depends on:* QT interval, heart rate, potassium and magnesium, drug taken, pulse present, pacing available
 - *AI today:* Early research
@@ -1177,7 +1177,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Order an ECG and digoxin level for vomiting in someone taking tejocote slimming pills?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG, potassium and digoxin test now / treat as plant heart poison before results when rhythm or potassium is dangerous / stop the product and recheck when well
 - *It depends on:* product name and seller, heart rate, vision change or weakness, potassium, last dose, kidney function
 - *AI today:* Early research
@@ -1187,7 +1187,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Test for lead alone or several metals in someone using ayurvedic or folk remedies?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood lead only / lead plus arsenic and mercury / test household members and the product too
 - *It depends on:* product type and origin, belly pain or numbness, anemia, pregnancy, children sharing it, product sample available
 - *AI today:* Early research
@@ -1196,7 +1196,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit, or stop the product and retest, for liver injury from a supplement?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop all products and repeat tests within days / admit and call a liver transplant center / biopsy with steroid trial when autoimmune hepatitis is possible
 - *It depends on:* jaundice, INR, confusion, enzyme pattern and trend, other causes excluded, autoimmune markers
 - *AI today:* Early research
@@ -1211,7 +1211,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep a child who bit a laundry pod at home, or send to hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch at home with callback / emergency department now / ambulance now
 - *It depends on:* repeated vomiting, drowsiness, cough or noisy breathing, drooling, eye contact, time since bite
 - *AI today:* Early research
@@ -1220,7 +1220,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send in someone who coughs after mixing bleach with ammonia or acid?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* fresh air and home watch with callback / emergency department / ambulance now
 - *It depends on:* breathlessness, wheeze, asthma or lung disease, minutes exposed, eye pain, symptoms after fresh air
 - *AI today:* Early research
@@ -1234,7 +1234,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep a child home after a mouthful of gasoline or lamp oil?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch at home with callback / hospital watch for several hours / ambulance now
 - *It depends on:* cough or choking at the time, breathing now, drowsiness, product thickness, toxic additives, travel time
 - *AI today:* Early research
@@ -1243,7 +1243,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 X-ray the chest at once after a hydrocarbon swallow, or wait several hours?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray now for symptoms / delayed X-ray before discharge / no X-ray if well after the watch period
 - *It depends on:* cough, breathing rate, oxygen level, fever, hours since exposure, alertness
 - *AI today:* Early research
@@ -1252,7 +1252,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add antibiotics or steroids for fever and lung shadows after inhaling a hydrocarbon?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* supportive care only / antibiotics / inhaled bronchodilator with supportive care / short steroid course
 - *It depends on:* days since exposure, fever pattern, oxygen need, sputum and cultures, wheeze, new worsening after recovery
 - *AI today:* Early research
@@ -1266,7 +1266,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send home after a small hydrofluoric acid splash once the pain settles?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home with calcium gel and next-day check / watch for several hours / admit with heart monitoring
 - *It depends on:* acid strength, area and site, delay before treatment, pain returning, ECG and calcium, ability to return
 - *AI today:* Early research
@@ -1276,7 +1276,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give calcium by vein before results after a large hydrofluoric acid burn or swallow?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* calcium and magnesium by vein now / ECG and calcium level first with drugs ready / calcium by mouth plus vein after a swallow
 - *It depends on:* burn area and acid strength, swallowed or inhaled, QT interval, rhythm, time since exposure, tingling or spasm
 - *AI today:* Early research
@@ -1291,7 +1291,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Tell callers to pull a collapsed worker from a pit or tank, or stay out?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* stay out until crews with air supply arrive / pull out by attached line from outside / ventilate the space from outside
 - *It depends on:* space type, victims down, line or harness attached, rescue crew arrival time, gas readings, victim visible and breathing
 - *AI today:* Early research
@@ -1301,7 +1301,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Blame low oxygen alone for collapse near helium, nitrogen or dry ice, or test further?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* oxygen and supportive care alone / add carbon monoxide, cyanide and overdose testing / add brain imaging when waking is slow
 - *It depends on:* gas source and closed space, recovery on oxygen, blood gas and lactate, carbon monoxide level, self-harm note, head injury or pills
 - *AI today:* Early research
@@ -1310,7 +1310,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give an antidote after hydrogen sulfide knock-down, or oxygen and support alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oxygen, ventilation and blood pressure support alone / add hydroxocobalamin / add sodium nitrite / add hyperbaric oxygen
 - *It depends on:* minutes since exposure, still unconscious, blood pressure and lactate, cyanide or smoke also possible, antidote on site
 - *AI today:* Early research
@@ -1324,7 +1324,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Avoid epinephrine and use a beta blocker for a dangerous rhythm after sniffing solvent?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* beta blocker without shocks when a stable pulse is present / shocks plus beta blocker, epinephrine avoided / shocks plus standard arrest drugs / shocks plus amiodarone or lidocaine
 - *It depends on:* pulse or arrest, rhythm on ECG, substance and time, blood pressure, potassium, oxygen level
 - *AI today:* Early research
@@ -1333,7 +1333,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give bicarbonate with potassium for weakness and acidosis after sniffing paint?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* potassium and fluids first, bicarbonate held / potassium with cautious bicarbonate / potassium plus breathing support in ICU
 - *It depends on:* potassium level, blood pH, muscle and breathing strength, ECG, phosphate, kidney function
 - *AI today:* Early research
@@ -1342,7 +1342,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send home a teenager who has recovered after sniffing an inhalant?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home after monitored watch / admit overnight / mental health review before leaving
 - *It depends on:* time since use, ECG, potassium, oxygen level, self-harm intent, supervision and products at home
 - *AI today:* Early research
@@ -1356,7 +1356,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start deferoxamine for a child after iron ingestion, or observe?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* observe with repeat levels / whole-bowel irrigation plus observation / deferoxamine / deferoxamine plus whole-bowel irrigation
 - *It depends on:* elemental iron for weight, blood pressure, consciousness, acidosis, iron level timing, tablets on X-ray
 - *AI today:* Early research
@@ -1366,7 +1366,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop deferoxamine in iron poisoning, or continue into a second day?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and watch for relapse / continue with review every few hours / stop and call a liver center for liver injury
 - *It depends on:* acidosis, alertness and blood pressure, iron level before the drug, liver tests, new breathlessness, kidney function
 - *AI today:* Early research
@@ -1380,7 +1380,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge a symptom-free worker after irritant gas exposure, or observe for late lung injury?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* discharge with return advice after a brief water-soluble gas exposure / observe for several hours / observe up to a day for phosgene or nitrogen oxides
 - *It depends on:* gas identity and solubility, length and concentration of exposure, oxygen level on exertion, asthma, chest X-ray, poison center advice
 - *AI today:* Early research
@@ -1394,7 +1394,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give pyridoxine after a known isoniazid overdose or false morel meal before any seizure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give pyridoxine now / monitor with pyridoxine at the bedside / transfer to a hospital holding pyridoxine
 - *It depends on:* amount taken, time since exposure, vomiting, acidosis, mushroom identification, pyridoxine stock
 - *AI today:* Early research
@@ -1404,7 +1404,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give pyridoxine now for seizures that will not stop when isoniazid is only suspected?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* pyridoxine plus benzodiazepine now / second-line seizure drug first / anesthetic and intubation plus pyridoxine
 - *It depends on:* tuberculosis medicine in the home, response to benzodiazepine, severe acidosis, wild mushroom or rocket fuel exposure, pyridoxine stock
 - *AI today:* Early research
@@ -1414,7 +1414,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which drug next when a benzodiazepine fails to stop a seizure caused by poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* phenobarbital / propofol with intubation / levetiracetam while preparing an anesthetic / pyridoxine plus another sedative
 - *It depends on:* suspected drug, QRS width, blood pressure, airway, benzodiazepine dose already given, possible isoniazid
 - *AI today:* Early research
@@ -1429,7 +1429,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Test the children at home when a parent brings lead dust back from work?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood lead for young children now / blood lead for everyone at home plus dust control / dust control first with testing if the worker's level is raised
 - *It depends on:* parent's job and blood lead, children's ages, work clothes washed at home, pregnancy in the home, past child lead tests, old paint
 - *AI today:* Early research
@@ -1438,7 +1438,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Book the vein lead test within days or weeks after a child's raised fingerstick?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Same-day vein test / Test within days / Test within weeks / Sooner if the source remains
 - *It depends on:* fingerstick value, symptoms, child's age, known source, clean-hand collection, family travel
 - *AI today:* Early research
@@ -1447,7 +1447,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Refer a young child for developmental help after a high blood lead, or follow at routine visits?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer to early intervention now / formal developmental testing now and before school / screening at routine visits
 - *It depends on:* highest blood lead and how long raised, age, speech and behavior now, iron deficiency, family concern, source removed
 - *AI today:* Early research
@@ -1456,7 +1456,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Chelate a pregnant patient with a very high blood lead, or remove the source and retest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* source removal, calcium and repeat levels / chelation with obstetric and toxicology team / chelation after the first trimester when safe to wait
 - *It depends on:* blood lead and trend, weeks of pregnancy, symptoms, source removed, calcium intake, eating soil or clay
 - *AI today:* Early research
@@ -1465,7 +1465,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Remove bullet fragments because blood lead is rising?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat levels without surgery / remove joint or accessible fragments / chelation before and after removal
 - *It depends on:* fragment in or near a joint, blood lead trend, symptoms, surgical risk, pregnancy or plans, other lead sources
 - *AI today:* Early research
@@ -1474,7 +1474,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which chelators for lead brain swelling now that dimercaprol is no longer made?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* edetate calcium by vein plus succimer by tube in ICU / start succimer and transfer for edetate calcium / add dimercaprol or unithiol when obtainable
 - *It depends on:* seizures or coma, blood lead, chelators on site, bowel working for tube drugs, kidney function, transfer time
 - *AI today:* Early research
@@ -1483,7 +1483,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which home should get the next lead inspection visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Highest blood lead first / Home with the youngest children first / Building with several cases first
 - *It depends on:* child's blood lead, child's age, other children or pregnancy at home, building age, renovation under way, repeat cases
 - *AI today:* Early research
@@ -1492,7 +1492,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Let a child go home after chelation when the house may still hold lead?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go home after clearance / Go to a lead-safe address / Stay in hospital until housing is found
 - *It depends on:* inspection result, repairs done, other safe address, blood lead trend, siblings, family support
 - *AI today:* Human judgment
@@ -1506,7 +1506,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze a confused long-term lithium user whose level is only slightly raised?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dialysis / fluids with repeat levels and nerve checks / continuous dialysis if blood pressure is low
 - *It depends on:* confusion or seizures, kidney function, expected time for lithium to fall, other causes of confusion, bleeding risk
 - *AI today:* Early research
@@ -1516,7 +1516,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for lithium toxicity, or treat with fluids and repeat levels?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids with repeat levels / dialysis now / whole-bowel irrigation plus fluids
 - *It depends on:* confusion or seizures, lithium level trend, kidney function, long-term use, slow-release product
 - *AI today:* Early research
@@ -1526,7 +1526,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Repeat dialysis when the lithium level rises again after the first session?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* second dialysis session / serial levels and watch / continuous dialysis
 - *It depends on:* size of rebound, confusion or tremor, slow-release product, kidney function, time since session
 - *AI today:* Early research
@@ -1536,7 +1536,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Restart lithium or change the mood drug after recovery from lithium poisoning?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart lower with early levels / switch to another mood drug / hold until psychiatry and kidney review
 - *It depends on:* cause of the episode, kidney function, past response, suicide risk, interacting drugs, lasting nerve signs
 - *AI today:* Early research
@@ -1550,7 +1550,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Use smaller epinephrine doses in cardiac arrest caused by a local anesthetic?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* smaller epinephrine doses plus lipid / standard doses plus lipid / repeat lipid and call for heart-lung support
 - *It depends on:* rhythm, drug injected, lipid emulsion given, pregnancy, time in arrest, heart-lung support access
 - *AI today:* Early research
@@ -1560,7 +1560,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge from the clinic once local anesthetic toxicity symptoms have settled?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe on site for hours / transfer for hospital monitoring / admit to ICU
 - *It depends on:* seizure or heart signs, drug used, lipid emulsion given, time since recovery, heart or liver disease
 - *AI today:* Early research
@@ -1575,7 +1575,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which first aid should a caller use for a jellyfish sting in North American waters?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* tentacle removal then hot water immersion / vinegar rinse then hot water where the species suits it / seawater rinse and numbing cream when hot water is not at hand / emergency services now
 - *It depends on:* region and likely species, tentacles on skin, pain severity, breathing or collapse, eye involvement
 - *AI today:* Early research
@@ -1584,7 +1584,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Image and explore a stingray or lionfish wound after hot water, or send home?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* hot water and wound care alone / imaging plus exploration / imaging, exploration and antibiotics / leave a deep trunk spine in place for surgery
 - *It depends on:* pain after hot water, wound depth, chest or belly or neck wound, retained spine risk, diabetes or liver disease, tetanus status
 - *AI today:* Early research
@@ -1598,7 +1598,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat sudden vomiting and high blood pressure after fentanyl use as medetomidine withdrawal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat for medetomidine plus opioid withdrawal / treat opioid withdrawal alone / investigate other causes first
 - *It depends on:* speed of onset, heart rate, blood pressure, tremor, lack of diarrhea, local drug supply
 - *AI today:* Early research
@@ -1609,7 +1609,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Move to a dexmedetomidine infusion when clonidine is not controlling withdrawal?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* increase clonidine and opioid treatment / ICU transfer for dexmedetomidine infusion / clonidine patch plus injected drugs
 - *It depends on:* vomiting, blood pressure, heart rate, agitation, opioid withdrawal control, ICU access
 - *AI today:* Early research
@@ -1624,7 +1624,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send in a resident who took another resident's pills, or watch in the home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Call poison center and watch for the time it advises / Send to hospital now / Call poison center and send if checks are not possible overnight
 - *It depends on:* drugs and doses taken, usual medicines, kidney function, symptoms, nurse checks possible overnight, care wishes, time since taken and long-acting form
 - *AI today:* Early research
@@ -1638,7 +1638,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Restart the patient's usual medicines tonight, or hold them after an overdose?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart only essential drugs / Hold all and review in the morning / Restart all but the overdose drug
 - *It depends on:* which drugs were taken, expected duration of effect, harm from missing doses, blood pressure, ECG, kidney function
 - *AI today:* Early research
@@ -1647,7 +1647,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which supply size when prescribing again after a recent overdose?**
 
-- *When:* Hand over and follow up · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Hand over and follow up · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Few days at a time / Weekly packs / Full supply held by a relative / Switch to a safer drug
 - *It depends on:* suicide risk, danger of the drug in overdose, family able to hold it, pharmacy access, cost, follow-up date
 - *AI today:* Early research
@@ -1661,7 +1661,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Leave the house for a mercury spill, or clean it up at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* small-spill clean-up with ventilation / leave and call environmental responders / leave plus urine mercury tests
 - *It depends on:* amount spilled, heated or vacuumed, carpet or hard floor, small children or pregnancy, cough or tremor, air reading
 - *AI today:* Early research
@@ -1670,7 +1670,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Act on a raised total urine arsenic, or order speciation after a seafood-free period?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* repeat with speciation after avoiding seafood / test well water and household / refer to toxicology now
 - *It depends on:* seafood in past days, well water, symptoms, work exposure, nerve or skin findings, creatinine correction
 - *AI today:* Early research
@@ -1680,7 +1680,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Act on a urine metal test taken after a chelating drug was given?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* disregard and retest without chelator / look for an exposure source / refer to toxicology
 - *It depends on:* exposure history, symptoms, timing of chelator, recent seafood, reference range used
 - *AI today:* Early research
@@ -1690,7 +1690,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Refer for hip revision when blood cobalt is raised with a metal-on-metal implant?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat levels and image the hip / heart, thyroid and nerve tests plus orthopedic referral / urgent orthopedic referral for revision
 - *It depends on:* blood cobalt and chromium, hip pain, heart or thyroid changes, hearing or vision change, soft tissue imaging, kidney function
 - *AI today:* Early research
@@ -1699,7 +1699,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Chelate for a raised blood mercury in a frequent fish eater, or change diet and retest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* change fish intake and retest / look for non-diet sources and test urine / refer to toxicology for chelation decision
 - *It depends on:* fish intake, mercury form tested, symptoms, pregnancy or plans, blood level trend, other mercury sources
 - *AI today:* Early research
@@ -1708,7 +1708,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give Prussian blue for painful feet and hair loss before thallium is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prussian blue now with urine sent / Prussian blue plus dialysis when severe / urine result first when mild and late
 - *It depends on:* onset of foot pain, hair loss, others ill, result turnaround, bowel movement, kidney function
 - *AI today:* Early research
@@ -1718,7 +1718,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start chelation for suspected acute arsenic poisoning before urine results?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* oral or tube succimer now / unithiol or dimercaprol by injection when obtainable / supportive care and urgent urine test first
 - *It depends on:* severe vomiting and shock, heart rhythm and QT, time since exposure, nerve weakness, able to swallow, injected chelator obtainable
 - *AI today:* Early research
@@ -1727,7 +1727,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Remove a worker from cadmium exposure when urine or blood markers rise?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* continue with repeat monitoring / tighter controls and earlier retest / medical removal from exposure
 - *It depends on:* urine cadmium, blood cadmium, urine beta-2 microglobulin, kidney function, years exposed, smoking
 - *AI today:* Early research
@@ -1741,7 +1741,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat a very high lactate on metformin as drug build-up, or look for sepsis and dead bowel first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* stop metformin and start sepsis care plus bowel imaging / arrange dialysis for metformin build-up / do both at once
 - *It depends on:* kidney function, metformin dose, blood pressure, abdominal pain, fever, lactate and pH trend
 - *AI today:* Early research
@@ -1750,7 +1750,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge a well patient after a metformin overdose when the first lactate is normal?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe and repeat lactate / admit for monitoring / clear for psychiatric care
 - *It depends on:* amount taken, slow-release product, time since ingestion, kidney function, repeat lactate, vomiting
 - *AI today:* Early research
@@ -1759,7 +1759,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for metformin lactic acidosis, or continue bicarbonate and support?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dialysis now / supportive care with repeat lactate and pH / continuous dialysis when blood pressure is low
 - *It depends on:* lactate and trend, blood pH, kidney function, blood pressure, consciousness, response to first hours of care
 - *AI today:* Early research
@@ -1774,7 +1774,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give methylene blue for methemoglobinemia, or oxygen and observation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oxygen and observation after stopping the cause / methylene blue / exchange transfusion or hyperbaric oxygen when methylene blue fails or is unsafe / ascorbic acid when nothing else is available
 - *It depends on:* symptoms, methemoglobin level, G6PD status, serotonin-raising drugs, anemia, heart disease
 - *AI today:* Early research
@@ -1784,7 +1784,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give methylene blue to a blue infant with diarrhea or numbing gel exposure, or fluids first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* methylene blue plus fluids now / fluids and acid correction with repeat level / exchange transfusion when methylene blue is unsafe
 - *It depends on:* methemoglobin level, breathing and alertness, acidosis and dehydration, well water or benzocaine use, G6PD risk, age
 - *AI today:* Early research
@@ -1794,7 +1794,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge after one methylene blue dose when dapsone caused the methemoglobinemia?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit with repeat levels / repeat methylene blue plus repeated charcoal / discharge after a normal late level
 - *It depends on:* repeat methemoglobin level, hours since dose, dapsone amount, hemolysis, G6PD status, kidney function
 - *AI today:* Early research
@@ -1808,7 +1808,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a teenager with vomiting and a racing heart after caffeine tablets or energy drinks?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* monitored emergency observation / hospital admission / discharge with advice once settled
 - *It depends on:* amount and form, heart rate and rhythm, potassium, vomiting, stimulant medicine, heart disease
 - *AI today:* Early research
@@ -1817,7 +1817,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for theophylline poisoning before seizures or rhythm trouble start?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dialysis plus repeat charcoal / repeat charcoal with serial levels / transfer to a dialysis center
 - *It depends on:* theophylline level and trend, acute or long-term exposure, age, vomiting that blocks charcoal, blood pressure
 - *AI today:* Early research
@@ -1827,7 +1827,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give a beta blocker for a fast heart rate with low blood pressure after caffeine or theophylline?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids and benzodiazepine first / short-acting beta blocker with close monitoring / vasopressor plus short-acting beta blocker
 - *It depends on:* rhythm, blood pressure, asthma, potassium, heart pumping on ultrasound, seizure risk
 - *AI today:* Early research
@@ -1841,7 +1841,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Repeat kidney tests for weeks after wild mushrooms when first results are normal?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat creatinine over two to three weeks / one repeat within days / admit under a kidney team when creatinine rises
 - *It depends on:* mushroom identification, day of first symptoms, thirst or flank pain, creatinine, others ill, kidney disease
 - *AI today:* Early research
@@ -1850,7 +1850,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a patient whose vomiting began many hours after eating wild mushrooms?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit with liver monitoring / transfer to a transplant center / observe with repeat liver tests
 - *It depends on:* delay to symptoms, liver enzymes, INR, kidney function, hydration, mushroom identification
 - *AI today:* Early research
@@ -1860,7 +1860,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add silibinin, penicillin or acetylcysteine for suspected death cap poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids plus acetylcysteine / add intravenous silibinin / add penicillin when silibinin is unavailable / early transplant center transfer with drug treatment
 - *It depends on:* delay to vomiting, liver enzymes and INR, mushroom identification, hours since meal, urine output, silibinin access
 - *AI today:* Early research
@@ -1875,7 +1875,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send a toddler who swallowed nicotine liquid or a pouch to hospital, or watch at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch at home with callback / emergency department by car / ambulance now
 - *It depends on:* strength and amount missing, age and weight, vomiting, time since exposure, drowsiness, travel time
 - *AI today:* Early research
@@ -1885,7 +1885,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give atropine for a slow heart rate and heavy secretions after nicotine poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* atropine plus airway support / airway support and watch / early intubation
 - *It depends on:* breathing strength, secretions, heart rate, blood pressure, muscle weakness, seizures
 - *AI today:* Early research
@@ -1899,7 +1899,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Image for a clot when a heavy nitrous oxide user has leg pain, headache or breathlessness?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* image the vein or lung now / clotting blood test first / brain vein imaging too
 - *It depends on:* amount and length of use, leg swelling, oxygen level, new headache or focal signs, homocysteine, other clot risks
 - *AI today:* Early research
@@ -1909,7 +1909,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Order an urgent spine MRI for numb or weak legs after nitrous oxide use?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* spine MRI now with treatment started / treat first and MRI if unclear or worse / nerve conduction tests plus treatment
 - *It depends on:* speed of onset, bladder or bowel trouble, sensory level, reflexes, back pain or fever, walking ability
 - *AI today:* Early research
@@ -1923,7 +1923,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antibiotics for a deep wound in a xylazine user, or wound care alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* wound care without antibiotics / wound care plus antibiotics / urgent surgical review plus antibiotics
 - *It depends on:* spreading redness, pus, fever, exposed bone or tendon, pain out of proportion, blood flow to limb
 - *AI today:* Early research
@@ -1932,7 +1932,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Operate on a xylazine wound with exposed bone or tendon, or keep dressing it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dressings and enzyme cleaning plus addiction care / surgical cleaning and graft / amputation
 - *It depends on:* wound trend, bone infection, limb function, continued drug use, nutrition, patient goals
 - *AI today:* Early research
@@ -1941,7 +1941,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Start long-term seizure medicine after a first seizure linked to kratom?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no long-term drug and stop kratom / EEG and imaging, then decide / start antiseizure drug now
 - *It depends on:* number of seizures, amount and strength used, other drugs, EEG, brain imaging, plan to stop
 - *AI today:* Early research
@@ -1950,7 +1950,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Try naloxone in a drowsy, slow-breathing patient who took tianeptine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* naloxone plus airway support and ECG monitoring / airway support and ECG monitoring alone / intubate
 - *It depends on:* breathing rate, pupils, QT and QRS width, seizures, other drugs taken, opioid dependence
 - *AI today:* Early research
@@ -1960,7 +1960,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start with a larger naloxone dose when a nitazene is suspected, or repeat usual doses?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* usual doses repeated to effect with ventilation / larger first dose with ventilation / ventilation then infusion
 - *It depends on:* breathing or cardiac arrest, response so far, local drug alerts, opioid dependence, ventilation available
 - *AI today:* Early research
@@ -1970,7 +1970,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give more naloxone when breathing has recovered but the patient still will not wake?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* hold naloxone, watch breathing and look for another cause / give one more dose / head CT now
 - *It depends on:* breathing rate, oxygen and carbon dioxide, naloxone already given, glucose, head injury signs, local sedative adulterants
 - *AI today:* Early research
@@ -1980,7 +1980,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep a patient overnight after naloxone when an unusually long-acting opioid is suspected?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* usual watch then home with naloxone / extended or overnight monitoring / ICU with naloxone infusion
 - *It depends on:* naloxone doses needed, sleepiness returning, oxygen level, local drug alerts, other sedatives taken, someone at home
 - *AI today:* Early research
@@ -1990,7 +1990,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat a slow heart rate after suspected medetomidine, or watch it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* monitor with fluids and no drugs / atropine / fluids plus vasopressor / temporary pacing
 - *It depends on:* blood pressure, skin and urine output, ECG rhythm, alertness, other heart-slowing drugs, oxygen level
 - *AI today:* Early research
@@ -2005,7 +2005,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Supply take-home naloxone before discharge to someone who uses any street drug?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hand over naloxone now / prescribe naloxone / hand over naloxone plus drug-checking supplies
 - *It depends on:* drug use pattern, past overdose, prescribed opioids, people at home, access to a pharmacy
 - *AI today:* Early research
@@ -2015,7 +2015,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Is repeat overdose likely enough to start close outreach after a nonfatal opioid overdose?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* naloxone kit, offer of buprenorphine or methadone, and standard referral / the same plus a clinic visit within days / the same plus frequent peer outreach through the first month / addiction care in hospital before discharge
 - *It depends on:* past overdoses, treatment accepted today, naloxone at home, opioid use disorder medication started or not, sedative or alcohol use, recent jail or hospital release, housing and mental illness
 - *AI today:* Early research
@@ -2025,7 +2025,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Reverse this overdose with naloxone or with longer-acting nalmefene?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ventilation support plus naloxone / ventilation support plus nalmefene / ventilation support alone while reversal drug comes
 - *It depends on:* breathing or cardiac arrest, opioid likely involved, opioid dependence, naloxone already given, time to hospital, observation capacity
 - *AI today:* Early research
@@ -2034,7 +2034,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Repeat naloxone when breathing stays slow, or support breathing and seek another cause?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat naloxone / start a naloxone infusion / assisted ventilation and search for another cause / intubate
 - *It depends on:* breathing rate, oxygen level, response to first dose, long-acting opioid or sedative adulterant, head injury, glucose
 - *AI today:* Early research
@@ -2044,7 +2044,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Stop the naloxone infusion now, or wean it first?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and watch closely / Lower in steps / Continue until morning
 - *It depends on:* breathing rate, carbon dioxide trace, hours on infusion, opioid type and duration, kidney function, withdrawal signs
 - *AI today:* Early research
@@ -2053,7 +2053,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Start buprenorphine before discharge after an opioid overdose?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start under the tongue or by weekly injection now / supply for home start / refer for methadone / follow-up visit only
 - *It depends on:* withdrawal score, time since last opioid, methadone use, sedative use, naloxone or nalmefene given, patient preference
 - *AI today:* Early research
@@ -2068,7 +2068,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 How to calm severe agitation in an opioid user just after naloxone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* reassure and wait for naloxone to fade / buprenorphine / antipsychotic or small sedative dose with monitoring
 - *It depends on:* oxygen level, stimulant or sedative co-use, heart rate and pressure, vomiting, time since naloxone, danger to staff
 - *AI today:* Early research
@@ -2077,7 +2077,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Start buprenorphine at standard, high or gradual low doses in a fentanyl user?**
 
-- *When:* Choose treatment · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Choose treatment · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard start / high-dose start / low-dose start with continued opioid
 - *It depends on:* withdrawal score, time since last use, past precipitated withdrawal, methadone use, setting
 - *AI today:* Early research
@@ -2087,7 +2087,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which breathing support for lung fluid that appears after naloxone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* oxygen by mask / pressure mask / intubate and ventilate
 - *It depends on:* oxygen level, alertness, vomiting, blood pressure, chest imaging, aspiration signs
 - *AI today:* Early research
@@ -2096,7 +2096,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which opioid plan for a ward patient with acute pain and fentanyl withdrawal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* short-acting opioid plus methadone / short-acting opioid plus low-dose buprenorphine start / split buprenorphine doses / nerve block added
 - *It depends on:* pain source, withdrawal score, recent fentanyl amount, QT interval, breathing risk, surgery planned
 - *AI today:* Early research
@@ -2106,7 +2106,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which treatment for a patient in withdrawal who refuses buprenorphine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* methadone / clonidine or lofexidine plus symptom drugs / short-acting opioid while in hospital
 - *It depends on:* reason for refusal, blood pressure, QT interval, last opioid use, treatment goal, setting
 - *AI today:* Early research
@@ -2121,7 +2121,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Repeat the ECG soon, in a few hours, or not at all after this overdose?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat within the hour / Repeat at the expected peak / Stop after this normal one
 - *It depends on:* drug taken, first QRS and QT, time since swallowing, slow-release form, potassium, symptoms
 - *AI today:* Early research
@@ -2135,7 +2135,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Take this overdose patient off the heart monitor?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take off now / Keep until the next ECG / Keep overnight
 - *It depends on:* drug taken, hours since swallowing, last ECG, symptoms, electrolytes, slow-release form
 - *AI today:* Early research
@@ -2149,7 +2149,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Offer drug test strips with naloxone when this patient goes home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Give strips and naloxone / Give naloxone and a program address / Arrange a visit from a peer worker
 - *It depends on:* drug use pattern, past overdose, state law, interest, ability to use them, supply in the department
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Order co-oximetry when the finger oxygen reading looks normal after smoke or a numbing spray?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Send a co-oximetry blood gas now / Use a finger device first then confirm / Treat with oxygen while sending out
 - *It depends on:* type of exposure, headache or confusion, skin color, blood color, reading that won't rise on oxygen, test on site
 - *AI today:* Early research
@@ -2177,7 +2177,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Decontaminate a sick pesticide-exposed patient first, or start treatment at the same time?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* decontaminate and treat together / decontaminate first / lifesaving treatment first in protective gear
 - *It depends on:* breathing, secretions, clothing contamination, staff protection, number of patients
 - *AI today:* Early research
@@ -2186,7 +2186,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 ICU or monitored ward for an adult with mild signs after organophosphate exposure?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* monitored ward with repeated strength and breathing checks / ICU now / discharge after a symptom-free watch for small skin contact
 - *It depends on:* consciousness, QT interval, oxygen level and secretions, muscle strength, product stored in fat, swallowed or skin contact
 - *AI today:* Early research
@@ -2196,7 +2196,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add pralidoxime to atropine for organophosphate poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* atropine plus pralidoxime / atropine alone with ventilation support
 - *It depends on:* weakness, breathing, time since exposure, product type, secretions, response to atropine
 - *AI today:* Early research
@@ -2206,7 +2206,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep raising atropine in organophosphate poisoning, or slow down?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep doubling until the chest is clear / change to an infusion / lower the dose for atropine excess
 - *It depends on:* chest secretions and wheeze, heart rate, blood pressure, sweating, confusion with fever, bowel sounds
 - *AI today:* Early research
@@ -2216,7 +2216,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Remove the breathing tube once organophosphate secretions settle, or wait?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* extubate now with close watch / keep ventilated until neck strength returns / nerve stimulation test first
 - *It depends on:* neck and shoulder strength, breathing capacity, days since poisoning, secretions, product stored in fat, consciousness
 - *AI today:* Early research
@@ -2231,7 +2231,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Trust a phone photo or pill imprint to name a swallowed tablet?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Accept the match / Have a pharmacist check the real tablet / Treat as unknown and observe
 - *It depends on:* clear imprint, legal or street source, match to household medicines, symptoms, child or adult, tablet in hand
 - *AI today:* Early research
@@ -2245,7 +2245,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which waiting call should the poison center answer first?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Caller with a sick patient first / Hospital call about treatment first / Callback queue for well patients
 - *It depends on:* caller type, symptoms now, substance named, patient age, minutes on hold, staff free
 - *AI today:* Early research
@@ -2254,7 +2254,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which hospital should the poison center send this patient to?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nearest emergency department / Children's hospital / Center with dialysis and toxicology
 - *It depends on:* age, symptoms, likely antidote, need for dialysis or child ICU, travel time, ambulance rules
 - *AI today:* Early research
@@ -2263,7 +2263,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send this poisoned caller in by ambulance, or by family car?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Call an ambulance / Family car with a second adult / Stay home with callbacks
 - *It depends on:* symptoms now, drug that acts suddenly, self-harm intent, calm driver available, distance, age
 - *AI today:* Early research
@@ -2272,7 +2272,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Put this poison center call through to the on-call toxicologist?**
 
-- *When:* Choose treatment · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Choose treatment · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Connect the toxicologist now / Handle by protocol and recheck soon / Ask a senior specialist first
 - *It depends on:* severity, rare poison, antidote or dialysis question, child or pregnancy, doctor asks, outside the written protocol
 - *AI today:* Early research
@@ -2281,7 +2281,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which open poison center cases should the toxicologist review first?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Worsening patient first / Late-danger drug first / Case with an antidote question first
 - *It depends on:* severity now, drug with late effects, antidote in use, hospital's request, hours since last update, age
 - *AI today:* Early research
@@ -2295,7 +2295,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which agency should hear about a product that poisoned this patient?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* FDA safety report / Consumer product agency report / State health department / Poison center record only
 - *It depends on:* product type, severity of harm, sample kept, other cases, label and lot, work exposure
 - *AI today:* Early research
@@ -2309,7 +2309,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Operate first or decontaminate first for a radiation-contaminated trauma patient?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* lifesaving surgery first with staff protected / undress and wipe during resuscitation / full decontamination before non-urgent surgery
 - *It depends on:* airway and bleeding, blood pressure, survey reading, contaminated wound or shrapnel, staff protection and dose badges
 - *AI today:* Early research
@@ -2319,7 +2319,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit tonight or repeat counts at home after possible high-dose radiation?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit to a center with blood cancer or transplant care / observe with blood counts several times a day / home with next-day counts
 - *It depends on:* hours to first vomiting, lymphocyte count trend, location and shielding, burns or trauma, age, pregnancy
 - *AI today:* Validated tools
@@ -2329,7 +2329,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Reassure or refer a pregnant patient after exposure in a radiation accident?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* routine care with reassurance / formal fetal dose estimate and specialist review / counseling on continuing or ending the pregnancy
 - *It depends on:* weeks of pregnancy, estimated dose to the fetus, internal contamination, mother's blood counts, patient wishes, state law
 - *AI today:* Early research
@@ -2338,7 +2338,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start growth factors after high-dose radiation before blood counts fall?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* white cell growth factor now / white cell plus platelet growth factor now / serial counts first / early transplant center referral
 - *It depends on:* estimated dose, lymphocyte trend, burns or trauma, age, pregnancy, drug supply
 - *AI today:* Early research
@@ -2348,7 +2348,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which blocking or removal drug to start before the swallowed or inhaled isotope is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* potassium iodide for likely radioactive iodine / Prussian blue for likely cesium / DTPA for likely plutonium, americium or curium / urine and body counting first
 - *It depends on:* likely isotope, body survey after washing, nose swabs, wound contamination, kidney function, pregnancy or child
 - *AI today:* Early research
@@ -2363,7 +2363,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Isolate a patient who swallowed phosphide pellets to protect staff from gas?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* negative-pressure room with vomit sealed / treat outdoors or in the decontamination area / usual resuscitation room with staff respirators and extra airflow
 - *It depends on:* product name, vomiting, garlic or fishy smell, staff with headache or cough, room airflow, patient stability
 - *AI today:* Early research
@@ -2372,7 +2372,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep home, book a later INR or send in now after swallowing long-acting rat poison?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch without blood tests / INR two to three days later / emergency department now with repeat INR
 - *It depends on:* active ingredient and amount, self-harm intent, bleeding or bruising, already on a blood thinner, repeated intake, pregnancy
 - *AI today:* Early research
@@ -2382,7 +2382,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send home a well person after swallowing bromethalin or strychnine bait?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch after a tiny accidental taste / hospital observation for nerve signs / charcoal plus admission
 - *It depends on:* which poison and strength, amount for body weight, self-harm intent, tremor or muscle spasms, hours since swallowing, child
 - *AI today:* Early research
@@ -2392,7 +2392,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which reversal for a patient bleeding from long-acting rat poison?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* clotting factor concentrate plus intravenous vitamin K / plasma plus intravenous vitamin K / intravenous vitamin K alone for minor bleeding
 - *It depends on:* bleeding site, blood pressure, INR, fluid tolerance, past clots, factor products on site
 - *AI today:* Early research
@@ -2402,7 +2402,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Stop high-dose oral vitamin K weeks or months after rat poison, or continue?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* continue the same dose / step down with frequent INR / trial stop with INR within days
 - *It depends on:* INR trend, INR days after a missed dose, rat poison blood level, tablets taken reliably, repeat exposure risk, cost and supply
 - *AI today:* Early research
@@ -2417,7 +2417,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send a woman in late pregnancy to the emergency department after a small accidental aspirin excess?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* same-day obstetric or clinic review / emergency department / home watch with callback
 - *It depends on:* amount for weight, week of pregnancy, symptoms, self-harm intent, bleeding, fetal movement
 - *AI today:* Early research
@@ -2427,7 +2427,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send a young child who tasted oil of wintergreen to the emergency department?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* emergency department / wash skin and watch at home with callbacks / ambulance
 - *It depends on:* amount beyond a taste, product strength, age and weight, vomiting, breathing, skin or mouth exposure
 - *AI today:* Early research
@@ -2437,7 +2437,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Keep repeating salicylate levels when the first one is low?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat levels and blood gas until clearly falling / one repeat level / no repeat if the history is firm
 - *It depends on:* coated tablets, amount taken, time since ingestion, fast breathing or ringing ears, acid-base pattern
 - *AI today:* Early research
@@ -2447,7 +2447,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Test an older adult with confusion and fast breathing for salicylate poisoning?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* salicylate level plus sepsis workup / sepsis workup and blood gas, level only if unexplained
 - *It depends on:* aspirin or topical salicylate use, acid-base pattern, fever, hearing change, kidney function
 - *AI today:* Early research
@@ -2457,7 +2457,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Intubate a tiring patient with severe salicylate poisoning, or avoid it and dialyze first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bicarbonate and urgent dialysis while breathing unaided / intubate with matched high ventilation, bicarbonate and dialysis
 - *It depends on:* breathing effort, oxygen level and lung fluid, blood pH and carbon dioxide, consciousness, time to dialysis, operator skill
 - *AI today:* Early research
@@ -2467,7 +2467,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start dialysis for salicylate poisoning now, or continue urine alkalinization?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* dialysis plus alkalinization / alkalinization with frequent levels
 - *It depends on:* mental state, blood pH, level trend, kidney function, fluid in the lungs, older age
 - *AI today:* Early research
@@ -2477,7 +2477,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give potassium with bicarbonate for salicylate poisoning while potassium is still normal?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add potassium from the start / bicarbonate alone with frequent potassium checks / hold potassium and arrange dialysis for kidney failure
 - *It depends on:* potassium trend, kidney function, urine pH, urine output, ECG, vomiting
 - *AI today:* Early research
@@ -2492,7 +2492,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antivenom to a child with nerve signs after a scorpion sting, or sedate and observe?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give antivenom / sedation and pain relief with monitoring / transfer for antivenom
 - *It depends on:* eye movements, limb jerking, secretions, breathing, age, antivenom supply
 - *AI today:* Early research
@@ -2506,7 +2506,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Label flushing after tuna as fish allergy for life, or as spoiled-fish histamine poisoning?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* call it histamine poisoning and allow fish again / allergy testing before eating fish again / avoid fish and carry epinephrine until tested
 - *It depends on:* minutes to onset, others ill from the same fish, past meals of that fish without trouble, wheeze or low blood pressure, tryptase result, asthma
 - *AI today:* Early research
@@ -2516,7 +2516,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit to ICU for tingling lips after shellfish or puffer fish, or observe?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU with repeated breathing tests / monitored bed with frequent checks / early intubation before transfer
 - *It depends on:* spread of weakness, breathing capacity trend, swallowing and voice, hours since eating, blood pressure, amount eaten
 - *AI today:* Early research
@@ -2526,7 +2526,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give mannitol for nerve symptoms of ciguatera, or treat symptoms only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids and symptom relief / mannitol after fluids are replaced / gabapentin or amitriptyline for lasting symptoms
 - *It depends on:* hours since the fish meal, severity of nerve signs, dehydration, blood pressure and heart rate, kidney function
 - *AI today:* Early research
@@ -2536,7 +2536,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Request botulism antitoxin before laboratory confirmation?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* call the health department and give antitoxin now / admit and test first when signs are doubtful / infant antitoxin product for babies
 - *It depends on:* drooping eyelids and double vision, descending weakness, breathing capacity, home-canned food or injection drug use, infant or adult, others ill
 - *AI today:* Early research
@@ -2547,7 +2547,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Report one suspected seafood poisoning tonight, or wait for proof?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* phone the health department now and freeze leftovers / routine report next working day / report after the toxin result
 - *It depends on:* toxin suspected, others who ate the same meal, leftover fish available, restaurant or lot known, state reporting rule
 - *AI today:* Human judgment
@@ -2561,7 +2561,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give flumazenil to a deeply sedated patient after benzodiazepine exposure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* supportive care without flumazenil / flumazenil / intubate and ventilate
 - *It depends on:* long-term benzodiazepine use, seizure history, co-ingested drugs, ECG, breathing, child or procedural sedation
 - *AI today:* Early research
@@ -2571,7 +2571,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Dialyze for long coma from phenobarbital poisoning, or continue repeat charcoal and support?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat charcoal and ventilator support / dialysis plus repeat charcoal / transfer to a dialysis center
 - *It depends on:* length of coma, need for a ventilator, shock, level trend despite charcoal, bowel function, kidney function
 - *AI today:* Early research
@@ -2581,7 +2581,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Remove the breathing tube from this waking overdose patient now?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove now / Do a breathing trial first / Wait until morning
 - *It depends on:* follows commands, cough and secretions, drug half-life, rhythm and blood pressure, aspiration, agitation, staff on hand
 - *AI today:* Early research
@@ -2595,7 +2595,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat fever and new spasticity in a patient with a baclofen pump as withdrawal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* give replacement drug and check the pump now / treat for withdrawal and infection together / look first for infection or drug-induced rigidity
 - *It depends on:* pump refill date, alarm, muscle tone, itching, mental state, infection signs
 - *AI today:* Early research
@@ -2604,7 +2604,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Restart gabapentin or pregabalin when agitation follows its sudden stop in hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart at a kidney-adjusted dose then taper / treat with a benzodiazepine / look for another cause first
 - *It depends on:* dose and length of use, days stopped, kidney function, seizures, opioid or alcohol use, other causes of delirium
 - *AI today:* Early research
@@ -2613,7 +2613,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Restart the benzodiazepine or use phenobarbital for severe withdrawal in hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart the usual drug / long-acting benzodiazepine / phenobarbital / benzodiazepine infusion in ICU
 - *It depends on:* seizure or delirium, drug and dose, last use, opioids on board, breathing risk, swallowing
 - *AI today:* Early research
@@ -2623,7 +2623,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which drug to replace phenibut in a patient with withdrawal agitation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* baclofen / benzodiazepine / baclofen plus benzodiazepine / phenobarbital
 - *It depends on:* daily amount, last use, hallucinations, seizures, kidney function, other sedatives
 - *AI today:* Early research
@@ -2637,7 +2637,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which step when an overdose caller hangs up or stops talking?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Send ambulance and police now / Keep calling back while tracing / Reach a family contact nearby
 - *It depends on:* stated intent, drug and amount, symptoms heard, address or phone trace, others at home, past calls
 - *AI today:* Human judgment
@@ -2646,7 +2646,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Accept organs for transplant from a person who died of poisoning?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer and use organs the poison spares / wait for clearance and retest function / decline the organs at risk
 - *It depends on:* poison taken, organs it is known to damage, time since exposure, trend in organ function tests, biopsy or scan findings, recipient urgency
 - *AI today:* Early research
@@ -2655,7 +2655,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat a self-harm patient who refuses the antidote?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* treat under emergency or mental health law / keep persuading and reassess capacity / respect refusal
 - *It depends on:* decision-making capacity, intoxication, suicidal intent, time left for benefit, local law
 - *AI today:* Human judgment
@@ -2664,7 +2664,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Honor an existing do-not-resuscitate order after a deliberate overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* treat the reversible poisoning fully / time-limited treatment with urgent ethics and family review / comfort care in line with the order
 - *It depends on:* date and reason for the order, chance of full reversal, underlying illness, decision-maker's view, past capacity, state or provincial law
 - *AI today:* Human judgment
@@ -2673,7 +2673,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which step when a caller refuses advice to go to hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Explain the danger and solve the barrier / Bring in a trusted person / Send emergency help anyway
 - *It depends on:* self-harm or accident, danger of the drug, clear thinking, age, reason for refusal, someone with them
 - *AI today:* Human judgment
@@ -2682,7 +2682,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Clear an overdose patient for psychiatric care now, or keep medical observation?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* clear for psychiatric care / extend observation / admit medically
 - *It depends on:* time since ingestion, slow-release product, mental state, repeat ECG, acetaminophen level, vital signs
 - *AI today:* Early research
@@ -2692,7 +2692,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give a patient's own pills back at discharge after an overdose?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Return to a trusted person / Return a small essential supply / Destroy with the patient's consent
 - *It depends on:* suicide risk now, which drugs, still prescribed or not, family able to hold them, state law on property
 - *AI today:* Human judgment
@@ -2706,7 +2706,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Add cyproheptadine to sedation for moderate serotonin toxicity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop the drugs and give a benzodiazepine alone / add cyproheptadine by mouth or tube / escalate to intubation and cooling
 - *It depends on:* clonus and tremor, temperature, agitation after benzodiazepine, able to swallow or tube in place, drugs taken, urine retention
 - *AI today:* Early research
@@ -2715,7 +2715,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Paralyze and intubate a rigid, overheated patient with severe serotonin toxicity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* sedation and active cooling with close recheck / sedation, paralysis, intubation and active cooling
 - *It depends on:* core temperature, muscle rigidity, consciousness, response to benzodiazepine, acidosis, muscle enzymes
 - *AI today:* Early research
@@ -2724,7 +2724,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop linezolid or a needed opioid when tremor and clonus appear alongside an antidepressant?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop the trigger and switch / hold the antidepressant and keep the needed drug under watch / stop both and monitor
 - *It depends on:* which opioid or antibiotic, other choices for the infection or pain, temperature, clonus, antidepressant half-life
 - *AI today:* Early research
@@ -2734,7 +2734,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send home tonight a symptom-free patient after an overdose of several serotonin drugs?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* clear for psychiatric care after a set watch / extend monitored observation / admit overnight
 - *It depends on:* drugs taken, monoamine oxidase inhibitor, slow-release product, time since ingestion, clonus and temperature, self-harm risk
 - *AI today:* Early research
@@ -2749,7 +2749,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give charcoal before bowel irrigation, or go straight to irrigation?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Charcoal first then irrigation / Irrigation alone / Charcoal alone / Neither with close monitoring
 - *It depends on:* drug that binds charcoal or not, time since swallowing, airway safety, bowel sounds, tablets seen on X-ray
 - *AI today:* Human judgment
@@ -2758,7 +2758,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Stop bowel irrigation now, or keep it running?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop now / Continue until clear / Pause and take an X-ray
 - *It depends on:* color of the output, tablets still on X-ray, drug levels rising, belly swelling, vomiting, blood pressure
 - *AI today:* Early research
@@ -2773,7 +2773,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give hydroxocobalamin to a fire victim before cyanide can be confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give now / oxygen and airway care then reassess / give only if shock or high lactate appears
 - *It depends on:* soot in the airway, consciousness, blood pressure, lactate, cardiac arrest, burn size
 - *AI today:* Early research
@@ -2783,7 +2783,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Draw blood before hydroxocobalamin goes in, or give it at once?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw while the drug is mixed / Give at once without waiting / Give, then warn the lab about color effects
 - *It depends on:* shock or arrest, line in place, minutes the draw would take, need for carbon monoxide result, staff free
 - *AI today:* Early research
@@ -2792,7 +2792,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Repeat hydroxocobalamin when shock persists after the first dose?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* second dose now / add sodium thiosulfate through another line / treat bleeding, burns or heart failure first
 - *It depends on:* blood pressure and lactate trend, arrest at the scene, carbon monoxide level, burns or trauma bleeding, second kit on site
 - *AI today:* Early research
@@ -2802,7 +2802,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop nitroprusside for possible cyanide build-up, or lower the rate?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and switch blood pressure drug / stop and give a cyanide antidote / lower the rate and repeat blood gas soon when stable
 - *It depends on:* infusion rate and hours, rising lactate or acidosis, new confusion, kidney and liver function, blood pressure needs
 - *AI today:* Early research
@@ -2816,7 +2816,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which way to get antivenom for a bite from a captive foreign snake?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* bring zoo antivenom to the patient / move the patient to the antivenom / pressure wrap and early ventilation for nerve venom while it comes
 - *It depends on:* exact species, nerve weakness, bleeding, hours since bite, nearest zoo stock, transfer time
 - *AI today:* Early research
@@ -2825,7 +2825,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat a bite as venomous when nobody saw the snake?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as venomous and watch / Repeat exam and blood tests over hours / Clean the wound and watch for a set time
 - *It depends on:* puncture marks, swelling and pain, region and season, numbness or weakness, clotting tests, time since bite
 - *AI today:* Early research
@@ -2834,7 +2834,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Discharge a person with a pit viper bite and no swelling, or watch longer?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* discharge after a full watch with normal repeat tests / overnight observation / longer stay for rattlesnakes with nerve venom
 - *It depends on:* hours since bite, snake species, repeat clotting tests, bite site, small child or pregnancy, rattlesnake region with nerve venom
 - *AI today:* Early research
@@ -2844,7 +2844,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antivenom after a coral snake bite before weakness appears?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give early / admit and give at first sign / transfer to a center holding antivenom / ICU with ventilation ready when no antivenom can be found
 - *It depends on:* snake identification, fang marks, bite region, bulbar signs, breathing capacity, antivenom supply and expiry date
 - *AI today:* Early research
@@ -2854,7 +2854,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antivenom for a pit viper bite now, or observe for progression?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give antivenom / observe with repeat examinations and labs / transfer for antivenom
 - *It depends on:* spread of swelling, clotting tests, platelets, blood pressure, bite site, snake region
 - *AI today:* Early research
@@ -2864,7 +2864,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give antivenom in pregnancy when a pit viper bite causes only limb swelling?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* antivenom plus fetal monitoring / fetal monitoring with repeat limb checks and labs / transfer to a center with obstetric care
 - *It depends on:* spread of swelling, clotting tests, weeks of pregnancy, fetal heart tracing, bleeding or contractions, antivenom allergy
 - *AI today:* Early research
@@ -2874,7 +2874,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Perform fasciotomy for a tense swollen limb after snakebite, or give more antivenom first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* more antivenom and remeasure / fasciotomy / surgical review with serial pressures
 - *It depends on:* measured compartment pressure, pain, pulses, antivenom given, clotting, child or adult
 - *AI today:* Early research
@@ -2884,7 +2884,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Schedule more antivenom after control of a pit viper bite, or give only if swelling returns?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* scheduled maintenance doses / extra doses only for recurrence / switch to a longer-lasting antivenom
 - *It depends on:* antivenom product, snake species and region, vials needed for control, swelling trend, clotting tests, distance from hospital
 - *AI today:* Early research
@@ -2894,7 +2894,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Release a tourniquet on a snakebitten limb now, or get antivenom ready first?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Release now with monitoring / Prepare antivenom then release / Loosen in stages with expert advice
 - *It depends on:* time the tourniquet has been on, limb color and pulse, snake type, symptoms, antivenom on hand, monitoring
 - *AI today:* Human judgment
@@ -2903,7 +2903,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Mix antivenom now, or wait for the treatment decision?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Mix now / Bring vials to the bedside unmixed / Keep in the pharmacy until ordered
 - *It depends on:* speed of swelling, low blood pressure or bleeding, mixing time, vials on hand, cost of waste, doctor on the way
 - *AI today:* Early research
@@ -2912,7 +2912,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give more antivenom when clotting tests worsen days later without bleeding?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* close watch with repeat tests / more antivenom / antivenom plus blood products only if bleeding starts
 - *It depends on:* platelets, fibrinogen and INR, bleeding, antivenom product, blood thinner use, fall risk, repeat test access
 - *AI today:* Early research
@@ -2922,7 +2922,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Restart antivenom after an allergic reaction during the infusion?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat the reaction and restart slowly / switch to another antivenom / stop and give supportive care
 - *It depends on:* airway swelling or low blood pressure, speed of infusion, venom effects still present, antivenom product, asthma, epinephrine response
 - *AI today:* Early research
@@ -2932,7 +2932,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Which interval for remeasuring swelling after a pit viper bite?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Frequent checks until spread stops / Hourly checks / Wider spacing before discharge
 - *It depends on:* time since bite, speed of spread, antivenom given, bite on hand or face, blood results, age
 - *AI today:* Early research
@@ -2942,7 +2942,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Repeat clotting tests after discharge from a treated rattlesnake bite?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat tests twice in the first week / one early repeat / test only for symptoms
 - *It depends on:* low platelets or fibrinogen in hospital, antivenom product, blood thinner use, planned surgery, home distance, new bruising
 - *AI today:* Early research
@@ -2957,7 +2957,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Treat a necrotic skin sore blamed on a spider as a recluse bite or as infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as skin infection with drainage or antibiotics / wound care as recluse bite with blood tests / biopsy and wider workup
 - *It depends on:* recluse native range, spider seen, number of sores, pus or abscess, fever, dark urine or anemia
 - *AI today:* Early research
@@ -2966,7 +2966,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give antivenom for severe black widow bite pain, or use pain and muscle relaxant drugs alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* opioid plus benzodiazepine alone / antivenom after failed pain control / antivenom early
 - *It depends on:* pain despite opioids, blood pressure, age, pregnancy, horse serum allergy or asthma, antivenom supply
 - *AI today:* Early research
@@ -2980,7 +2980,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Treat high blood pressure in a pregnant stimulant user as preeclampsia?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as both while tests run / treat as preeclampsia with magnesium / sedate and repeat pressure and tests
 - *It depends on:* weeks pregnant, urine protein, platelets and liver tests, headache or vision change, hours since use, fetal status
 - *AI today:* Early research
@@ -2990,7 +2990,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Release a well person who swallowed a drug bag into police custody, or keep watching?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch in hospital for a set symptom-free period / admit until bag passes / CT first, then decide
 - *It depends on:* drug and wrapping, time swallowed, heart rate and temperature, imaging result, observation possible in custody, reliability
 - *AI today:* Early research
@@ -3000,7 +3000,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Use ice-water immersion or another cooling method for stimulant overheating?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* sedation plus ice-water immersion / sedation plus evaporative cooling and ice packs / intubation and paralysis plus rapid cooling
 - *It depends on:* core temperature, mental state, rhythm, airway, equipment, staffing
 - *AI today:* Early research
@@ -3010,7 +3010,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which drug next when a benzodiazepine fails to calm stimulant agitation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat benzodiazepine / add an antipsychotic / ketamine with airway monitoring / phenobarbital or propofol in ICU
 - *It depends on:* danger to patient and staff, temperature, psychosis, breathing, QT interval, vein access
 - *AI today:* Early research
@@ -3020,7 +3020,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which drug next when fast heart rate and high pressure outlast sedation in stimulant toxicity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* more sedation / labetalol or carvedilol / short-acting vasodilator or nitroglycerin / dexmedetomidine
 - *It depends on:* organ damage signs, chest pain, heart rate, asthma or heart failure, cocaine or methamphetamine, sedation level
 - *AI today:* Early research
@@ -3030,7 +3030,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which step next when the QRS stays wide after bicarbonate in cocaine toxicity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* concentrated saline or more bicarbonate / lidocaine / lipid emulsion / heart-lung support
 - *It depends on:* blood pressure, rhythm, blood pH, sodium and potassium, seizures, amount taken or leaking packet
 - *AI today:* Early research
@@ -3045,7 +3045,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Watch at home a well child who swallowed someone's thyroid tablets?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch with callbacks over several days / clinic visit with thyroid level / emergency department
 - *It depends on:* amount and strength, hormone type, age and weight, heart disease, time since ingestion, reliable caregiver
 - *AI today:* Early research
@@ -3054,7 +3054,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Treat palpitations and agitation days after a thyroid hormone overdose, or watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* beta blocker / watch with repeat vital signs / beta blocker plus a bile acid binder
 - *It depends on:* heart rate, temperature, age, heart disease, asthma, hormone type and thyroid level
 - *AI today:* Early research
@@ -3069,7 +3069,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send in a toddler who swallowed hand sanitizer, or watch at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch at home with food and callback / hospital for glucose and alcohol level / hospital with methanol tests too
 - *It depends on:* lick or gulp, product alcohol type and recall, weight, drowsiness, vomiting, time since swallowed
 - *AI today:* Early research
@@ -3079,7 +3079,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Call in well drinking companions after one confirmed methanol poisoning?**
 
-- *When:* Choose tests · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Choose tests · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* bring all in for blood gas and levels / test only those with symptoms / phone check with repeat calls
 - *It depends on:* same bottle or source, amount and time, vision or stomach symptoms, ethanol taken too, ability to trace
 - *AI today:* Early research
@@ -3088,7 +3088,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Rule out methanol or antifreeze poisoning when the osmol gap is normal?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat anyway and send specific levels / send levels and repeat blood gas soon / look for another cause of acidosis
 - *It depends on:* hours since drinking, anion gap and pH, lactate, vision change, kidney function, ethanol level
 - *AI today:* Early research
@@ -3097,7 +3097,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Continue full treatment or turn to comfort care in deep coma after methanol poisoning?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full treatment for a set period then repeat examination / add brain imaging and specialist outlook review first / comfort care now
 - *It depends on:* depth of coma without sedation, brainstem reflexes, blood pH, brain imaging, breathing arrest, known patient wishes
 - *AI today:* Early research
@@ -3107,7 +3107,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add dialysis to fomepizole for methanol or ethylene glycol poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fomepizole plus dialysis / fomepizole alone with frequent blood gases
 - *It depends on:* blood pH, anion gap, vision, kidney function, alcohol level, coma or seizures
 - *AI today:* Early research
@@ -3117,7 +3117,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Add folinic acid, thiamine or pyridoxine to fomepizole in toxic alcohol poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* folinic acid for methanol / thiamine and pyridoxine for ethylene glycol / all three until identified / fomepizole without vitamins
 - *It depends on:* methanol or ethylene glycol suspected, acidosis, vision change, heavy drinking or poor diet, dialysis planned
 - *AI today:* Early research
@@ -3126,7 +3126,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give ethanol when fomepizole is not in the hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ethanol while obtaining fomepizole / transfer at once for fomepizole and dialysis / ethanol plus dialysis here
 - *It depends on:* time to get fomepizole, pH and vision, ethanol already on board, alertness, liver disease, child or adult
 - *AI today:* Early research
@@ -3135,7 +3135,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give fomepizole before methanol or ethylene glycol levels are back?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give now / repeat blood gas and gaps in an hour
 - *It depends on:* unexplained acidosis, osmolar gap, visual symptoms, kidney injury, history, result turnaround
 - *AI today:* Early research
@@ -3144,7 +3144,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add a steroid or erythropoietin for sight loss after methanol, or standard treatment alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fomepizole, dialysis and folinic acid alone / add high-dose steroid / add erythropoietin with steroid
 - *It depends on:* hours since drinking, visual acuity, optic disc appearance, pH corrected, dialysis done, clot and infection risk
 - *AI today:* Early research
@@ -3153,7 +3153,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Change the fomepizole timing when dialysis starts or stops?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Dose again at dialysis start / Shorten the interval during dialysis / Return to the usual interval
 - *It depends on:* time of the last dose, dialysis start and length, type of dialysis, alcohol level, acid level
 - *AI today:* Early research
@@ -3162,7 +3162,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Stop fomepizole when the toxic alcohol level is low but still detectable?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and recheck blood gas / continue until undetectable / continue only while acidosis lasts
 - *It depends on:* last level and trend, blood pH, kidney function, dialysis running or stopped, symptoms, level turnaround time
 - *AI today:* Early research
@@ -3171,7 +3171,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Who acts on a toxic alcohol level that returns from a distant lab overnight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Treating doctor by direct call / Poison center relays it / ICU charge nurse pages the night doctor
 - *It depends on:* antidote running, expected result time, night cover, dialysis plan, lab phone numbers, patient moved or not
 - *AI today:* Human judgment
@@ -3185,7 +3185,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Send in a child who chewed a houseplant, berry or pokeweed, or watch at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch with poison center callback / emergency visit today / ambulance now
 - *It depends on:* plant name and how sure, part and amount swallowed, drooling or mouth swelling, vomiting or drowsiness, age, caregiver able to watch
 - *AI today:* Early research
@@ -3194,7 +3194,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Act on a phone app's name for an eaten wild plant, or get an expert to check it?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* send photos and the plant to an expert through the poison center / treat as the most dangerous look-alike until named / use the app's name only to guide questions while watching in hospital
 - *It depends on:* photo quality, whole plant or fragment available, deadly look-alikes in the region, symptoms now, time since eating, foraged or garden plant
 - *AI today:* Early research
@@ -3203,7 +3203,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit a well person who swallowed castor or rosary pea beans?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home watch with callback after whole beans / emergency observation with repeat blood tests / admission with fluids and bowel clearing
 - *It depends on:* beans chewed or whole, number swallowed, self-harm intent, vomiting or bloody diarrhea, hours since swallowing, home distance
 - *AI today:* Early research
@@ -3212,7 +3212,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which next drug for repeated seizures after eating water hemlock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* more benzodiazepine / phenobarbital / propofol or midazolam infusion with intubation and EEG
 - *It depends on:* number and length of seizures, benzodiazepine already given, airway, muscle breakdown and acidosis, temperature, EEG access
 - *AI today:* Early research
@@ -3222,7 +3222,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which treatment for dangerous heart rhythms after aconite root or monkshood?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* amiodarone with electrolyte correction / flecainide / early heart-lung support while the toxin clears
 - *It depends on:* rhythm on ECG, blood pressure, potassium and magnesium, response to shocks, time since swallowing, heart-lung support nearby
 - *AI today:* Early research
@@ -3236,7 +3236,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give an antidote now or wait for test results when the poison is unknown?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give the likely antidote now / supportive care while results come / poison center or toxicologist advice first
 - *It depends on:* vital signs, pupils and skin, ECG, anion gap, bedside glucose, antidote risk
 - *AI today:* Early research
@@ -3246,7 +3246,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Order a full laboratory drug screen, or only targeted drug levels?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* acetaminophen and targeted levels only / targeted levels plus full screen
 - *It depends on:* toxic syndrome on examination, history reliability, self-harm intent, ECG, acid-base result, time to result
 - *AI today:* Early research
@@ -3255,7 +3255,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start brain death testing when a sedative overdose could still explain the coma?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for drug clearance and re-examine / measure drug levels, adding a brain blood-flow test if needed / continue support and seek toxicology advice
 - *It depends on:* drugs taken and levels, kidney and liver function, body temperature, brain imaging, time since ingestion, paralysis
 - *AI today:* Early research
@@ -3265,7 +3265,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Which toxic syndrome should guide treatment of an agitated patient with unknown exposure?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as anticholinergic / treat as stimulant / treat as serotonin toxicity / treat as sedative withdrawal
 - *It depends on:* temperature, skin moisture, pupils, muscle tone and clonus, bowel sounds, medicine list
 - *AI today:* Early research
@@ -3274,7 +3274,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Admit this overdose patient to ICU, or observe on a monitored ward?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU / monitored ward / emergency observation unit
 - *It depends on:* consciousness, breathing, blood pressure, heart rate and ECG intervals, substance and release type, age and illnesses
 - *AI today:* Validated tools
@@ -3284,7 +3284,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Believe the amount a patient says they swallowed, or plan for the worst case?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Plan for the largest possible amount / Use the count from packets / Use the reported amount with repeat levels
 - *It depends on:* empty packets and refill date, witness, intent, mental state, symptoms fitting the amount, drug danger
 - *AI today:* Early research
@@ -3293,7 +3293,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Give activated charcoal to a patient arriving after an overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give one dose / give repeated doses / withhold charcoal
 - *It depends on:* time since ingestion, substance, airway protection, vomiting, slow-release product, antidote available
 - *AI today:* Early research
@@ -3303,7 +3303,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Intubate a deeply drowsy poisoned patient who is still breathing well, or observe?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* observe closely without intubation / intubate now / give a reversal drug first
 - *It depends on:* consciousness trend, oxygen and carbon dioxide, vomiting, expected course, substance, staffing
 - *AI today:* Early research
@@ -3313,7 +3313,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Start bowel irrigation in a patient who arrives hours after a slow-release overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* bowel irrigation / charcoal alone / withhold both and monitor / bowel irrigation after securing the airway
 - *It depends on:* drug and release type, time since ingestion, blood pressure, bowel sounds, airway, tablets on X-ray
 - *AI today:* Early research
@@ -3323,7 +3323,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Try lipid emulsion in a collapsing patient poisoned by a drug that is not a local anesthetic?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* lipid emulsion as last resort / heart-lung support instead / continue standard treatment without lipid
 - *It depends on:* suspected drug, treatments already tried, rhythm, heart-lung support access, blood tests still needed
 - *AI today:* Early research
@@ -3333,7 +3333,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Continue resuscitation longer than usual in a cardiac arrest caused by poisoning?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* prolonged resuscitation with antidotes / move to heart-lung support / stop at the usual point
 - *It depends on:* witnessed arrest, suspected drug, antidote available, time without circulation, heart-lung support access, body temperature
 - *AI today:* Early research
@@ -3348,7 +3348,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🟡 Call the health department tonight about several strange overdoses?**
 
-- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Hand over and follow up · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call tonight / Call the poison center to compare cases / Report next working day
 - *It depends on:* number of cases, shared symptoms, shared supply or place, poor response to usual antidote, deaths, lab samples saved
 - *AI today:* Early research
@@ -3362,7 +3362,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Refer a paraquat survivor with scarring lungs for lung transplant?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer once paraquat has cleared / heart-lung support as a bridge while assessed / supportive or comfort care without referral
 - *It depends on:* weeks since swallowing, paraquat cleared from blood and urine, kidney and liver recovery, oxygen need, psychiatric state and support, age
 - *AI today:* Early research
@@ -3372,7 +3372,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add charcoal blood filtering or immune suppression early after paraquat?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* early blood filtering / steroid plus cyclophosphamide / both together / supportive care alone
 - *It depends on:* hours since swallowing, urine test color, blood paraquat level, kidney injury, infection risk, filter availability
 - *AI today:* Early research
@@ -3382,7 +3382,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Add dialysis or lipid emulsion for shock after glyphosate weedkiller?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* vasopressors and ventilation alone / add dialysis / add lipid emulsion / heart-lung support when all else fails
 - *It depends on:* vasopressor needs, blood pH and lactate, potassium, kidney function, lung injury, surfactant in the product
 - *AI today:* Early research
@@ -3392,7 +3392,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Alkalinize the urine or dialyze for 2,4-D weedkiller poisoning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* urine alkalinization / dialysis / fluids and close monitoring
 - *It depends on:* consciousness, muscle breakdown, blood pH, potassium, kidney function, fluid tolerance
 - *AI today:* Early research
@@ -3402,7 +3402,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Shift to comfort care after a large paraquat overdose?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* comfort care now / full treatment for a set trial period / discuss with a poison center and transplant center first
 - *It depends on:* blood paraquat level against time, amount swallowed, lactate and kidney injury, organ failures, patient and family wishes, psychiatric state
 - *AI today:* Validated tools
@@ -3412,7 +3412,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Give oxygen to a patient with paraquat poisoning whose oxygen level is falling?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* hold oxygen while the low level is tolerated / lowest flow to a reduced target / oxygen freely for comfort care
 - *It depends on:* oxygen saturation and trend, breathlessness, certainty that it is paraquat, lung changes on CT, survival chance, comfort goals
 - *AI today:* Early research
@@ -3427,7 +3427,7 @@ AI could help a physician with 299 of these. The other 17 rest on human judgment
 
 **🔺 Verify a positive workplace urine opiate or amphetamine test, or accept a medical explanation?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* report as negative with a valid prescription / order isomer or metabolite testing / report as verified positive
 - *It depends on:* confirmed drug and level, valid prescription, isomer or metabolite result, poppy seed or other food claim, signs of misuse, safety-sensitive job
 - *AI today:* Human judgment

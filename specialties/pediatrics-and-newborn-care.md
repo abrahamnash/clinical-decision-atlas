@@ -17,7 +17,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Put the breathing tube back, or try CPAP, when a preterm baby's tube comes out by accident?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Mask breaths and reinsert now / Try CPAP with a skilled person at the bedside / Call the airway team
 - *It depends on:* breathing effort, oxygen need, heart rate, plans to remove it soon, days since last surgery, airway difficulty
 - *AI today:* Early research
@@ -31,7 +31,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order learning disorder testing when school results stay poor on ADHD medicine?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Request school testing now / Private neuropsychology testing / Adjust ADHD treatment and recheck next term
 - *It depends on:* reading and math level, symptom control on ratings, hearing and vision, sleep, anxiety or depression, school's own testing offer
 - *AI today:* Early research
@@ -41,7 +41,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start medicine or parent training first in a preschool child with ADHD?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Parent training first / Parent training plus a stimulant / Parent training plus guanfacine or another nonstimulant / Refer to a developmental specialist
 - *It depends on:* age, severity, safety risk, response to parent training so far, sleep, tics or autism, weight, access to behavior therapy
 - *AI today:* Early research
@@ -51,7 +51,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which form of stimulant should a school-age child with ADHD start?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long-acting methylphenidate / Long-acting amphetamine / Short-acting doses to find the right level / Liquid, chewable or patch form
 - *It depends on:* hours of the day needing cover, able to swallow capsules, weight and appetite, sleep onset, misuse or diversion at home, insurance cover and local supply
 - *AI today:* Early research
@@ -61,7 +61,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Add an afternoon dose, change product or add a second drug when a child's stimulant wears off early?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add a short-acting afternoon dose / Change to a longer-acting product / Add guanfacine or clonidine / Behavior plan for evenings without drug change
 - *It depends on:* time benefit fades, homework and evening behavior, appetite and sleep, tics or anxiety, blood pressure and pulse, dose already reached
 - *AI today:* Early research
@@ -71,7 +71,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Change ADHD medicine when a child on a stimulant eats poorly or grows slowly?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add calories, keep dose and recheck growth / Adjust dose or timing, or plan a break / Switch stimulant type / Switch to a nonstimulant
 - *It depends on:* growth trend, symptom control, dose timing, sleep, heart rate and blood pressure, mood
 - *AI today:* Early research
@@ -81,7 +81,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Try a period off ADHD medicine in a child who has done well for a year?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue and review at next visit / Planned trial off with teacher ratings / Lower the dose first
 - *It depends on:* teacher and parent ratings, effect of missed doses, school year timing, driving age, growth, child's own wish
 - *AI today:* Early research
@@ -96,7 +96,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give erythropoietin or darbepoetin to a very preterm baby to avoid transfusions?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Iron alone / Iron plus darbepoetin or erythropoietin
 - *It depends on:* gestation, birth weight, blood drawn so far, donor exposure, parents' views on transfusion, eye disease, iron status
 - *AI today:* Early research
@@ -105,7 +105,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟦 Draw a very preterm baby's admission blood tests from the cord or from the baby?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Cord or placental blood / Baby's line or vein / Cord first, baby if sample fails
 - *It depends on:* birth weight, cord clamping method, placental infection, tests needed, trained staff, cord blood banking plans
 - *AI today:* Early research
@@ -115,7 +115,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give platelets to a preterm baby with a low count but no bleeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch and recheck / Transfuse platelets / Matched platelets or immune globulin for mother's antibodies
 - *It depends on:* platelet count and trend, gestation, brain bleed or recent bleeding, surgery or spinal tap planned, cause such as infection or mother's antibodies
 - *AI today:* Early research
@@ -125,7 +125,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give red cells to a stable preterm baby at this hemoglobin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No transfusion and recheck / Transfuse now / Reduce blood draws and check iron
 - *It depends on:* hemoglobin, age in weeks, breathing support, oxygen need, pauses or poor growth, reticulocyte count, surgery planned
 - *AI today:* Early research
@@ -139,7 +139,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order an EEG or brain MRI after a new autism diagnosis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No EEG or scan / EEG with sleep / Brain MRI / Both with a neurology visit
 - *It depends on:* staring or jerking spells, lost language or skills, abnormal neurologic exam, very large or small head, skin marks, need for sedation
 - *AI today:* Early research
@@ -149,7 +149,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Diagnose autism in primary care now, or refer a child aged 18 to 72 months to a specialist?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Diagnose and start services / Specialist evaluation with services started / Start early intervention and recheck soon
 - *It depends on:* caregiver concerns, observed social behavior, screening result, language level, hearing, other conditions
 - *AI today:* Authorized product, such as Canvas Dx
@@ -160,7 +160,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which early therapy and how many hours a week for a young autistic child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Play-based developmental behavioral program / Structured applied behavior analysis / Parent-coached program with speech and occupational therapy / Preschool-based services
 - *It depends on:* age, language level, daily living skills, distressing or unsafe behavior, family time and goals, local services and insurance
 - *AI today:* Early research
@@ -175,7 +175,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give immune globulin to a newborn whose mother has chickenpox around birth?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Varicella immune globulin now / General immune globulin when it can't be had / No product, watch and start acyclovir at first sign
 - *It depends on:* days from rash to birth, gestation and birth weight, mother's immunity, days since contact, chickenpox or shingles, product supply
 - *AI today:* Early research
@@ -185,7 +185,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Separate a newborn from a mother with suspected or proven lung tuberculosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Separate until not infectious, with expressed milk / Room together with mask and preventive drug for the baby / Stay together when infection is latent only
 - *It depends on:* sputum result, days on treatment, drug resistance, mask use and adherence, baby's health, other sick people at home
 - *AI today:* Early research
@@ -195,7 +195,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Support breastfeeding when a mother with HIV on treatment wants to breastfeed?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Formula or donor milk / Supported breastfeeding with virus level checks and infant testing / Urgent specialist advice before deciding
 - *It depends on:* mother's virus level through pregnancy, adherence and clinic contact, access to safe formula or donor milk, breast infection or cracked nipples, baby's preventive medicine, mother's informed wishes
 - *AI today:* Human judgment
@@ -205,7 +205,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Look for tuberculosis caught in the womb before giving a newborn one preventive drug?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Chest X-ray, spinal tap and stomach samples first / Full tests plus treatment for disease now / Chest X-ray only when mother's disease is treated
 - *It depends on:* mother's untreated or widespread disease, placenta exam, breathing or feeding trouble, liver and spleen size, chest X-ray, HIV exposure
 - *AI today:* Early research
@@ -215,7 +215,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test a baby exposed to hepatitis C at 2 to 6 months, or wait for an antibody test?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Virus test at 2 to 6 months / Virus test now if first seen at 7 to 17 months / Antibody test from 18 months
 - *It depends on:* age now, mother's virus level in pregnancy, mother's HIV status, earlier test result, chance of return, liver signs
 - *AI today:* Early research
@@ -225,7 +225,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start valganciclovir in a newborn with signs of congenital cytomegalovirus disease?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Six months of valganciclovir / IV ganciclovir first, then by mouth / No drug, with hearing, eye and development checks
 - *It depends on:* age in weeks, organs affected, hearing test, neutrophil count, gestation and kidney function, feeding by mouth
 - *AI today:* Early research
@@ -235,7 +235,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat a well newborn for toxoplasmosis when the mother was infected in pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start a year of combined treatment / Repeat antibodies until the mother's fade, without drugs / Start now and stop if infection is ruled out
 - *It depends on:* when the mother was infected, fluid test before birth, baby's own antibodies, eye exam, head imaging, spinal fluid
 - *AI today:* Early research
@@ -244,7 +244,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which preventive HIV medicines for a newborn whose mother has HIV?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Zidovudine alone for a short course / Three-drug presumptive treatment / Two or three drugs with specialist advice while tests run
 - *It depends on:* mother's virus level near birth, mother's treatment and adherence, HIV first found in labor or after birth, gestation, breastfeeding plan, drug resistance
 - *AI today:* Early research
@@ -260,7 +260,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Draw this preterm baby's blood now, or group it with the next round of care?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw now / Group with next care / Cancel the test / Use a tiny-volume or skin sensor method
 - *It depends on:* reason for the test, whether the result changes care today, blood taken so far, hemoglobin, sleep and handling, line access
 - *AI today:* Early research
@@ -274,7 +274,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit or send home a baby after a brief, resolved episode of color change or not breathing?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home after brief observation and teaching / Observe with monitoring and limited tests / Admit
 - *It depends on:* age under 60 days, preterm birth, event length, resuscitation by a trained person, repeat events, worrying history or exam
 - *AI today:* Validated tools
@@ -284,7 +284,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Look for abuse after a baby's brief unexplained event?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Head imaging, bone X-rays and child protection call / Social work talk and repeat exam before discharge / No abuse tests when the cause is clear
 - *It depends on:* bruises or mouth bleeding, story that changes, repeat events with one caregiver, head growth, vomiting or drowsiness, siblings' injuries
 - *AI today:* Early research
@@ -294,7 +294,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which tests for a baby whose brief unexplained event is higher risk?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Observation, oxygen monitoring and ECG / Add whooping cough or virus test and blood tests / Add EEG or swallow study when the story points there
 - *It depends on:* age under 60 days, preterm birth, repeat events, family sudden death, link to feeds, cough illness contact or abnormal exam
 - *AI today:* Early research
@@ -304,7 +304,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send a baby home on a breathing monitor after a brief unexplained event?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* No monitor of any kind, with rescue breathing and safe sleep teaching / Medical monitor for a set time with review / Longer hospital monitoring first
 - *It depends on:* preterm birth, breathing pauses seen in hospital, home oxygen, repeat events, family sudden death, parents' anxiety
 - *AI today:* Early research
@@ -319,7 +319,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which tests to find a cause when a child with cerebral palsy had no clear birth injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Brain MRI alone / Brain MRI plus exome or genome test / MRI, gene test and treatable metabolic tests / No further tests
 - *It depends on:* preterm birth, earlier MRI result, worsening or fluctuating signs, family history or parents related, seizures, sedation risk
 - *AI today:* Early research
@@ -329,7 +329,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Tell parents their high-risk infant likely has cerebral palsy now, or wait for clearer signs?**
 
-- *When:* Diagnose · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Diagnose · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Tell parents and start therapy / Repeat exam in weeks and start therapy / Routine follow-up
 - *It depends on:* preterm birth or brain injury, spontaneous movement pattern, scored neurologic exam, MRI, hand preference, age
 - *AI today:* Validated tools
@@ -340,7 +340,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Place a feeding tube, or keep feeding by mouth, in a child with cerebral palsy who grows poorly?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Texture and calorie changes with therapy / Nose tube trial / Gastrostomy with safe tastes by mouth
 - *It depends on:* weight trend on suitable chart, hours spent feeding, choking or chest infections, swallow study, family enjoyment of meals, anesthesia risk
 - *AI today:* Early research
@@ -355,7 +355,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Report medical neglect, or remove barriers first, when a sick child misses vital care?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Remove barriers with a written plan and date / Care team meeting with social work / Report to child protection now
 - *It depends on:* harm so far or likely, benefit and burden of the treatment, family understood the plan, cost and transport, past offers of help, urgency
 - *AI today:* Human judgment
@@ -365,7 +365,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Report this child's injury to child protection?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Report now / Urgent child abuse specialist review and report if concern stays / Document a fitting accidental cause without reporting
 - *It depends on:* age and mobility, bruise site, history that fits or changes, delay in seeking care, earlier injuries, other children at home
 - *AI today:* Validated tools
@@ -375,7 +375,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call an eye doctor for a dilated exam in an infant with injuries that suggest abuse?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Dilated exam as soon as pupils can be dilated / Exam only if head scan or alertness is abnormal
 - *It depends on:* bleeding or swelling on head scan, drowsiness or seizures, facial injury, age, pupils needed for nerve checks, hours since arrival
 - *AI today:* Early research
@@ -386,7 +386,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Examine and X-ray the brothers, sisters and housemates of an abused child?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Full exam of all plus skeletal survey in the youngest / Full exam only / Exam only when signs are reported
 - *It depends on:* age under 2 years, twin, shared home or caregiver, bruises on exam, able to talk, access under legal authority
 - *AI today:* Early research
@@ -396,7 +396,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a skeletal survey and head imaging in a baby with an unexplained bruise?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Skeletal survey plus bleeding tests / Skeletal survey, bleeding tests and head imaging / No imaging when a witnessed accident explains it
 - *It depends on:* age, bruise site and number, development, medical cause, neurologic signs, witnessed event
 - *AI today:* Validated tools
@@ -406,7 +406,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order liver tests or belly CT in an abused child who has no belly signs?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Liver and pancreas blood tests / Belly CT with contrast / Serial exams only
 - *It depends on:* liver enzyme result, bruises on belly, alertness masking pain, vomiting, falling blood count, age
 - *AI today:* Early research
@@ -416,7 +416,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Repeat the skeletal survey after a first one is normal or unclear in suspected abuse?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat in about two weeks / Bone scan now / Targeted X-rays only / No repeat
 - *It depends on:* age, doubtful areas on first films, other injuries found, strength of concern, days since injury, where the child is living
 - *AI today:* Early research
@@ -426,7 +426,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Keep a medically well child in hospital until home is judged safe?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep in hospital / Discharge to approved caregiver / Discharge home with safety plan
 - *It depends on:* child protection plan, suspected person at home, siblings, test results pending, caregiver cooperation, legal authority
 - *AI today:* Human judgment
@@ -441,7 +441,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order brain MRI for a child with repeated headaches and a normal exam?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No scan and headache diary / Planned MRI / Same-day scan
 - *It depends on:* waking or morning vomiting, worsening over weeks, balance or vision change, age, pattern typical of migraine, swollen optic nerve
 - *AI today:* Early research
@@ -450,7 +450,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order tests for a school-age child with months of belly pain and a normal exam?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No tests and treat as functional / Celiac, blood count and stool inflammation tests / Ultrasound / Specialist visit for endoscopy
 - *It depends on:* weight loss or slowed growth, blood in stool or anemia, night waking, vomiting or fever, family bowel or celiac disease, pain site
 - *AI today:* Early research
@@ -459,7 +459,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call repeated vomiting attacks in a child cyclic vomiting, or look for another cause?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as cyclic vomiting / Urgent bowel X-ray study / Metabolic blood and urine tests in an attack / Brain MRI
 - *It depends on:* green vomit, well between attacks, same timing each time, drowsiness or low sugar, headache or migraine family history, flank pain
 - *AI today:* Early research
@@ -473,7 +473,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Call the prescriber before giving a child's dose that looks far from the usual range?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Hold and call now / Reweigh the child and recalculate / Give after pharmacist confirms
 - *It depends on:* weight and date measured, drug and route, usual range by reference, reason for the order, decimal or unit slip, urgency
 - *AI today:* Early research
@@ -482,7 +482,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Dose a newborn by birth weight or by today's weight?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Keep birth weight for now / Use today's weight / Set a working weight and review date
 - *It depends on:* age in days, weight change since birth, swelling, drug type, scale reliability, surgery or fluids
 - *AI today:* Early research
@@ -491,7 +491,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Repeat a medicine a child vomited soon after taking it?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Repeat the full dose / Wait for the next dose / Call the pharmacist / Change the route
 - *It depends on:* minutes since the dose, tablet or liquid seen, which drug, harm from a double dose, harm from a missed dose
 - *AI today:* Early research
@@ -500,7 +500,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which way to get a bad-tasting medicine into a child who spits it out?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change flavor or technique / Switch form or drug / Teach pill swallowing / Give by tube or vein
 - *It depends on:* age, drug and allowed mixing, need for every dose, texture or swallowing problems, other forms sold
 - *AI today:* Early research
@@ -514,7 +514,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Do a spinal tap or other tests after a young child's first seizure with fever?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No tests beyond finding the fever source / Observe for hours and re-examine / Spinal tap / Blood tests, EEG or brain imaging for complex features
 - *It depends on:* age under 12 months, seizure length and whether one-sided or repeated, Hib and pneumococcal vaccines, antibiotics already taken, neck stiffness or drowsiness, back to normal now
 - *AI today:* Early research
@@ -523,7 +523,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order an EEG for a baby's jerks or a child's staring, or ask for a video first?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Home video and early recheck / Routine EEG / Same-day EEG and neurology
 - *It depends on:* age, clusters on waking, lost skills, can be interrupted by touch, birth brain injury, sleep only
 - *AI today:* Early research
@@ -532,7 +532,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order iron tests or an ECG for a toddler who holds the breath and passes out?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Reassure and teach / Iron tests / ECG / Iron tests plus ECG
 - *It depends on:* clear trigger and crying, color change, spells during sleep or exercise, family sudden death, milk intake, stiffening length
 - *AI today:* Early research
@@ -541,7 +541,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Refer a teenager who fainted to cardiology, or reassure after an ECG?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reassure with fluid and salt advice / Exercise or home heart monitor / Cardiology before any sport
 - *It depends on:* warning signs before fainting, during exercise, chest pain or palpitations, family sudden death, murmur, ECG findings
 - *AI today:* Early research
@@ -556,7 +556,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send a child with very high blood pressure but few symptoms to emergency, or treat in clinic?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department now / Same-day specialist call and tests / Repeat within days
 - *It depends on:* repeat manual reading, headache or vision change, seizure or confusion, known kidney disease, new swelling or dark urine, drugs taken
 - *AI today:* Early research
@@ -566,7 +566,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Confirm a child's high office blood pressure by 24-hour monitor or by more visits?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Repeat by hand at later visits / 24-hour monitor / Start workup now
 - *It depends on:* readings by cuff and visit, correct cuff size, percentile for age and height, obesity, kidney or heart disease, anxiety in clinic
 - *AI today:* Early research
@@ -576,7 +576,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which workup for a child with confirmed high blood pressure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Basic blood and urine tests only / Add kidney ultrasound / Kidney artery imaging and hormone tests / Heart and aorta imaging
 - *It depends on:* age under 6, weight and family history, stage, leg pulses, urine and kidney function, low potassium, medicines and stimulants
 - *AI today:* Early research
@@ -586,7 +586,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start a blood pressure drug, or lifestyle change first, in a child with confirmed high pressure?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Lifestyle change with a review date / Drug plus lifestyle change / Treat the cause first
 - *It depends on:* stage, symptoms, thick heart muscle on echo, kidney disease or diabetes, months of lifestyle change, pregnancy possible
 - *AI today:* Early research
@@ -601,7 +601,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Try feed-and-wrap or a quick scan before booking an infant's MRI with sedation?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Feed and wrap / Fast MRI or ultrasound / Book sedation / Wait for natural sleep
 - *It depends on:* age and weight, scan length, urgency, question asked, breathing pauses, last feed
 - *AI today:* Early research
@@ -615,7 +615,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Reassure or test a child with leg pains at night?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Reassure with return advice / Blood count, inflammation tests and X-ray / Same-day referral
 - *It depends on:* both legs or one spot, limp or morning stiffness, fever or weight loss, bruising or pallor, tender bone, wakes every night
 - *AI today:* Early research
@@ -624,7 +624,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Refer a child with in-toeing or flat feet, or reassure?**
 
-- *When:* Diagnose · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Diagnose · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reassure without X-ray or inserts / Physical therapy or simple insert for pain / Orthopedic referral
 - *It depends on:* age, pain, stiff or flexible foot, one side only, tripping that limits play, neurologic signs
 - *AI today:* Early research
@@ -633,7 +633,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Watch, X-ray or refer a young child with bow legs or knock knees?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Watch and re-measure / Standing leg X-ray plus vitamin D and phosphate tests / Orthopedic referral
 - *It depends on:* age, one or both sides, getting worse, short stature, vitamin D intake, knee thrust on walking, weight
 - *AI today:* Early research
@@ -642,7 +642,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Watch, treat or investigate a child over three who still walks on tiptoe?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Watch and recheck / Stretching, brace or casts / Muscle enzyme and neurology referral / Orthopedic referral
 - *It depends on:* ankle movement, always or sometimes, one or both sides, late walking or falls, muscle bulk and reflexes, autism features, family history
 - *AI today:* Early research
@@ -656,7 +656,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Is this hospital child likely enough to get a pressure sore to change the bed or padding?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Standard turning / Special mattress and device padding / Wound nurse review today
 - *It depends on:* movement, devices on skin, nutrition, blood flow and oxygen, swelling, hours in surgery
 - *AI today:* Validated tools
@@ -670,7 +670,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Reassure, refer or report when a young child shows sexual behavior but says nothing?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Advice and recheck / Specialist clinic or therapist referral / Report to child protection
 - *It depends on:* age and stage, force or age gap between children, adult-like acts, distress, what was seen online, violence or change at home
 - *AI today:* Early research
@@ -679,7 +679,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Collect forensic samples and give HIV prevention after a child discloses sexual abuse?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent specialist exam with samples and medicines / Scheduled specialist clinic exam / Infection tests alone
 - *It depends on:* time since contact, type of contact, age and puberty, bleeding or injury, assailant risk, consent or assent
 - *AI today:* Early research
@@ -688,7 +688,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Report abuse when a young child tests positive for a sexually transmitted infection?**
 
-- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Diagnose · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Confirm with a second test and report now / Report and refer to specialist clinic / Specialist review before reporting for germs spread without sex
 - *It depends on:* which germ, age and possible spread at birth, test type and confirmation, symptoms, household infection, child's words
 - *AI today:* Early research
@@ -702,7 +702,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a child with complex needs who seems unlike their usual self, or look for a cause at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency assessment now / Same-day clinic with head-to-toe pain search / Home plan with a set check time
 - *It depends on:* usual baseline, caregiver's worry, pain or crying, shunt, tubes and implants, breathing support change, seizures, constipation or urine infection
 - *AI today:* Early research
@@ -712,7 +712,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Add reflux surgery when a child with brain impairment gets a feeding tube?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gastrostomy alone / Gastrostomy plus reflux surgery / Tube into the small bowel
 - *It depends on:* reflux or chest infections proven, response to acid drugs, trial of small bowel feeds, spine shape, anesthesia risk, life expectancy
 - *AI today:* Early research
@@ -721,7 +721,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Group several procedures under one anesthetic, or book them separately?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* One combined session / Most urgent first and the rest later / Separate visits without anesthesia
 - *It depends on:* urgency of each, total anesthesia time, infection risk, surgeons' calendars, airway and heart risk, family burden
 - *AI today:* Early research
@@ -730,7 +730,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Arrange more home nursing or care outside the home when parents can no longer cope?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* More home nursing and respite / Short planned stay / Alternative family home / Residential care
 - *It depends on:* caregiver health and safety, nursing hours filled, child's wishes and comfort, other children, funding, family-type homes nearby
 - *AI today:* Human judgment
@@ -740,7 +740,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Who should lead care when a young person with medical complexity leaves pediatrics?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Family doctor leads with specialist support / Adult complex care clinic / Main adult specialist leads / Pediatric team stays until an adult team accepts
 - *It depends on:* number of specialists, technology such as feeding tube or ventilator, decision-making ability and guardian, local adult services, insurance change at 18 to 26, stability now
 - *AI today:* Early research
@@ -755,7 +755,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a child whose asthma attack is only partly better after the first hour?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Further inhaled treatment and recheck / Admit to ward / Add IV magnesium and call intensive care
 - *It depends on:* severity score, oxygen level, inhaled treatment need, past intensive care, steroid timing, home support
 - *AI today:* Validated tools
@@ -764,7 +764,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Refer a child with repeated asthma attacks to a specialist, or adjust care in the clinic?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust treatment and teach in clinic / Specialist referral / Specialist referral plus home or school asthma program
 - *It depends on:* past intensive care or ventilator, hospital stays and steroid courses in a year, reliever use, missed doses and technique, food allergy, smoke exposure or housing
 - *AI today:* Early research
@@ -773,7 +773,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give an oral steroid to a preschool child wheezing with a cold?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bronchodilator and recheck, no steroid / Oral steroid / Short inhaled steroid course at first sign of a cold
 - *It depends on:* severity and oxygen level, need for admission, earlier wheeze without colds, eczema or allergy, steroid courses this year, age
 - *AI today:* Early research
@@ -783,7 +783,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give dexamethasone or several days of prednisone for a child's asthma attack?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* One or two doses of dexamethasone / Prednisone for three to five days / Steroid by vein if vomiting or critical
 - *It depends on:* severity, ward or intensive care, vomiting, likelihood of finishing the course, recent steroid courses, diabetes or chickenpox exposure
 - *AI today:* Early research
@@ -793,7 +793,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which reliever plan for a teenager with mild asthma after an attack?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* As-needed steroid-formoterol / As-needed steroid with albuterol / Daily steroid plus as-needed albuterol
 - *It depends on:* attacks this year, daily medicine taken or not, symptom days, age, insurance cover, wish for one inhaler
 - *AI today:* Early research
@@ -803,7 +803,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start or step up daily asthma medicine before a child goes home after an attack?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart current medicine and fix technique / Start a daily inhaled steroid / Step up to a steroid-formoterol inhaler
 - *It depends on:* age, control in the past month, attacks this year, current medicine and doses missed, inhaler technique, cost and pharmacy access
 - *AI today:* Early research
@@ -818,7 +818,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start high-flow oxygen on the ward for an infant with bronchiolitis whose breathing is harder?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stay on low-flow oxygen with suction and recheck / High-flow oxygen with a set review time / Move to intensive care for CPAP or ventilation
 - *It depends on:* breathing effort and rate, oxygen level on low-flow oxygen, pauses in breathing, feeding and tiredness, age and preterm birth, ward staffing and intensive care access
 - *AI today:* Early research
@@ -829,7 +829,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start oxygen for a level just above 90 percent in an infant with bronchiolitis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* No oxygen and recheck / Low-flow oxygen now / Suction and reposition, then decide
 - *It depends on:* steady level or brief dips, awake or asleep, breathing effort, feeding, heart or lung disease, altitude
 - *AI today:* Early research
@@ -839,7 +839,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Try a bronchodilator or saline mist in a wheezing infant with bronchiolitis, or suction alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Suction and supportive care alone / One bronchodilator trial with before-and-after check / Salty mist for a hospital stay
 - *It depends on:* age, repeat wheeze or eczema, family asthma, breathing effort, expected days in hospital, response to suction
 - *AI today:* Early research
@@ -849,7 +849,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give fluid by nose tube or by vein to an infant with bronchiolitis who can't feed enough?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small frequent feeds and recheck / Nose tube feeds / Isotonic fluid by vein
 - *It depends on:* breathing rate and effort, oxygen or high-flow support, wet diapers and hydration, vomiting, sodium level, difficulty placing a vein line
 - *AI today:* Early research
@@ -859,7 +859,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop continuous oxygen monitoring in an infant recovering from bronchiolitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Switch to spot checks / Continue through one sleep and feed / Continue until discharge
 - *It depends on:* on oxygen or room air, hours stable, breathing effort, age or preterm birth, heart or lung disease, past breathing pauses
 - *AI today:* Early research
@@ -869,7 +869,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send an infant home on oxygen after bronchiolitis, or keep in hospital until weaned?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay until off oxygen / Home on low-flow oxygen with early visit / Observe overnight, then decide
 - *It depends on:* oxygen flow needed, day of illness, feeding, age or preterm birth, home equipment and next-day visit, altitude
 - *AI today:* Early research
@@ -884,7 +884,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a blood count today for a child with bone pain, bruising or pallor?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood count and smear today / Recheck in days / Emergency referral
 - *It depends on:* night pain or limp, days of fever, liver or spleen or node size, bruise sites, infection contact, repeat visits
 - *AI today:* Early research
@@ -893,7 +893,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give a steroid for wheeze or joint pain before leukemia or a chest mass is ruled out?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Blood count and chest X-ray first / Steroid now for life-threatening breathing / Oncology advice before any steroid
 - *It depends on:* wheeze new or not responding, worse lying flat, swollen neck veins, large nodes, blood count and smear, chest X-ray
 - *AI today:* Early research
@@ -907,7 +907,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat as simple constipation or test for a hidden cause in a constipated child?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Treat without tests / Thyroid and celiac blood tests / Surgical referral for rectal biopsy / Spine MRI
 - *It depends on:* first stool after 48 hours of life, start in first weeks, ribbon stools, poor growth, leg weakness or back skin mark, swollen belly
 - *AI today:* Early research
@@ -917,7 +917,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Clear a child's impacted stool by mouth at home, by enema, or in hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* High-dose oral laxative at home / Enemas / Admit for nose tube clean-out
 - *It depends on:* vomiting or swollen belly, leaking stool, days of impaction, past home failure, fear of enemas, kidney or heart disease
 - *AI today:* Early research
@@ -928,7 +928,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Pause toilet training in a toddler who holds stool, or keep going?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Pause training and treat stool pain / Continue with footstool and rewards / Refer for behavioral help
 - *It depends on:* painful stools, stool holding postures, age and readiness, soiling, preschool rules, family conflict
 - *AI today:* Early research
@@ -942,7 +942,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give antibiotics now or watch for two to three days in a child with an ear infection?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pain relief and watch / Delayed prescription to fill if no better / Antibiotics now
 - *It depends on:* age, one or both ears, ear discharge, fever height, pain severity, follow-up access
 - *AI today:* Early research
@@ -952,7 +952,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which antibiotic for an ear infection in a child labeled allergic to penicillin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cephalosporin / Supervised amoxicillin test dose / Different drug class / Watchful wait where age allows
 - *It depends on:* what the reaction was, years since, severe skin or breathing signs, cephalosporin taken safely, access to allergy testing
 - *AI today:* Early research
@@ -962,7 +962,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which antibiotic next when a child's ear infection isn't better after two or three days?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Recheck eardrum and continue / Amoxicillin-clavulanate / Ceftriaxone injections / Ear specialist samples the fluid
 - *It depends on:* first drug and doses taken, eardrum still bulging, fever, past failures, vomiting, allergy
 - *AI today:* Early research
@@ -977,7 +977,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order blood tests in a well toddler with high fever and no clear source?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No blood tests and next-day review / Blood count and culture / Blood tests plus one antibiotic injection
 - *It depends on:* pneumococcal and Hib vaccines, age, height and days of fever, urine result, looks well after fever medicine, viral signs or contacts
 - *AI today:* Early research
@@ -986,7 +986,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which workup next for a child with daily fever for more than a week?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Fever diary and repeat exam / Blood tests, cultures and chest X-ray / Echo and inflammatory disease tests / Admit for scans and marrow test
 - *It depends on:* proven temperatures at home, weight loss or joint pain, rash or red eyes, travel or animal contact, blood count, inflammatory markers
 - *AI today:* Early research
@@ -1000,7 +1000,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a head CT or observe a child after a blow to the head?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No scan and home advice / Observe for hours / Head CT / Rapid MRI if ready at once
 - *It depends on:* age under 2 years, alertness, skull fracture signs, passed out or vomiting, injury force, story that fits the injury
 - *AI today:* Validated tools
@@ -1010,7 +1010,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Scan a child with a bleeding disorder or brain shunt after a small head knock?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Factor treatment first, then CT / CT now / Watch without CT / Rapid MRI
 - *It depends on:* factor level or platelet count, hours since injury, headache or vomiting, shunt type, age, normal behavior
 - *AI today:* Early research
@@ -1019,7 +1019,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a well child with a single skull fracture and no bleed, or send home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with return advice / Observe for hours / Admit / Child protection team review before leaving
 - *It depends on:* age, fracture depth and site, vomiting, alertness, injury that fits the story, home supervision and distance
 - *AI today:* Early research
@@ -1033,7 +1033,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give dexamethasone with the first antibiotic to a child with likely bacterial meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give before or with first antibiotic / Antibiotics without steroid / Start, then stop if another germ grows
 - *It depends on:* age, Hib and pneumococcal vaccines, antibiotic already given and when, spinal fluid stain, possible tuberculosis, shock
 - *AI today:* Early research
@@ -1043,7 +1043,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start Lyme treatment for a child's facial palsy in tick season before tests return?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Doxycycline now / Lyme blood test, then decide / Spinal tap first when meningitis is possible / Steroid for Bell palsy
 - *It depends on:* region and tick exposure, rash, headache or stiff neck, both sides affected, ear blisters or infection, age
 - *AI today:* Early research
@@ -1053,7 +1053,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a child's meningitis in tick season as Lyme, viral or bacterial while tests are pending?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch without antibiotics / Doxycycline by mouth / Ceftriaxone by vein / Full bacterial cover
 - *It depends on:* days of headache, facial or eye nerve palsy, share of mononuclear cells in spinal fluid, looks ill, rash, spinal fluid germ stain
 - *AI today:* Validated tools
@@ -1068,7 +1068,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Offer weight-loss medicine or surgery to an adolescent with obesity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensive lifestyle program alone / Lifestyle program plus medicine / Lifestyle program plus surgery referral
 - *It depends on:* age, severity by percentile, diabetes or liver disease, past lifestyle program, eating disorder, pregnancy plans, family thyroid C-cell cancer
 - *AI today:* Early research
@@ -1084,7 +1084,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which scan for a child with pneumonia and possible fluid around the lung?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Chest ultrasound / Repeat X-ray and watch / CT with contrast
 - *It depends on:* X-ray appearance, fever despite treatment, breathing effort, ultrasound skill on site, need for sedation, possible lung abscess
 - *AI today:* Early research
@@ -1094,7 +1094,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Broaden antibiotics for aspiration in a child with severe neurologic disease and pneumonia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Same narrow drug as other children / Add cover for mouth germs / Broad cover including Pseudomonas / Airway clearance and watch without antibiotic
 - *It depends on:* severity, witnessed choking or vomiting, past resistant germs, tracheostomy, recent hospital stay, dental health
 - *AI today:* Early research
@@ -1104,7 +1104,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Drain the fluid around a child's infected lung, or treat with antibiotics alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Antibiotics and repeat ultrasound / Needle removal / Chest tube
 - *It depends on:* amount of fluid, breathing effort and oxygen need, pockets on ultrasound, fever after two or three days, sepsis signs
 - *AI today:* Early research
@@ -1114,7 +1114,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give amoxicillin, or no antibiotic, to a preschool child with mild pneumonia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotic with recheck in two days / Amoxicillin / Flu medicine alone when flu is confirmed
 - *It depends on:* age, runny nose or wheeze, fever height and length, local chest signs, flu or other virus test, follow-up access
 - *AI today:* Early research
@@ -1123,7 +1123,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which way to clear thick or pocketed pus around a child's lung?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Chest tube plus tissue plasminogen activator / Chest tube plus tissue plasminogen activator and dornase / Keyhole chest surgery
 - *It depends on:* pockets on ultrasound, bleeding risk, air leak, breathing support, surgeon and anesthesia on site, failed chest tube
 - *AI today:* Early research
@@ -1133,7 +1133,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 How many days of antibiotic for a child getting better from pneumonia?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* About five days / Seven days / Ten days or more
 - *It depends on:* days to fever settling, treated at home or in hospital, lung fluid or abscess, age, immune or chronic lung disease, germ found
 - *AI today:* Early research
@@ -1142,7 +1142,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Add or switch to a macrolide when a child with pneumonia isn't better on amoxicillin?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Look for fluid or complication before changing / Switch to a macrolide / Add a macrolide / Use doxycycline instead
 - *It depends on:* age, days on treatment, gradual onset or rash, mycoplasma circulating or test result, new fluid on X-ray, doses taken
 - *AI today:* Early research
@@ -1156,7 +1156,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Bring in tonight a well-looking child with a home central line and one fever?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospital now for cultures and antibiotics / Hospital now for cultures, then observe / Nearest hospital for first dose, then transfer
 - *It depends on:* temperature, chills after flushing line, reason for line, white cell count, past line infection, distance to hospital
 - *AI today:* Early research
@@ -1165,7 +1165,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give antibiotics and fluid within the hour to a feverish child with a fast heart rate?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rapid tests and review, then decide within hours / Antibiotics and fluid now / Treat as simple fever with return advice
 - *It depends on:* alertness, skin blood flow, blood pressure, heart rate for age, immune problem or central line, lactate
 - *AI today:* Early research
@@ -1175,7 +1175,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give the home antibiotic first when a child without a working spleen has a fever?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home dose now, then straight to hospital / Home dose now and ambulance if ill / Straight to hospital when close by or no dose at home
 - *It depends on:* looks ill or drowsy, minutes to hospital, antibiotic at home and allergy, vaccines, daily penicillin, reason for spleen loss
 - *AI today:* Early research
@@ -1184,7 +1184,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a child with fever, red skin and low blood pressure as toxic shock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add clindamycin and remove the source / Add immune globulin as well / Treat as sepsis without a named source
 - *It depends on:* tampon or infected wound, recent chickenpox or flu, vomiting or confusion, clotting and kidney tests, red eyes and swollen hands, new drug
 - *AI today:* Early research
@@ -1193,7 +1193,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Stop, narrow or continue antibiotics when a child treated for sepsis has clean cultures?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop all / Narrow to the likely source / Complete a full course
 - *It depends on:* hours of negative cultures, shock at start, viral test, source on exam or scan, immune problem, antibiotic before cultures
 - *AI today:* Early research
@@ -1208,7 +1208,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Swab a child under three with a sore throat for strep?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No swab / Rapid test / Rapid test with culture if negative
 - *It depends on:* strep in household or daycare, fever, crusty nose or neck nodes, cough or runny nose, rash, rheumatic fever risk
 - *AI today:* Early research
@@ -1218,7 +1218,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Diagnose acute rheumatic fever in a child with joint pain weeks after a sore throat?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Echo and strep antibodies before anti-inflammatory drugs / Treat as rheumatic fever now / Treat as other arthritis with repeat echo
 - *It depends on:* moving joint pain, new murmur or jerky movements, strep antibodies, inflammatory markers, community risk of rheumatic fever, tick exposure
 - *AI today:* Validated tools
@@ -1229,7 +1229,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat another positive strep swab as new infection, or as carriage?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as new infection / No antibiotic, treat the cold / Carriage-clearing course
 - *It depends on:* cough or runny nose, symptoms against past episodes, response to earlier antibiotic, test when well, household rheumatic fever, doses missed
 - *AI today:* Early research
@@ -1238,7 +1238,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Use penicillin injections or tablets to stop rheumatic fever coming back in a child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Injection every three to four weeks / Twice-daily penicillin tablets / Check the allergy label first / Sulfadiazine or a macrolide if truly allergic
 - *It depends on:* heart valve damage and heart failure, missed doses, pain and fear, true penicillin allergy, bleeding or blood thinner, drug shortage
 - *AI today:* Early research
@@ -1253,7 +1253,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a kidney ultrasound after a young child's first urine infection with fever?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Ultrasound after recovery / Ultrasound now / No imaging unless it returns
 - *It depends on:* age, prenatal scan result, response in two days, unusual germ, weak stream or belly mass, family kidney reflux
 - *AI today:* Early research
@@ -1263,7 +1263,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test urine in a feverish young child with no clear source, and how to collect it?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No test now, recheck if fever lasts / Clean-catch or bag screen, catheter sample if positive / Catheter sample now
 - *It depends on:* age, sex, circumcision, fever height and length, other source, past infection or kidney abnormality
 - *AI today:* Validated tools
@@ -1273,7 +1273,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat a child's positive urine culture when the urine shows no white cells?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* No antibiotic and watch / Repeat sample by catheter / Treat as infection
 - *It depends on:* symptoms and fever, collection method, colony count and germs, age, catheter or bladder disease, antibiotic before sample
 - *AI today:* Early research
@@ -1283,7 +1283,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a feverish child's urine infection at home by mouth, or in hospital by vein?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tablets or liquid at home / One injection, then by mouth at home / Hospital treatment by vein
 - *It depends on:* age in days or months, looks ill, keeping drink down, kidney abnormality, past resistant germ, follow-up access
 - *AI today:* Early research
@@ -1293,7 +1293,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 How long to treat a child's urine infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Three to five days / Five to seven days / Longer course
 - *It depends on:* age, fever or bladder symptoms only, speed of improvement, bacteria in blood, kidney or bladder abnormality, germ sensitivity
 - *AI today:* Early research
@@ -1308,7 +1308,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give hepatitis B immune globulin with the vaccine when the mother is positive or untested?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vaccine plus immune globulin within 12 hours / Vaccine now, immune globulin if the result is positive or still unknown by the deadline
 - *It depends on:* mother's surface antigen result or pending, hours since birth, birth weight under 2 kilograms, mother's virus level and antiviral use, time until the result is due
 - *AI today:* Early research
@@ -1318,7 +1318,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give live rotavirus vaccine in the newborn unit, or wait until discharge?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Give in the unit with usual hygiene / Give on the day of discharge / Skip once past the age limit or when unsafe
 - *It depends on:* age in weeks against the first-dose limit, planned discharge date, clinical stability, gut surgery or bowel disease, immune screen result, unit infection precautions
 - *AI today:* Early research
@@ -1327,7 +1327,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give measles and chickenpox vaccines now or wait after immune globulin or steroids?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait the full interval / Give now in an outbreak and repeat later / Wait a month after high-dose steroids / Give now after low-dose or inhaled steroids
 - *It depends on:* blood product type and dose, months since given, steroid dose and length, measles outbreak nearby, immune disease, age
 - *AI today:* Early research
@@ -1337,7 +1337,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give the hepatitis B vaccine at birth when the mother tests negative?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give at birth / Delay to an agreed date / Decline after counseling with plan to revisit
 - *It depends on:* mother's test and date, birth weight, household infection, reliable follow-up, parents' wishes, federal advice in force that day
 - *AI today:* Human judgment
@@ -1348,7 +1348,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Keep or dismiss a family that refuses all vaccines for their child?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep and discuss at each visit / Keep with signed refusal and separate visit times / Dismiss with notice and emergency cover
 - *It depends on:* reasons and openness, trust built, vulnerable patients in the waiting room, other clinics nearby, local outbreak, state rules
 - *AI today:* Human judgment
@@ -1357,7 +1357,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give due vaccines today to a child with a cold or mild fever?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Give all today / Give some and book the rest / Delay until recovered
 - *It depends on:* temperature, how ill the child looks, vaccine type, chance of returning, recent steroid or blood product, outbreak nearby
 - *AI today:* Early research
@@ -1371,7 +1371,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a heart echo for high lung pressure in a preterm baby still on oxygen near term?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Echo now / Echo only if spells or oxygen need worsen / Echo now, then cardiology and catheter study if abnormal
 - *It depends on:* age and breathing support, low-oxygen spells, growth, small size at birth, earlier echo, planned surgery
 - *AI today:* Early research
@@ -1381,7 +1381,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Refer a preterm baby still on a ventilator near term to a specialist lung center?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep weaning here with a review date / Shared plan with remote specialist advice / Transfer for team care and a tracheostomy decision
 - *It depends on:* age since due date, ventilator pressure and oxygen, high lung pressure on echo, failed attempts off support, growth and development, family distance and wishes
 - *AI today:* Early research
@@ -1390,7 +1390,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give inhaled steroid or bronchodilator to a baby with chronic lung disease of prematurity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No inhaled medicine / Bronchodilator trial and keep only if it helps / Inhaled steroid trial with a stop date
 - *It depends on:* wheeze or cough, response to a test dose, oxygen need, hospital visits, growth, floppy airway
 - *AI today:* Early research
@@ -1399,7 +1399,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give low-dose steroids to a preterm baby who can't come off the ventilator?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat infection or ductus first and reassess / Low-dose dexamethasone course / Hydrocortisone course / No steroid
 - *It depends on:* age in weeks, oxygen and pressure need, predicted lung disease risk, infection, earlier steroid courses, parents' view of brain risk
 - *AI today:* Validated tools
@@ -1409,7 +1409,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Try a diuretic in a preterm baby whose breathing support is stuck?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Limit fluid and reassess / Short diuretic trial with a stop date / Look for another cause such as open ductus or reflux
 - *It depends on:* recent weight gain and swelling, breathing support, fluid intake, sodium and potassium, kidney function, bone health and hearing risk
 - *AI today:* Early research
@@ -1418,7 +1418,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send home on oxygen, or stay to wean, when a preterm baby still needs a little?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay and wean in hospital / Home oxygen with clinic weaning / Room-air challenge or overnight recording first
 - *It depends on:* oxygen reading in room air awake, asleep and feeding, lung pressure on echo, growth, home equipment and training, smokers at home, altitude
 - *AI today:* Early research
@@ -1433,7 +1433,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give a hospital teenager preventive heparin, or compression and early walking?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early walking and fluids / Leg compression / Preventive heparin / Preventive heparin plus leg compression
 - *It depends on:* central line, hours out of bed, age and puberty, obesity or estrogen pill, infection or inflammatory illness, bleeding risk or surgery, past or family clot
 - *AI today:* Early research
@@ -1447,7 +1447,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which comfort plan for a blood draw, line or dressing in a frightened child?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Numbing cream and distraction / Sugar solution or breastfeeding for a baby / Nitrous oxide or sedation / Postpone
 - *It depends on:* age, past experience, pain expected, time available, autism or sensory needs, last meal
 - *AI today:* Early research
@@ -1461,7 +1461,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Return a teenager to full sport after a concussion?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Next step of graded return / Hold at current step / Refer to concussion specialist
 - *It depends on:* symptoms at rest and with exertion, days since injury, tolerance of stepwise exercise, school function, earlier concussions, contact level of sport
 - *AI today:* Early research
@@ -1471,7 +1471,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which program for a teenager whose concussion symptoms last beyond four weeks?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Guided aerobic exercise / Neck, balance and vision therapy / Headache or mood treatment / Multispecialty concussion clinic
 - *It depends on:* main symptom, neck pain, dizziness or eye tracking, mood and sleep, exercise tolerance, school days missed, red flags
 - *AI today:* Early research
@@ -1487,7 +1487,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start prostaglandin before an echo in a blue or shocked newborn?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now and call cardiology / Urgent echo first with drug ready / Treat infection or lung disease while echo is arranged
 - *It depends on:* age in days, oxygen in arm and leg, response to oxygen, leg pulses, liver size, prenatal scan
 - *AI today:* Early research
@@ -1497,7 +1497,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order an echo after an abnormal newborn oxygen screen?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Repeat screen per protocol / Look for lung disease or infection / Echo now
 - *It depends on:* hand and foot oxygen levels, hours of age, breathing signs, infection signs, murmur, altitude
 - *AI today:* Validated tools
@@ -1507,7 +1507,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send a baby home between single-ventricle heart operations, or keep in hospital?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with daily oxygen and weight checks / Stay until the second operation / Repair a fixable cause first, then decide
 - *It depends on:* heart function and valve leak on echo, narrowed aortic arch, oxygen level, weight gain and feeding route, rhythm problems, distance and caregiver skill
 - *AI today:* Early research
@@ -1521,7 +1521,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start levothyroxine before confirming tests return in a newborn with an abnormal thyroid screen?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw confirming tests and start treatment today / Draw confirming tests and wait for results / Repeat the screen only
 - *It depends on:* screen thyroid-stimulating hormone level, age in days, preterm birth or illness, confirming blood test drawn, mother's thyroid disease or drugs, days until results
 - *AI today:* Early research
@@ -1536,7 +1536,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Do a spinal tap and bone X-rays in a well-looking newborn exposed to syphilis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Spinal tap, blood count and bone X-rays / Skip tests and give the full course / No tests when the mother was fully treated in time
 - *It depends on:* baby's titer against the mother's, exam, mother's drug, days between treatment and birth, reinfection risk, full course already planned
 - *AI today:* Early research
@@ -1546,7 +1546,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give a full penicillin course, one injection or follow-up only to a baby exposed to syphilis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Evaluate plus full course / Single injection with follow-up / Repeat titers only
 - *It depends on:* mother's treatment and timing, mother's and baby's titers, baby's exam, spinal fluid, bone X-ray, follow-up reliability
 - *AI today:* Early research
@@ -1557,7 +1557,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which drug for newborn syphilis when IV penicillin is in short supply?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Daily procaine penicillin injections / Single benzathine penicillin when tests are normal / IV ceftriaxone with specialist advice / Transfer to a hospital with stock
 - *It depends on:* exam and spinal fluid result, evaluation complete, jaundice, preterm birth and muscle size, follow-up certain, stock of each penicillin
 - *AI today:* Early research
@@ -1567,7 +1567,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which next step when a treated baby's syphilis titer isn't falling after 6 months?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Repeat titer in two to three months / Spinal tap with specialist advice / Spinal tap plus another full penicillin course
 - *It depends on:* titer trend, age, first spinal fluid result, penicillin course given, new signs, mother's reinfection
 - *AI today:* Early research
@@ -1582,7 +1582,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call the airway team before any throat exam in a drooling, upright child with noisy breathing?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Keep calm, no throat exam, airway team now / Neck X-ray with airway doctor beside child / Treat as severe croup with airway team standing by
 - *It depends on:* drooling and posture, speed of onset, fever and cough type, Hib vaccination, oxygen level, possible swallowed or inhaled object
 - *AI today:* Early research
@@ -1591,7 +1591,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send home, observe or admit a child with croup after a steroid dose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home after one steroid dose / Inhaled epinephrine and observe for hours / Admit after repeated epinephrine / Intensive care and airway team
 - *It depends on:* noisy breathing at rest, chest pulling in, alertness and color, response to inhaled epinephrine, hours observed since it, age and distance from hospital
 - *AI today:* Validated tools
@@ -1606,7 +1606,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Hold antibiotics in a child with bloody diarrhea until stool tests return?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stool tests and no antibiotic / Azithromycin now / Ceftriaxone and admit
 - *It depends on:* high fever or looks septic, age under three months, travel, undercooked beef or farm visit, immune problem, belly swelling
 - *AI today:* Early research
@@ -1616,7 +1616,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 How fast to correct a high sodium in a dehydrated infant?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Feeds by mouth or tube with repeat tests / Fluid by vein over about two days / Shock volume first, then slow correction
 - *It depends on:* sodium level, hours or days of illness, shock, kidney function, seizures or drowsiness, sodium change on repeat test
 - *AI today:* Early research
@@ -1625,7 +1625,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Use oral or IV fluid for a child dehydrated by vomiting and diarrhea?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small frequent oral fluid / One anti-nausea dose, then oral fluid / Feeding tube fluid / IV fluid
 - *It depends on:* alertness, blood flow to skin, sunken eyes or weight loss, vomiting, blood sugar and sodium, age
 - *AI today:* Validated tools
@@ -1635,7 +1635,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which maintenance fluid by vein for a sick child who can't drink?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Isotonic fluid with sugar at full rate / Isotonic fluid at reduced rate / Tailored fluid with specialist
 - *It depends on:* age, sodium and sugar, lung or brain illness, recent surgery, heart or kidney or liver disease, ongoing losses
 - *AI today:* Early research
@@ -1646,7 +1646,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a child with Shiga toxin E. coli, or follow blood tests at home?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for fluid by vein / Daily or alternate-day tests at home / Transfer to a center with dialysis
 - *It depends on:* day of illness, urine output, platelets and creatinine trend, age under five, distance and reliable return
 - *AI today:* Early research
@@ -1656,7 +1656,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which change when a hospital child's sodium falls while on fluid by vein?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Same fluid at lower rate / Switch to isotonic fluid / Give more volume for true loss / Concentrated saline now
 - *It depends on:* sodium level and speed of fall, seizure or drowsiness, current fluid and rate, weight change, urine output
 - *AI today:* Early research
@@ -1671,7 +1671,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Keep to a comfort care plan when a very preterm baby is born stronger than expected?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep to comfort care / Support breathing while talking again with parents / Start full intensive care with parents' agreement
 - *It depends on:* parents' informed wishes, true gestation and weight, breathing and heart rate, steroids before birth, major birth defects, unit outcomes at this gestation
 - *AI today:* Human judgment
@@ -1680,7 +1680,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Use CPAP or a breathing tube first for a very preterm baby just after birth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* CPAP and watch closely / Mask breaths, then CPAP / Intubate and give surfactant
 - *It depends on:* gestation, breathing effort, heart rate, response to mask breaths, steroids before birth, oxygen need
 - *AI today:* Early research
@@ -1690,7 +1690,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 How much oxygen to start with when a baby born before 32 weeks needs breaths?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Start low and adjust to the target / Start mid-range and adjust / Start high and wean fast
 - *It depends on:* gestation, heart rate, breathing effort, oxygen reading and minutes since birth, chest movement, cord clamping timing
 - *AI today:* Early research
@@ -1705,7 +1705,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Refer a toddler who isn't talking yet to early intervention now, or recheck later?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Refer plus hearing test / Recheck in weeks to months / Refer to developmental specialist
 - *It depends on:* age, words and gestures, screening score, hearing test, lost skills, home languages
 - *AI today:* Validated tools
@@ -1715,7 +1715,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit, refer urgently or refer routinely a young child who is losing skills?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Same-day hospital workup / Neurology visit within days with MRI, EEG and metabolic tests / Urgent autism evaluation plus neurology referral
 - *It depends on:* speed of loss, movement or only language lost, seizures or jerks, drowsiness or vomiting, vision change, family history or parents related
 - *AI today:* Early research
@@ -1725,7 +1725,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a head scan or keep measuring an infant whose head is growing fast?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Measure parents and recheck in weeks / Ultrasound through the soft spot / Urgent MRI or CT
 - *It depends on:* head growth curve, soft spot fullness, vomiting or irritability, downward gaze, development, parents' head sizes, bruising or injury
 - *AI today:* Early research
@@ -1734,7 +1734,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Diagnose fetal alcohol spectrum disorder when alcohol use in pregnancy is unknown?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Refer to a specialist diagnostic team / Gene testing first / Treat needs and record as possible exposure
 - *It depends on:* facial features, growth, head size, learning and behavior testing, other genetic causes, history from relatives or records
 - *AI today:* Early research
@@ -1748,7 +1748,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Try again or call the access team after a failed needle in a child?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* One more try by the best person / Call the access team with ultrasound / Use mouth, nose or bone route
 - *It depends on:* veins seen or felt, age, weight, number of tries, how soon treatment is needed, other routes possible
 - *AI today:* Validated tools
@@ -1762,7 +1762,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a teenager with anorexia for medical stabilization?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Weekly outpatient care with family-based treatment / Day program / Residential psychiatric care / Medical admission
 - *It depends on:* heart rate and ECG, blood pressure lying and standing, percent median body mass, speed of weight loss, potassium and phosphate, refusal to eat, suicide risk
 - *AI today:* Early research
@@ -1777,7 +1777,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Use or discard expressed milk when the label, time or storage is unclear?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use after a second check / Discard and use other own milk / Discard and offer donor milk
 - *It depends on:* time pumped or thawed, fridge record, baby's weeks at birth, label details, other milk supply, part-used bottle
 - *AI today:* Early research
@@ -1786,7 +1786,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which steps follow when a baby is given another mother's milk by mistake?**
 
-- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Monitor · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Tell both families and review records / Test the source mother with consent / Ask infectious disease today / Observe only
 - *It depends on:* volume taken, source mother's infection tests, her drugs, baby's age and illness, time since the feed
 - *AI today:* Early research
@@ -1800,7 +1800,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give early low-dose hydrocortisone to an extremely preterm baby to protect the lungs?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No preventive steroid / Early low-dose hydrocortisone course
 - *It depends on:* gestation, predicted lung disease risk, infection in the womb, indomethacin exposure, bowel perforation risk, steroids before birth
 - *AI today:* Validated tools
@@ -1810,7 +1810,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Book retinopathy eye exams for a preterm baby, and when is the first one due?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* First exam at the scheduled age in the unit / Exam before transfer or discharge with a booked follow-up / No exam when outside the screening range
 - *It depends on:* gestation at birth, birth weight, age now in weeks, oxygen and breathing support course, planned transfer or discharge date, earlier exam findings
 - *AI today:* Early research
@@ -1820,7 +1820,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Repeat head ultrasound or order an MRI near term for a very preterm baby?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat ultrasound near term / Ultrasound plus MRI / No more scans
 - *It depends on:* gestation at birth, earlier ultrasound findings, head growth, neurologic exam, need for transfer or sedation, parents' wishes
 - *AI today:* Early research
@@ -1830,7 +1830,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Book a specialist development clinic for a baby leaving intensive care, or routine checks?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Specialist clinic with set visits / Specialist clinic plus early intervention now / Routine visits with development screening
 - *It depends on:* gestation and birth weight, brain scan findings, early movement exam, chronic lung disease or surgery, family support and distance, local clinic entry rules
 - *AI today:* Early research
@@ -1840,7 +1840,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give indomethacin on day one to an extremely preterm baby at high risk of a brain bleed?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No preventive drug, gentle handling and early head scan / Preventive indomethacin / Early echo and head scan first, then decide
 - *It depends on:* gestation and weight, steroids before birth, born outside a specialist center, low platelets or bleeding, early hydrocortisone planned, unit brain bleed rate
 - *AI today:* Early research
@@ -1849,7 +1849,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Continue intensive care or move to comfort care after a severe brain bleed in a preterm baby?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full care / Time-limited trial with a set review date / Limit new treatments / Move to comfort care
 - *It depends on:* bleed grade and side, brain tissue damage, gestation, other organ failure, breathing support, parents' values
 - *AI today:* Early research
@@ -1858,7 +1858,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Offer intensive care or comfort care to a baby about to be born at 22 or 23 weeks?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Intensive care / Time-limited trial of intensive care / Comfort care
 - *It depends on:* gestation, estimated weight, sex, twin or single, steroids before birth, parents' values
 - *AI today:* Validated tools
@@ -1867,7 +1867,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which oxygen target range for an extremely preterm baby on oxygen?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual unit range with tight alarm limits / Higher range near term for eye or lung vessel disease / Automated oxygen control within the usual range
 - *It depends on:* gestation, age since birth, eye disease stage, high lung pressure on echo, swings in oxygen level, alarm limits and staffing, skin tone affecting readings
 - *AI today:* Early research
@@ -1877,7 +1877,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 How many event-free days before a preterm baby with breathing pauses goes home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Hand over and follow up · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Go home after a set event-free period / Restart the count and stay / Go home on a monitor
 - *It depends on:* gestation at birth, age now, last event and whether help was needed, events only with feeds, time off caffeine, home distance and caregiver training
 - *AI today:* Early research
@@ -1887,7 +1887,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send a preterm baby home on nose tube feeds, or stay until all feeds are by mouth?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay until feeding fully by mouth / Home with nose tube and close support / Stomach feeding tube when progress has stalled
 - *It depends on:* age now, share of milk taken by mouth, breathing pauses, weight gain, caregiver training, home visits or video support
 - *AI today:* Early research
@@ -1901,7 +1901,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Do the due retinopathy eye exam today, or delay it in an unstable preterm baby?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Do it today with monitoring / Take retinal photos for remote review / Delay by set days and rebook
 - *It depends on:* last exam findings, weeks since conception, breathing stability, last feed, days overdue, camera available
 - *AI today:* Early research
@@ -1915,7 +1915,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order tests for a young child whose weight gain is faltering, or start with feeding changes?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Feeding plan and close weight checks without tests / Targeted tests guided by history and exam / Admit for observed feeding or severe malnutrition
 - *It depends on:* weight-for-length or body mass index z score and speed of fall, diet and feeding history, vomiting or diarrhea or other organ signs, development, food insecurity or family stress, exam findings
 - *AI today:* Early research
@@ -1930,7 +1930,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Do a spinal tap in a well-looking feverish baby aged 22 to 28 days with normal blood markers?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Spinal tap plus antibiotics and admission / Spinal tap, antibiotic dose and next-day visit / Admit and observe without spinal tap
 - *It depends on:* age in days, inflammatory markers, urine result, preterm birth, herpes risk, access to follow-up
 - *AI today:* Validated tools
@@ -1940,7 +1940,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Do full infection tests when a baby under 22 days had a fever only at home?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood, urine and spinal fluid tests plus antibiotics and admission / Tests and hospital observation, antibiotics if abnormal / Repeat temperatures under observation first
 - *It depends on:* age in days, how and where temperature was taken, wrapping, appearance, preterm birth, mother's infection or herpes
 - *AI today:* Early research
@@ -1950,7 +1950,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Skip blood tests in a well feverish baby aged 29 to 60 days who tests positive for a virus?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Full blood and urine tests as usual / Urine test alone with next-day visit / Urine test plus observation in hospital
 - *It depends on:* age in days, which virus, urine result, height and length of fever, appearance, preterm birth
 - *AI today:* Early research
@@ -1960,7 +1960,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat for meningitis when a young baby's spinal tap is bloody?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Meningitis-dose antibiotics until culture is final / Stop when well and cultures stay negative / Repeat the tap in a day or two
 - *It depends on:* white to red cell ratio, Gram stain, glucose and protein, rapid virus and bacteria test, antibiotics before the tap, baby's condition
 - *AI today:* Early research
@@ -1970,7 +1970,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat urine infection by mouth at home or by vein in a well feverish baby aged 29 to 60 days?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral antibiotic at home with next-day check / First dose by injection, then oral at home / Admit for IV antibiotics
 - *It depends on:* exact age, inflammatory markers, vomiting, blood culture, prenatal kidney scan, next-day visit possible
 - *AI today:* Early research
@@ -1980,7 +1980,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop antibiotics at 24 to 36 hours in a feverish baby with negative cultures?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and go home / Stop but watch in hospital / Continue to 48 hours / Complete a course for a found infection
 - *It depends on:* hours of incubation, antibiotics before cultures, spinal fluid cells, herpes test, urine result, baby's condition
 - *AI today:* Early research
@@ -1995,7 +1995,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Wake a sleeping child to check temperature or give fever medicine?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Let the child sleep / Check without waking / Wake for a full check / Seek urgent medical care now
 - *It depends on:* age, immune weakness or central line, comfort and breathing, time since last dose, past behavior with fever, drinking, looks unwell or hard to rouse
 - *AI today:* Early research
@@ -2009,7 +2009,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop a child's fluids by vein now that drinking has started?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and keep the line capped / Halve the rate and review / Continue until the next check
 - *It depends on:* amount drunk, wet diapers, vomiting, weight, blood salts, drugs that need the line
 - *AI today:* Early research
@@ -2023,7 +2023,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟦 Does this child qualify for a special formula through insurance or WIC?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Send the medical form now / Gather missing proof first / Appeal / Use a covered equivalent
 - *It depends on:* diagnosis, tests and trials so far, growth record, state rules, formula brand, age
 - *AI today:* Early research
@@ -2037,7 +2037,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Go ahead with vaccines or treatment when the adult present is not the legal guardian?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Treat now as urgent / Get phone or agency consent first / Postpone nonurgent care
 - *It depends on:* urgency, written authority or court order, type of care, state law, phone contact with guardian, teenager able to consent alone
 - *AI today:* Human judgment
@@ -2047,7 +2047,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Continue, simplify or stop several psychiatric drugs in a child new to foster care?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue until records arrive / Taper one drug at a time / Urgent child psychiatry review
 - *It depends on:* diagnosis behind each drug, number and doses, weight and movement side effects, trauma history, who can consent, risk of sudden stopping
 - *AI today:* Early research
@@ -2062,7 +2062,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start testosterone or estrogen in a teenager with lasting gender incongruence?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Psychosocial support and review / Specialist team assessment with fertility talk / Start hormones where lawful
 - *It depends on:* age and puberty stage, how long and how stable, mental health, understanding and fertility wishes, parents' consent, state law and payer rules, conflicting US society and federal positions
 - *AI today:* Human judgment
@@ -2071,7 +2071,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Continue, transfer or taper a teenager's hormones when state law or coverage ends care?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer to a lawful clinic / Supervised taper with mental health support / Continue where the law and payer allow
 - *It depends on:* state law and end dates, federal Medicaid and CHIP rule, drug and months taken, risk of sudden stopping, mood and suicide risk, lawful care elsewhere
 - *AI today:* Human judgment
@@ -2086,7 +2086,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Does this child meet the rules for nursing hours at home, and how many?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Apply for nursing hours / Apply for a paid family caregiver program / Appeal with new records / Use respite care
 - *It depends on:* breathing or feeding devices, overnight tasks, trained caregivers, recent admissions, state rules, parents' work and health
 - *AI today:* Early research
@@ -2100,7 +2100,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send in a newborn tonight for an abnormal metabolic screening result?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit and specialist call / Same-day clinic with repeat test / Routine repeat test
 - *It depends on:* marker and level, sleepiness, vomiting, feeding, age, sibling death
 - *AI today:* Early research
@@ -2109,7 +2109,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Repeat a newborn screen taken too early, after a transfusion or in a very preterm baby?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat now / Repeat at a set later age / Repeat after the transfusion effect has passed / Accept the first sample
 - *It depends on:* hours of age at sampling, transfusion before sampling, gestation and weight, IV nutrition, sample quality, state program rules
 - *AI today:* Early research
@@ -2124,7 +2124,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order an ultrasound today for a young baby with forceful milky vomiting?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Ultrasound today / Blood salts and transfer to a children's center / Smaller feeds and weight check next day
 - *It depends on:* age in weeks, vomit color, weight trend, wet diapers, blood chloride and bicarbonate, recent macrolide
 - *AI today:* Early research
@@ -2134,7 +2134,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Reassure, try probiotic drops or change milk for a well baby with colic?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Reassure with a soothing and respite plan / Probiotic drops trial in a breastfed baby / Short cow's milk-free trial
 - *It depends on:* hours of crying, weight gain, breast or formula fed, eczema or blood in stool, caregiver exhaustion, normal exam
 - *AI today:* Early research
@@ -2143,7 +2143,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start a milk-free diet for a well baby with blood-streaked stools?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Watch and keep feeding as before / Mother stops dairy for a few weeks / Special low-allergy formula / Stool tests and same-day visit when unwell
 - *It depends on:* amount and length of bleeding, weight gain, breast or formula fed, anal tear, fever or diarrhea, mother's nutrition
 - *AI today:* Early research
@@ -2153,7 +2153,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Put milk back after a few weeks' trial, or stay milk-free to the first birthday?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Put milk back at home within weeks / Stay milk-free, then retry late in the first year / Supervised food challenge after immediate reactions
 - *It depends on:* clear improvement or not, type and speed of past reaction, blood in stool, age, growth, cost of special formula
 - *AI today:* Early research
@@ -2167,7 +2167,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give RSV antibody now, or wait, for a baby born out of season or still in the newborn unit?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Now or within a week of birth in season / Shortly before discharge / Just before the season starts / Early for an outbreak or uncertain follow-up
 - *It depends on:* month and local virus activity, expected discharge date, age at season start, mother's vaccine date, unit outbreak, chance of return
 - *AI today:* Early research
@@ -2177,7 +2177,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give RSV antibody to a baby whose mother was vaccinated in pregnancy?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibody / Give long-acting antibody
 - *It depends on:* days from mother's vaccine to birth, age and season, gestation at birth, heart or lung disease, immune problem, transfusion or bypass
 - *AI today:* Early research
@@ -2188,7 +2188,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give RSV antibody to a child of 8 to 19 months entering a second season?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nirsevimab before the season / Extra dose after bypass surgery / No antibody
 - *It depends on:* birth before 32 weeks, chronic lung or heart disease, immune problem, cystic fibrosis, Native heritage, recent bypass surgery
 - *AI today:* Early research
@@ -2203,7 +2203,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit and treat a young infant with suspected whooping cough before results return?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Test, start azithromycin and recheck next day / Admit with monitoring and azithromycin / Intensive care at a center with ECMO
 - *It depends on:* age in weeks, pauses or color change with cough, white cell count, feeding, contact with a coughing person, vaccine in pregnancy
 - *AI today:* Early research
@@ -2217,7 +2217,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a liver ultrasound for a baby with several skin hemangiomas?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Liver ultrasound now / Watch by exam without a scan / Ultrasound plus thyroid and heart tests
 - *It depends on:* number of skin lesions, age under 6 months, liver size, heart failure signs, thyroid test, growth
 - *AI today:* Early research
@@ -2227,7 +2227,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Scan brain arteries and heart before propranolol for a large facial hemangioma?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Brain and neck MRI plus echo first / Start low dose with monitoring while scans are arranged / Treat without scans when small and single
 - *It depends on:* size and segment pattern, eye or airway threat, blood pressure, leg pulses and murmur, chest wall defect, age
 - *AI today:* Early research
@@ -2237,7 +2237,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Scope the airway of a baby with a hemangioma over the beard area?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Airway specialist scope now / Start propranolol and scope soon / Watch closely when silent, with return advice
 - *It depends on:* noisy breathing or hoarse cry, age in weeks, spread over chin and neck, feeding trouble, growth speed, oxygen level
 - *AI today:* Early research
@@ -2247,7 +2247,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start propranolol for a baby's hemangioma, or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch with photos / Timolol drops on the skin / Oral propranolol with specialist
 - *It depends on:* site near eye or airway, size and growth, ulceration, age in weeks, number of lesions, heart disease or wheeze
 - *AI today:* Early research
@@ -2258,7 +2258,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which treatment for a painful, ulcerated hemangioma in a baby?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dressings, barrier cream and pain relief / Add oral propranolol / Add timolol drops for a small ulcer / Laser or surgery when drugs fail
 - *It depends on:* site, size and depth, bleeding, infection signs, pain with feeding or stool, reasons to avoid beta blockers
 - *AI today:* Early research
@@ -2268,7 +2268,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop propranolol near the first birthday, or continue longer?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Taper and stop / Continue some months more / Stop at once for low sugar, wheeze or slow heart / Restart after regrowth
 - *It depends on:* age, months treated, deep or segmental type, regrowth after a dose cut, side effects, remaining lesion
 - *AI today:* Early research
@@ -2283,7 +2283,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start iron or test further when a toddler's screening hemoglobin is low?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Trial of iron and recheck / Iron tests first / Blood disorder workup
 - *It depends on:* hemoglobin, red cell size, ferritin, cow's milk intake, lead level, thalassemia family history
 - *AI today:* Early research
@@ -2293,7 +2293,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which next step when a child's anemia has not improved after a month of oral iron?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Correct dosing and milk, then recheck / Test for celiac disease, blood loss and blood disorders / Intravenous iron / Hematology referral
 - *It depends on:* doses really taken, milk intake, dose and timing, ferritin and inflammation, blood loss or heavy periods, celiac or gut disease, thalassemia
 - *AI today:* Early research
@@ -2308,7 +2308,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call it Kawasaki disease and treat when a child with long fever lacks the full set of signs?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Give immune globulin and aspirin / Repeat tests and echo / Look for another cause
 - *It depends on:* days of fever, age under 6 months, eye and mouth signs, inflammatory markers, platelets, echo
 - *AI today:* Early research
@@ -2318,7 +2318,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a child with rash, red eyes and shock for Kawasaki, post-COVID inflammation or toxic shock?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Immune globulin plus steroid / Immune globulin plus antibiotics with toxin cover / Immune globulin, steroid and antibiotics together while tests run
 - *It depends on:* recent COVID-19, age, belly pain, heart function and troponin, platelets and lymphocytes, wound or tampon
 - *AI today:* Early research
@@ -2327,7 +2327,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Add a second medicine to immune globulin at the start for a child with Kawasaki disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Immune globulin and aspirin / Add a steroid / Add infliximab
 - *It depends on:* age under six months, artery size on first echo, inflammatory markers, shock, infection or tuberculosis risk, days of fever
 - *AI today:* Validated tools
@@ -2338,7 +2338,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which next treatment when fever returns after immune globulin for Kawasaki disease?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Second immune globulin / Infliximab / Steroid / Anakinra or cyclosporine with specialist
 - *It depends on:* hours since infusion ended, other fever source, artery change on echo, falling hemoglobin or blood group, first drugs used, macrophage activation signs
 - *AI today:* Early research
@@ -2354,7 +2354,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Do a car seat breathing test before a small or early baby goes home?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Test in the family's own seat / Skip the test and teach positioning and short trips / Car bed for a known airway problem
 - *It depends on:* gestation, birth weight, low muscle tone, heart or airway problem, recent breathing pauses, length of trip
 - *AI today:* Early research
@@ -2363,7 +2363,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Keep a baby born at 32 to 34 weeks in the local nursery, or move to a higher-level unit?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay with agreed triggers for transfer / Stay with remote specialist support / Move now
 - *It depends on:* gestation and weight, breathing support and oxygen need, blood sugar and temperature, nursery level and night staffing, suspected birth defect, distance and weather
 - *AI today:* Early research
@@ -2373,7 +2373,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send home a baby born at 35 or 36 weeks after two days, or keep longer?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with a visit within two days / One or more extra days / Move to special care
 - *It depends on:* gestation, full day of good feeds, weight loss, temperature in open crib, bilirubin and sugar trend, breathing pauses
 - *AI today:* Early research
@@ -2387,7 +2387,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test a toddler's blood lead, by fingerstick or vein sample?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Fingerstick test at routine visit / Vein sample now / No test
 - *It depends on:* age, home built before 1978 or under renovation, Medicaid enrollment, sibling with raised level, imported spices or cookware, earlier fingerstick result
 - *AI today:* Early research
@@ -2397,7 +2397,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order belly X-ray and home inspection after a child's first raised vein lead level?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Diet and cleaning advice with timed retest / Home inspection and sibling tests / Belly X-ray plus urgent home inspection
 - *It depends on:* vein lead level, eats paint or soil, home age and repairs, siblings, iron and calcium status, imported goods, water source
 - *AI today:* Early research
@@ -2407,7 +2407,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start chelation, or remove the source and retest, for a child with a raised blood lead level?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove source, treat iron lack and retest / Oral chelation with lead-safe housing / Admit for chelation
 - *It depends on:* vein blood lead level, vomiting or drowsiness, age, iron status, lead flecks on belly X-ray, lead-safe housing to return to
 - *AI today:* Early research
@@ -2423,7 +2423,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order reading disorder testing now, or give extra reading help first, for a struggling young reader?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Formal testing now / Structured reading help with a set review date / Both together
 - *It depends on:* age and grade, letter-sound skills, family history, hearing and vision, attention, response to help so far, home language
 - *AI today:* Early research
@@ -2432,7 +2432,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which school plan to request for a child missing class because of a long illness?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* School health plan only / Disability accommodation plan / Special education evaluation / Short-term home teaching with a return date
 - *It depends on:* days missed, effect on learning, medicines or care needed at school, stamina, anxiety about school, family's view of privacy
 - *AI today:* Human judgment
@@ -2446,7 +2446,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Let a newborn go home when the family has no suitable car seat?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Lend or supply a seat today / Delay until one arrives / Arrange other safe transport
 - *It depends on:* travel plan, seat type and expiry, baby's weight, loan program hours, money, other medical needs
 - *AI today:* Human judgment
@@ -2455,7 +2455,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Who may take this child home when a different adult arrives at discharge?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Release after parent and identity checks / Hold and call the parent / Call social work or security
 - *It depends on:* custody papers, parent contact, identity document, child protection involvement, child's response, adult fit to drive
 - *AI today:* Human judgment
@@ -2469,7 +2469,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which tests for a teenager tired for more than a month?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Sleep and mood plan without tests / Blood count, ferritin, thyroid and mononucleosis tests / Wider tests plus specialist referral
 - *It depends on:* sleep hours and screens, mood, weight loss or fever, heavy periods, recent virus, enlarged nodes, medicines or drug use
 - *AI today:* Early research
@@ -2483,7 +2483,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give vaccine or immune globulin to a baby exposed to measles?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vaccine / Immune globulin / Observe with quarantine advice
 - *It depends on:* age in months, time since exposure, vaccine history, immune problem, mother's immunity, outbreak setting
 - *AI today:* Early research
@@ -2498,7 +2498,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Text, call or visit the home when a baby has missed checkups?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Text and rebook / Phone call by a nurse / Home visit / Speak to child protection
 - *It depends on:* number missed, baby's weight and health risks, vaccines due, past child protection contact, phone and transport, insurance lapse
 - *AI today:* Early research
@@ -2512,7 +2512,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Change the nose mask or prongs when a baby's nasal skin is reddening?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Alternate mask and prongs / Refit with a skin barrier / Switch to high-flow if stable / Call the wound nurse
 - *It depends on:* skin stage, fit and size, breathing support needed, hours on one device, barrier in use, weeks at birth
 - *AI today:* Early research
@@ -2526,7 +2526,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give probiotics to a very preterm baby to prevent bowel disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Do not give / Give only under a unit protocol with parental consent
 - *It depends on:* gestation, birth weight, central line, product quality, donor milk supply, parental consent
 - *AI today:* Early research
@@ -2537,7 +2537,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Use donor milk or preterm formula when a very preterm baby's own mother's milk runs short?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Pasteurized donor milk with fortifier / Preterm formula / Donor milk until a set age, then formula
 - *It depends on:* birth weight and gestation, age in weeks, mother's milk supply and lactation help, growth, donor milk supply and cost, parents' consent
 - *AI today:* Early research
@@ -2548,7 +2548,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Call the surgeon now for a preterm baby with bowel disease who is getting worse?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Surgeon to bedside now / Medical treatment with X-rays every few hours / Transfer to a surgical center now
 - *It depends on:* free air on X-ray, fixed bowel loop, falling platelets, acid blood, red or hard belly wall, blood pressure support
 - *AI today:* Early research
@@ -2557,7 +2557,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Stop feeds and start antibiotics in a preterm baby with a swollen belly or bloody stool?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Hold feeds and repeat imaging / Hold feeds, antibiotics and surgical call / Continue feeds with close exams
 - *It depends on:* gestation, feeding history, belly exam, X-ray or ultrasound findings, breathing pauses, platelet count
 - *AI today:* Early research
@@ -2566,7 +2566,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a contrast study when feeds fail weeks after necrotizing enterocolitis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Contrast enema / Contrast enema plus upper study / Slow feeds and re-examine / Surgeon now if blocked
 - *It depends on:* time since illness, repeated swelling or vomiting, blood in stool, stool output, surgery and stoma history, infection signs
 - *AI today:* Early research
@@ -2575,7 +2575,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Hold milk feeds during a red cell transfusion in a preterm baby?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue feeds / Reduce feeds / Hold feeds around the transfusion
 - *It depends on:* gestation and age, hemoglobin before transfusion, feed type and volume, belly exam, earlier bowel disease, blood sugar and line access
 - *AI today:* Early research
@@ -2584,7 +2584,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 How long to continue antibiotics and bowel rest after necrotizing enterocolitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Shorter course with early feeds / Standard longer course / Extend and look for abscess
 - *It depends on:* disease stage, blood culture, belly exam, X-ray clearing, platelets and C-reactive protein, surgery done
 - *AI today:* Early research
@@ -2598,7 +2598,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give a blood thinner, or watch, for a clot around a newborn's umbilical or central line?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat ultrasound without a drug / Anticoagulant with planned line removal / Clot-dissolving drug or surgery for a threatened limb or organ
 - *It depends on:* clot site and size, limb or organ at risk, brain bleed, platelets, gestation, whether the line is still needed
 - *AI today:* Early research
@@ -2613,7 +2613,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Cool a newborn with only mild brain signs after low oxygen at birth?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Normal temperature and repeat exams inside the window / Cool now / Transfer for brain wave monitoring and decide there
 - *It depends on:* gestation, hours since birth, staged neurologic exam, cord blood acidity, brain wave trace, seizures
 - *AI today:* Early research
@@ -2623,7 +2623,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Continue or withdraw intensive care for a newborn with severe brain injury after cooling?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full care / Wait for repeat exam and MRI / Limit new treatments / Move to comfort care
 - *It depends on:* neurologic exam and drugs given, brain wave trace, MRI pattern and timing, days since birth, breathing drive, parents' values
 - *AI today:* Early research
@@ -2633,7 +2633,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Cool a baby born at 33 to 35 weeks with signs of brain injury from low oxygen?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Normal temperature and avoid fever / Cool only within a research protocol
 - *It depends on:* exact gestation, weight, hours since birth, exam stage, bleeding or low sugar, blood pressure
 - *AI today:* Early research
@@ -2643,7 +2643,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start cooling when a term newborn with brain injury arrives more than six hours after birth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Cool if under 24 hours, for a small expected benefit / Normal temperature and avoid fever
 - *It depends on:* hours since birth, gestational age, exam stage, temperature so far, seizures, bleeding or high lung pressure, parents' informed view
 - *AI today:* Early research
@@ -2653,7 +2653,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start whole-body cooling in a newborn with possible brain injury from low oxygen?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start cooling and transfer / Repeat neurologic exams inside the treatment window / Supportive care at normal temperature
 - *It depends on:* gestation, hours since birth, cord blood acidity, Apgar scores, neurologic exam stage, seizures
 - *AI today:* Validated tools
@@ -2668,7 +2668,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Offer heart-lung bypass (ECMO) or comfort care to a newborn with a severe diaphragm hernia?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Ventilator and drug care with set limits / Heart-lung bypass as a bridge to repair / Comfort care
 - *It depends on:* lung size on scans before birth, liver in the chest, best oxygen and carbon dioxide after birth, heart defect or gene condition, gestation and weight, parents' values
 - *AI today:* Validated tools
@@ -2678,7 +2678,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which breathing support first for a newborn with a known diaphragm hernia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Breathing tube at birth without mask breaths, then gentle ventilation / Own breathing with close watch for mild disease / High-frequency ventilation when gentle settings fail
 - *It depends on:* severity on scans before birth, breathing effort at birth, oxygen in the right hand, carbon dioxide, gestation, ventilator pressure needed
 - *AI today:* Early research
@@ -2693,7 +2693,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a hip ultrasound for a baby born breech or with an uncertain hip exam?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No imaging and repeat exams at each visit / Hip ultrasound at about six weeks / Orthopedic referral now for an unstable hip
 - *It depends on:* breech position late in pregnancy, hip clunk or unstable hip on exam, family history of hip dysplasia, sex, age in weeks, tight swaddling
 - *AI today:* Early research
@@ -2703,7 +2703,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 X-ray, watch or refer a newborn who isn't moving one arm after a hard birth?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Gentle handling and recheck in two weeks / X-ray of collarbone and arm / Early nerve specialist referral / Urgent tests for bone infection
 - *It depends on:* hand grip, crunch or lump over collarbone, breathing trouble, droopy eyelid, pain on touch, fever or swelling
 - *AI today:* Early research
@@ -2712,7 +2712,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Tell parents the sex now, or wait for tests, when a newborn's genitals are unclear?**
 
-- *When:* Diagnose · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Diagnose · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Wait, explain and call the specialist team today / Assign with the family after early hormone and chromosome results / Assign now when tests before birth fit the exam
 - *It depends on:* gonads felt or not, opening and size, skin darkening, blood pressure and salts, prenatal gene result, parents' wishes
 - *AI today:* Human judgment
@@ -2721,7 +2721,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Watch or act at once on a boggy scalp swelling after a vacuum birth?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Head size and vital signs every hour / Intensive care with blood count, clotting and blood ready / Transfuse now, then scan when stable
 - *It depends on:* swelling crossing bone lines, head size trend, heart rate and color, blood count, clotting, vitamin K given
 - *AI today:* Early research
@@ -2736,7 +2736,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Scan the head or observe a newborn who was dropped in hospital?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Observe with timed checks / Head ultrasound or CT / Move to intensive care for monitoring
 - *It depends on:* height and surface, swelling or bruising, tone and feeding, bleeding risk or vitamin K, weeks at birth, witnessed or not
 - *AI today:* Early research
@@ -2750,7 +2750,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a breastfed newborn with a high sodium and marked weight loss?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supervised milk feeds with repeat sodium in hours / Admit for slow IV correction / Intensive care for seizures, shock or very high sodium
 - *It depends on:* sodium level, percent weight loss, alertness, seizures, urine output, bilirubin and glucose
 - *AI today:* Early research
@@ -2759,7 +2759,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Clip a tongue-tie in a breastfed newborn with painful or poor feeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lactation support and recheck / Simple clipping of the front tie / No procedure for lip or hidden back ties
 - *It depends on:* latch and milk transfer on an observed feed, nipple pain or damage, weight trend, tongue movement rather than appearance, lactation support tried, bleeding disorder or vitamin K refused
 - *AI today:* Early research
@@ -2770,7 +2770,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Supplement a breastfed newborn who has lost 8 to 10 percent of birth weight?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Lactation help and weight next day / Mother's expressed milk after feeds / Donor milk after feeds / Small formula feeds for a short time
 - *It depends on:* hours of age, cesarean or IV fluids in labor, wet and dirty diapers, latch and milk coming in, bilirubin or sodium, mother's wishes
 - *AI today:* Validated tools
@@ -2781,7 +2781,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 See a newborn one, two or three days after leaving hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Visit within a day or two / Visit within three days / Home nurse visit plus clinic later
 - *It depends on:* hours of age at discharge, gestation, jaundice gap to treatment, weight loss, first-time breastfeeding, home support
 - *AI today:* Early research
@@ -2795,7 +2795,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Who chases a failed newborn hearing screen when no retest is on record?**
 
-- *When:* Prevent and screen · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Prevent and screen · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call and book the retest / Ask the baby's doctor to do it at the next visit / Hand to the state hearing program
 - *It depends on:* weeks since birth, one or both ears, contacts tried, language, moved area or changed doctor, risk factors
 - *AI today:* Early research
@@ -2804,7 +2804,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test a newborn for cytomegalovirus after a failed hearing screen or other suspicious signs?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Urine test now / Saliva test now, positive result confirmed in urine / Repeat hearing screen first / No test
 - *It depends on:* age under 21 days, repeat hearing screen result, small head or low weight, platelets and liver enzymes, mother's infection in pregnancy, state testing law
 - *AI today:* Early research
@@ -2814,7 +2814,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test for cytomegalovirus when hearing loss is found after 3 weeks of age?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Test the stored blood spot / Urine test now to rule it out if negative / Move on to gene tests and imaging
 - *It depends on:* age, stored newborn blood spot kept or not, small head or other signs, brain imaging, state storage rules, hearing pattern
 - *AI today:* Early research
@@ -2824,7 +2824,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Book a full hearing test for a baby who passed the newborn screen but has risk factors?**
 
-- *When:* Hand over and follow up · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Hand over and follow up · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Full test within three months for highest risk / Full test by nine months / Routine checks at well visits
 - *It depends on:* family childhood deafness, long intensive care stay, cytomegalovirus, meningitis, hearing-toxic drugs, parent concern
 - *AI today:* Early research
@@ -2838,7 +2838,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start acyclovir in an ill or feverish newborn before herpes tests return?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Full herpes testing plus acyclovir / Herpes blood and skin tests with close observation / No herpes workup when another cause is clear
 - *It depends on:* age in days, skin blisters, seizures, mother's genital lesions, liver enzymes, spinal fluid cells
 - *AI today:* Early research
@@ -2847,7 +2847,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Test and treat a well newborn born through active genital herpes sores?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Swabs and blood test at about one day, then decide / Full tests with spinal tap plus acyclovir now / Close observation until swab results
 - *It depends on:* mother's first or repeat infection, mother's virus type and antibodies, hours since birth, preterm birth, time since waters broke, baby's skin and eyes
 - *AI today:* Early research
@@ -2856,7 +2856,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give preventive acyclovir by mouth after a newborn finishes herpes treatment?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Six months of acyclovir with blood counts / Delay until the neutrophil count recovers / No prevention, treat outbreaks
 - *It depends on:* type of herpes disease, neutrophil count, kidney function, feeding and vomiting, blood tests possible, earlier skin outbreaks
 - *AI today:* Early research
@@ -2866,7 +2866,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Stop acyclovir at two or three weeks, or extend it, in proven newborn herpes?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at two weeks for skin disease only / Stop at three weeks after a clear repeat spinal tap / Extend until spinal fluid is clear
 - *It depends on:* type of herpes disease, first spinal fluid result, repeat spinal fluid virus test near the end, liver enzymes, kidney function
 - *AI today:* Early research
@@ -2881,7 +2881,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Test a jaundiced newborn for G6PD deficiency?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Enzyme test now / Enzyme test now and again in months if normal during hemolysis / No test when another cause explains the rise
 - *It depends on:* sudden or late rise, rise despite light therapy, family history or ancestry, antibody test result, recent transfusion or active hemolysis, need for higher-level care
 - *AI today:* Early research
@@ -2891,7 +2891,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Escalate to intensive care and prepare exchange transfusion for very high bilirubin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensify light therapy and recheck soon / Transfer plus IV fluids and prepare exchange / Exchange transfusion now
 - *It depends on:* bilirubin, response to light therapy, drowsiness or arching, hemolysis, gestation, albumin
 - *AI today:* Validated tools
@@ -2901,7 +2901,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give immune globulin to a newborn with blood group disease whose bilirubin keeps rising?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensive light therapy and recheck in hours / Add immune globulin / Prepare exchange transfusion, with or without immune globulin
 - *It depends on:* positive antibody test, bilirubin against the exchange level, rate of rise under light therapy, hemoglobin, gestation, distance to an exchange center
 - *AI today:* Early research
@@ -2911,7 +2911,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start light therapy for this newborn's bilirubin level?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* No treatment and planned recheck / Home light therapy / Hospital light therapy
 - *It depends on:* bilirubin, hours of age, gestation, blood group mismatch or hemolysis, albumin, rate of rise
 - *AI today:* Validated tools
@@ -2921,7 +2921,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat at home or readmit a jaundiced baby already discharged who reaches the light therapy level?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home light therapy with daily blood tests / Readmit for intensive light therapy / Feeding help and repeat test in hours if just below the line
 - *It depends on:* gestation, hemolysis or illness, level above the treatment line, feeding and weight, quality of home device, daily blood tests possible
 - *AI today:* Early research
@@ -2931,7 +2931,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop light therapy now, or continue, in a newborn whose bilirubin is falling?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and test the next day / Continue another half to full day, then test / Stop with a repeat test within hours for hemolysis
 - *It depends on:* drop below the starting treatment level, hours of age when started, gestation under 38 weeks, hemolysis, total hours treated, next-day blood test possible
 - *AI today:* Validated tools
@@ -2941,7 +2941,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Recheck bilirubin within hours, next day or later when a jaundiced newborn is due to go home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Delay discharge and recheck within hours / Next-day recheck / Recheck in two or three days / Clinical follow-up only
 - *It depends on:* gap below treatment line, hours of age, gestation, feeding and weight, sibling treated, hemolysis risk
 - *AI today:* Validated tools
@@ -2956,7 +2956,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Add minerals or test further for a preterm baby with a raised alkaline phosphatase?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Add phosphate and calcium and recheck / Parathyroid and vitamin D tests first / Bone X-rays and gentle handling / Recheck in weeks
 - *It depends on:* phosphate and calcium, alkaline phosphatase trend, birth weight, milk type and fortifier, diuretic or steroid use, fracture or tenderness
 - *AI today:* Early research
@@ -2965,7 +2965,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a high potassium in a tiny preterm baby now, or repeat the sample first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat from a line and stop potassium / Calcium plus insulin with glucose / Add inhaled albuterol or diuretic / Dialysis at a kidney center
 - *It depends on:* potassium and rate of rise, squeezed or free-flowing sample, ECG change, urine output, gestation and hours since birth, blood sugar
 - *AI today:* Early research
@@ -2979,7 +2979,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Use, pull back or replace a newborn's central line after this X-ray?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use as placed / Pull back and repeat the film / Use short term as a peripheral line / Replace
 - *It depends on:* tip position, arm or leg position on film, line type, drugs running, heart rhythm changes, other access
 - *AI today:* Early research
@@ -2993,7 +2993,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a low blood pressure reading in a preterm baby who otherwise looks well?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch and recheck / Look for cause with echo and blood tests / Start treatment
 - *It depends on:* gestation, hours since birth, skin color and refill, urine output, lactate, echo blood flow, cuff or line reading
 - *AI today:* Early research
@@ -3002,7 +3002,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which first treatment for a preterm baby in shock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small fluid or blood volume / Dopamine / Epinephrine or norepinephrine / Hydrocortisone
 - *It depends on:* cause such as bleeding, infection or open ductus, echo heart function, warm or cold skin, steroid exposure, lactate, vein access
 - *AI today:* Early research
@@ -3016,7 +3016,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Draw a full hormone sample when a newborn's low sugar lasts past 48 hours?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Sample during the next low, then treat / Sample plus glucagon test / Feed more often and recheck before sampling
 - *It depends on:* glucose at the time, hours of age, glucose infusion rate needed, birth size or stress, small penis or midline defect, liver size
 - *AI today:* Early research
@@ -3026,7 +3026,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Feed, add sugar gel or start IV glucose for a low sugar in a newborn at risk?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Feed and recheck / Feed plus sugar gel and recheck / IV glucose
 - *It depends on:* glucose level, hours of age, symptoms, able to feed, mother's diabetes, birth size or preterm birth
 - *AI today:* Early research
@@ -3035,7 +3035,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start diazoxide in a newborn with lasting low sugar from too much insulin?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue feeds and IV glucose while it settles / Diazoxide with a diuretic after echo / Octreotide when diazoxide fails or is unsafe / Transfer for gene test, scan and possible surgery
 - *It depends on:* hormone sample result, glucose infusion rate needed, birth size or stress, gestation, fluid overload or high lung pressure on echo, platelets
 - *AI today:* Early research
@@ -3045,7 +3045,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send home a newborn after early low sugars, or do a fasting test first?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home after several normal sugars before feeds / Fasting test before going home / Stay for hormone and gene tests
 - *It depends on:* hours of age, time since IV glucose stopped, sugars before feeds, treatment needed after 48 hours, family history, feeding ability
 - *AI today:* Early research
@@ -3059,7 +3059,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send drug tests on a newborn whose mother may have used drugs?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Talk with the mother and don't test / Test with the mother's agreement / Test urgently for unexplained serious signs
 - *It depends on:* whether the result would change care, unexplained signs, mother's own account and clinic tests, consent, state reporting law, hours since birth
 - *AI today:* Human judgment
@@ -3069,7 +3069,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start medicine for a newborn withdrawing from opioids, or continue comfort care alone?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort care and rooming in / Single as-needed opioid dose / Scheduled opioid treatment
 - *It depends on:* feeding, sleep, consolability, opioid type exposure, other drug exposure, parent present
 - *AI today:* Validated tools
@@ -3079,7 +3079,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Support breastfeeding when the mother is on methadone or has recently used opioids?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Support breastfeeding / Breastfeed with close shared follow-up / Discard expressed milk until recovery is stable / Donor milk or formula
 - *It depends on:* weeks in treatment without relapse, date of last use, HIV status, cracked nipples with hepatitis C, other drugs or alcohol, mother's wishes
 - *AI today:* Human judgment
@@ -3089,7 +3089,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which first medicine for a newborn whose opioid withdrawal isn't settled by comfort care?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Morphine / Methadone / Buprenorphine
 - *It depends on:* opioid type, other drug exposure, preterm birth, heart rhythm risk, alcohol content of the product, planned length of stay
 - *AI today:* Early research
@@ -3099,7 +3099,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Add a second drug when an opioid alone doesn't control a newborn's withdrawal?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Improve comfort care and look for another cause / Raise the opioid dose / Add clonidine / Add phenobarbital
 - *It depends on:* opioid dose reached, benzodiazepine or gabapentin exposure, seizures, blood pressure and heart rate, comfort care really in place, signs of infection
 - *AI today:* Early research
@@ -3109,7 +3109,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send home an opioid-exposed newborn now, or keep observing?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Home with early visit and plan of safe care / Observe several more days / Home on a weaning medicine with structured clinic care
 - *It depends on:* opioid type and half-life, hours since birth, time since last medicine, feeding and weight, plan of safe care, early visit booked
 - *AI today:* Early research
@@ -3124,7 +3124,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Do a partial exchange for a newborn with thick blood, or give fluid and watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Feed and repeat the vein sample / Fluid by vein and repeat / Partial exchange with saline
 - *It depends on:* hematocrit from a vein, jitteriness or fast breathing, blood sugar, hours of age, feeding and hydration, twin transfusion or mother's diabetes
 - *AI today:* Early research
@@ -3138,7 +3138,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Accept oral drops or no treatment when parents refuse the newborn vitamin K injection?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Explore concerns and offer the injection again / Repeated oral doses with clear limits explained / Record refusal, teach bleeding signs and delay circumcision
 - *It depends on:* reason for refusal, exclusive breastfeeding, mother's seizure or blood-thinning drugs, planned circumcision, liver or gut disease, ability to finish drops
 - *AI today:* Human judgment
@@ -3147,7 +3147,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which step when parents refuse the newborn eye ointment?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Record refusal after discussion / Test the mother now and review / Explain the legal duty and escalate / Treat the newborn by injection if the mother has untreated gonorrhea
 - *It depends on:* mother's gonorrhea and chlamydia tests, prenatal care, state law, type of birth, parents' reasons
 - *AI today:* Human judgment
@@ -3156,7 +3156,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send a well term newborn home one day after birth, or keep for a second day?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home at one day with a visit within two days / Stay a second day / Home with a nurse visit next day
 - *It depends on:* feeding and weight, bilirubin and hemolysis risk, infection risk factors, hours of age at screening tests, first baby or social concerns, visit booked
 - *AI today:* Early research
@@ -3170,7 +3170,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Transfer now for heart-lung bypass (ECMO) when a newborn's oxygen stays low?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Call and transfer early / Optimise ventilation and nitric oxide with set limits / Not a candidate, continue local care or comfort care
 - *It depends on:* oxygenation index and trend, gestation and weight, brain bleed, reversible cause, blood pressure support, travel time
 - *AI today:* Validated tools
@@ -3179,7 +3179,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start nitric oxide before the echo in a term newborn with very low oxygen?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Expand lungs and get echo first / Start nitric oxide while echo is on its way / Start prostaglandin and call cardiology
 - *It depends on:* oxygen in right hand and foot, chest X-ray, breathing support and lung expansion, leg pulses, prenatal heart scan, time to echo
 - *AI today:* Early research
@@ -3188,7 +3188,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which next drug when nitric oxide isn't enough for a newborn with high lung pressure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sildenafil / Milrinone / Raise blood pressure first / Prostaglandin to relieve the right heart
 - *It depends on:* right and left heart function on echo, blood pressure, lung expansion, liver and kidney function, direction of ductus flow, bleeding
 - *AI today:* Early research
@@ -3202,7 +3202,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Enroll a sick newborn in a trial in the first hours after birth, and how to ask?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Short talk and consent now / Ask before birth, then confirm after / Enroll under an approved emergency consent exception where law allows, then ask parents promptly about continuing / Do not enroll and give standard care
 - *It depends on:* trial entry rules met, hours left to start, parents' condition and presence, proven care given either way, talk before birth, ethics board rules
 - *AI today:* Human judgment
@@ -3216,7 +3216,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give saline, blood or no extra fluid to a pale newborn who isn't responding to resuscitation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No extra fluid and recheck other causes / Saline / Emergency red cells
 - *It depends on:* known bleeding from placenta or cord, skin color and pulses, heart rate after epinephrine, gestation, uncrossmatched blood on hand, other cause such as collapsed lung
 - *AI today:* Early research
@@ -3226,7 +3226,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Suction the windpipe of a limp newborn born through thick meconium, or start breaths first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start mask breaths without suction / Suction through a tube when breaths don't move the chest / Skin-to-skin if crying and active
 - *It depends on:* breathing and tone, heart rate, chest movement with mask breaths, visible blockage, time since birth, staff airway skill
 - *AI today:* Early research
@@ -3236,7 +3236,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which step next when mask breaths don't move a newborn's chest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refit mask, reposition, clear airway and raise pressure / Laryngeal mask / Breathing tube
 - *It depends on:* chest movement and heart rate, head position and mask leak, blocked airway, gestation and weight, jaw or airway defect, staff airway skill
 - *AI today:* Early research
@@ -3246,7 +3246,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give epinephrine down the breathing tube, or wait for a line in the umbilical vein?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Umbilical vein or bone needle dose / Breathing tube dose while the line is placed / Improve breaths and compressions first
 - *It depends on:* heart rate after effective breaths and compressions, time to get a line, tube position, team skill, gestation
 - *AI today:* Early research
@@ -3256,7 +3256,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Stop resuscitation when a newborn still has no heartbeat after prolonged full effort?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue and recheck for reversible causes / Stop and give comfort care
 - *It depends on:* minutes since birth, steps completed, gestation, reversible causes, access to cooling, family wishes
 - *AI today:* Early research
@@ -3271,7 +3271,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat seizures flagged on a newborn's bedside EEG, or confirm on expert review first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat now / Get urgent expert EEG read / Keep monitoring without medicine
 - *It depends on:* EEG pattern and duration, visible movements, artifact, glucose and calcium, brain injury risk, drugs given
 - *AI today:* Authorized product, such as Ceribell Clarity algorithm
@@ -3281,7 +3281,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Try vitamin B6 in a newborn whose seizures resist two drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Trial with brain wave monitoring / Send tests and treat at once / Continue standard drugs
 - *It depends on:* brain wave pattern, response to drugs, family history or parents related, blood acidity, brain injury explaining seizures, breathing support ready
 - *AI today:* Early research
@@ -3291,7 +3291,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which second drug when phenobarbital doesn't stop a newborn's seizures?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Levetiracetam / Phenytoin or fosphenytoin / Midazolam or lidocaine with heart monitoring / Carbamazepine or another sodium channel blocker for a likely channel gene epilepsy
 - *It depends on:* cause, heart disease, blood pressure, breathing support, family history of newborn seizures, liver function
 - *AI today:* Early research
@@ -3301,7 +3301,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop seizure medicine before a newborn goes home?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop before discharge / Go home on one drug with a stop date / Continue for epilepsy
 - *It depends on:* cause short-lived or lasting, days since last seizure, proven or suspected epilepsy, neurologic exam, number of drugs
 - *AI today:* Early research
@@ -3316,7 +3316,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give preventive fluconazole to an extremely preterm baby with a central line?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No preventive drug / Fluconazole while the line is in
 - *It depends on:* birth weight, gestation, unit candida rate, central line days, wide-spectrum antibiotic use, liver enzymes
 - *AI today:* Early research
@@ -3326,7 +3326,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start antibiotics in a preterm baby in intensive care whose breathing pauses increase?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Adjust caffeine or breathing support and recheck in hours / Cultures only / Cultures plus antibiotics
 - *It depends on:* heart rate pattern score, central line, temperature instability, feeding tolerance, blood count, recent vaccines, breathing support and caffeine
 - *AI today:* Validated tools
@@ -3335,7 +3335,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start antibiotics soon after birth in a baby of 35 weeks or more with infection risk factors?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Routine care / Blood culture and close checks / Blood culture plus antibiotics
 - *It depends on:* gestation, mother's highest temperature, hours since waters broke, group B strep status, antibiotics in labor, baby's condition
 - *AI today:* Validated tools
@@ -3345,7 +3345,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Start antifungal treatment in a sick preterm baby before cultures return?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take cultures and wait / Take cultures and start now / Change antibiotics only and recheck
 - *It depends on:* birth weight, wide-spectrum antibiotics, central line, falling platelets, candida on skin or in urine, no response to antibiotics
 - *AI today:* Validated tools
@@ -3354,7 +3354,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Do a spinal tap before antibiotics in a newborn with suspected late infection?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tap with cultures, then antibiotics / Antibiotics now and tap once stable / No tap unless blood culture is positive
 - *It depends on:* breathing and heart stability, platelets, seizures or drowsiness, blood culture result, antibiotics already given, gestation
 - *AI today:* Early research
@@ -3363,7 +3363,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Act on a rising heart rate pattern score in a preterm baby who still looks well?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Examine now and recheck the score in hours / Blood culture and blood count, no antibiotic yet / Cultures plus antibiotics
 - *It depends on:* score level and speed of rise, gestation and age, central line, breathing pauses or feed intolerance, recent surgery, vaccine or eye exam, blood count
 - *AI today:* Validated tools
@@ -3372,7 +3372,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Remove a newborn's central line, or treat through it, after a positive blood culture?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove now / Keep, treat and repeat cultures daily / Remove if cultures stay positive
 - *It depends on:* germ found, repeat cultures, blood pressure, other vein access, line type, clot or heart valve infection
 - *AI today:* Early research
@@ -3382,7 +3382,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which first antibiotics for suspected late infection in a baby with a central line?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anti-staphylococcal penicillin plus aminoglycoside / Vancomycin plus aminoglycoside / Add wider Gram-negative cover
 - *It depends on:* age in days, gestation, line type and site, earlier resistant germs, unit resistance pattern, kidney function, meningitis or bowel signs
 - *AI today:* Early research
@@ -3391,7 +3391,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop antibiotics in a preterm newborn once early blood cultures stay negative?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop / Continue a short while and review daily / Complete a treatment course
 - *It depends on:* hours of negative culture, culture volume, breathing and blood pressure support, spinal fluid result, reason for preterm birth
 - *AI today:* Early research
@@ -3401,7 +3401,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop antibiotics when cultures are clean but C-reactive protein is still raised in a newborn?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop / Continue and repeat the exam and tests next day / Complete a set course
 - *It depends on:* hours of negative culture, culture volume, antibiotics before culture, baby's condition, protein trend, other cause such as surgery or bowel disease
 - *AI today:* Early research
@@ -3411,7 +3411,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Change a preterm baby's umbilical line to a longer-lasting line, or keep it?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep within the unit time limit / Replace with a longer-lasting central line / Remove and use a small vein line
 - *It depends on:* days in place, tip position, weeks of IV nutrition left, milk feeds so far, blood sampling needs, clot or infection signs
 - *AI today:* Early research
@@ -3425,7 +3425,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Order a contrast enema or rectal biopsy when a newborn passes no meconium by 48 hours?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Watch and re-examine within hours if well / Contrast enema / Rectal biopsy / Surgeon now if swollen or vomiting green
 - *It depends on:* belly swelling, green vomiting, anus position, gestation, mother's magnesium or opioids, X-ray pattern, Down syndrome or family history
 - *AI today:* Early research
@@ -3434,7 +3434,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Pass a stomach tube and X-ray, or keep trying feeds, when a newborn drools and chokes?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Stop feeds, pass tube and X-ray now / Swallow assessment if tube passes / Transfer head up with suction if tube stops
 - *It depends on:* drooling, choking or blue spells with feeds, extra fluid before birth, tube passes or stops, gas in stomach on X-ray, other birth defects
 - *AI today:* Early research
@@ -3443,7 +3443,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Treat as cystic fibrosis before the sweat test in a newborn with meconium blockage?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Start specialist care and enzymes while tests run / Repeat screen and gene test first / Wait for sweat test
 - *It depends on:* newborn screen result, gene test, weight and age for sweat test, fatty stool, family history, bowel surgery done
 - *AI today:* Early research
@@ -3452,7 +3452,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 What to do before transfer for a newborn with bowel outside the belly?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cover bowel, drain stomach, IV fluid and transfer now / Reposition bowel and call surgeon at once if dark / Protect sac and check heart and sugar first
 - *It depends on:* sac present or not, bowel color and twist, temperature, blood sugar, breathing, gestation, heart defect signs
 - *AI today:* Early research
@@ -3466,7 +3466,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which baby moves to step-down or a local hospital when newborn intensive care is full?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Move the most stable baby / Send back to the home hospital / Open an overflow bed / Divert new transfers
 - *It depends on:* breathing support, recent events, feeding stage, pending operations, family distance, skills at the other unit
 - *AI today:* Early research
@@ -3480,7 +3480,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Change the oxygen alarm limits for a newborn whose monitor keeps alarming?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Keep limits and refit the sensor / Adjust limits or delay by order / Treat the cause of the dips
 - *It depends on:* weeks at birth, on oxygen or room air, target range ordered, true dips on the trace, sensor fit, nurse staffing
 - *AI today:* Early research
@@ -3494,7 +3494,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Who acts when a mother screens positive for depression at her baby's visit?**
 
-- *When:* Risk and prognosis · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Risk and prognosis · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Same-day crisis assessment / Warm handoff to her doctor / Referral with a call in a week
 - *It depends on:* answer to the self-harm item, score, support at home, current treatment, bond with the baby, her own doctor
 - *AI today:* Early research
@@ -3508,7 +3508,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Honor a mature teenager's refusal of life-saving treatment that parents support?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Respect refusal and plan comfort care / Time-limited trial with ethics help / Treat over objection with ethics and legal review
 - *It depends on:* chance of cure, treatment already endured, understanding and depression, state law on minors, parents' view, time available
 - *AI today:* Human judgment
@@ -3518,7 +3518,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Seek a court order when parents refuse treatment that could save their child's life?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Keep negotiating with ethics support / Agree an alternative plan / Report and seek court order / Treat as emergency
 - *It depends on:* chance of cure, urgency, burden of treatment, reasons for refusal, child's own view, acceptable alternatives
 - *AI today:* Human judgment
@@ -3533,7 +3533,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Close an open ductus in a preterm baby or wait for it to close by itself?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch and repeat echo / Medicine to close it / Catheter closure / Surgical closure
 - *It depends on:* gestation, age in days, duct size and heart strain on echo, ventilator need, kidney function, bleeding or gut disease
 - *AI today:* Early research
@@ -3543,7 +3543,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Close the ductus by catheter or surgery, or keep watching, when medicine has failed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep watching with repeat echo / Second medicine course / Catheter closure / Surgical closure
 - *It depends on:* weight and age, duct size and shape on echo, heart strain, ventilator need, kidney and bowel health, distance to a catheter center
 - *AI today:* Early research
@@ -3553,7 +3553,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which medicine to close an open ductus in a preterm baby: ibuprofen, acetaminophen or indomethacin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ibuprofen / Acetaminophen / Indomethacin / No medicine and watch
 - *It depends on:* age in days, kidney function and urine output, platelets and bleeding, bowel disease, recent hydrocortisone, liver enzymes
 - *AI today:* Early research
@@ -3568,7 +3568,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Offer a preterm baby the first breast or bottle feed today, or stay with tube feeds?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Offer the breast / Offer a slow-flow bottle / Non-feeding sucking and tube feeds / Ask the feeding therapist
 - *It depends on:* weeks since conception, breathing support, hunger cues, color or heart rate dips, weight gain, mother's wishes
 - *AI today:* Early research
@@ -3577,7 +3577,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Measure stomach residuals before each feed, or only when the belly looks wrong?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Stop routine checks / Check only with belly signs / Keep routine checks for this baby
 - *It depends on:* belly size and feel, vomiting, blood in stool, feed volume, weeks at birth, breathing support
 - *AI today:* Early research
@@ -3591,7 +3591,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Take the breathing tube out of an extremely preterm baby today, or wait?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Tube out to CPAP or nasal ventilation today / Improve caffeine, fluid and lungs, then retry in days / Short steroid course first, then tube out
 - *It depends on:* gestation and weight now, oxygen and pressure need, carbon dioxide, breathing during a short trial, earlier failed attempts, caffeine or steroid given
 - *AI today:* Early research
@@ -3601,7 +3601,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Give surfactant to a preterm baby whose oxygen need rises on CPAP?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue CPAP and recheck soon / Raise CPAP pressure and recheck / Give surfactant now, staying on CPAP if possible / Intubate, give surfactant and ventilate
 - *It depends on:* gestation, inspired oxygen, work of breathing, chest X-ray or lung ultrasound, hours of age, staff skill
 - *AI today:* Validated tools
@@ -3611,7 +3611,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Needle, chest drain or watch for a collapsed lung in a newborn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with close monitoring / Needle drainage / Chest drain
 - *It depends on:* size and tension on light test, X-ray or ultrasound, blood pressure and heart rate, breathing support, gestation, oxygen need, transfer planned
 - *AI today:* Early research
@@ -3620,7 +3620,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which next step when a preterm baby tires on CPAP?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fix mask fit and raise pressure / Mask or nasal ventilation / Intubate and ventilate
 - *It depends on:* carbon dioxide and pH, oxygen need, pauses, mask fit and pressure, surfactant already given, collapsed lung or infection
 - *AI today:* Early research
@@ -3629,7 +3629,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Switch a preterm baby to high-frequency ventilation when carbon dioxide or pressures stay high?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust volume-targeted breaths / Give or repeat surfactant and reassess / High-frequency ventilation
 - *It depends on:* carbon dioxide and pH, tidal volume and pressure, oxygen need, air leak, tube position and leak, blood pressure
 - *AI today:* Early research
@@ -3638,7 +3638,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which way to give surfactant to a preterm baby who is breathing on CPAP?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Thin catheter during CPAP / Tube, surfactant, then tube out / Laryngeal mask in a larger baby / Tube and stay ventilated
 - *It depends on:* gestation and weight, breathing effort, oxygen need, staff skill, comfort drugs needed, chance of staying off the ventilator
 - *AI today:* Early research
@@ -3648,7 +3648,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which comfort drugs before a planned breathing tube in a newborn?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No drugs in an emergency / Opioid plus atropine / Opioid, atropine and a muscle relaxant
 - *It depends on:* urgency, vein access, gestation, blood pressure, airway expected to be difficult, plan to remove the tube soon after surfactant
 - *AI today:* Early research
@@ -3657,7 +3657,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop caffeine at 33 to 34 weeks, or continue it, in a preterm baby without recent pauses?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and watch in hospital / Continue a few more weeks / Go home on caffeine with follow-up
 - *It depends on:* age now, last event, breathing support, feeding skill, heart rate, planned discharge date
 - *AI today:* Early research
@@ -3667,7 +3667,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Stop CPAP in a stable preterm baby near 32 weeks, or continue for longer?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop now and watch / Lower the pressure, then stop / Continue for a set time to help lung growth
 - *It depends on:* age now, oxygen need, CPAP pressure, breathing pauses, weight gain, nose injury
 - *AI today:* Early research
@@ -3681,7 +3681,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Send a child back to child care after pink eye, lice, diarrhea or a rash?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Return now / Return after a set point / Stay home and be seen
 - *It depends on:* illness and days since onset, fever, diapered or not, drooling sores, treatment started, outbreak at the center, local rules
 - *AI today:* Early research
@@ -3695,7 +3695,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Keep the newborn in the mother's room tonight, or care for the baby in the nursery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay with the mother and check often / Nursery between feeds / Helper stays awake in the room
 - *It depends on:* mother's sedation or exhaustion, help in the room, feeding plan, baby's checks due, past drop or sleep event
 - *AI today:* Early research
@@ -3709,7 +3709,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Let a stable child sleep without overnight vital signs?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Skip the night set / Look and count breaths only / Keep full checks
 - *It depends on:* early warning score trend, time since admission, oxygen need, drugs that slow breathing, infant or older, nurse or parent concern
 - *AI today:* Early research
@@ -3723,7 +3723,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which sleep plan with a breastfeeding parent who intends to share a bed with the baby?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Separate flat surface in the same room / Bedside sleeper within reach / Room sharing plus a risk-lowering plan for falling asleep together
 - *It depends on:* baby's age, preterm birth or low weight, smoking, alcohol or sedating drugs, sofa or soft bedding, parent's reasons
 - *AI today:* Human judgment
@@ -3733,7 +3733,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which checks for brothers and sisters after a baby dies suddenly in sleep?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Grief support and safe sleep review / Add ECG and heart referral / Hospital observation for a surviving twin / Add metabolic or gene tests
 - *It depends on:* autopsy and scene findings, surviving twin, family fainting or young deaths, metabolic screen, signs of injury, next pregnancy
 - *AI today:* Early research
@@ -3747,7 +3747,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Move a ward child to intensive care when the early warning score climbs?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bedside review and recheck within the hour / Move now / Extra nurse and treatment on ward
 - *It depends on:* score and trend, breathing support, blood pressure, alertness, parent or nurse worry, usual baseline
 - *AI today:* Validated tools
@@ -3756,7 +3756,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Choose a neck breathing tube, a home mask ventilator or comfort care for a child who can't come off support?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Tracheostomy and home ventilation / Long-term mask ventilation at home / Time-limited trial / Comfort care
 - *It depends on:* underlying diagnosis and its likely course, burden of treatment, family values, child's distress, home nursing, trial results so far
 - *AI today:* Human judgment
@@ -3765,7 +3765,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Write a no-resuscitation and symptom plan for a child with a life-limiting illness?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Full treatment for now / Selected treatments with symptom plan / Comfort care with no resuscitation
 - *It depends on:* illness course, family and child's wishes, disagreement, school and ambulance rules, symptoms expected, state form
 - *AI today:* Human judgment
@@ -3779,7 +3779,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which sick child gets one of the last clinic slots today?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* See today / Tomorrow with a call tonight / Video visit / Emergency department
 - *It depends on:* age, fever and for how long, breathing, drinking and wet diapers, chronic illness, parent concern
 - *AI today:* Early research
@@ -3793,7 +3793,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Admit a child with peeling, painful red skin from staph, or treat at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with tablets and next-day visit / Ward with antibiotic by vein / Burn unit
 - *It depends on:* age, area affected, lips or mouth sores, drinking and pain, new medicines, fever
 - *AI today:* Early research
@@ -3802,7 +3802,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which next step for a child's swollen, tender neck node?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch and recheck / Oral antibiotic for staph and strep / Ultrasound and drainage / Tests for cat scratch or mycobacteria
 - *It depends on:* days and size, softening, tooth or scalp source, cat contact, weight loss or collarbone site, looks ill
 - *AI today:* Early research
@@ -3811,7 +3811,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which next treatment when head lice survive a first store-bought product?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat correctly / Different cream or lotion / Ivermectin by mouth / Wet combing
 - *It depends on:* live lice seen or only eggs, product use and repeat timing, age and weight, local resistance, household treated, cost
 - *AI today:* Early research
@@ -3826,7 +3826,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Hold this ventilated preterm baby skin to skin today?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Hold now with two staff / Hold later after lines or tube are secured / Hand touch only today
 - *It depends on:* weeks at birth and age in days, breathing tube security, lines in place, swings with handling, staff to help, parent's health
 - *AI today:* Early research
@@ -3840,7 +3840,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a video EEG for night-time screaming or thrashing, or reassure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Reassure with safety advice / Home video and review / Video EEG / Sleep study
 - *It depends on:* time of night, several events a night, same movements each time, recall, daytime spells, sleep loss or snoring, home video
 - *AI today:* Validated tools
@@ -3849,7 +3849,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give iron to a child with restless sleep or leg discomfort and a low-normal ferritin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral iron and recheck / Intravenous iron after oral failure / Sleep habits and medicine review alone
 - *It depends on:* ferritin and recent infection, child's own words for discomfort, family history, sleep loss, medicines that worsen it, diet
 - *AI today:* Early research
@@ -3859,7 +3859,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give melatonin or use a behavior plan for a healthy child who cannot fall asleep?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Behavior plan alone / Behavior plan plus short melatonin trial / Look for another sleep disorder first
 - *It depends on:* age, bedtime routine and screens, anxiety or ADHD, snoring or leg discomfort, product quality, safe storage from siblings
 - *AI today:* Early research
@@ -3873,7 +3873,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Clear a teenager for sport, or hold for heart tests, after the preseason exam?**
 
-- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Prevent and screen · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Clear / Clear for now with a planned test / Hold for ECG and echo / Hold and refer to cardiology
 - *It depends on:* fainting or chest pain during exercise, family sudden death under 50, murmur or Marfan features, blood pressure, ECG if done, intensity of sport
 - *AI today:* Early research
@@ -3883,7 +3883,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Clear a teenager with one kidney for contact sport?**
 
-- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Prevent and screen · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Clear with kidney guard advice / Clear for lower contact sport only / Kidney specialist view first
 - *It depends on:* function of the remaining kidney, kidney position or shape, sport and position played, protective gear, family and teen values
 - *AI today:* Early research
@@ -3892,7 +3892,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Let a teenager with epilepsy swim, climb or ride in competition?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clear with trained supervision / Clear for other sports only / Hold until seizures are controlled
 - *It depends on:* months without seizures, warning before seizures, type of seizure, doses missed, one-to-one supervision, risk if seizure occurs
 - *AI today:* Early research
@@ -3906,7 +3906,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Watch or remove a coin stuck in a child's food pipe?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat X-ray in hours / Endoscopy within a day / Emergency removal
 - *It depends on:* hours stuck, drooling or breathing signs, level in food pipe, past food pipe surgery, coin or battery on X-ray, age
 - *AI today:* Early research
@@ -3916,7 +3916,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Scan for artery damage after a button battery is removed from a child's food pipe?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT or MRI of vessels before feeding / Observe in hospital with repeat endoscopy / Home with strict bleeding advice
 - *It depends on:* hours stuck, burn depth and level, direction of negative side, any bleeding, voice change, days since removal
 - *AI today:* Early research
@@ -3931,7 +3931,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Treat a teenager for infection or give birth control without telling a parent?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Treat privately under state law / Treat and help the teen tell a parent / Refer to a confidential clinic / Get parent consent
 - *It depends on:* state law and age, service asked for, understanding shown, abuse or coercion, insurance bill sent home, safe adult available
 - *AI today:* Human judgment
@@ -3941,7 +3941,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Release or block sensitive notes and results in the online record parents can open?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Release to teen only / Block this item with a recorded reason / Release to both after teen agrees
 - *It depends on:* who holds the login, teen's age and state law, type of result, risk at home, federal information sharing rules, teen's wish
 - *AI today:* Early research
@@ -3951,7 +3951,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Tell parents what a teenager disclosed in confidence?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep private and encourage sharing / Tell parents with the teen present / Break confidence and report
 - *It depends on:* danger to self or others, age and maturity, sexual partner's age, state law, abuse concern, record portal access
 - *AI today:* Human judgment
@@ -3966,7 +3966,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Send a teenager who screens positive for suicide risk to emergency care, or make a safety plan?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Safety plan, lethal means counseling and follow-up within days / Same-day mental health evaluation / Emergency department now
 - *It depends on:* current thoughts with plan or intent, recent attempt or self-harm, access to guns or medicines, agitation or substance use, adult able to supervise, rapid mental health follow-up
 - *AI today:* Validated tools
@@ -3976,7 +3976,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Start an antidepressant or talk therapy first for a depressed teenager?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Active support and recheck / Talk therapy / Antidepressant with close checks / Talk therapy plus antidepressant
 - *It depends on:* severity score, suicidal thoughts, bipolar family history, past treatment, therapy access, anxiety
 - *AI today:* Early research
@@ -3986,7 +3986,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which antidepressant should a pediatrician start first in a depressed teenager?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluoxetine / Escitalopram / Sertraline / Psychiatry advice before starting
 - *It depends on:* age and approved use, anxiety, past or family response, bipolar signs, other drugs and heart rhythm risk, suicidal thoughts
 - *AI today:* Early research
@@ -3996,7 +3996,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Keep a depressed teenager in primary care, or hand over to psychiatry?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue in clinic with therapist / Shared care with psychiatry phone advice / Psychiatry takes over / Same-day crisis care
 - *It depends on:* severity trend, suicidal thoughts or self-harm, response after weeks at full dose, psychosis or mania signs, substance use, wait time
 - *AI today:* Early research
@@ -4011,7 +4011,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Where should a teenager in crisis wait when no psychiatric bed is free?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pediatric ward with a safety plan / Emergency department safe room / Home with intensive outpatient care / Distant unit
 - *It depends on:* self-harm risk, medical needs, behavior, days waiting, safe rooms and sitters, home safety
 - *AI today:* Early research
@@ -4025,7 +4025,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Report a teenager's sexual relationship because of a partner's age or pressure?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* No report and private counseling / Call child protection line for advice / Report now with teen told first
 - *It depends on:* both ages, state consent and reporting law, force, gifts or threats, partner in authority, teen's safety and trust
 - *AI today:* Early research
@@ -4035,7 +4035,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Which next step after a teenager's positive pregnancy test in clinic?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency check for pain or bleeding / Neutral options talk and early referral / Prenatal visit / Abortion care referral where lawful
 - *It depends on:* weeks pregnant, pain or bleeding, teen's wishes, state law on minors, abuse or coercion, trusted adult, medicines taken
 - *AI today:* Human judgment
@@ -4049,7 +4049,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give brief advice or refer for treatment after a teenager's positive substance use screen?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Brief advice and follow-up / Motivational counseling in clinic / Refer to treatment program
 - *It depends on:* substance and frequency, screening score, driving or riding while impaired, mental health, school function, wish for confidentiality
 - *AI today:* Validated tools
@@ -4058,7 +4058,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Offer buprenorphine to a teenager with opioid use disorder?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start buprenorphine and give naloxone today / Specialist start within days, with naloxone now / Methadone program where allowed / Monthly naltrexone after withdrawal
 - *It depends on:* age, fentanyl or other opioid, past overdose, withdrawal signs, pregnancy, consent law and family support
 - *AI today:* Early research
@@ -4073,7 +4073,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Which child gets the last single room on the ward?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Give to the highest infection risk / Give to the weakest immune system / Pair children with the same virus
 - *It depends on:* suspected virus or rash, immune weakness, diapers or coughing, end-of-life care, shared-room match by test result
 - *AI today:* Early research
@@ -4087,7 +4087,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Rewarm and recheck a cool newborn, or look for infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Skin to skin and recheck / Radiant warmer and check sugar / Full assessment for infection now
 - *It depends on:* size of the drop, baby's age, room and bath timing, feeding and tone, risk of infection at birth, blood sugar
 - *AI today:* Early research
@@ -4096,7 +4096,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Give the first bath now, or delay it?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Bathe now / Wait until the next day / Leave to the family at home
 - *It depends on:* hours since birth, temperature, blood sugar, mother's HIV or hepatitis B status, first feed done, family wishes
 - *AI today:* Early research
@@ -4105,7 +4105,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Move a preterm baby from incubator to open crib today?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Move today with timed checks / Lower incubator heat first / Wait and retry in days
 - *It depends on:* weight and recent gain, temperature in a cooled incubator, breathing pauses, feeding progress, room temperature
 - *AI today:* Early research
@@ -4119,7 +4119,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🔺 Advise locked storage, or removal, of guns kept in a child's home?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Lock, unload and give a free lock / Store outside the home / General leaflet for all
 - *It depends on:* gun in home and how kept, child's age, depression or suicidal thoughts, other homes visited, parent openness, state storage law
 - *AI today:* Early research
@@ -4129,7 +4129,7 @@ AI could help a physician with 339 of these. The other 27 rest on human judgment
 
 **🟡 Order a cholesterol test in a healthy child at the preteen visit?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Nonfasting test for all / Test only with risk factors / No test now
 - *It depends on:* family high cholesterol or early heart disease, unknown family history, obesity or diabetes, puberty timing, fasting, parents' view of uncertain benefit
 - *AI today:* Early research

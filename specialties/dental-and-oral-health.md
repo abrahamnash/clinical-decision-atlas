@@ -17,7 +17,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Phone this patient the day after an extraction, or wait for them to call?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Call tonight / Call tomorrow / Message with warning signs
 - *It depends on:* surgical or simple, blood thinner, lives alone, bleeding when leaving, age, past infection
 - *AI today:* Early research
@@ -26,7 +26,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Prescribe more pain pills by phone after an extraction, or see the patient first?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* See today / Adjust non-opioid plan by phone / Short prescription after the record check
 - *It depends on:* days since surgery, pain getting worse, what was taken, prescription monitoring record, fever or swelling
 - *AI today:* Early research
@@ -40,7 +40,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Give an antibiotic before dental work because of a hip or knee replacement?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotic / Single dose after shared decision / Postpone elective work early after joint surgery / Ask the orthopedic surgeon first
 - *It depends on:* time since the joint surgery, immune suppression, procedure that cuts or bleeds, past joint infection, diabetes control, drug allergy
 - *AI today:* Early research
@@ -51,7 +51,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Give an antibiotic before dental work for a pacemaker, dialysis access, brain shunt or organ transplant?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotic / Single dose before the visit / Ask the device, kidney or transplant team first
 - *It depends on:* device type, transplanted organ and valve leak, time since placement, neutrophil count, mouth infection now, drug allergy
 - *AI today:* Early research
@@ -61,7 +61,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which preventive antibiotic before dental work for a high-risk heart patient allergic to penicillin?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cephalosporin by mouth / Azithromycin or clarithromycin / Doxycycline / Injected cephalosporin
 - *It depends on:* reaction type and timing, cephalosporin taken safely since, long QT or interacting drugs, able to swallow, age, pregnancy
 - *AI today:* Early research
@@ -71,7 +71,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which preventive antibiotic when a high-risk heart patient is already taking one?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Single dose from a different drug class / Postpone until the course is over / Time the visit to a scheduled injected dose
 - *It depends on:* current drug and reason, days left, urgency of dental work, allergy, injected or tablet treatment, blood thinner use
 - *AI today:* Early research
@@ -81,7 +81,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Go ahead today when a heart patient forgot the preventive antibiotic?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Give it here and wait / Start with work that does not need it / Rebook
 - *It depends on:* heart condition, procedure planned, supply in the office, allergy, minutes available, already started
 - *AI today:* Early research
@@ -95,7 +95,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Approve braces as medically necessary for a child, or turn down the request?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Approve full treatment / Approve early treatment only / Ask for records or a second review / Decline with reasons and an appeal route
 - *It depends on:* bite severity score, cleft or facial syndrome, palate injury from the bite, missing or impacted teeth, chewing or speech problem, age and tooth stage
 - *AI today:* Early research
@@ -104,7 +104,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Correct a teenager's or adult's jaw mismatch with braces alone or jaw surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* braces alone to mask it / braces plus jaw surgery / growth-guiding appliance while still growing / wait for growth to finish or leave untreated
 - *It depends on:* size of jaw mismatch, growth finished, chewing, breathing or speech problem, sleep apnea, jaw joint disease, patient goals
 - *AI today:* Early research
@@ -113,7 +113,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Expand the palate to help a child's sleep apnea?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Send to medical care for tonsils and weight first / Expand because the narrow jaw also needs it / Expand as an add-on when apnea persists after tonsil removal / No expansion when the palate is normal width
 - *It depends on:* sleep study result, narrow palate or crossbite, tonsil size and past removal, weight, age, facial syndrome
 - *AI today:* Early research
@@ -123,7 +123,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract premolars to straighten a teenager's crowded teeth or make space another way?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* align without extractions / expand the arch or slim tooth contacts / extract premolars
 - *It depends on:* millimeters of crowding, lip and profile fullness, front tooth angle, gum thickness, growth left, patient preference
 - *AI today:* Early research
@@ -132,7 +132,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract the baby canine, uncover the adult canine or watch a child's upper canine that is off course?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* extract the baby canine and recheck / surgical uncovering with orthodontic traction / watch with repeat imaging / remove the impacted canine
 - *It depends on:* age, canine position and angle on X-ray, root damage to the neighboring incisor, space in the arch, baby canine root status
 - *AI today:* Early research
@@ -142,7 +142,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Fit an appliance to stop a child's thumb sucking, or coach and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Coaching and rewards with a recheck / Habit-breaking appliance / Referral for behavioral help
 - *It depends on:* age, hours a day, open bite or crossbite, adult front teeth coming in, child wants to stop, family stress
 - *AI today:* Early research
@@ -152,7 +152,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Hold the space after a child loses a baby molar early?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* space maintainer / watch with repeat measurements / refer to orthodontics
 - *It depends on:* which tooth, age, eruption stage of the adult tooth, crowding, decay risk, missing adult tooth
 - *AI today:* Early research
@@ -162,7 +162,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Start a face mask now for a child's underbite, or wait until growth ends?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Simple appliance to move the front teeth only / Face mask with or without expansion now / Bone-anchored plates in later childhood / Wait and plan jaw surgery after growth
 - *It depends on:* age and tooth stage, small upper or large lower jaw, front teeth shift on closing, family history of large jaw, cooperation, teasing or distress
 - *AI today:* Early research
@@ -172,7 +172,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Start braces early for a child's protruding front teeth or crossbite, or wait for adult teeth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait and treat once in the early teens / early first-phase treatment now / correct the crossbite only
 - *It depends on:* type of bite problem, jaw shift on closing, front tooth injury risk, age and tooth eruption stage, teasing or distress, cooperation
 - *AI today:* Early research
@@ -182,7 +182,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Start braces now in an adult with past gum disease, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat the gums first and recheck / Start light forces with frequent gum care / Advise against moving the teeth
 - *It depends on:* pocket depth and bleeding, bone loss pattern, months stable, smoking, diabetes control, cleaning skill
 - *AI today:* Early research
@@ -192,7 +192,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat this bite with clear aligners or fixed braces?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clear aligners / Fixed braces / Braces first, then aligners
 - *It depends on:* type and size of tooth movement, likely hours of wear, decay and gum risk, tooth stage, tooth shape for attachments, cost
 - *AI today:* Early research
@@ -202,7 +202,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which plan for a baby molar stuck to bone and sinking below the bite?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep and watch / Build up the crown / Extract and hold the space / Extract or remove the crown and close the space
 - *It depends on:* adult tooth present below or not, depth of sinking, neighbors tipping, age, root left, crowding
 - *AI today:* Early research
@@ -212,7 +212,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for a deep bite that wears the teeth or injures the palate?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Braces or aligners that open the bite / Bite plate during growth / Braces plus jaw surgery / Build up worn teeth
 - *It depends on:* growth left, jaw pattern, gum show when smiling, palate injury, tooth wear, missing back teeth
 - *AI today:* Early research
@@ -221,7 +221,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which way to widen a narrow upper jaw: tooth-held expander, bone-held expander or surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tooth-held expander / Bone-held expander / Surgically assisted expansion / Leave the width and line up the teeth only
 - *It depends on:* age and how closed the palate seam is, jaw shift on closing, millimeters of widening needed, gum and bone thickness at the back teeth, tooth anchorage, nasal blockage
 - *AI today:* Early research
@@ -231,7 +231,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Operate on a jaw joint that is still overgrowing, or wait for it to stop?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch with repeat records / Shave the joint head to stop growth / Braces and jaw surgery once growth stops / Joint and jaw surgery together
 - *It depends on:* bite and chin shift over months, age, bone scan uptake side to side, tumor signs on CT, pain or poor chewing, facial distress
 - *AI today:* Early research
@@ -240,7 +240,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Bring an orthodontic patient in early when remote photo scans show aligners not seating?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue and rescan / slow the aligner change schedule / in-office visit now
 - *It depends on:* aligner gap on scan, weeks at current stage, wear time, broken attachment or bracket, gum inflammation, pain
 - *AI today:* Authorized product, such as DentalMonitoring
@@ -249,7 +249,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Pause tooth movement when X-rays show roots getting shorter?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause for some months and image again / Continue with lighter force and closer X-rays / Stop and accept the result
 - *It depends on:* share of root lost, number of teeth, treatment goals still open, force and type of movement, past tooth injury, thyroid or parathyroid disease
 - *AI today:* Early research
@@ -258,7 +258,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take braces off early when white spots or decay appear from poor cleaning?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Coaching plus high-fluoride products and close checks / Take wires off for a rest / Remove braces early and hold with retainers
 - *It depends on:* number and depth of spots, open cavities, bleeding gums, response to coaching, months left, diet and dry mouth
 - *AI today:* Early research
@@ -268,7 +268,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which retainer after braces come off, and for how long?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Removable retainer at night, long term / Bonded wire with regular checks / Bonded wire plus night retainer
 - *It depends on:* starting crowding, gaps or rotations, past gum disease, cleaning skill, growth left, likely wear, tooth grinding
 - *AI today:* Early research
@@ -282,7 +282,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient still bleeding hours after extraction to hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* firm pressure and recheck by phone / return to the office for packing and stitches / emergency department now
 - *It depends on:* response to firm pressure, blood thinner, dizziness, known bleeding disorder, neck or tongue swelling, travel time
 - *AI today:* Early research
@@ -292,7 +292,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Order clotting tests or go straight to extraction in a patient with cirrhosis?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Extract with local measures without routine tests / Check platelets and fibrinogen first / Extract in hospital with the liver team
 - *It depends on:* jaundice, ascites or past bleeding, platelet count, kidney function, number of teeth, infection, blood thinner use
 - *AI today:* Early research
@@ -302,7 +302,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract a tooth in the office or at a treatment center in hemophilia or von Willebrand disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Office with local measures and an antifibrinolytic / Office after hematology arranges factor or desmopressin / Hospital or hemophilia center
 - *It depends on:* type and factor level, inhibitor, current preventive drug, past response to desmopressin, number of teeth, jaw nerve block needed, past dental bleeding
 - *AI today:* Early research
@@ -312,7 +312,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract now, give platelets first or wait when platelets are low?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Extract with local bleeding control / Give platelets just before, then extract / Raise the count with treatment first / Wait for recovery and control infection
 - *It depends on:* platelet count and trend, cause of the low count, infection or pain, number of teeth, other clotting problem, expected recovery date
 - *AI today:* Early research
@@ -322,7 +322,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Hold a blood thinner or platelet drug before extraction?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue with local bleeding control / delay the morning dose / hold after prescriber agrees / postpone elective extraction
 - *It depends on:* number of teeth, drug and last dose, clot risk including a recent heart stent, kidney function, INR if on warfarin, bleeding history
 - *AI today:* Early research
@@ -332,7 +332,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract today when a warfarin patient's blood test is missing or out of range?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Test now and go ahead if in range / Limit to one tooth with local measures / Call the prescriber and rebook
 - *It depends on:* last result and date, number of teeth, swelling or pain, office finger-stick test, new drugs, past bleeding
 - *AI today:* Early research
@@ -341,7 +341,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which next step in the office when a socket keeps bleeding after firm pressure?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove loose clot, pack and stitch / Add gauze soaked in tranexamic acid / Seal bone or tie the vessel / Blood tests and hospital transfer
 - *It depends on:* bone or soft tissue source, pulsing blood, blood thinner and last dose, blood pressure, loose clot or torn gum, dizziness
 - *AI today:* Early research
@@ -356,7 +356,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Handle a broken bracket or poking wire at home, or bring the patient in?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wax and home advice / Short repair visit / Same-day visit / Emergency department
 - *It depends on:* pain or cut cheek, loose piece swallowed or breathed in, photo, days to next visit, stage of treatment
 - *AI today:* Early research
@@ -370,7 +370,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Fill, crown, root-treat or extract a cracked back tooth that hurts on biting?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bonded filling covering the cusps / crown / root canal then crown / extract a split tooth
 - *It depends on:* lingering cold pain, crack across the floor, deep narrow pocket, cusp loose, dark area at the root tip, grinding
 - *AI today:* Early research
@@ -379,7 +379,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Rebuild badly worn teeth now or control acid, vomiting or grinding first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat the cause and monitor / night guard and fluoride / bonded build-ups / full-mouth crowns
 - *It depends on:* cause of wear, reflux or eating disorder signs, sleep apnea signs, speed of wear, pain, bite height lost
 - *AI today:* Early research
@@ -388,7 +388,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Recement a crown that fell off, remake it or extract the tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* recement now / temporary cement and plan a new crown / root canal or gum trimming then new crown / extract
 - *It depends on:* decay under the crown, tooth height left, root crack, crown intact and fitting, pain or infection, risk of swallowing it
 - *AI today:* Early research
@@ -397,7 +397,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove sound amalgam fillings when a patient fears mercury or metal allergy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave in place and explain / patch testing first / replace only the filling touching a sore / replace failed fillings with another material
 - *It depends on:* decay or fracture under the filling, sore patch touching the metal, patch test result, pregnancy, kidney disease, tooth loss from removal
 - *AI today:* Early research
@@ -407,7 +407,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Repair, cut or replace a bridge when one supporting tooth fails?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repair through the bridge / cut off and keep the sound part / new bridge / remove and use an implant or partial denture
 - *It depends on:* which support failed, decay or root crack, bone support of other supports, length of the bridge, implant suitability, patient goals
 - *AI today:* Early research
@@ -421,7 +421,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Stop or finish when a child becomes upset halfway through a filling?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and coach / Place a temporary filling and stop / Finish quickly with parent agreement
 - *It depends on:* open tooth or bleeding, numbness, minutes left, age, parent's wishes, danger from movement
 - *AI today:* Human judgment
@@ -430,7 +430,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Treat a child brought by a grandparent or sitter without written consent?**
 
-- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Dose and deliver · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Phone the guardian now / Emergency relief only / Exam and rebook
 - *It depends on:* legal guardian reachable, emergency or routine, procedure planned, court orders, past written permission
 - *AI today:* Human judgment
@@ -444,7 +444,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Does this child meet the Medicaid rules for dental care under anesthesia?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Submit now / Add missing records / Treat in stages / Appeal a refusal
 - *It depends on:* age, number of teeth, failed awake attempts, disability or medical risk, state rules, notes on file
 - *AI today:* Early research
@@ -458,7 +458,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Report a child's untreated decay or mouth injury to child protection?**
 
-- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Diagnose · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* remove barriers and recheck soon / involve social work / report to child protection now
 - *It depends on:* pain or infection, missed visits after explanation, access barriers, injury story, other bruises, siblings
 - *AI today:* Human judgment
@@ -473,7 +473,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Apply fluoride varnish at a young child's medical visit or leave it to the dentist?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* varnish now / varnish now plus dental referral / leave to the dentist when it is already up to date
 - *It depends on:* teeth present, date of last varnish, regular dentist or not, decay risk, mouth ulcers or resin allergy, parent wishes
 - *AI today:* Early research
@@ -483,7 +483,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Book a baby's first dental visit now or keep dental checks in the medical office?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* dental visit now / medical office checks and varnish until a dentist is available / urgent dental visit for visible decay
 - *It depends on:* age and first tooth, visible white or brown spots, decay in parent or siblings, night feeding, dentists who see infants, special health needs
 - *AI today:* Early research
@@ -493,7 +493,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Prescribe fluoride tablets or drops for a child aged 3 or older?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* varnish and toothpaste only / add tablets or drops / test the home water before deciding
 - *It depends on:* decay risk level, fluoride in home water, age, other fluoride sources, toothpaste swallowing, access to varnish
 - *AI today:* Early research
@@ -503,7 +503,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Seal the grooves of a child's permanent molars, and with which material?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* resin sealant / glass ionomer sealant / fluoride varnish and recheck
 - *It depends on:* decay risk, depth of grooves, early decay already present, how far the tooth has erupted, ability to keep it dry
 - *AI today:* Early research
@@ -513,7 +513,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take bitewing X-rays at this child's checkup or wait?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no X-rays while the back surfaces can be seen / bitewings now / wait and repeat by decay risk
 - *It depends on:* back teeth touching so surfaces cannot be seen, decay risk, past fillings or decay, time since last images, cooperation, visible cavities
 - *AI today:* Early research
@@ -523,7 +523,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Bring a child back every 3 months instead of every 6 because of high decay risk?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual 6-month visits / 3-month visits with varnish / 3-month visits plus silver fluoride and home coaching / Refer to a pediatric dentist
 - *It depends on:* new cavities or white spots, sugary drinks and snacks, fluoride in water and toothpaste, decay in parent or siblings, visible plaque, special health needs
 - *AI today:* Early research
@@ -533,7 +533,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Arrest decay in a baby tooth with silver fluoride or restore it now?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* silver fluoride and recheck / filling or crown now / silver fluoride then restore later
 - *It depends on:* cavity depth, nerve symptoms, child cooperation, time until the tooth sheds, silver allergy, parent view on black staining
 - *AI today:* Early research
@@ -543,7 +543,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Crown, arrest or extract badly decayed baby front teeth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* tooth-colored crowns / silver fluoride and watch / extract with or without a replacement appliance
 - *It depends on:* pain or abscess, tooth structure left, child's age, ability to cooperate, speech and appearance concerns, decay still active
 - *AI today:* Early research
@@ -553,7 +553,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Fit a steel crown without drilling over a decayed baby molar, or drill and fill it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* steel crown without drilling / remove soft decay and fill / drill and fit a crown under local anesthetic / silver fluoride and watch
 - *It depends on:* nerve pain or abscess, number of surfaces decayed, clear dentin over the nerve on X-ray, cooperation, time until the tooth sheds, silver look or nickel allergy
 - *AI today:* Early research
@@ -563,7 +563,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give a second general anesthetic when a child's decay comes back soon after the first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* arrest decay and rebuild home care first / treat awake or with light sedation / second general anesthetic with a firm recall plan
 - *It depends on:* child's age, pain or infection, number of new cavities, home care and diet since, cooperation now, anesthesia risk
 - *AI today:* Early research
@@ -572,7 +572,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Save a baby tooth with decay reaching the nerve or extract it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* cover the deep decay without exposing the nerve / pulpotomy / root canal or antibiotic-paste treatment / extraction with space check
 - *It depends on:* spontaneous pain, abscess or root damage on X-ray, bleeding control, time until shedding, restorability, endocarditis risk or antibiotic allergy
 - *AI today:* Early research
@@ -582,7 +582,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Treat a young child's widespread decay under general anesthesia or awake in stages?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* staged awake care with decay arrest / office sedation / general anesthesia
 - *It depends on:* number of teeth, age, pain or infection, cooperation, airway and medical risk, wait for an operating room
 - *AI today:* Early research
@@ -591,7 +591,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Stop fluoride drops in a child under 3 who already takes them?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and use a smear of fluoride toothpaste plus varnish / test the water then decide / refer to a pediatric dentist for a high-risk prevention plan
 - *It depends on:* child's age, fluoride level in home water, decay seen, toothpaste use, varnish access, parent preference
 - *AI today:* Early research
@@ -606,7 +606,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Bring in a baby who refuses milk or bleeds after a tongue-tie cut?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency care now / Same-day exam with weight and feeding check / Comfort feeding, pain relief and next-day call
 - *It depends on:* bleeding that restarts or fills the mouth, wet diapers, weight, fever, vitamin K at birth, days since the cut
 - *AI today:* Early research
@@ -616,7 +616,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Cut a tongue-tie today when the baby has had no vitamin K injection?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Give vitamin K first and delay the cut / Continue feeding support without cutting / Hematology advice and clotting tests first
 - *It depends on:* oral drops or nothing given, age, family bleeding history, bruising, urgency of the feeding problem, parents' reasons
 - *AI today:* Early research
@@ -625,7 +625,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Cut a young child's upper lip-tie for feeding trouble or a front gap?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave it and support feeding / Wait for adult canines, then reassess / Release together with closing the gap
 - *It depends on:* latch assessment, weight gain, age and adult canines in or not, gap size, gum recession or pain, planned braces
 - *AI today:* Early research
@@ -635,7 +635,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Graft bone into a child's cleft gum ridge now or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* graft before the canine erupts / expand the arch first then graft / graft earlier for the lateral incisor / wait and re-image
 - *It depends on:* canine root development, age, lateral incisor present, arch expansion complete, fistula, hygiene
 - *AI today:* Early research
@@ -645,7 +645,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Release a tongue-tie in an older child with speech trouble, or try speech therapy first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Speech therapy and recheck / Release plus therapy / No treatment when speech errors are unrelated
 - *It depends on:* sounds affected, tongue reach, speech therapist's findings, hearing, trouble eating or cleaning teeth, bleeding risk
 - *AI today:* Early research
@@ -655,7 +655,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Repair an infant's cleft lip now or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repair now / wait and support feeding / mold the gums and lip first
 - *It depends on:* weight gain, age, blood count, heart or airway anomaly, cleft width, pre-surgical molding
 - *AI today:* Early research
@@ -670,7 +670,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Secure the airway before CT when floor-of-mouth swelling is spreading?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* awake intubation first / surgical airway first / CT now with an airway team present
 - *It depends on:* noisy breathing, ability to lie flat, drooling, voice change, mouth opening, oxygen level
 - *AI today:* Early research
@@ -680,7 +680,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient with facial swelling from a tooth to the emergency department now?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* call an ambulance / same-day hospital transfer / treat in the office with next-day check
 - *It depends on:* trouble breathing or swallowing, raised floor of mouth, limited mouth opening, fever, eye swelling, immune status
 - *AI today:* Early research
@@ -690,7 +690,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Order CT with contrast for facial swelling from a tooth, or treat after exam and dental X-ray?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Exam and dental X-ray only / Contrast CT of face and neck now / Ultrasound for a shallow swelling
 - *It depends on:* mouth opening, swallowing or voice change, raised floor of mouth, swelling below the jaw, eye swelling, kidney function, pregnancy
 - *AI today:* Early research
@@ -699,7 +699,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient to the ICU, a step-down unit or the ward after drainage of a deep tooth infection?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ward with frequent airway checks / Step-down unit / ICU
 - *It depends on:* airway swelling on CT, neck spaces involved, breathing tube kept in, sepsis signs, C-reactive protein, diabetes or weak immunity
 - *AI today:* Early research
@@ -709,7 +709,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Drain a deep dental space infection tonight or try IV antibiotics first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* operate tonight and remove the source / IV antibiotics with repeat exam in hours / image-guided needle drainage
 - *It depends on:* airway threat, abscess on CT, spaces involved, mouth opening, sepsis signs, immune status
 - *AI today:* Early research
@@ -718,7 +718,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Add a steroid to antibiotics and drainage for a severe tooth infection with a stiff jaw?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Antibiotics and drainage without a steroid / Short steroid course once drainage is arranged / Secure the airway first
 - *It depends on:* airway narrowing, diabetes control, immune status, drainage already done or planned tonight, sepsis, swelling around planned airway tube removal
 - *AI today:* Early research
@@ -727,7 +727,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Remove the causing tooth during drainage of a deep tooth infection, or later?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove it in the same operation / Remove it once swelling settles / Drain and plan a root canal
 - *It depends on:* tooth can be saved or not, access with a stiff jaw, airway plan, immune status, bleeding risk, pus found
 - *AI today:* Early research
@@ -736,7 +736,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Remove the breathing tube after deep neck drainage, keep it in, or do a tracheostomy?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove it with an airway team present / Keep it in and recheck in the ICU / Tracheostomy
 - *It depends on:* swelling around the voice box, throat-side spaces involved, cuff leak, how hard the first intubation was, repeat drainage planned, sepsis
 - *AI today:* Early research
@@ -746,7 +746,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient home on tablets after hospital drainage of a tooth infection?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home on tablets with a check in 2 days / One more day of injected antibiotics / Home without further antibiotics
 - *It depends on:* fever-free time, swallowing and mouth opening, drain out, white count trend, causing tooth removed, diabetes, help and transport
 - *AI today:* Early research
@@ -760,7 +760,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Admit a child whose cheek swelling from a bad tooth is closing the eye?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for IV antibiotics and early extraction / extract today with oral antibiotics and next-day check when well / emergency scan and eye review
 - *It depends on:* fever and drinking, eye movement and vision, age, speed of spread, tooth source, response to first doses
 - *AI today:* Early research
@@ -769,7 +769,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add antibiotics after draining a small abscess beside a tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* drainage and tooth treatment alone / drainage plus a short antibiotic course / hospital care for spreading infection
 - *It depends on:* fever or malaise, spread beyond the gum, weak immunity, source treated or not, past C. difficile infection, allergy
 - *AI today:* Early research
@@ -779,7 +779,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give antibiotics for toothache when dental treatment is delayed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* pain relief and prompt dental treatment without antibiotics / delayed prescription for a dead tooth / antibiotics now plus urgent dental care / hospital for spreading swelling
 - *It depends on:* fever or malaise, swelling and its spread, immune status, nerve alive or dead, days until treatment, allergy
 - *AI today:* Early research
@@ -789,7 +789,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which antibiotic for a dental infection when penicillin allergy is reported?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* penicillin-type drug after allergy review / cephalosporin / azithromycin / clindamycin
 - *It depends on:* reaction type and timing, later penicillin use, past C. difficile infection, local resistance, heart rhythm drugs
 - *AI today:* Early research
@@ -799,7 +799,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Stop dental antibiotics at the three-day check or finish the course?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop now / continue a few more days and recheck / change plan because of no response
 - *It depends on:* fever gone, swelling shrinking, source drained or removed, days since symptoms ended, weak immunity, diarrhea
 - *AI today:* Early research
@@ -809,7 +809,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which next step when a dental abscess worsens after two or three days of amoxicillin?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* drain or remove the source now / drain plus add metronidazole / drain plus switch to amoxicillin-clavulanate / hospital scan and IV antibiotics
 - *It depends on:* source drained or not, mouth opening, swallowing or breathing trouble, fever, doses taken, weak immunity
 - *AI today:* Early research
@@ -824,7 +824,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract teeth before head and neck radiation?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* extract with healing time / keep and restore / start radiation without delay and manage teeth later
 - *It depends on:* planned jaw dose, tooth outlook, days until radiation, tumor growth, home care, mouth opening
 - *AI today:* Early research
@@ -834,7 +834,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat new mouth ulcers or white patches during chemotherapy as thrush, herpes or drug damage?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Start antifungal treatment / Swab and start an antiviral / Treat as drug sores with rinses / Swab for fungus and virus, treat both meanwhile
 - *It depends on:* patches that wipe off, ulcers on gums or hard palate, neutrophil count, antifungal or antiviral prevention, fever, drug such as an mTOR blocker
 - *AI today:* Early research
@@ -844,7 +844,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Replan radiation to spare the jaw when predicted jaw bone death risk is high, or accept the plan?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Accept the plan with close dental follow-up / Replan to lower the jaw dose / Compare a proton plan
 - *It depends on:* dose and volume of jaw treated, tumor distance from the jaw, teeth pulled before radiation, smoking, tumor coverage lost by sparing, start date
 - *AI today:* Validated tools
@@ -854,7 +854,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Set dental checks every 3 or 6 months after head and neck radiation, by jaw bone death risk?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Every 3 months with a cancer dental team / Every 6 months with the local dentist / Cancer dental team this week for pain, a loose tooth or bare bone
 - *It depends on:* jaw dose, teeth pulled before radiation, months since radiation, dry mouth and new decay, smoking, new pain or bare bone
 - *AI today:* Validated tools
@@ -864,7 +864,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract a bad tooth in an irradiated jaw or keep the roots?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave a quiet tooth, fluoride and watch / Root canal and crown removal / Extraction with pentoxifylline and vitamin E cover / Extraction with hyperbaric oxygen only for a selected high-dose site
 - *It depends on:* radiation dose at the site, upper or lower jaw, years since radiation, infection, restorability, smoking
 - *AI today:* Early research
@@ -874,7 +874,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract an infected tooth now or wait for blood counts to recover during chemotherapy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Extract now with antibiotics and platelet support / Antibiotics and extract at recovery / Open or drain the tooth, extract later / Hospital care tonight
 - *It depends on:* neutrophil and platelet counts, days since the last cycle, fever, infection spread, next cycle date, number of teeth
 - *AI today:* Early research
@@ -883,7 +883,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for painful mouth graft-versus-host disease after stem cell transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroid rinse / Tacrolimus on the sores / Change whole-body treatment with the transplant team / Biopsy a suspicious patch first
 - *It depends on:* ulcers and pain with food, thrush or herpes excluded, disease in other organs, current immune drugs, a patch that looks like cancer
 - *AI today:* Early research
@@ -892,7 +892,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which next pain treatment for mouth sores during head and neck radiation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bland rinses with topical numbing / Morphine mouthwash / Doxepin rinse / Add an opioid by mouth or patch
 - *It depends on:* pain score, eating and weight, fungal infection seen, chemotherapy given too, sedation or swallowing risk, opioid use
 - *AI today:* Early research
@@ -907,7 +907,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which daily mouth care plan for a care-home resident who can't brush?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Staff brushing with fluoride paste / Add high-fluoride paste and hygienist visits / Moist swabs and lip care only near the end of life
 - *It depends on:* own teeth or dentures, swallowing or feeding tube, resistance to care, decay activity, past pneumonia, staff time and training
 - *AI today:* Early research
@@ -916,7 +916,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Arrest root decay in a frail older adult or fill it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* high-fluoride toothpaste and varnish / silver fluoride / fillings
 - *It depends on:* number and depth of root cavities, pain, ability to brush, dry mouth, ability to sit for treatment, staining concern
 - *AI today:* Early research
@@ -926,7 +926,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat an older adult's drug-related dry mouth with a saliva stimulant or change the drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* saliva substitutes and high-fluoride toothpaste / ask the prescriber to change drugs / pilocarpine or cevimeline
 - *It depends on:* number of drying drugs, new decay or thrush, swallowing and denture trouble, glaucoma or heart and lung disease, radiation history, who prescribes
 - *AI today:* Early research
@@ -935,7 +935,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Treat, extract or leave broken teeth in a frail person with dementia?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort care and prevention / Simple decay arrest / Extraction with local numbing, sedation only if needed / Full restoration
 - *It depends on:* pain or infection signs, known wishes and who can consent, ability to cooperate, life expectancy, anesthesia risk, eating
 - *AI today:* Human judgment
@@ -944,7 +944,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Stop routine dental recalls for a person with advanced illness?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep regular visits / Home or bedside visits / See only for pain or infection
 - *It depends on:* life expectancy, mouth pain or infection, stress of travel, decay speed, wishes of person and family, home dental service
 - *AI today:* Human judgment
@@ -958,7 +958,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract doubtful teeth before an organ or stem cell transplant, or treat only active infection?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat active infection only / Extract doubtful teeth with healing time / Go to transplant and treat teeth after recovery
 - *It depends on:* days until transplant, tooth outlook, active infection, platelets and neutrophils, heart or liver reserve, number of extractions
 - *AI today:* Early research
@@ -967,7 +967,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Go ahead, correct first or postpone when glucose is very high or low before dental surgery?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat today / Correct low glucose, recheck, then treat / Postpone elective work and refer / Same-day hospital care
 - *It depends on:* glucose now, insulin or sulfonylurea and last meal, vomiting, fast breathing or confusion, spreading infection, recent A1c, sedation planned
 - *AI today:* Early research
@@ -976,7 +976,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Treat, postpone or send for care when blood pressure is very high in the dental chair?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Go ahead with monitoring / Do only urgent pain or infection care / Postpone and arrange prompt medical review / Ambulance for symptoms
 - *It depends on:* repeat reading after rest, headache, chest pain or vision change, pregnancy, pain or infection, missed tablets, usual home pressure
 - *AI today:* Early research
@@ -986,7 +986,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Order a Medicare-covered dental exam before a transplant, valve surgery, dialysis or cancer treatment?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Order it now, linked to the medical treatment / Urgent hospital dental review / Go ahead without it when a recent exam was clear or treatment cannot wait
 - *It depends on:* treatment planned and its date, mouth pain or infection, last dental exam, teeth beyond saving, type of cover, dentist who takes Medicare
 - *AI today:* Early research
@@ -995,7 +995,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do dental treatment now or wait until after pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat now with local anesthesia / treat in the second trimester / postpone elective work
 - *It depends on:* pain or infection, weeks of pregnancy, procedure type, blood pressure, sedation needed, bleeding risk
 - *AI today:* Early research
@@ -1004,7 +1004,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Do or postpone dental surgery soon after a heart attack or stroke?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Emergency care only, with the heart or stroke team / Short monitored visit now / Hospital treatment / Postpone elective work
 - *It depends on:* weeks since the event, chest pain or new symptoms, stent and platelet drugs, heart function, infection or pain, planned heart surgery
 - *AI today:* Early research
@@ -1014,7 +1014,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Extract infected teeth before heart valve surgery or operate on the heart first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* extract with antibiotic cover then valve surgery / treat only acute infection first / valve surgery first and dental care after
 - *It depends on:* urgency of valve surgery, abscess or symptoms, heart failure severity, number of extractions, blood thinners, active endocarditis
 - *AI today:* Early research
@@ -1023,7 +1023,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Limit or leave out epinephrine in the dental anesthetic for a patient with heart disease?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual anesthetic with slow injection and a lower total / Anesthetic without epinephrine / Postpone until the heart is stable
 - *It depends on:* angina or recent heart attack, rhythm problem, blood pressure, nonselective beta blocker, stimulant use today, length of procedure
 - *AI today:* Early research
@@ -1032,7 +1032,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Schedule extraction the day after dialysis, on a dialysis day or at once in hospital?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Day after dialysis / Dialysis day after a heparin-free session / Urgent extraction in hospital
 - *It depends on:* dialysis days and heparin use, infection spread, potassium and fluid state, blood pressure, platelet drugs, arm access
 - *AI today:* Early research
@@ -1046,7 +1046,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Call an ambulance for chest pain in the dental chair, or give nitroglycerin and wait?**
 
-- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Triage · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Ambulance now with aspirin / Nitroglycerin and brief recheck for usual angina / Stop, rest and same-day medical review
 - *It depends on:* known angina and usual pattern, minutes of pain, sweating or breathlessness, blood pressure, erection drug use, aspirin allergy
 - *AI today:* Early research
@@ -1056,7 +1056,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Get chest and abdomen X-rays after a dental object drops into the throat and is not found?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* emergency department X-rays now / ambulance for airway care / same-day outpatient X-rays
 - *It depends on:* cough or choking, wheeze or voice change, object size and sharpness, seen swallowed or not, sedation at the time, oxygen level
 - *AI today:* Early research
@@ -1065,7 +1065,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 See an after-hours dental caller tonight, tomorrow or send to the emergency department?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department now / Open the office tonight / See next morning with a pain plan / Routine visit
 - *It depends on:* swelling and its spread, breathing or swallowing, fever, bleeding, injury or tooth out, pain control, immune status
 - *AI today:* Early research
@@ -1074,7 +1074,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a young child who swallowed fluoride toothpaste, rinse or tablets to hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* call poison control and follow its advice at home / same-hour emergency department visit / ambulance for weakness, seizure or collapse
 - *It depends on:* child's weight, product strength, most that could be missing, time since swallowing, vomiting or belly pain, weakness, twitching or abnormal heartbeat
 - *AI today:* Early research
@@ -1084,7 +1084,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give epinephrine for collapse after a dental injection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* lay flat with oxygen and reassess / epinephrine and ambulance / seizure care and lipid emulsion with ambulance
 - *It depends on:* hives or swelling, wheeze, blood pressure and pulse, seconds or minutes to onset, seizure, anesthetic amount given
 - *AI today:* Early research
@@ -1094,7 +1094,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Take out a dental needle that has broken off in the jaw tissues now, or image and refer?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Grasp the visible end now / CT and same-day transfer to an oral surgeon / Leave it and follow after surgeon review
 - *It depends on:* end visible or buried, needle length, swallowing or jaw movement pain, bleeding or swelling, closeness to large vessels, time since breakage
 - *AI today:* Early research
@@ -1103,7 +1103,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Lay flat and wait, or call an ambulance, for a faint in the dental chair?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Lay flat and watch / Check glucose and give oxygen / Call an ambulance now
 - *It depends on:* seconds to wake, pulse and breathing, chest pain, drugs just given, diabetes, pregnancy
 - *AI today:* Early research
@@ -1112,7 +1112,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which follow-up when an adult leaves the emergency department with an untreated toothache?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Booked dental visit within days / Hospital dental clinic today / Medical recheck within 2 days plus a booked dental visit / Clinic list and return advice
 - *It depends on:* fever or swelling, source drained or not, earlier visits for the same tooth, weak immunity, dental cover and transport, pain control
 - *AI today:* Early research
@@ -1126,7 +1126,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat today or rebook when a patient arrives with a cold sore, cough or fever?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Treat with added precautions / Urgent care only / Rebook
 - *It depends on:* sore blistering or crusted, treatment area, urgent pain, fever, masks and separate room, staff at risk
 - *AI today:* Early research
@@ -1135,7 +1135,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Stop using a dental chair when its water test shows too many bacteria?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take the chair out of use and shock treat / Use separate sterile water / Retest before reopening
 - *It depends on:* count against the limit, surgery planned, patients with weak immunity, treatment product used, other chairs free
 - *AI today:* Early research
@@ -1144,7 +1144,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Who decides which patients to contact after a failed sterilizer spore test?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Retest and hold packs / Recall packs only / Ask the health department about telling patients
 - *It depends on:* number of failed tests, last good test, loads and packs traceable, type of instruments, cause found
 - *AI today:* Early research
@@ -1158,7 +1158,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Is this impression or mouth scan good enough to send to the lab?**
 
-- *When:* Dose and deliver · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Dose and deliver · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Send / Rescan the faulty area / Retake after gum control / Ask the lab to check first
 - *It depends on:* edge of the preparation visible, bubbles or gaps, bleeding gums, bite record, number of teeth
 - *AI today:* Early research
@@ -1167,7 +1167,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Recement, remake or finish early when a temporary crown keeps coming off?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Recement and adjust the bite / Make a stronger temporary / Bring the final crown forward
 - *It depends on:* days until the final crown, tooth height, bite force, pain or decay, looks
 - *AI today:* Early research
@@ -1181,7 +1181,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat worsening pain days after extraction as dry socket or as infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* rinse and dress the socket / image and explore for bone or root fragments / drain and give antibiotics
 - *It depends on:* day pain began, empty socket, pus or fever, swelling, smoking, jaw bone drug history
 - *AI today:* Early research
@@ -1190,7 +1190,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add an opioid when anti-inflammatory drugs fail after tooth extraction?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* maximize scheduled non-opioids / block with long-acting local anesthetic / add suzetrigine / short opioid supply
 - *It depends on:* pain after full non-opioid doses, dry socket or infection, substance use history, sleep apnea or sedating drugs, liver or severe kidney disease, interacting drugs or hormonal contraceptive, pregnancy, age
 - *AI today:* Early research
@@ -1200,7 +1200,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Inject a long-acting numbing drug before an adult goes home after surgical extraction?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No extra injection / Long-acting anesthetic block at the end of surgery / Liposomal bupivacaine into the wound after extensive surgery
 - *It depends on:* expected pain, heart rhythm disease, total anesthetic already given, both sides numbed, risk of biting while numb, opioid avoidance
 - *AI today:* Early research
@@ -1210,7 +1210,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which next step when a lower molar still hurts after a jaw nerve block?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat the block / Add cheek-side articaine / Inject into bone or ligament / Stop and rebook with sedation
 - *It depends on:* lip numb or not, inflamed nerve, anesthetic total so far, heart disease, infection at the site, anxiety
 - *AI today:* Early research
@@ -1219,7 +1219,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which pain plan after extraction for a person taking buprenorphine or methadone?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep the medicine and give non-opioids with long-acting numbing / Split the usual daily dose for pain / Add a few supervised opioid doses
 - *It depends on:* drug and daily dose, last dose, extent of surgery, kidney or stomach disease, sedatives, patient's fear of relapse
 - *AI today:* Early research
@@ -1229,7 +1229,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which pain plan to send home after tooth extraction?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anti-inflammatory drug alone / Anti-inflammatory drug plus acetaminophen / Acetaminophen alone when anti-inflammatory drugs are unsafe
 - *It depends on:* simple or surgical removal, ulcer or kidney disease, blood thinner, aspirin-sensitive asthma, liver disease, daily acetaminophen from other products
 - *AI today:* Early research
@@ -1239,7 +1239,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which pain relief for a child under 12 after extraction or with toothache?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ibuprofen or naproxen / Add acetaminophen / Acetaminophen alone
 - *It depends on:* weight, dehydration or kidney disease, asthma triggered by such drugs, bleeding disorder, doses already given, time to dental treatment
 - *AI today:* Early research
@@ -1249,7 +1249,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which pain relief for severe toothache in pregnancy until the tooth is treated?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Acetaminophen with same-week treatment / Brief anti-inflammatory use before 20 weeks after obstetric advice / Nerve block today / Few opioid doses
 - *It depends on:* weeks of pregnancy, high blood pressure or kidney disease, liver disease, infection signs, days until treatment, opioid use history
 - *AI today:* Early research
@@ -1263,7 +1263,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Let the dentist sedate a child in the office, or bring in a separate anesthesia provider?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nitrous oxide only / Moderate sedation by the dentist with a trained monitor / Separate anesthesia provider in the office / Hospital anesthesia
 - *It depends on:* age and weight, sedation depth needed, large tonsils or sleep apnea, medical illness, staff trained in rescue, number of teeth
 - *AI today:* Early research
@@ -1273,7 +1273,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Sedate this dental patient in the office or refer to a hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* local anesthesia or nitrous oxide only / office sedation by the dentist / office sedation with a separate anesthesia provider / hospital anesthesia
 - *It depends on:* physical status class, sleep apnea, body mass index, airway exam, age, depth of sedation needed
 - *AI today:* Early research
@@ -1282,7 +1282,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Use practice visits, protective support or anesthesia for a child who cannot accept dental care?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* short practice visits with sensory changes / nitrous oxide or sedation / brief protective support with consent / general anesthesia
 - *It depends on:* disability and communication, pain or infection, amount of treatment, past dental trauma, airway and medical risk, parent and child wishes
 - *AI today:* Human judgment
@@ -1292,7 +1292,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which way to treat an adult with dementia or disability who cannot sit for dental care?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Short visits with a carer and calming methods / Light sedation in the office / Hospital anesthesia with all care in one session / Comfort care only
 - *It depends on:* pain or infection, consent and who gives it, heart and lung risk, past sedation, number of teeth, what calms the person
 - *AI today:* Human judgment
@@ -1301,7 +1301,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Limit how many areas to numb in a small child at one visit?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* treat one area per visit / treat all areas within the calculated maximum / switch to a lower concentration
 - *It depends on:* weight, drug and concentration, earlier doses that day, sedative use, liver or heart disease
 - *AI today:* Early research
@@ -1310,7 +1310,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Offer nitrous oxide to an anxious pregnant dental patient?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Local anesthetic and calming methods only / Nitrous oxide after asking the obstetric clinician / Postpone elective work
 - *It depends on:* weeks of pregnancy, urgency, low vitamin B12 or a folate enzyme disorder, gas removal system, past reactions, obstetric advice
 - *AI today:* Early research
@@ -1320,7 +1320,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Raise, hold or lower nitrous oxide during this child's visit?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise a little / Hold steady / Lower / Switch to oxygen only
 - *It depends on:* response to voice, nausea, fidgeting or fear, step being done, oxygen level, mouth breathing
 - *AI today:* Early research
@@ -1330,7 +1330,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give a reversal drug when breathing slows during dental sedation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* open airway and assist breathing / add the matching reversal drug / advanced airway and ambulance
 - *It depends on:* oxygen level, breathing effort, response to airway opening, drug given, seizure or benzodiazepine history
 - *AI today:* Early research
@@ -1339,7 +1339,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a child home after dental sedation, or keep watching?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with two adults and written advice / Watch longer in the office / Transfer to hospital
 - *It depends on:* easily woken and holds up head, oxygen on room air, reversal drug given, long-acting sedative used, age, second adult in the car
 - *AI today:* Early research
@@ -1354,7 +1354,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which walk-in with toothache should the dentist see first?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Chair now / Next in line / Later today with pain relief / Send to the emergency department
 - *It depends on:* facial swelling or fever, trouble swallowing or opening, bleeding, knocked-out tooth, child or frail adult, immune weakness
 - *AI today:* Early research
@@ -1363,7 +1363,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which child goes first on the waiting list for dental care under general anesthesia?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Next list / Keep place / Interim treatment in the chair / Refer to another hospital
 - *It depends on:* pain and infection, heart or immune disease, eating and sleep, antibiotic courses while waiting, months waited
 - *AI today:* Early research
@@ -1373,7 +1373,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Who should get a dental slot freed by a late cancellation?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Emergency patient / Unfinished treatment / Waiting list patient / Hygiene visit
 - *It depends on:* pain or unfinished root canal, length of slot, travel time, medical preparation needed, past cancellations
 - *AI today:* Early research
@@ -1387,7 +1387,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which X-rays, if any, for a new adult dental patient?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* None today / Bitewings with chosen root views / Full set / Panoramic with bitewings
 - *It depends on:* decay and gum signs on exam, missing or root-filled teeth, age of past films, symptoms, decay risk
 - *AI today:* Early research
@@ -1397,7 +1397,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Wait for the last dentist's X-rays, or take new ones today?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Request and wait / Take only the views needed today / Take a new set
 - *It depends on:* date and type of old films, pain today, treatment planned, time to get them, image quality
 - *AI today:* Early research
@@ -1406,7 +1406,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Go on treating a patient who refuses dental X-rays?**
 
-- *When:* Choose tests · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose tests · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Explain and do a limited exam / Accept fewer views / Delay treatment that needs films / Help find another dentist
 - *It depends on:* reason for refusal, treatment needed, last films, pregnancy worry, signs of hidden disease
 - *AI today:* Human judgment
@@ -1420,7 +1420,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Test for Sjogren disease when dry mouth has no drug or radiation cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Antibody blood tests and rheumatology referral / Lip gland biopsy when blood tests are negative / Saliva flow test and eye check first / Treat the dryness and recheck
 - *It depends on:* dry eyes, months of dryness, swollen salivary glands, joint pain or rash, rapid new decay at the gum line, measured saliva flow
 - *AI today:* Early research
@@ -1434,7 +1434,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which tests when a child under 5 sheds baby teeth early without an injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* alkaline phosphatase and vitamin B6 first / repeated blood counts with neutrophils first / both plus X-rays and genetics referral / urgent pediatric review when ill
 - *It depends on:* whole root on the shed tooth, gum inflammation, repeated infections or fever, bowed legs or poor growth, skin thickening on palms, family history
 - *AI today:* Early research
@@ -1444,7 +1444,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Crown a child's teeth early for inherited weak enamel or dentin, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* full steel crowns early / bonded coverings with close recall / fluoride and watch until adult crowns / genetics referral with early crowns
 - *It depends on:* type of defect, speed of wear, pain, bone fragility or family history, how far the teeth have erupted, bite height
 - *AI today:* Early research
@@ -1453,7 +1453,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove an extra tooth near a child's front teeth now or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* remove now / wait until incisor roots mature and recheck / leave and image only if signs appear
 - *It depends on:* permanent incisors blocked or not, position and root growth on imaging, age, cyst or root damage, cooperation, crowding
 - *AI today:* Early research
@@ -1463,7 +1463,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Seal, crown or extract a crumbling first permanent molar in a child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* sealant or glass ionomer cover / bonded filling / steel crown / planned extraction so the next molar moves forward
 - *It depends on:* age and second molar root stage, amount of breakdown, sensitivity and failed numbing, wisdom teeth present, crowding or missing teeth, orthodontic opinion
 - *AI today:* Early research
@@ -1473,7 +1473,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for white or brown marks on a child's or teen's permanent front teeth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave alone / bleaching or gentle surface abrasion / resin infiltration / bonded composite with veneers kept for later
 - *It depends on:* cause such as fluorosis, injury or weak enamel, depth and color, enamel breaking away, sensitivity, age and gum maturity, how much it bothers the child
 - *AI today:* Early research
@@ -1488,7 +1488,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient to hospital when the face swells and crackles during drilling or extraction?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ambulance now / Same-day hospital exam and CT / Stop work, observe and recheck next day if small and stable
 - *It depends on:* spread to neck or chest, voice change or chest pain, breathing, eye closing, air-driven drill used, speed of onset
 - *AI today:* Early research
@@ -1497,7 +1497,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Close an opening into the sinus right after an upper molar extraction, or let the clot heal it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Protect the clot and give sinus precautions / Place a plug and stitch / Close with a gum flap now / Clear sinus infection first, then close
 - *It depends on:* size of the opening, sinus infection, root lost in the sinus, smoking, past jaw radiation, ability to avoid nose blowing
 - *AI today:* Early research
@@ -1506,7 +1506,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Replant a wrongly extracted permanent tooth at once, or leave it out and plan a replacement?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replant and splint now / Leave out and plan replacement / Ask the orthodontist whether the plan can use the space
 - *It depends on:* minutes out of the mouth, root and gum health, root growth, decay, orthodontic plan, patient's choice after being told
 - *AI today:* Early research
@@ -1516,7 +1516,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Retrieve a tooth or root pushed into the sinus or floor of the mouth now, or image and refer?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* One gentle attempt through the socket, then stop / CT and planned removal by an oral surgeon / Same-day hospital care
 - *It depends on:* where it went, whole tooth or small root, visible through the socket, infection, swelling or breathing change, operator skill
 - *AI today:* Early research
@@ -1525,7 +1525,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add a chlorhexidine rinse or gel around an extraction to prevent dry socket?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clot care advice only / Rinse before and after surgery / Gel in the socket
 - *It depends on:* past dry socket, smoking, hormonal contraceptive use, lower wisdom tooth, difficult surgery, chlorhexidine allergy
 - *AI today:* Early research
@@ -1534,7 +1534,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which step when socket pain continues weeks after extraction despite repeated dry socket dressings?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Repeat dressing with scheduled pain relief / X-ray and explore for root or bone fragments / CT and biopsy for bone infection or tumor / Assess for nerve pain
 - *It depends on:* weeks since extraction, exposed or loose bone, pus, numb lip, bone drug or jaw radiation history, socket growth
 - *AI today:* Early research
@@ -1548,7 +1548,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Fix a broken jaw joint neck by open surgery, or treat with elastics and early movement?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Soft diet and exercises / Elastics or short wiring, then exercises / Open repair with plates / Camera-assisted repair
 - *It depends on:* displacement and lost height, one or both sides, bite closes or not, age and growth, other jaw fractures, facial nerve risk
 - *AI today:* Early research
@@ -1557,7 +1557,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Keep or remove a tooth lying in a jaw fracture line?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep and follow with nerve tests / Remove during the repair / Keep now and root canal later
 - *It depends on:* root broken or exposed, looseness, decay or abscess, blocks bone alignment, helps hold the fracture, wisdom tooth position
 - *AI today:* Early research
@@ -1566,7 +1566,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Plate a broken lower jaw or use wiring or a soft diet?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* soft diet and close checks / wiring or elastics / plates and screws
 - *It depends on:* fracture site, displacement, bite change, teeth present, age and growth, airway or seizure risk
 - *AI today:* Early research
@@ -1576,7 +1576,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which repair for a broken thin, toothless lower jaw in an older adult?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Soft diet and watch / Wired-in denture or splint / Strong plate / Strong plate plus bone graft
 - *It depends on:* bone height, displacement, anesthesia risk, bone drug use, own dentures available, eating and pain
 - *AI today:* Early research
@@ -1585,7 +1585,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which treatment for a broken lower jaw in a growing child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Soft diet and close checks / Splint or short elastics / Plates with later removal
 - *It depends on:* age and tooth stage, displacement, jaw joint broken, bite change, cooperation, tooth buds in the way
 - *AI today:* Early research
@@ -1594,7 +1594,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Continue antibiotics beyond the day of surgery for a lower jaw fracture?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* No antibiotics outside the surgery period / Around surgery only / Treatment course for proven infection
 - *It depends on:* break through a tooth socket or skin, infection now, delay to surgery, repair type, smoking or diabetes, allergy
 - *AI today:* Early research
@@ -1604,7 +1604,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which step when the bite is off after jaw fracture repair?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Guiding elastics and recheck / CT and return to surgery / Bite adjustment or braces after healing
 - *It depends on:* days since repair, plate or bone position on CT, jaw joint fracture, swelling, size of the mismatch, infection
 - *AI today:* Early research
@@ -1618,7 +1618,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient with unexplained jaw pain for urgent heart evaluation?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* call an ambulance / same-day medical review / finish the dental exam and recheck
 - *It depends on:* pain with exertion, sweating or breathlessness, heart risk factors, no tooth or joint finding, pain on chewing, age
 - *AI today:* Early research
@@ -1628,7 +1628,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send an older adult with jaw ache on chewing and a new headache for same-day care?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* same-day emergency or rheumatology review / urgent blood tests through the physician today / treat as a jaw joint problem and recheck
 - *It depends on:* age over 50, jaw tiring with chewing, new temple headache or scalp tenderness, vision change, shoulder and hip stiffness, normal teeth and jaw joint
 - *AI today:* Early research
@@ -1638,7 +1638,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Look for hidden cancer when a chin or lip goes numb with no dental cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Panoramic X-ray or cone-beam CT today / Contrast MRI and cancer workup within days / Short watch after a recent dental injection
 - *It depends on:* recent nerve block, implant or extraction, cancer history, bone change on X-ray, other nerve signs, swelling or weight loss, bone drug use
 - *AI today:* Early research
@@ -1647,7 +1647,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Test for a hidden cause before calling a burning mouth a nerve disorder?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood count, iron, vitamins, sugar and thyroid tests / Yeast swab or trial treatment / Ask the prescriber to change a suspect drug / Treat as burning mouth without tests
 - *It depends on:* visible change in the lining, dry mouth, new drugs such as ACE inhibitors, denture wear, diet or anemia, diabetes or thyroid disease
 - *AI today:* Early research
@@ -1656,7 +1656,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat an aching upper back tooth as a dental, sinus or migraine problem?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Dental tests and X-ray, then treat the tooth / Sinus care, with CT if a tooth may be the source / Jaw muscle or joint pain care / Migraine treatment trial / Refer for nerve pain such as trigeminal neuralgia
 - *It depends on:* cold and tapping tests, several teeth sore on bending, thick nasal discharge, light sensitivity or nausea, chewing-muscle tenderness, electric-shock triggers, attack length, old root canal nearby
 - *AI today:* Early research
@@ -1666,7 +1666,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat brief electric-shock face pain as a nerve disorder instead of working on the teeth?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* trial of carbamazepine or oxcarbazepine with MRI / refer to neurology first / numb the tooth to test for a dental source
 - *It depends on:* seconds-long attacks, trigger by touch or chewing, no tooth finding on tests and X-ray, numbness, age under 40 or both sides, earlier failed dental work
 - *AI today:* Early research
@@ -1675,7 +1675,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do a root canal or extraction for constant tooth-site pain with no dental finding?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* hold irreversible treatment and refer to an orofacial pain specialist / trial of a nerve pain drug / cone-beam CT to look for a hidden cause
 - *It depends on:* normal nerve tests and X-rays, pain unchanged by local anesthetic, months of pain, earlier dental work without relief, burning or tingling quality, mood and sleep
 - *AI today:* Early research
@@ -1684,7 +1684,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Start an antiviral now for one-sided mouth blisters and toothache before shingles is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Antiviral today / Antiviral today plus same-day eye or ear review / Hospital for antiviral by vein when immunity is weak or the rash spreads / Swab and wait for the result
 - *It depends on:* days since onset, blisters stopping at the midline, forehead, nose or ear signs, immune status, kidney function, normal tooth tests
 - *AI today:* Early research
@@ -1693,7 +1693,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Take an implant out at once when the lip is numb or burning after placement?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove or back out the implant now / CT within a day, then decide / Anti-inflammatory course and nerve mapping when CT shows clearance / Nerve repair surgeon
 - *It depends on:* hours since surgery, local anesthetic worn off, implant tip against the nerve canal on CT, pain quality, area numb, implant grip
 - *AI today:* Early research
@@ -1702,7 +1702,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for burning mouth once tests are clean?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Explanation and avoiding irritants / Clonazepam held in the mouth / Cognitive behavioral therapy / Nerve pain drug by mouth
 - *It depends on:* pain level, age and fall risk, opioids or other sedatives, sleep apnea, depression or anxiety, dry mouth
 - *AI today:* Early research
@@ -1716,7 +1716,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Order a diabetes blood test from the dental office for severe gum disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* A1c in the dental office / refer to the medical clinic for testing / same-day medical care for high sugar symptoms / treat gums only when recently tested
 - *It depends on:* last A1c date, age and weight, family history, repeated abscesses, thirst or weight loss, access to a medical clinic
 - *AI today:* Early research
@@ -1726,7 +1726,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Order a same-day blood count before treating suddenly swollen, bleeding gums?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* same-day blood count and hold cleaning / emergency department now / gentle cleaning and recheck within days
 - *It depends on:* speed of onset, bruising or pinpoint spots, fever, tiredness, plaque too little to explain it, new drugs
 - *AI today:* Early research
@@ -1735,7 +1735,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat a painful gum swelling through the pocket, through the tooth or by extraction?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* drain and clean through the pocket / start a root canal / do both / extract a hopeless tooth
 - *It depends on:* nerve test, pocket depth, past root canal, bone loss on X-ray, object stuck in the gum, fever or spread
 - *AI today:* Early research
@@ -1744,7 +1744,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Trust the bone level measured on this X-ray in a patient aged 12 or older and chart the gums fully?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* full gum charting / retake the image / recheck at the next cleaning
 - *It depends on:* measured bone level, film angle, pocket depths, age, earlier images, smoking or diabetes
 - *AI today:* Authorized product, such as Second Opinion BLE
@@ -1754,7 +1754,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Refer to a periodontist at diagnosis or treat here first, given this adult's risk of losing teeth?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat here and recheck after deep cleaning / Refer now / Share care with alternating visits
 - *It depends on:* gum disease stage and grade, teeth already lost, smoking, diabetes control, bone loss for age, root fork involvement
 - *AI today:* Validated tools
@@ -1764,7 +1764,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add an antibiotic to deep cleaning for advanced gum disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* deep cleaning alone / add low-dose doxycycline / add systemic antibiotics / add local antimicrobial in deep pockets
 - *It depends on:* age, speed of bone loss, pocket depth, smoking, diabetes, pregnancy, allergy
 - *AI today:* Early research
@@ -1773,7 +1773,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Add metronidazole to cleaning for sudden painful ulcers of the gum edge?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* gentle cleaning and mouth rinse / cleaning plus metronidazole / cleaning plus metronidazole with HIV and blood tests / hospital care for spreading tissue death
 - *It depends on:* fever or swollen nodes, bone exposed, HIV or other weak immunity, poor nutrition, alcohol or warfarin use, pregnancy, pain limiting cleaning
 - *AI today:* Early research
@@ -1783,7 +1783,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Change the drug, clean or cut back gums that overgrow on a medicine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* intensive cleaning and recheck / ask the prescriber to change the drug / surgical trimming after cleaning
 - *It depends on:* drug such as phenytoin, cyclosporine or calcium channel blocker, safe alternatives, plaque control, eating or appearance problem, transplant or seizure control, attachment loss
 - *AI today:* Early research
@@ -1793,7 +1793,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Graft a receding gum or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* gentler brushing and yearly photos / tissue graft / graft using a biologic product or donor tissue / cover the root with bonded filling
 - *It depends on:* change over time, thickness and width of firm gum, root sensitivity or decay, planned braces, brushing force, smoking, appearance concern
 - *AI today:* Early research
@@ -1803,7 +1803,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Keep a loose tooth with heavy bone loss or extract it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat gums and splint / gum surgery to rebuild bone / keep with maintenance / extract with or without replacement
 - *It depends on:* bone support left, mobility, root fork involvement, smoking, diabetes control, role in the bite, patient goals
 - *AI today:* Early research
@@ -1812,7 +1812,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Operate, clean again or maintain when deep gum pockets remain after deep cleaning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat deep cleaning with local antimicrobial / gum surgery for access / regular maintenance and recheck / refer to a periodontist
 - *It depends on:* pocket depth and bleeding, bone defect shape, home cleaning, smoking, diabetes control, age and bleeding or bone drugs
 - *AI today:* Early research
@@ -1821,7 +1821,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Rebuild lost bone beside a tooth with a graft or growth product, or trim the pocket?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bone graft or membrane / growth product with or without graft / trim gum and bone / clean only and maintain
 - *It depends on:* depth and width of the defect, bone walls left, root fork involved, smoking, plaque control, cancer history when growth factors are considered
 - *AI today:* Early research
@@ -1831,7 +1831,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Refer a child or teenager with deep bone loss at the first molars, or treat in the office?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer to a periodontist now / deep cleaning plus antibiotics with early recheck / blood tests and pediatric review first
 - *It depends on:* pocket depth and spread, plaque low for the damage, family history, repeated infections, loose baby teeth, drug allergy
 - *AI today:* Early research
@@ -1841,7 +1841,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove a bleeding gum lump during pregnancy or wait until after birth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* clean and watch until after birth / remove now with local anesthetic / biopsy now if the look is unusual
 - *It depends on:* bleeding amount, trouble eating, weeks of pregnancy, tartar beside it, growth speed or unusual look, bleeding risk
 - *AI today:* Early research
@@ -1850,7 +1850,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Clean all deep gum pockets in one visit, or split the work?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Whole mouth in one day / Half at a time / Quarter at a time
 - *It depends on:* number of teeth and depth, fever risk, numbing limit, blood thinner, travel and time off, tolerance
 - *AI today:* Early research
@@ -1859,7 +1859,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which gap before the next gum maintenance cleaning after periodontal treatment?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every 3 months / Every 4 months / Every 6 months / Back to active treatment
 - *It depends on:* bleeding and pocket depth, smoking, diabetes, home cleaning, tooth loss since treatment
 - *AI today:* Early research
@@ -1873,7 +1873,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Delay the first osteoporosis injection or infusion until dental surgery is finished?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now and do dental care alongside / Finish extractions first / Start another bone drug meanwhile
 - *It depends on:* recent or hip or spine fracture, bone density, teeth beyond saving, healing time needed, drug planned, steroid use
 - *AI today:* Early research
@@ -1883,7 +1883,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract doubtful teeth before starting a bone-strengthening drug for cancer?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* extract and allow healing / root canal and keep / start the drug and maintain teeth
 - *It depends on:* tooth outlook, urgency of the cancer drug, drug type, denture fit, weeks available for healing
 - *AI today:* Early research
@@ -1893,7 +1893,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat jaw pain without exposed bone on a bone drug as early bone death or as a tooth problem?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat the tooth or gum cause without surgery / Cone-beam CT and specialist review / Rinses, pain relief and close recheck / Biopsy if cancer spread is suspected
 - *It depends on:* tooth and gum tests, loose teeth, gum tract, numb lip, bone change on X-ray, cancer in the bone, drug and duration
 - *AI today:* Early research
@@ -1903,7 +1903,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract an infected tooth during cancer bone-drug treatment, or save the root to avoid jaw bone death?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Root canal and keep the root / Extract with antibiotic cover and the gum closed / Drain now, then oral surgeon review within days
 - *It depends on:* drug and months of use, tooth can be restored or not, pus or bone already exposed, steroid or anti-vessel cancer drug, looseness or root crack, cancer outlook
 - *AI today:* Early research
@@ -1913,7 +1913,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add teriparatide for jaw bone death in a person treated for osteoporosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual jaw care without it / Add teriparatide with the bone doctor / Operate on the jaw
 - *It depends on:* cancer or bone radiation history, stage and surgery planned, fracture risk, calcium level, current bone drug, past teriparatide use
 - *AI today:* Early research
@@ -1923,7 +1923,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Operate on exposed jaw bone or treat it with rinses and antibiotics?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* rinses and antibiotics / remove loose dead bone / resect the affected jaw
 - *It depends on:* stage, pain and infection, loose dead bone, cancer outlook, general fitness, fracture risk
 - *AI today:* Early research
@@ -1933,7 +1933,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Pause an osteoporosis drug before extraction?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue the drug / Time surgery late in the denosumab interval and restart once healing allows / Short pause of an oral drug with the prescriber
 - *It depends on:* drug type including denosumab or romosozumab, years of use, time since last injection, fracture risk, steroid use, urgency of extraction
 - *AI today:* Early research
@@ -1943,7 +1943,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Place a dental implant in a person taking a bone-strengthening drug?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Place the implant with consent on early and late risk / Fit a bridge or denture / Avoid implants during cancer-dose treatment
 - *It depends on:* osteoporosis or cancer dose, years of treatment, steroid or anti-vessel drug, smoking, diabetes, denture tolerance
 - *AI today:* Early research
@@ -1953,7 +1953,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Continue, pause or change the cancer bone drug once jaw bone death is found?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with jaw care / Pause after agreeing with the oncologist / Space out or switch the drug
 - *It depends on:* cancer type and bone spread, fracture risk, drug and years of use, jaw stage, surgery planned, high calcium in the past
 - *AI today:* Early research
@@ -1968,7 +1968,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Check calcium and parathyroid hormone before operating on a giant cell jaw lesion?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood tests first, then plan / Operate now and test after / Add gene testing when both jaws or many sites are involved
 - *It depends on:* kidney stones or tiredness, several bone lesions, age, kidney disease, family history of jaw tumors, bleeding or fast growth
 - *AI today:* Early research
@@ -1977,7 +1977,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Sample a dark area in the jaw bone before surgery or remove it whole straight away?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* needle aspiration then biopsy / remove whole and send to pathology / contrast CT or MRI first / repeat X-ray in months
 - *It depends on:* size, sharp or ragged border, root or bone destruction, pulsation or gum bleeding, lip numbness, age
 - *AI today:* Early research
@@ -1986,7 +1986,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Test for Gorlin syndrome after a jaw keratocyst?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Skin, rib and skull check first / Genetics referral and gene test now / No test unless a second cyst appears
 - *It depends on:* age, number of cysts, skin basal cell cancers, palm pits, rib or skull X-ray signs, family history
 - *AI today:* Early research
@@ -1995,7 +1995,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat long-lasting jaw bone pain and swelling as infection or as sterile bone inflammation?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Biopsy and culture before more antibiotics / Remove dead bone plus long antibiotics / Anti-inflammatory drug and rheumatology referral / Bisphosphonate or TNF inhibitor for sterile disease
 - *It depends on:* bone biopsy and culture, pus or dead tooth, sites elsewhere in the skeleton, age, skin or joint disease, response to antibiotics, bone drug or radiation history
 - *AI today:* Early research
@@ -2005,7 +2005,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give a BRAF-blocking drug for an ameloblastoma that has come back, has spread or would cost most of the jaw?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Resect and rebuild / BRAF-blocking drug first, then smaller surgery / Long-term drug when surgery is not possible / Clinical trial
 - *It depends on:* BRAF mutation found, jaw left after resection, lung spread, age and growth, heart, eye and skin risks, pregnancy plans
 - *AI today:* Early research
@@ -2014,7 +2014,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Resect an aggressive benign jaw tumor or scrape it out?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* scrape out with added local treatment / resect with a margin / shrink with a drain first, then remove / BRAF-blocking drug first when the mutation is found
 - *It depends on:* tumor type and BRAF mutation, bone edge breached, size and site, age and growth, first or repeat growth, follow-up reliability
 - *AI today:* Early research
@@ -2023,7 +2023,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Reshape, remove or leave fibrous dysplasia of the jaws?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave and monitor / Shave down after growth ends / Resect and rebuild / Drug treatment for bone pain
 - *It depends on:* growth finished, vision or hearing threatened, pain, bite and appearance, sudden fast growth, hormone problems or skin spots
 - *AI today:* Early research
@@ -2032,7 +2032,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Shrink a giant cell jaw lesion with medicine first, or operate?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Scrape out / Steroid injections into the lesion / Denosumab, off label, with calcium checks after stopping / Resect
 - *It depends on:* pain, growth and root loss, size and teeth at risk, age and growth left, parathyroid disease excluded, pregnancy, calcium and vitamin D level
 - *AI today:* Early research
@@ -2041,7 +2041,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which added step to lower the chance that a jaw keratocyst comes back?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Scrape out and trim the bone edge / Scrape out plus fluorouracil dressing or freezing / Drain for months, then remove / Resect
 - *It depends on:* size, bone edge or soft tissue breached, tooth roots and nerve involved, first or repeat growth, Gorlin syndrome, reliable follow-up
 - *AI today:* Early research
@@ -2055,7 +2055,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Order MRI or cone-beam CT for jaw joint pain?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no imaging / panoramic image / cone-beam CT for bone / MRI for disc and inflammation
 - *It depends on:* locking, limited opening, bite change, injury, arthritis, numbness or swelling, weeks of failed self-care
 - *AI today:* Early research
@@ -2064,7 +2064,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add early behavioral therapy when new jaw pain looks likely to become long-lasting?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Self-care and recheck in weeks / Self-care plus early cognitive behavioral therapy and exercise / Refer to an orofacial pain clinic now
 - *It depends on:* pain days a month, pain elsewhere in the body, depression or worry, poor sleep, headache, pain limiting work
 - *AI today:* Early research
@@ -2073,7 +2073,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add a night splint to self-care for jaw muscle or joint pain?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* self-care plus supervised jaw exercise / add hands-on therapy or cognitive behavioral therapy / add a removable night splint / refer to an orofacial pain specialist
 - *It depends on:* months of pain, grinding or tooth wear, muscle or joint source, sleep apnea, headache and widespread pain, depression, earlier exercise tried
 - *AI today:* Early research
@@ -2083,7 +2083,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Reassure, make a guard or refer for sleep testing when a child grinds the teeth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* reassure and recheck / refer for sleep apnea assessment / guard or steel crowns for harmful wear / review medicines
 - *It depends on:* snoring or pauses in breathing, large tonsils, daytime behavior, tooth pain or wear into the dentin, age and baby teeth, medicines or neurologic disability
 - *AI today:* Early research
@@ -2092,7 +2092,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Reset a jaw stuck wide open right here, or sedate, image or transfer first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reset by hand with the patient awake / Numb or sedate, then reset / X-ray or CT first after injury / Hospital reset under anesthesia
 - *It depends on:* hours since it slipped, injury or tooth fracture, one or both sides, past episodes, airway and sedation risk, recent drug that causes spasm
 - *AI today:* Early research
@@ -2101,7 +2101,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send for open jaw joint surgery or a joint replacement when simpler care fails?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep to nonsurgical pain care / Joint washout or scope surgery / Open joint repair / Total joint replacement
 - *It depends on:* joint fused or destroyed on imaging, opening in millimeters, pain source confirmed, earlier joint operations, growth finished, metal allergy
 - *AI today:* Early research
@@ -2111,7 +2111,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat a clicking jaw joint that does not hurt or lock, or leave it alone?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Explain and leave it alone / Teach self-care and when to return / Image and refer if catching or a bite change starts
 - *It depends on:* pain on function, any catching or locking, opening range, change over time, planned dental or orthodontic work, worry
 - *AI today:* Early research
@@ -2120,7 +2120,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Try botulinum toxin for jaw muscle pain when other care has failed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Restart supervised exercise and cognitive behavioral therapy / Botulinum toxin injection, off label / Treat migraine or poor sleep first / Trial of a nerve pain drug
 - *It depends on:* months and quality of earlier exercise and behavioral therapy, muscle or joint source, migraine, pregnancy, muscle-weakness disease, jaw bone loss
 - *AI today:* Early research
@@ -2130,7 +2130,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which next step for a jaw that opens only partway because the joint disc is stuck?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Jaw exercises and anti-inflammatory drug / Hands-on release after numbing the joint / MRI to confirm, then joint washout / Look for infection or tumor
 - *It depends on:* weeks locked, opening in millimeters, earlier clicking, injury or fever, swelling or cancer history, response to exercises
 - *AI today:* Early research
@@ -2140,7 +2140,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which prevention when the jaw keeps slipping out of joint?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Limit wide opening and teach support / Botulinum toxin into the jaw muscle / Inject the patient's blood into the joint / Surgery on the joint
 - *It depends on:* episodes a month, loose joints, Parkinson disease or dementia, drugs that cause spasm, joint shape on imaging, fitness for surgery
 - *AI today:* Early research
@@ -2149,7 +2149,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Change an antidepressant that seems to cause tooth grinding?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep the drug and fit a night guard / Ask the prescriber to lower or switch it / Ask the prescriber about adding buspirone / Sleep study first
 - *It depends on:* time from drug start or dose rise, benefit for mood, tooth wear or jaw pain, sleep apnea signs, other stimulant drugs, relapse history
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which way to keep this tooth dry: rubber dam, suction device or cotton rolls?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rubber dam / Suction isolation device / Cotton rolls and gauze throat screen
 - *It depends on:* procedure, tooth broken below the gum, nose breathing, latex allergy, gagging, child's tolerance
 - *AI today:* Early research
@@ -2177,7 +2177,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Ask the physician before dental treatment, or go ahead on today's history?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go ahead / Do only urgent work and phone the physician / Postpone for a medical visit / Send for emergency care now
 - *It depends on:* recent hospital stay, breathlessness or chest pain, drug list known, stress of the procedure, pain or infection, blood pressure and pulse today
 - *AI today:* Early research
@@ -2191,7 +2191,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Is this patient likely enough to miss the visit to call ahead or change the slot?**
 
-- *When:* Triage · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Triage · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Standard reminder / Personal call / Shorter or sooner slot / Keep a standby patient
 - *It depends on:* past missed visits, weeks since booking, treatment type and fear, cost owed, transport, working phone
 - *AI today:* Early research
@@ -2200,7 +2200,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 End the dentist-patient relationship after repeated missed visits, or keep trying?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep with reminders and help / Same-day visits only / Written notice with emergency cover and records
 - *It depends on:* treatment left half done, reasons for missing, pain or infection, other dentist nearby, notice given
 - *AI today:* Human judgment
@@ -2214,7 +2214,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Rest a new bridge or partial denture on a tooth with past gum disease, or extract it first?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Use it once the gums are stable / Test it under a temporary bridge / Fit a denture that can take added teeth later / Extract and use an implant or longer bridge
 - *It depends on:* bone support left, looseness, root fork involvement, months of gum stability, smoking and diabetes, length of the bridge
 - *AI today:* Early research
@@ -2223,7 +2223,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Place dental implants in a jaw that has had radiation, or fit a denture without surgery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Denture without implants / Implants only in a low-dose part of the jaw / Implants in the treated area after specialist review and consent
 - *It depends on:* radiation dose at the site, years since radiation, smoking, native or grafted bone, mouth opening and dry mouth, cancer outlook
 - *AI today:* Early research
@@ -2232,7 +2232,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Close the gap or hold it for a later implant in a teen missing an upper side incisor?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Close the gap and reshape the canine / Hold the gap with a retainer tooth until growth ends / Bonded bridge now / Keep the baby tooth for the time being
 - *It depends on:* growth finished, canine shape and color, crowding and bite, cleft at the site or sound baby tooth, gap on one or both sides, smile line
 - *AI today:* Early research
@@ -2242,7 +2242,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Fit a conventional denture or an implant-held one for a toothless lower jaw?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* conventional denture / denture clipped to two implants / fixed bridge on four or more implants
 - *It depends on:* ridge bone height, denture stability and sore spots, hand dexterity, medical fitness for surgery, jaw bone drug or radiation history, cost
 - *AI today:* Early research
@@ -2251,7 +2251,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Graft the socket at extraction to save bone for a later implant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Let it heal alone / Bone graft with a membrane / Graft plus growth product or blood concentrate
 - *It depends on:* socket wall lost, front or back tooth, implant wanted and when, infection, bone drug or radiation history, views on donor or animal graft
 - *AI today:* Early research
@@ -2261,7 +2261,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Lift the sinus or place a short implant when upper back bone is thin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short implant / Small lift through the implant hole / Side-window lift with graft / Bridge or partial denture instead
 - *It depends on:* bone height in millimeters, sinus disease, smoking, grinding and bite load, number of teeth missing, wish to avoid surgery
 - *AI today:* Early research
@@ -2271,7 +2271,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Place an implant now or delay it for smoking, poor sugar control or active gum disease?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat the risk first and recheck / Place now with closer maintenance / Choose a bridge or denture instead
 - *It depends on:* cigarettes a day, recent A1c, pockets and bleeding, plaque control, bone drug or radiation history, need for grafting
 - *AI today:* Early research
@@ -2281,7 +2281,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Place an implant on the day of extraction or after the socket heals?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* delayed placement after healing / early placement after soft tissue heals / immediate placement / immediate placement with a temporary crown
 - *It depends on:* socket wall intact, infection at the site, gum thickness, front or back tooth, bone for initial stability, smoking
 - *AI today:* Early research
@@ -2290,7 +2290,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Remove the remaining teeth for full-arch implants, or keep the sound ones?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep and repair with single implants or bridges / Keep and add a partial denture / Remove all and fit full-arch implants / Remove all and fit complete dentures
 - *It depends on:* number and position of sound teeth, gum disease control, decay risk, reason for loss, health and smoking, cost and cleaning ability
 - *AI today:* Human judgment
@@ -2299,7 +2299,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Replace a missing tooth with an implant, a bridge or a denture?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* implant / fixed bridge, full or bonded / removable partial denture / leave the space or close it with braces
 - *It depends on:* growth finished, bone volume, health of nearby teeth, smoking, diabetes control, jaw bone drug or radiation history, cost
 - *AI today:* Early research
@@ -2308,7 +2308,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which step for a wobbly implant tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tighten or replace the screw and adjust the bite / Remake the crown or connector / Remove the implant
 - *It depends on:* crown moves or whole implant moves, bone line on X-ray, screw or cement type, past loosening, bite load and grinding, pain or pus
 - *AI today:* Early research
@@ -2317,7 +2317,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Reline, adjust or remake a loose or sore denture?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust the sore spot and recheck in days / Reline / Remake / Add implants to hold it
 - *It depends on:* age of the denture, bone loss since, sore spot or lump, weight loss, thrush or dry mouth, bite worn down
 - *AI today:* Early research
@@ -2326,7 +2326,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Save an implant with bone loss around it or remove it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* deep cleaning and maintenance / open surgery / remove the implant
 - *It depends on:* amount and shape of bone loss, looseness, pus, implant position, smoking, cleaning access
 - *AI today:* Early research
@@ -2341,7 +2341,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Assign staff to brush a hospital patient's teeth to prevent pneumonia, or supply a kit?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Kit and reminders for self-care / Staff brushing every day / Staff brushing with suction plus a swallow check
 - *It depends on:* able to brush alone, swallowing trouble or feeding tube, bed-bound, drowsy or confused, expected stay, own teeth or dentures
 - *AI today:* Early research
@@ -2356,7 +2356,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Stitch a cut tongue or inner lip, or let it heal on its own?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave open with rinses and soft food / Stitch under local anesthetic / Stitch in the operating room
 - *It depends on:* length and depth, gaping edges or flap, tongue edge split, bleeding that continues, tooth piece inside the wound, age and cooperation
 - *AI today:* Early research
@@ -2370,7 +2370,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove a soft fluid-filled lump on the lip now, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait a few weeks and recheck / Remove it with its small gland / Biopsy or refer a firm or upper-lip lump
 - *It depends on:* lower or upper lip, weeks present, bursts and refills, firm or fixed, size, age
 - *AI today:* Early research
@@ -2384,7 +2384,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take a daily antiviral to prevent cold sores, or treat at the first tingle?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sunscreen and cream only / Tablets at the first tingle / Daily tablets / Tablets before a known trigger
 - *It depends on:* attacks a year, known trigger such as sun or dental work, rash with target spots after attacks, weak immunity, kidney function, pregnancy
 - *AI today:* Early research
@@ -2393,7 +2393,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Biopsy blistering or peeling gums with antibody staining?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* biopsy with antibody stain plus blood antibody tests / blood antibody tests first when biopsy must wait / plaque control and recheck
 - *It depends on:* weeks present, skin, eye or throat lesions, response to plaque control, skin sloughing, drug history, fitness for biopsy
 - *AI today:* Early research
@@ -2403,7 +2403,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Order blood tests for mouth ulcers that keep coming back?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No tests for small ulcers in a well person / Blood count, iron, vitamin B12 and folate / Those tests plus celiac and HIV tests / Refer for suspected gut or whole-body disease
 - *It depends on:* ulcer size and number, months without a break, gut symptoms or weight loss, genital, eye or skin sores, fevers, new drugs
 - *AI today:* Early research
@@ -2413,7 +2413,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Test for syphilis or tuberculosis when a mouth sore has no clear cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Syphilis and HIV blood tests now / Those tests plus biopsy with special stains / Chest image and tuberculosis tests / Treat the likely irritant and recheck within 2 weeks
 - *It depends on:* painless firm sore, new or multiple sex partners, rash or swollen nodes, cough, weight loss or travel, HIV, weeks present
 - *AI today:* Early research
@@ -2423,7 +2423,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Give acyclovir for a child's first herpes mouth infection, or fluids and pain relief only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluids and pain relief / Add an oral antiviral / Hospital for fluids and intravenous antiviral
 - *It depends on:* days since onset, drinking and wet diapers, age under 3 months, eczema or weak immunity, spread to eye or fingers, sleepiness
 - *AI today:* Early research
@@ -2432,7 +2432,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Step up from steroid gel for painful oral lichen planus?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stronger steroid rinse or gel / topical calcineurin inhibitor / steroid injection into the sore / systemic drug with specialist
 - *It depends on:* biopsy result, area involved, weight loss, thrush, infection risk, liver and hepatitis C status, sores at other body sites
 - *AI today:* Early research
@@ -2441,7 +2441,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat mouth thrush with a rinse, lozenge or tablet?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Antifungal rinse or lozenge / Fluconazole tablets / Antifungal plus denture cleaning or inhaler rinsing
 - *It depends on:* immune status, painful swallowing, extent, warfarin or other interacting drugs, liver disease, pregnancy, denture or steroid inhaler use
 - *AI today:* Early research
@@ -2451,7 +2451,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which whole-body drug for severe repeated mouth ulcers when steroid gel fails and Behcet disease is excluded?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short steroid course / Colchicine / Apremilast, off label / Dapsone or another specialist drug
 - *It depends on:* ulcer-free days, weight loss, pregnancy plans, kidney and liver function, blood count, infection risk
 - *AI today:* Early research
@@ -2461,7 +2461,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which next step when mouth thrush does not clear on fluconazole?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Culture with drug sensitivity / Change to another azole / Treat the denture, inhaler or sugar problem and repeat / Endoscopy for swallowing pain
 - *It depends on:* doses taken, earlier azole courses, HIV and immune cell count, denture or inhaler source, sugar control, painful swallowing
 - *AI today:* Early research
@@ -2471,7 +2471,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Recheck oral lichen planus for cancer yearly or more often, or repeat the biopsy now?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Yearly exam / Exam every 3 to 6 months / Repeat biopsy now
 - *It depends on:* red, ulcerated or thick areas, dysplasia on biopsy, tobacco and alcohol, immune-suppressing drugs, hepatitis C, change since last photo
 - *AI today:* Early research
@@ -2485,7 +2485,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Numb this tooth for a small filling, or go without?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Go without and offer numbing if it hurts / Numb first / Gel or drill-free method
 - *It depends on:* depth of decay, patient's choice, past pain, child who may bite a numb lip, heart disease
 - *AI today:* Early research
@@ -2499,7 +2499,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Who follows up when a school screening finds decay but no dentist visit happens?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* School nurse call / Mobile or school clinic / Public health case worker / Child protection advice
 - *It depends on:* pain or swelling, weeks since the letter, insurance, parent language, mobile clinic dates
 - *AI today:* Early research
@@ -2513,7 +2513,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for exposed roots that sting with cold?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Desensitizing toothpaste and acid advice / Office varnish or sealing / Bonded filling / Gum graft
 - *It depends on:* brief or lingering pain, decay or crack excluded, number of teeth, gum recession, acid drinks or reflux, toothpaste already tried
 - *AI today:* Early research
@@ -2527,7 +2527,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Fit a jaw-advancing sleep apnea device when teeth, gums or the jaw joint are weak?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fit a custom adjustable device and follow the bite / Treat teeth and gums first, then fit / Send back to the sleep physician for another treatment
 - *It depends on:* number and health of teeth in each jaw, gum disease and loose teeth, jaw joint pain or limited forward movement, apnea severity on sleep study, CPAP tried or refused, grinding
 - *AI today:* Early research
@@ -2541,7 +2541,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which mouthguard for this athlete: custom, shaped at home or ready-made?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Custom-made / Boil and bite / Brace-friendly ready-made
 - *It depends on:* sport and contact, braces or changing teeth, past injury, cost, breathing and speech, jaw size
 - *AI today:* Early research
@@ -2555,7 +2555,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do a mouth cancer check in an adult with no mouth symptoms?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Look and feel exam at the dental visit / Exam in primary care when risk is high / Refer to a dentist for the exam
 - *It depends on:* dental or medical visit, tobacco, alcohol or areca use, earlier head and neck cancer, sun-damaged lip, dentist access, neck lump
 - *AI today:* Early research
@@ -2565,7 +2565,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Refer a hard mouth ulcer with a neck lump today or within two weeks?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department now / Head and neck cancer clinic within 2 weeks / Biopsy here today and refer at the same time
 - *It depends on:* breathing or swallowing trouble, bleeding, weeks present, weight loss, node size and fixation, specialist wait
 - *AI today:* Early research
@@ -2574,7 +2574,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Biopsy a dark spot in the mouth or watch it?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray for metal, photograph and recheck / Biopsy or remove whole now / Test for adrenal or other body disease when spots are many
 - *It depends on:* metal filling nearby or on X-ray, palate or gum site, size, border and growth, single or many spots, smoking or drug cause, past melanoma
 - *AI today:* Early research
@@ -2583,7 +2583,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Biopsy a mouth lesion now or recheck after removing the cause?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* biopsy now / remove the cause and recheck soon / refer to a specialist for biopsy
 - *It depends on:* weeks present, red or mixed color, firmness or ulcer, tongue or floor of mouth site, tobacco and alcohol, likely irritant
 - *AI today:* Early research
@@ -2594,7 +2594,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Image and biopsy before pulling a single loose tooth with no gum disease?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT or cone-beam CT, then biopsy / Extract and send socket tissue to pathology / Urgent head and neck referral with the tooth left in / Adjust the bite, clean and recheck in 2 weeks
 - *It depends on:* bone destruction with ragged edges, numb lip, gum mass or ulcer, tobacco and alcohol, cancer history, pocket depths elsewhere
 - *AI today:* Early research
@@ -2603,7 +2603,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Use a special light, blue dye or saliva test before deciding on a mouth biopsy?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Go straight to biopsy or referral / Remove the irritant and recheck in 2 weeks / Use the light or dye only as an extra / Offer the saliva test in a study
 - *It depends on:* suspicious or harmless look, weeks present, likely irritant, access to someone who biopsies, patient refuses biopsy, cost
 - *AI today:* Early research
@@ -2613,7 +2613,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Use brush cytology when a patient cannot have a mouth biopsy?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* arrange a surgeon or hospital biopsy / brush cytology now / short recheck
 - *It depends on:* reason biopsy is not possible, lesion appearance, access to a specialist, bleeding risk, reliability of return
 - *AI today:* Early research
@@ -2623,7 +2623,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Repeat the biopsy when the report is benign but the patch still looks worrying?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Biopsy again at the worst site / Second pathologist reads the slide / Refer to a head and neck specialist / Recheck in weeks after treating inflammation
 - *It depends on:* site and depth sampled, red or ulcerated part missed, growth since, tobacco and alcohol, mouth-floor or side-of-tongue site, inflammation on the slide
 - *AI today:* Early research
@@ -2632,7 +2632,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add gene-loss or DNA content testing to the dysplasia grade before choosing surgery or watching?**
 
-- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Risk and prognosis · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Act on the grade and look alone / Ask a specialist pathologist to score risk features / Add gene-loss or DNA content testing / Map with more biopsies
 - *It depends on:* dysplasia grade and who read it, tongue or mouth-floor site, size and uneven look, tobacco and alcohol, past mouth cancer, whether the result would change the plan
 - *AI today:* Early research
@@ -2642,7 +2642,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Excise a precancerous mouth patch or keep watching it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* excise with clear edges / laser removal / stop tobacco and watch closely with repeat biopsy
 - *It depends on:* dysplasia grade, site, size, non-uniform look, tobacco and alcohol use, past mouth cancer, reliable follow-up
 - *AI today:* Early research
@@ -2651,7 +2651,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Remove each new patch in spreading warty white mouth disease, or sample and watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Map with several biopsies and watch every few months / Remove or laser the worst areas / Resect when cancer is found
 - *It depends on:* number and spread of patches, thick, red or firm areas, last biopsy grade, bone loss under the gum, earlier cancers, function lost by surgery
 - *AI today:* Early research
@@ -2660,7 +2660,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for a stiff, tight mouth from chewing areca or betel nut?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop areca and start mouth-opening exercises / Add steroid injections into the bands / Release surgery with grafting / Biopsy suspicious patches first
 - *It depends on:* mouth opening in millimeters, still chewing, tight bands, white or red patches, burning and weight loss, opening loss over months
 - *AI today:* Early research
@@ -2669,7 +2669,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Recheck a mouth patch every 3, 6 or 12 months after dysplasia is found or removed?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every 3 months / Every 6 months / Yearly / Hand over to a head and neck cancer clinic
 - *It depends on:* dysplasia grade, clear edges, tongue or mouth-floor site, still smoking, many patches, past mouth cancer
 - *AI today:* Early research
@@ -2678,7 +2678,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Who chases a mouth biopsy result that has not come back?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Dental office calls the lab / Specialist's office / Recall for repeat sample / Call the patient with an update
 - *It depends on:* days since sample, lab receipt, level of worry, patient phone, who did the biopsy
 - *AI today:* Early research
@@ -2692,7 +2692,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Secure, remove or work around a loose tooth before the breathing tube goes in?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go ahead with care and a guard / Tie it / Remove with consent / Delay for dental review
 - *It depends on:* how loose, baby or adult tooth, urgency of surgery, mask or tube plan, dentist available, consent
 - *AI today:* Early research
@@ -2701,7 +2701,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take dentures out on the ward, or leave them in until the operating room?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove and label on the ward / Keep until the operating room / Keep in for a local procedure
 - *It depends on:* anesthesia type, loose or full denture, hearing and speech needs, distress without them, risk of loss
 - *AI today:* Early research
@@ -2715,7 +2715,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Take bitewing X-rays at this adult checkup or wait?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* take bitewings now / wait until the next checkup / image only the area of concern
 - *It depends on:* time since last images, new decay in recent years, dry mouth, exam findings, gum disease, tight tooth contacts
 - *AI today:* Early research
@@ -2725,7 +2725,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take dental X-rays now or wait when the patient is pregnant?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* take only the images needed now / treat on exam findings alone / wait for routine images until after birth
 - *It depends on:* pain, swelling or injury, whether the result changes care now, weeks of pregnancy, last images, patient concerns, decay risk
 - *AI today:* Early research
@@ -2735,7 +2735,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Count this bitewing shadow as decay in a patient aged 3 or older, or as a false alarm?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* chart as decay and plan care / dry and re-examine the surface / retake the image / compare at the next X-ray
 - *It depends on:* shadow depth and shape, earlier images, visible cavity after drying, tooth overlap on the film, nearby filling edge, decay risk
 - *AI today:* Authorized product, such as Videa Dental AI
@@ -2745,7 +2745,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Cap the nerve, remove part of it or do a root canal when decay removal exposes it in a permanent tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* direct pulp cap / partial or full pulpotomy / root canal treatment
 - *It depends on:* pain before treatment, nerve test, time for bleeding to stop, open or closed root tip, dark area at the root tip, ability to seal the tooth
 - *AI today:* Early research
@@ -2755,7 +2755,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Crown a back tooth that has lost much of its structure, or place another filling?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* large bonded filling / partial crown covering the cusps / full crown / temporary filling until decay is controlled
 - *It depends on:* walls and cusps left, cracks, nerve health or past root canal, bite force and grinding, decay risk, cost
 - *AI today:* Early research
@@ -2764,7 +2764,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Drill an early cavity between two teeth or try to arrest it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluoride varnish and recheck / resin infiltration / drill and fill
 - *It depends on:* surface broken or intact, depth on X-ray, change since last image, decay risk, recall reliability
 - *AI today:* Early research
@@ -2774,7 +2774,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Leave soft decay over the nerve or remove all of it in a deep cavity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave a soft layer and seal / two-step removal / remove all and treat the nerve if exposed
 - *It depends on:* pain pattern, nerve test response, decay depth on X-ray, tooth restorability, ability to seal the tooth
 - *AI today:* Early research
@@ -2784,7 +2784,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Rebuild widespread decay now or stabilize first when a patient uses methamphetamine?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* control pain and infection with fluoride and temporary fillings first / extract hopeless teeth and plan a denture / full repair now with addiction care
 - *It depends on:* pain or infection, teeth that can be saved, current use and readiness for treatment, dry mouth and sugary drinks, heart rhythm or blood pressure, attendance
 - *AI today:* Human judgment
@@ -2793,7 +2793,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Repair, polish, replace or leave a filling with a stained or broken edge?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave and monitor / polish or seal the edge / repair the faulty part / replace the whole filling
 - *It depends on:* soft decay at the edge, gap size, pain, X-ray shadow under the filling, size of the filling, decay risk
 - *AI today:* Early research
@@ -2803,7 +2803,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat chalky white spots after braces with fluoride and time, or with resin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluoride and cleaning with recheck / resin infiltration / gentle surface polishing with acid paste / bonded filling if the surface has broken
 - *It depends on:* months since braces came off, surface smooth or broken, active or healed spot, depth, mouth cleaning, how much it shows
 - *AI today:* Early research
@@ -2813,7 +2813,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Use amalgam or a mercury-free material for a back-tooth filling?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* resin composite / glass ionomer / amalgam
 - *It depends on:* pregnant, planning pregnancy or breastfeeding, age under 6, kidney or nerve disease, metal allergy, cavity size and depth, ability to keep the tooth dry
 - *AI today:* Early research
@@ -2823,7 +2823,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which fluoride plan for an adult at high risk of new cavities?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* prescription high-fluoride toothpaste / office fluoride varnish every few months / both plus a chlorhexidine varnish for roots / over-the-counter fluoride paste and rinse
 - *It depends on:* new cavities in recent years, dry mouth or past jaw radiation, exposed roots, sugar intake, ability to follow a daily routine, fluoride already used
 - *AI today:* Early research
@@ -2832,7 +2832,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Recall this adult for a dental checkup in 3, 6 or 12 months?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* 3 months / 6 months / 12 months
 - *It depends on:* new decay, gum disease history, smoking, diabetes, dry mouth, home care
 - *AI today:* Early research
@@ -2846,7 +2846,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Tell the caller to replant a knocked-out tooth now or bring it in milk?**
 
-- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Triage · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* replant now and come in at once / store in milk and come in at once / do not replant a baby tooth but arrange a check / emergency department first
 - *It depends on:* baby or permanent tooth, minutes out of the mouth, storage, alertness and other injuries, immune or heart condition
 - *AI today:* Early research
@@ -2856,7 +2856,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 X-ray the lip, chest or both when tooth pieces are missing after a mouth injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* feel the wound and X-ray the lip / chest X-ray / both images / no imaging when all pieces are found
 - *It depends on:* pieces found and matched, lip or tongue cut, cough or wheeze, loss of consciousness, swallowed denture or crown, age
 - *AI today:* Early research
@@ -2866,7 +2866,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Cover the nerve, remove part of it or do a root canal when a broken front tooth exposes it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* direct cap / partial pulpotomy / root canal treatment / smooth the edge and seal until a specialist visit
 - *It depends on:* open or closed root tip, time since injury, size of exposure, bleeding control, tooth also loosened, decay
 - *AI today:* Early research
@@ -2876,7 +2876,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Leave, reposition or extract a displaced baby tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave to settle and recheck / reposition gently with or without a splint / extract
 - *It depends on:* direction of displacement, bite blocked, choking risk from looseness, contact with the adult tooth bud, age, cooperation
 - *AI today:* Early research
@@ -2886,7 +2886,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Splint, treat the nerve or extract a permanent tooth with a broken root?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* reposition and splint / watch without a splint when stable / root canal of the crown-side part only / remove the loose part
 - *It depends on:* height of the break, crown piece loose or displaced, open or closed root, nerve test later, infection beside the break, gum communication
 - *AI today:* Early research
@@ -2896,7 +2896,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Start a root canal within two weeks of replanting a tooth or wait for the nerve to recover?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start root canal within two weeks / watch closely for blood supply to return / start when infection or root loss appears in an open root
 - *It depends on:* open or closed root tip, time dry, storage liquid, pain or swelling, early root loss on X-ray, ability to attend checks
 - *AI today:* Early research
@@ -2906,7 +2906,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Wait for a pushed-in permanent front tooth to come down, or reposition it?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for it to re-erupt / pull down with braces / reposition surgically and splint
 - *It depends on:* root open or closed, depth pushed in, age, socket bone fracture, days since injury, tooth stuck to bone
 - *AI today:* Early research
@@ -2916,7 +2916,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which plan when a replanted front tooth fuses to bone in a growing child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch and build up the edge / Remove the crown and leave the root / Extract and hold or close the space / Move a premolar into the gap
 - *It depends on:* growth left, depth sunk below its neighbors, speed of root loss, infection, neighbors tilting, crowding with a spare premolar
 - *AI today:* Early research
@@ -2926,7 +2926,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Take off the splint at two weeks or keep it longer after a tooth injury?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* remove at two weeks / keep for about four weeks / keep for months for a high root break
 - *It depends on:* type of injury, broken socket bone, root break near the gum, mobility now, cleaning around the splint, bite pain
 - *AI today:* Early research
@@ -2941,7 +2941,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Send a patient to hospital for sudden swelling after bleach leaks past a root tip?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* rinse, cold packs and pain relief with same-day recheck / urgent oral surgery review / emergency department now
 - *It depends on:* speed of swelling, trouble breathing or swallowing, vision change or eye pain, numbness, bleeding from the canal, pain control
 - *AI today:* Early research
@@ -2950,7 +2950,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Order a small cone-beam scan before this root canal?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* 2D X-rays only / small-field cone-beam scan before starting / start and scan only if a canal cannot be found
 - *It depends on:* unclear 2D X-ray, extra or hidden canals, past injury, root resorption, earlier root canal, pregnancy or young age
 - *AI today:* Early research
@@ -2960,7 +2960,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which next test when toothache and cold tests do not point to one tooth?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat nerve tests against healthy neighbors / numb one tooth at a time / small-field cone-beam scan / wait and re-test before treating any tooth
 - *It depends on:* lingering cold pain, tapping and biting pain, X-ray findings, sinus symptoms, face pain pattern, recent dental work
 - *AI today:* Early research
@@ -2970,7 +2970,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Act on a dark area at a root tip on cone-beam CT in an adult?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* test the nerve and treat if dead / repeat imaging later / biopsy
 - *It depends on:* nerve test response, tenderness to tapping, earlier root canal, size change over time, normal openings nearby, cancer history
 - *AI today:* Authorized product, such as Diagnocat
@@ -2980,7 +2980,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Extract a root-filled tooth for a suspected split root, or confirm the split first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* small-field cone-beam scan / lift the gum and look / extract the tooth / remove only the split root
 - *It depends on:* narrow deep pocket, gum pimple near the crown, bone loss shape on X-ray, post in the tooth, number of roots, symptoms
 - *AI today:* Early research
@@ -2990,7 +2990,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do this root canal in the general office or refer to a root canal specialist?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat here / Refer before starting / Open the tooth for pain relief, then refer
 - *It depends on:* curved or closed canals, earlier root canal, mouth opening, root resorption or open tip, unclear diagnosis, medical or anxiety limits
 - *AI today:* Early research
@@ -2999,7 +2999,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Crown a back tooth soon after its root canal or restore it with a bonded filling?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* crown within weeks / bonded filling covering the cusps / simple bonded filling / temporary seal until symptoms settle
 - *It depends on:* tooth walls lost, cracks, bite load and grinding, front or back tooth, healing and symptoms, cost and time without a seal
 - *AI today:* Early research
@@ -3008,7 +3008,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do a pulpotomy instead of a root canal for a permanent tooth with lingering pain?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* pulpotomy / root canal / start pulpotomy and convert if bleeding persists
 - *It depends on:* bleeding control at exposure, root maturity, abscess on X-ray, nerve test response, tooth restorability, age
 - *AI today:* Early research
@@ -3018,7 +3018,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Do a root canal on a symptom-free tooth whose canal has closed after an old injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch with X-rays / root canal with cone-beam guidance / whiten or veneer the crown only / root-tip surgery if canals cannot be found
 - *It depends on:* pain or tapping tenderness, dark area at the root tip, change over time, nerve test, color change, planned crown
 - *AI today:* Early research
@@ -3028,7 +3028,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Redo a failed root canal, operate on the root tip or extract the tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* redo the root canal / root-tip surgery / extract and replace / watch a symptom-free lesion
 - *It depends on:* quality of the old root filling, post or crown in the way, lesion size on imaging, root crack signs, remaining tooth structure, patient preference
 - *AI today:* Early research
@@ -3037,7 +3037,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Regrow the root or plug the open tip in a child's dead permanent tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* regenerative root canal / mineral cement plug at the tip / long-term calcium hydroxide dressing / extract and plan the space
 - *It depends on:* root length and wall thickness, age, cause of nerve death, ability to attend visits, need for a post, antibiotic paste allergy
 - *AI today:* Early research
@@ -3047,7 +3047,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Save an infected permanent tooth with a root canal or extract it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* root canal and crown / extraction with later replacement / extraction alone
 - *It depends on:* remaining tooth structure, bone support, root crack, position in the mouth, cost and preference, jaw bone drug or radiation history
 - *AI today:* Early research
@@ -3056,7 +3056,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat or watch a tooth root that is being eaten away?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch with repeat images / root canal treatment / open the gum and repair the defect / extract
 - *It depends on:* inside, neck or tip of the root on cone-beam scan, nerve alive or dead, speed of change, hole through the root, past injury or braces, bisphosphonate use
 - *AI today:* Early research
@@ -3065,7 +3065,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Leave, bypass or retrieve an instrument broken inside a root canal?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bypass and fill / leave, tell the patient and fill to the fragment / specialist retrieval / root-tip surgery if disease persists
 - *It depends on:* depth and curve of the canal, how clean the canal was, infection at the tip, dentin at risk, symptoms, access to an endodontist
 - *AI today:* Early research
@@ -3074,7 +3074,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Start the root canal today, or relieve pain and rebook when time is short?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start and dress the canals / Partial nerve removal for relief / Rebook with an adjusted bite and pain plan
 - *It depends on:* swelling, number of roots, minutes left, numbness achieved, medical risk, next slot
 - *AI today:* Early research
@@ -3083,7 +3083,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Reopen the tooth, drain or use pain medicine alone when pain flares after a root canal visit?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* pain medicine and bite adjustment / reopen and clean again / drain the swelling / antibiotics plus drainage when illness is spreading
 - *It depends on:* swelling or fever, high bite, canal still open or filled, pus, days since the visit, pain medicine tried
 - *AI today:* Early research
@@ -3098,7 +3098,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which should come first in a mouth with many problems: pain, decay, gums or missing teeth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pain and infection first / Gums and decay control first / Test period before rebuilding
 - *It depends on:* pain or infection, loose teeth, decay activity, cost and insurance year, planned surgery or braces
 - *AI today:* Early research
@@ -3107,7 +3107,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🔺 Which tooth to treat first when the patient can pay for only part of the plan?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Treat the most urgent tooth / Lower-cost option for more teeth / Refer to a low-cost clinic / Spread payments
 - *It depends on:* pain, infection risk, tooth's value for chewing and looks, chance of lasting, cheaper option, charity or school clinic
 - *AI today:* Human judgment
@@ -3116,7 +3116,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Start this crown now, or wait for the insurer's answer?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now / Interim filling while waiting / Send X-rays and wait
 - *It depends on:* risk of the tooth breaking, pain, plan rules, patient's share of cost, interim filling possible
 - *AI today:* Early research
@@ -3130,7 +3130,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟦 Book this patient with a hygienist, the dentist or a specialist?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hygienist / Dentist / Specialist / Joint visit
 - *It depends on:* reason for the visit, gum depth last time, medical risk, sedation need, treatment left to finish
 - *AI today:* Early research
@@ -3139,7 +3139,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Treat this care-home resident on site, in the office or in hospital?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* On site with portable kit / Dental office / Hospital clinic or operating room
 - *It depends on:* transfers and wheelchair, behavior, medical risk, treatment needed, portable kit on site, consent holder
 - *AI today:* Early research
@@ -3153,7 +3153,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add cone-beam CT when a panoramic X-ray shows lower wisdom tooth roots over the nerve canal?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Rely on the panoramic X-ray / Order cone-beam CT / Refer to an oral surgeon who decides on the scan
 - *It depends on:* darkened or bent roots, lost canal outline, whether the result would change the operation, age, pregnancy, earlier scans
 - *AI today:* Early research
@@ -3163,7 +3163,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove a wisdom tooth in the general office or refer, given the expected difficulty?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* General dental office / Oral surgeon's office / Hospital operating room
 - *It depends on:* depth and angle, bone covering the tooth, roots near the nerve canal, mouth opening, age, medical and airway risk
 - *AI today:* Early research
@@ -3172,7 +3172,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove a lower wisdom tooth whole or leave roots that touch the nerve?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove whole / remove the crown only / defer removal
 - *It depends on:* root contact with the canal, infection or decay in the roots, tooth looseness, age, planned jaw surgery
 - *AI today:* Early research
@@ -3181,7 +3181,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove symptom-free wisdom teeth or watch them?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch with periodic exam and images / remove now
 - *It depends on:* age, position and depth, pockets or decay behind the second molar, cyst signs, nerve closeness, medical risk
 - *AI today:* Early research
@@ -3190,7 +3190,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Remove the wisdom tooth, the damaged second molar or both when decay or bone loss lies between them?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove the wisdom tooth and repair the second molar / Remove the second molar and keep the wisdom tooth / Remove both
 - *It depends on:* decay depth in the second molar, bone left behind it, wisdom tooth position and root growth, age, cleaning ability, nerve closeness
 - *AI today:* Early research
@@ -3199,7 +3199,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Which treatment for a swollen, painful gum flap over a partly erupted lower wisdom tooth?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clean under the flap and teach rinsing / Clean and remove the upper tooth that bites it / Clean, add antibiotics and recheck next day / Extract the wisdom tooth now
 - *It depends on:* fever or spreading swelling, how far the mouth opens, upper tooth biting on the flap, earlier episodes, room for the tooth to erupt, immune status
 - *AI today:* Early research
@@ -3208,7 +3208,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Add a steroid dose around difficult wisdom tooth removal to limit swelling and jaw stiffness?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No steroid, standard pain relief and cold packs / Single dose at surgery / Short course after surgery
 - *It depends on:* depth and bone removal expected, diabetes control, active infection, stomach ulcer, steroid reactions, anti-inflammatory drug use
 - *AI today:* Early research
@@ -3218,7 +3218,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Give an antibiotic around wisdom tooth removal in a healthy adult?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotic / Single dose just before surgery / Treatment course only if infection is present
 - *It depends on:* bone removal and length of surgery, gum infection now, smoking, past C. difficile infection, allergy, past infection after extraction
 - *AI today:* Early research
@@ -3227,7 +3227,7 @@ AI could help a physician with 300 of these. The other 12 rest on human judgment
 
 **🟡 Refer for nerve repair or keep watching a lip or tongue still numb after wisdom tooth removal?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Map sensation and recheck within weeks / Image and remove material pressing on the nerve / Refer to a nerve repair surgeon now
 - *It depends on:* weeks since surgery, lip or tongue nerve, sensation mapping over time, burning pain, nerve seen cut, root or bone in the canal on imaging
 - *AI today:* Early research

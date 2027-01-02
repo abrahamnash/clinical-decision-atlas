@@ -2,19 +2,21 @@
 
 [← Back to the Atlas](../README.md)
 
-Every decision in medicine asks one of 17 kinds of question. So far, **eleven pieces of ready-made code** can handle them. Each one is a **scaffold**: plug in your own data, and it trains, tests and explains itself.
+Every decision in medicine asks one of 17 kinds of question. So far, **eleven pieces of ready-made code** can handle them. Each one is a **scaffold**: plug in your own data, and it trains, tests and explains itself. The names a clinician would use come first below. The code name follows.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/scaffolds-dark.svg">
-  <img src="../assets/scaffolds-light.svg" alt="The scaffolds, how many decisions each one covers, and how many of those have an FDA-authorized product" width="840">
+  <img src="../assets/scaffolds-light.svg" alt="Decisions by clinical kind, how many there are, and how many have an FDA-authorized product" width="840">
 </picture>
 
-**What this shows.** AI products mostly read scans and traces. We could name none for queues and beds, or for what a person wants.
+**What this shows.** 61 of the 106 decisions with an FDA product are diagnosis, mostly reading scans and traces. We could name one for choosing a medicine, and none for consent or follow-up.
 
 <!-- auto:scaffolds -->
-### Estimate
+<a name="estimate"></a>
 
-**How likely is it?** 166 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/estimate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#estimate)
+### Risk and prognosis
+
+**The `estimate` scaffold: How likely is it?** 166 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/estimate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#estimate)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -22,9 +24,11 @@ Every decision in medicine asks one of 17 kinds of question. So far, **eleven pi
 
 Most often in [cardiology](../specialties/cardiology.md), [neurosurgery and spine](../specialties/neurosurgery-and-spine.md), [ophthalmology](../specialties/ophthalmology.md). In use today: Acumen Hypotension Prediction Index.
 
-### Choose
+<a name="choose"></a>
 
-**This or that?** 5,805 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/choose) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#choose)
+### Choice of medicine · Surgery, procedure or other care · Admit, refer or discharge
+
+**The `choose` scaffold: This or that?** Choice of medicine: 2,396; Surgery, procedure or other care: 2,426; Admit, refer or discharge: 983. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/choose) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#choose)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -33,9 +37,11 @@ Most often in [cardiology](../specialties/cardiology.md), [neurosurgery and spin
 
 Most often in [emergency medicine](../specialties/emergency-medicine.md), [cardiology](../specialties/cardiology.md), [oncology](../specialties/oncology.md). In use today: Acumen Hypotension Prediction Index.
 
-### Time
+<a name="time"></a>
 
-**Start, wait, stop, or check again when?** 2,650 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/time) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#time)
+### Start, stop or wait
+
+**The `time` scaffold: Start, wait, stop, or check again when?** 2,650 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/time) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#time)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -46,9 +52,11 @@ Most often in [emergency medicine](../specialties/emergency-medicine.md), [cardi
 
 Most often in [hematology and transfusion](../specialties/hematology-and-transfusion.md), [genetics and rare disease](../specialties/genetics-and-rare-disease.md), [gastroenterology and liver](../specialties/gastroenterology-and-liver.md). In use today: Bunkerhill iCAC.
 
+<a name="dose"></a>
+
 ### Dose
 
-**How much, and when to adjust?** 279 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/dose) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#dose)
+**The `dose` scaffold: How much, and when to adjust?** 279 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/dose) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#dose)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -56,9 +64,11 @@ Most often in [hematology and transfusion](../specialties/hematology-and-transfu
 
 Most often in [medication safety and care transitions](../specialties/medication-safety-and-care-transitions.md), [critical care](../specialties/critical-care.md), [endocrinology and diabetes](../specialties/endocrinology-and-diabetes.md). In use today: DreaMed Advisor Pro.
 
-### Test
+<a name="test"></a>
 
-**Would one more test change the plan?** 1,390 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/test) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#test)
+### Investigation
+
+**The `test` scaffold: Would one more test change the plan?** 1,390 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/test) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#test)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -66,9 +76,11 @@ Most often in [medication safety and care transitions](../specialties/medication
 
 Most often in [pathology and laboratory](../specialties/pathology-and-laboratory.md), [genetics and rare disease](../specialties/genetics-and-rare-disease.md), [primary care and prevention](../specialties/primary-care-and-prevention.md). In use today: Ultromics EchoGo Amyloidosis.
 
-### Read
+<a name="read"></a>
 
-**What does this scan, trace or note show?** 675 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/read) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#read)
+### Diagnosis
+
+**The `read` scaffold: What does this scan, trace or note show?** 675 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/read) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#read)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -76,9 +88,11 @@ Most often in [pathology and laboratory](../specialties/pathology-and-laboratory
 
 Most often in [pathology and laboratory](../specialties/pathology-and-laboratory.md), [radiology](../specialties/radiology.md), [emergency medicine](../specialties/emergency-medicine.md). In use today: ScanNav Anatomy Peripheral Nerve Block.
 
-### Allocate
+<a name="allocate"></a>
 
-**Who goes next, and who gets the bed?** 324 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/allocate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#allocate)
+### Beds and waiting lists
+
+**The `allocate` scaffold: Who goes next, and who gets the bed?** 324 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/allocate) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#allocate)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -87,9 +101,11 @@ Most often in [pathology and laboratory](../specialties/pathology-and-laboratory
 
 Most often in [hospital flow and scheduling](../specialties/hospital-flow-and-scheduling.md), [clinic, records and messages](../specialties/clinic-records-and-messages.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md). In use today: BriefCase-Triage: CARE Multi-triage CT Body.
 
-### Check
+<a name="check"></a>
 
-**Is it safe, and do they qualify?** 631 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/check) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#check)
+### Safety and eligibility
+
+**The `check` scaffold: Is it safe, and do they qualify?** 631 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/check) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#check)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -98,9 +114,11 @@ Most often in [hospital flow and scheduling](../specialties/hospital-flow-and-sc
 
 Most often in [public health, travel and occupational medicine](../specialties/public-health-travel-and-occupational-medicine.md), [pathology and laboratory](../specialties/pathology-and-laboratory.md), [clinic, records and messages](../specialties/clinic-records-and-messages.md). In use today: CellaVision DC-1.
 
-### Watch
+<a name="watch"></a>
 
-**Is it time to call for help?** 155 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/watch) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#watch)
+### Getting worse
+
+**The `watch` scaffold: Is it time to call for help?** 155 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/watch) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#watch)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -108,9 +126,11 @@ Most often in [public health, travel and occupational medicine](../specialties/p
 
 Most often in [emergency medicine](../specialties/emergency-medicine.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md), [nursing and bedside care](../specialties/nursing-and-bedside-care.md). In use today: Powerful Medical Queen of Hearts.
 
-### Chase
+<a name="chase"></a>
 
-**Who follows this up, and has it been lost?** 144 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/chase) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#chase)
+### Follow-up
+
+**The `chase` scaffold: Who follows this up, and has it been lost?** 144 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/chase) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#chase)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |
@@ -118,9 +138,11 @@ Most often in [emergency medicine](../specialties/emergency-medicine.md), [ambul
 
 Most often in [clinic, records and messages](../specialties/clinic-records-and-messages.md), [ambulance and prehospital care](../specialties/ambulance-and-prehospital-care.md), [genetics and rare disease](../specialties/genetics-and-rare-disease.md).
 
-### Agree
+<a name="agree"></a>
 
-**What does this person want?** 591 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/agree) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#agree)
+### Consent and goals of care
+
+**The `agree` scaffold: What does this person want?** 591 decisions. [Code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/agree) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#agree)
 
 | Kind of choice | It asks | Example |
 | :--- | :--- | :--- |

@@ -1,7 +1,7 @@
 """Write the browsable pages in specialties/, the chart in assets/, and the generated parts of README.md."""
 import collections, csv, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from build import ROOT, SCAFFOLDS, STAGES, load
+from build import CLINICAL, ROOT, SCAFFOLDS, clinical, STAGES, load
 rows, errs = load()
 if errs: sys.exit("\n".join(errs))
 GROUPS = [("🚪", "First contact", ["Primary care and prevention", "Emergency medicine", "Pediatrics and newborn care", "Geriatrics and palliative care", "Public health, travel and occupational medicine", "Toxicology and poisoning"]),
@@ -43,7 +43,7 @@ for n, s in enumerate(listed):
         L += ["<details>", f"<summary><b>{esc(p)}</b> ({len(P[p])})</summary>", ""]
         for r in sorted(P[p], key=lambda r: r["stage"]):
             src = "; ".join((x["key"] + ": " if x["key"] else "") + x["topic"] for x in r["sources"])
-            L += [f"**{MARK[r['oversight']]} {esc(r['question'])}**", "", f"- *When:* {r['stage_name']} · *Scaffold:* [{r['scaffold']}](../docs/SCAFFOLDS.md#{r['scaffold']})", f"- *Options:* {esc(' / '.join(r['options']))}", f"- *It depends on:* {esc(', '.join(r['inputs']))}",
+            L += [f"**{MARK[r['oversight']]} {esc(r['question'])}**", "", f"- *When:* {r['stage_name']} · *Kind:* [{CLINICAL[clinical(r)][0].lower()}](../docs/SCAFFOLDS.md#{r['scaffold']})", f"- *Options:* {esc(' / '.join(r['options']))}", f"- *It depends on:* {esc(', '.join(r['inputs']))}",
                   f"- *AI today:* {READY[r['maturity']]}" + (f", such as {esc(r['fda_example'])}" if r["fda_example"] else ""), f"- *Guidance to check:* {esc(src)}"]
             if r["guidelines"]: L.append("- *Documents:* " + "; ".join(doc(i, 95) for i in r["guidelines"]))
             if also[s, r["question"]]: L.append("- *Also faced in:* " + ", ".join(f"[{a}]({slug(a)}.md)" for a in sorted(set(also[s, r["question"]]))))
@@ -97,20 +97,22 @@ def kinds(ink, soft, bar):
 (ROOT/"assets/kinds-light.svg").write_text(kinds("#1f2328", "#59636e", "#1f6fb8"), encoding="utf-8"); (ROOT/"assets/kinds-dark.svg").write_text(kinds("#f0f6fc", "#9198a1", "#4b8fd9"), encoding="utf-8")
 # the scaffolds: chart, table and docs page
 sc = collections.Counter(r["scaffold"] for r in rows); fd = collections.Counter(r["scaffold"] for r in rows if r["maturity"] == 3); SK = list(SCAFFOLDS); nf = sum(fd.values())
+CK = list(CLINICAL); cc = collections.Counter(clinical(r) for r in rows); cf = collections.Counter(clinical(r) for r in rows if r["maturity"] == 3)
 def scaf(ink, soft, bar, dot):
     o = []
-    for k, a in enumerate(SK):
-        y = 84+36*k; w1 = 330*sc[a]/max(sc.values()); w2 = 130*fd[a]/max(fd.values())
-        o.append(f'<text x="0" y="{y+17}" class="a">{a[0].upper()+a[1:]}</text><text x="92" y="{y+17}" class="b">{SCAFFOLDS[a].split("?")[0]}?</text><rect x="400" y="{y}" width="{max(w1*.6, 2):.1f}" height="24" rx="4" fill="{bar}"/><text x="{408+w1*.6:.1f}" y="{y+17}" class="b">{sc[a]:,}</text><rect x="672" y="{y}" width="{max(w2*.9, 2) if fd[a] else 0:.1f}" height="24" rx="4" fill="{dot}"/><text x="{680+w2*.9 if fd[a] else 672:.1f}" y="{y+17}" class="b">{fd[a] or "none"}</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 {88+36*len(SK)}" role="img" aria-label="The scaffolds. Decisions in each: {', '.join(f'{a} {sc[a]:,}' for a in SK)}. Decisions with a named FDA-authorized product: {', '.join(f'{a} {fd[a]}' for a in SK)}">
-<style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:{ink};font-size:15px}}.t{{font-size:20px;font-weight:600}}.a{{font-weight:600}}.b{{fill:{soft}}}</style>
-<text x="0" y="20" class="t">AI products mostly read. Medicine mostly chooses and times.</text><text x="400" y="62" class="b">Decisions</text><text x="672" y="62" class="b">With an FDA product</text>{"".join(o)}</svg>'''
+    for k, a in enumerate(CK):
+        y = 84+36*k; w1 = 220*cc[a]/max(cc.values()); w2 = 110*cf[a]/max(cf.values())
+        o.append(f'<text x="0" y="{y+17}" class="a">{CLINICAL[a][0]}</text><rect x="300" y="{y}" width="{max(w1, 2):.1f}" height="24" rx="4" fill="{bar}"/><text x="{308+w1:.1f}" y="{y+17}" class="b">{cc[a]:,}</text><rect x="600" y="{y}" width="{max(w2, 2) if cf[a] else 0:.1f}" height="24" rx="4" fill="{dot}"/><text x="{608+w2 if cf[a] else 600:.1f}" y="{y+17}" class="b">{cf[a] or "none"}</text><text x="840" y="{y+17}" class="c" text-anchor="end">{CLINICAL[a][1]}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 {88+36*len(CK)}" role="img" aria-label="Decisions of each clinical kind: {', '.join(f'{CLINICAL[a][0]} {cc[a]:,}' for a in CK)}. With a named FDA-authorized product: {', '.join(f'{CLINICAL[a][0]} {cf[a]}' for a in CK)}">
+<style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:{ink};font-size:15px}}.t{{font-size:20px;font-weight:600}}.a{{font-weight:600}}.b{{fill:{soft}}}.c{{fill:{soft};font-size:14px}}</style>
+<text x="0" y="20" class="t">Medicine mostly treats. AI products mostly diagnose.</text><text x="300" y="62" class="b">Decisions</text><text x="600" y="62" class="b">With an FDA product</text><text x="840" y="62" class="c" text-anchor="end">Scaffold</text>{"".join(o)}</svg>'''
 (ROOT/"assets/scaffolds-light.svg").write_text(scaf("#1f2328", "#59636e", "#1f6fb8", "#c89a1c"), encoding="utf-8"); (ROOT/"assets/scaffolds-dark.svg").write_text(scaf("#f0f6fc", "#9198a1", "#4b8fd9", "#d3a72f"), encoding="utf-8")
 CH = list(csv.DictReader(open(ROOT/"data/choices.csv", encoding="utf-8"))); KIT = "https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/"; nc = collections.Counter(r["choice"] for r in csv.DictReader(open(ROOT/"data/scaffolds.csv", encoding="utf-8")) if r["choice"])
 T = []
 for a in SK:
     top = collections.Counter(r["specialty"] for r in rows if r["scaffold"] == a).most_common(3); ex = [r for r in rows if r["scaffold"] == a and r["maturity"] == 3][:1]
-    T += [f"### {a[0].upper()+a[1:]}", "", f"**{SCAFFOLDS[a]}** {sc[a]:,} decisions. [Code]({KIT}{a}) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#{a})", "", "| Kind of choice | It asks | Example |", "| :--- | :--- | :--- |"] + [f"| {c['name']} | {c['asks']} | {c['example']} |" for c in CH if c["scaffold"] == a] + ["", "Most often in " + ", ".join(f"[{s.lower() if s != 'Ear, nose and throat' else s}](../specialties/{slug(s)}.md)" for s, _ in top) + "." + (f" In use today: {esc(ex[0]['fda_example'])}." if ex else ""), ""]
+    cl = [k for k in CK if CLINICAL[k][1] == a]
+    T += [f'<a name="{a}"></a>', "", f"### {' · '.join(CLINICAL[k][0] for k in cl)}", "", f"**The `{a}` scaffold: {SCAFFOLDS[a]}** " + ("; ".join(f"{CLINICAL[k][0]}: {cc[k]:,}" for k in cl) + "." if len(cl) > 1 else f"{sc[a]:,} decisions.") + f" [Code]({KIT}{a}) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#{a})", "", "| Kind of choice | It asks | Example |", "| :--- | :--- | :--- |"] + [f"| {c['name']} | {c['asks']} | {c['example']} |" for c in CH if c["scaffold"] == a] + ["", "Most often in " + ", ".join(f"[{s.lower() if s != 'Ear, nose and throat' else s}](../specialties/{slug(s)}.md)" for s, _ in top) + "." + (f" In use today: {esc(ex[0]['fda_example'])}." if ex else ""), ""]
 B2 = "\n".join(T).strip(); WORD = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"][len(SK)]
 f = ROOT/"docs/SCAFFOLDS.md"; R = f.read_text(encoding="utf-8"); a, b = "<!-- auto:scaffolds -->", "<!-- /auto:scaffolds -->"; f.write_text(R[:R.index(a)+len(a)]+"\n"+B2+"\n"+R[R.index(b):], encoding="utf-8")
 # docs/COVERAGE.md: stages by specialty, and the specialist critics' ratings

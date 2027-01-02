@@ -27,13 +27,13 @@ Most medical AI starts with a model and then looks for a use. **The Atlas starts
 
 For each one it records the choices, the facts that separate them, the guidance behind them, how ready AI is, and how much say AI should have. That shows where a tool would change care, and where it wouldn't.
 
-## Scaffolds: one design for each kind of decision
+## What kind of decision is it?
 
-Cardiovert or medicate? Who gets the last bed? Is this scan normal? So far, eleven designs cover them all, and each is [ready-made code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds).
+Cardiovert or medicate? Who gets the last bed? Is this scan normal? Every decision is sorted by what a clinician would call it. Behind those names sit eleven **scaffolds**: [ready-made code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds), one design for each kind.
 
 <a href="docs/SCAFFOLDS.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/scaffolds-dark.svg">
-  <img src="assets/scaffolds-light.svg" alt="The scaffolds: estimate, choose, time, dose, test, read, allocate, check, watch, chase and agree. How many decisions each covers, and how many have an FDA-authorized product." width="840">
+  <img src="assets/scaffolds-light.svg" alt="Decisions by clinical kind: risk, investigation, diagnosis, choice of medicine, surgery or procedure, start or stop, dose, safety, consent, admit or discharge, beds, getting worse and follow-up. And how many have an FDA-authorized product." width="840">
 </picture></a>
 
 [What each one does, and why eleven](docs/SCAFFOLDS.md).

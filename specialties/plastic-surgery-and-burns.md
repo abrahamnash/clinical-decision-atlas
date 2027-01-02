@@ -17,7 +17,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Remove a child's very large birth mole in stages, or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch with skin checks and photos / staged removal / tissue expansion then removal / biopsy a new lump first
 - *It depends on:* expected adult size, body site, new lump or color change, brain and spine MRI result, family and child distress, scar and joint effects
 - *AI today:* Early research
@@ -32,7 +32,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Go ahead with an MRI in a patient whose breast expander has a magnet port?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use CT or ultrasound instead / Scan under the maker's conditions / Exchange the expander first
 - *It depends on:* expander make and model, scan strength, urgency, other scan that could answer, date of planned exchange
 - *AI today:* Early research
@@ -41,7 +41,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 How much to fill the breast expander today, if at all?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Full planned fill / Smaller fill / No fill, review in a week / Take some fluid out
 - *It depends on:* skin color and tightness, wound healing, pain at the last fill, date of radiation or chemotherapy, size wanted
 - *AI today:* Early research
@@ -55,7 +55,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Sample new fluid around a breast implant years after surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* aspirate and send lymphoma and squamous cancer markers / aspirate plus biopsy of any mass / drain and culture as infection with cancer markers added / repeat ultrasound soon if trace fluid
 - *It depends on:* years since placement, implant surface, swelling or mass, trauma, fever, ultrasound
 - *AI today:* Early research
@@ -65,7 +65,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Sample again or remove the implant when fluid tests for lymphoma are unclear?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat sampling with full markers / expert pathology review / biopsy any mass / remove implant and capsule for diagnosis
 - *It depends on:* cell and CD30 results, amount and freshness of sample, fluid returning, mass or thick capsule on imaging, textured implant history, fitness for surgery
 - *AI today:* Early research
@@ -75,7 +75,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Go ahead with first breast implants after the boxed warning and checklist talk?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* go ahead after time to think / lift or fat grafting instead / postpone / decline
 - *It depends on:* age and approved age for implant type, autoimmune disease, family breast cancer, accepts repeat surgery and imaging, mental health, pregnancy plans
 - *AI today:* Human judgment
@@ -85,7 +85,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on a hard, tight breast implant, or leave it alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch / remove capsule and change implant / change implant position with or without mesh / remove implant without replacing it
 - *It depends on:* pain, shape change, years since placement, past radiation, new fluid or mass, implant above or under muscle
 - *AI today:* Early research
@@ -94,7 +94,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Remove a ruptured silicone implant that causes no symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove or replace electively / keep and repeat imaging after counselling / remove with affected scar tissue and lump
 - *It depends on:* MRI or ultrasound finding, gel outside the capsule, implant age and brand, surgical risk, wish for new implants, planned breast cancer imaging
 - *AI today:* Early research
@@ -103,7 +103,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Remove implants and capsule for whole-body symptoms blamed on breast implants?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* look for other causes first / remove implant and leave thin normal capsule / remove implant and capsule / keep implants
 - *It depends on:* symptoms and start date, other causes tested, capsule look and thickness, implant surface and position, rupture, patient goals
 - *AI today:* Early research
@@ -113,7 +113,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Remove textured implants that cause no symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep and report changes / remove or exchange after counselling / image first if exam is uncertain
 - *It depends on:* implant brand and surface, years in place, surgical risk, anxiety, personal cancer history, recall status of the device
 - *AI today:* Early research
@@ -123,7 +123,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Treat squamous cancer in an implant capsule with capsule removal alone, or wider treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* whole capsule removal with clear edges / wider chest wall surgery / surgery plus radiation or chemotherapy / drug treatment when it cannot be removed
 - *It depends on:* chest wall or muscle invasion, capsule edges, nodes and distant spread, past radiation, fitness, tumor board view
 - *AI today:* Early research
@@ -133,7 +133,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which treatment for confirmed lymphoma around a breast implant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove implant and whole capsule / surgery plus brentuximab or chemotherapy for spread / surgery plus radiation for leftover disease
 - *It depends on:* PET scan extent, mass or fluid only, capsule edge clear or not, lymph nodes, other implant, fitness
 - *AI today:* Early research
@@ -143,7 +143,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order an ultrasound or MRI to look for silent rupture of silicone implants?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ultrasound / MRI / no imaging until the next due date
 - *It depends on:* years since placement, implant type, last imaging, shape change or pain, MRI safety, cost
 - *AI today:* Early research
@@ -153,7 +153,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Take a patient back tonight for a swollen, painful breast after implant surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* return to surgery now / urgent ultrasound if stable and unclear / watch a small stable bruise with repeat checks
 - *It depends on:* hours since surgery, size difference, tight or bruised skin, blood pressure and hemoglobin, blood thinner, fever
 - *AI today:* Early research
@@ -162,7 +162,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Who must be contacted first after a breast implant recall or safety notice?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Call those with symptoms this week / Letter to all with the model / Trace missing records first
 - *It depends on:* implant model and date, still in place, new swelling or lump, last contact, records complete, pregnancy or moved address
 - *AI today:* Early research
@@ -176,7 +176,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Test for nasal staph and clear it before implant breast reconstruction?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* test and treat carriers / treat everyone without testing / skin wash and standard antibiotic alone
 - *It depends on:* past staph infection, recent hospital stay, implant or mesh planned, past radiation, days until surgery, local infection rate
 - *AI today:* Early research
@@ -185,7 +185,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order a CT angiogram before belly tissue breast reconstruction?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiogram / MR angiogram / handheld Doppler alone
 - *It depends on:* past belly surgery or liposuction, one or both breasts, kidney function, contrast allergy, body size, surgeon's use of handheld Doppler
 - *AI today:* Early research
@@ -194,7 +194,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer breast reconstruction now to a patient who smokes, is heavy or has diabetes?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* mastectomy now and reconstruct after risks improve / reconstruct now with clear consent / lower-risk staged plan / aesthetic flat closure
 - *It depends on:* nicotine use, body mass index, blood sugar control, cancer urgency, combined number of risks, implant or flap plan
 - *AI today:* Validated tools
@@ -204,7 +204,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Avoid an implant when the predicted chance of losing it is high?**
 
-- *When:* Risk and prognosis · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Risk and prognosis · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* lower the risks first, then implant / own tissue flap / implant with clear consent / aesthetic flat closure
 - *It depends on:* body mass index, smoking, past or planned radiation, planned implant position, diabetes, own tissue available, patient wish
 - *AI today:* Validated tools
@@ -214,7 +214,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Is clot risk high enough to continue preventive shots at home after belly flap breast surgery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* stop at discharge / short course at home / extended course at home
 - *It depends on:* Caprini clot risk score, past clot or clotting disorder, tamoxifen use, body mass index, bleeding since surgery, walking ability
 - *AI today:* Validated tools
@@ -224,7 +224,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Keep the nipple or remove it when a mastectomy with reconstruction is planned?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep nipple and sample tissue beneath it / reduce or lift the breast first, then keep nipple / remove nipple and rebuild or tattoo later
 - *It depends on:* nipple discharge or retraction, tumor to nipple distance on imaging, inflammatory cancer, breast size and droop, smoking or past radiation, patient wish
 - *AI today:* Early research
@@ -234,7 +234,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Pause tamoxifen before a free flap breast reconstruction?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* keep taking it / short pause agreed with oncology / change to another hormone drug / delay elective surgery
 - *It depends on:* cancer recurrence risk, past clot, clotting disorder, free flap or implant, planned time off the drug, menopause status
 - *AI today:* Early research
@@ -244,7 +244,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Place the final implant at mastectomy, or an expander first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* expander then implant / final implant in the same operation / delay until the skin has healed / own tissue flap instead
 - *It depends on:* skin flap thickness and blood flow, wanted size compared with current size, smoking or diabetes, planned radiation, breast droop, wish for fewer operations
 - *AI today:* Early research
@@ -253,7 +253,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Put the breast implant above or under the chest muscle?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* above the muscle / under the muscle / delay above-muscle placement until skin recovers / own tissue flap if skin is poor
 - *It depends on:* skin flap thickness and blood flow, smoking, planned or past radiation, athletic or manual work, chest muscle pain, mesh use
 - *AI today:* Early research
@@ -263,7 +263,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Reconstruct at the time of mastectomy, later, or stay flat?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* immediate / delayed / expander now and final surgery later / aesthetic flat closure
 - *It depends on:* planned radiation, smoking, diabetes and body weight, tumor stage, wish for flat closure, recovery time
 - *AI today:* Early research
@@ -273,7 +273,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Support a breast implant with skin-derived or synthetic mesh, or use none?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* human skin-derived mesh / absorbable synthetic mesh / no mesh
 - *It depends on:* skin flap blood flow, implant above or under muscle, infection risk from smoking or diabetes, planned radiation, product history, consent to unapproved use
 - *AI today:* Early research
@@ -283,7 +283,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Use an implant or the patient's own tissue after chest radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* own tissue flap / implant with counselling / implant plus back muscle flap / stay flat or use an external prosthesis
 - *It depends on:* radiated skin quality, donor tissue, prior abdominal surgery, clotting risk, smoking, willingness for long surgery
 - *AI today:* Early research
@@ -293,7 +293,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Continue antibiotics while drains stay in after breast reconstruction?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop within a day of surgery / short course after discharge for high risk / continue until drains are out
 - *It depends on:* implant or expander used, mesh used, past radiation, body size and diabetes, resistant germ carriage, allergy or gut infection history
 - *AI today:* Early research
@@ -302,7 +302,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Do the next reconstruction operation within months of chest radiation, or wait longer?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait until skin has softened / operate at the planned minimum interval / fat graft the skin first / operate early only for a threatened expander
 - *It depends on:* months since radiation ended, skin tightness and redness, flap or implant exchange, expander pain or thinning skin, cancer treatment still running, smoking
 - *AI today:* Early research
@@ -312,7 +312,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Finish the reconstruction today when mastectomy skin looks short of blood in the operating room?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop, close and return later / trim poor skin and use an underfilled expander / bring in own tissue / go ahead if perfusion is good
 - *It depends on:* skin color and bleeding edges, dye perfusion scan, flap thickness, smoking, past radiation, implant or own tissue
 - *AI today:* Early research
@@ -322,7 +322,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Radiate the breast expander, or swap in the final implant before radiation?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* radiate expander and swap months later / swap before radiation if treatment is not delayed / remove expander and plan a later flap
 - *It depends on:* need for radiation confirmed, time left before radiation must start, chemotherapy plan, skin healing, expander metal port, own tissue available
 - *AI today:* Early research
@@ -332,7 +332,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on dark mastectomy skin over an implant, or watch it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dressings or nitroglycerin ointment with close checks / take fluid out of the expander / cut out and close early / remove the implant
 - *It depends on:* days since surgery, full or partial depth, size of dark area, implant or flap beneath, redness or drainage, chemotherapy or radiation date
 - *AI today:* Early research
@@ -341,7 +341,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Save or remove a breast expander with spreading redness?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral antibiotics with next-day review if mild / IV antibiotics and drain / wash out and exchange device / remove device
 - *It depends on:* fever and white cell count, fluid on ultrasound, wound opening, organism, radiation, response to antibiotics
 - *AI today:* Early research
@@ -350,7 +350,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which step for a tight, painful implant after chest radiation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch with therapy / release or remove capsule and change implant with fat grafting / change to own tissue flap / remove and stay flat
 - *It depends on:* tightness grade, pain, skin quality, own tissue available, cancer recurrence excluded, smoking and fitness
 - *AI today:* Early research
@@ -359,7 +359,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Send a patient home the same day after mastectomy with implant or expander reconstruction?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* overnight stay / same-day discharge / same-day discharge with next-day nurse call
 - *It depends on:* pain and nausea control, drain care teaching, home support, sleep apnea, bleeding concern, travel distance
 - *AI today:* Early research
@@ -373,7 +373,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order a mammogram before breast reduction when no screening is due?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no extra imaging / screening mammogram if due by age or risk / diagnostic imaging for a finding
 - *It depends on:* age, last mammogram, new lump or discharge, family history or gene variant, past chest radiation, breast density
 - *AI today:* Early research
@@ -383,7 +383,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Move the nipple as a free graft in a very large breast reduction?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep nipple on its blood supply / free nipple graft / smaller reduction or two stages
 - *It depends on:* nipple to fold distance, planned tissue removed, smoking or diabetes, past breast surgery or radiation, wish for feeding and feeling, bleeding seen at nipple
 - *AI today:* Early research
@@ -393,7 +393,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer breast reduction to a teenager now, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* surgery now with patient and parent consent / wait and recheck growth / support bra and weight care / counselling first
 - *It depends on:* breast size stable for months, age at first period, pain and skin rash, weight change, distress and sport limits, future breastfeeding wishes
 - *AI today:* Early research
@@ -402,7 +402,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Offer breast reduction without a set tissue weight or prior physical therapy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* book surgery / optimize risks first / supportive bra and therapy if preferred
 - *It depends on:* neck back or shoulder pain, skin rash, body size, smoking and diabetes, age or future breastfeeding, insurer rule
 - *AI today:* Early research
@@ -412,7 +412,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Operate on male breast growth, or look for a cause and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop the cause and watch / image or biopsy a suspicious lump / short drug trial for early pain / surgery for long-standing tissue
 - *It depends on:* age and duration, hard or one-sided lump, drugs steroids or cannabis, testis exam and hormone tests, pain or distress, body weight
 - *AI today:* Early research
@@ -422,7 +422,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which next step when breast reduction tissue shows unexpected cancer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* breast imaging and tumor board first / remove more tissue plus radiation / mastectomy / node testing with either surgery
 - *It depends on:* invasive or in-place cancer, tissue marked by side and site, edge status, receptor results, MRI and mammogram findings, gene risk
 - *AI today:* Early research
@@ -431,7 +431,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which rescue when the nipple turns blue during or soon after breast reduction?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* release stitches and recheck in minutes / return to surgery for blood or twisted stalk / convert to free nipple graft / ointment and hourly checks if only partly affected
 - *It depends on:* minutes to hours since change, color and refill, blood collecting, stitches too tight, tissue stalk length, smoking
 - *AI today:* Early research
@@ -445,7 +445,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Do today's burn dressing change in bed, in the wash room or under anesthesia?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* At the bedside / In the wash room with strong pain relief / Under anesthesia in the operating room
 - *It depends on:* burn size and site, pain at the last change, age, oxygen and blood pressure support, staff and room free, close look needed
 - *AI today:* Human judgment
@@ -454,7 +454,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟦 Whose dressing change goes first on the burn ward this morning?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Before rounds or surgery first / Going home today first / Patients with resistant germs last
 - *It depends on:* surgery or doctor's wound look today, soaked or smelly dressing, resistant germs, going home today, pain drug timing, staff needed
 - *AI today:* Human judgment
@@ -463,7 +463,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Pause this dressing change because pain or distress is too high?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause, give more pain relief, then go on / Cover quickly and finish later under anesthesia / Carry on with distraction
 - *It depends on:* pain score and movement, sedation level and breathing, part already uncovered, drugs given and timing, child or adult
 - *AI today:* Human judgment
@@ -477,7 +477,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give preventive antibiotics when dead burn tissue is removed in surgery?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotic / single dose around surgery / short course aimed at known germs
 - *It depends on:* burn size, days since burn, known germs on the wound, graft or donor skin used, implant or central line, drug allergy
 - *AI today:* Early research
@@ -486,7 +486,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat new punched-out sores in a healing burn or donor site as herpes?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* start antiviral and send swab / swab and await result if well / antiviral plus antibiotic when both are likely
 - *It depends on:* clustered small sores, fever, face burn, swab result, liver or lung involvement, bacterial infection signs
 - *AI today:* Early research
@@ -495,7 +495,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat a burn wound swab that grows bacteria when the wound looks clean?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* no antibiotic and keep watching / change the topical dressing / tissue biopsy for culture / antibiotic for a germ that threatens the graft
 - *It depends on:* germ found, redness pain or graft loss, fever or organ trouble, graft surgery date, burn size, weak immunity
 - *AI today:* Early research
@@ -504,7 +504,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Is redness around a fresh burn normal healing, or a spreading skin infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Mark the edge and recheck tomorrow / Treat as infection today / Change the dressing product
 - *It depends on:* days since burn, width and speed of spread, warmth and pain, fever, dressing allergy, marked edge yesterday
 - *AI today:* Early research
@@ -513,7 +513,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 What to do when a burn wound biopsy shows invasive mold?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent wide removal plus body-wide antifungal / limited removal, antifungal and early second look / amputation plus antifungal / comfort-focused care
 - *It depends on:* depth of invasion, black or spreading edge, burn size, mold type, liver and kidney function, sepsis
 - *AI today:* Early research
@@ -522,7 +522,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which first antibiotics for a septic burn patient colonized with resistant bacteria?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* broad drug aimed at known germs / add a second drug until results return / newer resistant-germ drug with specialist advice
 - *It depends on:* recent culture results, unit resistance pattern, kidney function, shock, source in blood lung or wound, past antibiotics
 - *AI today:* Early research
@@ -532,7 +532,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Adjust antibiotic doses by blood level in a patient with a large burn?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard dose / higher or longer infusion with level checks / level-guided dose change with a pharmacist
 - *It depends on:* kidney clearance trend, burn size, drug type, days since burn, resistant germ, kidney replacement
 - *AI today:* Early research
@@ -541,7 +541,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Change central lines on a schedule, or only when needed, in a large burn?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* change only for suspected infection or malfunction / scheduled change to a new site / remove and use arm vein access
 - *It depends on:* days in place, line through or near burned skin, fever or positive culture, sites left, need for the line
 - *AI today:* Early research
@@ -550,7 +550,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Start antibiotics for fever and a fast heart rate in a patient with a large burn?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* culture and start / culture and watch closely / culture, excise suspect wound and start
 - *It depends on:* temperature trend, new organ failure or confusion, platelet count, new feeding intolerance or insulin need, wound change, culture results
 - *AI today:* Early research
@@ -559,7 +559,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Take a burn wound back for excision when it changes color or smells?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* change topical drug and recheck next day / biopsy then decide / urgent excision plus body-wide antibiotic or antifungal
 - *It depends on:* dark or green patches, graft loss, tissue biopsy result, sepsis signs, fungal risk, days since burn
 - *AI today:* Early research
@@ -568,7 +568,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Stop antibiotics for an improving burn infection after a set course, or continue?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and watch / narrow the drug and set a stop date / continue and search for a hidden source
 - *It depends on:* days treated, source removed or grafted, fever and organ function trend, culture and blood results, resistant germ, open wound left
 - *AI today:* Early research
@@ -577,7 +577,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which burn patients get the single rooms when there are too few?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Resistant germ carriers first / Largest open burns first / Group patients with the same germ
 - *It depends on:* resistant germs carried, size of open wound, loose stool, diaper age, days to next surgery, end-of-life care
 - *AI today:* Early research
@@ -591,7 +591,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which burned patient gets today's operating slot first?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Infected or unstable wound first / Largest open burn first / Small hand or face graft that fits the time
 - *It depends on:* days since burn, burn size still open, infection signs, fitness today, skin or blood supply ready, hand or face involved
 - *AI today:* Early research
@@ -600,7 +600,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Stop this burn operation early, or finish the planned area?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop, cover and return in days / Warm and transfuse, then continue / Finish only the area already cut
 - *It depends on:* body temperature trend, blood lost and given, drug support for blood pressure, acid level, hours in surgery, area left
 - *AI today:* Early research
@@ -614,7 +614,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Biopsy a sore that will not heal in an old burn scar?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* biopsy several sites now / treat pressure or infection and recheck in weeks / remove the whole ulcer for diagnosis
 - *It depends on:* years since burn, weeks open, raised or rolled edge, repeated injury, smell or bleeding, swollen nodes
 - *AI today:* Early research
@@ -623,7 +623,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which next treatment when healed-burn itch still disturbs sleep despite moisturizer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* antihistamine / gabapentin or pregabalin / laser or massage for thick scar / combined treatment
 - *It depends on:* sleep loss, kidney function, age, drowsiness or opioid use, skin breakdown, scar thickness
 - *AI today:* Early research
@@ -632,7 +632,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Clear a burn survivor to return to hot or heavy work?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full return / graded return with cooling and breaks / heat or work testing first / different job
 - *It depends on:* grafted body area, heat symptoms with exercise, hand strength, open wounds, protective clothing needs, sleep and stress symptoms
 - *AI today:* Early research
@@ -641,7 +641,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Discharge a burn inpatient home, or to inpatient rehabilitation?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home with clinic and outpatient therapy / inpatient rehabilitation / skilled nursing facility / stay in burn unit
 - *It depends on:* open wound area, dressing ability at home, pain controlled on oral drugs, walking and hand function, nutrition intake, housing and support
 - *AI today:* Early research
@@ -650,7 +650,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Refer a burn survivor for trauma-focused therapy at the first clinic visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* refer now / repeat the screen within weeks / same-day psychiatric review
 - *It depends on:* nightmares and avoidance, screening score, suicidal thoughts, past mental illness, return to work or school, pain and itch
 - *AI today:* Validated tools
@@ -660,7 +660,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Taper opioids at discharge after a large burn, or continue them?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* taper before discharge / taper after discharge with weekly review / change to buprenorphine / continue until the next surgery
 - *It depends on:* days on opioids and current dose, next surgery or dressing pain, past opioid use disorder, nerve pain, sleep apnea or sedatives, clinic access
 - *AI today:* Early research
@@ -670,7 +670,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Restart home oxygen after a person is burned while smoking on it?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* retest need before restarting / restart with fire-stop device and smoking treatment / supervised place to live with oxygen / stop home oxygen
 - *It depends on:* current oxygen level at rest, still smoking, dementia or alcohol use, others living in the home, fire-stop device, patient wishes
 - *AI today:* Human judgment
@@ -679,7 +679,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Send a burned child back to school now, or prepare the class and staff first?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return now with a care plan / Staff or class visit first / Start with half days
 - *It depends on:* visible scars or garments, child's own wish, dressing needs in school hours, sun and heat limits, sleep and mood
 - *AI today:* Human judgment
@@ -693,7 +693,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which burn photo referral should the burn center answer first?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Phone back within minutes / Answer today with a plan / Ask for better photos or a video look
 - *It depends on:* burn size and site, child or older adult, smoke exposure, time since injury, fluids started, photo quality
 - *AI today:* Early research
@@ -707,7 +707,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Start pressure garments and silicone before a scar thickens when a burn healed slowly?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* pressure garment plus silicone now / silicone and massage alone / watch and start at the first thickening
 - *It depends on:* weeks taken to heal, grafted or not, burn depth and site, age, past thick scars or skin tone, ability to wear garments
 - *AI today:* Early research
@@ -716,7 +716,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Go ahead with optional surgery or a piercing in a person who forms keloids?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* avoid the procedure / go ahead with steroid injections planned / go ahead with early radiation planned in adults / go ahead and watch closely
 - *It depends on:* past keloid sites and number, planned body site, family history, age, reason for the procedure, access to follow-up treatment
 - *AI today:* Early research
@@ -725,7 +725,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Add laser treatment to a thick burn scar early, or wait a year?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* silicone, pressure and massage alone / vascular laser for red scar / fractional laser with steroid / surgical release
 - *It depends on:* months since healing, redness or thickness, itch and pain, joint tightness, skin tone, open areas
 - *AI today:* Early research
@@ -734,7 +734,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Cut out a keloid that came back, or keep injecting it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat steroid injection plus silicone / steroid plus fluorouracil injection / excision plus injections or short-course radiation / leave alone
 - *It depends on:* prior treatments, site, size, skin tone, radiation suitability, pregnancy
 - *AI today:* Early research
@@ -743,7 +743,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Release a tight burn scar now or wait for it to soften?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* keep splinting and therapy / laser treatment first / surgical release now
 - *It depends on:* joint or eyelid movement lost, eye exposure, scar age, child growth, therapy progress, skin available
 - *AI today:* Early research
@@ -753,7 +753,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which keloid treatment during pregnancy or in a young child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* silicone and pressure only / limited steroid injections / no treatment now and review after birth or in months
 - *It depends on:* weeks of pregnancy or age, growth rate, pain or itch, body site, past treatments, needle tolerance
 - *AI today:* Early research
@@ -762,7 +762,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which plan for an ear keloid that has never been treated?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* steroid injections plus pressure earring / removal plus injections / removal plus radiation in adults / no treatment
 - *It depends on:* size and stalk, earlobe or upper ear, itch or pain, age and pregnancy, ability to attend repeat visits, piercing plans
 - *AI today:* Early research
@@ -771,7 +771,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which skin cover after releasing a tight neck or armpit burn scar?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* local skin flap / thick or full skin graft / dermal template then graft / expanded or free flap
 - *It depends on:* size of gap, healthy skin nearby, prior surgery, child growth, ability to splint, smoking and fitness for long surgery
 - *AI today:* Early research
@@ -785,7 +785,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Send a patient with a small burn home, or admit for pain control and dressings?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home with clinic review / short admission / home nursing with photo checks
 - *It depends on:* pain during dressing change, hand or face burn, burn depth, home help, travel distance, safety at home
 - *AI today:* Early research
@@ -795,7 +795,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat this burn as deep and unlikely to heal within three weeks on its own?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* plan early excision / dress and re-examine in 48 to 72 hours / treat with dressings alone
 - *It depends on:* imaging result, body site, thermal or other cause, hours since burn, color and blanching, pain
 - *AI today:* Authorized product, such as DeepView AI System
@@ -806,7 +806,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Scan the burn's blood flow for depth, or look again in two days?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Scan today / Look again in two days / Decide on surgery by eye now
 - *It depends on:* days since burn, mixed or patchy depth, body site, scanner on hand, age, would surgery be moved earlier
 - *AI today:* Validated tools
@@ -815,7 +815,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Send a person with diabetes and a small foot burn to a burn center?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* burn center or foot team this week with blood flow tests / admit now / home dressings with offloading and early recheck
 - *It depends on:* numbness and foot pulses, burn depth, infection or bone exposure, A1c, ability to stay off the foot, prior ulcer
 - *AI today:* Early research
@@ -825,7 +825,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Avoid a skin graft on a deep partial burn by using a skin cell product?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* donated-cell sheet in adults / sprayed own skin cells in adults / thin skin graft / dressings and recheck
 - *It depends on:* true depth after debridement, wound size, adult or child, infection, allergy to product materials, access and cost
 - *AI today:* Early research
@@ -835,7 +835,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Cut away a large deep burn in the first days, or stage it later?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* near-total removal within days / staged removal every few days / wait until stable
 - *It depends on:* burn size and depth, shock resolved, smoke injury, age and frailty, blood supply and donor skin, days since burn
 - *AI today:* Early research
@@ -844,7 +844,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Graft a deep face burn early, or wait for it to declare itself?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* dress and re-examine for up to two or three weeks / early removal by facial area and thick sheet graft / protect eyes and release lids first
 - *It depends on:* depth on repeated exams, eyelid or lip exposure, days since burn, age, donor skin color match, infection
 - *AI today:* Early research
@@ -853,7 +853,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Graft a hand burn of uncertain depth this week, or splint, exercise and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* splint, therapy and recheck within days / enzyme or surgical removal then reassess depth / early sheet graft
 - *It depends on:* depth on exam or blood flow scan, back of hand or palm, finger movement, days since burn, work needs, ability to do therapy
 - *AI today:* Early research
@@ -862,7 +862,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on a deep genital burn, or manage it with dressings?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dressings and watch for separation / urinary catheter plus dressings / early removal and graft / divert stool for deep anal burns
 - *It depends on:* depth, trapped or swollen foreskin, urine flow, stool soiling, infection, days since burn
 - *AI today:* Early research
@@ -871,7 +871,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Remove a burn blister, or leave it whole?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave whole and cover / drain and leave the roof / remove the roof and dress
 - *It depends on:* blister size and tension, palm or sole, already torn, cloudy fluid, need to judge depth, ability to protect it
 - *AI today:* Early research
@@ -880,7 +880,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Remove dead burn tissue with an enzyme or with surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* surgical excision and graft / enzyme debridement then graft what will not heal / dressings and later review
 - *It depends on:* burn depth, cause of burn, face genital or diabetic foot site, burn size, age, bleeding risk or pineapple or papaya allergy
 - *AI today:* Early research
@@ -890,7 +890,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Use a whole sheet or a meshed skin graft after removing a burn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* sheet graft / narrowly meshed graft / widely meshed graft with an overlay or cell spray / temporary donor skin or dermal template, own skin graft later
 - *It depends on:* body site, area to cover, donor skin left, bleeding in the bed, infection, wound over a joint
 - *AI today:* Early research
@@ -899,7 +899,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which cover for a large excised burn when healthy donor skin is scarce?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* widely meshed graft plus donor skin overlay / sprayed skin cells plus meshed graft / dermal template then thin graft or lab-grown skin / temporary donor skin
 - *It depends on:* donor skin left, burn size and depth, body site, infection, patient fitness, product access
 - *AI today:* Early research
@@ -909,7 +909,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which blood-saving plan for a large burn removal operation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* tourniquet and diluted epinephrine alone / add tranexamic acid / add clotting tests to guide products / split into smaller operations
 - *It depends on:* burn area to remove, hours since burn, hemoglobin and clotting tests, clot history, kidney function or seizures, body site
 - *AI today:* Early research
@@ -919,7 +919,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which dressing for a clean partial-thickness burn: long-wearing silver or daily cream?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* long-wearing silver or foam dressing / daily antimicrobial cream / antibiotic ointment with nonstick gauze / temporary skin substitute
 - *It depends on:* burn depth and drainage, days since burn, infection signs, pain with changes, home help and travel, silver or sulfa allergy
 - *AI today:* Early research
@@ -928,7 +928,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Graft again, or dress and wait, when part of a skin graft fails?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dressings and let it close / treat infection then regraft / regraft now / temporary donor skin or vacuum dressing first
 - *It depends on:* percent lost, cause such as blood, infection or movement, exposed tendon or bone, nutrition, donor skin left, joint or face site
 - *AI today:* Early research
@@ -937,7 +937,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Open this long-wearing burn dressing today, or leave it sealed to the planned day?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Open and inspect today / Lift one edge to look / Leave it sealed
 - *It depends on:* days in place, leakage or smell, fever, new pain or redness, burn depth, product used
 - *AI today:* Early research
@@ -946,7 +946,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Follow a small burn by photo visits, or in clinic?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* photo or video visits / clinic within days / photo visits with one clinic check at two weeks
 - *It depends on:* burn depth and site, age, photo quality and internet access, home dressing help, travel distance, infection or pain signs
 - *AI today:* Early research
@@ -961,7 +961,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Report this toddler's scald as possible abuse?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* report and admit for safety / full child protection team review first today / document as accident and follow up
 - *It depends on:* burn pattern and edges, story that fits or not, developmental stage, delay seeking care, other injuries, prior concerns
 - *AI today:* Validated tools
@@ -971,7 +971,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Send an infant with a small scald home, or admit?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home with recheck in two to three days / admit for fluids and pain control / admit for a safety review / transfer to a burn center
 - *It depends on:* burn size and depth, feeding and wet diapers, pain control, face hand or genital site, story that fits, clinic visit within days
 - *AI today:* Early research
@@ -981,7 +981,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Treat a feverish child with a small burn as toxic shock?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat now with fluids and antibiotics / admit and repeat checks within hours / swab, change dressing and observe in hospital
 - *It depends on:* days since burn, rash, diarrhea or vomiting, blood pressure, sodium and platelet count, wound look
 - *AI today:* Early research
@@ -990,7 +990,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Graft a toddler's deep palm burn early, or splint and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* dressings, splint and review for two to three weeks / early graft / later release if the palm tightens
 - *It depends on:* depth on repeated exams, days since burn, finger curling, therapy and splint tolerance, family travel, whether the injury story fits
 - *AI today:* Early research
@@ -999,7 +999,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Add sugar-containing maintenance fluid to burn resuscitation in a small child?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add sugar-containing maintenance fluid / resuscitation fluid alone with glucose checks / start tube feeding and reduce fluid
 - *It depends on:* weight and age, blood glucose, burn size, feeding tolerance, sodium level, urine output
 - *AI today:* Early research
@@ -1008,7 +1008,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which pain and sedation plan for a child's burn dressing change?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral or nasal pain drug plus distraction / procedural sedation / general anesthesia / long-wearing dressing to avoid changes
 - *It depends on:* age and weight, dressing size, fear and past experience, airway or lung problem, food in the last hours, trained staff present
 - *AI today:* Early research
@@ -1018,7 +1018,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Review a burned child regularly until growth ends, or discharge once healed?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* regular review through growth / discharge with open return / local therapist review with photo checks
 - *It depends on:* burn over a joint hand breast or face, grafted area, growth left, scar tightness, school and mood problems, travel distance
 - *AI today:* Early research
@@ -1032,7 +1032,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Call the eye doctor now for a burned face, or after the swelling goes down?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Eye doctor within hours / Eye stain test by the burn team now, then decide / Eye doctor visit tomorrow
 - *It depends on:* eyelids still open, vision, chemical or flash injury, singed lashes, contact lenses in, breathing tube in place
 - *AI today:* Early research
@@ -1046,7 +1046,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order nerve tests before carpal tunnel surgery, or rely on the exam?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no test / nerve conduction tests / ultrasound
 - *It depends on:* symptom score, thumb muscle wasting, night symptoms, neck disease or neuropathy, prior surgery
 - *AI today:* Validated tools
@@ -1056,7 +1056,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Release the median nerve tonight when numbness worsens after a wrist fracture?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* reduce and recheck within hours / release tonight / release with fracture fixation
 - *It depends on:* numbness trend, pain level, response to reduction, swelling, bleeding risk, compartment signs
 - *AI today:* Early research
@@ -1065,7 +1065,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which technique for a first carpal tunnel release: open, endoscopic or ultrasound-guided?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* open release / endoscopic release / ultrasound-guided release where trained
 - *It depends on:* prior wrist surgery or injury, wrist stiffness, need for fast return to work, anesthesia choice, mass in the tunnel, surgeon experience
 - *AI today:* Early research
@@ -1075,7 +1075,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Reopen a carpal tunnel release when pain or numbness is worse the next day?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* loosen dressing and examine today / reopen today for bleeding or suspected nerve injury / ultrasound today, then decide
 - *It depends on:* new thumb weakness or numb area, dressing tightness, swelling or bleeding, blood thinner, anesthetic worn off, endoscopic or open
 - *AI today:* Early research
@@ -1084,7 +1084,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Repeat a steroid injection when carpal tunnel numbness returns, or move to surgery?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* surgical release / one repeat injection / night splint and review
 - *It depends on:* months of relief, constant numbness, thumb muscle wasting, diabetes, pregnancy, wish to avoid surgery
 - *AI today:* Early research
@@ -1099,7 +1099,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which tests before surgery for a baby born with a short forearm bone or missing thumb?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood count with heart and kidney ultrasound / the same plus chromosome breakage test / genetics review first, then targeted tests
 - *It depends on:* heart murmur, blood counts, spine or gut problems, skin spots and growth, family history, one or both sides
 - *AI today:* Early research
@@ -1108,7 +1108,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Rebuild a child's small or missing thumb, or turn the index finger into a thumb?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* tendon and ligament surgery on the thumb / index finger moved to the thumb position / no surgery with therapy
 - *It depends on:* base joint stable, thumb muscles, index finger motion, grip the child already uses, heart or blood disease, family view
 - *AI today:* Early research
@@ -1117,7 +1117,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Release a tight band around a newborn's limb tonight, or plan it later?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* release now / recheck every few hours beside a hand surgeon / planned staged release when flow is good
 - *It depends on:* color and refill beyond the band, swelling trend, skin breakdown, nerve function, limb viability, prematurity
 - *AI today:* Early research
@@ -1126,7 +1126,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Separate a child's joined fingers before the first birthday, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* early surgery for border or bone-joined fingers / surgery around one to two years / no surgery for mild webbing
 - *It depends on:* which fingers, bone or skin only, finger bending or tethering with growth, syndrome or band injury, anesthesia risk
 - *AI today:* Early research
@@ -1135,7 +1135,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Tie off or surgically remove a newborn's extra finger?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove at the base under local numbing / tie or clip a very thin stalk / planned surgery later in the first year / leave it
 - *It depends on:* stalk width, bone or nail in the digit, thumb or little finger side, family history, other birth differences, infant health
 - *AI today:* Early research
@@ -1149,7 +1149,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Test limb blood flow before debriding or compressing this leg wound?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ankle and toe pressures first / urgent vascular referral / treat now and test within days if pulses strong
 - *It depends on:* pulses, diabetes, toe pressure history, wound site, infection, rest pain
 - *AI today:* Early research
@@ -1158,7 +1158,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Add a skin substitute to a diabetic or venous ulcer that has stalled?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* perfect basic care longer / add skin substitute / negative pressure or surgical closure
 - *It depends on:* percent area change at four weeks, offloading or compression use, blood flow, infection, product evidence, coverage
 - *AI today:* Early research
@@ -1168,7 +1168,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Choose leg amputation over more attempts to heal a long-standing leg wound?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* keep treating with a set review date / flap or bone surgery to save limb / amputation / comfort-focused wound care
 - *It depends on:* months and operations so far, bone infection, blood flow options left, pain, walking now and likely with prosthesis, patient goals
 - *AI today:* Early research
@@ -1178,7 +1178,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Skin graft a clean venous leg ulcer, or keep to compression?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue compression / treat leaking vein first / thin or pinch skin graft plus compression / cell-based product plus compression
 - *It depends on:* size and months open, compression use, surface vein leak treated, artery flow, infection, heart failure or leg swelling
 - *AI today:* Early research
@@ -1187,7 +1187,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Does this leg ulcer meet the payer's rules for a skin substitute?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Apply now / Finish the missing weeks of standard care / Choose another treatment
 - *It depends on:* weeks of standard care recorded, size change, blood flow test, infection cleared, smoking, product covered or not
 - *AI today:* Early research
@@ -1196,7 +1196,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Continue a skin product after several applications, or change course?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and re-check the cause / finish the planned course / change to skin graft or flap / standard care alone
 - *It depends on:* wound area change, number of applications, offloading or compression use, bone infection or cancer checked, blood flow, coverage limits
 - *AI today:* Early research
@@ -1210,7 +1210,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order a sleep study before surgery for nasal speech in a child with a cleft?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* sleep study first / sleep questions and overnight oxygen check / go ahead and check sleep after surgery
 - *It depends on:* snoring or pauses, small jaw or syndrome, tonsil size, planned operation type, body weight, earlier palate surgery
 - *AI today:* Early research
@@ -1220,7 +1220,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order gene tests for a baby whose cleft looks isolated?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* genetics referral first / chromosome microarray / gene panel or exome / no test now with recheck as the child grows
 - *It depends on:* palate only or lip and palate, small jaw, heart or calcium problem, growth and development, family history, family wishes
 - *AI today:* Early research
@@ -1230,7 +1230,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Scan a lump or pit on the midline of a child's nose or brow before cutting it?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI first / MRI plus CT of the skull base / ultrasound first / no scan for a typical outer brow cyst
 - *It depends on:* midline or side, pit with hair, swelling with crying, past meningitis or infection, age, skin openings
 - *AI today:* Early research
@@ -1239,7 +1239,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Close, cover or leave a hole in the palate after cleft repair?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave it if no symptoms / dental plate over the hole / surgical re-repair with local tissue / tongue flap or other tissue for a large or repeat hole
 - *It depends on:* food or fluid through the nose, speech effect, hole size and site, age, planned bone graft, earlier repairs
 - *AI today:* Early research
@@ -1249,7 +1249,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Escalate from positioning to surgery for a small-jawed newborn's blocked airway?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* side or prone position with monitoring / nasal airway, palate plate or breathing support / jaw lengthening or tongue surgery / tracheostomy
 - *It depends on:* oxygen dips, carbon dioxide level, weight gain, sleep study, other airway narrowing on camera exam, syndrome
 - *AI today:* Early research
@@ -1259,7 +1259,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Fit a bone-conduction hearing band in infancy when one or both ear canals are closed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* headband device now / hearing and speech checks without a device / implant when older, placed clear of ear rebuilding / canal surgery later if anatomy allows
 - *It depends on:* one or both ears, hearing test by bone, inner ear function, speech progress, later ear rebuilding, family preference
 - *AI today:* Early research
@@ -1269,7 +1269,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Mold a baby's wide cleft lip and nose before repair, or go straight to lip surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* lip repair in the first months without molding / nose and gum molding or taping first / lip adhesion first for a very wide cleft
 - *It depends on:* cleft width, one or both sides, age in weeks, family ability to attend weekly visits, skin irritation, team experience
 - *AI today:* Early research
@@ -1279,7 +1279,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Mold a newborn's misshapen ear now, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start molding in the first weeks / recheck within a week for self-correction / ear surgery around school age if it bothers the child
 - *It depends on:* age in days or weeks, shape fold or missing tissue, change since birth, skin health, family ability to manage tape
 - *AI today:* Early research
@@ -1288,7 +1288,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate for nasal-sounding speech in a child after cleft palate repair, or continue therapy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* speech therapy and recheck / palate re-repair or lengthening / pharyngeal flap or sphincter surgery / speech appliance
 - *It depends on:* air escape on speech exam, palate movement on scope or video X-ray, gap size, age, sleep apnea, 22q11 deletion
 - *AI today:* Early research
@@ -1298,7 +1298,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Rebuild a child's missing outer ear with rib, a porous implant or a prosthesis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* rib cartilage in stages / porous implant with skin cover / removable prosthesis / no rebuilding
 - *It depends on:* age and chest size, hairline and skin quality, one or both ears, hearing plan, jaw surgery planned, child's own wish
 - *AI today:* Early research
@@ -1308,7 +1308,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Remove the adenoids in a child with a repaired or hidden cleft palate?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* try nasal steroid or breathing mask first / partial upper adenoid removal / full removal after speech review / tonsils alone
 - *It depends on:* sleep apnea severity, nasal speech, split uvula or palate notch, ear fluid, 22q11 deletion, nasal steroid trial
 - *AI today:* Early research
@@ -1318,7 +1318,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair a baby's cleft palate at about 6 months, or wait until about 12 months?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repair near 12 months / repair near 6 months / delay past 12 months until airway is safe
 - *It depends on:* airway obstruction or small jaw, weight gain, cleft width, syndrome, middle ear fluid, anesthesia risk
 - *AI today:* Early research
@@ -1328,7 +1328,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Go ahead with a baby's cleft lip repair this week after a cold or poor weight gain?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go ahead / Delay a few weeks / Admit for feeding help, then rebook
 - *It depends on:* weight trend, days since the cold, breathing noise or cough, blood count, other heart or airway problem, travel distance
 - *AI today:* Early research
@@ -1337,7 +1337,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Return a child to the operating room for bleeding or noisy breathing after palate repair?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* return now / nose airway, positioning and ICU / gentle pressure and close watch if bleeding is minor
 - *It depends on:* bleeding rate, oxygen level, small jaw or syndrome, tongue swelling, hours since surgery, blood count
 - *AI today:* Early research
@@ -1346,7 +1346,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟦 Who calls back a child who missed the yearly cleft team visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Coordinator phones and rebooks with transport help / Local clinic sees the child and reports / Ask the family doctor to reach the family
 - *It depends on:* age and next care step due, hearing or speech worry, surgery pending, transport or cost problem, new address, language
 - *AI today:* Human judgment
@@ -1360,7 +1360,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give blood-thinning shots after a tummy tuck or combined body surgery?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* leg compression and early walking / short course after surgery / extended course
 - *It depends on:* clot risk score, past clot or clotting disorder, estrogen use, operation length, bleeding risk
 - *AI today:* Validated tools
@@ -1369,7 +1369,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Who takes over a wound problem after cosmetic surgery done abroad?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospital admission today / Plastic surgery clinic within days / Primary care dressing visits with surgical advice
 - *It depends on:* fever or unstable signs, implant or filler used, records on hand, original surgeon reachable, insurance, culture results
 - *AI today:* Human judgment
@@ -1378,7 +1378,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Send special mycobacteria cultures for a wound that will not heal after cosmetic surgery abroad?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* tissue for mycobacteria and routine culture / drain and image deeper pockets with cultures / standard antibiotics and recheck in days if mild
 - *It depends on:* weeks since surgery, country and clinic, lumps along scars, failed standard antibiotics, implant or mesh left, immune status
 - *AI today:* Early research
@@ -1387,7 +1387,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Treat sudden low oxygen during liposuction or buttock fat grafting as fat embolism?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* stop surgery, resuscitate and call emergency transfer / add lipid emulsion for suspected local anesthetic toxicity / CT for lung clot once stable
 - *It depends on:* oxygen and carbon dioxide trace, blood pressure, fat injected into buttock, local anesthetic total, minutes since injection, heart rhythm
 - *AI today:* Early research
@@ -1397,7 +1397,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Do body contouring now after major weight loss, or wait?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for stable weight / correct nutrition then book / operate now for disabling skin fold / decline
 - *It depends on:* months of stable weight, body mass index, still losing on a GLP-1 drug, protein iron and vitamin levels, smoking or diabetes, rash or movement limits
 - *AI today:* Early research
@@ -1406,7 +1406,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Do this combined cosmetic operation in an office suite, or in hospital with an overnight stay?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* accredited outpatient facility same day / hospital with overnight monitoring / split into two operations
 - *It depends on:* planned operating time, liposuction volume, body mass index, sleep apnea, anesthesia risk class, clot risk score
 - *AI today:* Early research
@@ -1415,7 +1415,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Go ahead with a tummy tuck or facelift when the nicotine test is positive?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* postpone and retest / smaller operation with less skin lifted / decline / go ahead only after specific consent
 - *It depends on:* cigarettes, vape or patch use, test type and timing, skin flap size, past wound trouble, urgency, diabetes
 - *AI today:* Early research
@@ -1425,7 +1425,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* defer and refer to mental health / proceed after mental health review / decline surgery
 - *It depends on:* screening questionnaire result, distress out of proportion to defect, prior cosmetic procedures, mood and suicide risk, expectations
 - *AI today:* Validated tools
@@ -1436,7 +1436,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Agree to buttock enlargement with fat transfer, or steer to something else?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* fat above the muscle only with live ultrasound / smaller volume or two stages / buttock implant or lift / decline
 - *It depends on:* body mass index, fat available, ultrasound to keep fat above muscle, surgeon's daily case number, clot risk, state rules
 - *AI today:* Early research
@@ -1446,7 +1446,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Agree to cosmetic surgery requested by a healthy teenager?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* operate with teen assent and parent consent / wait until growth ends / mental health review first / decline
 - *It depends on:* growth of the body part finished, own wish or pressure from others, body image screen, real function problem, parent view, approved age for device
 - *AI today:* Human judgment
@@ -1455,7 +1455,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give cosmetic botulinum toxin in pregnancy, breastfeeding or nerve-muscle disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* postpone / decline and offer non-drug options / treat only after specialist advice
 - *It depends on:* pregnancy or feeding, myasthenia or motor nerve disease, other toxin doses in recent months, swallowing trouble, interacting drugs, reason for treatment
 - *AI today:* Early research
@@ -1464,7 +1464,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair separated belly muscles after pregnancy, or keep to core therapy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* core muscle therapy / muscle repair with tummy tuck / hernia repair with muscle repair / wait until family is complete
 - *It depends on:* gap width, hernia present, months since birth, future pregnancy plans, back pain or weakness, loose skin
 - *AI today:* Early research
@@ -1473,7 +1473,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which emergency step when skin blanches or sight changes after filler injection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* flood area with dissolving enzyme now / enzyme plus emergency eye and stroke transfer / urgent specialist transfer if filler cannot be dissolved
 - *It depends on:* vision, stroke signs, filler type, pain, skin color and refill, minutes since injection
 - *AI today:* Early research
@@ -1482,7 +1482,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Redo a disappointing nose shape within months of rhinoplasty, or wait about a year?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait and recheck / steroid injection for a swollen tip / early repair for infection or exposed graft / decline more surgery
 - *It depends on:* months since surgery, blocked breathing, swelling still settling, infection or graft showing, number of past operations, body image screen
 - *AI today:* Early research
@@ -1491,7 +1491,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Book cosmetic surgery at the first visit, or ask for a second visit first?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Book today / Second visit after time to think / Mental health review first / Decline surgery
 - *It depends on:* clear and stable goals, pressure from others, recent life crisis, risks understood, past repeat surgery, mood screen result
 - *AI today:* Human judgment
@@ -1500,7 +1500,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Add more dilute lidocaine during liposuction, or stop at the running total?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop at the limit / split into two sessions / finish under general anesthesia with less lidocaine / stop and treat if toxicity signs appear
 - *It depends on:* total given by body weight, liver disease, interacting drugs, body areas left, sedation level, early ringing ears or numb mouth
 - *AI today:* Early research
@@ -1510,7 +1510,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Reopen a facelift wound at once for new one-sided swelling and pain?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* open at bedside then operating room / operating room now / drain a small late collection by needle / control blood pressure and recheck in minutes
 - *It depends on:* rate of swelling, breathing or voice change, skin color, blood pressure, hours since surgery, blood thinner
 - *AI today:* Early research
@@ -1519,7 +1519,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Treat a drooping lid after cosmetic botulinum toxin, or look for another cause?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* wait for it to wear off / pressor eye drops / same-day nerve or muscle workup / emergency brain vessel scan for a large pupil or double vision
 - *It depends on:* days since injection, one or both sides, pupil size, double vision, swallowing or arm weakness, eye pressure or heart disease
 - *AI today:* Early research
@@ -1528,7 +1528,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which first treatment for a red lump at a filler site weeks or months later?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* culture and antibiotics, then enzyme / dissolve hyaluronic filler / steroid tablet or injection once infection is excluded / biopsy
 - *It depends on:* time since injection, filler type, warmth or pus, recent illness vaccine or dental work, many sites or one, immune suppression
 - *AI today:* Early research
@@ -1542,7 +1542,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 How often to recheck blood flow in a limb with a deep burn all the way around?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every hour / Every few hours / All the time by sensor plus hourly checks
 - *It depends on:* hours since burn, fluid rate, pulse by Doppler, hand or foot color, numbness or pain, oxygen sensor reading on the limb
 - *AI today:* Early research
@@ -1556,7 +1556,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Who gets the limited donor skin when stock is short today?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Largest open burn with no own skin first / Split stock between patients / Use a skin substitute for the smaller burn
 - *It depends on:* burn size still uncovered, own skin left to use, infection risk, substitute covers on hand, chance of survival, next delivery
 - *AI today:* Human judgment
@@ -1570,7 +1570,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Draw off fluid under a breast or tummy scar, or let it settle?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with a snug garment / Draw it off in clinic / Draw it off under ultrasound / Place a new drain
 - *It depends on:* size and tightness, redness or fever, implant underneath, weeks since surgery, refilling after past taps
 - *AI today:* Early research
@@ -1579,7 +1579,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Pull this breast or tummy tuck drain today, or leave it?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pull it today / Leave it and recheck in days / Pull one and leave one
 - *It depends on:* volume over two days, fluid color, days in place, redness at the site, dead space size, patient able to manage it
 - *AI today:* Early research
@@ -1593,7 +1593,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat a bent finger with collagenase, needle release or open surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch / collagenase injection / needle release / open surgery
 - *It depends on:* joint and angle, palpable cord, blood thinner, prior recurrence, tolerance of recovery time, hand function
 - *AI today:* Early research
@@ -1603,7 +1603,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat an early palm cord now, or wait until the finger bends further?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch and recheck / needle release or injection now / steroid injection for a painful lump / radiation for early advancing disease
 - *It depends on:* joint and angle, palm flat on table, speed of change, age at onset and family history, painful lumps, hand function
 - *AI today:* Early research
@@ -1612,7 +1612,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which treatment when a finger bends again after earlier Dupuytren treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch / repeat needle release or collagenase / repeat surgery with skin graft / joint fusion or amputation
 - *It depends on:* earlier treatment type, new cord or scar, joint stiffness, finger blood flow and feeling, skin shortage, hand function
 - *AI today:* Early research
@@ -1621,7 +1621,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat loss of finger bending after collagenase as a torn tendon?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* urgent ultrasound or MRI and hand surgeon review / explore and repair now / splint and re-examine within days as swelling settles
 - *It depends on:* active bending at each joint, sudden pop, swelling and pain, days since straightening, skin tear, ultrasound or MRI
 - *AI today:* Early research
@@ -1636,7 +1636,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Admit for heart monitoring after an electric shock with a normal first ECG?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* discharge with advice / observe for several hours / admit to monitored bed
 - *It depends on:* voltage, loss of consciousness, ECG, chest symptoms, burn depth, pregnancy or heart disease
 - *AI today:* Early research
@@ -1645,7 +1645,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 How to keep white phosphorus from reigniting in a burn before surgery?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* cover with soaked dressings and transfer / irrigate and pick out particles now / urgent surgical removal
 - *It depends on:* visible smoking particles, burn area, eye involvement, water supply, calcium and heart rhythm, time to surgery
 - *AI today:* Early research
@@ -1655,7 +1655,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which first cleaning for a chemical burn: water at once, brushing first or a special agent?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* copious water at once / brush off powder then water / phenol: special wipe agent plus water / poison center advice before metals get wet
 - *It depends on:* dry powder or liquid, chemical name, reacts with water, eye involvement, area covered, staff protection
 - *AI today:* Early research
@@ -1664,7 +1664,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Amputate early, or look again in a day, after a high-voltage limb burn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* remove dead muscle and look again / amputate now / vessel repair with early flap cover
 - *It depends on:* dead muscle at first release, pulses and blood flow scan, kidney injury and potassium, nerve function, sepsis, patient wishes
 - *AI today:* Early research
@@ -1673,7 +1673,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Give calcium by gel, injection or artery for a hydrofluoric acid burn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* calcium gel / gel then injection into the skin / infusion into an artery for fingers / intravenous calcium with heart monitoring
 - *It depends on:* acid strength, body site and area, pain after rinsing, minutes since contact, blood calcium and ECG, inhaled or swallowed
 - *AI today:* Early research
@@ -1683,7 +1683,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Open the arm compartments early after a high-voltage injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* surgical release now / hourly checks and pressure readings / release arm and carpal tunnel together
 - *It depends on:* compartment tightness, pain on stretch, pulse and sensation, urine color, creatine kinase, contact sites
 - *AI today:* Early research
@@ -1693,7 +1693,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Splint, operate early or wait after a child burns the corner of the mouth on a cord?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* mouth splint for months / early removal and repair / wait for scar to mature then repair
 - *It depends on:* depth and lip corner involved, days since burn, bleeding, tooth and jaw growth, splint tolerance, feeding
 - *AI today:* Early research
@@ -1702,7 +1702,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 What to add when urine turns dark after a high-voltage burn?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* more fluid to a higher urine target / urgent release and removal of dead muscle plus fluid / add bicarbonate or mannitol / kidney replacement
 - *It depends on:* urine color and output, creatine kinase, potassium, kidney function, limb tightness, acid level
 - *AI today:* Early research
@@ -1711,7 +1711,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Book later checks after a low-voltage shock with only a small burn?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* burn clinic follow-up / eye and nerve checks as well / no visit but written warning signs
 - *It depends on:* current path through head or chest, numbness, vision change, memory or mood change, pregnancy, burn depth
 - *AI today:* Early research
@@ -1726,7 +1726,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Offer upper eyelid surgery for skin that blocks the upper field of vision?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* upper lid skin removal / repair of the lid-lifting muscle / brow lift / no surgery
 - *It depends on:* visual field test with and without taping, lid edge height, brow position, dry eye, blood thinner, patient goals
 - *AI today:* Early research
@@ -1741,7 +1741,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Should the emergency team close this face cut, or call plastic surgery?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Close it now in the emergency department / Call plastic surgery tonight / Clean, cover and book surgery tomorrow
 - *It depends on:* lip border or eyelid edge crossed, tissue lost, nerve or duct signs, child able to stay still, hours since injury, wait for the surgeon
 - *AI today:* Early research
@@ -1750,7 +1750,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Take out face stitches today, or leave them a few more days?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take all out and tape / Take out every other stitch / Leave and recheck in days
 - *It depends on:* days since repair, face site, skin tension, edges holding, stitch marks, redness
 - *AI today:* Human judgment
@@ -1764,7 +1764,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give preventive antibiotics to an adult with a face fracture outside the lower jaw?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotic / antibiotic only around surgery / short course for a dirty open wound
 - *It depends on:* operation planned, open or contaminated wound, sinus back wall or spinal fluid leak, bite wound, weak immunity, hours since surgery
 - *AI today:* Early research
@@ -1774,7 +1774,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Explore a deep cheek cut tonight for a cut face nerve or saliva duct?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* clean now and repair in the operating room within days / explore tonight / close the skin when movement and duct are intact
 - *It depends on:* movement of each face area before numbing, cut site relative to eye corner, saliva in the wound, contamination, hours since injury
 - *AI today:* Early research
@@ -1783,7 +1783,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Close a child's dog bite to the face at the bedside or in the operating room?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* wash, close under sedation or local numbing, and give antibiotic / wash and repair in the operating room with antibiotic / leave open or delay when infected
 - *It depends on:* depth and tissue loss, eyelid, lip or nose edge, duct or nerve damage, age and cooperation, hours since bite, skull bone injury in an infant
 - *AI today:* Early research
@@ -1793,7 +1793,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Fix a broken cheekbone or arch, or leave it to heal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* no surgery with a soft diet and recheck / lift the arch through a small cut / open repair with plates
 - *It depends on:* face flattening after swelling, mouth opening, double vision, eye exam result, displacement on CT, days since injury
 - *AI today:* Early research
@@ -1802,7 +1802,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Reattach a torn-off ear, lip, nose or scalp with vessel repair, or cover it another way?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* vessel repair and reattachment / put a small piece back as a graft / close now and rebuild later / skin graft or flap cover
 - *It depends on:* part and size, usable vessels, clean cut or crush, cold and warm time, bite contamination, other injuries
 - *AI today:* Early research
@@ -1811,7 +1811,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair a child's orbital floor fracture today when the eye looks normal?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* surgery today / image and recheck same day / observe if eye moves fully
 - *It depends on:* upward gaze, nausea or slow heart rate, muscle caught on CT, double vision, hours since injury
 - *AI today:* Early research
@@ -1820,7 +1820,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair an adult's broken eye socket floor, and how soon?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch and re-examine after swelling settles / repair within about two weeks / urgent repair for a trapped muscle / delay repair until the injured eye is safe
 - *It depends on:* double vision near straight ahead, sunken eye, muscle trapped, slow heart rate or vomiting, break size on CT, eye injury
 - *AI today:* Early research
@@ -1829,7 +1829,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Watch, plate, fill or remove the frontal sinus after a forehead fracture?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch with repeat CT / plate the front wall / block or fill the sinus / open the sinus into the skull space with neurosurgery
 - *It depends on:* front or back wall broken, displacement, drainage path damaged, spinal fluid leak, brain injury, reliable follow-up
 - *AI today:* Early research
@@ -1838,7 +1838,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which breathing tube route when many face fractures need the teeth wired together?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* tube through the nose / tube brought out under the chin / tube by mouth behind the teeth / tracheostomy
 - *It depends on:* skull base fracture, nose fractures, missing teeth gap, expected days on a ventilator, neck injury, planned operations
 - *AI today:* Early research
@@ -1852,7 +1852,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Run tube feeds up to and through burn surgery, or stop them first?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Keep feeding through surgery / Stop a set time before / Stop now and make up the feed later
 - *It depends on:* breathing tube in place, feeding tube tip position, face-down or airway work planned, vomiting, blood pressure support, feeds missed so far
 - *AI today:* Early research
@@ -1861,7 +1861,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Raise, hold or lower the feeding target for this burn patient this week?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise the target / Keep it and fix missed feeds / Lower the target / Measure energy use first
 - *It depends on:* weight trend, measured energy use, burn still open, blood sugar, feeds truly delivered, stool output
 - *AI today:* Early research
@@ -1875,7 +1875,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Keep cooling this burn with running water, or stop now?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep cooling with running water / Stop, dry and wrap warm / Cool only the burn and warm the rest
 - *It depends on:* minutes cooled so far, time since the burn, burn size, body temperature, age, other injuries
 - *AI today:* Early research
@@ -1884,7 +1884,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Cover this burn with a dry sheet, clear film or a dressing before transfer?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clean dry sheet / Clear plastic film laid on / Long-wearing dressing the burn center agrees to
 - *It depends on:* burn size and depth, travel time, accepting burn center's wish, chemical on the skin, body temperature, face or hands burned
 - *AI today:* Early research
@@ -1898,7 +1898,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Book gender-related surgery for an adult now, or ask for more assessment first?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* book surgery / fix health risks first / ask for further mental health or team review / defer
 - *It depends on:* assessment letters, capacity and consent, time on hormones for this operation, uncontrolled mental illness, smoking and weight, insurer and state rules
 - *AI today:* Human judgment
@@ -1907,7 +1907,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Delay chest surgery for gender dysphoria in a person under 19?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* delay until at least 19 with mental health support / full team review without booking surgery / surgery case by case only where law, team and family agree
 - *It depends on:* age, state law, mental health review, patient and parent views, past treatment, functional distress
 - *AI today:* Human judgment
@@ -1917,7 +1917,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which chest operation for an adult who wants a flat male chest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* two long cuts with free nipple grafts / cut around the nipple / keep nipple on a tissue stalk / flat closure without nipples
 - *It depends on:* breast size and skin stretch, nipple position, wish for nipple feeling, scar history and keloid, smoking, wish for no nipples
 - *AI today:* Early research
@@ -1926,7 +1926,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which genital operation for a transgender woman seeking surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* full-depth vagina with genital skin / belly lining or bowel for depth / vulva without a canal / testis removal alone
 - *It depends on:* wish for vaginal sex, genital skin available after puberty blockers, hair removal done, past pelvic surgery or radiation, able to dilate for life, fertility wishes
 - *AI today:* Early research
@@ -1935,7 +1935,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair a urine leak or narrowing after penis construction now, or divert and wait?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* bladder tube and wait for healing / stretch or cut the narrowing / staged open repair / permanent opening behind the scrotum
 - *It depends on:* unable to pass urine or infection, weeks since surgery, leak site and size, narrowing on dye study, flap blood supply, wish to stand to urinate
 - *AI today:* Early research
@@ -1949,7 +1949,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Explore the knuckle joint after a cut from punching someone's mouth?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* formal washout / bedside exploration, antibiotics and next-day check / antibiotics and splint with next-day check if joint is sealed
 - *It depends on:* joint capsule view in fist position, hours since injury, swelling, X-ray, tendon function, immune status
 - *AI today:* Early research
@@ -1959,7 +1959,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Take tissue for special cultures from a slow, lumpy hand infection after a fish tank or garden injury?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* biopsy for mycobacteria and fungus before new drugs / start a likely drug after sampling / surgical clearing of the tendon lining with cultures
 - *It depends on:* weeks of symptoms, water, fish or plant exposure, failed antibiotics, tendon or joint swelling, steroid shots or weak immunity
 - *AI today:* Early research
@@ -1968,7 +1968,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat a painful, blistered fingertip as herpes instead of an abscess?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* swab, cover and start an antiviral without cutting / drain because pus is confirmed deep in the pad / swab and recheck next day
 - *It depends on:* grouped clear blisters, soft or tense finger pad, mouth or genital sores, thumb sucking or health work, earlier episodes, weak immunity
 - *AI today:* Early research
@@ -1977,7 +1977,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Drain a red, swollen nail fold or finger pad, or start with soaks and antibiotics?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* warm soaks with or without antibiotic / lift the nail fold and drain / open the finger pad and culture
 - *It depends on:* pus or fluctuation, tense throbbing finger pad, hours to days of symptoms, diabetes or weak immunity, blisters suggesting herpes, tendon sheath signs
 - *AI today:* Early research
@@ -1986,7 +1986,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Take a hand with deep palm or web space swelling to surgery tonight, or scan first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* drain in the operating room tonight / urgent ultrasound, CT or MRI, then decide tonight / antibiotics with repeat exam within hours if no pus
 - *It depends on:* lost palm hollow or fingers held apart, pain on finger motion, fever or shock, hours of symptoms, diabetes, drug injection
 - *AI today:* Early research
@@ -2000,7 +2000,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Take a paint or grease injection injury of the finger straight to surgery?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* urgent wide opening and washout / immediate hand surgeon review with imaging / observe in hospital if only air or clean water
 - *It depends on:* material injected, pressure, hours since injury, spread on X-ray, blood flow, pain
 - *AI today:* Early research
@@ -2009,7 +2009,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Treat this injured hand or wrist X-ray as a fracture or dislocation?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* splint and refer / splint and repeat or add views / treat as soft tissue injury
 - *It depends on:* image quality and views, site of tenderness, deformity, age and growth plates, injury force
 - *AI today:* Authorized product, such as Rayvolve
@@ -2019,7 +2019,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Explore a child's crushed fingertip when the nail is lifted off its fold?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* formal washout, fracture reduction, nail bed repair and antibiotic / bedside washout and repair with splint and antibiotic / splint and close review if skin intact
 - *It depends on:* growth plate fracture, nail position, bleeding at the fold, age, hours since injury, contamination
 - *AI today:* Early research
@@ -2028,7 +2028,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Fix this broken finger or hand bone with surgery, or splint it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* splint or buddy tape / wires through the skin / plate or screws
 - *It depends on:* finger rotation, shortening and angle, joint surface step, open wound, stability after reduction, job needs
 - *AI today:* Early research
@@ -2037,7 +2037,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Rebuild a lost thumb with a toe, or by another method?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* toe-to-thumb transfer / deepen the web or lengthen the bone / move the index finger to the thumb position / prosthesis or no surgery
 - *It depends on:* level of loss, base joint present, other fingers, blood vessels and smoking, job and hobbies, view on losing a toe
 - *AI today:* Early research
@@ -2046,7 +2046,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Repair a cut finger flexor tendon now, or rebuild it later?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repair within the first one to two weeks / rebuild with a graft, often in stages / leave alone or fuse the end joint when only the deep tendon is cut
 - *It depends on:* days since injury, how far the tendon end has pulled back, contamination, nerve or artery cut, finger motion, ability to attend therapy
 - *AI today:* Early research
@@ -2055,7 +2055,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Replant this amputated finger, or close the stump?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* replant / close the stump / local flap or graft cover
 - *It depends on:* which finger and level, cut or crush, cold and warm time, smoking, age, job and wishes
 - *AI today:* Early research
@@ -2065,7 +2065,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Splint or explore a middle knuckle that cannot straighten fully after a cut or jam?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* splint the middle joint straight for weeks / open repair of the tendon slip / splint and re-examine within a week if unclear
 - *It depends on:* open or closed injury, active straightening against resistance, bone fragment, days since injury, stiffness, ultrasound result
 - *AI today:* Early research
@@ -2074,7 +2074,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Splint or operate on a fingertip that droops after a mallet injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* full-time splint for weeks / pin or fix the joint / repair an open tendon cut / accept the droop when late and painless
 - *It depends on:* joint alignment on side X-ray, bone fragment size, open or closed injury, days since injury, ability to wear a splint, open growth plate
 - *AI today:* Early research
@@ -2083,7 +2083,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Splint or repair a torn ligament at the inner base of the thumb?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* splint or cast for weeks / surgical repair / ultrasound or MRI first when unclear / ligament rebuild or joint fusion when late
 - *It depends on:* side-to-side looseness compared with other thumb, firm end point, bone fragment, ligament trapped on ultrasound or MRI, weeks since injury, job
 - *AI today:* Early research
@@ -2093,7 +2093,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which operation for a scaphoid fracture that has not healed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* screw alone if stable / bone graft plus screw / graft with its own blood supply / partial wrist fusion or bone removal for arthritis
 - *It depends on:* months since injury, fracture site, blood supply on MRI, bone collapse on CT, wrist arthritis, smoking
 - *AI today:* Early research
@@ -2102,7 +2102,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which treatment for a fracture-dislocation of the finger's middle joint?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* splint that blocks full straightening with early motion / dynamic traction or pins / screws or plate / joint surface graft from the wrist
 - *It depends on:* share of joint surface broken, joint stable when bent, days since injury, X-ray alignment, hand demands
 - *AI today:* Early research
@@ -2111,7 +2111,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which parts to rebuild first when a saw has cut several fingers?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* thumb first, then the best remaining parts / move a usable part to the thumb position / replant some and close other stumps / close all stumps
 - *It depends on:* thumb involved, number and level of cuts, cut or crush, condition of each part, cold time, other injuries
 - *AI today:* Early research
@@ -2121,7 +2121,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Explore a repaired flexor tendon that has stopped moving the finger, or continue therapy?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent scan and repeat repair if ruptured / continue therapy and review scar release after months / staged graft or joint fusion
 - *It depends on:* days since repair, sudden pop or slow loss, passive motion, ultrasound or MRI result, infection signs, therapy attendance
 - *AI today:* Early research
@@ -2130,7 +2130,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Return to surgery tonight for a replanted finger that turns pale or purple?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* loosen dressings and stitches, then recheck within the hour / return now to redo the artery or vein / leeches with antibiotic cover for a blocked vein / amputate if beyond rescue
 - *It depends on:* color and refill, skin temperature trend, hours since surgery, bleeding on pinprick, blood pressure and spasm, vessel quality
 - *AI today:* Early research
@@ -2139,7 +2139,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Start active finger motion in the first days after flexor tendon repair, or keep it passive?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* early active motion with a therapist / early passive motion / full splinting for several weeks
 - *It depends on:* repair strength, days since surgery, bone or nerve repair, age and ability to follow a program, swelling, therapist access
 - *AI today:* Early research
@@ -2149,7 +2149,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Stop the hand splint now after finger tendon repair, or keep it on?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop day and night / Night and risky tasks only / Keep it on full time and review in a week
 - *It depends on:* weeks since repair, which tendon and where, repair strength, stiffness, missed therapy, job demands
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which first treatment when a drug is injected into a hand or arm artery by mistake?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* blood thinner, pain relief and limb raised, with vascular call / clot-dissolving or vessel-opening drug by catheter / open compartments now if tight
 - *It depends on:* minutes to hours since injection, substance, finger color and feeling, compartment tightness, bleeding risk, catheter still in place
 - *AI today:* Early research
@@ -2172,7 +2172,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Scan a firm finger lump before removing it, or go straight to surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray plus ultrasound / MRI before surgery / remove without a scan when small and typical / needle or open biopsy first if worrying
 - *It depends on:* growth speed, pain and cold sensitivity, joint or tendon attachment, shines through with light, X-ray change, skin change
 - *AI today:* Early research
@@ -2182,7 +2182,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which blood flow test for a cold, white finger with a sore that will not heal?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* finger pressures and ultrasound / CT angiography / catheter angiography with treatment ready / emergency vascular surgeon first when threatened
 - *It depends on:* one or many fingers, pulses and hand refill test, vibrating tools or palm trauma, smoking, autoimmune disease or dialysis fistula, hours since onset
 - *AI today:* Early research
@@ -2191,7 +2191,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Add botulinum toxin or hand artery surgery when finger sores persist despite drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* botulinum toxin injections / cut the nerves around the arteries / bypass a blocked segment / limited removal of dead tissue
 - *It depends on:* cause of poor flow, blocked artery on angiogram, drugs tried, infection or dead tissue, pain, smoking
 - *AI today:* Early research
@@ -2200,7 +2200,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on a clotted palm artery from repeated hand blows, or treat with drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop the trauma and start artery drugs / clot-dissolving drug through a catheter / remove the segment with or without a vein graft
 - *It depends on:* finger color and sores, other hand arteries open, bulge in the artery, days since onset, bleeding risk, job and smoking
 - *AI today:* Early research
@@ -2209,7 +2209,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Scrape out a benign finger bone tumor now, or let the fracture through it heal first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* splint, let it heal, then scrape out / scrape out and fix now / watch with X-rays if small and painless / biopsy first if features worry
 - *It depends on:* fracture present and aligned, tumor size, cortex thinning, pain, many tumors, worrying X-ray features
 - *AI today:* Early research
@@ -2223,7 +2223,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Refer an infant's misshapen head as possible fused skull sutures, or treat as positional?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* repositioning and physical therapy / helmet referral / craniofacial referral within weeks
 - *It depends on:* head shape from above, ear and forehead position, ridge over a suture, age in months, neck tightness, head growth curve
 - *AI today:* Early research
@@ -2232,7 +2232,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Order a scan for suspected fused skull sutures, or refer on the exam alone?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* refer without a scan / ultrasound of the sutures / low-dose CT requested by the craniofacial team
 - *It depends on:* typical head shape and ridge, age, more than one suture, pressure signs, surgeon preference, radiation and sedation
 - *AI today:* Early research
@@ -2242,7 +2242,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Fit a helmet, or keep repositioning, for a baby's positional flat head?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repositioning and physical therapy / helmet in the window of fast growth / recheck measurements in one to two months
 - *It depends on:* age in months, measured asymmetry, change after repositioning and therapy, neck tightness, prematurity, family view on daily wear
 - *AI today:* Validated tools
@@ -2252,7 +2252,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which blood-saving plan for a baby's skull suture surgery?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* tranexamic acid during surgery / tranexamic acid plus iron or erythropoietin before surgery / cross-matched donor blood alone / blood recovery device added
 - *It depends on:* weight and age, starting blood count, open or endoscopic operation, clotting or seizure history, syndrome, family views on transfusion
 - *AI today:* Early research
@@ -2261,7 +2261,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 How to check for raised brain pressure in a child with fused sutures before or after surgery?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* eye nerve exam on a set schedule / eye scan or visual electrical test when exam is hard / pressure monitor overnight / urgent scan and neurosurgeon when symptoms appear
 - *It depends on:* headache or behavior change, optic nerve swelling, head growth curve, syndrome or many sutures, age, earlier skull surgery
 - *AI today:* Early research
@@ -2276,7 +2276,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Cover an open shin fracture with a flap within days, or keep cleaning and wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* flap cover within about a week / more washouts with a vacuum dressing first / local flap or graft if small / discuss amputation
 - *It depends on:* exposed bone or metal, wound size, days since injury, contamination, artery injury on CT angiogram, patient stability
 - *AI today:* Early research
@@ -2291,7 +2291,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Join lymph channels to veins during lymph node removal to prevent swelling?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* no preventive surgery and measure limb regularly / preventive joining in same operation / spare mapped arm channels only
 - *It depends on:* armpit or groin nodes, planned node radiation, body mass index, breast cancer melanoma or squamous cancer, dye mapping, microsurgeon available
 - *AI today:* Early research
@@ -2301,7 +2301,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer debulking surgery for leg swelling in severe obesity, or treat weight first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* weight-loss drug or surgery first plus compression / remove the mass now for disabling size / compression alone
 - *It depends on:* body mass index, lymph scan, giant thigh fold or walking limits, repeated skin infection, sleep apnea and heart disease, weight treatment tried
 - *AI today:* Early research
@@ -2310,7 +2310,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer liposuction for painful, uneven leg fat thought to be lipedema?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* compression and exercise / treat weight and vein disease first / staged liposuction / combine liposuction with ongoing compression
 - *It depends on:* pain and easy bruising, feet spared, body mass index, vein or lymph disease, compression and exercise tried, insurer rule
 - *AI today:* Early research
@@ -2320,7 +2320,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer lymphedema surgery when compression therapy no longer improves the limb?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue compression therapy / lymph-to-vein bypass / lymph node transfer / liposuction with lifelong compression
 - *It depends on:* pitting or firm fat-heavy swelling, dye mapping of lymph channels, cellulitis episodes, compression use, body mass index, cancer status
 - *AI today:* Early research
@@ -2330,7 +2330,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Start compression when arm measures rise after lymph node surgery but no swelling shows?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* compression sleeve now with recheck / repeat measurement in weeks / refer to lymphedema therapist
 - *It depends on:* bioimpedance change from baseline, arm volume change, nodes removed, radiation to nodes, body mass index, heaviness or tightness
 - *AI today:* Validated tools
@@ -2339,7 +2339,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟦 Does this patient qualify for new compression garments under Medicare now?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Order now / Measure again and fix the records first / Wait until the next due date
 - *It depends on:* diagnosis on record, date of last set, size change, garments worn out, day and night type, prescription signed
 - *AI today:* Early research
@@ -2353,7 +2353,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Send a burned patient with other injuries to a trauma center or a burn center first?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* trauma center first then burn center / burn center first / one center that does both / nearest hospital to stabilize
 - *It depends on:* bleeding or low blood pressure, head or chest injury, burn size, smoke injury, distance to each center, combined center nearby
 - *AI today:* Early research
@@ -2363,7 +2363,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Transfer this burn to a burn center now, or treat locally with remote burn advice?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* transfer now / treat locally with same-day photo review / book burn clinic within days
 - *It depends on:* burn size and depth, face hands feet or genital burns, smoke, electrical or chemical injury, other trauma, age and other illness, distance
 - *AI today:* Early research
@@ -2374,7 +2374,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which burned patients get burn beds first when a disaster fills every burn center?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* burn center now / delayed burn center transfer with local care / outpatient care / comfort-focused care
 - *It depends on:* burn size, age, smoke injury, other injuries, beds and staff, chance of survival
 - *AI today:* Validated tools
@@ -2384,7 +2384,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer comfort-focused care instead of full treatment for a burn that few survive?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* full treatment / time-limited trial with set review / comfort-focused care
 - *It depends on:* age, burn size, smoke injury, frailty and organ disease, other injuries, known wishes, family views
 - *AI today:* Validated tools
@@ -2394,7 +2394,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Trust the referring team's burn size estimate, or re-map it before setting fluids?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* re-map on a body chart now / start on the estimate and re-map on arrival / use image-based mapping plus exam
 - *It depends on:* areas of simple redness, body shape, child body proportions, wound photos, gap between estimates
 - *AI today:* Early research
@@ -2403,7 +2403,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Admit a mid-size burn to intensive care, or to the burn ward?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* intensive care / step-down bed with hourly checks / burn ward with set triggers to move up
 - *It depends on:* burn size and depth, age and frailty, smoke injury, hourly fluid needs, heart or lung disease, ward nurse staffing
 - *AI today:* Early research
@@ -2412,7 +2412,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate early on a frail older adult's deep burn, or choose smaller surgery or dressings?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* early full removal and graft / smaller staged operations / dressings and let it heal slowly / comfort-focused care
 - *It depends on:* frailty score before injury, age, burn size and depth, smoke injury, heart lung or kidney disease, patient goals
 - *AI today:* Validated tools
@@ -2422,7 +2422,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Add albumin to salt solution during the first day of burn resuscitation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add albumin early / add only if fluid needs climb / stay with salt solution alone
 - *It depends on:* burn size, projected total fluid, urine output, hours since burn, smoke injury, swelling
 - *AI today:* Early research
@@ -2432,7 +2432,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Deliver the baby now, or continue the pregnancy, after a large burn in late pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue with fetal monitoring / steroids and planned early delivery / deliver now
 - *It depends on:* weeks of pregnancy, burn size, smoke injury and oxygen, fetal heart tracing, shock or sepsis, labor
 - *AI today:* Early research
@@ -2442,7 +2442,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Do an escharotomy now for a deep burn that wraps around a limb or the chest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* escharotomy now / elevate and recheck hourly / discuss by video then cut before transfer
 - *It depends on:* fingertip Doppler signal, tightness, ventilator pressures, burn depth, hours since burn, time to burn center
 - *AI today:* Early research
@@ -2452,7 +2452,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give propranolol to calm the racing heart and muscle loss after a large burn?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* start and adjust to heart rate / wait until resuscitation is over / do not give
 - *It depends on:* burn size, age, days since burn, blood pressure and vasopressor use, asthma or heart block, sepsis
 - *AI today:* Early research
@@ -2461,7 +2461,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Replace oxandrolone with another muscle-building drug in a wasting burn patient?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* feeding, exercise and beta blocker without a hormone / testosterone if the level is low / no new drug and recheck weight
 - *It depends on:* burn size, weeks since burn, sex and testosterone level, liver tests, prostate or breast cancer, nutrition and exercise progress
 - *AI today:* Early research
@@ -2471,7 +2471,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Start tube feeding within hours of a large burn, or let the patient try to eat?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* small-bowel or stomach tube feeding within hours / eat with supplements and count calories / wait until shock settles
 - *It depends on:* burn size, ventilator, vasopressor dose, bowel function, usual nutrition, ability to meet needs by mouth
 - *AI today:* Early research
@@ -2480,7 +2480,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which rescue when a burned patient stays in shock despite far more fluid than planned?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Albumin or plasma / Vasopressor after heart ultrasound / Treat the cause, such as high belly pressure, tight burns, cyanide or bleeding / Kidney replacement or blood filtering
 - *It depends on:* total fluid so far, albumin already given, blood pressure, heart function on ultrasound, bladder pressure, missed bleeding or cyanide poisoning
 - *AI today:* Early research
@@ -2490,7 +2490,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which body area should be cut and grafted first in a very large burn?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Largest flat areas first to shrink the wound / Hands, face or joints first / Infected area first
 - *It depends on:* burn depth by area, infected areas, hands and eyelids involved, line and breathing tube sites, skin available, patient's stability
 - *AI today:* Early research
@@ -2499,7 +2499,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Change the hourly fluid rate when urine output is off target in the first day?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* lower the rate / raise the rate / hold the rate and recheck in an hour / add albumin instead of more fluid
 - *It depends on:* hourly urine output, burn size, hours since burn, total fluid so far, lactate trend, heart or kidney disease
 - *AI today:* Authorized product, such as Burn Navigator
@@ -2510,7 +2510,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give early burn fluids by vein, or by mouth or feeding tube, for a moderate-size burn?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* intravenous fluid / drinks or tube fluid with hourly urine checks / both together
 - *It depends on:* burn size, alertness and vomiting, blood pressure, intravenous access and supplies, age, time to burn center
 - *AI today:* Early research
@@ -2519,7 +2519,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Raise the dose of clot-preventing shots in a patient with a large burn?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* standard dose / higher or weight-based dose with blood level checks / compression devices alone while bleeding risk is high
 - *It depends on:* burn size, weight, kidney function, anti-Xa blood level, planned surgery or bleeding, central lines
 - *AI today:* Early research
@@ -2529,7 +2529,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Start burn fluids with a lower-volume or a higher-volume formula?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* lower-volume formula then hourly adjustment / higher-volume formula then hourly adjustment / military quick-rate rule then hourly adjustment
 - *It depends on:* burn size, measured or pre-burn weight, obesity, hours since burn, high-voltage or smoke injury, heart or kidney disease
 - *AI today:* Early research
@@ -2539,7 +2539,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which pain plan for an adult's daily burn dressing changes?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* opioid plus acetaminophen before care / add ketamine or a nerve block / add anxiety drug or distraction methods / change to a long-wearing dressing
 - *It depends on:* pain at rest and with care, opioid tolerance or use disorder, kidney function and age, airway status, dressing size, anxiety
 - *AI today:* Early research
@@ -2549,7 +2549,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Check eye pressure during fluid resuscitation of a patient with a burned, swollen face?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* check now and repeat over the first day / urgent eye team review / release tight lids at once if pressure is high or vision is threatened
 - *It depends on:* burn size, deep face burn, total fluid and albumin, bulging or tight lids, pupil response, hours since burn
 - *AI today:* Early research
@@ -2559,7 +2559,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Open the abdomen when bladder pressure climbs during burn resuscitation?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* cut fluids and deepen sedation / release trunk burns / drain fluid by catheter / open the abdomen
 - *It depends on:* bladder pressure trend, urine output, ventilator pressures, total fluid given, trunk burns, response to sedation
 - *AI today:* Early research
@@ -2569,7 +2569,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Transfuse red cells at a low or a higher hemoglobin level in a burned adult?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* wait for the low threshold / transfuse earlier for heart disease or active bleeding / limit blood draws and add iron before transfusing
 - *It depends on:* hemoglobin trend, burn size, active or expected surgical bleeding, heart disease, shock or low oxygen, patient beliefs
 - *AI today:* Early research
@@ -2579,7 +2579,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Move to comfort care when a large burn stays open after weeks of full treatment?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* continue full treatment / continue with a set review date / no new organ support / comfort-focused care
 - *It depends on:* open area left, organs failing, repeated infections, donor skin left, known wishes, family view
 - *AI today:* Human judgment
@@ -2593,7 +2593,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer a long free flap operation to a frail older adult, or choose simpler cover?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* free flap after fitness is improved / local or regional flap / skin graft or dermal template / dressings or prosthesis
 - *It depends on:* frailty score, heart and lung disease, nutrition and muscle mass, walking and self-care, what the flap would restore, patient goals
 - *AI today:* Early research
@@ -2602,7 +2602,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer a hand transplant, or prostheses, after loss of both hands?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* prostheses and therapy / transplant center assessment / nerve and muscle surgery for better prosthesis control
 - *It depends on:* both hands or one, prosthesis trial, infection or cancer history, kidney function, drug-taking reliability, support and goals
 - *AI today:* Early research
@@ -2611,7 +2611,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which flap to rebuild a jaw after cancer or radiation bone death?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leg bone flap / shoulder blade or hip bone flap / plate with soft tissue flap / no bone rebuild
 - *It depends on:* length and site of bone loss, leg artery scan, skin and lining lost, wish for dental implants, frailty and outlook, past neck surgery or radiation
 - *AI today:* Early research
@@ -2620,7 +2620,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer a face transplant, or more standard operations, after severe facial loss?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* more standard flaps / prosthesis / transplant center assessment / no further surgery
 - *It depends on:* eyelid lip and nose function lost, earlier repairs, cancer or infection history, kidney function, mental health and support, reliability with lifelong drugs
 - *AI today:* Early research
@@ -2629,7 +2629,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Add aspirin or a heparin drip to keep a free flap open?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* preventive heparin alone / add aspirin / heparin infusion after a revised clot
 - *It depends on:* clot found during surgery, vessel quality, preventive heparin already given, drain output and hemoglobin, head and neck or breast site, kidney function
 - *AI today:* Early research
@@ -2638,7 +2638,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which clot plan for a free flap in a patient with past clots or a clotting disorder?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard preventive heparin / full-dose or infusion heparin with hematology / choose a flap without vessel joining / delay surgery
 - *It depends on:* clot type and date, clotting disorder found, current blood thinner, bleeding risk, estrogen or tamoxifen use, non-free-flap choice
 - *AI today:* Early research
@@ -2647,7 +2647,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Give a vasopressor or more fluid for low blood pressure after free flap surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluid bolus / low-dose vasopressor / check for bleeding and transfuse / reduce epidural or sedation
 - *It depends on:* blood pressure trend, urine output, fluid balance, hemoglobin and drain output, flap signal, epidural or sedation
 - *AI today:* Early research
@@ -2656,7 +2656,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Take a free flap back to surgery when its color or signal changes?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* return to surgery now / release stitches and recheck in minutes / fix position and pressure then recheck in minutes
 - *It depends on:* color and refill, Doppler or oxygen trend, hours since surgery, swelling, blood pressure, dressing or position
 - *AI today:* Early research
@@ -2666,7 +2666,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Use leeches for a blue congested flap or replanted finger when no vein can be repaired?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* return to surgery for vein revision / medicinal leeches with antibiotic and blood counts / release stitches and elevate
 - *It depends on:* refill speed and color, findings at re-exploration, hemoglobin, transfusion consent, antibiotic cover, days since surgery
 - *AI today:* Early research
@@ -2675,7 +2675,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which cover after a free flap has died?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* clean up and second free flap / local or regional flap / skin graft, vacuum dressing or slow healing / amputation or implant removal
 - *It depends on:* reason for failure, exposed bone vessel or implant, infection, vessels left, fitness and nutrition, cancer treatment date
 - *AI today:* Early research
@@ -2684,7 +2684,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Keep a free flap patient in intensive care overnight, or send to a trained ward?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* intensive care / step-down unit / ward with trained flap nurses
 - *It depends on:* flap site, airway swelling or tracheostomy, heart and lung disease, bleeding or low pressure, nurse skill in flap checks, operation length
 - *AI today:* Early research
@@ -2694,7 +2694,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Space out hourly flap checks after the first days, or keep them hourly?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* space out checks / keep hourly checks / rely on a continuous monitor with fewer bedside checks
 - *It depends on:* days since surgery, earlier flap trouble, flap visible or buried, vessel quality, clotting disorder, monitor signal stable
 - *AI today:* Early research
@@ -2703,7 +2703,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Call the surgeon now when the flap's Doppler sound is faint, or recheck first?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the surgeon now / A second nurse checks at once, then call / Recheck in minutes after fixing the probe
 - *It depends on:* color and warmth, refill speed, swelling or firmness, hours since surgery, probe position and battery, neck or limb position
 - *AI today:* Early research
@@ -2712,7 +2712,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Let a patient lower the leg for the first time after a leg flap today?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start short timed sessions today / Wait another day or two / Stop and raise the leg, then retry tomorrow
 - *It depends on:* days since surgery, flap color when lowered, swelling, vein join used, bone fixation, wrap available
 - *AI today:* Early research
@@ -2726,7 +2726,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟦 Is this patient likely enough to miss burn follow-up to set up extra help now?**
 
-- *When:* Hand over and follow up · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Hand over and follow up · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Book a ride or local nurse / Video visits with photos / Usual booking with reminders
 - *It depends on:* distance and transport, housing, past missed visits, phone and language, drug or alcohol use, helper at home
 - *AI today:* Early research
@@ -2740,7 +2740,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which test first for an adult's limp arm after a high-energy crash?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI of the neck and arm nerves / CT myelogram when root tearing is likely or MRI is unclear / nerve tests at three to four weeks plus MRI
 - *It depends on:* days since injury, which muscles work, eyelid droop, neck injury, metal implants, pulse
 - *AI today:* Early research
@@ -2749,7 +2749,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Bridge this nerve gap with the patient's own nerve, donor nerve or a tube?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* own nerve graft / processed donor nerve / tube for a short sensory gap / nerve transfer instead when the gap is long or late
 - *It depends on:* gap length, sensory or motor nerve, wound bed, donor site cost, age, time since injury and distance to muscle
 - *AI today:* Early research
@@ -2759,7 +2759,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Explore a numb or weak hand after a clean cut now, or wait for recovery?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* explore within days / nerve ultrasound first when loss is partial or unclear / hand clinic recheck within a week when feeling is only dulled
 - *It depends on:* depth and site of cut, exact feeling and movement lost, tendon or artery injury, days since injury, glass or knife, reliable exam
 - *AI today:* Early research
@@ -2768,7 +2768,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Nerve graft, nerve transfer or tendon transfer for a high arm nerve injury months later?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* graft at the injury site / nerve transfer close to the muscle / tendon transfer / therapy and splints alone
 - *It depends on:* months since injury, distance from injury to muscle, healthy donor nerves, muscle signals on needle test, joint stiffness, age
 - *AI today:* Early research
@@ -2778,7 +2778,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate early on an adult's arm nerves torn near the neck, or wait for recovery?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* surgery within weeks when roots are torn / repeat exams for about three months, then surgery / explore now for a sharp open wound / tendon or muscle transfer when late
 - *It depends on:* root tearing on scan, open or stretch injury, weeks since injury, recovery on repeat exams, needle test, other injuries
 - *AI today:* Early research
@@ -2787,7 +2787,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate on a baby's birth-related arm weakness, or keep watching?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* therapy and monthly exam / image and refer to a nerve surgeon now / nerve graft or transfer surgery
 - *It depends on:* age in months, elbow and wrist movement, hand function, eyelid droop, recovery trend
 - *AI today:* Validated tools
@@ -2796,7 +2796,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Release or move shoulder muscles in a child whose arm stays stiff after a birth nerve injury?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stretching and splints / botulinum toxin with a cast / tendon release or transfer / bone rotation surgery in an older child
 - *It depends on:* age, outward rotation, joint shape on MRI or ultrasound, hand-to-mouth function, therapy so far, muscle strength
 - *AI today:* Early research
@@ -2805,7 +2805,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Release the ulnar nerve at the elbow in place, or move it forward?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* night splint and activity change / release in place / release and move the nerve forward / trim the bony bump
 - *It depends on:* nerve slipping over the bone on bending, hand muscle wasting, nerve test result, earlier surgery, elbow deformity or arthritis, months of symptoms
 - *AI today:* Early research
@@ -2815,7 +2815,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Which treatment for a painful nerve lump in an amputation stump?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* nerve block with drug and socket changes / move the nerve end into a muscle nerve / wrap or bury the nerve end in muscle / nerve stimulator
 - *It depends on:* pain at one tender point, relief from a nerve block, socket fit, phantom pain, drugs tried, fitness for surgery
 - *AI today:* Early research
@@ -2825,7 +2825,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer nerve release surgery for chronic migraine that persists despite preventive drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* more drug treatment with neurology / test nerve block first / nerve release surgery / no surgery
 - *It depends on:* neurologist-confirmed diagnosis, headache days per month, one fixed trigger site, relief from nerve block or toxin, drugs tried, medication overuse
 - *AI today:* Early research
@@ -2834,7 +2834,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Re-explore tonight for numbness or weakness found just after hand or arm surgery?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* loosen dressings and recheck once the block wears off / return to surgery tonight / urgent ultrasound, then explore within days
 - *It depends on:* nerve block still active, tight dressing or swelling, exact nerve lost, nerve seen intact at surgery, severe pain, pulse
 - *AI today:* Early research
@@ -2848,7 +2848,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Call an ambulance from the office surgery suite, or keep watching the patient?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the ambulance now / Treat and recheck in minutes with set limits / Arrange direct hospital admission today
 - *It depends on:* oxygen and blood pressure, alertness, bleeding or swelling, numbing drug dose given, staff and kit on site, hospital distance
 - *AI today:* Human judgment
@@ -2862,7 +2862,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Is this patient's permission good enough to post or teach with the photos?**
 
-- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Hand over and follow up · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use as agreed / Ask again with a clear form / Keep only in the medical record
 - *It depends on:* signed form wording, face or tattoo visible, child or adult, sedated when asked, place of use, permission withdrawn
 - *AI today:* Human judgment
@@ -2876,7 +2876,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Divert stool with a colostomy before a flap near the anus?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* better bowel program first / colostomy then flap / flap without diversion / colostomy for care and comfort without flap
 - *It depends on:* wound soiling, bowel program results, distance from anus, spinal cord injury level, past flap failure, patient wishes and life expectancy
 - *AI today:* Early research
@@ -2885,7 +2885,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Offer flap surgery for a deep pelvic pressure wound, or keep to dressings?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* dressings and pressure relief / fix risks then flap / debride and stage flap
 - *It depends on:* bone infection, nutrition, spasm control, smoking, turning support, prior recurrence
 - *AI today:* Early research
@@ -2896,7 +2896,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which step when a pressure wound flap opens or breaks down?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* off-load and dress / return to surgery to clean and move flap again / treat bone infection then new flap / stop at long-term dressings
 - *It depends on:* days since surgery, blood or infection, bone infection on sample, sitting or shear, spasm and nutrition, tissue left for another flap
 - *AI today:* Early research
@@ -2905,7 +2905,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 When may a patient start sitting again after a pressure wound flap?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start short timed sitting today / Wait another week flat / Go back to bed rest and call the surgeon
 - *It depends on:* weeks since surgery, wound edges dry and closed, skin color after a short sit, muscle spasm, cushion and bed on hand
 - *AI today:* Early research
@@ -2919,7 +2919,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Amputate frostbitten toes early or wait for a clear line?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait weeks to months / early limited removal guided by scan / urgent removal for infection
 - *It depends on:* wet infection or sepsis, bone scan or MR angiography, weeks since injury, pain, housing, diabetes
 - *AI today:* Early research
@@ -2929,7 +2929,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Drain frostbite blisters, or leave them?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave whole and protect / drain clear blisters and dress / remove torn blisters and dress
 - *It depends on:* clear or bloody fluid, tension or already torn, joint movement, infection signs, still in the field, tetanus status
 - *AI today:* Early research
@@ -2939,7 +2939,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Give a clot-dissolving drug for frostbite with no blood flow after rewarming?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* clot-dissolving drug / iloprost / clot-dissolving drug followed by iloprost / rewarming and wound care alone
 - *It depends on:* hours since rewarming, blood flow scan, bleeding risk or recent injury, refreezing, joints affected, adult or child
 - *AI today:* Early research
@@ -2950,7 +2950,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Give iloprost for severe frostbite when care starts more than a day after thawing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* iloprost / iloprost plus hyperbaric oxygen / wound care alone and wait for a line
 - *It depends on:* hours since thawing, blood flow scan, blister level, bleeding risk, hyperbaric chamber access, infection
 - *AI today:* Early research
@@ -2960,7 +2960,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which clot or vessel drug for a child with severe frostbite after rewarming?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* iloprost outside its adult label / clot-dissolving drug / both in sequence / wound care alone
 - *It depends on:* age and weight, hours since rewarming, blood flow scan, depth and joints affected, head injury or bleeding, access to monitoring
 - *AI today:* Early research
@@ -2970,7 +2970,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Discharge a patient without housing whose frostbite is still healing?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* medical respite bed / stay in hospital / shelter with outreach nurse visits
 - *It depends on:* wound depth, shelter tonight, risk of refreezing, ability to walk and dress wounds, substance use, follow-up access
 - *AI today:* Human judgment
@@ -2984,7 +2984,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Cover bare skull after scalp cancer removal with a template, local flap or free flap?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* drill bone or place dermal template then graft / local scalp flap with graft / free flap / dressings alone for comfort
 - *It depends on:* bone covering left, defect size, clear edges, radiation past or planned, frailty and anesthesia risk, smoking
 - *AI today:* Early research
@@ -2993,7 +2993,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Cover this nose defect with a forehead flap, local flap or skin graft?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* heal by itself or skin graft / local nasal flap / staged forehead flap with cartilage / prosthetic nose
 - *It depends on:* size and subunit, cartilage or lining missing, clear edges, smoking or past radiation, able to have staged surgery, wish for simplest care
 - *AI today:* Early research
@@ -3002,7 +3002,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Rebuild the face right after skin cancer removal, or wait for clear margins?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* close now if margins clear / temporary cover and wait / skin graft now and flap later / let it heal by itself
 - *It depends on:* margin status, tumor type and recurrence, site, defect size, patient fitness, exposed bone or cartilage
 - *AI today:* Early research
@@ -3011,7 +3011,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Repair a facial nerve branch cut or removed with cancer the same day?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* join or graft nerve in same operation / nerve transfer / eye protection and static lift / later muscle transfer
 - *It depends on:* branch and gap length, weakness before surgery, clear nerve edge, eye closure, planned radiation, age and outlook
 - *AI today:* Early research
@@ -3020,7 +3020,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Which repair for a full-thickness lip defect after cancer removal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* direct closure / lip-switch flap / sliding local flaps / free flap
 - *It depends on:* share of lip lost, mouth corner involved, denture or mouth opening needs, past radiation, neck surgery planned, frailty
 - *AI today:* Early research
@@ -3029,7 +3029,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Operate for comfort on a bleeding or smelly tumor wound that cannot be cured?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* wound care and odor control / palliative radiation or drug treatment / remove and cover with the simplest flap or graft / stop bleeding through the artery
 - *It depends on:* bleeding pain and smell, expected months of life, tumor near a large vessel, drug or radiation options, fitness, patient goals
 - *AI today:* Early research
@@ -3038,7 +3038,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Act tonight on a dark or swollen tip of a facial flap?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* release stitches or drain blood now / return to operating room / leeches for blue congestion / dressings and wait for a clear line once stable
 - *It depends on:* hours since surgery, blue or white color, refill, blood under flap, tight stitches or kinked stalk, smoking
 - *AI today:* Early research
@@ -3052,7 +3052,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Take down the first skin graft dressing today, or wait?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take it down today / Open a window to look / Wait for the planned day
 - *It depends on:* days since surgery, smell or soaking, fever, graft site and movement, sheet or mesh graft, vacuum dressing used
 - *AI today:* Early research
@@ -3061,7 +3061,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Leave, trim or replace a stuck or soaked dressing on a skin donor site?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave it and trim loose edges / Drain the fluid and reseal / Remove it and change the dressing type
 - *It depends on:* days since surgery, fluid under the dressing, smell or green color, pain, edges lifting, age and skin quality
 - *AI today:* Early research
@@ -3075,7 +3075,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Intubate a patient with face burns or smoke exposure before transfer?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* intubate now / look with a scope and recheck often / transfer awake with an airway-skilled escort
 - *It depends on:* hoarse voice or noisy breathing, burns inside the mouth, burn size and expected fluid, alertness, transfer time, scope view of the throat
 - *AI today:* Early research
@@ -3084,7 +3084,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Look down the airway with a scope to confirm smoke injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* bronchoscopy within the first day / treat on history and exam / chest CT plus bronchoscopy if unsure
 - *It depends on:* enclosed-space fire, soot or voice change, oxygen need, already intubated, carbon monoxide level, stability
 - *AI today:* Early research
@@ -3093,7 +3093,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🟡 Add inhaled heparin for a ventilated patient with confirmed smoke injury?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no inhaled heparin, repeat airway clearance / inhaled heparin with a bronchodilator / add inhaled acetylcysteine as well
 - *It depends on:* grade of injury on scope, bleeding risk or low platelets, wheeze, ventilator filter blockage, casts or plugs, local protocol
 - *AI today:* Early research
@@ -3103,7 +3103,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Do a tracheostomy early in a ventilated patient with smoke injury and neck or face burns?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep the mouth tube and try to extubate / tracheostomy through unburned skin / graft the neck first then tracheostomy
 - *It depends on:* neck burn depth, expected weeks on ventilator, planned face surgery, tube problems, airway swelling, survival outlook
 - *AI today:* Early research
@@ -3112,7 +3112,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Give a cyanide antidote or hyperbaric oxygen after smoke exposure in a closed space?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* high-flow oxygen alone / hydroxocobalamin plus oxygen / hyperbaric oxygen once stable
 - *It depends on:* carbon monoxide level, lactate, coma or seizure, low blood pressure, pregnancy, hours since exposure
 - *AI today:* Early research
@@ -3122,7 +3122,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Refer for an artificial lung (veno-venous ECMO) when smoke injury makes oxygen dangerously low?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* face-down positioning and optimal ventilation / refer for ECMO now / time-limited trial of ECMO with set review / comfort-focused care
 - *It depends on:* oxygen level on best ventilator settings, days ventilated, burn size and survival chance, bleeding and planned surgery, other organ failure
 - *AI today:* Early research
@@ -3131,7 +3131,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Remove a breathing tube placed before transfer once the burned patient reaches the burn center?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* remove the tube today / look with a scope then decide / keep the tube until swelling peaks and falls
 - *It depends on:* reason for intubation, lip and airway swelling on scope, burn size and expected fluid, alertness, air leak around the tube, surgery due
 - *AI today:* Early research
@@ -3145,7 +3145,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Move a patient with drug-related skin peeling to a burn unit or ICU tonight?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* burn unit / ICU here with skin and eye teams / dermatology ward with twice-daily checks
 - *It depends on:* skin area detached, rate of spread, age, blood urea and glucose, eye and airway involvement, stability
 - *AI today:* Validated tools
@@ -3155,7 +3155,7 @@ AI could help a physician with 292 of these. The other 18 rest on human judgment
 
 **🔺 Leave loose skin in place, or remove it and cover the wounds, in toxic epidermal necrolysis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave skin and use nonstick dressings / remove loose or infected skin and use synthetic or donor cover / long-wearing silver dressings
 - *It depends on:* percent detached, skin still attached as a cover, infection signs, pain and dressing tolerance, clotting, days since onset
 - *AI today:* Early research

@@ -17,7 +17,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Call the dietitian today after a positive malnutrition screen at admission?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Full dietitian assessment today / Start supplements and reassess / Rescreen later in the stay
 - *It depends on:* recent weight loss, poor appetite, body mass index, illness severity, expected stay, swallowing problem
 - *AI today:* Validated tools
@@ -26,7 +26,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Send an outpatient with cancer to a dietitian after a positive malnutrition screen?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dietitian visit before treatment starts / Supplements and advice now with rescreen each cycle / Combined dietitian, speech and symptom clinic visit
 - *It depends on:* screening score, weight loss, tumor site, treatment planned, swallowing or bowel symptoms, treatment goals
 - *AI today:* Validated tools
@@ -36,7 +36,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which ward patients should the dietitian see first today?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* See those starting tube or vein feeding first / See by predicted malnutrition risk / Give a standard plan by phone and visit tomorrow
 - *It depends on:* days without adequate food, recent weight loss, refeeding risk, surgery date, new tube or vein feeding order, discharge planned today
 - *AI today:* Validated tools
@@ -45,7 +45,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order a three-day food count, or act on poor intake today?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Record intake for up to three days / Start supplements today / Call the dietitian now for a feeding plan
 - *It depends on:* meals left uneaten, weight trend, days already poor, staff able to record, discharge date, tube feeding being considered
 - *AI today:* Early research
@@ -54,7 +54,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Diagnose malnutrition when weight is normal or high but muscle looks low?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose now and start treatment / Measure muscle first / No diagnosis, rescreen on a set date
 - *It depends on:* weight lost and over how long, food intake, muscle mass by exam scan or calf size, inflammation or chronic disease, fluid swelling, grip strength
 - *AI today:* Validated tools
@@ -64,7 +64,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Delay major elective surgery to treat malnutrition first?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Go ahead with nutrition support / Delay for oral or tube feeding / Delay for intravenous nutrition
 - *It depends on:* weight loss, muscle loss, food intake, cancer timing, operation risk, inflammation
 - *AI today:* Early research
@@ -74,7 +74,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Trust a recorded weight that jumped overnight, or weigh the patient again?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Weigh again on a zeroed scale / Accept it as fluid change / Use the last reliable weight until rechecked
 - *It depends on:* bed or standing scale, linens and equipment on the bed, fluid given, swelling, past weights, drug doses based on weight
 - *AI today:* Early research
@@ -83,7 +83,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Choose a standard or a specialty formula for an adult starting tube feeding?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard formula / Energy-dense formula for a fluid limit / Peptide-based formula for poor absorption / Kidney or diabetes formula
 - *It depends on:* kidney function and potassium, glucose control, fluid limit, diarrhea or poor absorption, pancreatitis or short bowel, wounds
 - *AI today:* Early research
@@ -92,7 +92,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Offer a drug for appetite and weight loss in advanced cancer?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dietitian counseling alone / Low-dose olanzapine / Short course of progesterone analog or steroid
 - *It depends on:* appetite, weight loss, cancer type, expected survival, sedation risk, clot risk
 - *AI today:* Early research
@@ -102,7 +102,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Pause planned weight loss when a patient with obesity becomes malnourished or loses muscle?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Pause weight loss and rebuild with protein and exercise / Continue slowly with protein and strength training / Continue as planned with close checks
 - *It depends on:* speed of weight loss, muscle strength, obesity drug or surgery, food intake, acute illness, planned operation that needs a lower weight
 - *AI today:* Early research
@@ -112,7 +112,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start tube feeding when a ward patient keeps eating less than half of meals?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Food changes plus supplements / Nose tube feeding / Overnight tube feeding with daytime meals
 - *It depends on:* days of poor intake, malnutrition severity, swallowing safety, nausea, expected recovery, patient wishes
 - *AI today:* Early research
@@ -121,7 +121,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which next step when a dialysis patient keeps losing weight despite diet advice?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral supplements during dialysis / Tube feeding / Intravenous nutrition during dialysis / Treat dialysis dose or illness first
 - *It depends on:* recent weight and muscle loss, albumin trend with inflammation, food intake, dialysis dose, depression or stomach symptoms, access type
 - *AI today:* Early research
@@ -131,7 +131,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which help when a patient on a nutrition plan runs out of food each month?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Link to benefits and food programs / Prescribe delivered medical meals or produce / Change the plan and risky diabetes drugs to fit uneven meals
 - *It depends on:* diabetes drugs that cause low sugar, malnutrition or pregnancy, children at home, benefits already used, cooking space, coverage for meals
 - *AI today:* Early research
@@ -140,7 +140,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Lift a diabetic, low-salt or soft diet order when a ward patient barely eats?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Move to a regular diet / Ease one limit only / Keep the limit and add supplements
 - *It depends on:* amount eaten, reason for the limit, glucose and fluid status, swallow test result, patient's food wishes, kidney function
 - *AI today:* Early research
@@ -149,7 +149,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Who gets the one free helper at mealtime on a busy ward?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Help the person who cannot feed themselves / Stagger meal times so all get help / Ask family or trained volunteers / Seat several patients together
 - *It depends on:* able to lift and cut food, choking risk, confusion, amount eaten yesterday, family present, pressure wounds
 - *AI today:* Human judgment
@@ -158,7 +158,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Let a malnourished inpatient eat tonight when a fasting test is postponed again?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Eat now and fast later / Clear fluids only while waiting / Stay fasting for a firm slot / Go ahead without the test
 - *It depends on:* hours already without food, new time of the test, sedation planned, diabetes drugs, malnutrition severity, urgency of the test
 - *AI today:* Early research
@@ -167,7 +167,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue oral supplements after a malnourished patient leaves the hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with a dietitian review date / Change to fortified food and snacks / Stop at discharge with a weight check
 - *It depends on:* malnutrition severity, food intake at discharge, frailty, taste and tolerance, cost and coverage, home support
 - *AI today:* Early research
@@ -181,7 +181,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Refer an adult with obesity to an intensive behavior program, or counsel in clinic?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensive multi-session program / Dietitian-led nutrition therapy / Clinic counseling with set follow-up / Program plus an obesity medicine from the start
 - *It depends on:* body mass index, weight-related illness, readiness, past attempts, program access, work schedule
 - *AI today:* Early research
@@ -190,7 +190,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Offer weight-gain prevention counseling to a midlife woman whose weight is still healthy?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Brief food and activity counseling now / Program with several visits / Track weight without counseling
 - *It depends on:* weight trend, age and menopause stage, activity, diabetes in the family or past pregnancy, eating disorder history, sleep and mood
 - *AI today:* Early research
@@ -200,7 +200,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Refer an adult with obesity since early childhood for gene testing?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel now / Genetics or obesity specialist referral first / Treat as common obesity without testing
 - *It depends on:* age at onset, constant hunger, family history, vision or kidney problems, extra fingers or toes, learning difficulty
 - *AI today:* Early research
@@ -210,7 +210,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Diagnose obesity from waist size when the body mass index is only in the overweight range?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose obesity and plan treatment / Measure body fat by scan or bioimpedance first / Record overweight and recheck in a year
 - *It depends on:* body mass index, waist-to-height ratio, Asian background, muscular build, age, weight-related illness
 - *AI today:* Validated tools
@@ -220,7 +220,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Aim for weight loss or for strength alone in an adult over 65 with obesity and weak muscles?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Strength training and protein with stable weight / Slow weight loss plus strength training / Weight loss medicine plus strength training and protein
 - *It depends on:* walking speed, grip strength, falls, weight-related illness, protein intake, life expectancy
 - *AI today:* Early research
@@ -230,7 +230,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat obesity actively now, or watch, when it has caused no illness yet?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start active weight treatment now / Prevent further gain with yearly checks / Treat now only if tests or family history show high risk
 - *It depends on:* stage of weight-related harm, body mass index and waist, blood pressure glucose and lipids, family history of diabetes, fitness, patient wishes
 - *AI today:* Validated tools
@@ -240,7 +240,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Change a long-term drug that is causing weight gain?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch to a drug with less weight gain / Keep it and add weight treatment / Taper with the prescriber
 - *It depends on:* drug and start date, amount gained, stability of the treated illness, available alternatives, withdrawal risk
 - *AI today:* Early research
@@ -250,7 +250,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start an obesity medicine after birth, or wait until breastfeeding ends?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Diet and activity program until breastfeeding ends / Start medicine now if not breastfeeding, with contraception / Agree an earlier end to breastfeeding because of serious illness
 - *It depends on:* breastfeeding plans, months since birth, contraception, body mass index, diabetes, low mood
 - *AI today:* Early research
@@ -260,7 +260,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which eating plan suits an adult with obesity who wants to start with diet alone?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Moderate calorie cut with a dietitian / Medically supervised very low calorie meal replacements / Time-restricted eating / Low carbohydrate or Mediterranean pattern
 - *It depends on:* diabetes drugs, gout or gallstones, eating disorder history, kidney disease, past diets, cooking skill and food budget
 - *AI today:* Early research
@@ -269,7 +269,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Raise weight again when a patient has asked not to discuss it?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Treat today's problem and ask again at a later visit / Ask permission once more because of a new weight-related illness / Offer care aimed at health with no weight goal
 - *It depends on:* reason for today's visit, patient's stated wish, illness made worse by weight, past weight stigma, eating disorder history
 - *AI today:* Human judgment
@@ -284,7 +284,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit a child with avoidant restrictive eating for tube feeding, or treat as an outpatient?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Outpatient family or feeding therapy with supplements / Day program with supervised meals / Admit for meal support and monitoring / Admit for nose tube feeding
 - *It depends on:* percent of median weight, heart rate, electrolytes, fluid refusal, speed of weight loss, family ability
 - *AI today:* Early research
@@ -294,7 +294,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which tests are needed for a child who eats very few foods and is losing weight?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Growth review, pulse, ECG, blood count, electrolytes and vitamin levels / Add celiac and gut tests / Add swallow study
 - *It depends on:* growth curve, foods accepted, fear of choking or vomiting, autism or sensory traits, body image concern, gut symptoms
 - *AI today:* Early research
@@ -304,7 +304,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat a child's food refusal as avoidant eating, anorexia or a food allergy?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Start avoidant eating care / Start anorexia care with family-based treatment / Test for allergy or gullet disease first
 - *It depends on:* fear of weight gain, fear of choking or vomiting, texture and smell limits, hives or vomiting after foods, age at onset, weight and growth
 - *AI today:* Early research
@@ -314,7 +314,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add a drug when therapy alone is not helping avoidant restrictive eating?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue therapy without a drug / Treat anxiety with an antidepressant / Try mirtazapine or cyproheptadine for appetite / Lower or change the stimulant
 - *It depends on:* anxiety or depression, appetite level, stimulant use, weight trend, ECG and other drugs, child's age
 - *AI today:* Early research
@@ -323,7 +323,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat for scurvy or vitamin A loss before results in a child on a very narrow diet?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start vitamin C and a multivitamin before results / Urgent eye review plus vitamin A treatment / Wait for levels with early review
 - *It depends on:* foods accepted, gum bleeding, leg pain or refusal to walk, night vision or eye signs, autism, vitamin levels pending
 - *AI today:* Early research
@@ -332,7 +332,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which therapy for a child or teenager with avoidant restrictive eating?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Family-based treatment adapted for this disorder / Cognitive behavior therapy with food exposure / Feeding therapy with occupational or speech therapist
 - *It depends on:* main driver such as fear or low appetite or texture, age, autism, weight deficit, tube or supplement dependence, parent availability
 - *AI today:* Early research
@@ -347,7 +347,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order a wide bed, lift and large chair before this patient arrives, or use standard kit?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Order rated equipment before arrival / Use standard kit within its limits / Move to a room with a ceiling lift
 - *It depends on:* weight and hip width, able to stand, equipment weight limits, procedure planned, skin breakdown, delivery time
 - *AI today:* Human judgment
@@ -361,7 +361,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit an infant with poor weight gain, or manage with a feeding plan at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home feeding plan with weekly weights / Admit for observed feeding and tests / Admit plus child protection referral
 - *It depends on:* weight-for-length, speed of weight loss, dehydration, feeding observation, safety concerns at home, failed outpatient plan
 - *AI today:* Early research
@@ -371,7 +371,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat a severely wasted child at home with ready-to-use food, or in hospital?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home treatment with therapeutic food and weekly checks / Hospital care with cautious feeding / Day clinic with supervised feeds
 - *It depends on:* age under six months, appetite test, swelling of the feet, fever or dehydration, low glucose, family able to return weekly
 - *AI today:* Early research
@@ -380,7 +380,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Judge weight on a cerebral palsy chart or a standard chart in a child with cerebral palsy?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Follow a standard chart plus skinfolds / Follow a cerebral palsy chart by movement level / Start a feeding review despite a normal chart line
 - *It depends on:* movement level, tube fed or not, skinfold or arm size, length measured by segments, pressure wounds, infections in the past year
 - *AI today:* Validated tools
@@ -390,7 +390,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start tube feeding when a poorly growing child cannot take enough by mouth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Longer trial of supplements with feeding therapy / Nose tube for a set period / Stomach tube when need is long term
 - *It depends on:* months of supplements tried, z-score trend, swallow safety, mealtime stress, cause of poor intake, expected time needed
 - *AI today:* Early research
@@ -399,7 +399,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which drink for a young child who cannot have cow's milk?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep breast milk or suitable formula / Fortified soy drink after age one / Other plant drink with protein from food
 - *It depends on:* age under or over one year, growth, protein and calcium from food, cow's milk allergy or soy allergy, vegan household, past nut reaction
 - *AI today:* Early research
@@ -409,7 +409,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start weaning a child from tube feeding?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Cut feeds slowly at home with weight checks / Intensive weaning program / Keep the tube and build oral skills
 - *It depends on:* growth reserve, safe swallow, reason for tube gone, hunger cues, fluid needs, planned surgery or illness season
 - *AI today:* Early research
@@ -423,7 +423,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Refer a child under 6 with obesity to a family program, or guide the family in clinic?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Family behavior program / Clinic advice with short-interval visits / Endocrine or genetics referral for early severe obesity
 - *It depends on:* age, percent above the 95th percentile, parent weight, sweet drinks and screen time, sleep, food insecurity
 - *AI today:* Early research
@@ -433,7 +433,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Retest or start a liver workup when a child with obesity has raised liver enzymes?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat in weeks to months with lifestyle change / Test for other liver diseases now / Refer to a liver specialist / Order liver ultrasound or stiffness test
 - *It depends on:* liver enzyme level, months raised, age, spleen size, jaundice, medicines, family liver disease
 - *AI today:* Early research
@@ -442,7 +442,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which blood tests are due for a child with overweight or obesity?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Lipids, liver enzyme and glucose together / Lipids alone in a younger child / Add thyroid or cortisol tests when growth is slow / No tests now; recheck with growth
 - *It depends on:* age 10 or older, body mass index percentile, family history, dark skin folds, blood pressure, height growth
 - *AI today:* Early research
@@ -452,7 +452,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Aim for weight loss or steady weight while a child with obesity grows?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Hold weight steady as height increases / Gradual weight loss with supervision / Health habit goals with no weight target
 - *It depends on:* age, growth left, body mass index percentile, weight-related illness, eating behavior, family wishes
 - *AI today:* Early research
@@ -462,7 +462,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Act on fast weight gain in a baby who is not yet overweight, or keep routine checks?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Feeding and sleep coaching now / Extra growth checks / Routine well-child checks
 - *It depends on:* rise across weight percentiles, birth weight, preterm catch-up growth, parent obesity, formula volume and feeding cues, sleep
 - *AI today:* Early research
@@ -471,7 +471,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Delay weight-loss surgery until a teenager finishes growing or puberty?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Proceed now at a pediatric center / Medicine first with a set review date / Wait until growth is complete
 - *It depends on:* puberty stage, growth left, severity of obesity, diabetes, sleep apnea or fatty liver, medicine response, family support
 - *AI today:* Early research
@@ -481,7 +481,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer obesity medicine off label to a child aged 6 to 11 with severe obesity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensive family program alone / GLP-1 drug off label in a specialist clinic / Gene testing first for a targeted drug / Clinical trial
 - *It depends on:* body mass index percentile, weight-related illness, program tried, gene result, growth, family wishes
 - *AI today:* Early research
@@ -491,7 +491,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer weight-loss surgery to a teenager with an intellectual disability?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Offer with caregiver support and ethics review / Obesity medicine and structured meals first / Treat the gene or hormone cause first and do not operate
 - *It depends on:* understanding and assent, caregiver reliability, cause of obesity, weight-related illness, vitamin and food routine, legal decision maker
 - *AI today:* Human judgment
@@ -501,7 +501,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which obesity medicine should be offered to a teenager?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Semaglutide / Liraglutide or phentermine-topiramate / Tirzepatide off label / Behavior treatment without medicine
 - *It depends on:* age, body mass index percentile, type 2 diabetes, pregnancy risk, thyroid cancer history, disordered eating
 - *AI today:* Early research
@@ -511,7 +511,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Pause weight-loss treatment when a teenager begins to restrict food or purge?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and assess for an eating disorder / Continue at a slower pace with close checks / Refer to an eating disorder clinic
 - *It depends on:* speed of weight loss, purging, pulse, mood, body image worry, lost periods
 - *AI today:* Early research
@@ -526,7 +526,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order an upper endoscopy before weight-loss surgery in a patient without symptoms?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Endoscopy for every patient / Endoscopy only with symptoms or risk factors / Swallow X-ray instead / No test before surgery
 - *It depends on:* planned operation, reflux or acid drug use, Barrett's risk, ulcer or stomach cancer risk, age, past stomach surgery
 - *AI today:* Early research
@@ -536,7 +536,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Delay weight-loss surgery to treat a risk that can be changed?**
 
-- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Risk and prognosis · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Proceed as planned / Delay for treatment and recheck / Choose treatment without surgery
 - *It depends on:* smoking, substance use, unstable mental illness, binge eating, diabetes control, sleep apnea treatment
 - *AI today:* Early research
@@ -546,7 +546,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Operate locally, send to a high-volume center, or avoid surgery when predicted risk is high?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Operate locally after treating risks / Send to a high-volume center / Obesity medicine or endoscopic procedure instead
 - *It depends on:* calculator risk of death or serious complication, body mass index, heart lung and kidney disease, walking ability, past clot, local ICU support
 - *AI today:* Validated tools
@@ -556,7 +556,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Is lasting diabetes remission likely enough to choose a bypass over a sleeve?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Gastric bypass / Sleeve gastrectomy / Duodenal switch type operation
 - *It depends on:* years with diabetes, number of diabetes drugs, insulin use, A1c, reflux, surgical risk
 - *AI today:* Validated tools
@@ -566,7 +566,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Is early trouble unlikely enough to plan same-day discharge after sleeve surgery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Plan same-day discharge with next-day contact / Plan an overnight stay / Decide on the day by set criteria
 - *It depends on:* age, kidney disease, reflux, sleep apnea, distance from hospital and help at home, drinking and pulse after surgery
 - *AI today:* Early research
@@ -576,7 +576,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Do weight-loss surgery before, with or after repair of a large belly wall hernia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Weight-loss surgery first, repair later / Both in one operation / Repair the hernia first / Medicine to lose weight, then repair
 - *It depends on:* hernia size and symptoms, bowel at risk, body mass index, smoking, past mesh, bypass or sleeve planned
 - *AI today:* Early research
@@ -586,7 +586,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer an endoscopic weight-loss procedure instead of surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic sleeve / Temporary stomach balloon / Surgery / Obesity medicine, alone or with the procedure
 - *It depends on:* body mass index, surgical risk, prior stomach surgery, hiatal hernia size, drug response, patient wishes
 - *AI today:* Early research
@@ -596,7 +596,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer surgery to an adult over 65 with severe obesity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for surgery after frailty assessment / Obesity medicine with strength training / Endoscopic procedure / Focus on function without weight treatment
 - *It depends on:* frailty and walking speed, heart and lung disease, diabetes, muscle mass, drug response, patient goals
 - *AI today:* Early research
@@ -606,7 +606,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Plan one operation or two stages for a body mass index above 60?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sleeve first, then a second operation / Single full operation / Medicine or balloon first, then surgery
 - *It depends on:* body mass index, heart and lung disease, fat distribution, liver size, response to medicine, mobility
 - *AI today:* Early research
@@ -616,7 +616,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Refer for weight-loss surgery now, or treat with medicine first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Refer for surgery now / Medicine first with a review date / Medicine as a bridge to surgery
 - *It depends on:* body mass index, type 2 diabetes, other weight-related illness, surgical risk, drug response, patient wishes
 - *AI today:* Early research
@@ -626,7 +626,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which weight-loss operation suits this patient?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sleeve gastrectomy / Gastric bypass / One-anastomosis gastric bypass / Duodenal switch type operation
 - *It depends on:* reflux or Barrett's esophagus, diabetes severity, body mass index, anti-inflammatory drug need, bowel disease, follow-up reliability
 - *AI today:* Validated tools
@@ -636,7 +636,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Submit for surgery approval now, or finish a missing step first?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Submit now / Book the missing visit first / Ask for a waiver with a doctor-to-doctor call
 - *It depends on:* body mass index history, diet program months recorded, mental health visit, sleep test, smoking result, plan rules
 - *AI today:* Early research
@@ -650,7 +650,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Offer a diet program aimed at remission of type 2 diabetes?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Low-calorie meal replacement program / Whole-food plant-rich program with close support / Usual diabetes care with weight-loss drug or surgery
 - *It depends on:* years since diagnosis, insulin use, body mass index, eating disorder history, gallstones or kidney disease, dietitian support
 - *AI today:* Early research
@@ -660,7 +660,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which drug change before a person with diabetes starts a very low carbohydrate diet?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cut insulin or sulfonylurea doses / Stop the SGLT2 drug and cut insulin as needed / Choose a moderate carbohydrate plan instead
 - *It depends on:* insulin or sulfonylurea use, SGLT2 drug use, past ketoacidosis, diabetes type, kidney function, pregnancy
 - *AI today:* Early research
@@ -674,7 +674,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat poor drinking after weight-loss surgery at an infusion visit or readmit?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clinic fluids with thiamine and next-day call / Emergency department with CT / Direct readmission to the surgical team
 - *It depends on:* days since surgery, pulse, temperature, belly pain, urine output, vomiting
 - *AI today:* Early research
@@ -684,7 +684,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Reoperate without imaging for fast heart rate and pain days after weight-loss surgery?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Return to the operating room now / CT chest and abdomen first / Diagnostic laparoscopy when imaging is normal but signs persist
 - *It depends on:* heart rate, fever, breathing rate, pain, blood pressure, days since surgery
 - *AI today:* Early research
@@ -693,7 +693,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Is return to hospital for dehydration likely enough to book an early fluid visit?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Book a fluid visit within days / Phone check in two days / Keep the routine visit
 - *It depends on:* fluid drunk before discharge, nausea, operation type, past emergency visits, kidney function, distance from hospital
 - *AI today:* Early research
@@ -702,7 +702,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Dilate a narrowed stomach join when vomiting starts weeks after gastric bypass?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopy with dilation, after thiamine and fluids / Treat the ulcer first and rescope / Surgical revision after repeated dilations fail
 - *It depends on:* weeks since surgery, solids or liquids refused, ulcer seen, smoking, fluid balance, eye or balance signs
 - *AI today:* Early research
@@ -712,7 +712,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Drain the bypassed stomach or reoperate for blockage days after gastric bypass?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reoperate now and vent the stomach / Needle or tube drainage by imaging, then operate / Nose tube and close watch for partial blockage
 - *It depends on:* swollen upper belly, hiccups, fast pulse, CT stomach size, site of blockage, blood pressure
 - *AI today:* Early research
@@ -721,7 +721,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Reoperate, scope or transfuse and watch for bleeding on the first night after surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Return to the operating room / Endoscopy with the surgeon present / Transfuse, hold the anticoagulant and monitor in ICU
 - *It depends on:* pulse and blood pressure trend, hemoglobin fall, vomited or passed blood, drain output, anticoagulant, operation type
 - *AI today:* Early research
@@ -731,7 +731,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which thiamine route and setting when vomiting follows weight-loss surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospital IV thiamine now / Same-day clinic injection with next-day review / Oral thiamine with early review if vomiting has settled
 - *It depends on:* days of vomiting, eye movements, walking balance, confusion, missed vitamins, recent glucose infusion
 - *AI today:* Early research
@@ -741,7 +741,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which treatment for a portal vein clot found weeks after sleeve surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Heparin in hospital, then an anticoagulant / Add catheter clot removal / Surgery for dying bowel plus heparin
 - *It depends on:* bowel wall damage on CT, lactate, clot extent, bleeding risk, clotting disorder, ability to swallow
 - *AI today:* Early research
@@ -751,7 +751,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which treatment for a staple line leak after sleeve surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical washout and drain / Drain by imaging plus antibiotics / Endoscopic stent or internal drain / Combine drainage with feeding below the leak
 - *It depends on:* days since surgery, blood pressure and infection signs, contained collection or free leak, narrowing below the leak, nutrition
 - *AI today:* Early research
@@ -760,7 +760,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Remove a stomach balloon early when vomiting or belly pain follows placement?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluids, nausea drugs and thiamine with early review / Urgent X-ray or CT, then decide / Endoscopic removal now / Surgery for a tear or blockage
 - *It depends on:* days since placement, belly swelling or rigidity, fluids kept down, upper belly pain with raised lipase, balloon size on X-ray, acid drug taken
 - *AI today:* Early research
@@ -769,7 +769,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Move from liquids to pureed food this week after weight-loss surgery?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Move to the next food stage / Stay on liquids longer / Go back a stage and arrange review
 - *It depends on:* days since surgery, fluid drunk daily, vomiting, protein taken, operation type, pain or fever
 - *AI today:* Early research
@@ -779,7 +779,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue clot prevention at home after weight-loss surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at discharge / Continue injections at home / Continue an oral anticoagulant at home
 - *It depends on:* prior clot, body mass index, operation length, immobility, bleeding, kidney function
 - *AI today:* Validated tools
@@ -789,7 +789,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which diabetes drugs to send home after weight-loss surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Metformin alone with home glucose checks / Lower-dose basal insulin / No diabetes drug with a glucose plan / Continue full basal plan in type 1 diabetes
 - *It depends on:* insulin dose before surgery, glucose in hospital, C-peptide or type 1 diabetes, kidney function, food intake, SGLT2 drug
 - *AI today:* Early research
@@ -804,7 +804,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Screen a teenager or adult who has no warning signs for an eating disorder?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Use a short questionnaire / Ask only when weight, growth or mood raises concern / Track weight and growth without screening questions
 - *It depends on:* age and sex, weight or growth change, recent dieting, sport or job that prizes leanness, depression or anxiety, access to treatment
 - *AI today:* Validated tools
@@ -814,7 +814,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit an underweight patient with restrictive eating for heart monitoring?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Medical ward with heart monitoring / Day program with frequent medical checks / Outpatient care with weekly checks
 - *It depends on:* heart rate, blood pressure change on standing, electrolytes, ECG, percent of median weight, food refusal
 - *AI today:* Early research
@@ -824,7 +824,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Empty the stomach at once for sudden belly swelling and pain after a binge?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stomach tube and urgent CT / Call surgery now for suspected tear or dead stomach wall / Stomach tube with close observation
 - *It depends on:* belly rigidity, blood pressure and lactate, time since the binge, able to vomit, CT or x-ray signs, recent refeeding
 - *AI today:* Early research
@@ -833,7 +833,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order heart and blood tests when an eating disorder is suspected at normal weight?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG, electrolytes and standing vital signs / Eating disorder interview with set follow-up / Tests for bowel or thyroid disease too
 - *It depends on:* recent weight loss, fainting, vomiting or laxative use, pulse, lost periods, screening answers
 - *AI today:* Early research
@@ -843,7 +843,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat a boy or man's weight loss as an eating disorder, or look for another disease first?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Start eating disorder care and medical checks / Add tests for bowel, thyroid, diabetes and cancer causes / Do both when the story is unclear
 - *It depends on:* muscle-building or leanness goals, exercise amount, supplement or steroid use, bowel symptoms or fever, vomiting after meals, glucose and thyroid results
 - *AI today:* Early research
@@ -853,7 +853,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give a fluid bolus for low blood pressure and slow pulse in severe anorexia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Food and drink with heart monitoring / Small slow IV fluid with repeat checks / Treat as sepsis or bleeding with senior help
 - *It depends on:* usual blood pressure, lactate and skin perfusion, vomiting or bleeding, fever or infection signs, phosphate, swelling or heart failure
 - *AI today:* Early research
@@ -862,7 +862,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give sugar by mouth or by vein for a low glucose in severe anorexia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Food or drink with repeat glucose checks / IV glucose with thiamine and electrolyte checks / Continuous tube feeding overnight after correction
 - *It depends on:* glucose level, alertness, percent of median weight, thiamine given, phosphate, able to eat safely
 - *AI today:* Early research
@@ -871,7 +871,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Replace low potassium by vein or by mouth in a patient who purges?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral potassium / IV potassium with heart monitoring / Oral potassium plus careful IV fluid
 - *It depends on:* potassium level, ECG, magnesium, dehydration, kidney function, ongoing vomiting
 - *AI today:* Early research
@@ -881,7 +881,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop a psychiatric drug when the ECG shows a long QT in a patient with an eating disorder?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Correct electrolytes and repeat the ECG / Stop or switch the drug and correct electrolytes / Admit for heart monitoring while doing both
 - *It depends on:* corrected QT, potassium and magnesium, vomiting or laxative use, fainting, other drugs that prolong QT, danger if the drug stops
 - *AI today:* Early research
@@ -891,7 +891,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Tube feed a patient with anorexia who refuses to eat?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Supported meals and supplements / Nose tube with agreement or parent permission / Seek legal authority to treat
 - *It depends on:* medical danger, decision capacity, age, parent permission, legal status, past response
 - *AI today:* Human judgment
@@ -901,7 +901,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which feeding route when fast weight loss has squeezed the duodenum shut?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small liquid meals with side-lying after eating / Tube placed past the squeeze / IV nutrition / Surgery when feeding fails
 - *It depends on:* vomiting after meals, CT angle and stomach size, potassium, percent weight lost, tolerance of liquids, refeeding risk
 - *AI today:* Early research
@@ -910,7 +910,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which treatment for swelling after a patient stops vomiting, laxatives or diuretics?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Explain, limit salt and wait / Short course of spironolactone / Stop or slow IV saline and correct potassium
 - *It depends on:* blood pressure, bicarbonate and potassium, speed of weight gain, recent IV saline, kidney and heart function, fear of relapse from swelling
 - *AI today:* Early research
@@ -919,7 +919,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Keep raising calories when liver tests rise during refeeding for anorexia?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Keep raising calories and repeat tests / Hold calories at this level and get an ultrasound / Test for drug, viral and other liver causes
 - *It depends on:* enzyme level at admission and trend, INR and glucose, weight trend, calorie rate, acetaminophen or alcohol use, liver ultrasound
 - *AI today:* Early research
@@ -928,7 +928,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Tell a patient with an eating disorder today's weight, or weigh without showing it?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Show and talk it through / Weigh facing away from the scale / Tell parents only, with the teenager's knowledge
 - *It depends on:* patient's wish, stage of treatment, distress after past weigh-ins, age and parents' role, therapist's plan
 - *AI today:* Human judgment
@@ -937,7 +937,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which step next when a patient in an eating disorder program leaves half the meal?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Coach for more time / Give a supplement to replace the rest / Offer tube feeding under the agreed plan
 - *It depends on:* share left, minutes allowed, recent weight trend, fainting or slow pulse, refusal or fullness, treatment agreement
 - *AI today:* Early research
@@ -946,7 +946,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start one-to-one watching after meals and in the bathroom, or lighter checks?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* One-to-one watching for a set time / Group rest time after meals / Timed checks with the door ajar
 - *It depends on:* vomiting or hidden exercise seen, low potassium, self-harm risk, weight not rising, trust and dignity, staff on shift
 - *AI today:* Human judgment
@@ -955,7 +955,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Clear an athlete with an eating disorder to return to training?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* No training until medically stable / Limited training under a written plan / Full training with regular checks
 - *It depends on:* heart rate and ECG, weight trend, stress fracture or low bone density, periods or testosterone, meal plan followed, compulsive exercise
 - *AI today:* Validated tools
@@ -965,7 +965,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Discharge at medical stability, or keep in hospital until target weight, in a teenager with anorexia?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Discharge to family-based treatment once stable / Step down to a day or residential program / Stay for more weight gain
 - *It depends on:* vital signs overnight and electrolytes, suicide risk, percent of median weight, meals finished without a tube, family able to lead meals, wait for outpatient therapy
 - *AI today:* Early research
@@ -975,7 +975,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which level of care should follow medical stabilization for an eating disorder?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Outpatient family-based or individual therapy / Day or intensive outpatient program / Residential or psychiatric unit
 - *It depends on:* vital signs, weight progress, meal supervision need, suicide risk, family ability, past relapse
 - *AI today:* Early research
@@ -990,7 +990,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Aim to regain weight in atypical anorexia when current weight is normal or high?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Regain toward earlier weight / Hold weight and restore regular eating first / Reassess target every few months
 - *It depends on:* percent and speed of weight lost, pulse and blood pressure, lost periods, earlier growth curve, thoughts about food, obesity-related illness
 - *AI today:* Early research
@@ -1000,7 +1000,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Set a teenager's target weight from past growth, or from the median for age?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Set it from past growth curve / Start with the median and adjust / Use return of periods or puberty progress as the guide
 - *It depends on:* earlier growth curve, age at puberty, pubertal stage, weight when periods stopped, parents' heights, still growing
 - *AI today:* Early research
@@ -1010,7 +1010,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Is relapse risk low enough to space out visits after weight is restored in anorexia?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Space out visits with a written relapse plan / Keep frequent visits with weights / Add a day program or more therapy
 - *It depends on:* body mass index at end of treatment, depression, binge or purge pattern, months since discharge, motivation, family support
 - *AI today:* Early research
@@ -1020,7 +1020,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Shift goals toward comfort and function in severe long-lasting anorexia?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* New trial of full treatment / Harm reduction with medical checks / Palliative care and second opinion
 - *It depends on:* illness duration, treatments tried, decision capacity, depression, medical risk, family views
 - *AI today:* Human judgment
@@ -1030,7 +1030,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat binge eating with therapy, medicine or both?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Focused talking therapy / Lisdexamfetamine / Antidepressant / Therapy plus medicine
 - *It depends on:* binge frequency, purging, heart disease, stimulant misuse risk, depression, therapy access
 - *AI today:* Early research
@@ -1040,7 +1040,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which care plan for a pregnant patient with an active eating disorder?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Joint obstetric and eating disorder clinic / Day program with obstetric checks / Hospital admission for unstable signs
 - *It depends on:* weight gain and week of pregnancy, vomiting or laxative use, potassium and ECG, baby's growth, mood and suicide risk, current drugs
 - *AI today:* Early research
@@ -1050,7 +1050,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Step up care when early weight gain is slow in family-based treatment?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add intensive parent coaching / Move to a day program / Admit for medical or mental health danger / Change to individual therapy
 - *It depends on:* weight gain over first weeks, pulse and electrolytes, parent agreement at meals, hidden exercise or vomiting, suicidal thoughts, siblings and home strain
 - *AI today:* Early research
@@ -1060,7 +1060,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Who gets the next open bed on an eating disorder unit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Offer to the most medically unstable / Offer to the person for whom home care has failed / Send to another region or day program meanwhile
 - *It depends on:* pulse and blood pressure, rate of weight loss, suicide risk, age limits of the unit, failure of day care, days waiting in hospital
 - *AI today:* Early research
@@ -1074,7 +1074,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Feed by gut or by vein when a bowel-to-skin fistula leaks heavily?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Feed by gut and watch output / Intravenous nutrition with little by mouth / Feed into the bowel below the fistula / Gut plus intravenous feeding
 - *It depends on:* daily output, fistula site and bowel below it, sepsis control, fluid and electrolytes, malnutrition, skin care
 - *AI today:* Early research
@@ -1083,7 +1083,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Feed by mouth, small bowel tube or vein in long-lasting gut paralysis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small low fiber meals and liquids / Trial of small bowel tube, with stomach venting / Home intravenous nutrition / Stop opioids and treat overgrowth first
 - *It depends on:* weight loss, vomiting, response to small meals and gut drugs, opioid use, bacterial overgrowth, line infection history
 - *AI today:* Early research
@@ -1092,7 +1092,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Use liquid nutrition before bowel surgery in a malnourished adult with Crohn's disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Liquid nutrition for weeks, then operate / Intravenous nutrition when gut is blocked / Operate now and feed after
 - *It depends on:* weight loss, abscess or fistula, narrowing, steroid dose, urgency of surgery, tolerance of formula
 - *AI today:* Early research
@@ -1102,7 +1102,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which step next when a chyle leak continues on a very low fat diet?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue the diet with medium-chain fat / Rest the gut with intravenous nutrition / Add octreotide / Close the leak by catheter or surgery
 - *It depends on:* daily drain volume, days of leak, weight and albumin loss, infection risk, leak site, cause such as surgery or lymphoma
 - *AI today:* Early research
@@ -1116,7 +1116,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Check a child's new nose feeding tube by stomach acid test or by X-ray?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Acid test of stomach fluid / X-ray before first use / Acid test first, X-ray when unclear / Remove the tube and place it again
 - *It depends on:* acid-lowering drugs, hard or blind placement, breathing tube or weak cough, test result unclear, past X-ray exposure, coughing or oxygen drop
 - *AI today:* Early research
@@ -1126,7 +1126,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Reposition a new nose or mouth feeding tube based on its tip position on x-ray?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Leave the tube in place / Advance or pull back and repeat x-ray / Remove and place again
 - *It depends on:* tip site, side port site, airway path, diaphragm crossing, image quality, patient symptoms
 - *AI today:* Authorized product, such as Critical Care Suite with Enteric Tube Positioning AI Algorithm
@@ -1136,7 +1136,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Is survival likely long enough to place a gastrostomy during this hospital stay?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Place the gastrostomy now / Keep a nose tube and review in weeks / Careful hand feeding with comfort goals
 - *It depends on:* age, albumin, C-reactive protein, active infection, cause of poor swallowing, patient wishes
 - *AI today:* Validated tools
@@ -1146,7 +1146,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Feed into the small bowel instead of the stomach?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stomach feeding / Small bowel tube / Stomach feeding with a motility drug
 - *It depends on:* aspiration risk, vomiting, stomach emptying, pancreatitis, prior surgery, tube placement skill
 - *AI today:* Early research
@@ -1155,7 +1155,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Place a gastrostomy by endoscope, by imaging or by surgery after past stomach or bowel surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic with a safe window confirmed / Imaging-guided / Laparoscopic or open / Direct small bowel tube
 - *It depends on:* type of past surgery, colon or liver over the stomach on CT, sedation and airway risk, throat or esophagus blockage, other operation planned, local skill
 - *AI today:* Early research
@@ -1165,7 +1165,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Place a gastrostomy in a patient with ascites?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep a nose tube and treat the ascites / Drain the fluid, then place with stomach fixed to the wall / Avoid a tube and agree comfort goals
 - *It depends on:* cause and amount of ascites, cirrhosis severity, infection of the fluid, expected survival, how well a nose tube is tolerated, blood clotting
 - *AI today:* Early research
@@ -1175,7 +1175,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Secure a nose feeding tube with a bridle when the patient keeps pulling it out?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tape again with a sitter or mitts / Nasal bridle / Gastrostomy / Pause tube feeding and review goals
 - *It depends on:* number of times pulled out, delirium, facial or nose injury, expected weeks of feeding, consent or surrogate view, bleeding risk
 - *AI today:* Early research
@@ -1185,7 +1185,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop a blood thinner or antiplatelet drug before a gastrostomy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue the antiplatelet drug / Hold the anticoagulant briefly / Delay the tube until the drug can be stopped safely / Keep a nose tube
 - *It depends on:* drug name, reason and clot risk, recent stent or stroke, kidney function, clotting tests, urgency of the tube
 - *AI today:* Early research
@@ -1195,7 +1195,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which feeding tube suits an adult who needs weeks to months of support?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep a nose tube / Endoscopic gastrostomy / Imaging-guided or surgical gastrostomy / Small bowel feeding tube
 - *It depends on:* expected duration, aspiration risk, prior stomach surgery, ascites, blood thinner use, sedation risk and patient goals
 - *AI today:* Early research
@@ -1205,7 +1205,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start feeding within hours of a new endoscopic gastrostomy, or wait until next day?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start feeds within hours / Give drugs only, feed later today / Wait until next day and re-examine
 - *It depends on:* belly exam and pain, ease of placement, bleeding, slow stomach emptying or vomiting, vasopressor use, urgent drugs due
 - *AI today:* Early research
@@ -1215,7 +1215,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Run tube feeds all day, overnight or as separate meals?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Continuous pump feeding / Overnight pump feeding / Separate meal-size feeds into the stomach
 - *It depends on:* tube tip in stomach or bowel, aspiration risk, vomiting or diarrhea, insulin timing, therapy and sleep schedule, help at home
 - *AI today:* Early research
@@ -1230,7 +1230,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Accept stomach fluid as proof of position after a child's gastrostomy is replaced, or image it?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Use after stomach fluid is confirmed / Contrast X-ray / Ultrasound by a trained clinician / Hold feeds and call the placing team
 - *It depends on:* age of the tract, hard or bloody replacement, fluid seen or not, pain or fever, tube came out by force, local ultrasound skill
 - *AI today:* Early research
@@ -1240,7 +1240,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Look for a drug, an infection or the formula when diarrhea starts on tube feeding?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Remove sorbitol drugs and laxatives first / Test for C. difficile / Add fiber or change formula / Look for fat malabsorption or bowel disease
 - *It depends on:* recent antibiotics, liquid drugs with sorbitol, laxatives, fever and white cells, stool number and volume, formula and rate
 - *AI today:* Early research
@@ -1249,7 +1249,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Scan, operate or only stop feeds when a tense belly follows small bowel feeding in shock?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop feeds and call surgery now / Stop feeds and get urgent CT / Stop feeds, decompress and recheck within hours
 - *It depends on:* vasopressor dose, lactate trend, belly exam, feed type and rate, gas in bowel wall on X-ray, goals of care
 - *AI today:* Early research
@@ -1258,7 +1258,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop feeds and scan for pain, fever or leaking after a new gastrostomy?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop feeds and get CT now / Stop feeds and call surgery / Loosen the disc and treat local infection
 - *It depends on:* days since placement, belly exam, fever, tube movement, outer disc tightness, skin redness
 - *AI today:* Early research
@@ -1268,7 +1268,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Replace a gastrostomy that fell out at the bedside, or call for help?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replace at the bedside / Hold the tract open and call the placing team / Replace, then confirm position with ultrasound or contrast study
 - *It depends on:* age of the tract, time since it fell out, tube type, past difficult change, pain, bleeding
 - *AI today:* Early research
@@ -1278,7 +1278,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Switch from commercial formula to blended food through the feeding tube?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay on commercial formula / Home-blended food / Ready-made whole food formula / Mix of formula and blended food
 - *It depends on:* tube size and tip site, tract maturity, immune status, formula intolerance, food safety at home, dietitian support
 - *AI today:* Early research
@@ -1288,7 +1288,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which removal method when the inner disc of a gastrostomy is buried in the stomach wall?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pull out by outside traction / Free it by endoscope / Surgical removal / Leave in place when frail and symptom free
 - *It depends on:* depth on scope or scan, abscess or peritonitis, whether feed still flows, tube type, bleeding risk, continued need for a tube
 - *AI today:* Early research
@@ -1298,7 +1298,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Change tube feeding when the patient vomits or has a swollen belly?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Slow the rate / Add a motility drug / Move to small bowel feeding / Stop feeds and image the abdomen
 - *It depends on:* vomiting, belly exam, bowel movements, opioid use, vasopressor dose, tube site
 - *AI today:* Early research
@@ -1307,7 +1307,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Move feeding past the stomach after repeated aspiration pneumonia on a gastrostomy?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Head up plus slower continuous feeds / Extend the tube into the small bowel / Direct small bowel tube / Treat saliva and review goals
 - *It depends on:* reflux of feed seen, saliva aspiration, head position, rate and bolus size, slow stomach emptying, life goals
 - *AI today:* Early research
@@ -1317,7 +1317,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Unblock a clogged feeding tube at the bedside, or replace it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Warm water flush / Enzyme or mechanical declogger / Replace the tube / Give urgent drugs by another route first
 - *It depends on:* tube type and tip site, time blocked, what was given last, tract age, urgent drugs due, difficulty of last placement
 - *AI today:* Early research
@@ -1327,7 +1327,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which step first when feed leaks around a gastrostomy and the skin is red?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust disc and balloon with skin barrier / Add antibiotics for spreading infection / Treat stomach pressure or acid / Remove briefly or move the tube site
 - *It depends on:* age of the tract, disc tightness, balloon volume, pus or spreading redness, stomach pressure from constipation or slow emptying, tube size
 - *AI today:* Early research
@@ -1337,7 +1337,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Send a patient home on new tube feeding, or to a skilled nursing facility?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with supplies and nurse visits / Skilled nursing facility / Stay until stable and trained
 - *It depends on:* feeds tolerated at goal rate, caregiver training, refeeding risk, tube type and who replaces it, home safety, coverage for formula and pump
 - *AI today:* Early research
@@ -1351,7 +1351,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Replace a balloon gastrostomy on a set date, or only when it fails?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Replace on a planned date / Check balloon water weekly and wait / Teach the family and keep a spare
 - *It depends on:* months in place, balloon water loss, leaking, age, distance from hospital, trained caregiver and spare at home
 - *AI today:* Early research
@@ -1365,7 +1365,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Bring in a child on continuous feeds when the home pump fails overnight?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Feed by gravity or small syringe feeds / Send a spare pump tonight / Go to the emergency department now
 - *It depends on:* longest safe fast, metabolic disease, glucose meter at home, spare pump, gravity feeding taught, drowsiness
 - *AI today:* Human judgment
@@ -1374,7 +1374,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which backup when home intravenous nutrition supplies do not arrive tonight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Arrange emergency delivery / Run home fluids already supplied / Come to hospital for fluids tonight
 - *It depends on:* days of supply left, output from gut, can drink, past low glucose, delivery time promised, local hospital stock
 - *AI today:* Human judgment
@@ -1383,7 +1383,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Who acts on abnormal blood results from a patient on home intravenous nutrition?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Nutrition team changes the next bag / Infusion pharmacist calls the prescriber today / Send to the emergency department
 - *It depends on:* how abnormal, symptoms, next bag already mixed, who ordered the test, on-call doctor named
 - *AI today:* Early research
@@ -1397,7 +1397,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start intravenous nutrition in a critically ill child in the first week when tube feeding fails?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait through the first week with vitamins and glucose / Start early because of malnutrition or young age / Try small bowel feeding first
 - *It depends on:* age and newborn status, malnutrition at entry, days without feeding, bowel function, glucose level, line infection risk
 - *AI today:* Early research
@@ -1406,7 +1406,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Aim for higher or standard protein in ICU when the kidneys work normally?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard protein / Higher protein from the start / Build up over the first week, then higher
 - *It depends on:* illness phase, muscle mass, burns or trauma or open wounds, liver failure, urea trend, planned rehabilitation
 - *AI today:* Early research
@@ -1416,7 +1416,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 How to meet calorie needs when a baby is on tight fluids after heart surgery?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Concentrate the milk or formula / Continuous tube feeds / Add intravenous nutrition / Loosen the fluid limit with diuretics
 - *It depends on:* fluid allowance, blood pressure support and lactate, bowel blood flow risk, chest drain type, vocal cord injury, weight trend
 - *AI today:* Early research
@@ -1425,7 +1425,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Measure energy use with a breathing-gas test in ICU, or estimate it from weight?**
 
-- *When:* Dose and deliver · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Dose and deliver · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Weight-based estimate / Gas test at the bedside / Estimate now, test if stay is long or weight misleading
 - *It depends on:* days in ICU, oxygen level and air leaks, body mass index extremes, amputation or fluid overload, dialysis or heart-lung support, long stay
 - *AI today:* Early research
@@ -1434,7 +1434,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Raise calories and protein once a long-stay ICU patient starts to recover?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise targets and keep the tube beside meals / Meals and supplements only / Hold targets until measured energy use
 - *It depends on:* vasopressors stopped, inflammation falling, food intake after extubation, weakness, days since target was met, planned rehabilitation
 - *AI today:* Early research
@@ -1443,7 +1443,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start tube feeding on the first day in a critically ill child?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start small feeds now / Wait and reassess within the day / Small bowel feeding
 - *It depends on:* blood pressure support, lactate, bowel exam, planned procedures, breathing support, prior nutrition
 - *AI today:* Early research
@@ -1452,7 +1452,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use fewer calories with extra protein for a critically ill patient with obesity?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fewer calories with high protein / Usual calories by adjusted weight / Match a bedside gas test
 - *It depends on:* body mass index, kidney and liver function, measured energy use, ICU day, wound or burn, muscle mass
 - *AI today:* Early research
@@ -1461,7 +1461,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Check stomach residual volumes routinely in a ventilated patient on tube feeds?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No routine checks, watch for symptoms / Check only with high risk or symptoms / Scheduled checks with a high threshold
 - *It depends on:* vomiting, belly swelling, vasopressor dose, recent gut surgery, opioid and sedative use, unit protocol
 - *AI today:* Early research
@@ -1475,7 +1475,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use ready-to-feed formula instead of powder for a high-risk baby?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Ready-to-feed liquid formula / Powder made with hot water then cooled / Usual powder preparation for a low-risk baby
 - *It depends on:* age under two months, preterm birth, weak immunity, clean water access, cost, able to use hot water safely
 - *AI today:* Early research
@@ -1484,7 +1484,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which step for a baby who was fed a recalled powdered formula?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change formula and teach the parents warning signs / Same-day exam / Admit and call the infant botulism treatment program
 - *It depends on:* brand and lot, days since last feed, constipation, weak cry or suck, droopy eyelids or floppiness, breathing effort
 - *AI today:* Early research
@@ -1494,7 +1494,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Offer a drug to raise a low breast milk supply?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lactation help and more frequent emptying / Metoclopramide short course / Domperidone where legal after a heart check / Accept mixed feeding
 - *It depends on:* baby's weight gain, latch and pumping frequency, retained placenta or thyroid disease, mother's ECG and heart disease, depression history, drug interactions
 - *AI today:* Early research
@@ -1505,7 +1505,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Thicken feeds for a baby who spits up often or coughs while feeding?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Smaller paced feeds and upright holding / Rice or oat cereal or ready-thickened formula / Swallow study before any thickener
 - *It depends on:* preterm birth, weight gain, swallow study result, breast or formula fed, thickener type, constipation or bowel disease
 - *AI today:* Early research
@@ -1514,7 +1514,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which formula for a formula-fed baby with proven cow's milk allergy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Broken-down milk protein formula / Amino acid formula / Soy formula after six months / Broken-down rice protein formula
 - *It depends on:* reaction type and severity, growth, age, soy reaction, failed formula already, cost and coverage
 - *AI today:* Early research
@@ -1523,7 +1523,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which substitute when a family cannot get the baby's usual formula?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Another brand of the same type / Prescription special formula through supplier or clinic / Banked donor milk or more breastfeeding
 - *It depends on:* age, usual formula type, milk allergy or metabolic disease, preterm birth, growth, coverage or food program rules
 - *AI today:* Early research
@@ -1532,7 +1532,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Sign the WIC form for a special formula, or try standard formula first?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Sign with the diagnosis and end date / Try the standard formula first / Refer to a dietitian before signing
 - *It depends on:* diagnosis, growth, reaction to standard formula, formulas already tried, state list, weeks requested
 - *AI today:* Human judgment
@@ -1541,7 +1541,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use or throw away expressed milk that was thawed or left out?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use it now / Chill and use within the allowed time / Discard it
 - *It depends on:* hours out, fresh or thawed, partly used bottle, room temperature, preterm or sick baby, other milk available
 - *AI today:* Human judgment
@@ -1555,7 +1555,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Hold the meal tray or send a safe tray when the allergy record is unclear?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Send a tray free of the named food / Hold briefly and ask the patient or family / Ask the pharmacist or allergist to clarify the record
 - *It depends on:* reaction described, food named, allergy list against diet order, patient able to confirm, family reachable, hours since last meal
 - *AI today:* Early research
@@ -1569,7 +1569,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat confusion with acidosis in short bowel as D-lactic acidosis before the level returns?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat now with bicarbonate, no sugar by gut and gut antibiotics, plus thiamine / Send the level and look for sepsis or drugs first / Dialysis if severe
 - *It depends on:* colon still joined, high sugar meal, acid gap with normal lactate, slurred speech or unsteady walk, thiamine status, sepsis signs
 - *AI today:* Early research
@@ -1578,7 +1578,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Is a baby with short bowel likely to wean locally, or is an intestinal rehabilitation center needed now?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer to the center now / Share care with the center / Stay local with a set review date
 - *It depends on:* remaining bowel length, ileocecal valve, direct bilirubin, share of feeds tolerated by gut, line infections, distance and family support
 - *AI today:* Validated tools
@@ -1588,7 +1588,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Change the fat emulsion when a child on intravenous nutrition develops jaundice?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fish oil emulsion / Mixed oil emulsion / Less soybean oil / Increase gut feeding
 - *It depends on:* direct bilirubin, age, weeks of treatment, feeds tolerated, fatty acid levels, line infections
 - *AI today:* Early research
@@ -1598,7 +1598,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 How to keep vein access when the usual central veins are blocked in intestinal failure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reopen the vein and place a line / Use an unusual route by a specialist / Anticoagulate and keep the working line / Refer for transplant
 - *It depends on:* scan of remaining veins, face or arm swelling, clot age, bowel autonomy hopes, liver disease, anticoagulant use
 - *AI today:* Early research
@@ -1607,7 +1607,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer bowel lengthening to a child with short bowel and a widened segment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue feeding and drug treatment / Lengthening or tapering operation / Teduglutide first / Transplant assessment
 - *It depends on:* bowel width, progress in weaning, bacterial overgrowth, liver disease, remaining length, response to teduglutide
 - *AI today:* Early research
@@ -1616,7 +1616,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Refer for intestine transplant assessment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now / Specialist intestinal rehabilitation first / Continue home intravenous nutrition with review
 - *It depends on:* liver disease, lost vein sites, repeated line sepsis, dehydration admissions, remaining bowel, quality of life
 - *AI today:* Early research
@@ -1626,7 +1626,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Rejoin the small bowel to the colon in a patient with an end stoma and short bowel?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rejoin once stable / Wait and improve nutrition first / Keep the stoma
 - *It depends on:* colon length and health, months since surgery, nutrition and sepsis, fistula or scar tissue, stool control, line problems
 - *AI today:* Early research
@@ -1636,7 +1636,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Remove or save the line when a home intravenous nutrition patient has a bloodstream infection?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove the line / Keep it with antibiotics plus antibiotic lock / Exchange the line
 - *It depends on:* blood pressure, organism, tunnel infection, clot, remaining vein sites, past infections
 - *AI today:* Early research
@@ -1646,7 +1646,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start teduglutide in a patient with short bowel who needs intravenous support?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Improve diet and antidiarrheal drugs first / Start teduglutide / Refer for bowel surgery
 - *It depends on:* cancer history, bowel polyps, bowel narrowing, time since surgery, weekly intravenous volume, heart failure
 - *AI today:* Early research
@@ -1656,7 +1656,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which drug to add when stool or stoma output stays high in short bowel?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise or retime loperamide / Add codeine or diphenoxylate / Acid blocker in the first months / Octreotide for severe losses
 - *It depends on:* output volume, remaining bowel and colon, months since surgery, loperamide dose and ECG, gallstones, infection excluded
 - *AI today:* Early research
@@ -1666,7 +1666,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which fluid plan for thirst and dehydration with a high-output small bowel stoma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Salt and sugar solution with less plain water / Add home IV fluid on set days / Admit for IV fluid and drug review
 - *It depends on:* stoma volume, urine volume and sodium, plain water intake, kidney function, remaining bowel, blood pressure on standing
 - *AI today:* Early research
@@ -1676,7 +1676,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which plan to prevent oxalate kidney stones in short bowel with the colon in place?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Calcium with meals and low oxalate, low fat diet / Add citrate and more fluid / Add a bile acid binder / Refer to kidney specialist for falling eGFR
 - *It depends on:* urine oxalate and citrate, urine volume, fat in stool, calcium intake, past stones, kidney function
 - *AI today:* Early research
@@ -1686,7 +1686,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Cut a night of home intravenous nutrition, or hold the schedule?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drop one night / Lower volume each night / Hold and recheck / Replace a night with fluid only
 - *It depends on:* urine volume and sodium, weight trend, oral intake, stool output, electrolytes, teduglutide use
 - *AI today:* Early research
@@ -1696,7 +1696,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop teduglutide when polyps, gallbladder trouble or fluid overload appears?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue after polyp removal with repeat scope / Pause and treat the problem / Stop for good
 - *It depends on:* polyp type and removal, new cancer, gallstone or pancreas symptoms, heart failure, cut in infusion volume, patient wishes
 - *AI today:* Early research
@@ -1711,7 +1711,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Send a patient on home intravenous nutrition to hospital now for new fever or chills?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nearest emergency department now for cultures and antibiotics / Direct admission to the intestinal failure team / Urgent same-day exam and cultures with the infusion held
 - *It depends on:* temperature, chills during the infusion, blood pressure and alertness, line site, age and immune state, distance from hospital
 - *AI today:* Early research
@@ -1720,7 +1720,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which step first when liver tests rise in an adult on intravenous nutrition?**
 
-- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Diagnose · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Look for sepsis, drugs and bile blockage / Cut calories or glucose / Give more by gut / Change or lower the fat emulsion
 - *It depends on:* pattern of liver tests, weeks of treatment, calorie and glucose load, sepsis, other liver-harming drugs, bile duct dilation
 - *AI today:* Early research
@@ -1730,7 +1730,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add a preventive lock solution after repeated line infections on home intravenous nutrition?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Retrain line care and keep saline / Ethanol lock / Taurolidine-based lock obtained off label / Antibiotic lock
 - *It depends on:* infections per year, organisms, line material, alcohol or drug reaction risk, line care technique, product access
 - *AI today:* Early research
@@ -1739,7 +1739,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start intravenous nutrition now in a ward patient who cannot be fed by gut?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start central intravenous nutrition / Short-term feeding by arm vein / Retry tube feeding / Wait and reassess daily
 - *It depends on:* days without food, malnutrition severity, expected gut recovery, infection, line access, electrolytes
 - *AI today:* Early research
@@ -1748,7 +1748,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which fat emulsion for an adult starting intravenous nutrition?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Soybean oil / Mixed oil with fish oil / Olive and soybean oil / Hold fat for now because of very high triglycerides
 - *It depends on:* expected length of treatment, ICU or surgery, liver tests, triglyceride level, egg soy or fish allergy, product supply
 - *AI today:* Early research
@@ -1758,7 +1758,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Move intravenous nutrition from all day to overnight only?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay on all-day infusion / Shorten the hours in steps / Shorten and add tapering rates for glucose swings
 - *It depends on:* stable glucose and electrolytes, heart and kidney function, liver tests, daytime therapy, sleep and urine at night, home plan
 - *AI today:* Early research
@@ -1767,7 +1767,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Who gets fat emulsion first when supply runs short?**
 
-- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Dose and deliver · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Keep full supply for babies and long-term patients / Give reduced or less frequent fat to adults / Switch to another approved or imported product
 - *It depends on:* age, days without fat, essential fatty acid risk, glucose tolerance, gut intake, home or hospital patient
 - *AI today:* Early research
@@ -1777,7 +1777,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use a ready-made bag or a custom mix for adult intravenous nutrition?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ready-made multi-chamber bag / Ready-made bag plus separate electrolytes and vitamins / Custom mix by the pharmacy
 - *It depends on:* kidney or liver failure, electrolyte swings, fluid limit, expected days of treatment, protein need, pharmacy mixing capacity
 - *AI today:* Early research
@@ -1786,7 +1786,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Release this intravenous nutrition order, or call about its calcium and phosphate?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Release as written / Call to change calcium or phosphate / Give one of them separately
 - *It depends on:* calcium and phosphate amounts, amino acid content, final volume, temperature and line type, baby or adult, drugs sharing the line
 - *AI today:* Early research
@@ -1795,7 +1795,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Make a late custom bag, use a ready-made bag or wait when the order misses the cutoff?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Make the late custom bag / Hang a suitable ready-made bag / Run dextrose until tomorrow
 - *It depends on:* glucose and electrolytes today, line type, newborn or adult, hours without nutrition, pharmacy staff tonight
 - *AI today:* Human judgment
@@ -1804,7 +1804,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Draw blood from the nutrition line, or use another site?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Draw from a vein / Use a separate channel after stopping and flushing / Combine tests into one daily draw
 - *It depends on:* free line channel, vein access elsewhere, infection history, test needed, intestinal failure, clotted line before
 - *AI today:* Early research
@@ -1813,7 +1813,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Cut or change the fat emulsion when triglycerides rise?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue and repeat the level / Lower the fat dose / Change the fat product / Pause fat briefly
 - *It depends on:* triglyceride level, sample timing, propofol use, pancreatitis, sepsis, days on fat emulsion
 - *AI today:* Early research
@@ -1823,7 +1823,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Hang tonight's intravenous nutrition when a central line infection is suspected?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Hold the bag and give a glucose drip by another vein / Continue by a separate line / Hold, take cultures and remove the line now
 - *It depends on:* blood pressure, shaking chills with infusion, positive cultures, other vein access, glucose level, dependence on the infusion
 - *AI today:* Early research
@@ -1832,7 +1832,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start a glucose drip when intravenous nutrition stops without warning?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Glucose drip at once with frequent checks / Check glucose and watch / Restart with a fresh bag through a safe line / Cut insulin and feed by gut
 - *It depends on:* insulin in the bag or given separately, current glucose, infant or liver failure, hours stopped, other feeding, vein access
 - *AI today:* Early research
@@ -1841,7 +1841,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop, halve or continue intravenous nutrition as gut feeding improves?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop once gut feeding covers most needs / Halve and review daily / Continue in full until intake is reliable
 - *It depends on:* percent of needs met by gut, days sustained, stool or stoma losses, weight trend, line problems, glucose lowering drugs
 - *AI today:* Early research
@@ -1850,7 +1850,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which change first when glucose runs high on intravenous nutrition?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cut the glucose in the bag / Add regular insulin to the bag / Separate insulin infusion or injections / Treat infection or lower steroids
 - *It depends on:* glucose range, diabetes and home insulin, steroid use, infection, glucose load in the bag, kidney function
 - *AI today:* Early research
@@ -1859,7 +1859,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order blood chemistry daily or twice a week on intravenous nutrition?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Daily / Two or three times a week / Weekly at home when stable
 - *It depends on:* days since start, refeeding risk, last results stable, kidney function, glucose, small blood volume in a baby
 - *AI today:* Early research
@@ -1868,7 +1868,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Send a patient home on new intravenous nutrition?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with infusion service / Skilled nursing facility / Stay until stable and trained
 - *It depends on:* stable electrolytes, caregiver training, home safety, line type, coverage, follow-up team
 - *AI today:* Early research
@@ -1882,7 +1882,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which feeding plan when a child on a ketogenic diet is too ill to eat?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ketogenic formula by tube / Glucose-free fluids for a short gap / Ketogenic IV nutrition in a specialist unit / Stop the diet for now
 - *It depends on:* glucose and ketones, acid level, reason for the diet, days without food, propofol use, tube or line access
 - *AI today:* Early research
@@ -1892,7 +1892,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue a child's ketogenic diet for epilepsy after a few months, or stop it?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue and review at intervals / Adjust the ratio or diet type / Wean slowly back to usual food
 - *It depends on:* seizure count change, months on the diet, growth, kidney stones, cholesterol, alertness and drugs reduced
 - *AI today:* Early research
@@ -1907,7 +1907,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add a late evening snack or a protein supplement for a thin patient with cirrhosis?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Late evening snack and early breakfast / Snack plus oral supplement drinks / Overnight tube feeding when intake stays low
 - *It depends on:* muscle loss, hours without food overnight, diabetes, protein eaten per day, nausea or ascites, appetite
 - *AI today:* Early research
@@ -1917,7 +1917,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Lift a protein limit in late kidney disease when the patient is losing muscle?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Lift the limit and raise calories / Keep the limit but add calories / Lower protein with keto acid tablets under a dietitian
 - *It depends on:* weight and grip strength trend, calorie intake, eGFR slope, diabetes, acid level, dialysis plans
 - *AI today:* Early research
@@ -1927,7 +1927,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Place a nose feeding tube in a patient with cirrhosis and esophageal varices?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Place a thin tube and watch for bleeding / Delay after recent banding / Supplement drinks with a short review date
 - *It depends on:* recent bleeding or banding, days of poor intake, alertness, INR and platelets, ascites, able to drink supplements
 - *AI today:* Early research
@@ -1937,7 +1937,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which protein plan for a patient with hepatic encephalopathy?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Full protein in small frequent meals / Shift toward plant and dairy protein / Full protein by tube when not safe to eat
 - *It depends on:* muscle loss, current protein intake, trigger found and treated, meat tolerance, swallowing safety, lactulose response
 - *AI today:* Early research
@@ -1947,7 +1947,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Relax the salt limit for a patient with cirrhosis and ascites who is barely eating?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Relax the limit and watch the fluid / Keep the limit with dietitian recipes / Keep the limit and add supplement drinks
 - *It depends on:* daily calories, weight and muscle loss, ascites control and taps per month, blood sodium, diuretic dose, transplant plans
 - *AI today:* Early research
@@ -1962,7 +1962,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give ursodiol to prevent gallstones after weight-loss surgery?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ursodiol for the first months / No drug and scan only for symptoms / Gallbladder removal when stones cause symptoms
 - *It depends on:* gallbladder in place, stones already present, operation type, speed of weight loss, pill burden, pregnancy
 - *AI today:* Early research
@@ -1972,7 +1972,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use home glucose checks or the sugar drink test for gestational diabetes after gastric bypass?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Home glucose checks for a week / Glucose sensor for a set period / Sugar drink test if tolerated after a sleeve
 - *It depends on:* operation type, dumping symptoms, weeks pregnant, first-visit A1c, past gestational diabetes, low sugars
 - *AI today:* Early research
@@ -1981,7 +1981,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which nutrient levels explain anemia or numbness years after weight-loss surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Iron, B12 and folate tests / Add copper, zinc and thiamine levels / Give thiamine first, then full panel and nerve specialist referral
 - *It depends on:* operation type, supplement use, vomiting or poor intake, blood count, walking or eye problems, zinc intake
 - *AI today:* Early research
@@ -1991,7 +1991,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Operate or scan for cramping belly pain months to years after gastric bypass?**
 
-- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Diagnose · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* CT with contrast now / Diagnostic laparoscopy despite a normal CT / Watch in hospital with surgical review after a normal CT
 - *It depends on:* pain pattern, vomiting, weight lost, pregnancy, lactate, CT signs of twisted bowel vessels
 - *AI today:* Early research
@@ -2001,7 +2001,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add a drug for low sugars after meals following gastric bypass?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Meal plan with glucose sensor / Add acarbose / Refer for second-line drug or feeding tube
 - *It depends on:* sugar during symptoms, timing after meals, response to diet, fainting, other causes checked, driving
 - *AI today:* Early research
@@ -2011,7 +2011,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Allow aspirin or an anti-inflammatory drug after gastric bypass?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Avoid and use another pain treatment / Low-dose aspirin with an acid drug for clear heart benefit / Short course with an acid drug
 - *It depends on:* reason for the drug, heart stent or stroke, ulcer history, smoking, operation type, other pain options
 - *AI today:* Early research
@@ -2021,7 +2021,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Convert a sleeve to a bypass for reflux that acid drugs do not control?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Convert to gastric bypass / Repair the hiatal hernia or dilate a narrowing / Stronger acid drug and repeat testing
 - *It depends on:* endoscopy and Barrett's, hiatal hernia, sleeve narrowing or twist, acid test, weight regained, surgical risk
 - *AI today:* Early research
@@ -2031,7 +2031,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Empty the gastric band now for a patient who cannot swallow liquids?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Empty the band at the bedside now / Empty it and get urgent X-ray or CT / Emergency surgery for slip with dying stomach
 - *It depends on:* hours of vomiting, belly or chest pain, fever, last band fill, X-ray band angle, pregnancy
 - *AI today:* Early research
@@ -2041,7 +2041,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Lengthen the bowel limb for severe protein loss after a malabsorptive operation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-protein diet and enzymes / Tube or intravenous feeding first, then revise / Surgical lengthening or reversal
 - *It depends on:* albumin and swelling, muscle loss, stool number, protein intake, enzyme trial, infection
 - *AI today:* Early research
@@ -2051,7 +2051,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Revise the join when an ulcer after gastric bypass does not heal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue acid drug and remove causes / Endoscopic repair or foreign body removal / Surgical revision / Test for a gastrin-making tumor
 - *It depends on:* smoking test, anti-inflammatory use, opened-capsule acid drug taken, fistula to the old stomach, pouch size, nutrition
 - *AI today:* Early research
@@ -2061,7 +2061,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat weight regain after surgery with medicine, or consider a revision?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add an obesity medicine / Endoscopic repair / Surgical revision / Behavior and diet program first
 - *It depends on:* percent regained, original operation, reflux, imaging of anatomy, eating pattern, nutrient status
 - *AI today:* Early research
@@ -2071,7 +2071,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Change long-acting tablets to another form after gastric bypass?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Immediate-release or liquid form / Keep the tablet and check levels or effect / Patch, injection or other route
 - *It depends on:* drug and whether levels can be measured, operation type, symptom control, months since surgery, tablet coating
 - *AI today:* Early research
@@ -2082,7 +2082,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give a bone drug by vein instead of by mouth after gastric bypass?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Correct vitamin D and calcium first / Intravenous bone drug / Injected bone drug / Oral drug when the operation keeps normal passage
 - *It depends on:* bone density or fracture, vitamin D and calcium levels, parathyroid level, ulcer history, kidney function, dental plans
 - *AI today:* Early research
@@ -2092,7 +2092,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Replace low vitamins by mouth, injection or vein years after bypass or duodenal switch?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Higher-dose pills with repeat levels / Injection or infusion now / Water-mixing vitamin forms plus a pancreas enzyme trial
 - *It depends on:* which nutrient is low, severity, night vision or nerve signs, operation type, pills taken, diarrhea
 - *AI today:* Early research
@@ -2102,7 +2102,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Schedule endoscopy years after sleeve surgery in a patient without symptoms?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopy at a set year for everyone / Endoscopy only for symptoms or acid drug use / Earlier repeat endoscopy because of Barrett's risk
 - *It depends on:* years since surgery, reflux before surgery, past endoscopy findings, acid drug use, family esophagus cancer, age
 - *AI today:* Early research
@@ -2112,7 +2112,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop or extend the stomach acid drug some months after gastric bypass?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop after the first months / Extend because of ulcer risk / Endoscopy before stopping
 - *It depends on:* months since surgery, smoking, anti-inflammatory or steroid use, past ulcer, reflux, bone density
 - *AI today:* Early research
@@ -2122,7 +2122,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which step when drinking rises in the years after gastric bypass?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Counseling with an early recheck / Medicine for alcohol use plus addiction referral / Hospital care with IV thiamine for withdrawal or confusion
 - *It depends on:* drinks per week, past withdrawal or seizures, liver tests, vomiting or poor intake, confusion or unsteady walking, suicidal thoughts
 - *AI today:* Early research
@@ -2131,7 +2131,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Agree to try for pregnancy soon after weight-loss surgery, or wait?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Wait with reliable contraception / Try now with extra nutrient and growth checks
 - *It depends on:* months since surgery, weight stability, nutrient levels, age and fertility, contraception method, operation type
 - *AI today:* Human judgment
@@ -2141,7 +2141,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Keep yearly checks at the surgery center, or hand over to primary care, two years after surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hand over with a written lab and supplement plan / Share care with yearly center visits / Stay with the center after bypass or switch operations
 - *It depends on:* operation type, nutrient levels, weight regained, reflux or ulcer, pregnancy plans, travel and missed visits
 - *AI today:* Early research
@@ -2151,7 +2151,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Phone, mail or ask primary care when yearly vitamin tests are overdue after surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Mail or message a lab order / Phone those at high risk first / Ask primary care to draw them at a booked visit
 - *It depends on:* operation type, years since tests, past low levels, pregnancy plans, numbness or anemia, still seen by surgeon
 - *AI today:* Early research
@@ -2165,7 +2165,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add an immune-boosting formula before or after major cancer surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Immune formula before and after / After surgery only / Standard high-protein supplement / Usual food when well nourished
 - *It depends on:* cancer site and operation, malnutrition, radiation before surgery, sepsis now, diabetes, cost and taste
 - *AI today:* Early research
@@ -2175,7 +2175,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Place a small bowel feeding tube during major upper gut surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* No tube, early oral intake / Surgical small bowel tube / Nose to small bowel tube
 - *It depends on:* operation planned, malnutrition, leak risk, chemotherapy planned after, past bowel surgery, expected days without food
 - *AI today:* Early research
@@ -2184,7 +2184,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give a sugar drink shortly before surgery to a patient with diabetes?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sugar drink with glucose checks / Water or sugar-free clear fluid only / No drink because the stomach empties slowly
 - *It depends on:* type of diabetes, morning glucose and A1c, insulin or incretin drug, slow stomach emptying, length of surgery, time until surgery
 - *AI today:* Early research
@@ -2194,7 +2194,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Let a patient eat on the first day after bowel surgery, or wait for bowel movement?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Normal food within a day / Clear fluid then food as tolerated / Nothing by mouth until swelling settles
 - *It depends on:* nausea or vomiting, belly swelling, type and level of join, opioid use, emergency surgery, vasopressors
 - *AI today:* Early research
@@ -2209,7 +2209,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add iodine or choline to a prenatal vitamin?**
 
-- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Prevent and screen · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep the current prenatal vitamin / Switch to one containing iodine / Add separate choline or iodine
 - *It depends on:* iodine and choline on the label, iodized salt and dairy intake, vegan diet, egg intake, thyroid disease, seaweed use
 - *AI today:* Early research
@@ -2219,7 +2219,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which nutrient plan for pregnancy after weight-loss surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Full nutrient panel each trimester with added supplements / Prenatal vitamin with iron and B12 checks / Joint care with the surgical nutrition team
 - *It depends on:* operation type, months since surgery, supplements taken, blood count and ferritin, vomiting, baby's growth
 - *AI today:* Early research
@@ -2229,7 +2229,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Aim for less weight gain than the standard range in pregnancy with severe obesity?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Standard range for obesity / Smaller gain with growth scans and a dietitian / Focus on diet quality without a weight goal
 - *It depends on:* obesity class, baby's growth, diabetes or high blood pressure, weight change so far, eating disorder history, past weight-loss surgery
 - *AI today:* Early research
@@ -2238,7 +2238,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Tube feeding or IV nutrition when severe pregnancy vomiting keeps causing weight loss?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* New drug plan and supplements first / Tube into the stomach or small bowel / IV nutrition when tube feeding fails
 - *It depends on:* weight lost, drugs already tried, phosphate and potassium, thiamine given, clot or line infection risk, patient tolerance of a tube
 - *AI today:* Early research
@@ -2253,7 +2253,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Agree a time-limited trial of tube feeding after a severe stroke?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Nose tube trial with a review date / Gastrostomy with a review date / Comfort feeding without a tube
 - *It depends on:* expected recovery, prior wishes, age and frailty, swallowing test, surrogate, who will review and when
 - *AI today:* Human judgment
@@ -2263,7 +2263,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give fluid by drip when a dying patient's family asks for it?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Mouth care and sips without a drip / Short trial of fluid with a stop date / Fluid under the skin at home
 - *It depends on:* expected days of life, thirst or dry mouth, drug toxicity or delirium, swelling or chest secretions, patient wishes, faith and culture
 - *AI today:* Human judgment
@@ -2273,7 +2273,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Offer home intravenous nutrition when cancer blocks the bowel?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Time-limited trial with stop points / Comfort feeding without intravenous nutrition / Venting tube with fluids by choice
 - *It depends on:* expected survival, performance status, treatment options left, symptom burden, home support, patient goals
 - *AI today:* Human judgment
@@ -2283,7 +2283,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop tube feeding in lasting unconsciousness when the family disagrees?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Continue while ethics team meets / Stop as the patient's wishes direct / Time-limited continuation with expert reassessment / Seek a court ruling
 - *It depends on:* written wishes, legal surrogate, certainty and duration of the diagnosis, hidden awareness testing, state law, faith views
 - *AI today:* Human judgment
@@ -2293,7 +2293,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop tube or intravenous nutrition that no longer meets the patient's goals?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue with a review date and clear stop points / Cut down volume or days to ease symptoms / Stop with comfort care
 - *It depends on:* patient wishes, expected survival, symptoms, benefit so far, surrogate views, faith needs
 - *AI today:* Human judgment
@@ -2308,7 +2308,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit after a large GLP-1 overdose drawn up from a vial?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for fluids and repeated glucose checks / Observe in emergency, then discharge if eating / Home with poison center follow-up calls
 - *It depends on:* dose taken and drug, hours since dose, vomiting, glucose, insulin or sulfonylurea use, child or self-harm
 - *AI today:* Early research
@@ -2317,7 +2317,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Send in a patient on a GLP-1 drug who cannot keep fluids down?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department now for fluids and blood tests / Same-day clinic with kidney tests / Home fluids, hold drugs and call back tomorrow
 - *It depends on:* hours without fluids, urine output, dizziness, belly pain, kidney disease, diuretic, ACE inhibitor or SGLT2 drug
 - *AI today:* Early research
@@ -2326,7 +2326,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Which urgent test comes first for severe abdominal pain on a GLP-1 drug?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Lipase plus gallbladder ultrasound / CT abdomen and pelvis / Lipase alone with repeat exam
 - *It depends on:* pain site, vomiting, fever, jaundice, gallstone history, bowel movements
 - *AI today:* Early research
@@ -2335,7 +2335,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Decline a GLP-1 drug for a person of normal weight who wants to be thinner?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Decline and screen for an eating disorder / Continue it as maintenance after past obesity / Offer nutrition and body image support
 - *It depends on:* body mass index and waist, weight-related illness, eating disorder screen, past obesity now treated, body image worry
 - *AI today:* Human judgment
@@ -2345,7 +2345,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give a GLP-1 drug when a relative had thyroid cancer of unknown type?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Get the pathology or gene result first / Use a medicine without this warning / Start when papillary or follicular type is confirmed
 - *It depends on:* relative's cancer type, relative's gene result, adrenal tumors in the family, neck lump, other medicines available
 - *AI today:* Early research
@@ -2355,7 +2355,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start a GLP-1 drug in someone who has had an optic nerve stroke or sees with one eye?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Choose a treatment outside this drug class / Get an eye specialist's opinion first / Start after a shared decision with stop-and-call advice
 - *It depends on:* past optic nerve stroke, vision in the other eye, optic disc shape, sleep apnea, heart disease benefit, other options
 - *AI today:* Early research
@@ -2365,7 +2365,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start a GLP-1 drug in someone with slow stomach emptying or severe constipation?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Avoid it and use another treatment / Treat the bowel problem first, then start low / Order a stomach emptying test before deciding
 - *It depends on:* stomach emptying test, vomiting, opioid or anticholinergic drugs, past bowel blockage, diabetes duration, weight-related illness
 - *AI today:* Early research
@@ -2375,7 +2375,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start a GLP-1 weight-loss drug after past pancreatitis?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start once the cause is fixed, with warning advice / Choose another medicine or surgery / Get pancreas specialist advice first
 - *It depends on:* cause of the attack, gallbladder removed, triglyceride level, alcohol use, time since attack, attack while on a GLP-1 drug
 - *AI today:* Early research
@@ -2384,7 +2384,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start an obesity medicine in an adult who binges, purges or has had anorexia?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat the eating disorder first / Start with shared eating disorder care / Lisdexamfetamine for binge eating with therapy / Avoid appetite drugs altogether
 - *It depends on:* current binge or purge pattern, lowest past weight, electrolytes, mood, body mass index, eating disorder team
 - *AI today:* Early research
@@ -2394,7 +2394,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add vitamins, test nutrients or cut the dose when intake becomes very low on an obesity medicine?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Multivitamin and dietitian review / Test nutrient levels, then replace / Lower the dose until eating recovers / Give thiamine now for vomiting or nerve signs
 - *It depends on:* daily calories and protein, vomiting, hair loss, numbness, percent weight lost, past weight-loss surgery
 - *AI today:* Early research
@@ -2404,7 +2404,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue a GLP-1 drug after a gallstone attack during fast weight loss?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause until the gallbladder is removed / Remove the gallbladder and resume at a slower pace / Stop and choose another treatment
 - *It depends on:* gallbladder still in place, infection or duct stone, surgery date, speed of weight loss, benefit so far
 - *AI today:* Early research
@@ -2413,7 +2413,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop the obesity medicine when low mood or suicidal thoughts appear?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Same-day risk assessment and continue the GLP-1 drug / Same-day risk assessment and stop naltrexone-bupropion or topiramate / Emergency psychiatric care for immediate danger
 - *It depends on:* suicidal plan or intent, which drug, mood history, start date, recent life events, antidepressant use
 - *AI today:* Early research
@@ -2423,7 +2423,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Switch, test first or keep supervising when a patient injects an online peptide such as retatrutide?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop and start an approved medicine / Stop and check kidney, liver, glucose and ECG first / Keep under review with safety tests if the patient will not stop
 - *It depends on:* product and source, dose and mixing method, vomiting or fast pulse, injection site infection, shared needles, reason for use
 - *AI today:* Human judgment
@@ -2432,7 +2432,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Check strength or body composition during fast weight loss on an obesity medicine?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Grip and chair-rise tests / Body scan for muscle and fat / No test; protein and strength training for everyone
 - *It depends on:* age, speed of weight loss, falls or slow walking, protein intake, strength training, past muscle loss
 - *AI today:* Early research
@@ -2446,7 +2446,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Choose a daily GLP-1 tablet instead of a weekly injection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Weekly injection / Orforglipron tablet / Semaglutide tablet
 - *It depends on:* needle fear, morning fasting routine, weight loss needed, interacting drugs, stomach symptoms, cost
 - *AI today:* Early research
@@ -2456,7 +2456,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Restart a GLP-1 drug after weight-loss surgery, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait until weight loss levels off / Restart early for diabetes or poor response / Do not restart; review anatomy and eating first
 - *It depends on:* months since surgery, weight loss so far, food and fluid intake, diabetes, vitamin levels, vomiting
 - *AI today:* Early research
@@ -2466,7 +2466,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start an obesity medicine now, or use lifestyle treatment first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Medicine plus lifestyle treatment / Lifestyle treatment first / Surgery referral, with or without medicine
 - *It depends on:* body mass index, weight-related illness, past attempts, pregnancy plans, eating disorder history, coverage
 - *AI today:* Early research
@@ -2476,7 +2476,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which obesity medicine should be tried first given the patient's other illnesses?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Semaglutide / Tirzepatide / Semaglutide with cagrilintide / Oral drug such as orforglipron or phentermine-topiramate
 - *It depends on:* heart disease, sleep apnea, fatty liver, type 2 diabetes, thyroid cancer history, weight loss needed
 - *AI today:* Early research
@@ -2486,7 +2486,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which older weight-loss pill is safe when a GLP-1 drug cannot be used?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Phentermine-topiramate / Naltrexone-bupropion / Orlistat / No pill; intensive program or surgery referral
 - *It depends on:* opioid use, seizures, uncontrolled blood pressure or heart disease, glaucoma, chance of pregnancy, kidney stones
 - *AI today:* Early research
@@ -2496,7 +2496,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟦 Does this person meet the health plan's rules for an obesity medicine?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Submit with the needed records / Apply under another approved use that truly fits / Appeal / Use a covered alternative
 - *It depends on:* plan type, body mass index before treatment, linked illnesses, past programs recorded, other approved uses, refusal reason
 - *AI today:* Early research
@@ -2505,7 +2505,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Hold, lower or continue the dose when vomiting follows a GLP-1 dose increase?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Stay at the current dose / Step back one dose / Pause and look for a complication
 - *It depends on:* fluid intake, kidney function, abdominal pain, time since dose change, speed of weight loss, diabetes drugs
 - *AI today:* Early research
@@ -2515,7 +2515,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Restart at the same dose or step back after missed weekly weight-loss injections?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Resume the same dose / Step back one or more doses / Start again from the lowest dose
 - *It depends on:* number of doses missed, previous dose, vomiting at earlier doses, reason for the gap, diabetes, supply
 - *AI today:* Early research
@@ -2524,7 +2524,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Restart low or at a matched dose when switching between weekly weight-loss injections?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Start at the lowest dose / Start at a middle dose matched to the old one / Matched dose plus a cut in insulin or sulfonylurea
 - *It depends on:* current dose and time on it, days since last dose, past vomiting, reason for the switch, diabetes drugs, kidney function
 - *AI today:* Early research
@@ -2533,7 +2533,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give another injection when the weekly pen leaked or misfired?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Skip and give the next dose on time / Call the pharmacist or maker before any repeat / Ask for a replacement pen and teaching
 - *It depends on:* amount seen leaking, pen window or click, days to next dose, side effects lately, diabetes control, spare pen
 - *AI today:* Human judgment
@@ -2542,7 +2542,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Change treatment when weight loss stalls on an obesity medicine?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise to a higher approved dose / Switch medicine / Add a second medicine / Refer for surgery
 - *It depends on:* percent weight lost, time at full dose, missed doses, weight-gaining drugs, side effects, remaining illness
 - *AI today:* Early research
@@ -2552,7 +2552,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue phentermine beyond the short period on its label?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at the labeled limit / Continue off label with blood pressure checks / Switch to a medicine approved for long-term use
 - *It depends on:* weight lost so far, blood pressure and pulse, heart disease, stimulant misuse history, state prescribing law, other drugs available
 - *AI today:* Early research
@@ -2562,7 +2562,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue, reduce or stop an obesity medicine after goal weight is reached?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue the same dose / Lower to a maintenance dose / Lengthen the time between doses / Stop with a weight regain plan
 - *It depends on:* weight-related illness, past regain, side effects, muscle strength, cost, patient wishes
 - *AI today:* Early research
@@ -2572,7 +2572,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Hold a GLP-1 drug before elective surgery or sedated endoscopy?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with a liquid diet the day before / Hold for one dosing interval with a glucose plan / Continue and check the stomach by ultrasound on the day
 - *It depends on:* dose increase phase, nausea vomiting or bloating, weekly or daily drug, diabetes control, slow stomach emptying or bowel disease, type of anesthesia
 - *AI today:* Early research
@@ -2583,7 +2583,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Move a patient from a compounded GLP-1 product to an approved one?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch to an approved product / Confirm the pharmacy and medical need / Stop and use another weight treatment
 - *It depends on:* pharmacy source, stated dose, reason for compounding, side effects, allergy, cost
 - *AI today:* Human judgment
@@ -2593,7 +2593,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop an older weight-loss pill when early weight loss is small?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Raise the dose and recheck in weeks / Stop, with a taper if topiramate is included / Switch to a stronger medicine
 - *It depends on:* percent weight lost at three to four months, dose reached, missed doses, side effects, seizure risk on stopping
 - *AI today:* Early research
@@ -2603,7 +2603,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which step after a positive pregnancy test in a patient taking an obesity medicine?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the drug and give usual pregnancy care / Stop and arrange a detailed scan after topiramate exposure / Replace it with insulin when it was treating diabetes
 - *It depends on:* drug name, weeks pregnant, type 2 diabetes, last dose date, vomiting, folic acid use
 - *AI today:* Early research
@@ -2613,7 +2613,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 See a person monthly, or every three months, after starting an obesity medicine?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Monthly while the dose rises / Every three months when stable / Remote check-ins with early visit triggers
 - *It depends on:* dose still rising, vomiting or poor intake, diabetes drugs at risk of lows, kidney disease, past eating disorder, remote weights
 - *AI today:* Early research
@@ -2627,7 +2627,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start intravenous nutrition on the first day for a very preterm baby?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Full intravenous nutrition from the first hours / Starter amino acid and glucose fluid then build up / Early milk feeds with plain fluids
 - *It depends on:* birth weight, gestational age, growth restriction, line access, blood sugar, expected time to full feeds
 - *AI today:* Early research
@@ -2637,7 +2637,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Increase milk feeds in a very preterm baby today, or hold steady?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Increase feeds / Keep the same volume / Stop feeds and examine for bowel injury
 - *It depends on:* belly exam, vomiting, breathing pauses, stool, blood pressure drugs, feeding volume
 - *AI today:* Early research
@@ -2646,7 +2646,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Return stoma output to the lower bowel in a baby after bowel surgery?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Feed output into the lower stoma / Adjust milk and add sodium without it / Close the stoma early / Longer IV nutrition
 - *It depends on:* stoma output and sodium loss, weight gain, lower bowel open on contrast study, weeks since surgery, planned closure date, staff able to do it
 - *AI today:* Early research
@@ -2655,7 +2655,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start iron drops early, or wait, in a preterm baby fed human milk?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start in the first weeks once feeds are established / Start at about one month / Delay and check ferritin after transfusions
 - *It depends on:* birth weight, age in weeks, transfusions given, ferritin, fortifier or formula iron content, erythropoietin use
 - *AI today:* Early research
@@ -2665,7 +2665,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Start milk early in a growth-restricted preterm baby whose cord blood flow was absent or reversed?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Small human milk feeds in the first day or two / Wait a few days with IV nutrition / Start early but advance slowly
 - *It depends on:* gestational age, birth weight centile, belly exam, blood pressure drugs, mother's milk available, passed meconium
 - *AI today:* Early research
@@ -2674,7 +2674,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which fat emulsion for a very preterm baby starting intravenous nutrition?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Mixed oil emulsion / Soybean oil emulsion / Fish oil emulsion for liver disease
 - *It depends on:* gestational age, eye disease risk, expected weeks of treatment, direct bilirubin, triglycerides, growth
 - *AI today:* Early research
@@ -2684,7 +2684,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which fortifier should be added to human milk for a very preterm baby?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cow's milk based fortifier / Human milk based fortifier / Individualized fortification with extra protein
 - *It depends on:* birth weight, growth rate, bowel risk, donor or mother's milk, feeding intolerance, cost
 - *AI today:* Early research
@@ -2694,7 +2694,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop intravenous nutrition and take out the central line as milk feeds rise in a preterm baby?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and remove the line at a set milk volume / Taper by arm vein for a day or two / Keep the line until full feeds
 - *It depends on:* milk volume tolerated, days of line use, weight gain, glucose, other drugs needing the line, belly signs
 - *AI today:* Early research
@@ -2703,7 +2703,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Send a preterm baby home on fortified milk or enriched formula, or on plain breast milk?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Plain breast milk with growth checks / Fortified breast milk feeds / Preterm discharge formula
 - *It depends on:* weight gain, head growth, bone blood tests, weight at discharge, breastfeeding plan, feeding volume
 - *AI today:* Early research
@@ -2717,7 +2717,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Send a person with Prader-Willi syndrome to emergency for vomiting or a swollen belly?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency CT and surgical review now / Emergency exam, X-ray and observation / Same-day clinic exam for one mild vomit without swelling
 - *It depends on:* recent food binge, vomiting, belly swelling, temperature, pain tolerance, usual behavior
 - *AI today:* Early research
@@ -2726,7 +2726,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Order genetic tests in a child with early severe obesity?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Obesity gene panel / Prader-Willi test / Endocrine review before gene tests
 - *It depends on:* age at onset, extreme hunger, developmental delay, low muscle tone as a baby, short stature, family history
 - *AI today:* Early research
@@ -2736,7 +2736,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Which workup for fast weight gain after treatment of a tumor near the pituitary?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Pituitary hormone tests and dose review / Brain MRI for regrowth plus hormone tests / Sleep study and hypothalamic obesity referral
 - *It depends on:* sodium and thirst, thyroid and cortisol replacement, steroid dose, tumor scan date, hunger, sleepiness
 - *AI today:* Early research
@@ -2746,7 +2746,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start setmelanotide or a standard obesity medicine for a child with genetic or hypothalamic obesity?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Setmelanotide / Standard obesity medicine / Food access control and behavior support alone
 - *It depends on:* gene result or hypothalamic injury, age, hunger severity, skin moles, depression, past drug response
 - *AI today:* Early research
@@ -2756,7 +2756,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop or lower diazoxide choline when glucose rises or swelling appears in Prader-Willi syndrome?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Lower the dose and recheck / Keep the dose and treat glucose or fluid / Stop the drug
 - *It depends on:* fasting glucose and A1c, leg or lung swelling, heart disease, growth hormone use, hunger benefit, weight
 - *AI today:* Early research
@@ -2766,7 +2766,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop setmelanotide when weight or hunger has barely changed after a fair trial?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop the drug / Confirm dosing and continue a short time / Add or switch to a GLP-1 drug
 - *It depends on:* percent weight change, hunger score, weeks at full dose, missed doses, exact gene result, skin or mood changes
 - *AI today:* Early research
@@ -2776,7 +2776,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 How strictly to control food access for a teenager or adult with Prader-Willi syndrome?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Locked food and constant supervision / Planned meals with supervised outings / Legal guardianship or specialist group home
 - *It depends on:* food seeking, weight trend, choking or binge history, living setting, decision capacity, response to hunger drug
 - *AI today:* Human judgment
@@ -2790,7 +2790,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit a person at refeeding risk to restart food, or start at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for monitored feeding / Home plan with thiamine and tests in days / Day program with frequent tests
 - *It depends on:* days of near-zero intake, electrolytes and ECG, pulse and blood pressure, alcohol or eating disorder, blood test access, support at home
 - *AI today:* Early research
@@ -2800,7 +2800,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Read falling phosphate as refeeding syndrome, or look for another cause?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as refeeding syndrome / Replace and correct another cause / Treat both together
 - *It depends on:* size and timing of the fall, percent of calories given, insulin or ketoacidosis treatment, dialysis, sepsis, antacid or iron infusion
 - *AI today:* Early research
@@ -2810,7 +2810,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give thiamine before feeding or glucose in a patient at refeeding risk?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Thiamine by vein before feeding / Thiamine together with urgent glucose / Thiamine by mouth when risk is low
 - *It depends on:* days of little food, alcohol use or vomiting, low glucose now, confusion or eye signs, vein access, past weight-loss surgery
 - *AI today:* Early research
@@ -2820,7 +2820,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Start feeding at a low rate because of refeeding risk?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Low start with daily increases / Near-target start with close blood tests / Correct electrolytes before feeding
 - *It depends on:* body mass index, weight loss, days of little food, low potassium phosphate or magnesium, alcohol use, illness severity
 - *AI today:* Early research
@@ -2830,7 +2830,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Check phosphate, potassium and magnesium more than once a day after feeding starts?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Every 12 hours at first with heart monitoring / Daily / Every few days once stable
 - *It depends on:* starting levels, risk category, calorie rate, days since feeding began, kidney function, replacement given
 - *AI today:* Early research
@@ -2840,7 +2840,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Cut calories when phosphate drops after feeding starts?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replace phosphate, give thiamine and hold the rate / Replace phosphate, give thiamine and cut calories / Stop feeding with ICU review
 - *It depends on:* phosphate level, speed of fall, potassium and magnesium, heart rhythm, breathing effort, calorie rate, thiamine given
 - *AI today:* Early research
@@ -2850,7 +2850,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give a diuretic or cut salt and fluid when swelling or breathlessness follows refeeding?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cut sodium and fluid, keep feeding / Add thiamine and heart ultrasound / Diuretic with electrolyte replacement / Move to monitored bed
 - *It depends on:* oxygen level, weight gain speed, heart function on ultrasound, thiamine given, sodium and fluid load, albumin
 - *AI today:* Early research
@@ -2865,7 +2865,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Trust a normal troponin in a patient with chest pain who takes high-dose biotin?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Ask the lab for a method free of biotin effect / Go by ECG and symptoms and keep testing / Accept the result when the method is unaffected
 - *It depends on:* biotin dose and last intake, kidney function, lab method affected or not, ECG, pain timing, change on repeat test
 - *AI today:* Early research
@@ -2874,7 +2874,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Advise a teenager or athlete to stop energy drinks or pre-workout products?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop completely / Cut to a lower caffeine limit / Stop and get an ECG for palpitations or fainting
 - *It depends on:* age, caffeine per day, palpitations or fainting, heart disease in the family, stimulant medicine, sleep and anxiety
 - *AI today:* Early research
@@ -2884,7 +2884,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Continue a supplement during chemotherapy or treatment with an anticoagulant?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop until treatment ends / Continue only a replaced deficiency / Continue with INR or drug level checks
 - *It depends on:* product and dose, cancer drug or anticoagulant, platelets and INR, kidney or liver function, proven deficiency, patient's reasons
 - *AI today:* Early research
@@ -2893,7 +2893,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Admit, or stop the product and recheck, when a vitamin D overdose raises calcium?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop vitamin D and calcium and recheck within days / Admit for IV fluid and heart monitoring / Add a steroid or bone drug when calcium stays high
 - *It depends on:* calcium level, confusion or vomiting, kidney function, ECG, vitamin D level and product dose, thiazide or calcium use
 - *AI today:* Early research
@@ -2902,7 +2902,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Stop all supplements when liver tests rise with no clear cause?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop all products and repeat tests / Stop and refer urgently for jaundice or clotting change / Stop only the likely product
 - *It depends on:* bilirubin and INR, start dates of each product, prescription drugs, viral hepatitis results, alcohol, muscle injury
 - *AI today:* Early research
@@ -2917,7 +2917,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Speed up tube feeds to make up hours lost to tests, or return to the usual rate?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise the rate to reach the daily volume / Return to the usual rate / Give the missing volume as small extra feeds
 - *It depends on:* volume missed, stomach or small bowel feeding, vomiting or swollen belly, insulin plan, refeeding risk, vasopressor dose
 - *AI today:* Early research
@@ -2926,7 +2926,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Cut tube feeds now that an adult is eating more by mouth?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Change to night feeds only / Cut daytime feeds step by step / Stop feeds and keep the tube for now / Keep full feeds
 - *It depends on:* share of needs eaten by mouth, swallow test result, weight trend, appetite timing, medicines still given by tube
 - *AI today:* Early research
@@ -2940,7 +2940,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Restart feeds when the nose tube mark has moved after coughing or vomiting?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Hold feeds and get an X-ray / Test stomach fluid, then decide / Replace the tube / Restart when the mark and fluid match the record
 - *It depends on:* change in the mark at the nostril, new cough or oxygen need, tube type, last X-ray, fluid drawn back, sedation
 - *AI today:* Early research
@@ -2950,7 +2950,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop tube feeds for a procedure, or keep them running until called?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Stop at the standard fasting time / Keep feeding until called / Stop early and start dextrose
 - *It depends on:* breathing tube protected, stomach or small bowel tip, airway or belly surgery, exact start time, insulin running, feeding time already lost
 - *AI today:* Early research
@@ -2959,7 +2959,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Pause tube feeds while the patient lies flat for washing, turning or a scan?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep feeding with a brief flat time / Pause and restart straight after / Do the care with the head raised
 - *It depends on:* minutes lying flat, tube tip position, past vomiting or aspiration, breathing tube, can the head stay raised
 - *AI today:* Early research
@@ -2968,7 +2968,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Change the feeding bag now, or let this formula keep running?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Change bag and tubing now / Finish within the allowed hang time / Use smaller volumes from the next bag
 - *It depends on:* hours hanging, ready-to-hang or poured formula, powder or human milk added, room heat, weak immunity or newborn, disconnections
 - *AI today:* Human judgment
@@ -2978,7 +2978,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Use an adapter or change the tube when the syringe does not fit the feeding tube?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Get the matching syringe / Use an approved temporary adapter / Change the tube or its end piece
 - *It depends on:* connector type, age of the tube, tube change due, risk of joining a vein line, feed or medicine urgent, correct stock nearby
 - *AI today:* Human judgment
@@ -2992,7 +2992,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Test the vitamin D level, or give a supplement without testing?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Standard intake advice without a test / Supplement without testing / Test and treat to the result
 - *It depends on:* age, pregnancy, bone disease or fractures, malabsorption or weight-loss surgery, dark skin or little sun, kidney disease
 - *AI today:* Early research
@@ -3002,7 +3002,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Test vitamin B12 in an adult without symptoms who takes metformin or an acid blocker for years?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Test now and repeat at intervals / Supplement without testing / Test only when anemia or numbness appears
 - *It depends on:* years of use and dose, age, anemia or numb feet, vegan diet, stomach or bowel surgery, B12 already in a multivitamin
 - *AI today:* Early research
@@ -3012,7 +3012,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat a low zinc level found during acute illness, or repeat it after recovery?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat now for clear signs or high losses / Repeat when inflammation settles / Short trial with copper checks
 - *It depends on:* C-reactive protein, albumin, rash around mouth or hands, diarrhea or stoma losses, copper level, wound healing
 - *AI today:* Early research
@@ -3021,7 +3021,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give IV thiamine before test results in a confused malnourished or alcohol-dependent adult?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-dose IV thiamine now / High-dose thiamine plus magnesium, before or with glucose / Preventive dose by vein or muscle only if another cause explains the confusion
 - *It depends on:* confusion, eye movement signs, unsteady walking, alcohol use, poor intake or vomiting, planned glucose infusion
 - *AI today:* Early research
@@ -3031,7 +3031,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Give thiamine for new heart failure in a malnourished or heavily drinking patient before tests?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* IV thiamine now with heart failure care / Thiamine by mouth with outpatient care when stable / Test the level first without delaying other care
 - *It depends on:* lactate, leg swelling, poor intake or weight-loss surgery, loop diuretic use, blood pressure, eye or walking signs
 - *AI today:* Early research
@@ -3040,7 +3040,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Replace copper by mouth or by vein for low copper with walking trouble or low blood counts?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop zinc and give copper by mouth / Copper by vein first, then by mouth / Treat copper and B12 lack together
 - *It depends on:* speed of decline, zinc supplement or denture cream use, past stomach surgery, B12 level, blood counts, ceruloplasmin
 - *AI today:* Early research
@@ -3050,7 +3050,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat a child with nutritional rickets by daily vitamin D or a single large dose?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Daily vitamin D plus calcium / Single large dose plus calcium / Admit for IV calcium then vitamin D
 - *It depends on:* age, calcium level, seizures or spasms, x-ray changes, calcium intake, family ability to give daily doses
 - *AI today:* Early research
@@ -3059,7 +3059,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat for niacin lack before tests in a malnourished adult with a sun-pattern rash and confusion?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Niacin-type vitamin plus thiamine now / Look for carcinoid or a drug cause as well / Several B vitamins by vein when eating is unsafe
 - *It depends on:* alcohol use, diarrhea, isoniazid use, carcinoid history, thiamine given, infection signs
 - *AI today:* Early research
@@ -3068,7 +3068,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Treat unsteady walking after nitrous oxide use before vitamin B12 results return?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* B12 injections now and stop nitrous oxide / Injections plus same-day spine MRI / High-dose B12 tablets if injections are refused
 - *It depends on:* amount and last use, weakness or bladder trouble, position sense, spine MRI, homocysteine or methylmalonic acid, vegan diet
 - *AI today:* Early research
@@ -3077,7 +3077,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Treat vitamin B12 deficiency with injections or high-dose tablets?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Injections / High-dose daily tablets / Injections first then tablets
 - *It depends on:* nerve or memory symptoms, cause of deficiency, stomach or bowel surgery, B12 level, anemia severity, metformin or acid suppressor use
 - *AI today:* Early research
@@ -3087,7 +3087,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Give fat-soluble vitamins as usual tablets, water-mixable form or injection in poor fat absorption?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Higher-dose usual tablets / Water-mixable product / Injection for bleeding or severe lack
 - *It depends on:* bile flow blockage or pancreas failure, INR, night vision, walking or reflexes, current levels, bleeding risk with injection
 - *AI today:* Early research
@@ -3097,7 +3097,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Add extra zinc, copper or selenium during long intravenous nutrition or high bowel losses?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard trace element mix / Add single elements to the measured level / Cut copper and manganese for cholestasis
 - *It depends on:* stool or stoma output, weeks on intravenous nutrition, liver tests, blood levels, inflammation markers, skin or blood count changes
 - *AI today:* Early research
@@ -3106,7 +3106,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🟡 Stop a vitamin B6 product when a patient develops numb or burning feet?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop B6 products and recheck in months / Stop and test for other nerve causes / Switch to a product without high-dose B6
 - *It depends on:* total daily dose from all products, months of use, diabetes or alcohol, B12 level, isoniazid use, symptom spread
 - *AI today:* Early research
@@ -3120,7 +3120,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Transfer a patient with belly pain after weight-loss surgery, or treat locally?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Operate locally now / Transfer to a bariatric center / Keep locally with surgeon-to-surgeon advice
 - *It depends on:* heart rate and blood pressure, CT findings, time since surgery, local surgeon's experience, transfer time, pregnancy
 - *AI today:* Early research
@@ -3129,7 +3129,7 @@ AI could help a physician with 279 of these. The other 27 rest on human judgment
 
 **🔺 Call the bariatric surgeon before passing a nose tube after past gastric bypass?**
 
-- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Dose and deliver · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the surgeon first / Scan first and give fluids / Pass it under X-ray or scope guidance
 - *It depends on:* weeks since surgery, type of operation, vomiting or swollen belly, leak suspected, airway risk, imaging available
 - *AI today:* Human judgment

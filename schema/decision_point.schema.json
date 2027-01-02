@@ -23,11 +23,15 @@
     "fda_example",
     "guidelines",
     "scaffold",
-    "scaffold_by"
+    "scaffold_by",
+    "clinical_task"
   ],
   "properties": {
     "scaffold": {
       "enum": ["estimate", "choose", "time", "dose", "test", "read", "allocate", "check", "watch", "chase", "agree"]
+    },
+    "clinical_task": {
+      "enum": ["Risk and prognosis", "Investigation", "Diagnosis", "Choice of medicine", "Surgery, procedure or other care", "Start, stop or wait", "Dose", "Safety and eligibility", "Consent and goals of care", "Admit, refer or discharge", "Beds and waiting lists", "Getting worse", "Follow-up"]
     },
     "scaffold_by": {
       "enum": ["computer", "specialist", "clinician"]

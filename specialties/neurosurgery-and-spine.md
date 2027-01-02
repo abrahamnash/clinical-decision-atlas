@@ -17,7 +17,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer major corrective surgery for adult spinal deformity, or a smaller option?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nonoperative program / Decompression alone / Short fusion / Long corrective fusion
 - *It depends on:* leg against back pain, forward lean on standing X-ray, frailty, bone density, smoking and nutrition, patient goals and home support
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add protection at the top of a long spine fusion to prevent collapse above it?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard screws only / Ligament straps or tethers / Hooks or cement at the top levels
 - *It depends on:* bone density at the top level, planned correction, top level chosen, age, muscle quality, earlier fusion
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which correction target for forward lean in an older adult having deformity surgery?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Partial correction set for age / Correction matched to pelvic shape / Full correction to young adult values
 - *It depends on:* age and hip motion, pelvic shape, current lean, bone density, levels to fuse, earlier fusion
 - *AI today:* Early research
@@ -47,7 +47,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Reoperate when the spine bends or breaks just above a long fusion?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with standing X-rays / Bone treatment and brace / Urgent extension of the fusion with decompression
 - *It depends on:* leg weakness or gait change, angle trend, screw pull-out or fracture, skin over the implant, pain, bone density and frailty
 - *AI today:* Early research
@@ -61,7 +61,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a brain arachnoid cyst found in a child, or leave it alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with exams and MRI if change / Endoscopic opening / Open surgical opening / Shunt when openings fail
 - *It depends on:* head growth, headache with swollen optic nerves, blocked fluid flow, cyst size and site, bleeding in or beside the cyst, contact sport
 - *AI today:* Early research
@@ -75,7 +75,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Block a meningioma's blood supply by embolization the day or days before removal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery without embolization / Embolization then surgery / Catheter angiogram first, then decide
 - *It depends on:* tumor size and site, feeding arteries the surgeon can't reach early, shared supply to eye or facial nerve, swelling, kidney function, bleeding risk
 - *AI today:* Early research
@@ -85,7 +85,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a colloid cyst found by chance, or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with MRI and a warning plan / Endoscopic removal / Open removal / Shunt both ventricles when removal is unsafe
 - *It depends on:* cyst size, ventricle size, headaches, age, bright or dark on MRI, position in the third ventricle
 - *AI today:* Validated tools
@@ -94,7 +94,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a craniopharyngioma fully, or remove part and add radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Partial removal plus radiation / Complete removal / Cyst drainage or catheter first / BRAF and MEK drugs first for the papillary type
 - *It depends on:* contact with the hypothalamus, age, vision, pituitary function, blocked spinal fluid flow, BRAF mutation in the papillary type
 - *AI today:* Early research
@@ -103,7 +103,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a meningioma that grows into a venous sinus completely, or leave a remnant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave the sinus part and watch / Leave the sinus part and add radiosurgery / Complete removal with sinus repair
 - *It depends on:* sinus open or fully blocked, side veins on venogram, patient age, tumor grade signs, remnant size safe for radiosurgery, symptoms
 - *AI today:* Early research
@@ -113,7 +113,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove, radiate or watch a meningioma found by chance?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with MRI / Surgical removal / Radiosurgery
 - *It depends on:* size and growth, swelling around it, symptoms or seizures, location near vessels or optic nerve, age, life expectancy
 - *AI today:* Validated tools
@@ -123,7 +123,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment for a meningioma that grows back after surgery or radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with MRI / Second operation / Radiosurgery or divided-dose radiation / Trial or drug treatment
 - *It depends on:* grade and gene markers, growth speed, earlier radiation dose, nearness to optic nerve or brainstem, symptoms, age and fitness
 - *AI today:* Early research
@@ -133,7 +133,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Stop a progestin or other hormone in a patient found to have a meningioma?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop it and repeat MRI before surgery / Switch to a nonhormonal or low-exposure option / Continue with MRI checks / Stop and operate when sight is at risk
 - *It depends on:* which hormone, years of use, tumor size and growth, threat to sight, reason for the hormone, other birth control or menopause options
 - *AI today:* Early research
@@ -143,7 +143,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Stop, space out or continue MRI checks of an untreated meningioma that has stayed the same size?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Yearly MRI / Longer gaps between scans / Stop scans and return if symptoms appear
 - *It depends on:* age and life expectancy, years of stability, calcium in the tumor, swelling, nearness to a venous sinus or optic nerve, hormone use
 - *AI today:* Validated tools
@@ -158,7 +158,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain a brain abscess by needle, remove it whole, or give antibiotics alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Needle drainage plus antibiotics / Open removal plus antibiotics / Antibiotics alone with early repeat MRI
 - *It depends on:* size and number, depth and near a ventricle, alertness, germ already known, fragments or fungus, bleeding risk
 - *AI today:* Early research
@@ -168,7 +168,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Open the skull or use burr holes for pus in the subdural space?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency craniotomy / Burr holes / Drainage plus sinus or ear surgery in one session
 - *It depends on:* alertness trend, spread along the midline, swelling, sinus or ear source, child or adult, repeat after failed drainage
 - *AI today:* Early research
@@ -177,7 +177,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Give dexamethasone for swelling around a brain abscess?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No steroid / Short course for dangerous swelling / Urgent drainage first
 - *It depends on:* drowsiness or herniation signs, swelling and shift on scan, sample already taken, fungal or immune risk, surgery timing, diabetes
 - *AI today:* Early research
@@ -187,7 +187,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Hold antibiotics until a brain abscess has been sampled?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Hold and sample soon / Start now and sample soon / Start now when sampling will be delayed
 - *It depends on:* sepsis, falling alertness, hours to surgery, abscess near rupture, immune problem, blood culture results
 - *AI today:* Early research
@@ -197,7 +197,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove an infected skull bone flap, or clean the wound and keep it?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove the flap and replace later / Wash out and keep the flap / Antibiotics alone for skin infection only
 - *It depends on:* pus under the bone, bone changes on CT, weeks since surgery, past radiation, germ, fever or meningitis
 - *AI today:* Early research
@@ -211,7 +211,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Screen close relatives of a patient with a ruptured brain aneurysm using a vessel scan?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No screening / One noninvasive vessel scan / Repeat scans every few years
 - *It depends on:* number of affected first-degree relatives, polycystic kidney or connective tissue disease, smoking, blood pressure, age, willingness to have repair
 - *AI today:* Early research
@@ -221,7 +221,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Does this unruptured aneurysm carry enough rupture risk to repair it?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Watch with scheduled scans plus blood pressure and smoking control / Repair at a high-volume center / Vessel wall MRI or team review before deciding
 - *It depends on:* size and location, irregular shape or growth, wall enhancement on MRI, age and life expectancy, blood pressure and smoking, earlier bleed from another aneurysm
 - *AI today:* Validated tools
@@ -231,7 +231,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Choose a flow diverter, coils or a clip for an unruptured wide-neck or giant aneurysm?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Flow diverter stent / Coils with stent or balloon / Device inside the sac / Surgical clip or bypass
 - *It depends on:* size, neck and site, branch artery from the sac, safety of two antiplatelet drugs, pressure on nerves, age, center volume
 - *AI today:* Early research
@@ -241,7 +241,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Close an infected brain aneurysm now, or give antibiotics and rescan?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Antibiotics with repeat vessel scans in days / Coil or glue the artery / Surgical removal or trapping
 - *It depends on:* ruptured or not, size change on antibiotics, planned heart valve surgery, site on a far branch, anticoagulant need, clot with mass effect
 - *AI today:* Early research
@@ -251,7 +251,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Give an anticoagulant to a patient with an untreated brain aneurysm?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give it and control blood pressure / Repair the aneurysm first, then give it / Use an alternative such as appendage closure
 - *It depends on:* strength of the reason for it, aneurysm size and growth, earlier bleed, blood pressure, falls, chance of repairing first
 - *AI today:* Early research
@@ -260,7 +260,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repair an unruptured aneurysm urgently when it causes a new droopy eye or severe headache?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Admit and repair within a day or so / Finish the search for bleeding, then repair on this admission / Transfer tonight to an aneurysm center
 - *It depends on:* time since onset, pupil size, aneurysm site and growth, CT and spinal fluid for blood, blood thinner use, age and fitness
 - *AI today:* Early research
@@ -269,7 +269,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat an unruptured aneurysm found during pregnancy, or wait until after delivery?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait and repair after birth / Repair now for growth or symptoms / Plan the birth jointly and image without contrast
 - *It depends on:* size and growth, new symptoms, weeks of pregnancy, radiation and antiplatelet effects on the baby, blood pressure, planned birth
 - *AI today:* Early research
@@ -278,7 +278,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat every aneurysm in one session when one of several has bled?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat only the one that bled, others later / Treat all in one session if safe / Watch the small ones with yearly scans
 - *It depends on:* which one bled on CT and 3D angiogram, clinical grade, sites reachable by one approach, brain swelling, age, size of the others
 - *AI today:* Early research
@@ -288,7 +288,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Which scan, and how often, for a small brain aneurysm that is being watched?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* MR angiogram without contrast on a set schedule / CT angiogram instead / Catheter angiogram for change or doubt / Stop scans when repair would never be offered
 - *It depends on:* size and shape, site, growth on earlier scans, smoking and blood pressure, kidney function and metal implants, age and life expectancy
 - *AI today:* Early research
@@ -298,7 +298,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Retreat a coiled aneurysm that has partly reopened on follow-up imaging?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat scans / Add coils or a stent / Flow diverter / Surgical clip
 - *It depends on:* remnant size and growth, earlier rupture, aneurysm site and neck, age, antiplatelet tolerance, time since coiling
 - *AI today:* Early research
@@ -308,7 +308,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Who tells the patient about an aneurysm seen by chance, and arranges the clinic visit?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Ordering doctor tells the patient and refers / Radiology sends it straight to an aneurysm clinic / A tracking nurse calls until a visit is booked
 - *It depends on:* who ordered the scan, patient told or not, aneurysm size and site, new headache, family doctor on record, days since the report
 - *AI today:* Early research
@@ -322,7 +322,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Send home the same day after a planned brain angiogram or aneurysm coiling?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Send home today after observation / Keep overnight on a ward / Keep overnight in a monitored bed
 - *It depends on:* wrist or groin site, device placed, new symptoms or headache, antiplatelet tablets in hand, adult at home, travel time to help
 - *AI today:* Early research
@@ -336,7 +336,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is expected survival long enough to offer open surgery for a brain metastasis?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical removal then radiosurgery / Radiosurgery alone / Brain-active drug with close MRI / Steroids and comfort-focused care
 - *It depends on:* cancer type and gene markers, performance status, number of brain tumors, cancer outside the brain, age, symptoms from swelling
 - *AI today:* Validated tools
@@ -346,7 +346,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a cerebellar metastasis first, or drain fluid first, when it blocks fluid flow?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Early tumor removal with steroids / Ventricular drain then removal / Endoscopic opening or shunt plus radiosurgery / Comfort-focused care
 - *It depends on:* drowsiness and its trend, ventricle size, tumor size, response to steroids, number of metastases, blood thinner use
 - *AI today:* Early research
@@ -355,7 +355,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a large brain metastasis, or use radiosurgery alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery then cavity radiosurgery / Radiosurgery before surgery / Radiosurgery alone, single or divided / Brain-active drug with close MRI
 - *It depends on:* size, swelling and symptoms, location, tissue diagnosis needed, number of lesions, body disease control and driver gene
 - *AI today:* Early research
@@ -365,7 +365,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove the largest of several brain metastases and radiate the rest?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove one and give radiosurgery to all / Radiosurgery to all without surgery / Brain-active drug with close MRI / Whole-brain radiation
 - *It depends on:* size and swelling of the largest, symptoms, number and total volume, cancer control elsewhere, brain-active drug available, function
 - *AI today:* Early research
@@ -375,7 +375,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Start a full-dose anticoagulant for a new clot when a brain metastasis has bled?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Full dose after a stable repeat CT / Reduced dose at first / Temporary vena cava filter and rescan / No anticoagulant, with comfort-focused care
 - *It depends on:* bleed size and age, tumor type prone to bleeding, clot site and danger, platelets, planned surgery or radiosurgery, kidney function
 - *AI today:* Early research
@@ -385,7 +385,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which local treatment when a brain metastasis is growing again after radiosurgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery with or without implanted radiation / Repeat radiosurgery / Laser heat treatment / Steroid or bevacizumab when it is radiation damage / Change the cancer drug and rescan
 - *It depends on:* biopsy or perfusion scan result, size and swelling, months since radiation, site depth, cancer control elsewhere, function
 - *AI today:* Early research
@@ -394,7 +394,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Which patients go on this week's brain tumor meeting list, and which can't wait for it?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Add to this week's list / Hold until results are ready / Decide today by phone without the meeting
 - *It depends on:* new or changed scan, tissue result ready, pressure symptoms, treatment start date, question for the team, missing images
 - *AI today:* Early research
@@ -403,7 +403,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Who gets the next radiosurgery slot?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Treat this week / Keep in date order / Move to another center or machine / Start steroids and rebook
 - *It depends on:* tumor size and swelling, growth between scans, days since surgery, new symptoms, next chemotherapy date, number of tumors
 - *AI today:* Early research
@@ -412,7 +412,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Place a scalp reservoir or a shunt when cancer has spread to the brain lining?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reservoir for drugs / Shunt for pressure relief / Reservoir with a valve that can switch off / Neither, with comfort-focused care
 - *It depends on:* raised pressure symptoms, planned drugs into spinal fluid, blocked fluid flow, expected survival, platelets and clotting, belly cancer
 - *AI today:* Early research
@@ -426,7 +426,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is surgery safe enough to remove a ruptured arteriovenous malformation, or is radiosurgery better?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical removal / Embolization then surgical removal / Radiosurgery / No treatment when every option is too risky
 - *It depends on:* size, deep vein drainage, speech or movement area, age, compact or spread-out edges, weakness already left by the bleed
 - *AI today:* Validated tools
@@ -436,7 +436,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Close a dural fistula that drains into brain surface veins within days?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Urgent embolization / Surgical disconnection / Embolization then surgery / Radiosurgery when neither is possible
 - *It depends on:* recent bleed, new deficit or confusion, drainage pattern on angiogram, route for a catheter, sinus clot, age
 - *AI today:* Validated tools
@@ -445,7 +445,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Embolize a newborn's vein of Galen malformation now, or treat heart failure first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Heart failure drugs and wait months / Urgent staged embolization / Transfer to an expert center now / Comfort-focused care
 - *It depends on:* heart, lung, liver and kidney function, brain injury on MRI, seizures, weight, response to heart failure drugs, travel to an expert center
 - *AI today:* Validated tools
@@ -454,7 +454,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Give aspirin or an anticoagulant to a patient with a cavernous malformation who needs it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give the indicated drug / Delay until a recent bleed settles and MRI is stable / Choose a non-drug alternative / Remove the lesion first
 - *It depends on:* reason for the drug, recent bleed, number and site of lesions, inherited type, kidney function, other bleeding risks
 - *AI today:* Early research
@@ -464,7 +464,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a brainstem cavernous malformation after its first bleed, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch and repeat MRI / Surgical removal after a disabling or repeat bleed / Radiosurgery when surgery is too risky
 - *It depends on:* number of bleeds, disability and recovery trend, lesion reaches the surface, age, inherited type, surgeon experience
 - *AI today:* Early research
@@ -474,7 +474,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a ruptured arteriovenous malformation now, or wait weeks after the bleed?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove clot only and return later / Remove clot and lesion together / Wait weeks, repeat angiogram, then treat / Close a weak point by embolization first
 - *It depends on:* clot pressure and alertness, aneurysm in or near the lesion, size and depth, speech or movement area, brain swelling, age
 - *AI today:* Early research
@@ -483,7 +483,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat a low-risk dural fistula that only causes a pulsing noise in the ear?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat vessel scans / Embolization for relief / Self-compression after angiogram check / Radiosurgery
 - *It depends on:* no backflow into brain veins on catheter angiogram, effect on sleep and mood, change in the noise, sinus needed for normal drainage, eye pressure
 - *AI today:* Validated tools
@@ -492,7 +492,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat an arteriovenous malformation that has never bled, or leave it alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Observe and treat symptoms / Surgical removal with or without embolization first / Radiosurgery
 - *It depends on:* age and life expectancy, size and location, deep vein drainage, linked aneurysm, seizures, pregnancy plans
 - *AI today:* Validated tools
@@ -502,7 +502,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Try seizure drugs first, or remove a cavernous malformation after a first seizure?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Seizure drug and follow-up / Surgical removal / Laser ablation / Epilepsy center evaluation first
 - *It depends on:* proof that seizures start there, recent bleed, site and depth, one or many lesions, drug tolerance, wish to stop drugs or drive
 - *AI today:* Early research
@@ -512,7 +512,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat again when an arteriovenous malformation is still open three years after radiosurgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wait and repeat imaging / Repeat radiosurgery / Surgical removal of the remnant
 - *It depends on:* size left on catheter angiogram, bleed since treatment, radiation change on MRI, first dose, speech or movement area, age
 - *AI today:* Early research
@@ -526,7 +526,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is the risk of early bleeding or swelling low enough to skip ICU after a planned craniotomy?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* ICU overnight / Step-down unit with frequent nerve checks / Recovery unit for several hours, then ward
 - *It depends on:* breathing tube out and awake on time, new deficit, surgery length and blood loss, age and diabetes, tumor site, blood pressure control
 - *AI today:* Early research
@@ -536,7 +536,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Is a leg clot likely enough after brain surgery to scan without symptoms?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Scan the legs now / Scan only for symptoms / Repeat scans on a schedule while heparin is held
 - *It depends on:* leg weakness, tumor type, length of surgery, days in bed, past clot, heparin started or delayed
 - *AI today:* Early research
@@ -545,7 +545,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Scan every patient after a planned craniotomy, or only if the exam changes?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Scan only for a change / Scan the same evening / Scan the next morning before leaving ICU
 - *It depends on:* slow waking, new deficit, bleeding during surgery, blood thinner use, exam hard to follow, depth and site of surgery
 - *AI today:* Early research
@@ -554,7 +554,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 When to space out hourly night checks after an uneventful craniotomy?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep hourly checks until morning / Space checks after the first hours / Move to usual ward checks
 - *It depends on:* hours since surgery, steady exam, blood pressure control, seizure, confusion or poor sleep, blood thinner timing
 - *AI today:* Early research
@@ -563,7 +563,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Send home, to a rehab hospital or to a nursing facility after brain tumor surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with visits / Rehab hospital / Skilled nursing facility / Home with hospice
 - *It depends on:* walking and self-care, thinking and safety, help at home, tumor outlook, radiation start date, able to take part in therapy
 - *AI today:* Early research
@@ -577,7 +577,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Get an emergency spine MRI tonight for back pain with new bladder or saddle symptoms?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI now / Transfer now for MRI / Bladder scan and repeat examination before deciding
 - *It depends on:* bladder residual volume, saddle numbness, weakness in both legs, anal tone, speed of onset, cancer or infection history
 - *AI today:* Early research
@@ -588,7 +588,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which test when cauda equina syndrome is suspected and MRI is unsafe or not available?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Transfer now for MRI / CT myelogram / CT without spinal contrast plus surgeon review
 - *It depends on:* bladder residual, saddle feeling, implant type, transfer time, contrast allergy or kidney disease, clotting status
 - *AI today:* Early research
@@ -598,7 +598,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate tonight for confirmed cauda equina compression, or first thing in the morning?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery tonight / First case in the morning with hourly checks / Transfer tonight to a spine center
 - *It depends on:* bladder control or retention, hours since onset, weakness trend, saddle sensation, team and imaging readiness, anticoagulant use
 - *AI today:* Early research
@@ -609,7 +609,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate urgently for cauda equina compression found after days of established bladder retention?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent decompression at once / Next daytime list with a spine team / No surgery when loss is long fixed and risk is high
 - *It depends on:* hours or days since retention began, any remaining saddle or anal feeling, leg strength trend, pain, clotting and fitness, patient wishes
 - *AI today:* Early research
@@ -619,7 +619,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Get an emergency MRI for urinary retention after lumbar surgery, or place a catheter and wait?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Emergency MRI / Catheter with repeat nerve checks within hours / Reopen without waiting for MRI
 - *It depends on:* saddle and anal feeling, leg strength against before surgery, pain out of proportion, drain output, spinal anesthetic and opioid use, prostate disease
 - *AI today:* Early research
@@ -633,7 +633,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer preventive surgery for neck cord compression on MRI without symptoms?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Teach warning signs and recheck / Repeat examination plus electrical tests / Surgery when nerve root signs are present
 - *It depends on:* arm nerve root signs, brisk reflexes or subtle gait change, cord signal change, nerve conduction signs, canal size, fall or sport risk
 - *AI today:* Early research
@@ -643,7 +643,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Is neck cord compression on MRI the cause of this patient's walking and hand problems?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Refer to spine surgery / Nerve studies and blood tests first / Brain and whole-spine MRI
 - *It depends on:* hand clumsiness, reflexes, cord signal change, vitamin deficiency risk, nerve study results, tremor or muscle wasting
 - *AI today:* Early research
@@ -653,7 +653,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Decompress a narrowed neck spinal canal from the front or from the back?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* From the front with fusion or disc replacement / From the back with fusion / Laminoplasty that keeps motion / Front and back together
 - *It depends on:* number of levels, neck curve and whether it is fixed, main site of compression, neck pain, ossified ligament on CT, bone density and swallowing risk
 - *AI today:* Early research
@@ -663,7 +663,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Decompress the neck before hip, knee or other planned surgery in cervical myelopathy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Neck surgery first / Planned surgery first with neck protection and pressure control / Delay both for specialist review
 - *It depends on:* severity and pace of myelopathy, falls, urgency of the other operation, surgical position, airway plan, pain limiting walking
 - *AI today:* Early research
@@ -672,7 +672,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer decompression to a very frail older adult with severe cervical myelopathy?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Decompression with planned rehabilitation / Shorter or less invasive decompression / Supportive care, therapy and fall prevention
 - *It depends on:* walking and hand use, pace of decline, frailty score, dementia, lung and heart disease, patient goals
 - *AI today:* Human judgment
@@ -682,7 +682,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate for mild cervical myelopathy, or follow without surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Decompression surgery / Supervised therapy with set recheck / Repeat MRI and examination
 - *It depends on:* function score, change over months, neck pain and disability score, cord signal on MRI, gait and falls, age
 - *AI today:* Early research
@@ -693,7 +693,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Scan again for new shoulder weakness in the days after neck decompression?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency MRI or CT now / Therapy with close strength checks / Return to surgery for a clot or tight nerve opening
 - *It depends on:* hours or days since surgery, leg strength and hand function, wound pain or swelling, drain output, implant position, starting strength
 - *AI today:* Early research
@@ -702,7 +702,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Look for another cause when walking does not improve after neck decompression?**
 
-- *When:* Hand over and follow up · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Hand over and follow up · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Repeat neck MRI and X-rays / Nerve studies, blood tests and brain or lower spine MRI / Rehabilitation with a dated recheck
 - *It depends on:* months since surgery, early gain then loss, leftover compression on MRI, muscle wasting or twitching, vitamin B12 and copper, lumbar stenosis
 - *AI today:* Early research
@@ -717,7 +717,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which first scan should a young child with a possible neck injury have?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Plain X-rays / CT / MRI / No imaging
 - *It depends on:* age, alertness, nerve deficit, neck pain, crash or diving mechanism, breathing or circulation problems
 - *AI today:* Validated tools
@@ -727,7 +727,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a neck fracture flagged by software on CT likely enough to call a spine surgeon now?**
 
-- *When:* Diagnose · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Diagnose · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Keep collar and get urgent read / Keep collar and call spine surgery now / Keep collar and add MRI
 - *It depends on:* flag location, midline tenderness, nerve deficit, old fractures or arthritis, stiff fused spine, image quality
 - *AI today:* Authorized product, such as CINA-CSpine
@@ -737,7 +737,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Fix a lower neck fracture-dislocation from the front, back or both?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Front fusion alone / Back fixation alone / Front and back fixation
 - *It depends on:* one or both facets dislocated, back ligament injury, disc fragment, age over 60, bone density, cord deficit
 - *AI today:* Early research
@@ -747,7 +747,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Fix a one-sided neck facet fracture without nerve damage, or use a collar?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Collar with upright X-rays / Front fusion / Back fixation
 - *It depends on:* fragment size, floating lateral mass, slip on upright X-ray, ligament injury on MRI, arm pain or numbness, ability to attend rechecks
 - *AI today:* Early research
@@ -757,7 +757,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Fix an odontoid fracture in an older adult, or treat in a collar?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hard collar / Screw fixation from the front / Fusion from the back / Symptom care without a collar in the very frail
 - *It depends on:* age and frailty, fracture type and displacement, nerve deficit, bone density, swallowing risk, ability to tolerate a collar
 - *AI today:* Early research
@@ -766,7 +766,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Keep a child in a collar after brief limb weakness when CT and MRI are normal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Collar and no sport for weeks / Bending X-rays when pain settles then release / Release now with activity advice
 - *It depends on:* duration of weakness, neck pain, full motion, MRI timing and quality, sport, repeat symptoms
 - *AI today:* Early research
@@ -775,7 +775,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a neck fracture through a stiff, fused spine when nerves are intact?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long fixation from the back / Fixation from front and back / Collar or halo in former posture / Comfort-focused care
 - *It depends on:* fracture through all columns, displacement, epidural clot on MRI, former neck posture, frailty and lung disease, swallowing
 - *AI today:* Early research
@@ -785,7 +785,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Realign a dislocated neck joint by awake traction before MRI?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Awake traction with X-ray and repeat exams / MRI first then realign / Direct open realignment in surgery
 - *It depends on:* alertness and cooperation, cord deficit and trend, skull or second-level fracture, disc fragment risk, minutes to MRI, traction skill on site
 - *AI today:* Early research
@@ -795,7 +795,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment for a broken ring of the first or second neck vertebra?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hard collar / Halo vest / Fusion surgery
 - *It depends on:* fracture pattern and spread, crossing ligament injury, slip or angle, second neck fracture, age and lung disease, ability to tolerate a halo
 - *AI today:* Early research
@@ -804,7 +804,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 What to do when the skin reddens or breaks under a neck collar?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Refit or change the collar type / Change pads and check skin every shift / Ask the spine team to clear or replace the collar
 - *It depends on:* depth of the skin change, collar size and padding, fracture stability, hours of wear left, sweat or wet pads, confused patient pulling at it
 - *AI today:* Early research
@@ -813,7 +813,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which step for a loose, painful or weeping halo pin?**
 
-- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Monitor · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clean and review in clinic within days / Tighten once in clinic / Move the pin / Admit for antibiotics and a scan
 - *It depends on:* number of pins affected, days since placement, pus or spreading redness, new neck pain or movement, bone thickness or age, headache or fever
 - *AI today:* Early research
@@ -822,7 +822,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Take off the collar when an older adult's odontoid fracture has not healed after three months?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the collar and recheck with X-rays / Continue the collar for a set time / Fusion from the back
 - *It depends on:* movement on bending X-rays, gap or fibrous healing on CT, neck pain, arm or leg signs, frailty, skin or swallowing harm from the collar
 - *AI today:* Early research
@@ -836,7 +836,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Look for a spinal fluid leak before operating when low brain tonsils come with upright headache?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Contrast brain MRI and spine MRI / Treat the leak, then repeat MRI / Decompression when signs of a leak are absent
 - *It depends on:* headache better lying down, brain sagging on MRI, spine fluid collection, recent lumbar puncture, joint laxity, shunt in the lower back
 - *AI today:* Early research
@@ -845,7 +845,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Is this adult's headache caused by the Chiari malformation seen on MRI?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat migraine first and recheck / MRI of the spine and fluid flow / Refer for decompression
 - *It depends on:* cough or strain trigger, back-of-head pain, migraine features, cord cavity, crowding of fluid spaces, swallowing or balance signs
 - *AI today:* Early research
@@ -855,7 +855,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a Chiari malformation found in a child with few or no symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with MRI / Decompression of bone only / Decompression with dural patch
 - *It depends on:* fluid cavity in the cord, cough headache, sleep apnea, swallowing, scoliosis, tissue descent
 - *AI today:* Early research
@@ -865,7 +865,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Open and patch the brain cover when decompressing a child with a Chiari and cord cavity?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bone removal only / Bone removal with a patch / Patch plus tonsil reduction
 - *It depends on:* cavity width, scoliosis, tonsil descent, repeat surgery risk, fluid leak risk, family view of complication against reoperation
 - *AI today:* Early research
@@ -875,7 +875,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate again when the cord cavity persists after Chiari decompression, or wait?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait and repeat MRI / Redo decompression / Treat hydrocephalus first / Drain the cavity by shunt
 - *It depends on:* months since surgery, new weakness or pain, cavity size trend, flow at the skull base, scoliosis progress, blocked ventricles
 - *AI today:* Early research
@@ -890,7 +890,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Biopsy a child's brainstem tumor when the MRI looks typical?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Needle biopsy at an expert center / Treat without biopsy / Test spinal fluid for tumor DNA first when safe
 - *It depends on:* typical or unusual MRI pattern, trial or drug needing H3 K27M result, bleeding risk, center experience, symptoms worsening, family wishes
 - *AI today:* Early research
@@ -899,7 +899,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Test blood and spinal fluid markers before biopsy of a pineal tumor in a child or teenager?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood and spinal fluid markers first, then decide on biopsy / Endoscopic fluid opening with markers and biopsy together / Drain fluid first when drowsy, then test
 - *It depends on:* age and sex, drowsiness and ventricle size, lumbar puncture safe or not, second tumor near the pituitary, eye movement change, MRI pattern
 - *AI today:* Early research
@@ -908,7 +908,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a child's silence days after surgery at the back of the brain mutism syndrome or something urgent?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Urgent MRI or CT / Brain wave test (EEG) / Infection tests / Start rehabilitation and family teaching once urgent causes are excluded
 - *It depends on:* day speech stopped, alertness, limb tone and irritability, ventricle size, fever, tumor site in the midline
 - *AI today:* Early research
@@ -917,7 +917,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain spinal fluid before removing a posterior fossa tumor in a child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroids and early tumor removal / Temporary ventricular drain / Endoscopic third ventriculostomy
 - *It depends on:* alertness, ventricle size, papilledema, age, tumor type, time to surgery
 - *AI today:* Validated tools
@@ -926,7 +926,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Give dordaviprone to a child whose diffuse midline glioma has grown after radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dordaviprone / Repeat radiation / Clinical trial / Comfort-focused care
 - *It depends on:* H3 K27M mutation, time since radiation, heart rhythm interval, interacting drugs, performance status, trial access
 - *AI today:* Early research
@@ -935,7 +935,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate again for tumor left after medulloblastoma or ependymoma surgery in a child?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Second operation soon / Radiation and drugs without more surgery / Short drug treatment, then second operation
 - *It depends on:* size of leftover on early MRI, tumor type and molecular group, brainstem or nerve involvement, spread, deficits after first surgery, age
 - *AI today:* Early research
@@ -949,7 +949,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which operation for a baby with one fused skull suture: endoscopic strip or open remodeling?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Endoscopic strip removal with a helmet / Open skull remodeling later in the first year / Watch a mild ridge without surgery
 - *It depends on:* age in months, suture involved, head shape severity, signs of raised pressure, family ability to attend helmet visits, blood loss risk
 - *AI today:* Early research
@@ -965,7 +965,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is fever with a stiff neck after brain surgery bacterial meningitis or irritation from blood?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Start antibiotics now and stop if cultures stay clear / Continue a full course / Stop antibiotics and give or taper steroids
 - *It depends on:* days since surgery, spinal fluid white cells, glucose and lactate, culture and stain, wound leak, foreign material used
 - *AI today:* Early research
@@ -975,7 +975,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Scan, treat for seizures or reopen when a patient doesn't wake after a craniotomy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Emergency CT now / Reopen at once for a blown pupil / Reverse drugs and scan if no change within minutes / Urgent EEG after a clear CT
 - *It depends on:* pupils, one-sided weakness, sedatives and time given, drain output, blood pressure, sodium and glucose
 - *AI today:* Early research
@@ -984,7 +984,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Start heparin to prevent clots the day after craniotomy, or stay with leg pumps?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Leg pumps alone / Leg pumps plus heparin from the next day / Delay heparin until a stable repeat CT
 - *It depends on:* clean CT after surgery, tumor or bleed surgery, leg weakness, earlier clot, platelets and kidney function, drain still in place
 - *AI today:* Early research
@@ -994,7 +994,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain, resuture or reopen a craniotomy wound that leaks clear fluid?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Extra stitches and pressure dressing / Lumbar drain once CT shows it is safe / Surgical repair / Shunt or ventricular drain for hydrocephalus
 - *It depends on:* swelling or mass effect on CT, ventricle size, fever or stiff neck, days since surgery, earlier radiation or steroids, front or back of skull
 - *AI today:* Early research
@@ -1008,7 +1008,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain an expanding epidural hematoma locally before transfer when neurosurgery is hours away?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer at once with medical pressure control / Local burr hole or craniotomy with remote guidance / Fly in a surgical team
 - *It depends on:* transfer time, pupil change, speed of decline, CT location, local surgeon skill, video support
 - *AI today:* Early research
@@ -1017,7 +1017,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on an epidural hematoma at the back of the skull before symptoms appear?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent removal / ICU watch with early repeat CT / Removal plus ventricular drain
 - *It depends on:* clot volume, fourth ventricle squeezed or shifted, blocked fluid flow, alertness, fracture across a venous sinus, hours since injury
 - *AI today:* Early research
@@ -1027,7 +1027,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on an epidural hematoma in an awake patient, or watch with repeat scans?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent craniotomy / Close ICU watch with early repeat CT / Transfer now to neurosurgery
 - *It depends on:* clot volume and thickness, midline shift, location, headache or drowsiness, hours since injury, anticoagulant use
 - *AI today:* Early research
@@ -1037,7 +1037,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Leave the bone out after removing a large epidural hematoma with herniation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Put the bone back / Leave the bone out / Put it back and monitor brain pressure
 - *It depends on:* brain swelling at the end of surgery, pupils and hours since change, other brain injury, midline shift, clotting tests
 - *AI today:* Early research
@@ -1052,7 +1052,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Implant recording electrodes in the brain before epilepsy surgery when scalp tests disagree?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Resection without implanted electrodes / Stereo-EEG depth electrodes / Subdural grid electrodes / More noninvasive tests
 - *It depends on:* MRI lesion, agreement of video-EEG with seizure pattern, PET or other functional imaging, nearness to speech or movement areas, memory testing, age
 - *AI today:* Early research
@@ -1061,7 +1061,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is seizure freedom likely enough to offer resection when the MRI shows no cause?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Resection or ablation of the likely source / Implanted electrodes first / Stimulation device / Continue drugs without surgery
 - *It depends on:* scalp EEG agreement, seizures that spread to convulsions, seizure frequency, PET or other functional imaging, speech or movement area, memory at risk
 - *AI today:* Validated tools
@@ -1071,7 +1071,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which operation for drug-resistant temporal lobe epilepsy with scarring on MRI?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Open temporal lobe resection, full or selective / Laser ablation / Radiosurgery / Responsive neurostimulation when both sides are involved
 - *It depends on:* side and language dominance, memory test scores, MRI scarring, video-EEG agreement, one or both sides, patient priorities
 - *AI today:* Early research
@@ -1081,7 +1081,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which stimulation device for drug-resistant epilepsy that resection cannot cure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vagus nerve stimulator / Responsive neurostimulation / Deep brain stimulation of the thalamus / No device, with drug or diet changes
 - *It depends on:* number of seizure sources, focal or generalized onset, age, depression or sleep apnea, need for future MRI, access to programming visits
 - *AI today:* Early research
@@ -1095,7 +1095,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which fix first when an external brain drain stops draining?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Check clamps and tubing, and lower the chamber briefly / Have trained staff flush away from the patient / Scan to check the tip / Call neurosurgery to flush or replace it
 - *It depends on:* brain pressure reading, waveform on the monitor, clamp or kink in the tubing, blood in the tubing, drowsiness, last scan
 - *AI today:* Early research
@@ -1104,7 +1104,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Clamp an external brain drain for a trip to the scanner, or keep it open?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Clamp for the trip and watch the pressure / Keep it open with the chamber held level / Delay the trip or scan at the bedside
 - *It depends on:* brain pressure over the last hours, pressure rise when last clamped, unsecured aneurysm, length of the trip, trained nurse going along, need for the scan
 - *AI today:* Early research
@@ -1113,7 +1113,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Sample fluid from a brain drain on a schedule, or only when infection is suspected?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Sample only for signs of infection / Sample on set days / Look for another fever source first
 - *It depends on:* fever with no other source, change in alertness, cloudy fluid, days since placement, number of times the line was opened, blood in the fluid
 - *AI today:* Early research
@@ -1122,7 +1122,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Raise, hold or lower the drain chamber when hourly fluid output jumps?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Re-level and recheck within the hour / Raise the chamber in a small step / Keep the height and call neurosurgery / Scan now
 - *It depends on:* brain pressure, headache or drowsiness, chamber height checked, patient position or coughing, unsecured aneurysm, ventricle size on last scan
 - *AI today:* Early research
@@ -1136,7 +1136,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Withhold steroids before biopsy when a brain mass might be lymphoma?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Withhold steroids and biopsy soon / Give steroids now for dangerous swelling / Emergency biopsy on steroids
 - *It depends on:* MRI pattern, swelling and shift, drowsiness, immune status, time to biopsy, spinal fluid safety
 - *AI today:* Early research
@@ -1145,7 +1145,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Repeat the navigation MRI before brain surgery, or use the scan already done?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Use the existing scan / Repeat the scan the day before / Add only the missing sequence / Use scanning during surgery
 - *It depends on:* days since the scan, steroid started since, new symptoms, tumor growth speed, scan type suited to navigation, slot before surgery
 - *AI today:* Early research
@@ -1154,7 +1154,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Attempt maximal removal of a likely glioblastoma near speech or movement areas?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Maximal removal with awake or asleep mapping / Partial removal / Needle biopsy only / Laser ablation with biopsy
 - *It depends on:* age, performance status, tumor site, deficits, ability to cooperate awake, patient priorities
 - *AI today:* Early research
@@ -1163,7 +1163,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Delay brain surgery or a wound repair in a patient who recently had bevacizumab?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate now because delay is unsafe / Stop the drug and wait some weeks / Wound care or antibiotics without surgery first / Operate with a plastic surgery flap
 - *It depends on:* days since last dose, urgency of the operation, wound leak or infection, earlier radiation to the scalp, steroid dose, platelet count
 - *AI today:* Early research
@@ -1172,7 +1172,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate again when a glioblastoma returns, or change to another treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Second removal then further treatment / Drug or repeat radiation without surgery / Clinical trial / Comfort-focused care
 - *It depends on:* months since first surgery, performance status, tumor site and removable volume, swelling that causes symptoms, DNA repair gene methylation, patient goals
 - *AI today:* Early research
@@ -1181,7 +1181,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a brain tumor found during pregnancy now, or wait until after the birth?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate now with obstetric team present / Steroids and close MRI until the baby is mature / Deliver first then operate
 - *It depends on:* weeks of pregnancy, drowsiness or vision loss, seizures, likely tumor grade, blocked spinal fluid flow, mother's wishes
 - *AI today:* Early research
@@ -1190,7 +1190,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a likely glioblastoma in a very old or frail adult, or only take a biopsy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Maximal safe removal / Needle biopsy then short treatment / Comfort-focused care without tissue
 - *It depends on:* function before the illness, frailty, tumor site and size, swelling that causes symptoms, response to steroids, patient goals
 - *AI today:* Early research
@@ -1199,7 +1199,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove, biopsy or watch a new brain mass that looks like a low-grade glioma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early maximal safe removal / Needle biopsy for tissue and gene markers / Short-interval MRI before any surgery
 - *It depends on:* MRI pattern and enhancement, seizures, age, nearness to speech or movement areas, growth on repeat scan, patient priorities
 - *AI today:* Early research
@@ -1208,7 +1208,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Start vorasidenib after surgery for a low-grade glioma instead of radiation and chemotherapy?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch with MRI / Vorasidenib / Radiation plus chemotherapy
 - *It depends on:* isocitrate dehydrogenase mutation, tumor grade, residual and enhancing tumor, age, liver tests, pregnancy plans
 - *AI today:* Early research
@@ -1217,7 +1217,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 How much risk to speech or movement would this patient accept to remove more tumor?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Aim for the fullest safe removal / Stop early to protect function / Biopsy and use other treatment / Take more time and a second opinion
 - *It depends on:* patient's work and roles, tumor type expected, distance to speech or movement areas, present deficits, expected survival, patient able to decide
 - *AI today:* Human judgment
@@ -1226,7 +1226,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give a preventive seizure drug around tumor surgery to a person who has never had a seizure?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No seizure drug / Levetiracetam for a short set course / Start only after a seizure or an abnormal EEG
 - *It depends on:* tumor near the brain surface, site above or below the tentorium, planned awake mapping, mood or psychiatric illness, kidney function, pregnancy
 - *AI today:* Early research
@@ -1236,7 +1236,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Line the cavity with chemotherapy wafers or radiation seeds while removing a malignant glioma?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Neither, and give standard treatment later / Carmustine wafers / Implanted radiation seeds or tiles
 - *It depends on:* frozen section result, new or returning tumor, opening into a ventricle, swelling, earlier radiation or wound trouble, trial eligibility
 - *AI today:* Early research
@@ -1245,7 +1245,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Is new enhancement on MRI after chemoradiation true tumor growth or treatment effect?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Continue treatment and rescan soon / Add perfusion or PET imaging / Biopsy or remove / Change treatment
 - *It depends on:* weeks since radiation ended, DNA repair gene methylation, inside or outside the radiation field, new symptoms, steroid dose, perfusion imaging
 - *AI today:* Early research
@@ -1256,7 +1256,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Return to surgery for leftover tumor on the scan just after glioblastoma removal?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start radiation and drugs on time / Early second removal, then radiation / Clinical trial
 - *It depends on:* size of enhancing remnant, nearness to speech or movement areas, new deficits, wound and recovery, performance status, delay to radiation
 - *AI today:* Early research
@@ -1265,7 +1265,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Shift to comfort-focused care when glioblastoma returns?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Another treatment with set goals / Clinical trial / Hospice care
 - *It depends on:* performance status, time since last treatment, tumor site, steroid need, patient priorities, capacity
 - *AI today:* Human judgment
@@ -1275,7 +1275,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Advise when it is safe to drive again after brain tumor surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* No driving for the legal period, then review / Formal driving test first / Drive again once cleared at follow-up
 - *It depends on:* seizure before or after surgery, visual field loss, weakness or slowed thinking, drowsy drugs, state or provincial law, commercial license
 - *AI today:* Human judgment
@@ -1289,7 +1289,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a head CT flagged for blocked spinal fluid flow a true emergency?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Call neurosurgery for urgent drainage / Compare old scans and repeat CT / Urgent MRI to find the cause
 - *It depends on:* drowsiness, ventricle size against old scans, mass or bleed near fourth ventricle, eye movement change, vomiting
 - *AI today:* Authorized product, such as Annalise Enterprise CTB Triage-OH
@@ -1298,7 +1298,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Choose an endoscopic opening over a shunt for a child with hydrocephalus?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Shunt / Endoscopic third ventriculostomy / Endoscopic opening plus choroid plexus cautery
 - *It depends on:* age, cause, earlier shunt, ventricle anatomy, prior bleed or infection, distance from care
 - *AI today:* Validated tools
@@ -1308,7 +1308,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain enlarging ventricles in a preterm baby after a brain bleed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat ultrasound / Reservoir or lumbar taps / Temporary shunt under the scalp or outside drain / Endoscopic washout of the clot in an expert center
 - *It depends on:* ventricle width trend, head growth, fontanelle, breathing pauses, weight, bleed grade
 - *AI today:* Early research
@@ -1318,7 +1318,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Choose an adjustable or a fixed-pressure valve for a child's first shunt?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fixed-pressure valve / Adjustable valve / Flow-limiting or anti-siphon valve
 - *It depends on:* age and weight, cause and ventricle size, past overdrainage, likely MRI scans, skin thickness, distance from a clinic that can adjust it
 - *AI today:* Early research
@@ -1328,7 +1328,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Replace the skull bone or place a shunt first when fluid builds up after skull decompression?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replace the bone first, then reassess / Shunt first / Both in one operation / Temporary spinal fluid drainage, then bone
 - *It depends on:* alertness trend, sunken or bulging scalp, ventricle growth, lumbar tap pressure and response, infection, months since injury
 - *AI today:* Early research
@@ -1338,7 +1338,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repeat the endoscopic opening or place a shunt when a child's first opening fails?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Shunt / Repeat endoscopic opening / Look again by endoscope, then decide in the same operation
 - *It depends on:* months since the opening, flow through it on MRI, age and cause, head growth, scarring seen at surgery, family preference
 - *AI today:* Early research
@@ -1347,7 +1347,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which step for overdrainage headaches in a person with a shunt and slit ventricles?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise the valve setting / Add or change an anti-siphon device / Treat as migraine and recheck / Measure pressure before any surgery
 - *It depends on:* headache worse upright or lying, pressure reading, valve type and setting, subdural fluid, past revisions, migraine history
 - *AI today:* Early research
@@ -1356,7 +1356,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Scan a well child with a shunt at routine visits, or only when symptoms appear?**
 
-- *When:* Hand over and follow up · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Hand over and follow up · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Scan only for symptoms / New baseline by rapid MRI after surgery, then none / Regular rapid MRI for past silent failure
 - *It depends on:* age and ability to describe symptoms, past silent failure, ventricle change in past failures, papilledema, radiation total, rapid MRI access
 - *AI today:* Early research
@@ -1370,7 +1370,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which procedure for idiopathic intracranial hypertension with failing sight despite drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Shunt / Venous sinus stent / Optic nerve sheath opening / Temporary lumbar drain as a bridge
 - *It depends on:* speed of sight loss, sinus narrowing and pressure gradient on venogram, sight or headache as the main problem, body weight, earlier shunt failures, safety of two antiplatelet drugs
 - *AI today:* Early research
@@ -1384,7 +1384,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Evacuate a brain bleed above the tentorium by minimally invasive surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Medical care in a stroke or ICU unit / Minimally invasive evacuation for a lobar bleed / Open craniotomy to save life / Skull bone removal without clot removal
 - *It depends on:* lobar or deep site, bleed volume, hours from onset, Glasgow Coma Scale, age and prior disability, clotting status and hidden vessel lesion
 - *AI today:* Early research
@@ -1395,7 +1395,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate now on a cerebellar bleed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent clot removal / Ventricular drain plus clot removal / ICU watch with repeat CT
 - *It depends on:* bleed size, brainstem compression, blocked spinal fluid flow, alertness trend, anticoagulant use, prior wishes
 - *AI today:* Early research
@@ -1405,7 +1405,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Transfer a patient with a lobar brain bleed early for possible minimally invasive removal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer now after blood pressure control and reversal / Remote neurosurgery review first / Stay in local ICU with repeat CT
 - *It depends on:* hours since onset, bleed size, lobar or deep site, alertness, age and prior function, anticoagulant reversed
 - *AI today:* Early research
@@ -1415,7 +1415,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add a clot-dissolving drug through the drain when blood fills the ventricles?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ventricular drain alone / Drain plus clot-dissolving drug / Endoscopic or minimally invasive clot removal
 - *It depends on:* bleed size outside the ventricles, blood in the third and fourth ventricles, hidden vessel lesion excluded, stable repeat CT, clotting tests, prior function
 - *AI today:* Early research
@@ -1430,7 +1430,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer skull decompression to a patient over 60 with a swelling hemisphere stroke?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Medical swelling treatment / Decompressive craniectomy / Comfort-focused care
 - *It depends on:* age, hours from onset, drowsiness, stroke volume, prior function, views on living with disability
 - *AI today:* Early research
@@ -1439,7 +1439,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove skull bone over a swelling cerebellar stroke before the patient turns drowsy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU watch with repeat CT / Bone removal with dead tissue removal / Ventricular drain plus bone removal / Comfort-focused care
 - *It depends on:* stroke size, pressure on the fourth ventricle or brainstem, alertness trend, days since onset, brainstem stroke on MRI, prior wishes
 - *AI today:* Early research
@@ -1448,7 +1448,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Put the skull bone back early after decompressive craniectomy, or wait?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Replace early / Wait several months / Drain spinal fluid first then replace
 - *It depends on:* brain swelling, wound healing, infection, fluid build-up under the scalp, blood thinner, slow recovery with sunken scalp
 - *AI today:* Early research
@@ -1463,7 +1463,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is relief likely enough to offer another operation when pain persists after lumbar surgery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Rehabilitation and pain program / Nerve root injection to test the source / Repeat surgery for a matching cause / Refer for a spinal cord stimulator trial
 - *It depends on:* leg against back pain, pain-free months after the first surgery, matching nerve compression or unhealed fusion on scans, number of past operations, mood and opioid use, infection tests
 - *AI today:* Early research
@@ -1472,7 +1472,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add fusion to decompression for lumbar stenosis with a slipped vertebra?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Decompression alone / Decompression plus fusion / Decompression plus facet joint replacement / Continue without surgery
 - *It depends on:* slip size and motion, back against leg pain, age, bone density, facet joint angle, frailty
 - *AI today:* Early research
@@ -1483,7 +1483,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer surgery for chronic back pain from a worn disc without nerve pain or a slip?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intensive rehabilitation with behavioral therapy / Nerve ablation inside the vertebra / Lumbar fusion / Lumbar disc replacement
 - *It depends on:* months of pain, structured rehabilitation done, number of worn levels, endplate changes on MRI, mood and work factors, smoking and opioid use
 - *AI today:* Early research
@@ -1492,7 +1492,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate during pregnancy for a disc herniation causing worsening leg weakness?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Disc removal now with a fetal plan / Deliver first then operate / Daily strength checks with nonoperative care
 - *It depends on:* strength trend, bladder and saddle signs, gestational age, MRI findings, fetal wellbeing, obstetric and anesthesia support
 - *AI today:* Early research
@@ -1502,7 +1502,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate for leg pain from a herniated lumbar disc after failed early treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* More therapy and time / Epidural steroid injection / Disc removal
 - *It depends on:* weeks of symptoms, leg weakness trend, MRI match, pain severity, work needs, opioid use
 - *AI today:* Early research
@@ -1513,7 +1513,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate for lumbar stenosis without a slip that limits walking, or keep to exercise therapy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supervised exercise and time / Epidural steroid injection / Decompression without fusion / Spacer or needle-based ligament trimming when surgery is too risky
 - *It depends on:* walking distance, months of symptoms, leg weakness, number of narrowed levels, hip or artery disease as another cause, frailty and patient goals
 - *AI today:* Early research
@@ -1523,7 +1523,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate within days for new foot weakness from a herniated lumbar disc?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Disc removal within days / Nonoperative care with repeat strength checks / Nerve studies first when MRI does not match
 - *It depends on:* muscle strength grade and trend, days since weakness began, bladder or saddle symptoms, MRI match with the weak muscle, pain, diabetes or knee-level nerve palsy
 - *AI today:* Early research
@@ -1533,7 +1533,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repeat disc removal or add fusion when the same lumbar disc herniates again?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Nonoperative care / Repeat disc removal / Disc removal plus fusion
 - *It depends on:* number of earlier herniations, leg against back pain, weakness, motion on standing X-rays, bone removed at first surgery, smoking
 - *AI today:* Early research
@@ -1542,7 +1542,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment for a lumbar facet joint cyst pressing on a nerve?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with pain relief and therapy / Needle rupture with injection / Cyst removal without fusion, open or endoscopic / Cyst removal plus fusion
 - *It depends on:* slip or motion on standing X-rays, leg against back pain, weakness, cyst size and calcification, age and fitness, surgeon experience with endoscopy
 - *AI today:* Early research
@@ -1552,7 +1552,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Add bone morphogenetic protein to a lumbar fusion, or use bone graft alone?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Patient's own bone / Donor or synthetic bone graft / Bone morphogenetic protein within its label
 - *It depends on:* past or active cancer, pregnancy plans, smoking and earlier failed fusion, age and bone still growing, route and level of surgery, own bone available
 - *AI today:* Early research
@@ -1566,7 +1566,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Transfer a small traumatic brain bleed to a neurosurgical center, or watch it locally?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer now / Observe locally with neurosurgery phone advice / Repeat CT locally then decide
 - *It depends on:* Glasgow Coma Scale, bleed size and type, anticoagulant or antiplatelet use, skull fracture, intoxication, local CT access
 - *AI today:* Validated tools
@@ -1576,7 +1576,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is the risk of worsening low enough to keep a small traumatic brain bleed out of ICU?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* ICU bed with hourly checks / Ward or step-down bed with set nerve checks / Short observation, then home with return advice
 - *It depends on:* exam and alertness, bleed size and type, blood thinner or antiplatelet use, skull fracture, intoxication, reliable adult at home
 - *AI today:* Validated tools
@@ -1586,7 +1586,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repeat the head CT on a schedule for a small brain bleed when the exam is unchanged?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat only if the exam changes / One repeat within a day / Repeat before starting clot prevention
 - *It depends on:* blood thinner or antiplatelet use, bleed type and size, exam reliable or clouded, age, first scan timing, plan to start heparin
 - *AI today:* Early research
@@ -1596,7 +1596,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Restart a blood thinner after a traumatic brain bleed, and when?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart after a stable repeat CT / Delay until the bleed has cleared / Stop for good / Left atrial appendage closure
 - *It depends on:* reason for the drug, stroke risk or mechanical valve, bleed type and stable CT, days since injury, fall risk, brain surgery done or planned
 - *AI today:* Early research
@@ -1610,7 +1610,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is benefit likely enough to offer brain stimulation after a full Parkinson surgery workup?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Offer the implant / Treat mood or thinking problems, then retest / Offer a drug infusion or focused ultrasound / Decline surgery and adjust drugs
 - *It depends on:* best response to levodopa, daily off time and troublesome dyskinesia despite adjusted drugs, drug-resistant tremor, memory tests and depression or psychosis, falls while drugs are working, signs of another parkinsonian disease, surgical risk on brain MRI with blood thinners and frailty
 - *AI today:* Early research
@@ -1619,7 +1619,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove all of an infected brain stimulator, or only the infected part?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove battery and wire, keep brain leads / Remove everything / Wash out and keep with antibiotics
 - *It depends on:* site of infection, pus or bacteria type, brain abscess or fever, days since implant, danger of sudden loss of stimulation, skin cover
 - *AI today:* Early research
@@ -1628,7 +1628,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Replace a stimulator battery that has run out urgently, or on the next planned list?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Replace within a day or two / Bridge with drugs and replace this week / Planned replacement when symptoms are mild
 - *It depends on:* dystonia or Parkinson disease, years of stimulation, stiffness, fever or swallowing trouble, drug response, skin infection
 - *AI today:* Early research
@@ -1637,7 +1637,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat the second side with focused ultrasound in a patient with Parkinson disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave the second side untreated / Staged second-side ultrasound / Deep brain stimulation / Continuous drug infusion
 - *It depends on:* months since the first side, speech, swallowing or balance change, symptoms on the untreated side, memory and thinking, skull density, wish to avoid implants
 - *AI today:* Early research
@@ -1647,7 +1647,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which brain target for stimulation in Parkinson disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Subthalamic nucleus / Globus pallidus / Thalamus when tremor dominates
 - *It depends on:* wish to cut drug doses, troublesome dyskinesia, memory and thinking, depression, tremor, walking and speech
 - *AI today:* Early research
@@ -1657,7 +1657,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which procedure for disabling essential tremor that drugs no longer control?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Deep brain stimulation of the thalamus / Focused ultrasound on one side / Staged second-side focused ultrasound / Radiosurgery when neither is possible
 - *It depends on:* one or both hands affected, age and fitness, skull density on CT, speech and balance problems, blood thinner use, wish to avoid implants
 - *AI today:* Early research
@@ -1668,7 +1668,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Clear a patient with a brain stimulator for this MRI today?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Scan today in MRI mode / Get the device card or maker's advice first / Use CT or another scanner instead
 - *It depends on:* device model and leads, scanner strength, body part, battery charge, settings changed to MRI mode, broken or disconnected lead
 - *AI today:* Early research
@@ -1677,7 +1677,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a poorly placed lead the reason that brain stimulation isn't helping?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Reprogram in an expert clinic / Move or replace the lead / Repair a broken wire or battery / Accept and return to drug treatment
 - *It depends on:* benefit in test programming, side effects at low settings, lead position on CT merged with MRI, wire resistance checks, diagnosis, drug changes
 - *AI today:* Early research
@@ -1691,7 +1691,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is new weakness or speech trouble after bypass surgery from too little or too much blood flow?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Raise blood pressure and fluids / Lower blood pressure / Return to surgery for a blocked graft or clot / EEG and seizure treatment
 - *It depends on:* blood pressure, hours since surgery, CT for bleeding, perfusion scan, graft pulse on ultrasound, seizures
 - *AI today:* Early research
@@ -1701,7 +1701,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add bypass surgery to regular transfusion for moyamoya in a child with sickle cell disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfusion alone with repeat MRI / Indirect bypass plus transfusion / Refer for transplant or gene therapy first
 - *It depends on:* strokes or silent injury despite transfusion, vessel narrowing on MR angiogram, blood flow reserve, sickle percentage, transplant plan, anesthesia risk
 - *AI today:* Early research
@@ -1711,7 +1711,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer bypass surgery to a child or adult with moyamoya, or treat with drugs alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Antiplatelet drug and watch / Direct artery bypass / Indirect bypass / Combined bypass
 - *It depends on:* stroke or warning spells, prior brain bleed, blood flow reserve on perfusion scan, age, sickle cell disease or other cause, one or both sides
 - *AI today:* Early research
@@ -1721,7 +1721,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer bypass to an adult whose moyamoya first showed as a brain bleed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bypass after recovery / Blood pressure control and watch / Close a small aneurysm first, then bypass
 - *It depends on:* bleed site and fragile back vessels, weeks since the bleed, blood flow reserve, disability, aneurysm on a small vessel, blood pressure
 - *AI today:* Early research
@@ -1730,7 +1730,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Keep aspirin going through bypass surgery for moyamoya, or stop it beforehand?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue aspirin throughout / Hold only on the morning of surgery / Stop days before and restart early
 - *It depends on:* recent warning spells, earlier brain bleed, direct or indirect bypass, platelet test, other antiplatelet drugs, surgeon preference
 - *AI today:* Early research
@@ -1745,7 +1745,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate for arm pain from a pinched neck nerve, or give more time?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercise therapy and time / Neck epidural injection by a specialist / Decompression surgery
 - *It depends on:* weeks of symptoms, arm strength trend, signs of cord compression, MRI match, pain and sleep loss, work demands
 - *AI today:* Early research
@@ -1754,7 +1754,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate within days for new arm or hand weakness from a neck disc?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Decompression within days / Repeat strength check in a few days / Nerve studies first when MRI does not match
 - *It depends on:* strength grade and trend, days since onset, hand clumsiness or brisk reflexes, MRI match, severe shoulder pain before weakness, diabetes
 - *AI today:* Early research
@@ -1763,7 +1763,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which operation for one or two pinched neck nerves: disc replacement, fusion or a back opening?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Front disc removal and fusion / Front disc replacement / Opening from the back without fusion
 - *It depends on:* side and soft or bony cause, neck motion and facet arthritis, number of levels, bone density, neck pain, voice or swallowing demands
 - *AI today:* Early research
@@ -1773,7 +1773,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Open the neck wound at the bedside for swelling and noisy breathing after front neck surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Open the wound at the bedside now / Intubate first with a surgical airway ready / Return to the operating room with the airway team
 - *It depends on:* breathing distress and oxygen, neck swelling and tightness, hours since surgery, voice change, blood thinner given, airway team arrival time
 - *AI today:* Early research
@@ -1782,7 +1782,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Scan for a hidden gullet tear when swallowing trouble follows front neck surgery?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT with swallowed contrast now / Bedside swallow assessment and soft diet / Endoscopy with a throat or chest surgeon
 - *It depends on:* days since surgery, fever or neck crackling, pain on swallowing, wound drainage, implant position on X-ray, breathing or voice change
 - *AI today:* Early research
@@ -1791,7 +1791,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Clear an athlete for contact sport after neck fusion surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return to full contact / Return to low-impact sport only / Advise retirement from contact sport
 - *It depends on:* number and level of fused segments, healed fusion on CT, remaining cord narrowing, weakness or numbness, sport impact, neck motion
 - *AI today:* Early research
@@ -1806,7 +1806,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which case goes first when one surgical team faces two brain or spine emergencies?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Operate first on the patient closest to irreversible harm / Call in a second team and run both / Transfer one patient now
 - *It depends on:* pupils and alertness in each, speed of decline, hours since paralysis began, blood thinner still active, second surgeon or nearby center, expected length of each operation
 - *AI today:* Early research
@@ -1815,7 +1815,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Wake the senior neurosurgeon now, or wait for the morning round, after a night consult?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the senior now with the images open / Call after one repeat exam within the hour / Present at the morning round
 - *It depends on:* alertness and pupils, new weakness, scan change, planned operation or drain, junior doctor's experience, blood thinner use
 - *AI today:* Early research
@@ -1824,7 +1824,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Accept an emergency brain or spine transfer before seeing the scan images?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Accept now and view images on the way / View the images first within minutes / Advise local care with a repeat scan and a named contact
 - *It depends on:* exam described by the caller, scan report wording, image sharing working, travel time, ICU bed free, limits on treatment already agreed
 - *AI today:* Early research
@@ -1833,7 +1833,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Bump a planned brain tumor case for an urgent shunt or drain, or find another room?**
 
-- *When:* Choose treatment · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Choose treatment · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Do the urgent case first and delay the tumor / Place a temporary drain and keep the list / Open another room with the on-call team
 - *It depends on:* how fast the urgent patient is worsening, temporary drain possible, tumor swelling and symptoms, past cancellations, free rooms and staff after hours
 - *AI today:* Early research
@@ -1847,7 +1847,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Transfer tonight, admit locally or book an urgent clinic for a brain mass on a first scan?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer to neurosurgery tonight / Admit locally for MRI with neurosurgery advice / Urgent clinic within days with return advice
 - *It depends on:* alertness, vomiting or swollen optic nerves, blocked fluid flow or shift on scan, tumor at the back of the brain, seizure, known cancer
 - *AI today:* Early research
@@ -1861,7 +1861,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Which drainage test before a shunt: one lumbar tap or several days of drainage?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* One large-volume tap with timed walking / Several days of lumbar drainage / Resistance test by fluid infusion / Shunt without a test when the picture is typical
 - *It depends on:* gait severity, scan pattern, unclear first tap, anticoagulant use, confusion and fall risk, lumbar spine disease
 - *AI today:* Early research
@@ -1871,7 +1871,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer a shunt to an older adult with suspected normal pressure hydrocephalus?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjustable shunt / No shunt with gait therapy / Repeat drainage test later
 - *It depends on:* walking gain after drainage, symptom duration, dementia type, frailty, anticoagulant need, fall risk
 - *AI today:* Early research
@@ -1881,7 +1881,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer a shunt when tests also suggest Alzheimer disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Shunt with goals limited to walking / Longer drainage test first / No shunt, treat dementia and gait
 - *It depends on:* walking gain after drainage, main problem gait or memory, Alzheimer markers, dementia stage, interest in amyloid-lowering drugs, frailty and life goals
 - *AI today:* Early research
@@ -1890,7 +1890,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which step when subdural fluid or blood appears after a shunt for normal pressure hydrocephalus?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise the valve setting and rescan / Drain the collection and raise the setting / Tie off the shunt / Watch without change
 - *It depends on:* headache or new deficit, thickness and fresh blood, valve setting and type, anticoagulant, fall, gait gain so far
 - *AI today:* Early research
@@ -1904,7 +1904,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Shunt a newborn with spina bifida and large ventricles, or wait?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch with ultrasound and head measures / Shunt / Endoscopic opening with choroid plexus cautery
 - *It depends on:* head growth, soft spot, breathing pauses or weak cry, wound leak, ventricle trend, repaired before birth
 - *AI today:* Early research
@@ -1914,7 +1914,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which first when a baby with spina bifida has noisy breathing or breathing pauses?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Secure the airway and check or revise the shunt / Hindbrain decompression / Tracheostomy with airway support
 - *It depends on:* shunt present and working, ventricle size, vocal cord movement, swallowing, speed of decline, hindbrain crowding
 - *AI today:* Early research
@@ -1923,7 +1923,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Close an open spinal defect in the first two days, or delay?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Close within two days / Delay with antibiotics until stable / Close and place a shunt together
 - *It depends on:* breathing and heart stability, leaking sac, meningitis signs, large ventricles, other fatal anomaly, travel to surgeon
 - *AI today:* Early research
@@ -1938,7 +1938,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Order catheter angiography when CT angiography looks normal after a penetrating brain injury?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No further vessel imaging / Catheter angiography now / Repeat vessel imaging in one to two weeks
 - *It depends on:* bullet path near large vessels, metal blur on CT, delayed or unexplained bleeding, clot in the fluid spaces, days since injury, kidney function
 - *AI today:* Early research
@@ -1948,7 +1948,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which vessel imaging before removing an object still stuck in the skull?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiography, then removal in surgery / Catheter angiography first / Straight to surgery when the patient is worsening
 - *It depends on:* object path near an artery or venous sinus, pupils and alertness, metal blur, hours to surgery, bleeding around it, blood pressure
 - *AI today:* Early research
@@ -1958,7 +1958,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a gunshot wound to the brain, or close the wound and support?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clot removal and wound repair with the bone replaced / Clot removal with the bone left out / Simple wound closure and ICU care / Comfort-focused care
 - *It depends on:* Glasgow Coma Scale after resuscitation, pupils, bullet path across both sides, clot size, clotting tests, known wishes
 - *AI today:* Early research
@@ -1968,7 +1968,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove deep bullet or bone fragments, or leave them in place?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave deep fragments and watch / Remove only what is easy to reach / Return to remove when infection or movement appears
 - *It depends on:* depth and speech or movement areas, fragment moving on repeat scan, clot or fluid leak, infection signs, metal type, early or late after injury
 - *AI today:* Early research
@@ -1983,7 +1983,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Postpone elective spinal fusion to treat weak bone first?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate as planned / Treat bone first then operate / Change to a smaller operation without fusion
 - *It depends on:* bone density, prior fragility fracture, age, steroid use, nerve deficit progression, number of levels to fuse
 - *AI today:* Early research
@@ -1993,7 +1993,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Postpone elective spine surgery to improve diabetes, smoking or nutrition first?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate as planned / Delay for diabetes, smoking and nutrition treatment / Choose surgery without fusion
 - *It depends on:* A1c, nicotine use, albumin and weight loss, weakness or cord signs, fusion planned, earlier wound infection
 - *AI today:* Early research
@@ -2003,7 +2003,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Who should have nose and skin treatment for staph before spine implant surgery?**
 
-- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Prevent and screen · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Swab and treat only carriers / Treat everyone having an implant / Give skin wash alone
 - *It depends on:* nose swab result, implant planned, past staph infection, days before surgery, mupirocin resistance or allergy, recent hospital stay
 - *AI today:* Early research
@@ -2012,7 +2012,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 How long before planned spine surgery to stop a blood thinner, and when to restart?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop on the drug's standard schedule and restart once bleeding risk settles / Stop earlier because of kidney function / Bridge with a short-acting drug / Delay surgery until the drug can stop
 - *It depends on:* drug and last dose, kidney function, reason for the drug and clot risk, recent stent, size of the operation, drain output after surgery
 - *AI today:* Early research
@@ -2022,7 +2022,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give heparin to prevent clots after spine surgery, or use leg compression alone?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leg compression and early walking / Heparin started days after surgery / Early heparin with nerve checks
 - *It depends on:* cancer or past clot, cord injury or poor walking, size and route of surgery, wound drainage, spinal canal opened, kidney function
 - *AI today:* Early research
@@ -2032,7 +2032,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which action first when nerve monitoring signals drop during spine surgery?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise pressure and check anesthesia and leads / Reverse the last correction or remove a screw / Wake-up test / Stop and finish at a later stage
 - *It depends on:* step just performed, blood pressure, anesthetic change, blood count, temperature, electrode fault
 - *AI today:* Early research
@@ -2043,7 +2043,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Put antibiotic powder into the wound at the end of this spine operation?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Use powder with standard IV antibiotics / Use standard IV antibiotics only / Broaden IV cover instead
 - *It depends on:* implant used, diabetes or obesity, past wound infection, staph carrier status, antibiotic allergy, spinal fluid leak during surgery
 - *AI today:* Early research
@@ -2052,7 +2052,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repair a spinal fluid leak that shows days after lumbar surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bed rest and wound oversewing / Lumbar drain or blood patch / Return to surgery for dural repair
 - *It depends on:* clear wound drainage, headache on standing, fever or meningism, fluid collection on MRI, size of tear at surgery, wound healing
 - *AI today:* Early research
@@ -2061,7 +2061,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Return to the operating room for new leg weakness hours after spine surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reopen at once / Emergency MRI first / Repeat examination within the hour
 - *It depends on:* weakness trend, pain, bladder function, drain output, anticoagulant given, time to MRI
 - *AI today:* Early research
@@ -2070,7 +2070,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Revise a misplaced spine screw seen on a scan after surgery?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat examination / Remove or replace the screw now / Vessel imaging with vascular surgeon before removal
 - *It depends on:* new weakness or nerve pain, breach side and distance, contact with aorta or gullet, monitoring signals, fixation strength, hours since surgery
 - *AI today:* Early research
@@ -2079,7 +2079,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which emergency step for vision loss on waking from face-down spine surgery?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Bedside eye specialist exam while correcting blood pressure and blood count / Brain and eye MRI / Lower eye pressure at once when tight
 - *It depends on:* one or both eyes, pupils, eye pain or pressure, blood count, blood pressure, surgery length
 - *AI today:* Early research
@@ -2089,7 +2089,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Stop preventive antibiotics within a day of spine surgery, or continue while the drain stays in?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at or within a day of wound closure / Continue until the drain is out / Stop and test when infection is suspected
 - *It depends on:* implants placed, drain output and days, known MRSA, spinal fluid leak, earlier infection or radiation, kidney function and C. difficile history
 - *AI today:* Early research
@@ -2098,7 +2098,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Take out the wound drain after spine surgery today?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take it out today / Keep it one more day / Take off suction and watch / Test the fluid for a leak
 - *It depends on:* output over the last shift, clear fluid suggesting a leak, size of the operation, blood thinner restart time, days in place, going home today
 - *AI today:* Early research
@@ -2107,7 +2107,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Take out the bladder catheter the morning after spine surgery?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Take it out early and scan the bladder / Keep it until walking / Keep it and examine for cord or nerve pressure
 - *It depends on:* walking yet, opioid dose, prostate trouble, past retention, new leg weakness or numbness, spinal fluid leak on bed rest
 - *AI today:* Early research
@@ -2116,7 +2116,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Send home the same day after one-level neck or lumbar surgery, or keep overnight?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home after a set observation time / Overnight ward stay / Monitored bed for airway risk
 - *It depends on:* front neck surgery with airway risk, sleep apnea, leg and arm strength, bladder emptying, pain control, adult at home and distance
 - *AI today:* Early research
@@ -2125,7 +2125,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Refill, taper or stop opioids at the first visit after spine surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and use other pain relief / Taper over a set period / Refill once with a review date / Look for a surgical cause of pain
 - *It depends on:* weeks since surgery, opioid use before surgery, pain trend, daily function, sedatives or sleep apnea, prescription monitoring record
 - *AI today:* Early research
@@ -2139,7 +2139,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Explore a damaged limb nerve that shows no recovery, or keep waiting?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wait with repeat nerve studies / Explore and graft / Nerve transfer / Tendon transfer later
 - *It depends on:* open or closed injury, months since injury, reinnervation on needle study, advancing tingling sign, distance to target muscle, nerve gap on ultrasound or MRI
 - *AI today:* Early research
@@ -2149,7 +2149,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a baby's birth injury of the arm nerves when elbow bending has not returned?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Therapy and recheck / Nerve graft or nerve transfer / Later tendon transfer or shoulder surgery
 - *It depends on:* age in months, biceps recovery, hand function and droopy eyelid, nerve root torn from the cord on imaging, shoulder position, family access to therapy
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Chase pituitary tumor into the cavernous sinus, or leave it for later radiation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave the remnant and watch / Leave the remnant and give radiosurgery / Remove it from the sinus in an expert center
 - *It depends on:* hormone-secreting or silent tumor, how far it wraps the carotid artery, firmness, distance from optic nerves, eye movement nerves, surgeon experience
 - *AI today:* Early research
@@ -2173,7 +2173,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Go back to surgery at once for new sight loss hours after pituitary surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reopen at once / Emergency CT or MRI, then reopen for a clot or tight packing / Raise blood pressure and recheck within the hour if the scan is clear
 - *It depends on:* sight before surgery, speed of loss, pupils, drowsiness, headache, blood pressure and time to a scan
 - *AI today:* Early research
@@ -2182,7 +2182,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Offer surgery instead of a long-term dopamine drug for a small prolactinoma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dopamine drug / Surgery through the nose in an expert center / Switch to another dopamine drug
 - *It depends on:* tumor size and spread into the cavernous sinus, drug tolerance and impulse control effects, pregnancy plans, prolactin response, surgeon volume, patient preference
 - *AI today:* Early research
@@ -2192,7 +2192,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate within days, or plan ahead, when a pituitary tumor is dimming sight?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Surgery within days / Planned surgery within weeks / Dopamine drug first when prolactin is very high
 - *It depends on:* speed of vision loss, visual field and optic nerve scan results, prolactin level, sudden headache, morning cortisol, fitness for surgery
 - *AI today:* Early research
@@ -2202,7 +2202,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Return to surgery for a nose fluid leak after pituitary surgery, or try a lumbar drain first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early surgical repair / Lumbar drain with bed rest / Repair plus lumbar drain / Brief watch while the fluid test runs
 - *It depends on:* fluid test for a spinal fluid marker, days since surgery, air or low pressure in the head, fever or stiff neck, size of the opening, obesity
 - *AI today:* Early research
@@ -2211,7 +2211,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Allow a CPAP mask the first nights after pituitary or skull base surgery?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Restart CPAP now / Use oxygen by face tent, head up and close monitoring / Use a mouth-only device / Restart after the repair is checked
 - *It depends on:* severity of sleep apnea, spinal fluid leak repaired, nasal packing, oxygen level asleep, opioid use, surgeon's repair method
 - *AI today:* Early research
@@ -2220,7 +2220,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Limit fluids for the week after pituitary surgery to prevent low sodium?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Fluid limit plus a planned sodium test / Planned sodium test without a limit / Drink to thirst when vasopressin is lacking
 - *It depends on:* high urine output from vasopressin lack, sodium at discharge, steroid replacement, age, diuretic use, access to a blood test
 - *AI today:* Early research
@@ -2230,7 +2230,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 When to check sodium after going home from pituitary surgery?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* One test about a week after surgery / Two or more tests over the first two weeks / Test only for symptoms with clear return advice
 - *It depends on:* sodium at discharge, urine output pattern, headache or nausea, fluid limit followed, age, distance to a lab
 - *AI today:* Early research
@@ -2244,7 +2244,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Go ahead today with planned brain or spine surgery when a fever, rash or high glucose turns up?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go ahead as planned / Correct the problem and go later today / Postpone and treat first
 - *It depends on:* temperature and source, skin over the cut site, glucose now, implant planned, speed of decline if delayed, next free date
 - *AI today:* Early research
@@ -2258,7 +2258,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Stop the preventive antiseizure drug early after brain injury or craniotomy with no seizures?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop after the first week / Continue for a longer set course / Continue pending EEG and neurology review
 - *It depends on:* seizure since injury or surgery, days on the drug, cortical bruise or clot, tumor type and site, EEG findings, drug side effects
 - *AI today:* Early research
@@ -2274,7 +2274,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Send a comatose head injury patient straight to a neurosurgical center, or stabilize and scan locally first?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer at once with airway secured / Control bleeding locally, then transfer / Local CT only while transport is coming
 - *It depends on:* pupil change, airway and oxygen, blood pressure and other bleeding, travel time, local CT and surgeon, blood thinner
 - *AI today:* Early research
@@ -2284,7 +2284,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Move an unstable brain injury patient to CT now, or scan at the bedside or wait?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go now with a full transport team / Use a portable scanner / Steady the patient first and go within hours
 - *It depends on:* brain pressure when lying flat, blood pressure and oxygen needs, what the scan would change, portable scanner on site, staff for the trip, time since last scan
 - *AI today:* Early research
@@ -2293,7 +2293,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a sudden high brain pressure reading real or a monitor fault?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as real now and check the monitor at the same time / Re-level, re-zero and straighten the neck first / Replace or add a second monitor
 - *It depends on:* waveform shape, pupils and exam, recent turning or suction, zero level of the sensor, neck position, drain open or closed
 - *AI today:* Early research
@@ -2302,7 +2302,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Limit life support in the first days after a devastating brain injury?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full treatment and reassess / Time-limited trial with set goals / Comfort-focused care
 - *It depends on:* age, Glasgow Coma Scale after resuscitation, pupils, CT findings, sedatives on board, prior wishes
 - *AI today:* Human judgment
@@ -2312,7 +2312,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Share a calculated outcome score with the family in the first days after severe brain injury?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Share it with its wide range of doubt / Describe the outlook without a number / Wait and repeat the exam off sedation
 - *It depends on:* age, coma score after resuscitation, pupils, CT findings, drugs that cloud the exam, wishes for numbers or plain words
 - *AI today:* Validated tools
@@ -2322,7 +2322,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove part of the skull when brain pressure stays high despite full medical treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Large craniectomy / Continue or step up medical treatment / Barbiturate coma
 - *It depends on:* age, pupils, how long and how high pressure has been, CT findings, likely disability, prior wishes
 - *AI today:* Early research
@@ -2332,7 +2332,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which operation first when a patient has both belly bleeding and a brain clot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the belly bleeding first / Both operations at the same time / Brain surgery first when blood pressure holds / Head CT on the way to surgery
 - *It depends on:* blood pressure response to blood, pupil change, CT brain done or not, clot size and shift, two teams present, clotting tests
 - *AI today:* Early research
@@ -2342,7 +2342,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Correct a raised INR or low platelets before placing a brain pressure monitor, or place it now?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Correct first, then place / Place a tissue probe now while correcting / Treat by exam and CT until corrected
 - *It depends on:* INR and cause, platelet count, anticoagulant or antiplatelet drug, viscoelastic clotting test, pupil change, monitor type
 - *AI today:* Early research
@@ -2352,7 +2352,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Start clot-prevention heparin soon after a traumatic brain bleed?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Leg compression devices only for now / Low-molecular-weight heparin / Unfractionated heparin
 - *It depends on:* bleed stability on repeat CT, pressure monitor in place, recent craniotomy, other injuries, immobility, kidney function
 - *AI today:* Validated tools
@@ -2362,7 +2362,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which brain pressure monitor: a drain in the ventricle or a probe in the brain tissue?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drain in the ventricle / Probe in the brain tissue / Both together
 - *It depends on:* ventricle size and shift, need to drain fluid, clotting tests, infection risk, expected days of monitoring, surgeon available to place it
 - *AI today:* Early research
@@ -2372,7 +2372,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Add a brain oxygen probe to pressure monitoring after severe brain injury?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pressure monitoring alone / Add a brain oxygen probe / Add blood flow or pressure regulation testing
 - *It depends on:* coma score, brain pressure and perfusion trend, lung injury, hemoglobin, CT injury pattern, team trained to use it
 - *AI today:* Early research
@@ -2382,7 +2382,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Take out the brain pressure monitor now, or keep it another day?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove it / Keep it while sedation is lightened / Repeat CT, then decide
 - *It depends on:* hours of normal pressure without treatment, exam off sedation, latest CT, days in place, surgery still planned, infection signs
 - *AI today:* Early research
@@ -2392,7 +2392,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment next when brain pressure rises despite sedation and head-up position?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drain spinal fluid / Hypertonic saline / Mannitol / Repeat CT and call surgeon
 - *It depends on:* ventricular drain already in place, blood pressure and perfusion trend, sodium and osmolality, kidney function, pupils or new clot on CT, carbon dioxide level
 - *AI today:* Early research
@@ -2408,7 +2408,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Continue antibiotics for as long as an external brain drain stays in?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Dose at insertion only / Continue until removal / Coated catheter without continued antibiotics
 - *It depends on:* expected drain days, coated catheter, leak at the site, recent brain surgery, resistant germ or C. difficile risk, immune problem
 - *AI today:* Early research
@@ -2418,7 +2418,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is the spinal fluid from a ventricular drain infected or only inflamed?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Start antibiotics and change the drain / Repeat sample and hold treatment / Start antibiotics pending culture
 - *It depends on:* cell count trend, culture and Gram stain, fluid glucose, fever, mental status, blood in fluid, days since placement
 - *AI today:* Early research
@@ -2428,7 +2428,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Add antibiotics into the ventricle when a drain or shunt infection is not clearing?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravenous drug alone / Add ventricular doses / Change the drain and look for pus first
 - *It depends on:* germ and resistance, days of positive cultures, hardware removed or not, ventricle size, kidney function, seizures
 - *AI today:* Early research
@@ -2439,7 +2439,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Put a new shunt in now, or wait longer, after a shunt infection?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Replace after a set number of clean days / Wait for a longer course / Test without drainage to see if a shunt is still needed
 - *It depends on:* germ, days of clean cultures, fluid cell count and protein, still needs drainage, belly infection, drain days so far
 - *AI today:* Early research
@@ -2449,7 +2449,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove an infected shunt fully, or treat with the shunt in place?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Full removal with temporary drain / Bring out the lower end first / Antibiotics with shunt left in
 - *It depends on:* germ, fluid culture trend, shunt dependence, abdominal infection, wound state, surgical risk
 - *AI today:* Early research
@@ -2464,7 +2464,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Send a child with a shunt and new headache and vomiting to emergency now, or to clinic today?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Emergency department with scan now / Ambulance to a neurosurgical center when drowsy / Same-day neurosurgery review when alert and improving
 - *It depends on:* drowsiness, vomiting pattern, pattern in past shunt failures, recent shunt surgery, fever, distance from hospital
 - *AI today:* Early research
@@ -2473,7 +2473,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which first scan for a suspected shunt failure?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Rapid MRI plus shunt X-rays / Low-dose CT plus shunt X-rays / Head ultrasound in a baby with an open soft spot / Straight to surgery when consciousness is falling
 - *It depends on:* drowsiness, age, minutes to rapid MRI, past radiation, valve that MRI can reset, old scans to compare
 - *AI today:* Early research
@@ -2482,7 +2482,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is new headache in a pregnant woman with a shunt from preeclampsia or shunt failure?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Preeclampsia tests and rapid MRI together / Treat severe blood pressure first, then scan / Neurosurgery exam and shunt tap
 - *It depends on:* blood pressure and urine protein, weeks of pregnancy, drowsiness or vomiting, papilledema, old scans, belly pain
 - *AI today:* Early research
@@ -2492,7 +2492,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is the shunt failing when the ventricles look unchanged on the scan?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Tap the shunt / Admit and repeat scan with hourly checks / Explore the shunt in surgery / Measure pressure by monitor
 - *It depends on:* symptom match with past failures, old scans, shunt X-rays, papilledema, valve type, time since last revision
 - *AI today:* Early research
@@ -2501,7 +2501,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Tap the shunt at the bedside when a shunted patient is losing consciousness before surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency tap now / Osmotic drug and straight to surgery / Bedside ventricular drain when the tap is dry
 - *It depends on:* pupils and pulse, minutes to surgeon, reservoir present, blockage above the valve likely, skin over the valve, clotting tests
 - *AI today:* Early research
@@ -2510,7 +2510,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Check the valve setting after every MRI in a person with an adjustable shunt?**
 
-- *When:* Hand over and follow up · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Hand over and follow up · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Check after every MRI / No routine check for a lock-type valve unless symptoms / Skull X-ray to read the setting
 - *It depends on:* valve model and MRI lock, setting before the scan, new headache or gait change, scanner strength, clinic access, past resets
 - *AI today:* Early research
@@ -2524,7 +2524,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Use the stored skull bone, or order a custom plate, when it's time to close the skull?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Use the stored bone / Re-sterilize and use it / Order a custom plate / Delay until infection is cleared
 - *It depends on:* culture of the stored bone, storage time and freezer record, bone broken or shrunken, past infection, size of the gap, child or adult
 - *AI today:* Early research
@@ -2538,7 +2538,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give pneumococcal vaccine to a patient whose skull fracture leaks spinal fluid?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vaccinate before discharge / Vaccinate at follow-up / No dose when records show it is complete
 - *It depends on:* age, past pneumococcal doses, leak stopped or ongoing, immune problem, surgery planned, days since injury
 - *AI today:* Early research
@@ -2547,7 +2547,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a soft lump over a toddler's old skull fracture a growing fracture that needs repair?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* MRI now / Ultrasound, then decide / Surgical repair / Recheck in weeks
 - *It depends on:* age at injury, fracture width at first, weeks since injury, pulsing swelling, seizures or weakness, widening on new image
 - *AI today:* Early research
@@ -2556,7 +2556,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give antibiotics to prevent meningitis when a skull base fracture leaks spinal fluid?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No antibiotics, watch for fever / Antibiotics only around repair / Spinal fluid test and treatment when infection is suspected
 - *It depends on:* days of leak, fever or stiff neck, planned repair, open wound, immune problem, pneumococcal vaccine status
 - *AI today:* Early research
@@ -2566,7 +2566,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Lift a depressed skull fracture in surgery, or treat it without an operation?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wound care without lifting / Early surgery to clean and lift / Leave it when it lies over a venous sinus and watch
 - *It depends on:* depth against bone thickness, open or closed wound, torn brain cover or air inside, site over a venous sinus, visible deformity, brain clot below
 - *AI today:* Early research
@@ -2576,7 +2576,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which step when spinal fluid still drips from the nose or ear days after a skull fracture?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rest and wait a few more days / Lumbar drain / Repair through the nose / Open skull repair
 - *It depends on:* days of leak, nose or ear source, air inside the skull, bone gap on CT, past meningitis, raised brain pressure or blocked flow
 - *AI today:* Early research
@@ -2591,7 +2591,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is breathing failure likely enough to intubate early after a high neck cord injury?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Planned early intubation with the neck protected / ICU watch with repeated breathing measures / Mask or high-flow support with cough assistance
 - *It depends on:* injury level and completeness, vital capacity trend, cough strength, carbon dioxide level, chest injury or pneumonia, long transfer ahead
 - *AI today:* Early research
@@ -2600,7 +2600,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Decompress an acute spinal cord injury within the first day?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery within the first day / Surgery after stabilization / Traction then surgery
 - *It depends on:* injury level and completeness, hours since injury, cord compression on MRI, blood pressure stability, other injuries, age
 - *AI today:* Early research
@@ -2610,7 +2610,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate early for arm-dominant weakness after a fall with a narrow neck canal and no fracture?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Decompression within the first day / Observe and operate if recovery stalls / Pressure support and rehabilitation without surgery
 - *It depends on:* leg and hand strength grade, hours since injury, improving or stalled exam, cord signal and compression, age, blood pressure and lung disease
 - *AI today:* Early research
@@ -2620,7 +2620,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a bullet or fragments from the spine, or treat the wound only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wound care without spine surgery / Bullet removal and decompression / Dural repair or fixation only
 - *It depends on:* complete or partial loss and trend, bullet level, spinal fluid leak, bowel injury on the path, spine stability, lead or movement of the fragment
 - *AI today:* Early research
@@ -2630,7 +2630,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add bone removal from the back when front surgery may leave the injured cord tight?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Front surgery alone / Front surgery plus laminectomy / Laminectomy with ultrasound check of the cord
 - *It depends on:* cord swelling length on MRI, complete or partial loss, canal width, spinal fluid seen around the cord on ultrasound, number of levels, blood loss
 - *AI today:* Early research
@@ -2640,7 +2640,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give high-dose methylprednisolone in the first hours after spinal cord injury?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No steroid / Time-limited infusion after a documented discussion
 - *It depends on:* hours since injury, complete or partial loss, neck or chest level, brain injury, infection or bleeding, diabetes
 - *AI today:* Early research
@@ -2649,7 +2649,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Place a tracheostomy within days of front neck fixation for a high cord injury, or wait?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Tracheostomy within days / Wait for the neck wound to seal / Trial of extubation with cough support
 - *It depends on:* injury level and completeness, cough strength and vital capacity, wound state, days on ventilator, secretions, extubation attempts
 - *AI today:* Early research
@@ -2659,7 +2659,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Raise blood pressure with vasopressors in the first days after spinal cord injury?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Vasopressor to a raised target / Treat low pressure only / Target guided by spinal cord pressure in a trial
 - *It depends on:* injury level, completeness, baseline pressure, heart disease, age, days since injury
 - *AI today:* Early research
@@ -2669,7 +2669,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is a rising level of numbness or weakness days after cord injury reversible?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency MRI / Raise blood pressure and re-examine / Return to surgery for a clot or lost alignment
 - *It depends on:* change in sensory level, blood pressure, breathing strength, new pain, implant or alignment change, clot prevention dose
 - *AI today:* Early research
@@ -2678,7 +2678,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 End the raised blood pressure goal early in the first week after spinal cord injury?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Keep the goal to the planned day / Lower the goal but keep support / Stop now because harm outweighs gain
 - *It depends on:* days since injury, neurologic exam trend, vasopressor dose, heart rhythm or heart strain, cord decompressed, ICU bed need
 - *AI today:* Early research
@@ -2693,7 +2693,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Biopsy a suspected chordoma or bone cancer of the spine locally, or refer first?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Refer to a sarcoma center before biopsy / CT-guided biopsy along the planned path / Urgent decompression with tissue
 - *It depends on:* site and imaging pattern, cord compression, known cancer elsewhere, planned surgical path, tumor center access, pain or instability
 - *AI today:* Early research
@@ -2703,7 +2703,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove or watch a small nerve sheath tumor or meningioma found by chance in the spinal canal?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with MRI / Surgical removal / Radiosurgery when surgery is unsuitable
 - *It depends on:* growth on repeat MRI, cord displacement, gait or bladder signs, age and fitness, neurofibromatosis, tumor site
 - *AI today:* Early research
@@ -2712,7 +2712,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Try full removal of a tumor inside the spinal cord, or only biopsy it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Full removal with nerve monitoring / Biopsy with room made for the cord / Watch with MRI when stable
 - *It depends on:* border with cord on MRI, ependymoma or astrocytoma pattern, walking and strength, lung cancer or inflammatory disease, speed of decline, frozen section
 - *AI today:* Early research
@@ -2726,7 +2726,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain a spinal epidural abscess, or treat with antibiotics alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent surgical drainage / Antibiotics with hourly nerve checks / Needle drainage plus antibiotics
 - *It depends on:* weakness or bladder change, abscess level and length, cord compression, germ found, diabetes, surgical risk
 - *AI today:* Early research
@@ -2736,7 +2736,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate for spinal tuberculosis, or treat with drugs alone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drugs with brace and close checks / Surgery from the back / Surgery from front and back / Drain abscess and continue drugs
 - *It depends on:* weakness and trend, spine angle, abscess size, child still growing, drug resistance, number of vertebrae
 - *AI today:* Early research
@@ -2746,7 +2746,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove spinal implants for infection, or wash out and keep them?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wash out, keep implants and give long antibiotics / Exchange implants / Remove implants once bone has healed
 - *It depends on:* weeks since surgery, bone healed or not, loose screws, germ and biofilm drugs, spine stability, wound and patient fitness
 - *AI today:* Early research
@@ -2755,7 +2755,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Stabilize the spine in vertebral infection, or rely on antibiotics and a brace?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Antibiotics with brace and X-rays / Percutaneous fixation / Clean out the bone with fixation
 - *It depends on:* weakness, spine angle and bone loss, pain on standing, response of inflammation markers, bloodstream infection, surgical risk
 - *AI today:* Early research
@@ -2770,7 +2770,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Get tissue first or operate now for cord compression with no known cancer?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Decompress now and send tissue / Urgent needle biopsy first / Biopsy an easier site and scan the body
 - *It depends on:* walking ability and hours since loss, spine stability, other lesion easier to biopsy, blood protein and tumor marker results, lymphoma or myeloma pattern, bleeding risk
 - *AI today:* Early research
@@ -2779,7 +2779,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is expected survival long enough to justify major spine tumor surgery?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Major decompression and fixation / Smaller procedure plus radiation / Radiation or comfort care alone
 - *It depends on:* tumor type, walking ability, other organ spread, performance status, albumin and blood count, systemic options
 - *AI today:* Validated tools
@@ -2789,7 +2789,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Refer a painful spinal metastasis to a surgeon as unstable before radiation?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical review before radiation / Radiation first / Cement augmentation then radiation
 - *It depends on:* pain with movement, spine level, bone loss type, vertebral collapse, alignment, involvement of rear elements
 - *AI today:* Validated tools
@@ -2799,7 +2799,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Block the tumor blood supply before surgery on a kidney or thyroid spine metastasis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Embolization then surgery within days / Surgery without embolization / Smaller surgery then focused radiation
 - *It depends on:* tumor type, enhancement and flow voids, planned bone removal, speed of weakness, artery feeding the cord, kidney function
 - *AI today:* Early research
@@ -2808,7 +2808,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Decompress the spinal cord before radiation when a metastasis presses on it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery then radiation / Radiation alone / Limited decompression then focused radiation
 - *It depends on:* walking ability and hours since loss, tumor radiation sensitivity, spine stability, expected survival, number of levels, fitness
 - *AI today:* Early research
@@ -2819,7 +2819,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Try for bone fusion when stabilizing a spine metastasis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fixation without bone graft / Fixation with graft in likely long survivors
 - *It depends on:* expected survival, tumor type and drug options, planned radiation, bone defect size, earlier radiation, spine level
 - *AI today:* Early research
@@ -2829,7 +2829,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Use small-incision screws or open surgery for an unstable spine metastasis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Percutaneous screws with or without cement / Open decompression and fixation / Cement alone
 - *It depends on:* cord compression and weakness, collapse and movement pain, bone quality, expected survival, need for early cancer drugs, earlier radiation
 - *AI today:* Early research
@@ -2839,7 +2839,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment when cord compression returns at a spine level already radiated?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgery then focused radiation / Repeat radiation alone / Change cancer drugs with close MRI / Comfort-focused care
 - *It depends on:* earlier dose and months since, walking and pace of decline, stability, tumor type, wound and skin state, drug options and survival
 - *AI today:* Early research
@@ -2849,7 +2849,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Restart cancer drugs and radiation within weeks of spine tumor surgery, or wait for full healing?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Start within a few weeks once the wound is sound / Radiation first then drugs / Wait for full healing or plastic surgery review
 - *It depends on:* wound healing, drug effect on healing, earlier radiation, albumin and steroid dose, leftover tumor near the cord, disease elsewhere
 - *AI today:* Early research
@@ -2864,7 +2864,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Close a spinal dural fistula by surgery or by embolization?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical disconnection / Embolization in the same session as angiogram / Embolization with early surgery if incomplete
 - *It depends on:* artery supplying the cord at the same level, catheter access, walking and bladder decline, earlier failed embolization, fitness for surgery, contrast risk
 - *AI today:* Early research
@@ -2873,7 +2873,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a spinal epidural bleed in a patient on a blood thinner, or reverse and watch?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reverse and operate at once / Reverse and watch with hourly strength checks / Transfer now to a spine center
 - *It depends on:* weakness and hours since onset, improving or worsening exam, bleed length and level, drug and last dose, reason for the drug, fitness
 - *AI today:* Early research
@@ -2882,7 +2882,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Raise blood pressure or drain spinal fluid after a spontaneous spinal cord stroke?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Avoid low pressure and give standard stroke care / Raise pressure with drugs / Raise pressure plus lumbar drain
 - *It depends on:* hours since onset, starting blood pressure, aortic disease, heart disease, blood thinner use, degree of weakness
 - *AI today:* Early research
@@ -2896,7 +2896,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Does this spine operation need live nerve monitoring?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Book full monitoring / Book muscle signals only / Go ahead without monitoring / Move the case to a date with monitoring
 - *It depends on:* cord compression on MRI, deformity correction, upper back or neck level, existing nerve loss, technologist available, pacemaker or seizure history
 - *AI today:* Early research
@@ -2906,7 +2906,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repeat the spine level X-ray before removing bone?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go on from the first image / Repeat the image with a marker on bone / Use 3D imaging or navigation / Ask a second reader before cutting
 - *It depends on:* extra or fused vertebrae on scans, marker position clear, obesity or poor image, change in exposure since the first film, upper back level, radiologist or second surgeon available
 - *AI today:* Early research
@@ -2920,7 +2920,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Which spine referrals see the surgeon first, and which see a therapist or pain clinic first?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Surgeon this week / Surgeon in turn / Therapist or spine nurse first / Return with advice
 - *It depends on:* weakness or walking trouble, bladder change, cord pressure on MRI, weeks of treatment tried, cancer or infection history, patient wants surgery
 - *AI today:* Early research
@@ -2929,7 +2929,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟦 Does the file meet the insurer's rules for neck or back fusion?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Send the request now / Ask the clinic for the missing record / Ask for an urgent review / Change the plan with the surgeon
 - *It depends on:* diagnosis, weeks of therapy recorded, imaging date and finding, smoking status, weakness or instability recorded, procedure code
 - *AI today:* Early research
@@ -2943,7 +2943,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repeat catheter angiography after a subarachnoid hemorrhage with a normal first angiogram?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat catheter angiogram in about a week / No repeat for a typical blood pattern around the midbrain / MRI of brain and spine
 - *It depends on:* blood pattern on CT, quality of the first angiogram, vessel spasm or clot hiding a segment, days since the bleed, neck or back pain, kidney function
 - *AI today:* Early research
@@ -2954,7 +2954,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is the risk of delayed brain ischemia low enough to leave ICU early after aneurysm repair?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Stay in ICU through the high-risk days / Step-down bed with frequent nerve checks / Ward bed with a clear plan to return
 - *It depends on:* clinical grade, amount of blood on first CT, days since the bleed, artery ultrasound trend, ventricular drain in place, sodium and fluid balance
 - *AI today:* Validated tools
@@ -2965,7 +2965,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Clip and remove the clot together when a ruptured aneurysm causes a large brain clot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clip and remove the clot at once / Coil first, then remove the clot / Add skull bone removal for swelling / Comfort-focused care
 - *It depends on:* midline shift, pupil change, clot size and site, aneurysm site on CT angiogram, time to the operating room, age and prior function
 - *AI today:* Early research
@@ -2975,7 +2975,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Clip or coil a ruptured brain aneurysm?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Coil / Surgical clip / Coil with balloon or other device support
 - *It depends on:* age, aneurysm neck and site, clinical grade, brain clot needing removal, need for antiplatelet drugs, local skill
 - *AI today:* Early research
@@ -2985,7 +2985,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Place a ventricular drain in a drowsy patient with a ruptured aneurysm before it is secured?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ventricular drain now / Watch with repeat CT / Secure the aneurysm first then drain
 - *It depends on:* alertness and clinical grade, ventricle size, blood in the ventricles, time to aneurysm repair, antiplatelet or anticoagulant use, rebleeding risk
 - *AI today:* Early research
@@ -2995,7 +2995,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repair a ruptured aneurysm tonight, or first thing in the morning?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repair tonight / First case in the morning with tight blood pressure control / Transfer tonight
 - *It depends on:* hours since the bleed, repeat bleeding or falling alertness, blood pressure control, aneurysm size, team on call, transfer time
 - *AI today:* Early research
@@ -3005,7 +3005,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Repair the aneurysm in a deeply comatose or very old patient, or give comfort care?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Drain fluid and stabilize, then decide / Early repair / Comfort-focused care
 - *It depends on:* change after ventricular drainage, pupils and brainstem reflexes, age, function before, clot or swelling on CT, prior wishes
 - *AI today:* Human judgment
@@ -3015,7 +3015,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Treat vessel spasm from inside the arteries when raised blood pressure isn't enough?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Balloon widening / Drug infusion into the artery / Both together / Continue raised blood pressure and rescan
 - *It depends on:* new weakness or speech loss, hours since onset, site of narrowing, perfusion scan, stroke already on CT, heart strain from vasopressors
 - *AI today:* Early research
@@ -3025,7 +3025,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Give a short course of tranexamic acid when repair of a ruptured aneurysm must wait?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No tranexamic acid, control blood pressure and speed up repair or transfer / No tranexamic acid, control blood pressure and monitor closely until the delayed repair / Short course stopped before repair
 - *It depends on:* hours since the bleed, hours until repair, past clot or recent stent, seizures, repeat bleeding, kidney function
 - *AI today:* Early research
@@ -3035,7 +3035,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Lower high blood pressure before a ruptured aneurysm is repaired, or leave it?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Treat pain and recheck before adding a drug / Gentle infusion with close arterial pressure checks / Leave it until raised brain pressure is relieved
 - *It depends on:* current and usual blood pressure, alertness and likely brain pressure, hours until repair, pain or vomiting, pressure swings, heart or kidney disease
 - *AI today:* Early research
@@ -3045,7 +3045,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Clamp the ventricular drain early, wean it slowly, or place a permanent shunt?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early clamp trial / Stepwise wean / Reopen and retry in days / Permanent shunt
 - *It depends on:* daily drainage, pressure and alertness with the drain clamped, ventricle size, blood in fluid, days in place, infection signs
 - *AI today:* Early research
@@ -3055,7 +3055,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Is new confusion days after an aneurysm bleed due to narrowed brain arteries?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* Head CT with CT angiogram and perfusion now / Raise blood pressure at once, then scan / Open or place a ventricular drain / EEG, sodium and infection tests
 - *It depends on:* day after bleed, focal weakness, transcranial Doppler trend, sodium, ventricle size, seizures or fever
 - *AI today:* Early research
@@ -3065,7 +3065,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 How often, and until which day, to keep scanning brain vessel flow after an aneurysm bleed?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Scan every day / Scan on alternate days / Stop and follow the exam / Swap to CT angiography
 - *It depends on:* days since the bleed, amount of blood on CT, last flow speeds, exam possible or sedated, skull window quality, technologist cover
 - *AI today:* Early research
@@ -3080,7 +3080,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Start an abuse workup for an infant with a subdural hematoma?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Full abuse workup and child protection report / Bleeding and metabolic tests alongside abuse workup / Medical follow-up only when a clear accident explains it
 - *It depends on:* history offered, retinal bleeding, other fractures or bruises, clotting tests, birth history, siblings at home
 - *AI today:* Early research
@@ -3089,7 +3089,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Call neurosurgery now for a possible subdural hematoma flagged on head CT?**
 
-- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Diagnose · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Open the scan and call now / Get urgent radiologist read first / Compare with old CT and repeat
 - *It depends on:* drowsiness or pupil change, clot thickness, midline shift, prior CT, anticoagulant use, brain shrinkage or artifact
 - *AI today:* Authorized product, such as Rapid SDH
@@ -3098,7 +3098,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Add middle meningeal artery embolization to drainage of a chronic subdural hematoma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drainage alone / Drainage plus embolization / Embolization later if it recurs
 - *It depends on:* clot thickness, recurrence, blood thinner need, vessel anatomy near the eye artery, kidney function, age
 - *AI today:* Early research
@@ -3109,7 +3109,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Drain an infant's subdural collection, or watch head growth and soft spot?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat imaging / Needle tap through the soft spot / Temporary outside drain / Shunt to the belly
 - *It depends on:* seizures or drowsiness, bulging soft spot, head growth curve, fresh blood or old fluid, suspected abuse, anemia
 - *AI today:* Early research
@@ -3118,7 +3118,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Give dexamethasone for a chronic subdural hematoma when surgery is refused or too risky?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* No steroid, watch with repeat CT / Artery embolization / Short steroid course with glucose checks / Bedside drainage under local anesthetic
 - *It depends on:* weakness or confusion, clot thickness, diabetes, infection risk, blood thinner stopped, access to artery embolization
 - *AI today:* Early research
@@ -3128,7 +3128,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate now on an acute subdural hematoma in an awake patient, or watch closely?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Open surgery now / ICU watch with early repeat CT / Watch now and drain later once the clot liquefies
 - *It depends on:* clot thickness, midline shift, alertness trend, blood thinner, brain shrinkage, other brain injury
 - *AI today:* Early research
@@ -3138,7 +3138,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a chronic subdural hematoma in an older adult with mild symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop or reverse blood thinner and watch with repeat CT / Burr hole drainage / Burr hole drainage plus artery embolization / Middle meningeal artery embolization with close watch
 - *It depends on:* clot thickness against device label limit, midline shift, weakness or confusion, frailty, blood thinner and reason for it, brain shrinkage
 - *AI today:* Early research
@@ -3148,7 +3148,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a comatose older adult with an acute subdural hematoma and fixed pupils, or focus on comfort?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Emergency surgery / Surgery as a time-limited trial / Comfort-focused care
 - *It depends on:* minutes since pupils changed, response to osmotic drug, frailty and prior function, blood thinner reversed, known wishes, other injuries
 - *AI today:* Human judgment
@@ -3158,7 +3158,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Continue or stop low-dose aspirin around drainage of a chronic subdural hematoma?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop, then restart after surgery / Continue through surgery / Cardiology advice first for a recent stent
 - *It depends on:* reason for aspirin, months since stent or stroke, planned operation, second blood thinner, clot size, platelet count
 - *AI today:* Early research
@@ -3168,7 +3168,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Put the bone back or leave it out after removing an acute subdural hematoma?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Put the bone back / Leave the bone out / Fix the bone loosely so it can lift
 - *It depends on:* brain swelling at the end of surgery, pupils before surgery, other brain bruises, age, wound risk, later skull repair needed
 - *AI today:* Early research
@@ -3178,7 +3178,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which way to drain a chronic subdural hematoma: burr holes, bedside twist drill or small open flap?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Burr holes / Bedside twist drill / Small craniotomy
 - *It depends on:* clot walls and layers on CT, fitness for general anesthesia, blood thinner, urgency, earlier drainage, clot thickness
 - *AI today:* Early research
@@ -3188,7 +3188,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which next step when a chronic subdural hematoma comes back after drainage?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat drainage / Repeat drainage plus artery embolization / Artery embolization alone / Open surgery to remove clot walls
 - *It depends on:* symptoms, clot thickness and layers, days since surgery, blood thinner restarted, vessel anatomy near the eye artery, frailty
 - *AI today:* Early research
@@ -3198,7 +3198,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Restart a blood thinner after a chronic subdural hematoma was drained?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart after a clear repeat CT / Restart later / Stop for good / Left atrial appendage closure
 - *It depends on:* reason for drug, stroke risk score, mechanical valve or stent, leftover clot, falls, days since surgery
 - *AI today:* Early research
@@ -3213,7 +3213,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Image the spine of a newborn with a dimple or skin mark over the lower back?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* No imaging / Spine ultrasound / Spine MRI
 - *It depends on:* dimple position and depth, hair patch or fatty lump, skin tag or birthmark, leg or foot findings, anal or urinary anomaly, age under 3 months
 - *AI today:* Early research
@@ -3222,7 +3222,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on an adult with a tethered cord when pain is the only symptom?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pain treatment and watch / Release the cord / Shorten the spine by removing bone when repeat release is risky
 - *It depends on:* leg or back pain pattern, bladder testing, strength, fatty lesion type, disc or joint disease as another cause, past surgery
 - *AI today:* Early research
@@ -3231,7 +3231,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Release a low-lying or fatty tethered cord in a child with no symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Watch with scheduled bladder tests and examinations / Release the cord now
 - *It depends on:* bladder test results, leg strength and foot shape, type of fatty lesion, level of the cord tip, cyst in the cord, age
 - *AI today:* Early research
@@ -3240,7 +3240,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Release the cord again when a child with repaired spina bifida loses function?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Shunt check, then release / Release now / Watch with repeat testing / Remove a cyst found at the repair site
 - *It depends on:* gait and strength trend, bladder testing change, shunt working, cyst or cavity on MRI, scoliosis progress, earlier releases
 - *AI today:* Early research
@@ -3250,7 +3250,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Remove a skin tract over a baby's spine early, before any infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early planned removal / Treat infection, then remove / No surgery for a simple low dimple
 - *It depends on:* tract above the buttock crease, MRI link to the spinal canal, drainage or redness, past meningitis, cyst inside, age
 - *AI today:* Early research
@@ -3264,7 +3264,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a thoracic disc herniation that touches the spinal cord, or watch it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat exams and MRI / Removal from the back or side / Removal through the chest
 - *It depends on:* leg stiffness or gait change, bladder change, cord signal on MRI, calcium and size on CT, central or side position, lung disease and fitness
 - *AI today:* Early research
@@ -3278,7 +3278,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Add MRI to CT for a lower spine fracture without nerve damage?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT with upright X-rays only / MRI of the injured levels / Whole-spine MRI
 - *It depends on:* gap or tenderness between spinous processes, vertebral wedging, fracture pattern on CT, reliable exam, choice between brace and surgery, stiff fused spine
 - *AI today:* Early research
@@ -3287,7 +3287,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Brace or fix a seat-belt type flexion injury of the spine?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Brace molded in extension / Percutaneous screws without fusion / Open fixation and fusion
 - *It depends on:* bone or ligament path of injury, age, spine angle, abdominal injury, body size and skin for bracing, nerve deficit
 - *AI today:* Early research
@@ -3296,7 +3296,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Fix an unstable spine fracture early in a patient with several severe injuries?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Full fixation in the first days / Short percutaneous fixation then later completion / Bed rest precautions until stable
 - *It depends on:* cord deficit, lactate and blood pressure, lung injury, brain injury and pressure, clotting, expected surgery length
 - *AI today:* Early research
@@ -3306,7 +3306,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Operate on a burst fracture with no nerve damage, or treat without surgery?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early walking without brace / Brace / Screw fixation
 - *It depends on:* fracture shape, ligament injury, canal narrowing, pain on standing, other injuries, bone quality
 - *AI today:* Validated tools
@@ -3315,7 +3315,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Get a spine fracture patient out of bed before the brace or standing X-ray is ready?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Get up now without a brace / Wait for the brace and then get up / Get up in the brace and X-ray standing before walking far
 - *It depends on:* fracture stability on CT, fixed by surgery or not, pain on rolling, new leg symptoms, hours until the brace arrives, lung or clot risk in bed
 - *AI today:* Early research
@@ -3330,7 +3330,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 Refer trigeminal neuralgia for surgery now, or try another drug first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Refer now while adjusting drugs / Try a second drug before referral / Admit for uncontrolled pain and dehydration
 - *It depends on:* drugs tried and side effects, weight loss or poor eating, artery contact on MRI, multiple sclerosis or tumor, age and fitness, patient wish
 - *AI today:* Early research
@@ -3339,7 +3339,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which procedure for trigeminal neuralgia that drugs no longer control?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Microvascular decompression / Radiosurgery / Needle procedure on the nerve / No procedure and another drug plan
 - *It depends on:* age, fitness for open surgery, artery contact on MRI, multiple sclerosis or tumor, pain type, numbness tolerance
 - *AI today:* Early research
@@ -3348,7 +3348,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Which treatment when trigeminal pain comes back after a procedure?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* Restart or change drugs / Repeat decompression / Radiosurgery / Needle procedure
 - *It depends on:* first procedure and months of relief, facial numbness, new MRI for artery contact or slipped padding, multiple sclerosis, age, hearing
 - *AI today:* Early research
@@ -3362,7 +3362,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🔺 Judge a phoned wound problem after brain or spine surgery by photo, or bring the patient in today?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bring in today / Judge by photo and call back tomorrow / Move the clinic visit to this week
 - *It depends on:* clear fluid or pus, fever, days since surgery, implant or shunt, headache or new weakness, photo quality
 - *AI today:* Early research
@@ -3371,7 +3371,7 @@ AI could help a physician with 314 of these. The other 7 rest on human judgment.
 
 **🟡 When, and by whom, should scalp or back staples come out?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Clinic nurse on the standard day / Family doctor or home nurse nearer home / Leave in longer and recheck
 - *It depends on:* days since surgery, radiation or steroids, repeat operation through the same cut, diabetes or poor nutrition, edges closed, distance to clinic
 - *AI today:* Early research

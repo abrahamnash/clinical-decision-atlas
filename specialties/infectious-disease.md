@@ -17,7 +17,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Send home a stable patient with suspected tuberculosis, or keep in isolation until tests return?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with a health department plan / Hospital airborne isolation / Supervised housing with isolation
 - *It depends on:* cough and sputum smear, young children at home, weak immunity at home, housing, health department plan, treatment started
 - *AI today:* Human judgment
@@ -27,7 +27,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add dexamethasone for tuberculous meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add dexamethasone with a taper / tuberculosis drugs without steroid / start, then stop if another cause is found
 - *It depends on:* HIV status and CD4 count, consciousness, spinal fluid findings, other fungal or bacterial cause, hepatitis B or strongyloides risk, brain swelling or mass on imaging
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Include pyrazinamide in tuberculosis treatment during pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard four drugs including pyrazinamide for six months / three drugs without pyrazinamide for nine months / specialist individual regimen for resistance
 - *It depends on:* severity and site of disease, HIV status, drug resistance results, liver tests, weeks of pregnancy, patient's view of uncertain safety data
 - *AI today:* Early research
@@ -47,7 +47,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start tuberculosis treatment before the diagnosis is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start four-drug treatment / await culture / bronchoscopy or biopsy first
 - *It depends on:* chest imaging, molecular test, sputum smear, severity, HIV status, exposure history
 - *AI today:* Early research
@@ -57,7 +57,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat a child's tuberculosis for four or six months?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* four-month regimen / six-month regimen / longer regimen for brain or bone disease / resistant-disease regimen with expert help
 - *It depends on:* disease confined to one lobe or lymph node, cavities, smear result, age, brain or bone disease, exposure to resistant tuberculosis
 - *AI today:* Early research
@@ -67,7 +67,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which regimen for lung tuberculosis: 4-month, 6-month or one for resistant disease?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard 6-month regimen / 4-month rifapentine-moxifloxacin regimen / 6-month all-oral regimen for rifampin resistance / longer individual regimen for resistance
 - *It depends on:* rifampin resistance on molecular test, fluoroquinolone resistance, HIV status and CD4 count, pregnancy, disease outside the lung, age
 - *AI today:* Early research
@@ -77,7 +77,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which regimen when tuberculosis is resistant to isoniazid but not rifampin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* rifampin, ethambutol and pyrazinamide plus a later fluoroquinolone / the same with a shorter pyrazinamide phase / rifampin, ethambutol and pyrazinamide without a fluoroquinolone
 - *It depends on:* full susceptibility results, fluoroquinolone resistance, cavities, liver disease, QT interval, pregnancy
 - *AI today:* Early research
@@ -87,7 +87,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Extend tuberculosis treatment beyond six months for spine, brain or slow-responding disease?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop at six months / extend to nine months / extend to about twelve months for brain or spine disease
 - *It depends on:* site of disease, cavity and culture at two months, implants or undrained pus, HIV status, clinical response, drugs left out of the regimen
 - *AI today:* Early research
@@ -97,7 +97,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Restart or continue tuberculosis treatment after missed doses?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue and add the missed doses / restart from the beginning / repeat cultures and resistance tests, then decide
 - *It depends on:* phase of treatment, days and doses missed, smear and culture status, drug resistance results, HIV status, reason for the gap
 - *AI today:* Early research
@@ -107,7 +107,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Lower or stop linezolid in a resistant tuberculosis regimen when nerve or blood toxicity starts?**
 
-- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Monitor · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* continue with closer checks / lower the dose or pause / stop linezolid and finish with the other drugs / change to a longer individual regimen
 - *It depends on:* weeks of treatment done, numbness or vision change, hemoglobin and platelet trend, culture conversion, other active drugs left, linezolid blood level
 - *AI today:* Early research
@@ -117,7 +117,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop tuberculosis drugs when liver enzymes rise during treatment?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue and recheck / stop all liver-toxic drugs / switch to liver-sparing regimen / restart one at a time
 - *It depends on:* enzyme level, symptoms, bilirubin, baseline liver disease, alcohol, disease severity
 - *AI today:* Early research
@@ -127,7 +127,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Release a tuberculosis patient from airborne isolation?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* end isolation / home isolation with public health support / remain in airborne room
 - *It depends on:* smear or molecular results, days of effective treatment, clinical response, drug resistance, home contacts under 5
 - *AI today:* Early research
@@ -142,7 +142,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Take blood cultures from a feverish ward patient now, sample the likely source, or do both?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* two blood culture sets now / two blood culture sets plus the likely source, before antibiotics when this causes no harmful delay / culture the likely source only / no cultures, examine and recheck soon
 - *It depends on:* shaking chills or low blood pressure, likely infection site, central line or heart device, weak immunity, cultures already taken, antibiotics about to start
 - *AI today:* Validated tools
@@ -152,7 +152,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is this emergency department adult with suspected acute infection bacterial, viral or neither?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* start antibiotics / withhold antibiotics and observe / repeat assessment in hours
 - *It depends on:* host-response test scores, symptom pattern, vital signs, white cell count, viral swab, immune status
 - *AI today:* Authorized product, such as TriVerity
@@ -166,7 +166,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give preventive azithromycin for Mycobacterium avium when the CD4 count is below 50?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no preventive drug when HIV treatment starts at once / give azithromycin until the virus is suppressed / take blood cultures for active disease first
 - *It depends on:* HIV drugs starting now or delayed, viral suppression, active disease excluded, QT interval, drug interactions
 - *AI today:* Early research
@@ -176,7 +176,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add eye injections to whole-body treatment for cytomegalovirus retinitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral valganciclovir alone / eye injections plus valganciclovir / intravenous ganciclovir with or without eye injections
 - *It depends on:* distance of damage from the macula or optic nerve, vision, other eye, neutrophil count, eGFR, time since HIV drugs started
 - *AI today:* Early research
@@ -186,7 +186,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give steroids for an immune flare after starting HIV drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat the infection and watch / anti-inflammatory drug or drainage / steroid course while HIV drugs continue / rule out resistance or a new infection first
 - *It depends on:* infection behind the flare, brain or airway involvement, drug resistance or new infection excluded, Kaposi sarcoma, time since starting, hepatitis B or strongyloides risk
 - *AI today:* Early research
@@ -195,7 +195,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat for brain toxoplasmosis first, or biopsy, when advanced HIV and a brain mass are found?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat for toxoplasmosis and repeat imaging in about two weeks / spinal fluid tests first if safe / early brain biopsy
 - *It depends on:* toxoplasma antibody, CD4 count, preventive drug use, single or several lesions on MRI, Epstein-Barr DNA in spinal fluid, brain swelling
 - *AI today:* Early research
@@ -204,7 +204,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Use HIV drugs alone or add chemotherapy for Kaposi sarcoma?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* HIV drugs alone / HIV drugs plus local treatment / HIV drugs plus liposomal doxorubicin or paclitaxel
 - *It depends on:* lung or gut involvement, swelling or pain, pace of growth, CD4 count, months on HIV drugs, heart function
 - *AI today:* Early research
@@ -213,7 +213,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop Pneumocystis prevention when HIV is suppressed but the CD4 count stays at 100 to 200?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop now with CD4 checks / continue until the count passes 200 for months / change to a better tolerated drug
 - *It depends on:* months of viral suppression, CD4 count trend, past Pneumocystis pneumonia, toxoplasma antibody, side effects of the drug, adherence
 - *AI today:* Early research
@@ -228,7 +228,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Restart antibiotics in an ICU patient when fever returns soon after they were stopped?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* culture and re-image before any antibiotic / restart the earlier drug / start broader drugs after cultures / stop another drug causing the fever
 - *It depends on:* blood pressure and lactate, original infection site, undrained collection, new line or drug, neutrophil count, days since stopping
 - *AI today:* Early research
@@ -238,7 +238,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop broad antibiotics at 48 hours when cultures are negative but the source is unclear?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and observe / narrow to likely source / continue and search further
 - *It depends on:* clinical trend, antibiotics before cultures, neutropenia, alternative diagnosis, procalcitonin trend, shock
 - *AI today:* Early research
@@ -248,7 +248,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop metronidazole when the patient already receives a drug that covers anaerobes?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop metronidazole / keep it for C. difficile or amebic infection / stop the broad drug and use ceftriaxone plus metronidazole
 - *It depends on:* current antibiotic, C. difficile infection, brain abscess, amebic infection, planned narrowing, nerve symptoms
 - *AI today:* Early research
@@ -257,7 +257,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Call the prescriber about this antibiotic order today, or leave it alone?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* call now to change a drug that misses the organism / advise narrowing or stopping on rounds / suggest a specialist consult / leave it and recheck tomorrow
 - *It depends on:* culture and rapid test results, organism not covered by current drug, days of treatment, infection site, kidney function, specialist already involved
 - *AI today:* Early research
@@ -267,7 +267,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop the second drug in double gram-negative cover once sensitivities are back?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop the second drug / Keep both for a set time and review / Change to a different single drug
 - *It depends on:* organism, sensitivity report, how stable the patient is, infection site, kidney function, neutrophil count
 - *AI today:* Early research
@@ -281,7 +281,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Release a restricted antibiotic tonight, or first get approval from the infection team?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Release now and review in the morning / Release one dose while calling / Call before release and offer a stocked alternative
 - *It depends on:* how sick the patient is, past resistant germs, allergies, suspected source, other drugs available, time to reach the approver
 - *AI today:* Early research
@@ -290,7 +290,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which patients on antibiotics get a stewardship review today when the team can't review all?**
 
-- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Monitor · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Review today with a call to the prescriber / Leave a chart note only / Recheck tomorrow
 - *It depends on:* drug breadth, days on treatment, culture results, kidney function, overlapping drugs, ward pharmacist cover
 - *AI today:* Early research
@@ -304,7 +304,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Get a head CT before lumbar puncture in suspected meningitis?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* puncture now without CT / antibiotics then CT then puncture / defer puncture
 - *It depends on:* focal deficit, reduced consciousness, new seizure, papilledema, immune suppression, bleeding risk
 - *AI today:* Validated tools
@@ -315,7 +315,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add ampicillin for Listeria in suspected bacterial meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add ampicillin now / trimethoprim-sulfamethoxazole instead for severe allergy / standard drugs without Listeria cover
 - *It depends on:* age over 50 or newborn, pregnancy, steroids or other immune drugs, alcohol use or cirrhosis, food outbreak, penicillin allergy
 - *AI today:* Early research
@@ -325,7 +325,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give, continue or stop dexamethasone with antibiotics for suspected bacterial meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give with first antibiotic dose / continue full course / stop once organism known
 - *It depends on:* age, organism found, antibiotic doses already given, immune status, setting
 - *AI today:* Early research
@@ -335,7 +335,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Repeat the lumbar puncture after two days of meningitis treatment?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat now / no repeat when improving / brain scan first
 - *It depends on:* clinical response, resistant pneumococcus, dexamethasone given, gram-negative or shunt infection, raised pressure signs, blood thinner
 - *AI today:* Early research
@@ -345,7 +345,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop meningitis antibiotics when the spinal fluid panel is negative but antibiotics came first?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and observe / continue until cultures finish / complete a full course for likely treated bacterial infection
 - *It depends on:* hours of antibiotics before puncture, cell count and glucose, blood culture, virus found, organisms the panel misses, recent brain surgery
 - *AI today:* Early research
@@ -360,7 +360,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Offer doxycycline after sex to prevent bacterial sexually transmitted infection?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* offer with regular testing / do not offer / discuss benefit and resistance risk, then decide together where evidence is thin
 - *It depends on:* sexual behavior, infection in past year, gender and anatomy, pregnancy, drug intolerance, resistance concern
 - *AI today:* Early research
@@ -375,7 +375,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give antibiotics for bone infection under a pressure ulcer when no flap surgery is planned?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* wound care and pressure relief without antibiotics / short course for skin infection only / full course after bone removal and closure plan
 - *It depends on:* sepsis or spreading skin infection, abscess, bone sample result, blood supply and nutrition, ability to relieve pressure, goals of care
 - *AI today:* Early research
@@ -386,7 +386,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use oral instead of intravenous antibiotics for bone or joint infection in an adult?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral after about the first week / intravenous throughout / long-acting injection
 - *It depends on:* susceptibility to a well-absorbed drug, bloodstream infection, dead bone removed, implant in place, absorption and interactions, adherence
 - *AI today:* Early research
@@ -401,7 +401,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Hold antibiotics until a brain abscess is aspirated, or start them now?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now after blood cultures / hold until aspiration within a day when stable / start now and aspirate later for a small or deep abscess
 - *It depends on:* sepsis or meningitis signs, consciousness and mass effect, hours until neurosurgery, abscess size and site, blood culture result, immune suppression
 - *AI today:* Early research
@@ -411,7 +411,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add fungal, Nocardia or toxoplasma treatment for a brain abscess after organ or stem cell transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* voriconazole plus high-dose trimethoprim-sulfamethoxazole added now / antibacterial drugs until an urgent sample / treat lung biopsy result
 - *It depends on:* lung nodules, time since transplant, preventive drugs taken, toxoplasma antibodies, blood fungal markers, time to brain sample
 - *AI today:* Early research
@@ -420,7 +420,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first antibiotics for a brain abscess, by likely source?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ceftriaxone plus metronidazole / add resistant staph cover / antipseudomonal drug plus resistant staph cover after surgery
 - *It depends on:* tooth, sinus or ear disease, recent brain surgery or trauma, heart valve or shunt inside the heart, resistant staph risk, kidney function, seizure history
 - *AI today:* Early research
@@ -430,7 +430,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Change a brain abscess from intravenous to oral drugs, or stop, when the scan still shows a ring?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue intravenously and rescan / oral switch once shrinking / stop at the planned end despite a faint ring
 - *It depends on:* weeks treated, abscess drained, size trend on scans, symptoms and seizures, oral drug that reaches the brain, organism
 - *AI today:* Early research
@@ -445,7 +445,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use an antimicrobial lock to prevent another bloodstream infection from a long-term line?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* better line care alone / taurolidine-heparin lock for hemodialysis / ethanol or antibiotic lock / change to another access
 - *It depends on:* past line infections, hemodialysis or home nutrition or chemotherapy, line care technique, heparin allergy, fistula plan, product access
 - *AI today:* Early research
@@ -455,7 +455,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Remove the central line or try to save it when blood cultures are positive?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* remove now / keep with antibiotic lock therapy / exchange over a wire
 - *It depends on:* organism, shock, line type, tunnel infection, other access options, persistent positive cultures
 - *AI today:* Early research
@@ -465,7 +465,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 When to put in a new long-term line after an infected line comes out?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for negative repeat cultures / temporary line or tablets during a line-free break / same-day new site for vital access
 - *It depends on:* repeat blood cultures, fever and blood pressure, organism, need for vital drugs or dialysis, other vein options, echo result
 - *AI today:* Early research
@@ -475,7 +475,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat an infected vein clot after line removal with antibiotics alone, or add a blood thinner?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* weeks of intravenous antibiotics alone / antibiotics plus anticoagulant / surgical vein removal when still septic
 - *It depends on:* organism, days of positive cultures, clot site and size, lung emboli, bleeding risk and platelets, pus in the vein
 - *AI today:* Early research
@@ -490,7 +490,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Extend doxycycline to three weeks for bowel chlamydia with bleeding, pain or ulcers?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* three-week course now / one-week course / send type-specific testing and start the three-week course
 - *It depends on:* bloody discharge, ulcers or swollen groin nodes, HIV status, type-specific chlamydia test access, herpes and syphilis tests, pregnancy
 - *AI today:* Early research
@@ -500,7 +500,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use doxycycline or single-dose azithromycin for chlamydia?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* doxycycline for a week / single-dose azithromycin / levofloxacin if neither can be used
 - *It depends on:* pregnancy, rectal infection or exposure, likelihood of finishing a week of pills, allergy, breastfeeding, other infections present
 - *AI today:* Early research
@@ -510,7 +510,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for confirmed Mycoplasma genitalium?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* doxycycline then moxifloxacin / doxycycline then azithromycin if macrolide-sensitive / specialist advice on minocycline after moxifloxacin failure / no treatment if found without symptoms
 - *It depends on:* macrolide resistance test, earlier azithromycin or moxifloxacin, pregnancy, QT interval, tendon or aneurysm risk, pelvic infection
 - *AI today:* Early research
@@ -520,7 +520,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when trichomonas persists after treatment?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat the standard course and treat partners / longer high-dose metronidazole or tinidazole / send resistance testing to CDC / desensitize for true allergy
 - *It depends on:* re-exposure to untreated partner, doses missed, single dose or week-long course used, HIV status, metronidazole allergy, pregnancy
 - *AI today:* Early research
@@ -530,7 +530,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when urethral symptoms persist after doxycycline?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* confirm inflammation, then test for Mycoplasma genitalium and trichomonas / repeat treatment for re-exposure or missed doses / reassure when no inflammation is found / refer to urology
 - *It depends on:* visible discharge or white cells on smear, doses missed, re-exposure to untreated partner, sex with women, Mycoplasma genitalium test, urinary or prostate symptoms
 - *AI today:* Early research
@@ -545,7 +545,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give oral vancomycin to prevent C. difficile relapse during a new antibiotic course?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give during and shortly after the antibiotic / no prevention and watch / choose a lower-risk antibiotic instead
 - *It depends on:* number and date of past episodes, new antibiotic and its length, age, immune status, resistant enterococcus carriage
 - *AI today:* Early research
@@ -555,7 +555,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Does a positive C. difficile gene test with a negative toxin test need treatment?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat / observe as carrier / retest or look for another cause
 - *It depends on:* stool frequency, laxative use, white cell count, recent antibiotics, prior episodes, colon dilation
 - *AI today:* Early research
@@ -565,7 +565,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat a child under 2 whose stool test is positive for C. difficile?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* do not treat and look for another cause / treat only with severe or gut-disease risk / repeat with a toxin test
 - *It depends on:* age in months, bowel disease or Hirschsprung disease, recent antibiotics, other germs found, blood in stool, colon dilation
 - *AI today:* Early research
@@ -575,7 +575,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is relapse likely enough after a first C. difficile infection to choose the longer fidaxomicin plan?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* standard course with relapse advice / extended-pulsed fidaxomicin / standard course plus a planned review in the weeks after
 - *It depends on:* age over 65, weak immunity, severity, other antibiotics that must continue, kidney disease, cost and coverage
 - *AI today:* Early research
@@ -584,7 +584,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add microbiome therapy after repeat C. difficile infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard course only / extended or tapered course / add an approved microbiome product after antibiotics / conventional fecal transplant when immune suppression is mild or moderate
 - *It depends on:* number of recurrences, age, degree of immune suppression, ongoing antibiotics, severity, cost and access
 - *AI today:* Early research
@@ -595,7 +595,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which added treatment when severe C. difficile infection is not improving on vancomycin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* IV metronidazole plus rectal vancomycin / conventional fecal transplant / tigecycline / colon surgery
 - *It depends on:* shock, ileus, colon dilation, white cells and lactate, days of treatment, access to screened donor stool
 - *AI today:* Early research
@@ -605,7 +605,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which antibiotic plan for a first recurrence of C. difficile infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fidaxomicin standard course / fidaxomicin extended-pulsed course / vancomycin taper and pulse / standard vancomycin after earlier metronidazole
 - *It depends on:* drug used last time, weeks since treatment ended, age, immune status, ongoing antibiotics, cost and insurance
 - *AI today:* Early research
@@ -616,7 +616,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for a first episode of C. difficile infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fidaxomicin / oral vancomycin / oral vancomycin plus IV metronidazole with surgical review
 - *It depends on:* white cell count, creatinine, age, immune status, ongoing antibiotics, ileus or colon dilation
 - *AI today:* Early research
@@ -626,7 +626,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop, change or continue the original antibiotic when C. difficile infection starts?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop it / switch to a lower-risk drug / continue and extend C. difficile treatment
 - *It depends on:* reason for the antibiotic, days left, lower-risk drug available, infection source controlled, C. difficile severity, acid-blocking drug
 - *AI today:* Early research
@@ -636,7 +636,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Repeat the C. difficile test when stools stay loose after treatment?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Do not test and look for another cause / Retest and restart treatment for clear relapse / Treat as relapse while the test is pending
 - *It depends on:* stools per day, days since treatment ended, fever or belly pain, laxatives, tube feeds, past bowel disease
 - *AI today:* Human judgment
@@ -651,7 +651,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Test for Legionella by urine antigen alone, by an airway sample too, or not at all?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no test when mild with no exposure / urine antigen only / urine antigen plus lower airway culture or gene test
 - *It depends on:* severity, travel or hotel stay, linked cases nearby, low sodium or diarrhea, immune suppression, onset in hospital
 - *AI today:* Early research
@@ -661,7 +661,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add cover for resistant staph and Pseudomonas in pneumonia caught outside hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard cover only / add broad cover and take cultures / add broad cover only if a rapid test is positive
 - *It depends on:* prior culture results, recent hospital stay with IV antibiotics, severity, chronic lung disease, local resistance rates
 - *AI today:* Validated tools
@@ -670,7 +670,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Change the drugs for pneumonia after contact with birds, birthing livestock or rabbits?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add doxycycline while tests are pending / add an aminoglycoside or fluoroquinolone for tularemia and alert the laboratory / standard treatment and send tests
 - *It depends on:* animal contact, days since exposure, severity, pregnancy, heart valve disease, others ill from same source
 - *AI today:* Early research
@@ -679,7 +679,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop antibiotics in nonsevere ward pneumonia once a virus is found and bacterial tests are clean?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop at about 48 hours / finish a short course / withhold from the start and re-examine
 - *It depends on:* virus found, severity, lobar or patchy imaging, procalcitonin trend, cultures and antigen results, chronic lung or immune disease
 - *AI today:* Early research
@@ -689,7 +689,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop pneumonia antibiotics at day 3 to 5 or continue the course?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop at day 5 / stop at day 3 if stable and not severe / extend and re-image for a complication
 - *It depends on:* days without fever, vital sign stability, severity at onset, organism found, empyema or abscess, immune status
 - *AI today:* Early research
@@ -705,7 +705,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Do a lumbar puncture for a positive blood cryptococcal antigen without headache?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* lumbar puncture before treatment / fluconazole without puncture for a low titer and no symptoms / treat as meningitis if puncture is unsafe or refused
 - *It depends on:* antigen titer, CD4 count, subtle confusion or vision change, brain imaging, HIV or transplant, ability to return
 - *AI today:* Early research
@@ -714,7 +714,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first drug plan for cryptococcal meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* liposomal amphotericin plus flucytosine for two weeks / single high-dose liposomal amphotericin with flucytosine and fluconazole / amphotericin plus fluconazole when flucytosine is unavailable / longer first phase for brain masses or slow clearing
 - *It depends on:* HIV, transplant or neither, kidney function and potassium, flucytosine access and blood counts, consciousness and opening pressure, fungal burden in spinal fluid, pregnancy
 - *AI today:* Early research
@@ -723,7 +723,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Repeat lumbar puncture or place a drain for raised pressure in cryptococcal meningitis?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* daily puncture until pressure and symptoms settle / temporary lumbar drain / permanent shunt / repeat only if symptoms return once pressure is normal
 - *It depends on:* opening pressure, headache, vision or hearing change, consciousness, CT findings, days of daily punctures
 - *AI today:* Early research
@@ -737,7 +737,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Prevent cytomegalovirus after organ transplant with daily drugs or regular blood tests?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* valganciclovir / letermovir / regular viral load tests and early treatment / no plan needed for a low-risk pair
 - *It depends on:* donor and recipient antibody status, organ transplanted, antibody drugs against T cells, white cell count, access to weekly tests, kidney function
 - *AI today:* Early research
@@ -748,7 +748,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Scope and biopsy the gut for cytomegalovirus when the blood viral load is negative?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* scope with biopsy / start treatment while biopsy is arranged / lower mycophenolate and recheck / test for other gut infections first
 - *It depends on:* diarrhea or bleeding, donor and recipient status, mycophenolate use, stool tests, platelet count, graft-versus-host signs
 - *AI today:* Early research
@@ -758,7 +758,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which drug when cytomegalovirus stops responding to ganciclovir?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* maribavir / foscarnet / higher-dose ganciclovir / lower immune suppression plus a drug change
 - *It depends on:* resistance gene result, viral load height and trend, eye or brain disease, kidney function, tacrolimus or sirolimus level, weeks on treatment
 - *AI today:* Early research
@@ -768,7 +768,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Extend cytomegalovirus prevention past the usual end date, or stop and monitor?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop and test viral load regularly / extend letermovir or valganciclovir / stop and test only for symptoms
 - *It depends on:* donor and recipient status, graft-versus-host disease or rejection treatment, half-matched donor, low white cells, early virus episodes, T-cell immunity test
 - *AI today:* Early research
@@ -778,7 +778,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat a rising cytomegalovirus level after transplant, or lower immune suppression first?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* start antiviral treatment / start antiviral treatment and lower immune suppression / lower immune suppression alone / recheck within a week
 - *It depends on:* viral load trend, symptoms, donor and recipient status, white cell count, rejection risk, current preventive drug
 - *AI today:* Early research
@@ -793,7 +793,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Take a bone sample before antibiotics for suspected diabetic foot bone infection?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* bone sample first when stable / treat from deep tissue culture / start now and sample at surgery
 - *It depends on:* probe to bone and X-ray, sepsis or spreading infection, recent antibiotics, blood supply, surgery already planned, past resistant organisms
 - *AI today:* Early research
@@ -803,7 +803,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give antibiotics for a diabetic foot ulcer that is open but not clearly infected?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotic, with offloading and wound care / recheck in days / treat when two or more infection signs appear
 - *It depends on:* redness, warmth, pus or pain, depth and exposed bone, blood supply, inflammatory markers, swab growth only
 - *AI today:* Early research
@@ -813,7 +813,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat diabetic foot bone infection with antibiotics alone or remove bone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* antibiotics alone / limited bone resection plus antibiotics / amputation / revascularize first
 - *It depends on:* blood supply, extent on MRI, dead bone, soft tissue infection, patient goals, foot function
 - *AI today:* Early research
@@ -823,7 +823,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How long to give antibiotics after toe or foot amputation for bone infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* few days when all infected bone is out / one to three weeks for remaining soft tissue infection / up to six weeks for infected margin or bone left / further bone removal
 - *It depends on:* bone margin culture and pathology, remaining infected bone, soft tissue infection, blood supply, bloodstream infection
 - *AI today:* Early research
@@ -838,7 +838,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start acyclovir before spinal fluid results in suspected viral encephalitis?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now, before puncture if it is delayed / puncture within minutes, then start at once / hold and treat another cause when suspicion is low
 - *It depends on:* altered mental state, fever, seizure, temporal lobe change on MRI, spinal fluid cell count, kidney function
 - *AI today:* Early research
@@ -848,7 +848,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start treatment for brain-eating ameba before proof in fast-worsening meningitis?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* ameba drugs including miltefosine plus bacterial cover now, and call CDC / bacterial cover now and fresh spinal fluid exam within the hour / bacterial cover alone when no water exposure
 - *It depends on:* warm fresh water or nose rinsing in the past two weeks, speed of decline, fresh spinal fluid under the microscope, bacterial stain and gene tests, raised pressure signs, miltefosine supply
 - *AI today:* Early research
@@ -857,7 +857,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which insect-borne virus tests to add for encephalitis, by place and season?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* West Nile antibody in blood and spinal fluid / add West Nile gene test when immunity is weak / add Powassan and other regional tests through public health
 - *It depends on:* state or travel, month, tick or mosquito exposure, limb weakness or tremor, rituximab or transplant, days since onset
 - *AI today:* Early research
@@ -867,7 +867,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add a multiplex gene panel to spinal fluid that has few or no white cells?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Send the panel now / Hold the sample and send only if cells or cultures are abnormal / Send only targeted single tests
 - *It depends on:* white cell count, weak immunity, age, seizures or confusion, fever, antibiotics before the tap
 - *AI today:* Early research
@@ -877,7 +877,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is recovery from severe infectious encephalitis likely enough to continue long intensive care?**
 
-- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Risk and prognosis · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* continue full care with tracheostomy and rehabilitation / time-limited trial with a set review date / change to comfort-focused care
 - *It depends on:* organism found, days before acyclovir started, consciousness off sedation, extent of damage on MRI, immune status, age, known wishes
 - *AI today:* Early research
@@ -887,7 +887,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start steroids or immune globulin for possible autoimmune encephalitis before infection tests are back?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* wait for infection tests while on acyclovir / start immune treatment alongside acyclovir / plasma exchange when infection risk is high
 - *It depends on:* movement disorder or psychosis, seizures, herpes gene test result, MRI pattern, ovarian tumor or cancer, tuberculosis or fungal risk
 - *AI today:* Early research
@@ -897,7 +897,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop acyclovir after one negative herpes test of the spinal fluid?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop when another cause is clear and suspicion is low / continue and repeat the puncture in days / complete the course despite negative tests
 - *It depends on:* day of illness at the puncture, temporal lobe changes on MRI, cell count, seizures or worsening, other diagnosis proven, weak immunity
 - *AI today:* Early research
@@ -913,7 +913,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first tests, beyond malaria, for fever after tropical travel?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood cultures, counts, liver tests and dengue test / add area-specific tests and stored serum / isolate first, then test for reportable viruses
 - *It depends on:* travel area and dates, animal, water and insect contact, rash, liver enzymes, vaccines taken, sick contacts
 - *AI today:* Early research
@@ -922,7 +922,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Admit or send home a patient with suspected dengue?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home with daily checks and return advice / admit for observation / intensive care for shock or bleeding
 - *It depends on:* warning signs, day of illness, hematocrit and platelet trend, pregnancy or infancy, drinking and urine output, home distance and support
 - *AI today:* Early research
@@ -932,7 +932,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give steroids first or praziquantel now for fever weeks after freshwater swimming in Africa?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* steroid now, praziquantel later and repeated / praziquantel with steroid cover / symptom care, then praziquantel when mature
 - *It depends on:* weeks since exposure, eosinophil count, nerve or spinal cord signs, wheeze, malaria excluded, strongyloides risk
 - *AI today:* Early research
@@ -941,7 +941,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start doxycycline before proof for possible rickettsia, scrub typhus or leptospirosis after travel?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now and store serum / start with ceftriaxone when severe / send tests and review next day if well
 - *It depends on:* dark scab or rash, travel area, freshwater or animal contact, severity, malaria test result, pregnancy
 - *AI today:* Early research
@@ -950,7 +950,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first drug for suspected typhoid in a returned traveler?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ceftriaxone / azithromycin / carbapenem for resistant-strain areas / carbapenem plus azithromycin when severe
 - *It depends on:* travel to Pakistan or Iraq, severity, blood culture result, confusion or shock, vomiting, pregnancy
 - *AI today:* Early research
@@ -960,7 +960,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give fluid by mouth, slow IV fluid or a bolus as dengue fever settles?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral fluid only / limited IV fluid with frequent rechecks / fast IV bolus for shock / blood when bleeding
 - *It depends on:* blood pressure and pulse gap, hematocrit trend, urine output, able to drink, fluid in chest or belly, bleeding
 - *AI today:* Early research
@@ -975,7 +975,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next test when fever has lasted three weeks and first tests are unrevealing?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* whole-body PET with CT / CT of chest, belly and pelvis / targeted biopsy of a node, artery, liver or marrow / watch without treatment when stable
 - *It depends on:* clues from history and exam, inflammatory markers, age, travel and animal contact, immune status, weight loss or night sweats
 - *AI today:* Early research
@@ -984,7 +984,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Try a steroid or tuberculosis drugs for fever of unknown origin before a diagnosis is made?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* keep looking without drugs while stable / steroid for suspected giant cell arteritis or Still disease / trial of tuberculosis drugs after cultures / repeat PET scan or biopsy first
 - *It depends on:* pace of decline, vision loss or jaw pain, tuberculosis exposure, biopsy done or planned, lymphoma risk, endocarditis excluded
 - *AI today:* Early research
@@ -998,7 +998,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat a new genital sore for herpes or syphilis before test results return?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat for syphilis today / treat for herpes today / treat for both today / test and wait when follow-up is certain
 - *It depends on:* painful blisters or painless sore, sex with men, local syphilis rate, known exposure, chance of return, mpox exposure or rash
 - *AI today:* Early research
@@ -1008,7 +1008,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Seek tecovirimat for mpox, or give pain relief and wound care only?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* supportive care with isolation / tecovirimat through CDC expanded access for severe disease or weak immunity / combined antivirals with CDC advice for severe disease
 - *It depends on:* CD4 count or other immune weakness, eye or throat or rectal disease, spread of sores, pregnancy, days since onset, HIV treatment status
 - *AI today:* Early research
@@ -1018,7 +1018,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Switch from acyclovir when herpes sores do not heal in a person with weak immunity?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* raise the dose or give acyclovir intravenously / send resistance test and biopsy / change to foscarnet / topical or intravenous cidofovir
 - *It depends on:* days on full dose, absorption and adherence, resistance test on culture, CD4 count or transplant drugs, eGFR, other cause on biopsy
 - *AI today:* Early research
@@ -1028,7 +1028,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Take daily herpes medicine or treat each genital outbreak?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat each outbreak early / daily suppressive medicine / no antiviral, with advice only
 - *It depends on:* outbreaks per year, virus type, partner without infection, HIV status, distress, eGFR
 - *AI today:* Early research
@@ -1043,7 +1043,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Admit a patient with suspected gonorrhea in the blood or joints?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for intravenous ceftriaxone / admit and drain the joint / daily injections as an outpatient with close review
 - *It depends on:* pus in a joint, heart or brain signs, diagnosis uncertain, adherence, complement inhibitor use, pregnancy
 - *AI today:* Early research
@@ -1053,7 +1053,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give oral treatment through the patient to a gonorrhea partner who will not come in?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* bring the partner in for an injection / send oral cefixime with written advice / ask the health department to reach the partner
 - *It depends on:* state law, partner's sex and sexual network, partner pregnancy or symptoms, drug allergy, throat exposure, chlamydia status of patient
 - *AI today:* Early research
@@ -1063,7 +1063,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for gonorrhea when ceftriaxone cannot be used or has failed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* gentamicin plus azithromycin / single-dose zoliflodacin or oral gepotidacin / oral cefixime when injection is not possible / repeat ceftriaxone at higher dose with culture
 - *It depends on:* infection site such as throat or rectum, severe beta-lactam allergy, culture susceptibility, pregnancy, age and weight, drug availability
 - *AI today:* Early research
@@ -1073,7 +1073,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Repeat testing soon after gonorrhea treatment, or only at three months?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* test of cure at one to two weeks / retest at three months only / culture with susceptibility testing now for suspected failure
 - *It depends on:* throat infection, symptoms that persist, drug used, re-exposure to untreated partner, pregnancy, culture availability
 - *AI today:* Early research
@@ -1088,7 +1088,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Scan for a hidden source when gram-negative bacteria in the blood have no clear origin?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* CT of belly and pelvis now / ultrasound of kidneys and bile ducts first / treat and scan only if not improving
 - *It depends on:* urine result, belly pain or liver tests, organism and liver abscess risk, line or stent in place, response at 72 hours, neutropenia
 - *AI today:* Early research
@@ -1097,7 +1097,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give 7 or 14 days for gram-negative bloodstream infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* 7 days / 14 days / longer with imaging for a deep or undrained focus
 - *It depends on:* source controlled, clinical response, organism, weak immunity, active drug from start, heart device or valve
 - *AI today:* Early research
@@ -1107,7 +1107,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which oral drug to finish treatment of a gram-negative bloodstream infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluoroquinolone / trimethoprim-sulfamethoxazole / high-dose oral beta-lactam / stay intravenous
 - *It depends on:* susceptibility report, absorption, infection source and control, long QT or tendon risk, kidney function and potassium, drug interactions
 - *AI today:* Early research
@@ -1122,7 +1122,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 When to put in a new pacemaker or defibrillator after an infected one is removed?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no new device / new site once repeat cultures are clear / temporary external pacing as a bridge / leadless or under-skin device
 - *It depends on:* still needs the device, repeat blood cultures, valve or lead infection, pacing dependence, pocket healing, leadless or under-skin option
 - *AI today:* Early research
@@ -1132,7 +1132,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give lifelong antibiotics when an infected pacemaker or defibrillator cannot be removed?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* long-term oral suppression / refer again to a lead extraction center / fixed course then stop and watch / comfort-focused care
 - *It depends on:* surgical risk, patient goals, organism with an oral option, blood cultures cleared, bloodstream relapse, drug side effects
 - *AI today:* Early research
@@ -1142,7 +1142,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop or continue antibiotics after a heart pump driveline infection improves?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop after a short course for surface infection / continue suppression until transplant / surgical cleaning or driveline move plus antibiotics
 - *It depends on:* surface or deep infection on scan, bloodstream infection, organism, earlier relapse, transplant prospect, drug interactions with warfarin
 - *AI today:* Early research
@@ -1157,7 +1157,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which people with HIV who are out of care should the outreach team call first?**
 
-- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Hand over and follow up · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Call and visit this week / Send a message and call next week / Check transfer of care before calling
 - *It depends on:* last viral load, months since last visit, drug refill gaps, pregnancy, CD4 count, housing
 - *AI today:* Early research
@@ -1171,7 +1171,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which HIV virus tests, and when, for a baby exposed at birth or through breast milk?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* standard infant schedule after birth / add a test at birth for high risk / extend testing until months after breastfeeding stops
 - *It depends on:* parent's viral load near delivery, prevention drugs given to baby, breastfeeding and stop date, prematurity, parent's HIV treatment start, symptoms
 - *AI today:* Early research
@@ -1181,7 +1181,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Does a reactive HIV screen with a negative confirmatory test mean very early infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* send viral load now / repeat antibody testing later / treat as early HIV while waiting
 - *It depends on:* recent exposure, symptoms, viral load test, use of prevention drugs, pregnancy
 - *AI today:* Early research
@@ -1191,7 +1191,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is an unclear HIV test in a person on prevention injections a true early infection?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* repeat both tests on a new sample before the next injection / start full HIV treatment while tests are repeated / give the injection on time and retest
 - *It depends on:* repeat antigen and antibody result, repeat HIV RNA on a new sample, injection dates and delays, recent exposure, symptoms, HIV DNA result if sent
 - *AI today:* Early research
@@ -1201,7 +1201,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which way to notify partners after a new HIV diagnosis?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* patient tells partners / health department tells partners without naming the patient / tell partners together with a clinician / delay contact while a safety plan is made
 - *It depends on:* risk of partner violence, partners named and reachable, state reporting and disclosure law, partner exposure within 72 hours, partner pregnancy, patient's wishes
 - *AI today:* Human judgment
@@ -1211,7 +1211,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give a new positive HIV result by phone, in person or after a portal hold?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Call now and offer a same-day visit / Ask the patient to come in today / Arrange a private video visit with a counselor
 - *It depends on:* patient's stated wish, time until portal release, safety at home, suicide risk, language, same-day treatment slot
 - *AI today:* Human judgment
@@ -1225,7 +1225,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give emergency HIV drugs when the source's virus is known to be suppressed?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no drugs, with follow-up testing / full course after shared decision / start now and stop once suppression is confirmed
 - *It depends on:* date and value of source's last viral load, months on treatment, source adherence, exposure type including shared needles, hours since exposure, exposed person's wishes
 - *AI today:* Early research
@@ -1235,7 +1235,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start emergency HIV prevention drugs after this sexual or needle exposure?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now for 28 days / start now and stop if the source is negative / no drugs, with testing and prevention advice
 - *It depends on:* hours since exposure, exposure type, source HIV status and viral load, baseline HIV test, current HIV prevention drug use, repeated exposures
 - *AI today:* Early research
@@ -1245,7 +1245,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which emergency HIV drug regimen for this exposed person?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* single bictegravir-based pill / dolutegravir plus tenofovir and emtricitabine or lamivudine / boosted darunavir plus tenofovir and emtricitabine
 - *It depends on:* eGFR, liver disease and hepatitis B status, pregnancy, drug interactions including antacids and rifampin, past cabotegravir injections, source's resistance or treatment history
 - *AI today:* Early research
@@ -1255,7 +1255,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 When to test again for HIV after emergency prevention drugs are finished?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Test at four to six weeks and again at twelve weeks / Add an early test for symptoms / Test now and start ongoing prevention
 - *It depends on:* exposure date, missed doses, ongoing risk, move to longer-term prevention, symptoms, type of test available
 - *AI today:* Human judgment
@@ -1270,7 +1270,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give intravenous zidovudine at once for a reactive HIV test in labor?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* start zidovudine now and send confirmatory tests / start zidovudine and plan cesarean if birth is not imminent / start zidovudine plus a full oral regimen / wait for a rapid confirmatory result when birth is many hours away
 - *It depends on:* time to expected birth, confirmatory and RNA tests pending, ruptured membranes, no prior HIV treatment, recent exposure, stage of labor
 - *AI today:* Early research
@@ -1280,7 +1280,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Keep or change current HIV drugs when pregnancy is confirmed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue the same drugs with usual checks / continue with more frequent viral load tests / change to a dolutegravir-based three-drug regimen
 - *It depends on:* viral load now, cobicistat in the regimen, long-acting injections, two-drug regimen, weeks of pregnancy, resistance history
 - *AI today:* Early research
@@ -1290,7 +1290,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop breastfeeding when the parent's HIV viral load becomes detectable?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* stop for good and give the baby three drugs / pause with stored or donor milk while the test is repeated / continue with a repeat test in days for a very low value
 - *It depends on:* viral load value and repeat, missed doses, baby's preventive drugs, baby's age and other feeding, mastitis, stored milk
 - *AI today:* Early research
@@ -1300,7 +1300,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Support breastfeeding for a parent with HIV and an undetectable viral load?**
 
-- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Hand over and follow up · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* formula or donor milk / breastfeed with monitoring and infant preventive drugs
 - *It depends on:* sustained viral suppression, adherence, parent preference, infant preventive drug plan, access to viral load monitoring
 - *AI today:* Human judgment
@@ -1315,7 +1315,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start HIV prevention drugs today, or first rule out infection from a recent exposure?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start today and send HIV RNA / give a 28-day emergency course first, then prevention / wait for the HIV RNA result / start a full treatment regimen while results are pending
 - *It depends on:* days since last exposure, fever or rash or sore throat, antigen and antibody test result, HIV RNA result or delay, recent prevention or emergency drugs, chance of return visit
 - *AI today:* Early research
@@ -1325,7 +1325,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which HIV prevention drug for someone pregnant, breastfeeding or trying to conceive?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* daily tenofovir disoproxil pill / long-acting injection / daily tenofovir alafenamide pill after shared decision / rely on a partner with lasting viral suppression
 - *It depends on:* partner viral load, exposure type, hepatitis B status, eGFR, current prevention drug and response, preference for pills or injection
 - *AI today:* Early research
@@ -1335,7 +1335,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which HIV prevention option suits this person: daily pill, on-demand pill or injection?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* daily oral drug / on-demand oral drug for sex between men / cabotegravir injection every two months / lenacapavir injection every six months
 - *It depends on:* exposure type, eGFR, hepatitis B status, body weight and age, drug interactions, adherence and visit access
 - *AI today:* Early research
@@ -1345,7 +1345,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop tenofovir-based HIV prevention pills in a person who also has hepatitis B?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue the tenofovir-based pill / move to a prevention injection plus a separate hepatitis B drug / stop with liver tests over the following months
 - *It depends on:* hepatitis B DNA level, liver scarring, liver enzymes, eGFR, ongoing HIV exposure, access to monitoring
 - *AI today:* Early research
@@ -1354,7 +1354,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when an HIV prevention injection is overdue?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* inject today and send HIV tests / restart with the loading schedule after testing / bridge with pills until the next injection / change to daily pills
 - *It depends on:* which drug and weeks since last injection, exposure since the due date, HIV antigen and RNA tests, oral bridging doses taken, reason for delay, wish to continue
 - *AI today:* Early research
@@ -1364,7 +1364,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Refill HIV prevention drugs when the three-month HIV test is overdue?**
 
-- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Monitor · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Give a short refill and test this week / Test today and refill the same day / Hold the refill and see urgently for possible infection
 - *It depends on:* days overdue, missed doses, recent fever or rash, kidney function, ease of getting a test, drug form
 - *AI today:* Human judgment
@@ -1378,7 +1378,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start a statin in a person with HIV aged 40 to 75 whose calculated heart risk is low?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start a moderate-intensity statin / get a coronary calcium scan first / lifestyle change and recheck risk yearly
 - *It depends on:* age, LDL cholesterol, smoking and blood pressure, diabetes risk, HIV drug interactions with statins, patient's view on another pill
 - *AI today:* Validated tools
@@ -1388,7 +1388,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change HIV drugs before chemotherapy or a transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* change to an integrase inhibitor regimen without a booster / keep the regimen and adjust the other drugs by level / choose a different cancer or anti-rejection drug
 - *It depends on:* booster in the current regimen, planned cancer or anti-rejection drugs, resistance history, hepatitis B status, eGFR, time before treatment starts
 - *AI today:* Early research
@@ -1398,7 +1398,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Simplify a complex multi-pill HIV regimen in an older adult who is suppressed?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay on the current regimen / change to bictegravir plus lenacapavir / change to dolutegravir with one or two active partners / ask an HIV resistance expert first
 - *It depends on:* all past resistance results, other medicines and boosted-drug interactions, eGFR, hepatitis B status, falls or memory problems, pill burden
 - *AI today:* Early research
@@ -1408,7 +1408,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Switch a suppressed patient from daily HIV pills to long-acting injections?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay on pills / switch to injections every 2 months / simplify to a different pill
 - *It depends on:* duration of viral suppression, prior resistance or failure, hepatitis B status, body mass index, visit reliability, pregnancy plans
 - *AI today:* Early research
@@ -1418,7 +1418,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Switch a suppressed person from a three-drug to a two-drug HIV pill?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay on the three-drug pill / change to dolutegravir plus lamivudine / change to doravirine plus islatravir
 - *It depends on:* old resistance tests including lamivudine resistance, past treatment failure, hepatitis B status, CD4 count, eGFR and bone disease, drug interactions
 - *AI today:* Early research
@@ -1428,7 +1428,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change HIV drugs because of weight gain since starting treatment?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay on the regimen and treat weight with diet and activity / keep the regimen and add a weight-loss drug / change the regimen
 - *It depends on:* amount and pace of weight gain, weight before treatment, current drugs, A1c and blood pressure, resistance history, other weight-raising medicines
 - *AI today:* Early research
@@ -1438,7 +1438,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Keep, simplify or stop HIV drugs when a person with HIV enters hospice?**
 
-- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Monitor · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* continue while tablets are easy to take / simplify to one pill / stop and treat symptoms
 - *It depends on:* days or weeks expected, swallowing, pill burden and side effects, hepatitis B status, interactions with comfort drugs, person's wishes
 - *AI today:* Human judgment
@@ -1452,7 +1452,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start long-acting HIV injections in a person with ongoing virus who cannot take daily pills?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* cabotegravir plus rilpivirine injections with close viral load checks / cabotegravir plus lenacapavir injections / supervised oral treatment / address housing, drug use or mood first
 - *It depends on:* viral load and CD4 count, resistance to rilpivirine and integrase drugs, hepatitis B status, barriers to pills, visit reliability, body mass index
 - *AI today:* Early research
@@ -1462,7 +1462,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which new-class drug to add for HIV resistant to several drug classes?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* optimize the oral regimen alone / add lenacapavir / add fostemsavir / add ibalizumab, alone or with another new class
 - *It depends on:* active drugs left on resistance testing, viral load, CD4 count, injection or infusion access, drug interactions, past use of each drug
 - *AI today:* Early research
@@ -1471,7 +1471,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which regimen after virus breaks through on an integrase inhibitor, taken as pills or injections?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue the same pill with adherence support / change to a boosted darunavir regimen / use higher-frequency dolutegravir with active partner drugs / return from injections to a fully active pill regimen
 - *It depends on:* resistance test including integrase, pill adherence or injection dates, all past regimens, hepatitis B status, drug interactions, pregnancy
 - *AI today:* Early research
@@ -1480,7 +1480,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change the HIV regimen for a detectable viral load, or work on adherence first?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* adherence support and repeat test / resistance test then decide / change regimen now
 - *It depends on:* viral load level and trend, missed doses, resistance test, drug interactions, absorption, current regimen
 - *AI today:* Early research
@@ -1489,7 +1489,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Does a viral load that stays between 50 and 200 need a change of HIV treatment?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* stay on treatment and repeat / correct interactions and adherence, then repeat / send a resistance test on proviral DNA / change regimen if resistance is found
 - *It depends on:* repeat viral load values, missed doses, minerals or antacids and other interactions, current regimen, past resistance, assay used
 - *AI today:* Early research
@@ -1503,7 +1503,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How often to check viral load in a person with long-term HIV control?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Every three months / Every six months / Once a year with pharmacy refill checks
 - *It depends on:* years suppressed, missed doses, recent drug change, pregnancy, long-acting injections, visit attendance
 - *AI today:* Human judgment
@@ -1517,7 +1517,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is return to hospital likely enough on home antibiotics to plan closer follow-up or another setting?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* weekly blood tests and usual clinic visit / early clinic or video visit plus nurse calls / nursing facility or infusion center / change to an oral drug
 - *It depends on:* hospital stays in the past year, resistant organism, aminoglycoside or vancomycin use, age, kidney function, home support and drug use
 - *AI today:* Validated tools
@@ -1527,7 +1527,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Does a person who injects drugs qualify for antibiotics at home through a long line?**
 
-- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose treatment · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Go home with the line and close support / Use tablets or a long-acting injection / Give treatment in a supervised facility
 - *It depends on:* recent injecting, treatment for opioid use, safe housing, tablets or long-acting drug available, patient preference, phone contact
 - *AI today:* Early research
@@ -1537,7 +1537,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Place an arm long line (PICC) for weeks of antibiotics in advanced kidney disease?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* small tunneled neck line / antibiotic given at dialysis / oral or long-acting drug instead / PICC after kidney team agreement
 - *It depends on:* kidney function, dialysis plans, dosing possible at dialysis, oral option, past arm vein clot, course length
 - *AI today:* Early research
@@ -1546,7 +1546,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give the first dose of a new intravenous antibiotic at home, or under supervision?**
 
-- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Dose and deliver · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* Give at home with a nurse present / Give in an infusion center / Give before leaving hospital
 - *It depends on:* past drug allergies, past use of the same class, drug given, nurse present at home, emergency kit, distance to help
 - *AI today:* Human judgment
@@ -1556,7 +1556,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change the home antibiotic when weekly blood tests become abnormal?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat within days / lower the dose or change drug class / stop early and watch / bring to hospital today
 - *It depends on:* which test changed and how fast, drug and level, weeks left, fever or rash, other drugs, infection site
 - *AI today:* Early research
@@ -1565,7 +1565,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Who chases the weekly blood tests when home antibiotic results have not arrived?**
 
-- *When:* Monitor · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Monitor · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Clinic nurse calls the home agency / Pharmacist calls the patient and lab / Send the patient to a walk-in lab today
 - *It depends on:* drug in use, days overdue, last kidney function and blood count, home nurse agency, working phone number, clinic date
 - *AI today:* Human judgment
@@ -1574,7 +1574,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Bring in tonight a patient with a home antibiotic line who phones with fever or chills?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Send to the emergency department now / Send a nurse for cultures and review today / See in clinic in the morning
 - *It depends on:* temperature, chills during line flushing, redness at the line, blood pressure at home, days on treatment, distance to hospital
 - *AI today:* Human judgment
@@ -1583,7 +1583,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Take out the arm long line on the last antibiotic day, or keep it for now?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove on the last day / Keep until an early clinic check with a fixed date / Change to a simpler line
 - *It depends on:* planned follow-up test, chance of more treatment, clot or infection signs, kidney disease, other uses of the line, who can remove it
 - *AI today:* Human judgment
@@ -1592,7 +1592,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Discharge on home intravenous antibiotics, or use another plan?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* home infusion / oral regimen / long-acting injection in clinic / nursing facility or stay in hospital
 - *It depends on:* oral option, line safety, home support, injection drug use, monitoring access, kidney function
 - *AI today:* Early research
@@ -1601,7 +1601,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How soon should the first clinic visit be after going home on intravenous antibiotics?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Visit within one week / Visit within two weeks / Video visit first with blood tests reviewed
 - *It depends on:* drug toxicity, type of infection, kidney function, age and frailty, line problems in hospital, home support
 - *AI today:* Early research
@@ -1615,7 +1615,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Test and restrict hospital water after a single hospital-acquired Legionella case?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* test water and review cases / also stop showers and fit filters now / superheat or chlorinate the system / review cases only
 - *It depends on:* days in hospital before onset, transplant or cancer unit, other recent cases, water test history, sputum culture for matching, construction
 - *AI today:* Early research
@@ -1624,7 +1624,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is this cluster of the same organism a true outbreak that needs action?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* declare outbreak and investigate / screen contacts first / enhanced watching / treat as chance
 - *It depends on:* baseline rate, shared ward or device, genome relatedness, testing changes, organism type, time window
 - *AI today:* Early research
@@ -1633,7 +1633,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Close the ward to new admissions during an outbreak?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* keep open with cohorting and cleaning / stop new admissions / close and move patients out
 - *It depends on:* number and pace of new cases, organism and severity, control steps already failing, vulnerable patients, bed supply elsewhere, staff illness
 - *AI today:* Early research
@@ -1647,7 +1647,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat bacteria grown from a ventilated patient's airway when the chest X-ray is unchanged?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* no antibiotics and look for another source / repeat imaging and a deeper sample / treat as infected airways
 - *It depends on:* new lung shadow, oxygen need, sputum change, fever, colony count, other fever source
 - *AI today:* Early research
@@ -1657,7 +1657,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add inhaled antibiotics for ventilator pneumonia from a highly resistant gram-negative germ?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* IV drug alone / add inhaled aminoglycoside or colistin / switch to a newer active IV drug
 - *It depends on:* susceptibility report, access to newer IV drugs, response so far, kidney function, airway spasm, ventilator type
 - *AI today:* Early research
@@ -1667,7 +1667,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start antibiotics for suspected ventilator pneumonia, and how broad?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* one antipseudomonal drug / add resistant staph cover / two gram-negative drugs plus staph cover / culture and watch
 - *It depends on:* oxygenation change, new infiltrate, sputum Gram stain, IV antibiotics in past 90 days, shock, unit resistance rates
 - *AI today:* Early research
@@ -1677,7 +1677,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first antibiotics for hospital-acquired pneumonia in a patient not on a ventilator?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* one drug active against Pseudomonas / add resistant staph cover / two gram-negative drugs plus staph cover / narrower drug when early and low risk
 - *It depends on:* IV antibiotics in past 90 days, shock or need for breathing support, prior resistant germs, unit resistance rates, days in hospital, allergy
 - *AI today:* Early research
@@ -1687,7 +1687,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop resistant staph cover in hospital pneumonia when the nasal swab is negative?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop now / continue until the airway culture is final / complete the course
 - *It depends on:* swab gene test result, swab taken before or after antibiotics, airway culture, shock, lung cavity, prior resistant staph
 - *AI today:* Early research
@@ -1702,7 +1702,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Who acts when a donor culture turns positive after the organ is already implanted?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Transplant team changes treatment today / Organ procurement group alerts the other centers / Infection team reviews and watches without change
 - *It depends on:* germ and sensitivities, site of the donor culture, recipient's current antibiotics, organ received, other recipients, time since surgery
 - *AI today:* Human judgment
@@ -1716,7 +1716,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which new infection consult should be seen first this morning?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* See now / See later today / Give phone advice first and see tomorrow
 - *It depends on:* vital signs and trend, blood culture result, suspected source, weak immunity, hours since request, whether current treatment covers the germ
 - *AI today:* Early research
@@ -1725,7 +1725,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Answer this infection question by phone advice, or do a full bedside consult?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give brief phone advice / Write an electronic consult from the chart / See the patient in person
 - *It depends on:* germ and where it grew, how sick the patient is, clarity of the question, chart completeness, implanted devices, treatment length expected
 - *AI today:* Early research
@@ -1739,7 +1739,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add daily antibiotics to meningococcal vaccines when starting a complement blocker?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* vaccines alone when complete in time / vaccines plus antibiotic until two weeks after vaccination / vaccines plus antibiotic for the whole treatment
 - *It depends on:* time before first dose, vaccine doses completed, urgency of treatment, penicillin allergy, other immune drugs, local meningococcal resistance
 - *AI today:* Early research
@@ -1748,7 +1748,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Prescribe daily antibiotics, a standby supply or neither for someone without a working spleen?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* daily penicillin / standby antibiotic with emergency plan / daily penicillin plus standby supply / vaccines and education only
 - *It depends on:* age, years since spleen loss, past severe pneumococcal infection, other immune problem, vaccines complete, distance from care
 - *AI today:* Early research
@@ -1757,7 +1757,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which infection checks before starting a biologic, high-dose steroid or targeted immune drug?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* hepatitis B, HIV and tuberculosis tests / these plus strongyloides and regional fungus tests / no repeat when recent results are on file
 - *It depends on:* drug class, birthplace and travel, past tuberculosis contact, vaccine history, steroid dose planned, urgency of treatment
 - *AI today:* Early research
@@ -1772,7 +1772,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give antibiotics for bloody diarrhea before the Shiga toxin result is back?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hold antibiotics, give fluids and recheck blood counts / start azithromycin for high fever or severe travel illness / broad IV antibiotic for sepsis
 - *It depends on:* fever, travel, sepsis signs, age, white cell and platelet counts, kidney function
 - *AI today:* Early research
@@ -1783,7 +1783,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat nontyphoid Salmonella found in stool, or let it clear?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no antibiotic / treat by mouth after blood cultures / admit for IV treatment
 - *It depends on:* age under 3 months or over 50, immune suppression, sickle cell disease, artificial joint or vessel graft, fever, blood culture
 - *AI today:* Early research
@@ -1793,7 +1793,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when giardia symptoms continue after a first drug?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* retest before more drugs / switch to another drug class / combine two drugs / trial without milk sugar
 - *It depends on:* repeat antigen result, missed doses, sick household or reinfection, immunoglobulin level, milk intolerance, pregnancy
 - *AI today:* Early research
@@ -1803,7 +1803,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which treatment for cryptosporidium diarrhea when immunity is weak?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* restore immunity first with fluids and stool-slowing drugs / add nitazoxanide / lower transplant drugs plus nitazoxanide
 - *It depends on:* CD4 count or transplant drugs, weight loss, bile duct symptoms, antiviral drug access, tacrolimus level, kidney function
 - *AI today:* Early research
@@ -1818,7 +1818,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start antibiotics now in suspected endocarditis, or hold until enough blood cultures are taken?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* three culture sets then start at once / hold and repeat cultures over a day or two when stable / start now after one set when septic
 - *It depends on:* shock or heart failure, embolic stroke, weeks of illness, prosthetic valve, recent antibiotics, blood cultures already drawn
 - *AI today:* Early research
@@ -1828,7 +1828,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which tests when endocarditis looks likely but blood cultures stay negative?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* repeat cultures plus Q fever and Bartonella blood tests / add gene sequencing of blood or removed valve / lupus, clotting and cancer tests for a sterile cause
 - *It depends on:* antibiotics before cultures, cat, cattle or sheep contact, homelessness or body lice, travel, prosthetic valve, valve tissue available
 - *AI today:* Early research
@@ -1839,7 +1839,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Admit a person who injects drugs with fever and no clear source, or send home?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit until blood cultures are read / observe overnight with opioid treatment started / home after repeat blood culture sets with review next day
 - *It depends on:* murmur or signs of emboli, chest imaging, back pain or weakness, past endocarditis or prosthetic valve, opioid withdrawal, phone and housing
 - *AI today:* Early research
@@ -1848,7 +1848,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add gentamicin, rifampin or both for staph infection of a prosthetic valve?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* main drug alone / main drug plus rifampin once blood is clear / main drug plus rifampin and short gentamicin
 - *It depends on:* staph species and susceptibility, kidney function and hearing, days since blood cleared, warfarin or other interactions, valve surgery planned, liver tests
 - *AI today:* Early research
@@ -1858,7 +1858,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug pair for enterococcal endocarditis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ampicillin plus ceftriaxone / ampicillin plus gentamicin / vancomycin or daptomycin based treatment
 - *It depends on:* ampicillin and penicillin susceptibility, high-level gentamicin resistance, kidney function, hearing, penicillin allergy, prosthetic valve
 - *AI today:* Early research
@@ -1868,7 +1868,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Move to oral antibiotics partway through endocarditis treatment?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* finish intravenously / supervised oral step-down / long-acting injection
 - *It depends on:* organism, valve complications, days since cultures cleared, absorption, reliability of follow-up
 - *AI today:* Early research
@@ -1878,7 +1878,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 How often to repeat the ECG while aortic valve endocarditis is being treated?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Daily ECG / ECG twice a week / Continuous heart monitoring
 - *It depends on:* valve involved, PR interval trend, abscess on echo, prosthetic valve, days on treatment, new fainting or fever
 - *AI today:* Human judgment
@@ -1887,7 +1887,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 How to finish endocarditis treatment when a patient who injects drugs wants to leave hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* stay with opioid treatment and addiction care / oral plan with weekly visits / long-acting injection in clinic / home or residential infusion with support
 - *It depends on:* days of treatment done, left or right side, organism, opioid treatment started, housing and phone, own goals
 - *AI today:* Early research
@@ -1903,7 +1903,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Send abdominal fluid for culture at the time of drainage or surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no culture in low-risk disease / culture for bacteria / culture for bacteria and fungi
 - *It depends on:* perforated or simple disease, hospital onset, prior antibiotics, immune suppression, past resistant germs, local resistance rates
 - *AI today:* Early research
@@ -1913,7 +1913,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat a liver abscess as amebic or bacterial while tests are pending?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* broad antibiotics that also cover ameba, then sample / metronidazole without drainage / urgent drainage plus broad antibiotics
 - *It depends on:* travel or birth country, single or multiple abscesses, sepsis, bile duct disease, amebic blood test, size and rupture risk
 - *AI today:* Early research
@@ -1922,7 +1922,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first antibiotics for abdominal infection: narrow, enterococcus-active or carbapenem?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* narrow drug plus anaerobic cover / broader drug active against Pseudomonas and enterococcus / carbapenem / carbapenem plus separate enterococcus cover
 - *It depends on:* community or hospital onset, shock, recent antibiotics, prior resistant germs, artificial valve or transplant, allergy
 - *AI today:* Early research
@@ -1932,7 +1932,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop antibiotics about 4 days after source control of an abdominal infection?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop at about 4 days / continue and re-image / continue for bloodstream infection
 - *It depends on:* adequacy of source control, fever and white cell trend, bloodstream infection, immune status, residual collection on imaging
 - *AI today:* Early research
@@ -1942,7 +1942,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which next step when fever persists a week after abdominal infection was drained?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat CT and drain any new collection / return to surgery / stop antibiotics and look elsewhere / change antibiotics by new cultures
 - *It depends on:* new scan findings, drain output, germs and susceptibility, antibiotic days so far, other sites such as lines or lung, immune status
 - *AI today:* Early research
@@ -1957,7 +1957,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Switch from intravenous to oral antibiotics today?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* switch today / stay intravenous / switch after source control
 - *It depends on:* gut absorption, organism susceptibility, source control, bioavailability of oral option, fever trend, infection site
 - *AI today:* Early research
@@ -1967,7 +1967,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Trust oral antibiotics in a patient with bowel surgery, tube feeding or bad diarrhea?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* well-absorbed oral drug / oral or tube dose with a blood level check / stay intravenous / long-acting injection
 - *It depends on:* bowel length left, tube tip position, drug bioavailability, feeds or minerals that bind drugs, infection site, drug level testing
 - *AI today:* Early research
@@ -1981,7 +1981,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Order a dilated eye exam for everyone with Candida in the blood, or only with eye symptoms?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* eye exam for everyone / exam only for symptoms or patients who cannot report / repeat exam after neutrophils recover
 - *It depends on:* eye symptoms, ability to report vision change, days of positive cultures, neutropenia, species, planned echinocandin alone
 - *AI today:* Early research
@@ -1991,7 +1991,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Does Candida grown from belly fluid or a drain need treatment?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* no antifungal / echinocandin / fluconazole for a stable patient / repeat source control and fresh sample first
 - *It depends on:* sample from surgery or an old drain, repeat bowel leak, upper gut perforation, shock, pancreas or liver transplant, bloodstream result
 - *AI today:* Early research
@@ -2001,7 +2001,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Does Candida in the urine need treatment?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* no drug, change or remove the catheter / fluconazole / scan for fungus ball or blockage and take blood cultures
 - *It depends on:* urinary symptoms, urinary catheter, neutropenia, planned urology procedure, urinary blockage or kidney transplant, very low birth weight
 - *AI today:* Early research
@@ -2011,7 +2011,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start empiric antifungal treatment for suspected Candida infection in the ICU?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat only if cultures or markers are positive / start an echinocandin now after cultures / start and stop early if markers are negative
 - *It depends on:* persistent fever on antibiotics, shock, abdominal surgery, feeding through a vein, Candida colonization, beta-glucan
 - *AI today:* Validated tools
@@ -2022,7 +2022,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which treatment for Candida auris or echinocandin-resistant Candida in the blood?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* echinocandin while results are awaited / liposomal amphotericin / echinocandin plus amphotericin / trial or expanded-access drug
 - *It depends on:* susceptibility results, prior antifungal exposure, clinical response, days of positive cultures, kidney function, line or deep focus
 - *AI today:* Early research
@@ -2032,7 +2032,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Step down from an echinocandin to an oral azole for Candida in the blood?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* oral fluconazole / oral voriconazole for a less sensitive species / stay on echinocandin / weekly rezafungin
 - *It depends on:* species and susceptibility, repeat cultures clear, clinical stability, gut absorption, eye, heart or brain involvement, interacting drugs
 - *AI today:* Early research
@@ -2047,7 +2047,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which antifungal prevention during acute leukemia, donor stem cell transplant or graft-versus-host disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* mold-active azole / fluconazole / echinocandin / no drug, with regular galactomannan and CT
 - *It depends on:* expected neutropenia, steroid dose, interacting leukemia drugs such as venetoclax, QT interval, liver tests, local mold rates
 - *AI today:* Early research
@@ -2057,7 +2057,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Scope the lungs for mold when a ventilated patient with flu or COVID-19 gets worse?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* bronchoscopy with galactomannan and culture now / start mold treatment now and sample when safe / tracheal sample and CT first / treat bacterial pneumonia and watch
 - *It depends on:* days on ventilator, steroid or tocilizumab use, new nodules or cavities on CT, oxygen need and safety of bronchoscopy, airway ulcers, blood galactomannan
 - *AI today:* Early research
@@ -2066,7 +2066,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Does a positive galactomannan or beta-glucan blood test mean this patient needs mold treatment?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* chest CT and repeat test / bronchoscopy with galactomannan / start treatment now while testing / disregard as a likely false positive
 - *It depends on:* neutropenia or transplant, chest CT, number and level of positive tests, mold-active prevention drug, recent immunoglobulin or dialysis, Candida or Pneumocystis risk
 - *AI today:* Early research
@@ -2075,7 +2075,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Cut out infected tissue at once in suspected mucormycosis, or start amphotericin and confirm first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* amphotericin now plus urgent surgery with tissue sampling / amphotericin now and biopsy, then surgery if confirmed / amphotericin with an added azole when surgery is not possible
 - *It depends on:* site such as sinus, lung or skin, black or dead tissue, high glucose or ketoacidosis, neutrophil and platelet counts, spread to eye or brain, fitness for surgery
 - *AI today:* Early research
@@ -2085,7 +2085,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat a lung nodule as invasive mold infection before tissue proof?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat now and arrange bronchoscopy / bronchoscopy or biopsy first / treat now without sampling when bleeding risk is high / watch with repeat CT
 - *It depends on:* neutropenia or transplant, CT pattern, galactomannan, bronchoscopy result, mold-active prophylaxis, bleeding risk
 - *AI today:* Early research
@@ -2094,7 +2094,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first drug for invasive aspergillosis, and should a second drug be added?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* voriconazole / isavuconazole or posaconazole / azole plus an echinocandin / liposomal amphotericin
 - *It depends on:* liver tests, QT interval, interacting cancer or transplant drugs, prior mold-active azole, galactomannan level, kidney function
 - *AI today:* Early research
@@ -2104,7 +2104,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which treatment when mold infection breaks through a preventive azole?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* liposomal amphotericin plus bronchoscopy / a different mold-active azole / raise the azole dose after a low level / amphotericin plus an echinocandin
 - *It depends on:* azole blood level, missed doses or poor absorption, CT pattern, species found, kidney function, neutrophil count
 - *AI today:* Early research
@@ -2113,7 +2113,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change the voriconazole dose or the drug after the first blood level?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* keep the dose and repeat the level / raise or lower the dose / change to isavuconazole or posaconazole
 - *It depends on:* level and time since last dose, liver tests, hallucinations or vision change, CYP2C19 result, interacting drugs, response on CT
 - *AI today:* Early research
@@ -2122,7 +2122,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop, slow or treat through shaking chills during an amphotericin infusion?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Stop and assess for allergy / Pause, give relief drugs and restart slower / Continue at a slower rate with close checks
 - *It depends on:* blood pressure, oxygen level, type of amphotericin, past reactions, hives or wheeze, infusion rate
 - *AI today:* Human judgment
@@ -2131,7 +2131,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop mold treatment now, or keep an antifungal going through the next chemotherapy or transplant?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and repeat CT / continue full treatment / continue at a preventive dose / delay chemotherapy or transplant until the lesion is smaller
 - *It depends on:* weeks treated, change on CT, planned immune suppression, neutrophil recovery, galactomannan trend, drug side effects
 - *AI today:* Early research
@@ -2145,7 +2145,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Clear the waiting room and trace everyone there after a possible measles patient walks in?**
 
-- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Triage · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* move patient to an airborne room, close the area and trace all / isolate patient and list contacts until the test returns / see patient outside or by separate entrance
 - *It depends on:* rash and fever pattern, measles exposure, vaccine status, minutes in the room, infants, pregnant or immune-suppressed people present, room airflow
 - *AI today:* Early research
@@ -2154,7 +2154,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Put this patient with fever and rash in airborne isolation before tests return?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* airborne isolation now / airborne plus contact isolation now / droplet precautions / standard precautions
 - *It depends on:* rash pattern, vaccination history, known exposure, travel, immune status, room availability
 - *AI today:* Early research
@@ -2163,7 +2163,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 End isolation for flu, COVID-19 or C. difficile while the patient is still in hospital?**
 
-- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Hand over and follow up · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* end by days and symptoms / continue until discharge / end after negative tests in weak immunity
 - *It depends on:* organism, days since onset, fever and symptoms, weak immunity, bowel movements, shared room or high-risk unit
 - *AI today:* Early research
@@ -2177,7 +2177,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give preventive drugs to a healthy contact of multidrug-resistant tuberculosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluoroquinolone for six to twelve months / fluoroquinolone plus a second active drug / observe closely for two years
 - *It depends on:* source's fluoroquinolone susceptibility, closeness of contact, age, immune weakness, pregnancy, tendon or QT risk
 - *AI today:* Early research
@@ -2187,7 +2187,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 What next when the tuberculosis blood test is indeterminate or borderline?**
 
-- *When:* Diagnose · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Diagnose · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* repeat the same blood test / use the other blood test or a skin test / treat as infected for high risk / no treatment for low risk
 - *It depends on:* failed positive or negative control, immune drugs or lymphocyte count, exposure risk, BCG vaccine, chest imaging, planned immune treatment
 - *AI today:* Early research
@@ -2197,7 +2197,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Delay a biologic or transplant to treat latent tuberculosis first?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* complete a month of preventive treatment first / start both together / go ahead and treat after transplant or later / choose a lower-risk immune drug
 - *It depends on:* urgency of the immune drug or transplant, type of immune drug, chest imaging, liver function, rifamycin interactions, exposure history
 - *AI today:* Early research
@@ -2207,7 +2207,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give preventive treatment after a positive latent tuberculosis test?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat with a short rifamycin course / repeat or use the other test type / rule out active disease first / do not treat
 - *It depends on:* exposure risk, prior BCG vaccine, age, immune suppression, chest X-ray and symptoms, liver disease
 - *AI today:* Validated tools
@@ -2217,7 +2217,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which preventive tuberculosis regimen for this person?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* weekly isoniazid plus rifapentine for three months / daily rifampin for four months, or with isoniazid for three / daily isoniazid plus rifapentine for one month / isoniazid alone for six or nine months
 - *It depends on:* drug interactions including HIV drugs and warfarin, age and alcohol use, liver disease, pregnancy, contact's drug resistance, support for weekly dosing
 - *AI today:* Early research
@@ -2233,7 +2233,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 What to offer when a patient leaves against advice partway through treatment for a serious infection?**
 
-- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *When:* Choose treatment · *Kind:* [consent and goals of care](../docs/SCAFFOLDS.md#agree)
 - *Options:* Supply tablets with an early visit / Give a long-acting antibiotic dose before leaving / Fix the reason for leaving and agree to stay
 - *It depends on:* germ and site, days completed, tablet options, reason for leaving, phone and housing, withdrawal symptoms
 - *AI today:* Early research
@@ -2247,7 +2247,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Test for malaria here today, or send elsewhere tonight, for fever after travel to a malaria area?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* same-day smear and rapid test here / transfer now to a hospital with same-day testing / no malaria test when travel area and timing rule it out
 - *It depends on:* travel area and dates, confusion, jaundice or fast breathing, smear or rapid test available on site, pregnancy or young child, preventive drug use, hours to a hospital that can test
 - *AI today:* Early research
@@ -2258,7 +2258,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start IV artesunate for suspected severe malaria before the smear is read?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start now and take blood first / rapid test within the hour then treat / oral drug as a bridge while artesunate arrives
 - *It depends on:* consciousness, travel to a malaria area, hours until a result, breathing or kidney failure, platelet count, drug stock
 - *AI today:* Early research
@@ -2268,7 +2268,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Admit a patient with falciparum malaria who looks well, or treat at home?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* admit for supervised tablets and daily smears / observe until doses stay down, then daily review / treat at home with a smear next day / intensive care when danger signs appear
 - *It depends on:* parasite percentage, keeping tablets down, pregnancy or young child, weak immunity or no spleen, next-day smear possible, adult at home and distance to hospital
 - *AI today:* Early research
@@ -2277,7 +2277,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat this malaria with IV artesunate or with oral tablets?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral combination tablets / IV artesunate then an oral course / oral drug now while IV drug is obtained
 - *It depends on:* parasite percentage, consciousness, kidney function, species, vomiting, pregnancy
 - *AI today:* Early research
@@ -2287,7 +2287,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug to clear liver-stage malaria from vivax or ovale infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* two-week primaquine / single-dose tafenoquine with chloroquine / weekly primaquine for partial G6PD deficiency / weekly chloroquine when neither is safe
 - *It depends on:* quantitative G6PD level, pregnancy, breastfed infant's G6PD level, age under 16, blood-stage drug used, psychiatric history
 - *AI today:* Early research
@@ -2297,7 +2297,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which oral drug for uncomplicated malaria in pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* artemether-lumefantrine / chloroquine for sensitive species / quinine plus clindamycin / mefloquine
 - *It depends on:* trimester, species, chloroquine resistance in travel area, vomiting, parasite count, preventive drug taken
 - *AI today:* Early research
@@ -2307,7 +2307,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is malaria still on the smear after treatment slow clearance, drug failure or relapse?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* repeat smears and finish the course / switch drug class and send resistance tests / IV artesunate for rising count or severe signs
 - *It depends on:* days since treatment, parasite count trend, species, sexual forms only, vomited or missed doses, travel area
 - *AI today:* Early research
@@ -2317,7 +2317,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How closely to follow blood counts after IV artesunate?**
 
-- *When:* Hand over and follow up · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Hand over and follow up · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* weekly blood tests for four weeks / more frequent tests when counts are falling / same-day hospital review for dark urine, paleness or breathlessness
 - *It depends on:* peak parasite count, hemoglobin at discharge, transfusion given, urine color, age, access to a laboratory
 - *AI today:* Early research
@@ -2331,7 +2331,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Bring in tonight a patient without a working spleen who phones with fever?**
 
-- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Triage · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Take the standby dose and come in now / Come in now by ambulance / Come in now by own transport
 - *It depends on:* temperature, vaccines up to date, standby antibiotic at home, minutes to hospital, how the patient sounds, recent animal bite
 - *AI today:* Human judgment
@@ -2345,7 +2345,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which first antibiotic for a hot native joint once fluid has been taken?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* staph cover including resistant strains / ceftriaxone for suspected gonococcus / staph plus Pseudomonas cover / hold when stable with crystals and few cells
 - *It depends on:* Gram stain and crystals, sexual exposure or rash, past resistant staph, injection drug use, bite or trauma, kidney function
 - *AI today:* Early research
@@ -2354,7 +2354,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give two or four weeks after washout of a native joint infection in an adult?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* two weeks / three to four weeks / six weeks for bone involvement
 - *It depends on:* hand or large joint, organism, bloodstream infection, nearby bone infection, number of washouts, weak immunity
 - *AI today:* Early research
@@ -2368,7 +2368,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give a preventive antibiotic during chemotherapy expected to cause long neutropenia?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no preventive antibiotic / levofloxacin until counts recover / other oral antibiotic when levofloxacin cannot be used
 - *It depends on:* expected days of neutropenia, cancer type, stem cell transplant, QT interval, prior C. difficile infection, fluoroquinolone resistance carried
 - *AI today:* Early research
@@ -2378,7 +2378,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add vancomycin to the first antibiotic for neutropenic fever?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave it out / add now and stop in 2 to 3 days if cultures are negative / add linezolid or daptomycin instead because of prior resistant enterococcus
 - *It depends on:* low blood pressure, line site redness, skin or soft tissue infection, pneumonia on imaging, prior resistant staph, severe mouth sores
 - *AI today:* Early research
@@ -2388,7 +2388,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first antibiotic for neutropenic fever in someone known to carry a resistant organism?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* usual antipseudomonal beta-lactam with early culture review / carbapenem / newer drug matched to the carried organism / usual drug plus an aminoglycoside
 - *It depends on:* organism carried and its susceptibilities, blood pressure, recent antibiotics, kidney function, unit resistance rates, penicillin reaction history
 - *AI today:* Early research
@@ -2398,7 +2398,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add antifungal cover when fever persists after 4 to 7 days of antibiotics in neutropenia?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* CT and markers then treat only if positive / start mold-active antifungal now / continue antibiotics alone
 - *It depends on:* days of fever, expected neutropenia length, chest CT, fungal markers, mold-active prophylaxis, clinical stability
 - *AI today:* Early research
@@ -2408,7 +2408,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop antibiotics before neutrophils recover when the fever has gone and cultures are negative?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and watch in hospital / step down to a preventive antibiotic / continue until counts recover
 - *It depends on:* hours without fever, clinical stability, infection site found, expected length of neutropenia, mouth or gut damage, age
 - *AI today:* Early research
@@ -2418,7 +2418,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which change when a patient on antibiotics for neutropenic fever goes into shock?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* carbapenem plus an aminoglycoside and vancomycin / newer gram-negative drug matched to carriage plus vancomycin / the same broad change plus an antifungal
 - *It depends on:* current antibiotics, resistant organisms carried, central line, belly pain or diarrhea, days of neutropenia, mold prevention drug
 - *AI today:* Early research
@@ -2433,7 +2433,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Operate, give drugs or both for fast-growing mycobacteria after surgery, injection or a tattoo?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* two or more drugs by susceptibility / drugs plus surgery or implant removal / remove a single small lesion and watch
 - *It depends on:* depth and number of lesions, implant present, species and macrolide resistance, immune suppression, transplant, other cases from the same place
 - *AI today:* Early research
@@ -2443,7 +2443,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start one drug or a combination for nocardia infection?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* sulfa-based drug alone / sulfa-based drug plus imipenem / three drugs including amikacin or linezolid
 - *It depends on:* brain MRI result, skin only or lung, transplant or steroid use, species and susceptibility, kidney function, sulfa allergy
 - *AI today:* Early research
@@ -2453,7 +2453,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start steroids for a leprosy reaction, or another drug, while continuing leprosy treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* steroids / thalidomide under its safety program / higher-dose clofazimine / pain relief and early review
 - *It depends on:* new nerve pain or weakness, painful nodules with fever, eye inflammation, pregnancy potential, diabetes, latent tuberculosis or strongyloides
 - *AI today:* Early research
@@ -2462,7 +2462,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop nocardia treatment at 3 to 6 months, or continue for a year or more?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and watch / continue full treatment / continue a preventive sulfa dose
 - *It depends on:* site including brain, change on MRI or CT, ongoing immune suppression, drug side effects, past relapse
 - *AI today:* Early research
@@ -2477,7 +2477,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give a live measles or chickenpox vaccine to a child who already has a transplant?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* do not give / give after specialist immune checks / rely on household vaccination and immune globulin after exposure
 - *It depends on:* years since transplant, organ, immune suppression level, recent rejection, antibody and T-cell results, local measles outbreak
 - *AI today:* Early research
@@ -2487,7 +2487,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give a preventive azole to a transplant recipient at risk of valley fever or histoplasmosis?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluconazole / itraconazole / regular blood and urine tests without drugs / no special plan
 - *It depends on:* residence or travel in the area, past infection or antibodies, donor results, time since transplant, tacrolimus interaction, liver tests
 - *AI today:* Early research
@@ -2497,7 +2497,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which infections to test for first in fever after organ transplant, given the time since surgery?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* surgical site imaging, line and blood cultures and donor results / viral load, fungal markers and chest CT / community virus tests with lymph node exam and imaging
 - *It depends on:* weeks since transplant, organ, recent rejection treatment, preventive drugs taken, donor culture results, travel and animal contact
 - *AI today:* Early research
@@ -2506,7 +2506,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is a rising adenovirus level after stem cell transplant risky enough to start cidofovir?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* repeat weekly and lower immune suppression / cidofovir with kidney protection / virus-specific T cells through a trial or expanded access
 - *It depends on:* viral load height and pace, lymphocyte count, stool virus level, T-cell depletion, graft-versus-host disease, eGFR
 - *AI today:* Early research
@@ -2515,7 +2515,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Accept an organ from a donor with a bloodstream infection or meningitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* accept and treat the recipient / decline / wait for organism identification before deciding
 - *It depends on:* organism and susceptibility, hours of active treatment in the donor, donor brain illness explained, organ involved, recipient urgency, consent
 - *AI today:* Early research
@@ -2525,7 +2525,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Accept a kidney or liver from a donor with HIV for a candidate who has HIV?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* accept after resistance review and a drug plan / decline and wait for a donor without HIV / list for both kinds of donor
 - *It depends on:* candidate's viral suppression, donor's treatment and resistance history, expected wait and illness severity, past serious HIV infections, drug options without a booster, candidate's wishes
 - *AI today:* Early research
@@ -2534,7 +2534,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Does a rising Epstein-Barr virus level after transplant need action before a lump or fever appears?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* repeat test in one to two weeks / lower immune suppression / scan and biopsy any node / rituximab
 - *It depends on:* donor and recipient status, viral load trend, age, T-cell depleting drugs, swollen nodes or weight loss, rejection risk
 - *AI today:* Early research
@@ -2549,7 +2549,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Admit for intravenous treatment of pelvic inflammatory disease or treat at home?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* outpatient treatment with early review / admit / urgent gynecology review
 - *It depends on:* pregnancy, abscess on ultrasound, vomiting, fever severity, surgical emergency not excluded, failed oral treatment
 - *AI today:* Early research
@@ -2564,7 +2564,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Seek phage therapy for an implant infection that antibiotics and surgery have not cured?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* request matched phage, added to antibiotics and surgery, through a trial or FDA expanded access / repeat surgery (washout or staged exchange) with antibiotics / continue suppressive antibiotics / remove the implant or limb, or comfort-focused care
 - *It depends on:* stored organism for matching, surgical options left, active antibiotics left, severity and time available, immune status, trial or expanded access route
 - *AI today:* Early research
@@ -2579,7 +2579,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat suspected Pneumocystis pneumonia before a lung sample is taken?**
 
-- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Triage · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* start now and sample within days / sample first, then decide / start now without a sample when too sick for bronchoscopy
 - *It depends on:* oxygen level, CT pattern, CD4 count or steroid dose, preventive drug taken, beta-glucan, wait for bronchoscopy
 - *AI today:* Early research
@@ -2589,7 +2589,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add steroids for Pneumocystis pneumonia in a patient without HIV?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add a steroid course / keep the current steroid dose / no added steroid / lower other immune drugs
 - *It depends on:* oxygen level, hours since antibiotics began, current steroid dose, ventilation, other infection such as mold or cytomegalovirus, glucose control
 - *AI today:* Early research
@@ -2604,7 +2604,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start Pneumocystis prevention for someone on long-term steroids or other immune suppression?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start sulfa-based drug / use alternative drug / no prevention
 - *It depends on:* steroid dose and duration, second immune drug, lymphocyte count, transplant, sulfa allergy, kidney function
 - *AI today:* Early research
@@ -2614,7 +2614,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for Pneumocystis prevention when sulfa cannot be used?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* rechallenge or desensitize to the sulfa drug / atovaquone / dapsone / monthly inhaled pentamidine
 - *It depends on:* type of sulfa reaction, G6PD level, kidney function and potassium, asthma, toxoplasma antibody, blood counts
 - *AI today:* Early research
@@ -2624,7 +2624,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Keep the sulfa-based drug for Pneumocystis prevention in early pregnancy or near birth?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue with folic acid and detailed ultrasound / change drug for the first trimester / continue and alert the newborn team about jaundice
 - *It depends on:* weeks of pregnancy, CD4 count or immune drug, folic acid use, G6PD status, toxoplasma antibody, past Pneumocystis
 - *AI today:* Early research
@@ -2633,7 +2633,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop Pneumocystis prevention after transplant or immune drugs, or keep it going for longer?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop / continue for a set time / continue for life / change drug because of side effects
 - *It depends on:* organ transplanted, steroid dose now, time since transplant or rituximab, recent rejection treatment, lymphocyte count, past Pneumocystis
 - *AI today:* Early research
@@ -2648,7 +2648,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Repeat blood cultures during treatment of a gram-negative bloodstream infection?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no repeat when improving with a controlled source / repeat once at one to two days / repeat until clear and look for a hidden source
 - *It depends on:* source controlled, fever after 48 hours, central line or heart device, resistant organism, weak immunity, false-positive risk
 - *AI today:* Early research
@@ -2658,7 +2658,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which heart echo, if any, for enterococcus or mouth-type strep in the blood?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* no echo with watching / surface echo / esophageal echo
 - *It depends on:* number of positive cultures, unknown source, valve disease or prosthetic valve, new murmur or emboli, symptoms over a week, strep species
 - *AI today:* Validated tools
@@ -2668,7 +2668,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is a skin-type staph in one blood culture bottle a contaminant?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat as contaminant / repeat cultures before deciding / treat as true infection
 - *It depends on:* number of positive sets, time to positivity, central line or implant, fever, repeat cultures
 - *AI today:* Early research
@@ -2677,7 +2677,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Change antibiotics tonight on a rapid gene result from a positive blood culture?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* broaden now / narrow now / keep current drugs until full susceptibility
 - *It depends on:* organism and resistance genes reported, resistance enzymes the panel cannot see, shock, current drugs, past cultures, source and mixed infection
 - *AI today:* Early research
@@ -2686,7 +2686,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Arrange a colonoscopy after a blood culture grows a bacterium linked to bowel cancer?**
 
-- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Hand over and follow up · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* colonoscopy once recovered / CT scan now for a gut source, then colonoscopy / no colonoscopy when a recent good one exists
 - *It depends on:* species such as Streptococcus gallolyticus or Clostridium septicum, last colonoscopy, anemia or bowel symptoms, other clear source, fitness and life expectancy
 - *AI today:* Early research
@@ -2696,7 +2696,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Call back tonight a patient sent home whose blood culture has turned positive?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* return now for exam and treatment / visit next morning with repeat cultures / phone advice only for a likely contaminant in a well patient
 - *It depends on:* organism or Gram stain, number of positive bottles, current symptoms by phone, valve, line or implant, weak immunity, antibiotic already given
 - *AI today:* Early research
@@ -2710,7 +2710,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add rifampin for staph infection when the joint replacement is kept or exchanged in one stage?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add rifampin with a partner drug once the wound is dry / partner drug alone / avoid rifampin because of interactions and use another pair
 - *It depends on:* staph susceptibility to rifampin, wound dry and blood cleared, partner drug such as a fluoroquinolone, warfarin and other interacting drugs, liver tests, implant kept or exchanged
 - *AI today:* Early research
@@ -2721,7 +2721,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Clean out and keep the infected joint replacement, or remove it?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* debride and retain / exchange the joint in one or two stages / remove without a new joint, or amputate / long-term suppression without cure
 - *It depends on:* symptom duration, implant stability, sinus tract, organism, soft tissue quality and bone loss, surgical fitness and goals
 - *AI today:* Validated tools
@@ -2731,7 +2731,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How long to give antibiotics after surgery for an infected joint replacement?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* six weeks / twelve weeks / three to six months
 - *It depends on:* operation type such as retention, one-stage or two-stage exchange, organism, rifampin use, hip or knee, bone involvement, amputation level
 - *AI today:* Early research
@@ -2741,7 +2741,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Stop long-term suppressive antibiotics in a patient whose infected joint was kept?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue for life / stop with a relapse plan / lower the dose or change drug
 - *It depends on:* years without symptoms, organism, side effects, fitness for more surgery, patient goals, loosening on X-ray
 - *AI today:* Early research
@@ -2756,7 +2756,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is the risk of heart infection after acute Q fever high enough to treat for about a year?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* short doxycycline course with repeat antibody tests / doxycycline plus hydroxychloroquine for about a year / echo first, then decide
 - *It depends on:* valve disease on echo, artificial valve or vessel graft, age, antibody titer trend, pregnancy, eye disease and G6PD level
 - *AI today:* Early research
@@ -2766,7 +2766,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug combination for brucellosis, and for how long?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* doxycycline plus rifampin / doxycycline plus an aminoglycoside / three drugs for months for spine, heart or brain disease / trimethoprim-sulfamethoxazole based plan when doxycycline is unsuitable
 - *It depends on:* spine or joint disease, heart valve or brain disease, pregnancy, age under 8, kidney function and hearing, past relapse
 - *AI today:* Early research
@@ -2780,7 +2780,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is a carrier of carbapenem-resistant bacteria at high enough risk to start a newer drug before cultures?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* newer drug matched to the carried strain now / usual broad drug plus a rapid gene test / no antibiotic while another cause is sought when stable
 - *It depends on:* number of body sites carrying it, intensive care stay, recent abdominal procedure, chemotherapy or radiation, shock, resistance enzyme of the carried strain
 - *AI today:* Validated tools
@@ -2790,7 +2790,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is a beta-lactamase-producing germ likely enough in this bloodstream infection to start a carbapenem?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Start a carbapenem now / Use a standard drug and wait for the result / Ask the lab for a rapid resistance test first
 - *It depends on:* past resistant cultures, recent antibiotic days, recent hospital care abroad, long-term lines or devices, age, how sick the patient is
 - *AI today:* Validated tools
@@ -2800,7 +2800,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Change ceftriaxone when Enterobacter or a similar organism grows but tests sensitive?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* continue ceftriaxone to finish / change to cefepime / change to a carbapenem / oral fluoroquinolone or sulfa drug once stable
 - *It depends on:* species, infection site, source controlled, clinical response, cefepime test result, brain or heart valve infection
 - *AI today:* Early research
@@ -2810,7 +2810,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use a carbapenem when the organism makes an extended-spectrum beta-lactamase?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* carbapenem / non-carbapenem active drug / oral step-down once stable, including tebipenem for urinary infection
 - *It depends on:* infection site, severity, susceptibility report, carbapenem-resistance history, allergy, oral option available
 - *AI today:* Early research
@@ -2820,7 +2820,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use an older drug instead of a newest one for a carbapenem-resistant urinary infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* aminoglycoside / oral drug such as fosfomycin or pivmecillinam for cystitis / newer beta-lactam combination, including cefepime-zidebactam / cefiderocol
 - *It depends on:* cystitis or kidney infection, blood culture, susceptibility to aminoglycosides and oral drugs, kidney function, stent or blockage, pregnancy
 - *AI today:* Early research
@@ -2830,7 +2830,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use one drug or two for Stenotrophomonas infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* cefiderocol / aztreonam-avibactam plus a second drug / sulfa-based drug or minocycline plus a second drug / levofloxacin plus a second drug
 - *It depends on:* neutropenia, bleeding or fast-worsening pneumonia, true infection or airway carriage, susceptibility result, QT interval, kidney function
 - *AI today:* Early research
@@ -2840,7 +2840,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for Pseudomonas resistant to all the usual beta-lactams?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ceftolozane-tazobactam / ceftazidime-avibactam / imipenem-relebactam / cefiderocol
 - *It depends on:* infection site such as lung, urine or blood, carbapenemase test, susceptibility to newer drugs, past newer-drug exposure, kidney function
 - *AI today:* Early research
@@ -2850,7 +2850,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which newer drug for carbapenem-resistant gut bacteria, given the resistance enzyme found?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ceftazidime-avibactam or meropenem-vaborbactam / aztreonam-avibactam / ceftazidime-avibactam plus aztreonam / cefiderocol
 - *It depends on:* carbapenemase type or none, species, susceptibility results, infection site, past newer-drug exposure, kidney function
 - *AI today:* Early research
@@ -2860,7 +2860,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which treatment for severe carbapenem-resistant Acinetobacter infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* sulbactam-durlobactam plus a carbapenem / high-dose ampicillin-sulbactam with a partner until it arrives / cefiderocol with a partner / polymyxin-based combination as a last resort
 - *It depends on:* true infection or carriage, sulbactam-durlobactam access and result, metallo-enzyme found, infection site, kidney function, seizure risk
 - *AI today:* Early research
@@ -2875,7 +2875,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Screen roommates and unit when a resistant organism is found after days without precautions?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* screen roommates only / screen the whole unit repeatedly / isolate contacts until results / flag discharged contacts for testing
 - *It depends on:* organism such as Candida auris or carbapenemase producer, days shared, shared bathroom or device, contacts already discharged, care needs, transfer facility
 - *AI today:* Early research
@@ -2885,7 +2885,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Screen this admission for Candida auris or carbapenem-resistant bacteria?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* screen and isolate until results / screen without isolation / no screening
 - *It depends on:* recent care abroad or in a long-term acute care facility, ventilator or tracheostomy, prior colonization, outbreak at sending facility, unit type
 - *AI today:* Early research
@@ -2894,7 +2894,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use antiseptic baths and nasal treatment for every ICU patient, or only known carriers?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* every ICU patient / carriers found by screening / antiseptic baths alone / standard hygiene only
 - *It depends on:* unit staph and bloodstream infection rates, admission screening in place, mupirocin resistance, skin reactions, age, length of stay
 - *AI today:* Early research
@@ -2908,7 +2908,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give linezolid to a patient taking an antidepressant or methadone?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give linezolid with close watching / stop the antidepressant and give linezolid / choose another antibiotic / use tedizolid
 - *It depends on:* antidepressant type and dose, number of serotonin drugs, other active drugs, planned length, opioid use, ability to watch closely
 - *AI today:* Early research
@@ -2919,7 +2919,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which drug for vancomycin-resistant enterococcus in the blood?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* high-dose daptomycin / linezolid / daptomycin plus a beta-lactam / ampicillin for a sensitive strain
 - *It depends on:* species, daptomycin susceptibility, heart valve infection, lung focus, platelet count, serotonin drugs
 - *AI today:* Early research
@@ -2928,7 +2928,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Guide vancomycin dosing by total daily exposure or by trough level?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* total exposure from software with one or two levels / two timed levels and a formula / trough only for short courses / change to another drug
 - *It depends on:* severity of resistant staph infection, kidney function and trend, obesity or dialysis, age, other kidney-toxic drugs, software access
 - *AI today:* Validated tools
@@ -2938,7 +2938,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop linezolid when platelets fall or numbness starts?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* continue with twice-weekly counts / lower the dose by blood level / change to tedizolid / change to another drug class
 - *It depends on:* weeks of treatment, platelet trend, kidney function, nerve or vision symptoms, lactate, remaining course
 - *AI today:* Early research
@@ -2952,7 +2952,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give a preventive antiviral after household exposure to COVID-19?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* no drug, with testing if symptoms start / ensitrelvir course started within three days of contact / test now and treat as infection if positive
 - *It depends on:* hours since contact, age and risk conditions, immune suppression, pregnancy potential, interacting drugs, symptoms or positive test already
 - *AI today:* Early research
@@ -2961,7 +2961,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give preventive flu drugs to a person living with someone who has influenza?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* preventive oseltamivir course / single-dose baloxavir / treat at the first symptom / no drug
 - *It depends on:* hours since exposure, own risk conditions, vaccination this season, immune suppression, pregnancy, age
 - *AI today:* Early research
@@ -2971,7 +2971,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Test and treat for bird flu a patient who is ill after contact with sick cattle or poultry?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* isolate, send a public health bird flu test and start oseltamivir / test for seasonal flu only / monitor for ten days without testing when well
 - *It depends on:* type and date of animal contact, red eyes or breathing symptoms, protective equipment worn, severity, household contacts at risk, seasonal flu test result
 - *AI today:* Early research
@@ -2981,7 +2981,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add baricitinib, tocilizumab or neither to dexamethasone in worsening COVID-19?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* add baricitinib / add tocilizumab / dexamethasone alone and reassess / abatacept or infliximab when neither can be used
 - *It depends on:* oxygen support level and pace, inflammatory markers, kidney function, clot risk, active second infection, other immune drugs
 - *AI today:* Early research
@@ -2991,7 +2991,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give remdesivir to a patient admitted with COVID-19?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* give and stop at discharge or course end / give a short course when no oxygen is needed but risk is high / do not give when ventilated or late
 - *It depends on:* oxygen need, day of illness, immune suppression, ventilator use, liver enzymes, reason for admission
 - *AI today:* Early research
@@ -3000,7 +3000,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give ribavirin for RSV after stem cell or lung transplant?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* supportive care and close review / oral ribavirin / inhaled ribavirin / ribavirin with immune globulin
 - *It depends on:* transplant type and time since, lymphocyte count, chest imaging, oxygen need, graft-versus-host disease, pregnancy
 - *AI today:* Early research
@@ -3009,7 +3009,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start an antiviral for influenza or COVID-19 in this outpatient?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start oral antiviral / no antiviral with safety-net advice / refer for IV antiviral
 - *It depends on:* virus found or suspected, days since symptom onset, age, pregnancy or other risk condition, immune suppression, drug interactions and kidney function
 - *AI today:* Early research
@@ -3019,7 +3019,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start dexamethasone for COVID-19 when oxygen levels are borderline?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start and stop when off oxygen / hold and recheck oxygen / keep the usual steroid dose only
 - *It depends on:* oxygen saturation on room air, usual oxygen level, day of illness, steroid already taken, diabetes, strongyloides risk
 - *AI today:* Early research
@@ -3028,7 +3028,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which antiviral plan for influenza in hospital: oseltamivir alone, longer or combined?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oseltamivir for the standard course / longer oseltamivir course / add baloxavir / peramivir by vein when the gut cannot absorb
 - *It depends on:* gut absorption, breathing support, immune suppression, continued viral shedding, resistance result, kidney function
 - *AI today:* Early research
@@ -3039,7 +3039,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which COVID-19 antiviral plan when nirmatrelvir clashes with the patient's regular drugs?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* pause or lower the regular drug during treatment / remdesivir by vein for three days / molnupiravir when neither is possible / no antiviral when risk is low
 - *It depends on:* name of the clashing drug, safety of pausing it, day of illness, transplant drug levels, kidney function, infusion access
 - *AI today:* Early research
@@ -3049,7 +3049,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Treat again or for longer when COVID-19 persists for weeks in a patient with weak immunity?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* longer or combined antivirals / add high-titer convalescent plasma / reduce immune suppression where possible / watch when well with falling virus
 - *It depends on:* weeks positive and viral load, symptoms and lung imaging, B-cell drug use, antibody level, prior antiviral courses, planned chemotherapy
 - *AI today:* Early research
@@ -3063,7 +3063,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Keep trying for blood cultures before the first antibiotic when veins are very hard?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Draw from another site and then treat / Give the antibiotic now and culture right after / Call a skilled drawer with a strict time limit
 - *It depends on:* blood pressure, failed attempts so far, minutes since sepsis was recognized, existing lines, suspected heart valve infection, skilled staff nearby
 - *AI today:* Human judgment
@@ -3073,7 +3073,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is this emergency patient with a blood culture ordered at high risk of sepsis within 24 hours?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* antibiotics now and ICU review / rapid assessment then antibiotics within 3 hours / monitor without antibiotics
 - *It depends on:* sepsis risk score, vital signs, lactate, white cell and platelet counts, likely source, immune status
 - *AI today:* Authorized product, such as Sepsis ImmunoScore
@@ -3083,7 +3083,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which sepsis antibiotic goes in first when there is only one working vein?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Give the broad fast drug first / Give both together through compatible tubing / Place a second line or bone needle and give both
 - *It depends on:* likely source, breadth of each drug, infusion time, drug compatibility, allergy history, speed of getting a second line
 - *AI today:* Human judgment
@@ -3092,7 +3092,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Run this penicillin-type or carbapenem dose quickly, or over several hours?**
 
-- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *When:* Dose and deliver · *Kind:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Give a short infusion / Give a first quick dose then long infusions / Run a continuous infusion
 - *It depends on:* illness severity, resistance of the germ, kidney function, number of free lines, drug stability, other infusions due
 - *AI today:* Early research
@@ -3107,7 +3107,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which walk-in at a sexual health clinic is seen first when slots run short?**
 
-- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *When:* Triage · *Kind:* [beds and waiting lists](../docs/SCAFFOLDS.md#allocate)
 - *Options:* See a clinician now / Send to nurse-only testing / Book a visit within days
 - *It depends on:* symptoms, recent exposure within days, pregnancy, known positive result, age, chance of not returning
 - *AI today:* Early research
@@ -3116,7 +3116,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use express testing without an exam, or see a clinician for this visit?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* Express self-collected testing / Full clinician visit / Testing now with a phone visit later
 - *It depends on:* symptoms, known contact with infection, pregnancy, HIV prevention need, past infections, patient wish
 - *AI today:* Early research
@@ -3125,7 +3125,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next step when a patient with a positive gonorrhea or syphilis test can't be reached?**
 
-- *When:* Hand over and follow up · *Scaffold:* [chase](../docs/SCAFFOLDS.md#chase)
+- *When:* Hand over and follow up · *Kind:* [follow-up](../docs/SCAFFOLDS.md#chase)
 - *Options:* Try another agreed contact route / Ask health department staff to find the patient / Send a letter with no result shown
 - *It depends on:* test result, pregnancy, days since the result, contact attempts made, consent for messages, partners at risk
 - *AI today:* Human judgment
@@ -3139,7 +3139,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which protection after chickenpox exposure in a pregnant or immune-suppressed person without immunity?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* varicella immune globulin / oral acyclovir or valacyclovir course / vaccine when not pregnant and immunity is normal / watch and treat at first spot
 - *It depends on:* antibody result or vaccine history, days since exposure, pregnancy, type of immune suppression, closeness of contact
 - *AI today:* Early research
@@ -3150,7 +3150,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give intravenous acyclovir or tablets for shingles in a person with weak immunity?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral valacyclovir at home with early review / admit for intravenous acyclovir with airborne and contact isolation / same-day eye review plus antiviral
 - *It depends on:* number of skin areas involved or spread, eye, ear or brain signs, type and depth of immune suppression, kidney function, days since rash began, ability to take tablets
 - *AI today:* Early research
@@ -3164,7 +3164,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Offer staph clearance washes and nasal ointment for repeated boils?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* hygiene and wound covering only / nasal mupirocin plus antiseptic washes / treat the whole household / short oral course added
 - *It depends on:* number of episodes, household members affected, culture result, groin or armpit pattern of hidradenitis, shared towels or sports, skin tolerance
 - *AI today:* Early research
@@ -3174,7 +3174,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start long-term penicillin after repeated leg cellulitis?**
 
-- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Prevent and screen · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* treat swelling and toe web disease first / add daily or monthly penicillin / standby antibiotic at home
 - *It depends on:* episodes per year, leg swelling, toe web fungus, body mass index, penicillin allergy, episodes truly infection
 - *AI today:* Early research
@@ -3184,7 +3184,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Take a surface swab, a deep sample or no culture from this draining wound?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Take no culture / Clean the wound and take deep tissue / Swab fresh pus after cleaning
 - *It depends on:* signs of spreading infection, wound depth, bone exposed, recent antibiotics, past resistant germs, plan for surgery
 - *AI today:* Human judgment
@@ -3194,7 +3194,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add clindamycin, linezolid or immune globulin for severe group A strep infection with shock?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* penicillin plus clindamycin / penicillin plus linezolid / add immune globulin to the toxin-blocking pair
 - *It depends on:* toxic shock features, clindamycin resistance locally, surgery done, kidney function, serotonin drugs, hours since onset
 - *AI today:* Early research
@@ -3204,7 +3204,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Add methicillin-resistant staph cover for cellulitis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* strep-focused drug only / add resistant staph cover / drain and culture first
 - *It depends on:* pus or abscess, prior resistant staph, injection drug use, systemic illness, failed first antibiotic
 - *AI today:* Early research
@@ -3214,7 +3214,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Cover Vibrio, Aeromonas or fish-tank germs in a wound infection after water contact?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* doxycycline plus ceftriaxone now with surgical review / fluoroquinolone or similar for fresh water / biopsy and culture for a slow nodule
 - *It depends on:* salt, brackish or fresh water, liver disease or iron overload, blood blisters or shock, hours or weeks since injury, raw shellfish eaten, fish tank or medicinal leech
 - *AI today:* Early research
@@ -3224,7 +3224,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give one long-acting antibiotic dose for skin infection instead of a hospital stay?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral antibiotics at home / single dalbavancin or oritavancin dose with recheck / admit for intravenous treatment
 - *It depends on:* sepsis or deep infection, resistant staph risk, vein access, kidney function, reliable recheck in two days, cost and coverage
 - *AI today:* Early research
@@ -3233,7 +3233,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop cellulitis antibiotics at day 5 when the skin is still red?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and elevate the leg / extend to 7 to 10 days / scan for abscess or change drug
 - *It depends on:* warmth, pain and edge shrinking, fever gone, abscess, lymphedema or obesity, weak immunity, mimic such as stasis
 - *AI today:* Early research
@@ -3243,7 +3243,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Call a surgeon tonight when skin redness keeps spreading past the marked line?**
 
-- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *When:* Monitor · *Kind:* [getting worse](../docs/SCAFFOLDS.md#watch)
 - *Options:* Call the surgeon now / Recheck the line within one to two hours / Change the antibiotic and recheck the same day
 - *It depends on:* speed of spread, pain out of proportion, numb or dusky skin, blood pressure, lactate, hours on antibiotics
 - *AI today:* Early research
@@ -3258,7 +3258,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Get an emergency whole-spine MRI for back pain with fever or infection risk?**
 
-- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Triage · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* whole-spine MRI now / transfer tonight for MRI / inflammatory markers first and MRI if raised, when there is no nerve deficit
 - *It depends on:* new weakness or bladder change, fever, injection drug use or recent bloodstream infection, inflammatory markers, recent spine procedure, MRI available on site
 - *AI today:* Early research
@@ -3273,7 +3273,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is an echo through the esophagus needed in Staph aureus bloodstream infection?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* surface echo only / add esophageal echo / repeat echo in about a week
 - *It depends on:* surface echo quality, prosthetic valve or pacemaker, days of positive cultures, community onset, embolic signs
 - *AI today:* Validated tools
@@ -3283,7 +3283,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Order a heart echo in a child with Staph aureus bloodstream infection?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* surface echo now / no echo when cultures clear fast and a bone focus explains it / add esophageal echo
 - *It depends on:* days of positive cultures, congenital heart disease, new murmur or embolic signs, central line, bone or joint focus found, methicillin resistance
 - *AI today:* Early research
@@ -3292,7 +3292,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Scan the whole body for hidden spread in Staph aureus bloodstream infection, or only where it hurts?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* scan only where symptoms point / PET with CT of the whole body / CT of chest and belly plus spine MRI when PET is not available
 - *It depends on:* days of positive cultures, community onset, implants or grafts, back pain or other focal signs, fever at 72 hours, kidney function and contrast risk
 - *AI today:* Early research
@@ -3301,7 +3301,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Take blood cultures when Staph aureus grows in the urine?**
 
-- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Choose tests · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood cultures today before antibiotics / treat as urine infection and review / remove catheter and repeat urine culture
 - *It depends on:* fever or chills, urinary catheter or recent urinary procedure, urinary symptoms, heart valve or implant, back pain, recent intravenous line
 - *AI today:* Early research
@@ -3310,7 +3310,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Is this Staph aureus bloodstream infection low risk enough for a 2-week course?**
 
-- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Risk and prognosis · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat for 2 weeks / treat for 4 to 6 weeks / whole-body imaging before deciding
 - *It depends on:* follow-up culture clearance, echo result, implants or grafts, deep or spread focus, fever at 72 hours, dialysis
 - *AI today:* Early research
@@ -3319,7 +3319,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first drug for a methicillin-resistant Staph aureus bloodstream infection?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* vancomycin / daptomycin when the lung is not the source / ceftobiprole
 - *It depends on:* lung infection, kidney function, vancomycin susceptibility and past exposure, brain or valve involvement, muscle enzyme and statin use, drug-level monitoring available
 - *AI today:* Early research
@@ -3328,7 +3328,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which main drug for a Staph aureus bloodstream infection sensitive to methicillin?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* cefazolin / nafcillin or oxacillin / penicillin when the laboratory confirms susceptibility
 - *It depends on:* brain or spine cord involvement, penicillin susceptibility confirmed by the laboratory, kidney function, allergy history, size of undrained infection, sodium and liver tests
 - *AI today:* Early research
@@ -3338,7 +3338,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Use a video infection specialist or transfer the patient for Staph aureus in the blood at a small hospital?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* bedside specialist visit here / video specialist plus a care checklist / transfer to a larger hospital
 - *It depends on:* specialist on site, esophageal echo and MRI on site, valve or implant, days of positive cultures, surgery likely, patient and family wishes
 - *AI today:* Early research
@@ -3348,7 +3348,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Finish Staph aureus bloodstream treatment with dalbavancin, tablets or daily intravenous drug?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* daily intravenous drug / two spaced dalbavancin doses / tablets with close follow-up
 - *It depends on:* blood cultures cleared, brain infection or left-sided valve infection, retained infected implant, kidney function, home infusion safety, tablet absorption and reliability
 - *AI today:* Early research
@@ -3358,7 +3358,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Change or add drugs when Staph aureus blood cultures stay positive for days?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* find and drain a focus first / switch drug / add a second drug
 - *It depends on:* days positive, undrained focus, drug levels, susceptibility, lung involvement, retained device
 - *AI today:* Early research
@@ -3367,7 +3367,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 How soon to repeat blood cultures in Staph aureus bloodstream infection, and when to stop?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat every day until clear / Repeat every two days until clear / Stop once clear and repeat only if fever returns
 - *It depends on:* date of last positive culture, fever, source removed or not, heart valve or device, drug in use, new pain
 - *AI today:* Human judgment
@@ -3381,7 +3381,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is the risk of an immune flare high enough to add prednisone when HIV drugs start during tuberculosis?**
 
-- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *When:* Risk and prognosis · *Kind:* [risk and prognosis](../docs/SCAFFOLDS.md#estimate)
 - *Options:* add a short preventive prednisone course / start HIV drugs without a steroid and review early / use the separate steroid plan for brain disease
 - *It depends on:* CD4 count, weeks of tuberculosis treatment, rifampin resistance, brain involvement, Kaposi sarcoma, hepatitis B or strongyloides risk
 - *AI today:* Early research
@@ -3391,7 +3391,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Delay HIV treatment when tuberculosis or cryptococcal meningitis is present?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start HIV drugs within two weeks / start later, within about two months / hold until brain infection is controlled
 - *It depends on:* CD4 count, infection site, brain involvement, weeks of infection treatment so far, response to infection treatment, drug interactions
 - *AI today:* Early research
@@ -3400,7 +3400,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Start HIV drugs in a person whose virus stays undetectable without treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start treatment / observe with regular viral load and CD4 count / refer to a research study while observing
 - *It depends on:* years of control, brief viral rises, CD4 count trend, heart or cancer risk, pregnancy plans, patient preference
 - *AI today:* Early research
@@ -3410,7 +3410,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which HIV drugs to combine with a rifamycin during tuberculosis treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* dolutegravir at adjusted dose with rifampin / efavirenz-based regimen / change rifampin to rifabutin and adjust
 - *It depends on:* rifampin or rifapentine or rifabutin, current HIV regimen, resistance history, pregnancy, hepatitis B status, long-acting injections in use
 - *AI today:* Early research
@@ -3419,7 +3419,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first HIV regimen to start on the day of diagnosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* integrase inhibitor based pill / boosted protease inhibitor regimen pending resistance test / two-drug regimen once results are known
 - *It depends on:* prior cabotegravir prevention injections, hepatitis B status, pregnancy potential, kidney function, viral load, drug interactions
 - *AI today:* Early research
@@ -3429,7 +3429,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first HIV regimen when chronic hepatitis B is also present?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* integrase inhibitor with tenofovir alafenamide and emtricitabine / integrase inhibitor with tenofovir disoproxil and lamivudine / HIV regimen without tenofovir plus entecavir
 - *It depends on:* hepatitis B DNA level, liver scarring, eGFR, bone disease, HIV resistance test, hepatitis D test
 - *AI today:* Early research
@@ -3439,7 +3439,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Restart HIV drugs today, or test first, when a person returns after months without treatment?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* restart the last regimen today and send tests / start a high-barrier regimen today / wait for resistance results / rule out brain or lung infection first
 - *It depends on:* last regimen and why it stopped, past resistance, headache or cough or vision change, last CD4 count, hepatitis B status, barriers to staying in care
 - *AI today:* Early research
@@ -3453,7 +3453,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Do a lumbar puncture in syphilis with eye, ear or neurologic symptoms?**
 
-- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose tests · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* puncture then treat / treat as neurologic syphilis without puncture for isolated eye or ear disease / same-day eye or hearing exam, then decide
 - *It depends on:* cranial nerve signs, vision or hearing loss, eye exam confirms disease, HIV status, titer, treatment delay
 - *AI today:* Early research
@@ -3464,7 +3464,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add a second penicillin dose a week later for early syphilis in pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard single dose for the stage / add a second dose one week later / three weekly doses when the length of infection is unknown
 - *It depends on:* stage of syphilis, weeks of pregnancy, fetal ultrasound signs, antibody titer, true penicillin allergy, penicillin supply
 - *AI today:* Early research
@@ -3474,7 +3474,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give one or three weekly penicillin injections for syphilis found without symptoms?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* one injection as early infection / three weekly injections as unknown length / nerve and eye exam with lumbar puncture first if signs
 - *It depends on:* date of last negative test, symptoms or known contact in the past year, antibody titer, earlier treatment, pregnancy, nerve or eye signs
 - *AI today:* Early research
@@ -3484,7 +3484,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat a sexual partner exposed to syphilis before blood results are back?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat today and send blood tests / test and wait for results / send tests and treat only if follow-up is uncertain
 - *It depends on:* days since last contact, stage in the index patient, chance of follow-up, pregnancy, past syphilis and titer, symptoms, penicillin allergy
 - *AI today:* Early research
@@ -3494,7 +3494,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Use doxycycline instead of penicillin injections for syphilis with allergy or short supply?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* penicillin injection after allergy testing or desensitization / doxycycline for two or four weeks / ceftriaxone course / imported penicillin product through public health
 - *It depends on:* pregnancy, stage of syphilis, nerve, eye or ear signs, type of allergic reaction, HIV status, likelihood of finishing weeks of pills
 - *AI today:* Early research
@@ -3504,7 +3504,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which drug for syphilis of the eye, ear or brain?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* intravenous penicillin / penicillin after desensitization / intramuscular procaine penicillin with probenecid if available / daily ceftriaxone
 - *It depends on:* true penicillin allergy, vision or hearing loss, pregnancy, access to inpatient or home infusion, adherence, eGFR
 - *AI today:* Early research
@@ -3514,7 +3514,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Restart the three-injection penicillin course when a weekly syphilis dose is late?**
 
-- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Dose and deliver · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* give the next dose and carry on / restart the whole course / change to daily doxycycline if not pregnant
 - *It depends on:* days since last dose, pregnancy, doses already given, penicillin supply, chance of return
 - *AI today:* Early research
@@ -3524,7 +3524,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Is a syphilis titer that has not fallen a treatment failure, reinfection or slow response?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* observe with repeat titers / retreat / lumbar puncture and retreat
 - *It depends on:* titer change, months since treatment, stage treated, new exposure, HIV status, symptoms
 - *AI today:* Early research
@@ -3539,7 +3539,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give one preventive dose of doxycycline after this tick bite?**
 
-- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Prevent and screen · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* single dose / watch for rash and fever for 30 days / remove tick and reassure when low risk
 - *It depends on:* tick type, hours attached, hours since removal, Lyme rate in area, pregnancy, age
 - *AI today:* Early research
@@ -3549,7 +3549,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start doxycycline today for possible spotted fever in an adult or child before a rash appears?**
 
-- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Triage · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* start doxycycline now / start with meningitis or sepsis drugs / blood tests now and recheck within a day when very low risk
 - *It depends on:* fever and headache in tick season, area, platelet, sodium and liver results, day of illness, pregnancy, sepsis or meningitis signs
 - *AI today:* Early research
@@ -3559,7 +3559,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat a spreading rash as Lyme disease without a blood test?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* treat now without testing / paired blood tests when the rash is atypical / treat as skin infection or another rash
 - *It depends on:* rash size and pace, tick area and season, days since bite, multiple spots, travel to southern states, tenderness or blistering
 - *AI today:* Early research
@@ -3569,7 +3569,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Admit a patient with Lyme disease and a slow or blocked heartbeat for monitoring?**
 
-- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Risk and prognosis · *Kind:* [admit, refer or discharge](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral doxycycline at home for mild delay without symptoms / admit with continuous ECG and IV ceftriaxone / temporary pacing, not a permanent pacemaker
 - *It depends on:* PR interval on ECG, degree of heart block, fainting or breathlessness or chest pain, age, tick area and rash, troponin or heart function
 - *AI today:* Early research
@@ -3579,7 +3579,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Add exchange transfusion to drug treatment for severe babesiosis?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [surgery, procedure or other care](../docs/SCAFFOLDS.md#choose)
 - *Options:* drugs alone with daily smears / red cell exchange plus drugs / simple transfusion plus drugs
 - *It depends on:* parasite percentage, hemolysis, lung, kidney or liver failure, no spleen, response to drugs, pregnancy
 - *AI today:* Early research
@@ -3589,7 +3589,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat Lyme facial palsy with doxycycline alone, or do a spinal tap first?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* oral doxycycline / spinal tap then decide / IV ceftriaxone for brain or cord disease
 - *It depends on:* headache or stiff neck, both sides affected, brain or cord signs, Lyme blood test, pregnancy, days since onset
 - *AI today:* Early research
@@ -3599,7 +3599,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Extend babesiosis treatment beyond the usual course in a person with weak immunity?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* stop at the usual end and watch / continue for weeks until smears stay clear / change the drug pair when parasites persist
 - *It depends on:* B-cell drug use or lymphoma, no spleen, parasites on repeat smears, symptoms, past relapse, QT interval
 - *AI today:* Early research
@@ -3609,7 +3609,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give more antibiotics for fatigue and pain months after treated Lyme disease?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no antibiotics, symptom care and rehabilitation / test for another illness / retreat only with objective signs or reinfection
 - *It depends on:* objective signs such as swelling or nerve change, first treatment given, new tick bite, sleep and mood, other illness tests
 - *AI today:* Early research
@@ -3619,7 +3619,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which next treatment when Lyme arthritis persists after one antibiotic course?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch when mild / second oral course / IV ceftriaxone when little or no response / rheumatology drugs after repeat treatment fails
 - *It depends on:* swelling severity, missed doses, improvement so far, joint fluid result, courses given, other joint disease
 - *AI today:* Early research
@@ -3635,7 +3635,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Test for and treat urine bacteria before this operation in a patient without symptoms?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* culture and brief targeted treatment before urologic surgery / no test or treatment before other surgery / usual surgical dose only
 - *It depends on:* urologic surgery with bleeding expected, joint or other surgery, urinary catheter or stent, past resistant organisms, usual surgical dose planned
 - *AI today:* Early research
@@ -3645,7 +3645,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat bacteria in the urine of a kidney transplant recipient without symptoms?**
 
-- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Diagnose · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* no treatment and watch / treat in the first weeks after transplant / repeat culture and scan when creatinine rises
 - *It depends on:* weeks since transplant, creatinine change, stent or catheter, past graft infection, resistant organism, repeat culture result
 - *AI today:* Early research
@@ -3655,7 +3655,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which first antibiotic for kidney infection or urinary infection with fever?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* narrow IV or oral agent / broader agent for resistance risk / carbapenem or newer agent for shock with resistance risk
 - *It depends on:* sepsis or shock, resistance on prior urine cultures, recent antibiotic exposure, local resistance rates, allergy, kidney function
 - *AI today:* Early research
@@ -3665,7 +3665,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which tablet for a prostate infection when fluoroquinolones cannot be used?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* trimethoprim-sulfamethoxazole / repeated-dose fosfomycin / doxycycline when susceptible / intravenous drug throughout
 - *It depends on:* susceptibility report, allergy or tendon and QT risk, kidney function and potassium, resistant enzyme producer, abscess, sexually transmitted cause
 - *AI today:* Early research
@@ -3675,7 +3675,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which tablet for a woman's bladder infection resistant to the usual drugs?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* nitrofurantoin or fosfomycin / pivmecillinam / gepotidacin / sulopenem with probenecid
 - *It depends on:* susceptibility report, fever or flank pain, pregnancy, kidney function, long QT and interacting drugs, gout or uric acid stones
 - *AI today:* Early research
@@ -3685,7 +3685,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give one week or longer to a man with a urine infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* about seven days / ten to fourteen days for suspected prostate infection / prostate scan and longer course when not improving
 - *It depends on:* fever, prostate tenderness or retention, drug that reaches the prostate, response by day 3, bloodstream infection, abscess or blockage
 - *AI today:* Early research
@@ -3695,7 +3695,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Scan the kidneys when fever lasts three days into treatment of a kidney infection?**
 
-- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Monitor · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* Order a CT scan today / Order an ultrasound today / Change the antibiotic by culture and recheck tomorrow
 - *It depends on:* urine culture sensitivity, blood pressure, kidney stones or blockage, diabetes, pregnancy, creatinine trend
 - *AI today:* Early research
@@ -3709,7 +3709,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Test for valley fever before a biologic or other immune drug in someone from the endemic area?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* antibody test and chest X-ray first / start with regular antibody checks / preventive fluconazole after past infection / treat active disease and delay
 - *It depends on:* time lived in the endemic area, past infection, antibody test, chest X-ray, planned drug class, liver tests
 - *AI today:* Early research
@@ -3719,7 +3719,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give antifungal drugs for a histoplasma lung nodule found by chance?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* no antifungal / no drug but repeat CT / treat before planned immune suppression
 - *It depends on:* symptoms, calcium in nodule, immune suppression now or planned, growth on scans, cancer excluded, smoking history
 - *AI today:* Early research
@@ -3729,7 +3729,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Start amphotericin or an azole for histoplasmosis or blastomycosis with spread or low oxygen?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* liposomal amphotericin then itraconazole / itraconazole from the start when mild / amphotericin then a brain-active azole / add a steroid for lung failure
 - *It depends on:* oxygen need, brain involvement, immune suppression, kidney function, heart failure, gut absorption
 - *AI today:* Early research
@@ -3738,7 +3738,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat mild or moderate acute lung histoplasmosis, or watch?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch without drugs / itraconazole course / treat now when immune suppressed
 - *It depends on:* weeks of symptoms, oxygen level, immune suppression, spread outside lung, large lymph nodes, pregnancy
 - *AI today:* Early research
@@ -3748,7 +3748,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Treat mild valley fever of the lung, or watch?**
 
-- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose treatment · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* watch with repeat titers and X-ray / fluconazole for months / search for spread before deciding
 - *It depends on:* weeks of symptoms, weight loss, antibody titer, immune suppression or diabetes, pregnancy, size of lung shadow
 - *AI today:* Early research
@@ -3758,7 +3758,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which plan for valley fever or histoplasmosis diagnosed in pregnancy?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* close watch without drugs / amphotericin / azole after the first trimester / treat after delivery with placenta and baby checked
 - *It depends on:* trimester, lung only or spread, meningitis, titer trend, oxygen level, azole already taken
 - *AI today:* Early research
@@ -3768,7 +3768,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Stop the azole after a year for controlled histoplasmosis or valley fever outside the brain?**
 
-- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Monitor · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* stop and recheck markers / continue at a lower dose / continue while immune suppression lasts
 - *It depends on:* months treated, antigen or titer trend, ongoing immune suppression, CD4 count, bone or spread disease, past relapse
 - *AI today:* Early research
@@ -3778,7 +3778,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which change when valley fever meningitis worsens on fluconazole?**
 
-- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Monitor · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* raise the fluconazole dose / switch to another azole / add amphotericin into spinal fluid / drain or shunt raised pressure plus drug change
 - *It depends on:* spinal fluid pressure and antibody titer, ventricle size, missed doses, drug level, interacting drugs, stroke
 - *AI today:* Early research
@@ -3793,7 +3793,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Hold antibiotics until a spine biopsy is taken in suspected vertebral infection?**
 
-- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *When:* Choose tests · *Kind:* [safety and eligibility](../docs/SCAFFOLDS.md#check)
 - *Options:* hold until biopsy / start now / treat on blood cultures without biopsy
 - *It depends on:* neurologic deficit, sepsis, blood culture result, biopsy delay, recent antibiotics
 - *AI today:* Early research
@@ -3803,7 +3803,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Repeat the spine biopsy after a negative first sample?**
 
-- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *When:* Choose tests · *Kind:* [start, stop or wait](../docs/SCAFFOLDS.md#time)
 - *Options:* second needle biopsy after a drug-free gap / open or camera-assisted biopsy / treat for likely organisms without more sampling
 - *It depends on:* antibiotics before the first sample, blood cultures, nerve deficit, tuberculosis or Brucella exposure, needle or open sample, pain and marker trend
 - *AI today:* Early research
@@ -3813,7 +3813,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Give six weeks or longer for spine bone infection?**
 
-- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Dose and deliver · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* six weeks / eight to twelve weeks / long suppression with retained hardware
 - *It depends on:* undrained abscess, methicillin-resistant Staph aureus, dialysis or weak immunity, spinal hardware, inflammatory marker trend, tuberculosis or Brucella
 - *AI today:* Early research
@@ -3823,7 +3823,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Change treatment when a follow-up spine MRI looks worse but the patient feels better?**
 
-- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *When:* Monitor · *Kind:* [diagnosis](../docs/SCAFFOLDS.md#read)
 - *Options:* finish the planned course / repeat biopsy or cultures / extend antibiotics and rescan / call spine surgeon for new weakness or instability
 - *It depends on:* pain and nerve exam, inflammatory markers at four weeks, soft tissue or abscess change, bone change only, drug adherence, original organism known
 - *AI today:* Early research
@@ -3838,7 +3838,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Test an adult who has lived in Latin America for Chagas disease?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* blood test now, confirmed by a second type / test only with heart or gut signs / no test when no exposure
 - *It depends on:* country and months lived there, relative with Chagas, ECG block or weak heart, childbearing plans, planned immune suppression, kissing bug contact
 - *AI today:* Early research
@@ -3848,7 +3848,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Test for strongyloides, or give ivermectin now, before steroids or chemotherapy?**
 
-- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *When:* Prevent and screen · *Kind:* [investigation](../docs/SCAFFOLDS.md#test)
 - *Options:* test and wait when steroids can wait / ivermectin now without waiting / check for Loa loa before ivermectin
 - *It depends on:* birthplace or travel, eosinophil count, hours until steroids, steroid dose and length, Central Africa stay and Loa loa, pregnancy
 - *AI today:* Early research
@@ -3858,7 +3858,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give antiparasitic drugs for brain cysts from pork tapeworm, or hold them?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* steroid then albendazole / steroid then albendazole plus praziquantel / hold antiparasitics and control pressure or remove cyst / seizure drug only for calcified cysts
 - *It depends on:* number and stage of cysts, raised pressure or blocked fluid, cyst site, eye cysts, seizures, strongyloides and tuberculosis tests
 - *AI today:* Early research
@@ -3868,7 +3868,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Give antiparasitic treatment for long-standing Chagas disease in an adult?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* benznidazole / nifurtimox / heart follow-up without drug / delay until after pregnancy
 - *It depends on:* age, ECG and heart function, pregnancy plans, immune suppression, liver and kidney tests, drug reaction risk
 - *AI today:* Early research
@@ -3878,7 +3878,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🔺 Which ivermectin plan for overwhelming strongyloides when the gut is not absorbing?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* ivermectin by mouth or tube daily until clear / add rectal ivermectin / injected veterinary form with FDA permission / add albendazole
 - *It depends on:* ileus, larvae in sputum or blood, gram-negative sepsis or meningitis, steroid need, Loa loa risk, veterinary drug access
 - *AI today:* Early research
@@ -3888,7 +3888,7 @@ AI could help a physician with 337 of these. The other 22 rest on human judgment
 
 **🟡 Which treatment for a skin sore from leishmaniasis: watch, local or whole-body?**
 
-- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *When:* Choose treatment · *Kind:* [choice of medicine](../docs/SCAFFOLDS.md#choose)
 - *Options:* watch a healing sore / heat, freezing or injections / oral miltefosine / IV liposomal amphotericin
 - *It depends on:* species and travel area, number and size of sores, face or joint site, nose or mouth signs, immune suppression, pregnancy
 - *AI today:* Early research
