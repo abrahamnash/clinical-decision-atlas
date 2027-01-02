@@ -2,7 +2,41 @@
 
 Last updated 2 January 2027. Version 0.6. Visitors want the [README](README.md).
 
-## Where it stands
+Start here, whichever account or person you are. This page covers the whole company site. The [Toolkit](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/HANDOFF.md) and [IV to Oral](https://github.com/abrahamnash/iv-to-oral-cdss/blob/main/HANDOFF.md) have their own short ones.
+
+## The aim
+
+Map the decisions physicians make. Build a tool for each, one at a time. Prove it with a hospital, then repeat. The physician stays in charge, and AI does a task by itself where that is responsible. Many sources feed the health record, and a tool runs over it in three layers: it works the answer out, shows why, and puts it in words. The idea is set out in [Intelligent Protocols](https://github.com/abrahamnash/sovereign-health/blob/main/papers/Intelligent-Protocols.pdf).
+
+The name is **Clinical Decision Atlas**. It stays open source for now.
+
+## The pages, and what makes them
+
+| Page | Made from | By |
+| :--- | :--- | :--- |
+| [Home](https://abrahamnash.github.io/clinical-decision-atlas/) | `site/template.html` | `scripts/build_site.py` |
+| [Tools](https://abrahamnash.github.io/clinical-decision-atlas/tools/) | `site/tools.html`, and the one list `TOOLS` in the script | `scripts/build_site.py` |
+| The small picture on each tool | A few lines of Python each | `scripts/build_tool_art.py` |
+| [Trust](https://abrahamnash.github.io/clinical-decision-atlas/trust/) | `site/trust.html` | `scripts/build_site.py` |
+| [The map](https://abrahamnash.github.io/clinical-decision-atlas/map/) | `map/template.html` and the decisions | `scripts/build_map.py` |
+| [Hospitals worldwide](https://abrahamnash.github.io/clinical-decision-atlas/world/) | `data/world/*.csv` | `scripts/build_world.py` |
+| [Library](https://abrahamnash.github.io/clinical-decision-atlas/library/), [For hospitals](https://abrahamnash.github.io/clinical-decision-atlas/hospitals/) | Edited by hand. The library reads the Toolkit's `library/by-task/sources.json` | |
+| The menu, footer, type and colors on every page | The Toolkit's `scripts/brand.py` | `python scripts/brand.py ../clinical-decision-atlas` from the Toolkit, then rebuild |
+
+## How it should look and read
+
+- **Precise.** Every line, number and word earns its place. Show one idea at a time.
+- **The map and the technology lead.** Examples take one row of four, with "See more". Nobody should get lost in a single use case.
+- Black, white and grey. Blue square, gold circle and red triangle mean only how far AI should go: acts, recommends, informs.
+- Plain words a novice can follow, and the names clinicians use: diagnosis, investigation, treatment, dose.
+
+## In progress
+
+- **Hospitals, country by country.** Toronto is done in depth (254 places, 457 departments). Other regions are being brought to that level. The method is in [`prompts/world_places.md`](prompts/world_places.md), so anyone can take a country.
+- **The ten first decisions.** All have a working prototype: nine in the Toolkit's [`prototypes/`](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/prototypes), and IV to Oral. A clinician has to check each one's judgements. The best data for each is in the Toolkit's [`open-data/ten.md`](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/open-data/ten.md).
+- **Datasets.** A wider search is being merged into the [catalog](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/open-data/catalog/README.md).
+
+## Where the decisions stand
 
 - 12,810 decisions in 42 specialties. AI checked 9,905. The other 2,905 are marked `draft`.
 - The newest blind check found 84% right as written. Our bar is 90%. No clinician has reviewed anything.

@@ -4,7 +4,7 @@
 
 # Clinical Decision Atlas
 
-<a href="https://abrahamnash.github.io/clinical-decision-atlas/map/"><img src="assets/hero.svg" alt="We start with the decision. One decision, X-ray this injured ankle or treat it as a sprain, is joined to its choices. Beside it, thousands of decisions form a moving network." width="100%"></a>
+<a href="https://abrahamnash.github.io/clinical-decision-atlas/map/"><img src="assets/hero.svg" alt="We start with the clinical decision. One decision, X-ray this injured ankle or treat it as a sprain, is joined to its choices. Beside it, thousands of decisions form a moving network." width="100%"></a>
 
 **Clinical AI starts with the decision. This is an open map of the decisions physicians make, and how far AI should go with each one.**
 
@@ -42,11 +42,11 @@ Each one names its clinical task, such as diagnosis or dose. That leads to a too
 
 ## A few of the tools
 
-Four of many. Each opens on its own page.
+Four of many, on made-up patients. Each opens on its own page.
 
-| <a href="https://abrahamnash.github.io/iv-to-oral-cdss/app/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/iv.webp" alt="Switch to tablets today?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/test/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/test.webp" alt="Which test first, if any?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/estimate/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/estimate.webp" alt="Who needs help after going home?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/watch/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/watch.webp" alt="Call the team now?" width="200"></a> |
+| <a href="https://abrahamnash.github.io/iv-to-oral-cdss/app/"><img src="assets/tools/iv.svg" alt="Switch to tablets today?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/right-bed/"><img src="assets/tools/right-bed.svg" alt="Intensive care, ward or home?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/blood/"><img src="assets/tools/blood.svg" alt="Give blood, or wait?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/leaving/"><img src="assets/tools/leaving.svg" alt="Who needs extra help?" width="200"></a> |
 | :--- | :--- | :--- | :--- |
-| **[Switch to tablets today?](https://abrahamnash.github.io/iv-to-oral-cdss/app/)**<br>Prototype | **[Which test first, if any?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/test/example/)**<br>Example | **[Who needs help after going home?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/estimate/example/)**<br>Example | **[Call the team now?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/watch/example/)**<br>Example |
+| Hospital antibiotics<br>**[Switch to tablets today?](https://abrahamnash.github.io/iv-to-oral-cdss/app/)** | The right bed<br>**[Intensive care, ward or home?](https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/right-bed/)** | Blood and tests<br>**[Give blood, or wait?](https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/blood/)** | Leaving hospital<br>**[Who needs extra help?](https://abrahamnash.github.io/ai-cdss-toolkit/prototypes/leaving/)** |
 
 **[See all the tools](https://abrahamnash.github.io/clinical-decision-atlas/tools/#all)**
 
