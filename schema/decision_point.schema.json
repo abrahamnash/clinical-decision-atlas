@@ -21,9 +21,17 @@
     "problem",
     "options",
     "fda_example",
-    "guidelines"
+    "guidelines",
+    "scaffold",
+    "scaffold_by"
   ],
   "properties": {
+    "scaffold": {
+      "enum": ["estimate", "choose", "time", "dose", "test", "read", "allocate", "check", "watch", "agree"]
+    },
+    "scaffold_by": {
+      "enum": ["computer", "specialist", "clinician"]
+    },
     "id": {
       "type": "string",
       "pattern": "^[a-z]+-[0-9]{3,}$"

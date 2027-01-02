@@ -1,19 +1,20 @@
 """Write the browsable pages in specialties/, the chart in assets/, and the generated parts of README.md."""
 import collections, csv, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from build import ROOT, STAGES, load
+from build import ROOT, SCAFFOLDS, STAGES, load
 rows, errs = load()
 if errs: sys.exit("\n".join(errs))
 GROUPS = [("🚪", "First contact", ["Primary care and prevention", "Emergency medicine", "Pediatrics and newborn care", "Geriatrics and palliative care", "Public health, travel and occupational medicine", "Toxicology and poisoning"]),
  ("🫀", "Organs and systems", ["Cardiology", "Pulmonology and sleep", "Gastroenterology and liver", "Nephrology", "Endocrinology and diabetes", "Hematology and transfusion", "Rheumatology", "Allergy and immunology", "Infectious disease", "Oncology", "Dermatology"]),
  ("🔪", "Surgery and procedures", ["General surgery and trauma", "Orthopedics and sports medicine", "Heart, chest and vascular surgery", "Neurosurgery and spine", "Plastic surgery and burns", "Urology", "Obstetrics and gynecology", "Anesthesia and pain", "Critical care"]),
  ("🧠", "Brain, mind and senses", ["Neurology and stroke", "Psychiatry and addiction", "Ophthalmology", "Ear, nose and throat", "Dental and oral health", "Rehabilitation medicine"]),
- ("🔬", "Behind the diagnosis", ["Radiology", "Pathology and laboratory", "Genetics and rare disease", "Medication safety and care transitions", "Nutrition and obesity medicine"])]
+ ("🔬", "Behind the diagnosis", ["Radiology", "Pathology and laboratory", "Genetics and rare disease", "Medication safety and care transitions", "Nutrition and obesity medicine"]),
+ ("🧭", "Running care", ["Hospital flow and scheduling", "Nursing and bedside care", "Ambulance and prehospital care", "Infection prevention", "Clinic, records and messages"])]
 by = collections.defaultdict(list)
 for r in rows: by[r["specialty"]].append(r)
 listed = [s for g in GROUPS for s in g[2]]
 if sorted(listed) != sorted(by): sys.exit(f"GROUPS doesn't match the data: {set(listed) ^ set(by)}")
-MARK = {"A": "🟦", "B": "🟡", "C": "🔺"}; WHO = {"A": "AI acts, clinician checks", "B": "AI recommends, physician decides", "C": "AI informs, physician decides"}
+MARK = {"A": "🟦", "B": "🟡", "C": "🔺"}; WHO = {"A": "AI acts, clinician checks", "B": "AI recommends, clinician decides", "C": "AI informs, clinician decides"}
 READY = ["Human judgment", "Early research", "Validated tools", "Authorized product"]
 CHECK = {"draft": "draft", "challenged": "challenged by a second AI", "specialist": "reviewed by an AI specialist", "sourced": "sourced", "reviewed": "reviewed by a clinician"}
 slug = lambda s: re.sub(r"[^a-z]+", "-", s.lower()).strip("-")
@@ -32,7 +33,7 @@ for n, s in enumerate(listed):
     R = by[s]; P = collections.defaultdict(list)
     for r in R: P[r["problem"]].append(r)
     prev, nxt = listed[n-1], listed[(n+1) % len(listed)]
-    L = [f"# {s}", "", f"[← {prev}]({slug(prev)}.md) · [All specialties](../README.md#explore-the-37-specialties) · [{nxt} →]({slug(nxt)}.md)", "",
+    L = [f"# {s}", "", f"[← {prev}]({slug(prev)}.md) · [All specialties](../README.md#specialties) · [{nxt} →]({slug(nxt)}.md)", "",
          f"[Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/{slug(s)}.md)", "",
          f"**{len(R)} decisions across {len(P)} clinical problems.** Open a problem to see its decisions, in order of care.", "",
          " · ".join(f"{MARK[k]} {WHO[k]}: {sum(r['oversight'] == k for r in R)}" for k in "ABC"), "",
@@ -42,7 +43,7 @@ for n, s in enumerate(listed):
         L += ["<details>", f"<summary><b>{esc(p)}</b> ({len(P[p])})</summary>", ""]
         for r in sorted(P[p], key=lambda r: r["stage"]):
             src = "; ".join((x["key"] + ": " if x["key"] else "") + x["topic"] for x in r["sources"])
-            L += [f"**{MARK[r['oversight']]} {esc(r['question'])}**", "", f"- *When:* {r['stage_name']}", f"- *Options:* {esc(' / '.join(r['options']))}", f"- *It depends on:* {esc(', '.join(r['inputs']))}",
+            L += [f"**{MARK[r['oversight']]} {esc(r['question'])}**", "", f"- *When:* {r['stage_name']} · *Scaffold:* [{r['scaffold']}](../docs/SCAFFOLDS.md#{r['scaffold']})", f"- *Options:* {esc(' / '.join(r['options']))}", f"- *It depends on:* {esc(', '.join(r['inputs']))}",
                   f"- *AI today:* {READY[r['maturity']]}" + (f", such as {esc(r['fda_example'])}" if r["fda_example"] else ""), f"- *Guidance to check:* {esc(src)}"]
             if r["guidelines"]: L.append("- *Documents:* " + "; ".join(doc(i, 95) for i in r["guidelines"]))
             if also[s, r["question"]]: L.append("- *Also faced in:* " + ", ".join(f"[{a}]({slug(a)}.md)" for a in sorted(set(also[s, r["question"]]))))
@@ -73,7 +74,7 @@ def chart(ink, soft, bg, col):
 (ROOT/"assets/readiness-dark.svg").write_text(chart("#f0f6fc", "#9198a1", "#0d1117", ["#5b636d", "#1f4370", "#4b8fd9", "#b9d8fb"]), encoding="utf-8")
 # README blocks
 np = len({(r["specialty"], r["problem"]) for r in rows}); st = collections.Counter(r["status"] for r in rows)
-B = {"numbers": f"| **{N:,}** | **{len(by)}** | **{np:,}** | **{len(STAGES)}** |\n| :---: | :---: | :---: | :---: |\n| decisions so far | specialties | clinical problems | stages of care |"}
+B = {"numbers": f"| **{N:,}** | **{len(by)}** | **{np:,}** | **{len(SCAFFOLDS)}** |\n| :---: | :---: | :---: | :---: |\n| decisions so far | fields of medicine | clinical problems | scaffolds that fit them |"}
 g = []
 for icon, name, ss in GROUPS:
     g += ["<details open>" if name == GROUPS[0][1] else "<details>", f"<summary><b>{name}</b> ({sum(len(by[s]) for s in ss):,} decisions)</summary>", "", "| Specialty | Decisions | AI acts | AI recommends | AI informs |", "| :--- | ---: | ---: | ---: | ---: |"]
@@ -94,6 +95,24 @@ def kinds(ink, soft, bar):
 <style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:{ink};font-size:15px}}.t{{font-size:20px;font-weight:600}}.b{{fill:{soft}}}</style>
 <text x="0" y="20" class="t">{N:,} decisions, in the order a patient meets them</text>{"".join(o)}</svg>'''
 (ROOT/"assets/kinds-light.svg").write_text(kinds("#1f2328", "#59636e", "#1f6fb8"), encoding="utf-8"); (ROOT/"assets/kinds-dark.svg").write_text(kinds("#f0f6fc", "#9198a1", "#4b8fd9"), encoding="utf-8")
+# the ten scaffolds: chart, table and docs page
+sc = collections.Counter(r["scaffold"] for r in rows); fd = collections.Counter(r["scaffold"] for r in rows if r["maturity"] == 3); SK = list(SCAFFOLDS); nf = sum(fd.values())
+def scaf(ink, soft, bar, dot):
+    o = []
+    for k, a in enumerate(SK):
+        y = 84+36*k; w1 = 330*sc[a]/max(sc.values()); w2 = 130*fd[a]/max(fd.values())
+        o.append(f'<text x="0" y="{y+17}" class="a">{a[0].upper()+a[1:]}</text><text x="92" y="{y+17}" class="b">{SCAFFOLDS[a].split("?")[0]}?</text><rect x="400" y="{y}" width="{max(w1*.6, 2):.1f}" height="24" rx="4" fill="{bar}"/><text x="{408+w1*.6:.1f}" y="{y+17}" class="b">{sc[a]:,}</text><rect x="672" y="{y}" width="{max(w2*.9, 2) if fd[a] else 0:.1f}" height="24" rx="4" fill="{dot}"/><text x="{680+w2*.9 if fd[a] else 672:.1f}" y="{y+17}" class="b">{fd[a] or "none"}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 448" role="img" aria-label="Ten scaffolds. Decisions in each: {', '.join(f'{a} {sc[a]:,}' for a in SK)}. Decisions with a named FDA-authorized product: {', '.join(f'{a} {fd[a]}' for a in SK)}">
+<style>text{{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:{ink};font-size:15px}}.t{{font-size:20px;font-weight:600}}.a{{font-weight:600}}.b{{fill:{soft}}}</style>
+<text x="0" y="20" class="t">AI products mostly read. Medicine mostly chooses and times.</text><text x="400" y="62" class="b">Decisions</text><text x="672" y="62" class="b">With an FDA product</text>{"".join(o)}</svg>'''
+(ROOT/"assets/scaffolds-light.svg").write_text(scaf("#1f2328", "#59636e", "#1f6fb8", "#c89a1c"), encoding="utf-8"); (ROOT/"assets/scaffolds-dark.svg").write_text(scaf("#f0f6fc", "#9198a1", "#4b8fd9", "#d3a72f"), encoding="utf-8")
+CH = list(csv.DictReader(open(ROOT/"data/choices.csv", encoding="utf-8"))); KIT = "https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds/"; nc = collections.Counter(r["choice"] for r in csv.DictReader(open(ROOT/"data/scaffolds.csv", encoding="utf-8")) if r["choice"])
+T = []
+for a in SK:
+    top = collections.Counter(r["specialty"] for r in rows if r["scaffold"] == a).most_common(3); ex = [r for r in rows if r["scaffold"] == a and r["maturity"] == 3][:1]
+    T += [f"### {a[0].upper()+a[1:]}", "", f"**{SCAFFOLDS[a]}** {sc[a]:,} decisions. [Code]({KIT}{a}) · [Map](https://abrahamnash.github.io/clinical-decision-atlas/map/#{a})", "", "| Kind of choice | It asks | Example |", "| :--- | :--- | :--- |"] + [f"| {c['name']} | {c['asks']} | {c['example']} |" for c in CH if c["scaffold"] == a] + ["", "Most often in " + ", ".join(f"[{s.lower() if s != 'Ear, nose and throat' else s}](../specialties/{slug(s)}.md)" for s, _ in top) + "." + (f" In use today: {esc(ex[0]['fda_example'])}." if ex else ""), ""]
+B2 = "\n".join(T).strip()
+f = ROOT/"docs/SCAFFOLDS.md"; R = f.read_text(encoding="utf-8"); a, b = "<!-- auto:scaffolds -->", "<!-- /auto:scaffolds -->"; f.write_text(R[:R.index(a)+len(a)]+"\n"+B2+"\n"+R[R.index(b):], encoding="utf-8")
 # docs/COVERAGE.md: stages by specialty, and the specialist critics' ratings
 KIND = ["prevent and screen", "triage and urgency", "choose a test", "interpret an unclear result", "diagnose", "risk and prognosis", "choose a treatment", "dose, deliver and time", "monitor", "stop or step down", "place of care", "hand over and follow up", "who qualifies", "goals of care"]
 cov = collections.defaultdict(dict)
@@ -104,7 +123,7 @@ T += ["| **All** | " + " | ".join(f"**{n:,}**" for n in c) + f" | **{N:,}** |", 
 if cov:
     gap = lambda s: [k for k in KIND if cov[s].get(k, {}).get("rating") in ("thin", "missing")]
     T += ["## Gaps found in January 2027", "", "One AI critic per specialty, acting as a senior specialist, rated 14 kinds of decision and then added what was missing. These are the ratings **before** the additions. They are not a clinician's review.", "", "| Kind of decision | Covered | Thin | Missing |", "| :--- | ---: | ---: | ---: |"]
-    T += [f"| {k[0].upper()+k[1:]} | " + " | ".join(str(sum(cov[s].get(k, {}).get("rating") == z for s in listed) or "–") for z in ("covered", "thin", "missing")) + " |" for k in KIND]
-    T += ["", "<details>", "<summary><b>What each critic found</b></summary>", "", "| Specialty | Thin or missing before |", "| :--- | :--- |"] + [f"| {s} | {'; '.join(k + (' (missing)' if cov[s][k]['rating'] == 'missing' else '') for k in gap(s)) or 'Nothing'} |" for s in listed] + ["", "</details>", "", "The reasons are in [`data/coverage.csv`](../data/coverage.csv).", ""]
+    T += [f"| {k[0].upper()+k[1:]} | " + " | ".join(str(sum(cov[s].get(k, {}).get("rating") == z for s in listed if cov[s]) or "–") for z in ("covered", "thin", "missing")) + " |" for k in KIND]
+    T += ["", "<details>", "<summary><b>What each critic found</b></summary>", "", "| Specialty | Thin or missing before |", "| :--- | :--- |"] + [f"| {s} | {'; '.join(k + (' (missing)' if cov[s][k]['rating'] == 'missing' else '') for k in gap(s)) or 'Nothing'} |" for s in listed if cov[s]] + ["", "</details>", "", "The reasons are in [`data/coverage.csv`](../data/coverage.csv).", ""]
 (ROOT/"docs/COVERAGE.md").write_text("\n".join(T), encoding="utf-8")
 print(len(listed), "specialty pages, chart and README written")

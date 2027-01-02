@@ -4,11 +4,12 @@ Last updated 2 January 2027. Start here to pick up the work in a new chat.
 
 ## State
 
-- **Active project.** Version 0.5: 10,720 decisions, 37 specialties, 2,106 clinical problems. The deep pass and the January 2027 coverage round are finished.
-- 7,169 decisions (67%) name at least one of about 3,250 documents. The rest name only a body, or "Local policy".
+- **Active project.** Version 0.6: 12,810 decisions, 42 fields (five new: hospital flow, nursing, ambulance, infection prevention, clinic and records), 2,785 clinical problems. The everyday and workflow round is finished.
+- **Every decision now carries one of ten scaffolds** (`data/scaffolds.csv`, `docs/SCAFFOLDS.md`). New rows need one: run `python scripts/tag_scaffold.py` before `build.py`. `scripts/emerge.py` tests whether ten is still right. First candidate for an eleventh: close the loop.
+- About 7,300 of the 12,810 decisions name a document. Most of the 2,090 newest name only a body or "Local policy".
 - The landing page is `index.html`, made from `site/template.html`. It opens the 3D map (`map/index.html`) and the hospital map (`map/hospitals.html`) inside itself. Every specialty has a page in `specialties/`.
 - **Every specialty now has decisions in all nine stages of care** (`docs/COVERAGE.md`). Risk and prognosis was the gap: 275 before, 595 now.
-- **It does not meet its own bar.** In the blind tests, 82% of the older decisions and 74% of the newest 807 were right as written, none were wrong. The bar is 90%. The newest stay marked `draft`.
+- **It does not meet its own bar.** In the blind tests, 82% of the older decisions and 84% of the newest 2,090 were right as written, none were wrong. The bar is 90%. The newest stay marked `draft`. The usual fault: the urgent or safety step is missing from the options.
 - No clinician has reviewed anything.
 - **Aim, from Abraham:** mostly find where AI can help a physician decide, and map the rest too. The map opens on those with AI readiness above 0; **All** shows every one.
 - The three oversight levels are named by what AI does: A acts, B recommends, C informs. In B and C the physician decides. The codes and ratings did not change.
@@ -17,7 +18,7 @@ Last updated 2 January 2027. Start here to pick up the work in a new chat.
 
 `README.md` is the front page and carries no process detail. How it was made, and every caveat, is in `docs/METHODS.md`. `docs/DATA.md` explains the files, `docs/COVERAGE.md` is generated. Stage 5 is now called "Risk and prognosis".
 
-The toolkit's copy of this data is older than this. Run `python scripts/update_starter.py ../clinical-decision-atlas` there. Its `explore/` sorting doesn't know the new IDs yet.
+After a change here, run `python scripts/update_starter.py ../clinical-decision-atlas` there.
 
 ## What the deep pass taught us
 
@@ -38,7 +39,7 @@ If more AI checking is wanted, have one agent judge 25 decisions at a time with 
 ## Waiting on Abraham
 
 - Which two or three clinicians could review their own specialty?
-- **Switch on GitHub Pages?** Abraham decided on 1 January 2027 to make this repo and the toolkit public, and flips the switch himself on GitHub. After that, GitHub Pages can serve the whole landing page from the top folder. Then replace the claude.ai link in `README.md` (it appears several times) with the new address.
+- **Switch on GitHub Pages** in each repo: Settings, Pages, main, / (root). The links in the READMEs open after that.
 
 ## How the data fits together
 

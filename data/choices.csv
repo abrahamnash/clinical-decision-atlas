@@ -1,0 +1,18 @@
+choice,name,asks,example,scaffold
+fork,This or that,Which of two or more treatments fits this person?,Cardiovert or control the rate?,choose
+start,Start or wait,"Act now, or hold off?","Start antibiotics now, or wait for the culture?",time
+stop,Stop or step down,"Can this treatment, device or test end?",Take the urinary catheter out today?,time
+dose,Set and adjust,"How much, how fast, which setting?",Raise the insulin after this reading?,dose
+test,Test or not,Would one more test change the plan?,Scan this headache?,test
+sense,Make sense of it,"What is this, and how sure are we?",Is this raised troponin a heart attack?,read
+risk,How likely,Is the risk high enough to act on?,Is the stroke risk high enough to treat?,estimate
+queue,Who goes next,"In what order should people be seen, scanned or treated?",Which emergency goes to the operating room first?,allocate
+match,Who gets it,"Who gets the scarce bed, organ, slot, staff or unit of blood?",Who gets the last intensive care bed?,allocate
+place,Where and by whom,"Home, clinic, ward or ICU? Which team?","Home today, or one more night?",choose
+clock,When and how often,"What is the deadline, and when do we check again?",How often to check this potassium?,time
+order,What comes first,In what sequence should the steps happen?,"Scan first, or lumbar puncture first?",time
+escalate,Call for help,"Is it time to call a senior, a team or a transfer?",Call the rapid response team now?,watch
+gate,Safe to go ahead,Is anything in the way of doing this safely?,Safe to start surgery with this blood thinner on board?,check
+qualify,Who qualifies,Does this person meet the rules for it?,Does this person qualify for the new drug?,check
+loop,Close the loop,"Who follows this up, and what happens if nobody does?",Who chases this unread result?,watch
+agree,Agree and explain,"What does the person want, and what must they be told?",Is this person able to refuse treatment?,agree

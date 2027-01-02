@@ -1,14 +1,14 @@
 # Geriatrics and palliative care
 
-[← Pediatrics and newborn care](pediatrics-and-newborn-care.md) · [All specialties](../README.md#explore-the-37-specialties) · [Public health, travel and occupational medicine →](public-health-travel-and-occupational-medicine.md)
+[← Pediatrics and newborn care](pediatrics-and-newborn-care.md) · [All specialties](../README.md#specialties) · [Public health, travel and occupational medicine →](public-health-travel-and-occupational-medicine.md)
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/geriatrics-and-palliative-care.md)
 
-**273 decisions across 58 clinical problems.** Open a problem to see its decisions, in order of care.
+**314 decisions across 73 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 119 · 🔺 AI informs, physician decides: 154
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, clinician decides: 144 · 🔺 AI informs, clinician decides: 169
 
-AI could help a physician with 235 of these. The other 38 rest on human judgment.
+AI could help a physician with 271 of these. The other 43 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -17,7 +17,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which bowel plan for daily stool leakage in a person with dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Toilet trips after meals with diet and drug changes / Planned suppository or enema days / Pads with skin care only
 - *It depends on:* stool form, impaction on exam, reaction to toileting help, laxative or metformin use, walking, caregiver capacity
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Change the feed, change drugs or test for infection when a tube-fed adult gets diarrhea?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Review liquid drugs and laxatives first / Test for C. difficile / Slow or change the feed / Clear impaction
 - *It depends on:* recent antibiotics, liquid drugs with sorbitol, feed rate and type, fever or pain, impaction on exam, dehydration
 - *AI today:* Early research
@@ -41,7 +41,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Choose surgery, stent, drain tube or drugs for bowel blockage in advanced cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drugs for vomiting, secretions and swelling, including a steroid / Stent / Surgery / Venting stomach tube
 - *It depends on:* number of blocked sites, ascites, function, nutrition, life expectancy, perforation signs
 - *AI today:* Early research
@@ -52,11 +52,11 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Breathlessness in serious illness</b> (4)</summary>
+<summary><b>Breathlessness in serious illness</b> (5)</summary>
 
 **🔺 Add a benzodiazepine or a steroid when an opioid does not relieve breathlessness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Benzodiazepine for panic / Short steroid course for tumor or wheeze / Raise the opioid / Look again for fluid, clot or infection
 - *It depends on:* panic with breathlessness, airway tumor or swelling, wheeze, breathing rate and sedation, delirium or falls, infection or diabetes
 - *AI today:* Early research
@@ -66,7 +66,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start a low-dose opioid for breathlessness that persists after treating the cause?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Fan, positioning and breathing training / Add low-dose opioid / Oxygen when oxygen is low
 - *It depends on:* breathlessness at rest, underlying disease, carbon dioxide retention, prior opioid use, kidney function, life expectancy
 - *AI today:* Early research
@@ -76,7 +76,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Try oxygen for breathlessness when the oxygen level is normal?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fan or cool air on the face / Short oxygen trial with a stop rule / Go straight to a low-dose opioid
 - *It depends on:* oxygen level at rest and on walking, relief from a fan, carbon dioxide retention, smoking in the home, cost and tubing burden, patient belief in it
 - *AI today:* Early research
@@ -86,13 +86,23 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which first step for sudden severe breathlessness in the last days of life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fast-acting opioid with a sedative and sitting up / Diuretic or other quick fix with opioid / Continuous sedation when distress persists
 - *It depends on:* likely cause such as fluid or airway bleed, opioid use so far, injection route, alertness, comfort plan on file, family present
 - *AI today:* Early research
 - *Guidance to check:* ASCO: dyspnea in advanced cancer; ATS: palliative care in respiratory disease
 - *Documents:* [Management of Dyspnea in Advanced Cancer: ASCO Guideline](https://doi.org/10.1200/jco.20.03465) (2021)
 - <sub>`geriat-076`, reviewed by an AI specialist</sub>
+
+**🔺 Fan and positioning, an opioid or treatment of the cause first for new breathlessness?**
+
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Treat the cause first / Comfort steps first / Opioid first with cause treated alongside / Call for urgent help
+- *It depends on:* sudden or gradual, oxygen level, likely cause can be fixed, goals of care, anxiety, drug already tried
+- *AI today:* Early research
+- *Guidance to check:* ASCO: dyspnea in advanced cancer; ATS: palliative care in respiratory illness
+- *Documents:* [Management of Dyspnea in Advanced Cancer: ASCO Guideline](https://doi.org/10.1200/jco.20.03465) (2021)
+- <sub>`geriat-315`, draft</sub>
 
 </details>
 
@@ -101,7 +111,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Plan for a sudden fatal bleed at home, move to a hospice unit, or treat the vessel first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Home plan with dark towels and a ready sedative / Move to an inpatient hospice unit / Stent or embolize the vessel first
 - *It depends on:* tumor near a major artery, small warning bleed, life expectancy and goals, caregiver ability, blood thinner use, distance to help
 - *AI today:* Early research
@@ -110,7 +120,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Sedate and stay, or try to stop the bleeding, in a massive tumor bleed near the end of life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sedative, pressure and stay with the patient / Emergency transfer for embolization or surgery / Reverse the blood thinner and give tranexamic acid
 - *It depends on:* known wishes and code status, bleeding speed, awake and frightened, treatable vessel, blood thinner on board, minutes to hospital
 - *AI today:* Human judgment
@@ -119,7 +129,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which step next when a cancer wound keeps oozing blood despite pressure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Non-stick hemostatic dressing / Tranexamic acid on the wound / Palliative radiation / Embolization or surgery
 - *It depends on:* bleeding rate, blood thinner use, platelet count, nearby major vessel, past radiation to the site, life expectancy
 - *AI today:* Early research
@@ -129,7 +139,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which treatment for bad odor from an open cancer wound?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Metronidazole on the wound / Charcoal or silver dressing / Antibiotic by mouth for spreading infection / Gentle removal of dead tissue
 - *It depends on:* dead tissue, spreading infection signs, amount of drainage, bleeding tendency, pain at dressing change, distress and isolation
 - *AI today:* Early research
@@ -144,7 +154,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Report rough handling by an exhausted caregiver, or support the family first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report and separate them now / Report and add urgent respite / Urgent respite and early visit where law leaves discretion
 - *It depends on:* injury or fear seen in private interview, single event or pattern, reporting duty, caregiver drinking, patient capacity and wish, respite available today
 - *AI today:* Human judgment
@@ -153,7 +163,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which relief for a caregiver who can no longer cope?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Day program or more home hours / Short stay in a facility / Pay a family member through a public program / Permanent move to a care home
 - *It depends on:* nights without sleep, caregiver illness or suicide thoughts, lifting and behavior needs, veteran or Medicaid status, savings, patient wish
 - *AI today:* Early research
@@ -167,7 +177,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Add palliative care or hospice while a child still gets disease-directed treatment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Palliative care with ongoing treatment / Hospice with ongoing treatment / Hospital team alone
 - *It depends on:* illness stage, symptom burden, family goals, child's own voice, insurance rules, home nursing
 - *AI today:* Early research
@@ -176,7 +186,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Plan comfort care or intensive care at birth for a fetus with a life-limiting condition?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort care at birth / Trial of intensive care / Full intensive care
 - *It depends on:* certainty of diagnosis, expected survival, gestational age, parental values, delivery risks to mother, treatable parts
 - *AI today:* Human judgment
@@ -185,7 +195,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop tube feeding in a child with a permanent, severe condition near the end of life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Lower the feeds to a comfortable amount / Stop feeds with comfort care / Continue feeds / Ethics consultation
 - *It depends on:* feeding pain or intolerance, chance of awareness, expected survival, parents' values, ethics input, state law
 - *AI today:* Human judgment
@@ -194,7 +204,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Tell a teenager that the illness is terminal when parents object?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Coach parents and tell the teenager together / Answer the teenager's direct questions honestly / Wait and meet parents again / Ethics consultation
 - *It depends on:* teenager's questions and maturity, parents' reasons, treatment choices waiting, mood, faith and culture, time left
 - *AI today:* Human judgment
@@ -204,7 +214,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Try a drug or keep searching when a child with severe brain impairment cries without clear cause?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Search again for a hidden source / Gabapentin trial / Change feeds or treat a gut cause / Treat muscle spasm
 - *It depends on:* signs of fracture or ear or tooth trouble, shunt or feeding tube in place, link to feeds, constipation, muscle spasm, pain behavior score
 - *AI today:* Early research
@@ -213,7 +223,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which opioid route for a dying baby with pain or hard breathing?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Low-dose morphine by mouth or tube / Fentanyl spray in the nose / Continuous infusion by vein or under the skin
 - *It depends on:* feeding tube or vein in place, breathing pattern, kidney and liver function, prematurity, home or hospital, nurse visits
 - *AI today:* Early research
@@ -222,7 +232,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Plan for a child to die at home, in hospital or in a hospice house?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with children's hospice / Hospital with a familiar team / Hospice house / Home first with an agreed hospital bed
 - *It depends on:* family wish, expected symptoms such as seizures or bleeding, children's hospice nearby, siblings, equipment, state rules on death at home
 - *AI today:* Human judgment
@@ -237,7 +247,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Follow the surrogate when choices go against the patient's written wishes?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Follow the written wishes and explain / Ethics consultation before acting / Follow the surrogate when the document does not fit / Seek court review
 - *It depends on:* exact words of the document, how well it fits this illness, later talks with the patient, surrogate's reasons, legal power given, urgency
 - *AI today:* Human judgment
@@ -247,7 +257,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Offer a time-limited trial when nobody can agree whether more treatment will help?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Trial with a set review date / Start comfort-focused care / Continue without a limit / Ethics consultation
 - *It depends on:* chance of benefit, clear signs of success or failure, burden of treatment, patient's values, who will review and when, reversible cause
 - *AI today:* Human judgment
@@ -257,7 +267,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Tell a capable patient the diagnosis when the family asks the team to hide it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Ask the patient how much to share and with whom / Tell the patient now / Patient names a relative to receive news and decide
 - *It depends on:* how much the patient wants to know, who the patient wants told, culture and faith, treatment consent needed now, interpreter, risk of self-harm
 - *AI today:* Human judgment
@@ -267,7 +277,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Write a no-CPR order over a family's objection when CPR would almost surely fail?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep full code while meetings go on / Ethics review and second opinion / Order after due process where law allows / Offer transfer
 - *It depends on:* chance of surviving CPR, patient's stated wishes, reason for the objection, second opinion, state law, time available
 - *AI today:* Human judgment
@@ -278,20 +288,29 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Decision capacity</b> (7)</summary>
+<summary><b>Decision capacity</b> (8)</summary>
 
 **🔺 Does this patient have capacity to refuse this treatment or leave the hospital?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Respect the refusal / Treat reversible causes and reassess / Use a surrogate / Ask for a second capacity opinion
 - *It depends on:* understanding, appreciation of risk, reasoning, stable choice, delirium, risk of the choice
 - *AI today:* Human judgment
 - *Guidance to check:* State or provincial law: consent and capacity
 - <sub>`geriat-005`, reviewed by an AI specialist</sub>
 
+**🔺 Call psychiatry, ethics or the lawyer about capacity, or settle it in the treating team?**
+
+- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Treating clinician decides and records / Psychiatry or second opinion / Ethics review / Legal counsel
+- *It depends on:* how risky the choice is, team disagrees, mental illness involved, family dispute, existing guardian, time available
+- *AI today:* Human judgment
+- *Guidance to check:* APA: decision capacity; ASBH: ethics consultation
+- <sub>`geriat-313`, draft</sub>
+
 **🔺 Allow a sexual relationship between two care home residents with dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Allow with privacy and regular checks / Pause contact while each is assessed / Separate them and report possible abuse
 - *It depends on:* each person's understanding and willingness, signs of distress, power difference, spouse or agent involved, past values, infection risk
 - *AI today:* Human judgment
@@ -300,7 +319,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Ask a court for a guardian, or use a less restrictive arrangement?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Supported decision-making agreement / Power of attorney while capacity remains / Limited guardianship / Full guardianship
 - *It depends on:* decisions at stake, existing power of attorney, ability to choose with help, exploitation, urgency, willing helper
 - *AI today:* Human judgment
@@ -309,7 +328,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Decide now or wait when an older adult's capacity comes and goes?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Retest at the clearest time / Treat the cause and delay the choice / Agent decides now when delay is dangerous
 - *It depends on:* urgency, best time of day, reversible causes, hearing and language aids, same answer on repeat, agent available
 - *AI today:* Human judgment
@@ -318,7 +337,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Who decides when a patient without capacity has no family or named agent?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Search for a surrogate first / Ethics committee process / Emergency treatment / Seek guardianship
 - *It depends on:* urgency, prior documents, legal surrogate order, search for contacts, past values, state or provincial law
 - *AI today:* Human judgment
@@ -327,7 +346,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Whose word counts when adult children disagree and no agent is named?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Family meeting guided by known wishes / Ethics consultation / Follow the legal surrogate order / Court decision
 - *It depends on:* legal order of surrogates, known wishes, urgency, main reason for conflict, suspected self-interest, faith or culture
 - *AI today:* Human judgment
@@ -336,7 +355,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Let an older adult with doubtful capacity go home to an unsafe house?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Home with services and early visit / Short rehabilitation stay first / Hold discharge and seek a legal decision-maker
 - *It depends on:* understanding of the danger, harm so far, services that can start today, family view, legal power to refuse discharge, trial possible
 - *AI today:* Human judgment
@@ -351,7 +370,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add a sleep-promoting drug to non-drug delirium prevention in a hospital patient?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Non-drug bundle alone / Add orexin blocker / Add overnight dexmedetomidine in a monitored bed
 - *It depends on:* age, known dementia, sleep loss, major surgery or ICU stay, slow pulse or low blood pressure, sleep apnea
 - *AI today:* Early research
@@ -361,7 +380,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Add brain imaging or a lumbar puncture when first tests do not explain delirium?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Head CT / Head CT plus lumbar puncture / EEG / Watch closely and repeat drug review
 - *It depends on:* focal signs, recent fall, anticoagulant use, fever or stiff neck, seizure, low alertness
 - *AI today:* Early research
@@ -371,7 +390,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Scan the bladder and check the bowel before other tests in sudden restlessness?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Bladder scan and rectal exam now / Bedside checks plus blood tests and ECG / Urgent head CT first
 - *It depends on:* last urine and stool, catheter, new opioid or anticholinergic drug, lower belly swelling, fever, head injury
 - *AI today:* Early research
@@ -381,7 +400,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Act on a positive EEG delirium alert in a quiet older ICU patient?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Verify at bedside and look for a cause / Lighten sedation and retest / Order full EEG
 - *It depends on:* bedside delirium test, sedative dose, alertness level, brain injury or seizures, hearing and language, signal quality
 - *AI today:* Authorized product, such as Ceribell Delirium Monitor System
@@ -390,7 +409,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is new confusion delirium, dementia, or both?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Urgent search for a delirium cause / Delirium workup plus later memory testing / Outpatient memory evaluation
 - *It depends on:* speed of onset, fluctuation, attention test, baseline from family, alertness, new drugs
 - *AI today:* Validated tools
@@ -401,7 +420,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Accept a low memory test score from a hospital stay as dementia, or retest after recovery?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Retest weeks after recovery without the label / Treat as delirium and search for a cause now / Refer to a memory clinic when decline came before the illness
 - *It depends on:* attention test, day-to-day function before admission from family, sedatives given, acute illness, hearing and vision, schooling and language
 - *AI today:* Early research
@@ -411,7 +430,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Give an antipsychotic for dangerous agitation in ward delirium after calming measures fail?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep non-drug care with a sitter / Short antipsychotic trial / Benzodiazepine for withdrawal
 - *It depends on:* risk of harm, untreated pain or retention, QT interval, Parkinson or Lewy body disease, alcohol withdrawal, prior drug reaction
 - *AI today:* Early research
@@ -421,7 +440,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Use a sitter, remove lines or restrain a delirious ward patient who pulls at tubes?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Family member or sitter at bedside / Remove or cover lines not needed / Brief restraint for imminent injury with frequent review
 - *It depends on:* which line and how vital, immediate danger, family able to stay, pain or retention, staffing, earlier injury in restraints
 - *AI today:* Early research
@@ -431,7 +450,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Raise or cut the opioid when an older adult is confused after surgery?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Regular non-opioid drugs with a lower opioid dose / Raise the opioid for untreated pain / Nerve block / Switch the opioid
 - *It depends on:* pain on movement, dose and timing, breathing rate, kidney function, home sedatives or alcohol stopped, nerve block possible
 - *AI today:* Early research
@@ -441,7 +460,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Refer for memory evaluation when confusion lasts three months after delirium?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Full memory evaluation now / Remove lingering causes and retest in weeks / Care needs review without more tests
 - *It depends on:* memory before the illness, still improving or not, sedatives still taken, low mood, hearing and vision, safety at home
 - *AI today:* Early research
@@ -456,7 +475,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Search for a cause or accept progression when dementia worsens over days?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Same-day exam, blood tests and drug review / Add head CT or hospital transfer / Comfort-focused review at home
 - *It depends on:* speed of change, fall or head injury, blood thinner, fever or poor intake, new drugs, agreed limits on treatment
 - *AI today:* Early research
@@ -466,7 +485,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Refer now or retest later, given the five-year risk of dementia in memory-type mild impairment?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Refer for treatment evaluation / Repeat testing at set interval / Start future care planning now
 - *It depends on:* age, memory test scores, brain MRI volume, daily function, amyloid status, vascular disease
 - *AI today:* Authorized product, such as BrainSee
@@ -476,7 +495,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is it still safe for a person with dementia to live alone?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay with added home services / Move in with family / Assisted living or memory care
 - *It depends on:* wandering, medicine errors, stove or fire events, weight loss, scams, nearby support
 - *AI today:* Early research
@@ -485,7 +504,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add memantine as Alzheimer dementia becomes moderate to severe?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add memantine to the current drug / Switch to memantine alone / Keep the current drug only / No dementia drug
 - *It depends on:* stage and function, kidney function, benefit from the current drug, seizures, dizziness or confusion, tablet burden and goals
 - *AI today:* Early research
@@ -495,7 +514,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Refer a frail older adult with early Alzheimer disease for anti-amyloid antibody treatment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer to a memory center for evaluation / Symptom drugs and care planning only / Discuss and revisit after more testing
 - *It depends on:* cognitive stage, anticoagulant use, MRI microbleeds, Alzheimer risk gene result, frailty and other illness, access to MRI and to infusion or injection visits
 - *AI today:* Early research
@@ -504,7 +523,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Remove guns from the home of a person with dementia who objects?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Family moves guns out with the person's agreement / Lock up and disable guns, ammunition elsewhere / Ask police or a court to remove them
 - *It depends on:* threats, paranoia or low mood, stage of dementia, guns used recently, spouse or agent authority, local removal law
 - *AI today:* Human judgment
@@ -513,7 +532,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start a cholinesterase inhibitor for newly diagnosed mild dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now / Correct slow heart rate or drug causes first / Do not start
 - *It depends on:* dementia type, heart rate and conduction, fainting, weight loss, lung disease, patient goals
 - *AI today:* Early research
@@ -523,7 +542,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Treat pneumonia in advanced dementia for cure, or for comfort?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Antibiotics by mouth in place / Hospital with intravenous treatment / Comfort drugs without antibiotics
 - *It depends on:* known wishes, bed-bound or not, breathing distress, swallowing, past hospital stays, treatment available on site
 - *AI today:* Early research
@@ -532,7 +551,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Enroll a person with dementia who cannot consent in a research study?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Enroll with the representative's permission and the person's agreement / Assess capacity again first / Decline and offer a low-burden registry
 - *It depends on:* person's agreement or objection now, past wishes about research, legal representative and state law, risk level, chance of direct benefit, burden of visits
 - *AI today:* Human judgment
@@ -541,7 +560,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stop dementia drugs in someone with advanced dementia?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Taper and watch / Stop one drug at a time / Continue
 - *It depends on:* dementia type including Lewy body or Parkinson, current benefit and time on drug, function stage, side effects, hallucinations, family view
 - *AI today:* Early research
@@ -551,7 +570,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop or lower a cholinesterase inhibitor when slow pulse, fainting or weight loss appears?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop the drug / Lower the dose or change to a patch / Stop the other pulse-slowing drug first / Heart rhythm monitoring in hospital
 - *It depends on:* ECG and heart block, beta blocker or similar drug, injury from fainting, weight trend, benefit from the drug, dementia type
 - *AI today:* Early research
@@ -561,7 +580,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Enroll the patient and caregiver in a dementia care program or arrange respite only?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dementia care program / Respite and local caregiver services / Social work visit alone
 - *It depends on:* caregiver strain and behavior symptoms, dementia stage, unpaid caregiver present, traditional Medicare or another plan, home or residential care or hospice, participating program nearby
 - *AI today:* Early research
@@ -575,7 +594,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Look for pain, infection or drug effects before treating new agitation in dementia?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Targeted exam and tests first / Trial of scheduled pain relief / Behavior and environment plan
 - *It depends on:* speed of change, pain signs, bowel and bladder function, new drugs, sleep, caregiver and setting changes
 - *AI today:* Early research
@@ -585,7 +604,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Give an antipsychotic for danger in dementia before the surrogate can be reached?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* One-to-one staff and keep calling the surrogate / Single emergency dose, then call and review / Send to emergency department
 - *It depends on:* immediate risk of injury, steps already tried, Lewy body disease, stroke history, documented wishes, time to reach the surrogate
 - *AI today:* Human judgment
@@ -595,7 +614,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Hide medicine in food for a person with dementia who refuses it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Change the form or stop the drug / Hide it with surrogate consent and pharmacist check / Respect the refusal
 - *It depends on:* capacity, harm from missing the drug, surrogate view, drug safe to crush, earlier wishes, facility and state rules
 - *AI today:* Human judgment
@@ -604,7 +623,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Press on, pause or drop care when a person with dementia resists washing or tablets?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and return with another caregiver / Change method, such as a towel bath / Treat pain before care / Stop tablets with little benefit
 - *It depends on:* pain on movement, fear or past trauma, infection or skin risk, which tablet is refused, time of day, caregiver approach
 - *AI today:* Early research
@@ -614,7 +633,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Tracker, door alarm or secure unit for a person with dementia who keeps leaving?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Walking plan with a tracker or ID bracelet / Door alarms and constant supervision / Move to a secure memory unit
 - *It depends on:* past times lost, weather and traffic, reason for leaving, caregiver nights, person's own view, earlier injury
 - *AI today:* Early research
@@ -623,7 +642,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Try a drug for sexual behavior in dementia that distresses others?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove triggers, redirect and change the setting / Stop a drug that raises sex drive / Specialist-led drug trial
 - *It depends on:* consent of those involved, triggers or misread cues, dopamine drugs or other causes, danger to others, stroke and clot risk, surrogate consent
 - *AI today:* Early research
@@ -633,7 +652,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Try methylphenidate for apathy in Alzheimer disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Planned activities with prompts / Cut a drug that blunts drive / Methylphenidate trial with pulse and weight checks
 - *It depends on:* low mood versus loss of drive, heart disease and blood pressure, weight loss, agitation or psychosis, dulling drugs, caregiver burden
 - *AI today:* Early research
@@ -642,7 +661,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which drug for Alzheimer agitation when non-drug care is not enough?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dextromethorphan-bupropion / Brexpiprazole, risperidone or aripiprazole / Citalopram / No drug and revise the care plan
 - *It depends on:* danger to self or others, stroke and heart risk, seizure history, blood pressure, QT interval, drug interactions
 - *AI today:* Early research
@@ -653,7 +672,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which treatment for distressing hallucinations in Lewy body dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat a trigger and lower Parkinson drugs / Cholinesterase inhibitor / Quetiapine or pimavanserin with care / Reassure without drugs
 - *It depends on:* distress level, infection or new trigger drug, Parkinson drugs taken, past antipsychotic reaction, heart rate, QT interval, falls
 - *AI today:* Early research
@@ -663,7 +682,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Switch, stop or add when a drug for dementia agitation has not helped in two months?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop and return to non-drug care / Switch to another single drug / Refer to geriatric psychiatry
 - *It depends on:* symptom score change, dose reached, missed doses, side effects, untreated pain, stroke and heart risk
 - *AI today:* Early research
@@ -673,7 +692,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Taper an antipsychotic once dementia agitation has settled?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Taper toward stopping / Lower the dose and review / Continue
 - *It depends on:* months on drug, response, symptom severity before, past relapse, side effects, nursing home rules
 - *AI today:* Early research
@@ -688,7 +707,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is withdrawal after a loss grief, depression or early dementia?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Grief support and early recheck / Treat depression now / Memory evaluation / Same-day risk assessment for suicide thoughts
 - *It depends on:* months since the loss, guilt or suicide thoughts, sadness versus indifference, memory change before the loss, weight and sleep, thyroid and drug causes
 - *AI today:* Early research
@@ -697,7 +716,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Give an antidepressant for low mood in a person with dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Activities, exercise and adapted therapy alone / Add an antidepressant for moderate to severe depression / Urgent psychiatry for food refusal or suicide thoughts
 - *It depends on:* full depression or a few symptoms, severity, past depression, response to activities, falls and sodium, QT interval
 - *AI today:* Early research
@@ -707,7 +726,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Refer an older adult with severe depression for electroconvulsive therapy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent referral for electroconvulsive therapy / Another drug step with close review / Hospital admission for safety first
 - *It depends on:* food or fluid refusal, psychosis, suicide risk, failed drug trials, heart and anesthesia risk, capacity and consent
 - *AI today:* Early research
@@ -716,7 +735,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Switch or add when a first antidepressant fails in an older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch antidepressant / Add aripiprazole / Add bupropion / Add psychotherapy
 - *It depends on:* dose and weeks taken, partial or no response, falls, movement disorder, seizure risk, suicide thoughts
 - *AI today:* Early research
@@ -726,7 +745,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which first treatment for depression in an older adult with falls or low sodium?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Psychotherapy / Sertraline or similar with sodium check / Mirtazapine or bupropion / Drug plus psychotherapy
 - *It depends on:* severity and suicide risk, sodium level and diuretic use, falls, weight loss and sleep, heart rhythm, seizure history
 - *AI today:* Early research
@@ -736,7 +755,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which program for a lonely older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Link worker who connects to local groups / Group exercise or activity / Psychological therapy / Technology or animal-assisted program
 - *It depends on:* living alone or feeling alone, hearing or mobility limits, low mood, transport, interests, skill with devices
 - *AI today:* Early research
@@ -746,7 +765,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stop an antidepressant once an older adult has recovered from depression?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Taper after a full year well / Continue long term / Lower the dose and keep therapy
 - *It depends on:* number of past episodes, months well, severity and suicide attempts, falls or low sodium, current stress, patient wish
 - *AI today:* Early research
@@ -761,7 +780,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is deep sadness near the end of life grief, major depression or quiet delirium?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Supportive counseling and chaplain / Start depression treatment / Search for a delirium cause / Ask psychiatry to assess
 - *It depends on:* loss of all pleasure or hope, worthlessness or guilt, attention test, changing alertness, past depression, unrelieved pain
 - *AI today:* Early research
@@ -770,7 +789,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which first drug for major depression when only weeks to months remain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Methylphenidate for quick effect / Mirtazapine or sertraline when time allows / Specialist ketamine trial / Counseling alone
 - *It depends on:* weeks to live, suicidal thoughts, sleep and appetite, heart rhythm and blood pressure, nerve pain, swallowing
 - *AI today:* Early research
@@ -779,7 +798,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which help for severe anxiety or fear of dying in serious illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent psychiatry or safety review for suicide thoughts / Treat breathlessness, pain, withdrawal or delirium first / Counseling and chaplain / Short-acting benzodiazepine, or a serotonin antidepressant when months remain
 - *It depends on:* breathlessness or pain, drug or alcohol withdrawal, delirium, weeks or months to live, past anxiety or trauma, suicide thoughts
 - *AI today:* Early research
@@ -789,11 +808,20 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Driving safety</b> (3)</summary>
+<summary><b>Driving safety</b> (4)</summary>
+
+**🔺 Send an older driver for an on-road test, a clinic check or straight to the licensing agency?**
+
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Clinic screening and recheck / Driving specialist on-road test / Stop driving now and report
+- *It depends on:* crashes or getting lost, memory and vision scores, family concern, drowsy-making drugs, state rules, cost and distance
+- *AI today:* Early research
+- *Guidance to check:* AGS: older driver safety; NHTSA: older drivers
+- <sub>`geriat-314`, draft</sub>
 
 **🔺 Advise an older adult with cognitive or vision change to stop driving?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* On-road driving test / Stop driving now / Limit driving and recheck
 - *It depends on:* crashes or near misses, getting lost, vision, trail-making test, reaction time, state reporting rules
 - *AI today:* Early research
@@ -802,7 +830,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Take away the keys when a person with dementia insists on driving?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Family removes keys or car today / Agree to stop after a road test / Report to the licensing agency
 - *It depends on:* recent crash or getting lost, failed road test, insight, license status, spouse who drives, risk of anger or violence
 - *AI today:* Early research
@@ -811,7 +839,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 How soon to retest driving after a pass in very mild dementia?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Retest in six months / Retest in a year / Stop at the next clear decline / Start using other transport now
 - *It depends on:* road test errors, speed of decline, night or highway driving, passenger reports, vision, other transport
 - *AI today:* Early research
@@ -826,7 +854,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Place a feeding tube in advanced dementia when eating declines?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Careful hand feeding / Time-limited treatment of a reversible cause / Feeding tube
 - *It depends on:* dementia stage, reversible causes, aspiration, pressure injuries, known wishes, family beliefs
 - *AI today:* Early research
@@ -837,7 +865,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Prescribe an appetite drug for weight loss in a frail older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Meal support and supplements / Stop appetite-reducing drugs / Mirtazapine when depressed
 - *It depends on:* cause of weight loss, depression, clot history, drugs that cut appetite, teeth and mouth, goals
 - *AI today:* Early research
@@ -847,7 +875,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Use thickened liquids or allow normal drinks when a frail person coughs while drinking?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Thickened liquids / Normal drinks with safe swallowing steps / Swallow therapy and recheck
 - *It depends on:* swallow study, past pneumonia, dislike of thickener, dehydration, life expectancy, patient wishes
 - *AI today:* Early research
@@ -861,7 +889,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Ask every older patient in private about abuse, or only when signs raise concern?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Ask only when signs or risks appear / Ask every older patient in private / Use staff observation when dementia limits answers
 - *It depends on:* injuries or poor care, dependence on a caregiver, memory problems, caregiver stress or drinking, private space, response service available
 - *AI today:* Early research
@@ -871,7 +899,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Report suspected abuse or neglect and keep the older adult in a safe place tonight?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report and admit for safety / Report and discharge to a safe place with a plan / Call police now and report / Gather more facts with social work
 - *It depends on:* injury pattern, delay in care, caregiver behavior, private interview, capacity and own wishes, immediate danger
 - *AI today:* Early research
@@ -880,7 +908,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Send a patient back to a care home when neglect there is suspected?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit and report to the state agency / Return after a safety agreement and report / Move to another facility and report
 - *It depends on:* wounds, weight loss or dehydration, stage of decline before arrival, reports from others, patient and agent wish, other beds
 - *AI today:* Early research
@@ -889,7 +917,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Separate, move or treat a care home resident who hit another resident?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Separate with one-to-one staff and find the cause / Change room or unit / Hospital or psychiatric evaluation for ongoing danger
 - *It depends on:* injury, trigger or delirium, repeated events, victim's fear, staff numbers, drugs and pain
 - *AI today:* Early research
@@ -898,7 +926,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 What to do when a capable abused older adult refuses help?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Safety plan and planned contact / Report when the law requires it / Court protection when undue influence is likely
 - *It depends on:* threats or control during the interview, danger tonight, mandatory reporting, dependence on the abuser, weapons, safe contact method
 - *AI today:* Human judgment
@@ -907,7 +935,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which report for suspected money misuse by a relative or helper?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Adult protective services / Police and bank fraud team today / Bank alerts with close follow-up when a capable person declines
 - *It depends on:* capacity, unpaid bills or odd transfers, who holds power of attorney, consent, losses still going on, reporting duty
 - *AI today:* Human judgment
@@ -921,7 +949,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Choose a pressed alarm, an automatic fall sensor or daily calls for someone living alone?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pressed pendant or wrist alarm / Automatic fall sensor / Daily check calls / Teach rising from the floor plus an alarm
 - *It depends on:* past time stuck on floor, memory, ability to rise from floor, wish to wear a device, phone coverage and cost, nearby helper
 - *AI today:* Early research
@@ -931,7 +959,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Offer hip protectors to a nursing home resident who keeps falling?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hip protectors plus bone and exercise plan / Bone and exercise plan alone / Short trial of wearing first
 - *It depends on:* still walking or transferring, past fracture, willingness to wear them, skin condition and leakage, bone drug use, life expectancy
 - *AI today:* Early research
@@ -940,7 +968,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Refer to supervised exercise or a full falls assessment after a positive falls screen?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supervised exercise program / Full multifactorial falls assessment / Home safety visit plus exercise
 - *It depends on:* falls in past year, fall injury, gait and balance test, fear of falling, home hazards, cognition
 - *AI today:* Validated tools
@@ -950,7 +978,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Send an occupational therapist to check the home, or give a hazard checklist?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Therapist home visit with changes made / Family checklist / Clinic exercise first, home visit later
 - *It depends on:* falls in past year, vision, ability to do daily tasks, stairs and bathroom, willingness to change the home, helper
 - *AI today:* Early research
@@ -960,7 +988,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Take vitamin D to prevent falls in an older adult living at home?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No supplement for falls / Supplement for deficiency or osteoporosis / Check level because of a risk factor
 - *It depends on:* known deficiency, osteoporosis, past fragility fracture, diet and sun exposure, kidney stones, malabsorption
 - *AI today:* Early research
@@ -970,7 +998,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Use a sitter, video watching or a bed alarm for a hospital patient likely to fall?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Toileting rounds, early walking and drug review / Add a sitter or video watching / Add a bed alarm
 - *It depends on:* delirium, urgent toileting, sedating drugs, unsteady transfers, line or tube pulling, staffing on the unit
 - *AI today:* Early research
@@ -980,7 +1008,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Look for a heart cause after an unwitnessed fall the patient cannot explain?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG and standing pressure, then gait and drug review / Add a wearable rhythm monitor / Implant a loop recorder / Admit for monitoring
 - *It depends on:* warning symptoms, memory of the fall, heart disease, ECG, standing blood pressure, injury pattern
 - *AI today:* Early research
@@ -990,7 +1018,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Order a head CT after a ground-level fall in an older adult who looks well?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Head CT now / Observe with repeated neurologic checks / No scan with return instructions
 - *It depends on:* anticoagulant or antiplatelet use, head strike, change from usual thinking, neurologic exam, signs of head injury, supervision at home
 - *AI today:* Early research
@@ -1000,7 +1028,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Offer supervised exercise to a person with dementia who keeps falling?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Supervised exercise with the caregiver / Home routine set by a therapist / Drug and home safety changes only
 - *It depends on:* dementia stage, following directions, usual walking, caregiver able to join, heart or joint limits, willingness
 - *AI today:* Early research
@@ -1010,7 +1038,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which fall-related drug should be cut first in an older adult who keeps falling?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Taper the sedative / Reduce a blood pressure drug / Change the antidepressant or antipsychotic / Keep all drugs
 - *It depends on:* sedative use, antidepressant or antipsychotic use, blood pressure drugs, standing blood pressure, original reason, withdrawal risk
 - *AI today:* Early research
@@ -1021,7 +1049,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which help for an older adult who stopped going out from fear of falling?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Balance and strength program / Talking therapy for fear / Exercise plus talking therapy / Occupational therapy outings
 - *It depends on:* past falls, strength and balance tests, fear scale score, anxiety or depression, dizziness, support to go out
 - *AI today:* Early research
@@ -1031,7 +1059,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop the anticoagulant after repeated falls in someone with atrial fibrillation?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue and treat the fall causes / Change to a lower-bleeding-risk anticoagulant / Refer for appendage closure / Stop
 - *It depends on:* stroke risk score, past brain bleed or major bleed, fixable fall cause, kidney function, aspirin or anti-inflammatory use, life expectancy
 - *AI today:* Validated tools
@@ -1046,7 +1074,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Eat for pleasure only, or push supplements, as appetite fades in the last months?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Small favorite foods without targets / Dietitian plan with supplements / Short trial of an appetite drug
 - *It depends on:* life expectancy, treatable causes such as nausea or sore mouth, still on cancer treatment, family distress over food, weight trend, patient's own wish
 - *AI today:* Early research
@@ -1056,7 +1084,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Try a short steroid course or a stimulant for disabling fatigue in advanced cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pacing, light exercise and treating causes / Short steroid course with a stop date / Methylphenidate trial with early review / No drug
 - *It depends on:* weeks to live, treatable causes such as anemia or sedatives, infection or diabetes, heart rhythm, delirium or insomnia, upcoming family event
 - *AI today:* Early research
@@ -1071,7 +1099,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which approach to tight, leaking legs in advanced illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Skin care, raising and light compression / Leg vein ultrasound for clot / Diuretic trial / Stent or radiation for a blocked vein
 - *It depends on:* one or both legs, new pain or color change, artery disease, heart or kidney failure, low albumin, pelvic tumor or blocked vein
 - *AI today:* Early research
@@ -1080,7 +1108,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Repeat taps or a long-term drain for belly fluid caused by cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat taps / Tunneled drain at home / Cancer treatment with taps as needed / Comfort drugs without drainage
 - *It depends on:* life expectancy, days between taps, fluid in pockets, infection risk, cancer treatment likely to work, home nursing
 - *AI today:* Early research
@@ -1094,7 +1122,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Admit a frail older adult with a minor acute illness, or treat at home?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with services / Hospital care at home / Observation stay / Admit
 - *It depends on:* usual function, new loss of walking, caregiver, delirium, vital signs, home services speed
 - *AI today:* Early research
@@ -1103,7 +1131,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Look for serious illness when an older adult is only weak, falling or eating less, without fever?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Same-day blood tests, ECG and imaging / Send to emergency department / Recheck within a day
 - *It depends on:* speed of decline, usual temperature, breathing rate, blood pressure, new confusion, long-term care resident
 - *AI today:* Early research
@@ -1112,7 +1140,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Send an older adult for geriatric assessment before elective major surgery?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Geriatric assessment first / Usual preoperative visit / Prehabilitation program
 - *It depends on:* frailty score, cognition, falls, nutrition, number of drugs, size of operation
 - *AI today:* Validated tools
@@ -1122,7 +1150,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which frailty measure to use in this older adult before a treatment decision?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Use a clinical judgment scale / Measure walking speed or grip / Use an index built from the record / Ask for a full geriatric assessment
 - *It depends on:* setting, time available, ability to walk or grip, reliable history from family, acute illness now, decision to be made
 - *AI today:* Validated tools
@@ -1131,7 +1159,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Go ahead with elective major surgery in a frail older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Operate / Delay for prehabilitation / Less invasive treatment / No surgery
 - *It depends on:* frailty score, expected loss of independence, symptom burden, surgical risk score, less invasive choices, patient priorities
 - *AI today:* Validated tools
@@ -1140,7 +1168,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Get a therapist review in the emergency department before a frail adult goes home?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Therapist review before leaving / Home today with a therapist visit within days / Observation stay for morning review
 - *It depends on:* walks safely now, reason for visit, falls, home stairs and helper, therapist hours, delirium
 - *AI today:* Early research
@@ -1155,7 +1183,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Limit money and phone access when frontotemporal dementia brings reckless spending?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Spending caps and bank alerts by agreement / Agent takes over accounts under power of attorney / Ask a court for a financial guardian
 - *It depends on:* size of losses, insight, power of attorney in place, scams or online gambling, shared debts, patient objection
 - *AI today:* Human judgment
@@ -1164,7 +1192,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start a memory drug in vascular dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Vascular risk care alone / Add a cholinesterase inhibitor / Add memantine
 - *It depends on:* signs of added Alzheimer disease, pulse and fainting, stage of dementia, kidney function, weight, goals of treatment
 - *AI today:* Early research
@@ -1174,7 +1202,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which step for overeating, impulsive or rude behavior in frontotemporal dementia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Routine, locked food and supervision alone / Add a serotonin antidepressant / Add trazodone / Stop a cholinesterase inhibitor that worsens behavior
 - *It depends on:* danger to self or others, weight gain, current cholinesterase inhibitor, QT interval, falls, caregiver strain
 - *AI today:* Early research
@@ -1184,11 +1212,11 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Grief</b> (5)</summary>
+<summary><b>Grief</b> (6)</summary>
 
 **🔺 Start grief support before the death when a caregiver's risk of prolonged grief looks high?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Counseling before the death / Scheduled hospice calls after the death / Same-day mental health assessment for suicide thoughts
 - *It depends on:* past depression or trauma, dependence on the dying person, few supports, earlier losses, suicide thoughts, young children at home
 - *AI today:* Early research
@@ -1197,7 +1225,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Start an antidepressant or offer grief therapy when depression follows a death?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Grief therapy alone / Antidepressant plus grief therapy for major depression / Support and early review / Urgent psychiatric care
 - *It depends on:* loss of function, suicide thoughts, past depression, months since death, longing for the person, alcohol or sedative use
 - *AI today:* Early research
@@ -1206,7 +1234,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Refer a bereaved relative for grief therapy, or offer support and follow-up?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Support and scheduled follow-up / Grief-focused therapy / Urgent mental health assessment
 - *It depends on:* months since death, daily function, suicide thoughts, sudden or traumatic death, prior depression, social support
 - *AI today:* Validated tools
@@ -1215,7 +1243,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which follow-up for parents after the death of a child?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Planned call and meeting with the child's team / Peer or parent support group / Grief therapy / Urgent mental health assessment
 - *It depends on:* sudden or expected death, suicide thoughts, surviving siblings, months since death, support network, unanswered questions or autopsy result
 - *AI today:* Early research
@@ -1225,21 +1253,39 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which support after a death by overdose or suicide?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early outreach and safety check / Specific survivor support group / Trauma or grief therapy / Naloxone and treatment link for the family
 - *It depends on:* suicide risk of the survivor, who found the body, children in the home, trauma symptoms, stigma or guilt, own substance use
 - *AI today:* Early research
 - *Guidance to check:* National Action Alliance for Suicide Prevention: support after a suicide loss
 - <sub>`geriat-144`, reviewed by an AI specialist</sub>
 
+**🟡 Which bereaved families should the coordinator call first this month?**
+
+- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Call this week / Call within the month / Card and group invitation / Refer for urgent mental health help
+- *It depends on:* sudden or traumatic death, lost a child or partner, lives alone, past mental illness, suicidal thoughts, risk score at death
+- *AI today:* Validated tools
+- *Guidance to check:* CMS: hospice bereavement care; NHPCO: bereavement standards
+- <sub>`geriat-292`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Hearing and vision loss</b> (2)</summary>
+<summary><b>Hearing and vision loss</b> (3)</summary>
+
+**🟡 Test memory or ask for consent now, or find hearing aids and glasses first?**
+
+- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Fix hearing and sight first, then test / Use an amplifier and large print now / Go ahead for an urgent matter and repeat later
+- *It depends on:* normally uses aids, working batteries, urgency of the decision, answers better when written, wax in the ears, drowsy or confused
+- *AI today:* Early research
+- *Guidance to check:* AGS: cognitive assessment; Gerontological Society of America: hearing and communication
+- <sub>`geriat-307`, draft</sub>
 
 **🟡 Refer for cataract surgery an older adult with poor vision who keeps falling?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for cataract surgery / Change to single-vision distance glasses / Low-vision services and home lighting
 - *It depends on:* visual acuity, falls, glare and night vision, other eye disease, ability to cooperate with surgery, type of glasses worn
 - *AI today:* Early research
@@ -1249,7 +1295,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which hearing help for an older adult with hearing loss and early cognitive decline?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fitted hearing aids with audiology support / Over-the-counter hearing aids / Pocket amplifier for conversations / Cochlear implant referral
 - *It depends on:* hearing test result, cognition, hand dexterity, caregiver help, cost and coverage, ear wax or ear disease
 - *AI today:* Early research
@@ -1260,11 +1306,25 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Help with meals</b> (1)</summary>
+
+**🟡 Which residents get a staff member's help at meals when there are too few helpers?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* One-to-one help / Small table with one helper / Set up and prompt only / Family or trained volunteer
+- *It depends on:* weight trend, coughing when drinking, share of meal eaten, can hold a spoon, family present at meals, tires during the meal
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home nutrition and paid feeding assistants
+- <sub>`geriat-305`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Hip fracture</b> (7)</summary>
 
 **🔺 Agree limits on CPR and intensive care before hip fracture surgery when risk of death is high?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Goals talk and recorded limits before surgery / Confirm existing wishes now with a full talk after surgery / Full treatment with a review if complications occur
 - *It depends on:* hip fracture risk score, dementia, walking before the fall, serious heart or lung disease, hemoglobin on arrival, known wishes and surrogate
 - *AI today:* Validated tools
@@ -1274,7 +1334,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Delay hip fracture surgery for a blood thinner, a heart test or medical tuning?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate within a day or two / Brief delay to reverse the drug or fix an unstable problem / Further heart testing first
 - *It depends on:* hours since fracture, anticoagulant type and last dose, kidney function, unstable heart or lung condition, delirium, anesthesia plan
 - *AI today:* Early research
@@ -1284,7 +1344,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Operate on a hip fracture in someone with advanced dementia or near the end of life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Surgery for pain and mobility / Nerve block and comfort care / Hospice with non-operative care
 - *It depends on:* life expectancy, walking before the fall, pain control, fracture stability, surgical risk, known wishes
 - *AI today:* Early research
@@ -1295,7 +1355,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Transfuse after hip fracture surgery when hemoglobin is near 8 without symptoms?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold and repeat the count / Transfuse one unit and recheck / Give intravenous iron
 - *It depends on:* exact hemoglobin and trend, chest pain or fast pulse, heart disease, dizziness on standing, ongoing bleeding, wishes about blood
 - *AI today:* Early research
@@ -1305,7 +1365,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which comfort plan when a hip fracture will not be operated on?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Repeated or continuous nerve block with small opioid doses / Inpatient hospice / Opioids and careful turning at home / Reconsider surgery if pain persists
 - *It depends on:* pain at rest and on turning, days or months to live, nerve block service, place of care, delirium, family readiness
 - *AI today:* Early research
@@ -1315,7 +1375,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Offer inpatient rehabilitation after hip fracture to someone with dementia?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Inpatient rehabilitation hospital / Nursing facility with daily therapy / Return home or to usual facility with therapy visits
 - *It depends on:* walking before the fracture, ability to follow steps, delirium, caregiver at home, usual residence, insurance rules
 - *AI today:* Early research
@@ -1325,7 +1385,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start an osteoporosis drug before discharge after a hip fracture?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start before discharge / Start at early follow-up / Do not treat
 - *It depends on:* kidney function, calcium and vitamin D, past treatment, swallowing, life expectancy, follow-up access
 - *AI today:* Early research
@@ -1336,11 +1396,11 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Home death and after</b> (2)</summary>
+<summary><b>Home death and after</b> (3)</summary>
 
 **🟡 Leave a kit of comfort medicines in the home now, or order drugs when symptoms start?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Kit in the home with teaching / Small locked supply with frequent visits / Order when needed / Inpatient unit instead
 - *It depends on:* expected weeks to live, distance to pharmacy and nurse, caregiver skill, drug misuse in the home, past symptoms, children in the home
 - *AI today:* Early research
@@ -1349,12 +1409,35 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Sign the certificate for a home death as natural, or report it to the coroner?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Certify as a natural death / Report first and leave the body in place / Phone the coroner for advice
 - *It depends on:* recent fall or hip fracture, possible overdose, work-related lung disease, recent surgery, hospice enrollment, state or provincial rules
 - *AI today:* Human judgment
 - *Guidance to check:* CDC: death certification; State or provincial law: reportable deaths
 - <sub>`geriat-150`, reviewed by an AI specialist</sub>
+
+**🟡 Who should the family call first after an expected death at home?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Call hospice / Call the family doctor or home nurse / Call 911 or the coroner
+- *It depends on:* on hospice or not, resuscitation order in the home, time of day, injury or unclear cause, state rules on declaring death, donation wishes
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`geriat-291`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Home visits</b> (1)</summary>
+
+**🟡 Which homebound patients should the house call team see this week?**
+
+- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Visit in one to two days / Visit this week / Video or nurse visit / Keep the routine date
+- *It depends on:* worse since last visit, recent hospital stay, wound or tube care due, caregiver failing, lives alone, days since last seen
+- *AI today:* Early research
+- *Guidance to check:* American Academy of Home Care Medicine: home-based primary care
+- <sub>`geriat-311`, draft</sub>
 
 </details>
 
@@ -1363,7 +1446,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Move an adult who relies on powered equipment before a storm, or plan to stay home?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Move early to family or a medical shelter / Stay with backup power and a check-in plan / Planned hospital or facility stay
 - *It depends on:* oxygen, ventilator or powered bed use, backup power hours, caregiver, transport, shelter that takes medical needs, evacuation orders
 - *AI today:* Early research
@@ -1372,7 +1455,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Move an older adult without cooling somewhere cooler during a heat wave?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Move today to family or a cooling center / Stay with working cooling brought in and daily checks / Ambulance for confusion or collapse
 - *It depends on:* indoor temperature, new confusion or weakness, heart or kidney disease, diuretic or anticholinergic drugs, living alone, transport
 - *AI today:* Early research
@@ -1381,7 +1464,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which level of home care for an older adult who can no longer leave home?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long-term home-based primary care / Short home health episode / Home palliative care or hospice / Nursing home
 - *It depends on:* need for a nurse or therapist now, number of illnesses, emergency visits, symptoms and prognosis, caregiver, insurance and local programs
 - *AI today:* Early research
@@ -1390,7 +1473,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Treat pneumonia at home or send a homebound older adult to hospital?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral antibiotics with a visit next day / Hospital care at home / Emergency department / Comfort care at home
 - *It depends on:* oxygen level and breathing rate, blood pressure, new confusion, swallowing, person present overnight, known wishes
 - *AI today:* Validated tools
@@ -1400,11 +1483,39 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Hospice admission</b> (1)</summary>
+
+**🔺 Admit a newly referred patient to hospice today, tomorrow or later this week?**
+
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Admission visit today / First visit tomorrow with a call tonight / Booked visit this week / Information visit only
+- *It depends on:* hours or days expected, pain or breathlessness now, equipment and medicines at home, hospital discharge time, family ready to sign
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice conditions of participation
+- <sub>`geriat-279`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hospice beds</b> (1)</summary>
+
+**🔺 Who gets the one free bed in the inpatient hospice unit?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Give the bed today / Nurse at home around the clock meanwhile / Stay in hospital with the hospice team / Waiting list with daily review
+- *It depends on:* symptoms that home care cannot control, hours or days expected, caregiver worn out or absent, current setting, distance from family, infection needing a room alone
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`geriat-278`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Hospice crisis calls</b> (1)</summary>
 
 **🔺 Send a hospice nurse tonight or guide by phone when a family reports new distress?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Nurse visit now / Phone guidance with a timed call back / Direct move to an inpatient hospice unit / Ambulance with comfort orders
 - *It depends on:* symptom and how fast it worsened, comfort drugs in the home, caregiver able to give them, nurse travel time, bleeding or fall or seizure, wish to avoid hospital
 - *AI today:* Early research
@@ -1414,11 +1525,25 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Hospice crisis care</b> (1)</summary>
+
+**🟡 Does this home hospice patient meet the rules for round-the-clock nursing?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Start continuous home care / Add extra visits / Move to an inpatient bed / Keep routine home care
+- *It depends on:* symptom needing constant nursing, hours of nursing needed, what has been tried, caregiver able to cope, inpatient bed open, notes support it
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice levels of care
+- <sub>`geriat-282`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Hospice eligibility</b> (8)</summary>
 
 **🔺 Treat a new infection with antibiotics in a hospice patient?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short course by mouth for comfort / Symptom drugs without antibiotics / Hospital or intravenous treatment when goals allow
 - *It depends on:* symptoms the drug would relieve, days left, swallowing, resistant germs or diarrhea risk, known wishes, need for hospital
 - *AI today:* Early research
@@ -1427,7 +1552,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which hospice coverage for a veteran who still wants treatment for the illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospice paid by Veterans Affairs with treatment continued / Medicare hospice plus separate Veterans services / Palliative care until treatment ends
 - *It depends on:* enrolled in Veterans Affairs care, Medicare hospice elected or not, treatment wanted, life expectancy, distance to a Veterans center, inpatient unit need
 - *AI today:* Early research
@@ -1437,7 +1562,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Move a home hospice patient to inpatient hospice for uncontrolled symptoms?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Inpatient hospice / Continuous nursing at home / Adjust drugs with daily visits
 - *It depends on:* symptom severity, drug changes tried, need for injections, caregiver exhaustion, distance, patient wish
 - *AI today:* Early research
@@ -1446,7 +1571,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Recertify or discharge a hospice patient whose decline has slowed?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Recertify / Discharge with home palliative care / Ask for a second medical review
 - *It depends on:* function since admission, weight, symptom burden, disease trend, support if hospice ends, documentation
 - *AI today:* Early research
@@ -1455,7 +1580,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is it time for hospice in end-stage liver disease with no transplant option?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospice now with a plan for drainage / Home palliative care with active treatment / Recheck transplant options then review
 - *It depends on:* repeated confusion or bleeding, kidney injury, ascites that defies drugs, muscle loss and function, patient goals, drainage at home
 - *AI today:* Validated tools
@@ -1465,7 +1590,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is it time to refer someone with dementia, heart or lung disease to hospice?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospice now / Home palliative care / Continue treatment and review soon
 - *It depends on:* function trend, weight loss, repeated infections or admissions, breathlessness at rest, goals, wish for more treatment
 - *AI today:* Validated tools
@@ -1474,7 +1599,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Leave hospice for hospital treatment of a sudden, fixable problem?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hospital care with hospice still in place / Revoke hospice and re-enroll later / Treat for comfort at home or in a hospice unit
 - *It depends on:* related to the terminal illness or not, expected comfort gain, hospice contract with the hospital, cost to the family, wish to return, coverage type
 - *AI today:* Human judgment
@@ -1484,7 +1609,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Where should a dying person live when no caregiver is at home?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home hospice with paid or volunteer help / Nursing home with hospice / Hospice house / Inpatient unit for uncontrolled symptoms
 - *It depends on:* hours of help needed, falls or confusion, money or Medicaid for long-term care, friends or paid help, symptom burden, strong wish to stay home
 - *AI today:* Early research
@@ -1494,11 +1619,80 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Hospice medicines</b> (2)</summary>
+
+**🟡 Which of this new hospice patient's medicines are related to the terminal illness and covered?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Hospice supplies it / Bill the other insurer with a note / Stop it as no longer helpful / Swap for a listed drug
+- *It depends on:* terminal diagnosis, why each drug was started, still gives comfort, other payer, patient's wishes, prescriber view
+- *AI today:* Early research
+- *Guidance to check:* CMS: Medicare hospice benefit drug coverage
+- <sub>`geriat-283`, draft</sub>
+
+**🟡 Can this caregiver safely give under-the-tongue or under-skin comfort drugs at home?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Teach and let them give doses / Prefill and label each dose / Nurse gives by visits or pump / Change the route or place of care
+- *It depends on:* memory and steadiness, confidence after teaching, misuse in the home, other helpers, drug and route needed, number of doses a day
+- *AI today:* Early research
+- *Guidance to check:* HPNA: medication administration by caregivers; ISMP: home medication safety
+- <sub>`geriat-284`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hospice nurse visits</b> (2)</summary>
+
+**🟡 How often should the hospice nurse visit this patient over the next week?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Daily / Two or three times a week / Weekly with phone checks
+- *It depends on:* signs of active dying, symptom scores, recent drug changes, calls after hours, caregiver confidence, wound or pump care
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospice conditions of participation; NHPCO: standards for hospice programs
+- <sub>`geriat-280`, draft</sub>
+
+**🔺 Which home hospice patients should the weekend nurse see or call first?**
+
+- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Visit first / Call first, then decide / Booked routine visit / Wait until Monday
+- *It depends on:* active dying, symptom crisis this week, medicine supply left, new admission, caregiver alone, distance between homes
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`geriat-281`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hospital elder programs</b> (2)</summary>
+
+**🟡 Which older inpatients get a bed on the elder care unit today?**
+
+- *When:* Prevent and screen · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Elder care unit / Usual ward with the mobile elder team / Specialty ward first, move later
+- *It depends on:* risk of losing independence, age and frailty, able to walk before illness, delirium risk, needs monitoring or surgery, likely length of stay
+- *AI today:* Validated tools
+- *Guidance to check:* AGS: acute care for elders; Geriatric ED Guidelines 2.0: risk screening
+- <sub>`geriat-308`, draft</sub>
+
+**🟡 Who gets the few volunteers for the delirium prevention program today?**
+
+- *When:* Prevent and screen · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Three visits a day / One visit a day / Family taught to do it / Nurse-led steps only
+- *It depends on:* memory problems, poor sight or hearing, severity of illness, needs help to walk, family at the bedside, infection isolation
+- *AI today:* Validated tools
+- *Guidance to check:* AGS: Hospital Elder Life Program
+- <sub>`geriat-309`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Itch, hiccups and dry mouth</b> (3)</summary>
 
 **🟡 Add pilocarpine for severe dry mouth in advanced cancer, or cut drugs and use mouth care?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Mouth care with moist swabs and saliva substitute / Cut the drying drugs / Pilocarpine / Acupuncture after radiation
 - *It depends on:* past head and neck radiation, drying drugs taken, asthma or slow heart rate, narrow-angle glaucoma, swallowing, days or months left
 - *AI today:* Early research
@@ -1508,7 +1702,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stent a blocked bile duct or use drugs alone for severe itch in advanced cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stent or drain the bile duct / Sertraline / Cholestyramine when bile still flows / Rifampin with liver watch
 - *It depends on:* partial or full blockage, life expectancy, fever or infection signs, liver function, need for opioids, other serotonin drugs
 - *AI today:* Early research
@@ -1517,7 +1711,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which treatment for hiccups that have lasted over two days in serious illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove the cause and empty the stomach / Metoclopramide / Baclofen / Gabapentin or chlorpromazine
 - *It depends on:* full stomach or reflux, recent steroid, kidney failure, QT interval, Parkinson disease, sedation and swallowing
 - *AI today:* Early research
@@ -1527,11 +1721,11 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Last days of life</b> (13)</summary>
+<summary><b>Last days of life</b> (16)</summary>
 
 **🔺 Is this sudden decline dying, or a fixable problem worth treating?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Comfort care and tell the family / Quick checks and simple treatment / Short treatment trial with a review time
 - *It depends on:* speed of change, new drug or dose, infection, high calcium or urine blockage, function in recent weeks, breathing and skin signs, known wishes
 - *AI today:* Early research
@@ -1540,7 +1734,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Call distant family to come now, or wait, when death may be only days away?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Ask them to come now / Daily updates with an agreed trigger to travel / Video visit now when travel is impossible
 - *It depends on:* function score and its trend, alertness and swallowing, breathing pattern, urine output, travel time, patient's wish for visitors
 - *AI today:* Validated tools
@@ -1550,7 +1744,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Start palliative sedation for suffering that no other treatment relieves?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Specialist consult and more symptom trials / Short respite sedation / Continuous sedation
 - *It depends on:* expected days to live, treatments already tried, type of suffering, consent, team agreement, food and fluid plan
 - *AI today:* Human judgment
@@ -1560,7 +1754,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Treat noisy breathing from throat secretions in a dying patient, and with what?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reposition, cut fluids and explain to family / Add glycopyrrolate / Add scopolamine patch or atropine drops under the tongue
 - *It depends on:* signs of patient distress, family distress, level of consciousness, fluid intake, lung fluid or infection as cause, dry mouth or urine retention
 - *AI today:* Early research
@@ -1569,7 +1763,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which drug for severe agitation in the last days when simple causes are treated?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Calm care and treat the cause / Antipsychotic / Benzodiazepine alone / Antipsychotic plus benzodiazepine
 - *It depends on:* full bladder or bowel, pain, opioid toxicity, alcohol or sedative withdrawal, Parkinson or Lewy body disease, wish to stay alert
 - *AI today:* Early research
@@ -1578,7 +1772,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Place a urinary catheter in a restless dying patient?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter for retention or painful moves / Pads and turning with skin care / One-time bladder drainage / Treat other causes of restlessness
 - *It depends on:* bladder scan volume, pain on turning, skin breakdown, dignity and wishes, hours or days left, blood or clots in urine
 - *AI today:* Early research
@@ -1587,7 +1781,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Remove the breathing tube at once or wean the ventilator first when stopping life support for comfort?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Give comfort drugs then remove the tube / Wean support in steps then remove the tube / Wean support and leave the tube in
 - *It depends on:* level of consciousness, ventilator settings, expected breathlessness, opioid and sedative doses running, paralytic drug still active, family wishes
 - *AI today:* Early research
@@ -1597,7 +1791,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Continue or stop fluids by vein as death nears?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop and give mouth care / Small time-limited fluid trial / Continue current fluids
 - *It depends on:* thirst, swelling or lung fluid, delirium from dehydration, family beliefs, expected days, known wishes
 - *AI today:* Early research
@@ -1607,7 +1801,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop glucose checks and insulin in the last days of life?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop checks and all drugs in type 2 / Small once-daily long-acting insulin in type 1 / Check only when symptoms appear
 - *It depends on:* type 1 or type 2 diabetes, still eating, steroid use, thirst or high sugar symptoms, low sugar risk, patient and family views
 - *AI today:* Early research
@@ -1618,7 +1812,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which heart failure drugs to keep for comfort in the last weeks?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep the diuretic and stop drugs without symptom gain / Lower doses step by step / Diuretic under the skin / Continue all
 - *It depends on:* blood pressure and dizziness, breathlessness and swelling, kidney function, swallowing, angina or fast heart rate, home heart infusion
 - *AI today:* Early research
@@ -1628,7 +1822,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop routine vital signs, blood tests and monitors on the ward when a patient is dying?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop all and check comfort instead / Keep only the checks that guide comfort / Continue until the goals talk is finished
 - *It depends on:* comfort goals agreed, fixable problem still being treated, checks that guide comfort drugs, alarm distress, family view, low sugar risk
 - *AI today:* Human judgment
@@ -1637,21 +1831,48 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Wean off oxygen in an unresponsive dying patient who looks comfortable?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Lower it step by step and restart for distress / Keep low flow by nose tube / Leave it unchanged
 - *It depends on:* alertness, signs of hard breathing, oxygen flow, distress when the mask slips, comfort drugs ready, what oxygen means to the family
 - *AI today:* Early research
 - *Guidance to check:* ATS: palliative care in respiratory disease
 - <sub>`geriat-274`, draft</sub>
 
+**🔺 Raise, hold or lower the sedation infusion in a dying patient?**
+
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Give an extra dose and raise the rate / Hold the rate and recheck soon / Lower the rate / Call the palliative specialist
+- *It depends on:* distress at rest and when moved, sedation score, breathing pattern, extra doses used, family understanding, aim agreed
+- *AI today:* Early research
+- *Guidance to check:* AAHPM: palliative sedation
+- <sub>`geriat-288`, draft</sub>
+
 **🔺 Take a dying ward patient home today, or stay in hospital?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home today with hospice ready / Stay with palliative care in hospital / Inpatient hospice unit
 - *It depends on:* patient's wish, hours or days left, symptoms and infusions, caregivers tonight, hospice able to start the same day, drugs and bed delivered
 - *AI today:* Early research
 - *Guidance to check:* CMS: Medicare hospice benefit; NCP: quality palliative care
 - <sub>`geriat-275`, draft</sub>
+
+**🔺 Hold the family meeting today, or wait for a distant relative or the specialist?**
+
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Meet today with those present / Meet today with others by video / Set a time in the next two days
+- *It depends on:* how fast the patient is failing, decision that cannot wait, legal decision maker present, remote link possible, family conflict, patient able to join
+- *AI today:* Human judgment
+- *Guidance to check:* SCCM: adult end-of-life care; National Consensus Project: clinical practice guidelines for quality palliative care
+- <sub>`geriat-289`, draft</sub>
+
+**🔺 Bring a young child to visit a dying parent or grandparent, and how?**
+
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Visit after preparation / Short visit with a child life worker / Video, letter or drawing instead
+- *It depends on:* child's age and wishes, what the child has been told, patient's appearance or agitation, infection rules, support person, hours left
+- *AI today:* Human judgment
+- *Guidance to check:* Association of Child Life Professionals: children visiting seriously ill relatives
+- <sub>`geriat-290`, draft</sub>
 
 </details>
 
@@ -1660,7 +1881,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 How to calm an agitated hospital patient with Lewy body dementia tonight?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Find the cause, restart missed drugs and add a sitter / Low-dose quetiapine / Small single benzodiazepine dose for danger
 - *It depends on:* missed Parkinson drugs, past antipsychotic reaction, pain or urinary retention, immediate danger, QT interval, breathing risk
 - *AI today:* Early research
@@ -1670,7 +1891,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start levodopa for stiffness and falls in Lewy body dementia with hallucinations?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Small trial, raised slowly / Physical therapy without the drug / Settle hallucinations first, then try
 - *It depends on:* how far stiffness limits walking, severity of hallucinations, standing blood pressure, sleepiness, cholinesterase inhibitor use, caregiver ability to watch
 - *AI today:* Early research
@@ -1679,7 +1900,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Send to hospital a person with Lewy body dementia who turns rigid and drowsy after an antipsychotic?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the drug and send to hospital now / Stop the drug with comfort care on site when wishes rule out transfer
 - *It depends on:* temperature, alertness, pulse and blood pressure, swallowing, hours since the dose, comfort-only care plan
 - *AI today:* Early research
@@ -1693,7 +1914,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Order a full geriatric review or a short clinic check for an older adult with many problems?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Full geriatric team review / Short clinic check of memory, falls, drugs and mood / Refer for the single worst problem
 - *It depends on:* frailty score, falls, memory change, hospital stays in past year, number of drugs, caregiver strain
 - *AI today:* Early research
@@ -1702,7 +1923,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Use a survival score before deciding on screening and long-term prevention drugs?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Use a validated survival score, then discuss it / Rely on function trend and judgment / Leave prognosis out until the patient wants it
 - *It depends on:* age, walking and self-care, weight loss, heart, lung or kidney disease, hospital stays, wish to know
 - *AI today:* Validated tools
@@ -1712,7 +1933,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Relax blood pressure, sugar and cholesterol goals together in one plan for a frail adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Relax all goals and simplify / Relax only the goal causing harm / Keep current goals and review at a set date
 - *It depends on:* life expectancy, time each treatment takes to help, falls or low sugar spells, past stroke or heart attack, pill burden, what matters most
 - *AI today:* Early research
@@ -1723,16 +1944,25 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Loss of independence in hospital</b> (1)</summary>
+<summary><b>Loss of independence in hospital</b> (2)</summary>
 
 **🔺 Plan a permanent care home move now, or allow more recovery time, after a disabling hospital stay?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* More therapy with a set review date / Trial at home with full support / Permanent care home
 - *It depends on:* function before the illness, gains in therapy so far, delirium or dementia, treatable causes such as low mood or poor intake, caregiver and home, person's wish
 - *AI today:* Early research
 - *Guidance to check:* CMS: skilled nursing facility care; CMS: hospital discharge planning
 - <sub>`geriat-257`, draft</sub>
+
+**🟡 Is loss of walking or self-care likely enough to start daily therapy on day one?**
+
+- *When:* Hand over and follow up · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *Options:* Therapist daily from today / Nurse-led walking plan / Therapist only if function drops
+- *It depends on:* walking and self-care two weeks ago, weakness now, delirium, tubes and lines, age, reason for admission
+- *AI today:* Validated tools
+- *Guidance to check:* APTA: hospital mobility in older adults; AGS: acute care for elders
+- <sub>`geriat-310`, draft</sub>
 
 </details>
 
@@ -1741,7 +1971,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add a muscle mass scan, or treat on a weak grip or slow chair rise alone?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Treat on the strength test alone / Add a muscle mass scan / Test for nerve, thyroid or muscle disease first
 - *It depends on:* grip strength or chair rise time, walking speed, recent weight loss, swelling that distorts scans, other causes of weakness, plans for surgery or cancer care
 - *AI today:* Early research
@@ -1751,7 +1981,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add a protein supplement to strength training for an older adult with weak muscles?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Strength training with protein from food / Strength training plus a protein supplement / Dietitian review first
 - *It depends on:* usual protein intake, weight trend, eGFR, chewing and appetite, ability to train, cost
 - *AI today:* Early research
@@ -1761,7 +1991,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Give testosterone to an older man with weak muscles and low energy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Strength training and food without hormones / Morning testosterone tests first / Testosterone for proven deficiency with monitoring
 - *It depends on:* two morning testosterone levels, symptoms of deficiency, prostate cancer or high PSA, heart attack or clot history, red cell count, sleep apnea
 - *AI today:* Early research
@@ -1776,7 +2006,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add a drug for a standing blood pressure drop when non-drug steps are not enough?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue non-drug steps / Stop a causative drug / Midodrine or droxidopa / Fludrocortisone
 - *It depends on:* symptoms, lying blood pressure, heart failure, drugs that lower pressure, Parkinson disease, urinary retention
 - *AI today:* Early research
@@ -1786,7 +2016,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which non-drug step first for an older adult whose pressure drops on standing?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Abdominal binder when upright / Waist-high compression / More salt and fluid / Raised bed head and slow rising
 - *It depends on:* heart failure or swelling, lying blood pressure, ability to put on stockings, salt and fluid intake, time of day of symptoms, drugs that lower pressure
 - *AI today:* Early research
@@ -1796,7 +2026,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Keep, change or cut blood pressure drugs when both high pressure and standing drops occur?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Swap the drug most likely to cause drops / Move doses to another time / Lower the total dose / Keep drugs and add standing measures
 - *It depends on:* sitting and standing readings, past stroke, falls or faints, drug classes taken, heart failure or kidney disease, timing of doses
 - *AI today:* Early research
@@ -1810,7 +2040,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 How to respond to a request for medical aid in dying?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Explore reasons and treat suffering / Start the legal eligibility process / Refer to a willing clinician
 - *It depends on:* place of residence, terminal prognosis, capacity, depression, unmet symptoms, clinician conscience
 - *AI today:* Human judgment
@@ -1820,7 +2050,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Raise organ donation with a person in Canada who has chosen medical aid in dying?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Refer to the donation organization after approval / Discuss only when the person asks / Tissue donation with a home death
 - *It depends on:* final eligibility decision made, cancer or infection, willing to die in hospital, voluntary choice, registration, provincial policy
 - *AI today:* Human judgment
@@ -1830,7 +2060,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which plan when a patient approved for aid in dying may soon lose swallowing or capacity?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Move the date earlier where lawful / Self-give by feeding tube or rectum / Clinician-given with advance consent in Canada / Comfort care, with sedation only for refractory symptoms
 - *It depends on:* state or provincial law, able to self-give by tube or rectum, speed of decline, steady wish, waiting period left, symptom control
 - *AI today:* Human judgment
@@ -1840,11 +2070,26 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Memory assessment</b> (1)</summary>
+
+**🟡 Do this patient's memory assessment in primary care, or send to a memory clinic?**
+
+- *When:* Diagnose · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Complete in primary care / Electronic consult / Memory clinic / Urgent neurology
+- *It depends on:* age under 65, fast decline, odd behavior or movement signs, unclear after first tests, interest in new drugs, waiting time
+- *AI today:* Early research
+- *Guidance to check:* Alzheimer's Association: dementia diagnostic evaluation
+- *Documents:* [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing,…](https://doi.org/10.1002/alz.14333) (2025)
+- <sub>`geriat-312`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Mild cognitive impairment</b> (6)</summary>
 
 **🟡 Screen an older adult with no complaints for memory problems at a yearly visit?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Brief validated memory test / Ask patient and family about change only / No screening
 - *It depends on:* age, concern from family or staff, missed visits or medicine errors, schooling and language, wish to know, Medicare wellness visit
 - *AI today:* Validated tools
@@ -1855,7 +2100,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which risk factor plan should come first in mild cognitive impairment?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Structured exercise, diet and brain-training program / Exercise alone / Treat hearing loss or blood pressure first
 - *It depends on:* activity level and falls, hearing loss, blood pressure, smoking and diabetes, loneliness, readiness to change
 - *AI today:* Early research
@@ -1865,7 +2110,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which tests for treatable causes of new mild memory loss?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Drug review, core blood tests and a brain scan / Add a sleep study or mood assessment / Stop the suspect drug and retest first
 - *It depends on:* drugs that cloud thinking, alcohol use, mood, snoring or daytime sleepiness, speed of decline and nerve signs, results already on file
 - *AI today:* Early research
@@ -1875,7 +2120,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which memory test when language, hearing or little schooling could distort the score?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test validated for that language and schooling / Fix hearing or vision first, then test / Refer for full neuropsychology testing
 - *It depends on:* first language and interpreter, years of schooling, hearing and vision, hand or speech limits, relative's account of daily function
 - *AI today:* Early research
@@ -1885,7 +2130,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Try a cholinesterase inhibitor for mild cognitive impairment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No drug, with exercise and risk factor care / Time-limited trial with a stop date / Refer for antibody treatment evaluation
 - *It depends on:* confirmed Alzheimer changes, pulse and conduction disease, weight loss, fainting, patient wish to try a drug, daily function still intact
 - *AI today:* Early research
@@ -1894,7 +2139,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 When to recheck someone with mild cognitive impairment?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Recheck in about six months / Recheck yearly / Refer to a memory clinic now
 - *It depends on:* speed of change, memory-type pattern, Alzheimer test results, interest in antibody treatment while still early, work or driving demands, living alone
 - *AI today:* Early research
@@ -1909,7 +2154,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Is a new symptom a side effect of a current drug rather than a new illness?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Stop or lower the suspect drug / Investigate for new illness / Do both together
 - *It depends on:* start date of each drug, dose changes, kidney function, known drug effects, symptom timing, severity
 - *AI today:* Early research
@@ -1919,7 +2164,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Keep a bladder anticholinergic in someone who also takes a cholinesterase inhibitor?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the bladder drug and time toilet trips / Switch to a beta-3 agonist / Stop the cholinesterase inhibitor if it caused the leakage
 - *It depends on:* which drug came first, leakage before and after, memory trend, blood pressure, leftover urine, caregiver help with toileting
 - *AI today:* Early research
@@ -1929,7 +2174,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Restart a stopped drug when symptoms come back, or wait them out?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart at the lowest dose that worked / Return to the last step and taper slower / Treat without the drug and watch
 - *It depends on:* drug stopped and speed of taper, days since last dose, new or old symptoms, danger signs, drug-free options, patient wish
 - *AI today:* Early research
@@ -1938,7 +2183,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stop one blood pressure tablet in a very frail adult whose pressure is already low-normal?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop one tablet and recheck in weeks / Lower doses but keep all / Continue unchanged
 - *It depends on:* standing and lying blood pressure, falls or dizziness, heart failure or atrial fibrillation reason, past stroke, kidney function, number of tablets
 - *AI today:* Early research
@@ -1947,7 +2192,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stop several drugs together or one at a time in a frail older adult?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* One at a time with review between / Several low-risk drugs together, slow taper for the rest / Pharmacist-led plan during a facility stay
 - *It depends on:* withdrawal risk of each drug, harm happening now, follow-up visits possible, caregiver watching for change, facility or home, patient wishes
 - *AI today:* Early research
@@ -1956,7 +2201,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Stop statins and other preventive drugs when life expectancy is under a year?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop statin and other long-term prevention drugs / Stop some and keep drugs that relieve symptoms / Continue all
 - *It depends on:* life expectancy, time to benefit of each drug, recent vascular event, pill burden, swallowing, patient and family views
 - *AI today:* Early research
@@ -1966,7 +2211,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Switch a stable, frail older adult from warfarin to a direct oral anticoagulant?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay on warfarin / Switch / Stop anticoagulation
 - *It depends on:* INR stability, bleeding history, kidney function, mechanical valve or mitral stenosis, interacting drugs, monitoring burden
 - *AI today:* Early research
@@ -1976,7 +2221,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Taper a long-used benzodiazepine or sleeping tablet in an older adult who feels well on it?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Slow taper with sleep or anxiety therapy / Continue with regular review / Switch to a longer-acting drug, then taper / Refer for sedative use disorder
 - *It depends on:* years of use and dose, falls or memory change, past withdrawal or seizures, original reason, other sedatives or opioids, willingness to try
 - *AI today:* Early research
@@ -1986,7 +2231,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which drug to change first when several drugs together cause anticholinergic side effects?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the over-the-counter allergy or sleep aid / Change the bladder drug / Change the antidepressant / Keep all with a review date
 - *It depends on:* memory change or confusion, bladder, allergy, sleep and mood drugs taken, dry mouth, retention or constipation, reason for each, withdrawal risk
 - *AI today:* Early research
@@ -1996,7 +2241,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which medicines to stop first when a frail older adult takes ten or more?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the most harmful first / Stop drugs without a reason / Stop long-term prevention drugs / Keep all with review date
 - *It depends on:* life expectancy, time to benefit, harm potential, kidney function, pill burden, patient goals
 - *AI today:* Early research
@@ -2006,7 +2251,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which to lower first when an older adult on an opioid and a gabapentinoid turns drowsy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold doses and assess breathing now / Lower the gabapentinoid / Lower the opioid / Replace one with topical or non-drug pain care
 - *It depends on:* breathing rate and arousal, eGFR, pain cause and benefit from each, recent dose rise, falls, other sedatives or alcohol
 - *AI today:* Early research
@@ -2016,7 +2261,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which dosing aid when an older adult keeps missing or doubling tablets?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Simplify the schedule first / Pharmacy blister packs / Locked timed dispenser / Caregiver or nurse gives doses
 - *It depends on:* memory, vision and hand function, number of dosing times, high-risk drugs taken, helper at home, pharmacy services and cost
 - *AI today:* Early research
@@ -2030,7 +2275,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 What to advise an adult with advanced cancer who asks about cannabis for nausea, pain or appetite?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Standard drugs first and advise against cannabis as cancer treatment / Prescription cannabinoid for nausea that resists standard drugs / Guide product choice and watch for harm
 - *It depends on:* symptom and drugs already tried, product type and strength, confusion or falls, heart disease, interacting drugs such as immunotherapy, local law
 - *AI today:* Early research
@@ -2040,7 +2285,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which antiemetic for nausea in advanced illness, based on the likely cause?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Metoclopramide or similar / Haloperidol or olanzapine / Steroid for brain or liver swelling / Treat constipation first
 - *It depends on:* likely cause, bowel obstruction, QT interval, Parkinson disease, sedation, constipation
 - *AI today:* Early research
@@ -2050,11 +2295,25 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Nursing home care</b> (11)</summary>
+<summary><b>Nursing home antibiotics</b> (1)</summary>
+
+**🟡 Stop, change or finish the antibiotic at the two-to-three-day review?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop / Narrow or change the drug / Shorten to a set end date / Continue as planned
+- *It depends on:* culture result, symptoms now, first criteria met, allergy or side effects, kidney function, days planned
+- *AI today:* Early research
+- *Guidance to check:* CDC: antibiotic stewardship in nursing homes
+- <sub>`geriat-298`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Nursing home care</b> (14)</summary>
 
 **🔺 Send a resident to hospital after a fall with a possible head knock?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Send now / Repeated checks in place with a clear trigger / Comfort care in place under existing wishes
 - *It depends on:* blood thinner use, change from usual alertness, vomiting or new weakness, pain on moving hip or neck, nurse cover for checks, transfer wishes
 - *AI today:* Early research
@@ -2064,7 +2323,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Send an acutely ill nursing home resident to hospital, or treat in place?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat in place / Send to emergency department / Comfort care in place
 - *It depends on:* vital signs, known wishes, reversible cause, nursing staff and lab access, intravenous treatment on site, family view
 - *AI today:* Early research
@@ -2072,9 +2331,27 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 - *Documents:* [20 things: A Choosing Wisely Guide (post-acute and long-term care)](https://paltmed.org/sites/default/files/2025-09/Choosing%20Wisely.pdf) (2025)
 - <sub>`geriat-053`, reviewed by an AI specialist</sub>
 
+**🔺 Call the on-call clinician tonight about a resident who has changed, or wait until morning?**
+
+- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call now / Recheck in an hour or two, then decide / Monitor overnight and report at handover / Call 911
+- *It depends on:* vital signs, new confusion or drowsiness, food and fluid today, pain, care wishes on file, staff worry compared with usual
+- *AI today:* Early research
+- *Guidance to check:* PALTmed: acute change of condition
+- <sub>`geriat-295`, draft</sub>
+
+**🟡 Which residents should the nursing home clinician see first on today's rounds?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* See first / See later today / Nurse review today and clinician next round
+- *It depends on:* overnight change, fall or fever, new admission, abnormal result waiting, hospital return this week, required visit overdue
+- *AI today:* Early research
+- *Guidance to check:* PALTmed: attending physician role; CMS: nursing home physician visits
+- <sub>`geriat-296`, draft</sub>
+
 **🔺 Give antibiotics to a confused nursing home resident with a positive urine test but no urinary symptoms?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold antibiotics, hydrate and look for other causes / Start antibiotics now / Watch closely and start antibiotics when fever or unstable signs appear
 - *It depends on:* fever, new urinary symptoms, urinary catheter, vital signs, other causes of confusion, hydration
 - *AI today:* Early research
@@ -2084,7 +2361,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Start antibiotics for a suspected chest infection in a nursing home resident, or watch first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start antibiotics now / Chest X-ray and viral tests with close checks / Send to hospital / Comfort care in place
 - *It depends on:* temperature, breathing rate, oxygen level, new cough or sputum, chronic lung disease, new confusion, swallowing trouble
 - *AI today:* Validated tools
@@ -2094,7 +2371,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Start antibiotics for red skin or a weeping wound in a nursing home resident?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start antibiotics now / Mark, elevate or dress and recheck within a day / Treat swelling, eczema or contact rash instead / Send to hospital
 - *It depends on:* new pus, warmth and tenderness, spread, fever, both legs affected, vital signs
 - *AI today:* Validated tools
@@ -2104,7 +2381,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Use bed rails, a low bed or a checking plan for a resident who climbs out of bed?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Toileting and comfort plan with regular checks / Low bed with floor mat / Partial rail or grab bar for turning after a safety check
 - *It depends on:* reason for getting up, memory and strength, entrapment risk, past falls, use of rails to turn, resident or family consent
 - *AI today:* Early research
@@ -2114,7 +2391,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Write a do-not-hospitalize order now, or decide at each illness, for this resident?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Write the order with a comfort exception / Decide at each illness with a call plan / Continue full transfer
 - *It depends on:* known wishes, dementia or frailty stage, past benefit from hospital, symptoms the facility can treat, surrogate view, state form
 - *AI today:* Human judgment
@@ -2124,7 +2401,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which way to give fluid to a dehydrated nursing home resident tonight?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Offer drinks on a schedule / Fluid under the skin / Fluid by vein on site or in hospital / Mouth care for comfort only
 - *It depends on:* alertness and swallowing, blood pressure, sodium and kidney tests, heart failure, nurse cover overnight, known wishes
 - *AI today:* Early research
@@ -2133,7 +2410,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Lower a stable resident's antidepressant or anxiety drug at the required review?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Lower in steps and watch / Continue and record why lowering is unsuitable / Switch to a safer drug or talking therapy
 - *It depends on:* past relapse on lowering, current symptoms, months stable, falls or low sodium, original reason, resident and family view
 - *AI today:* Early research
@@ -2143,7 +2420,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Take out a urinary catheter found when a resident arrives from hospital?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove and scan the bladder after voiding / Keep for a listed reason with a review date / Call urology before removal
 - *It depends on:* reason and date placed, past retention, deep sacral wound, end of life comfort, prostate disease, urology plan
 - *AI today:* Early research
@@ -2151,9 +2428,18 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 - *Documents:* [20 things: A Choosing Wisely Guide (post-acute and long-term care)](https://paltmed.org/sites/default/files/2025-09/Choosing%20Wisely.pdf) (2025)
 - <sub>`geriat-202`, reviewed by an AI specialist</sub>
 
+**🔺 How long to keep up close checks after a resident hits their head and stays in the facility?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop at the set period / Extend for another day or more / Send for a head scan
+- *It depends on:* blood thinner or aspirin, behavior compared with usual, headache or vomiting, care wishes on file, dementia hides symptoms, pattern of first checks
+- *AI today:* Early research
+- *Guidance to check:* PALTmed: falls and fall risk
+- <sub>`geriat-297`, draft</sub>
+
 **🟡 Which hospital-started drug to question first when a resident is admitted?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the acid drug / Taper the antipsychotic / Stop the sleeping tablet / Continue until the hospital team is reached
 - *It depends on:* reason on the discharge list, planned stop date, bleeding or ulcer risk, delirium now settled, sleep before hospital, falls
 - *AI today:* Early research
@@ -2164,25 +2450,137 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Opioid constipation</b> (1)</summary>
+<summary><b>Nursing home medicines</b> (5)</summary>
+
+**🟡 Give, delay or cut mealtime insulin for a resident who may not finish the meal?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Give before the meal / Wait and give after eating / Give a reduced ordered dose / Hold and call the prescriber
+- *It depends on:* glucose now, food eaten at recent meals, lows this week, insulin type, nausea or drowsiness, kidney function
+- *AI today:* Early research
+- *Guidance to check:* ADA: older adults in diabetes care; PALTmed: diabetes in long-term care
+- <sub>`geriat-301`, draft</sub>
+
+**🟡 Can this resident keep and take their own medicines?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Self-manage all / Self-manage inhalers or creams only / Nurse gives with a retest later
+- *It depends on:* memory and sight, can name and time each drug, hand strength, locked storage, risk to roommates, high-risk drug
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home resident rights
+- <sub>`geriat-302`, draft</sub>
+
+**🟡 Crush a tablet, change its form or ask to stop it when a resident struggles to swallow?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Change to another form / Crush if the pharmacist agrees / Give whole with a spoon of puree / Ask to stop it
+- *It depends on:* slow-release or coated, still needed, liquid or patch version, feeding tube, pill burden, swallow assessment
+- *AI today:* Early research
+- *Guidance to check:* ISMP: do-not-crush medicines
+- <sub>`geriat-303`, draft</sub>
+
+**🟡 Renew, schedule or end an as-needed calming drug after its first two weeks?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* End the order / Renew with a reason and end date / See the resident before any renewal
+- *It depends on:* doses used, reason recorded, effect seen, falls or drowsiness, antipsychotic or not, non-drug steps tried
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home pharmacy services
+- *Documents:* [42 CFR 483.45 Pharmacy services](https://www.law.cornell.edu/cfr/text/42/483.45)
+- <sub>`geriat-299`, draft</sub>
+
+**🟡 What next when the pharmacist's monthly drug review advice gets no reply?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Phone the prescriber today / Take it to the medical director / Repeat in the next report / Close with a recorded reason
+- *It depends on:* possible harm if ignored, days waiting, drug involved, prescriber reached, resident's condition now, earlier refusal on file
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home pharmacy services
+- *Documents:* [42 CFR 483.45 Pharmacy services](https://www.law.cornell.edu/cfr/text/42/483.45)
+- <sub>`geriat-300`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Nursing home safety</b> (1)</summary>
+
+**🟡 Let a resident smoke alone outdoors, or only with staff present?**
+
+- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Smoke alone after assessment / Staff present and supplies locked up / Apron and staff lighting / Offer nicotine replacement
+- *It depends on:* memory and judgment, hand steadiness, oxygen use, burns in clothing, past unsafe events, can leave the area quickly
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home accident prevention
+- <sub>`geriat-306`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Nursing home tests</b> (1)</summary>
+
+**🟡 Stop routine monthly blood tests and daily weights in a stable, frail resident?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop all routine checks / Keep only checks tied to a drug or disease / Lengthen the gap
+- *It depends on:* illness or drug needing the check, result changed care lately, goals of care, heart or kidney failure, distress from needles
+- *AI today:* Early research
+- *Guidance to check:* PALTmed: Choosing Wisely
+- <sub>`geriat-304`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Nursing home weight change</b> (1)</summary>
+
+**🟦 Is this resident's sudden weight change real, fluid or a weighing error?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Reweigh tomorrow the same way / Check for fluid and call the clinician / Start a nutrition review
+- *It depends on:* same scale and clothing, wheelchair weight taken off, swelling or diuretic change, food intake, reweigh result, staff who weighed
+- *AI today:* Early research
+- *Guidance to check:* CMS: nursing home nutrition care
+- <sub>`geriat-316`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Opioid constipation</b> (2)</summary>
 
 **🟡 Add a peripheral opioid blocker when laxatives fail for opioid constipation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise or combine laxatives / Enema or suppository for impaction / Naloxegol or naldemedine by mouth / Methylnaltrexone injection
 - *It depends on:* laxatives tried, days since last stool, signs of bowel obstruction or bowel wall tumor, stool impaction on exam, swallowing, life expectancy
 - *AI today:* Early research
 - *Guidance to check:* AGA: opioid-induced constipation; FDA: methylnaltrexone label
 - <sub>`geriat-071`, reviewed by an AI specialist</sub>
 
+**🟡 Step up, hold or switch laxatives tonight given the days since the last bowel movement?**
+
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Step up the laxative / Suppository or enema / Hold and examine for blockage / Same and recheck tomorrow
+- *It depends on:* days since last stool, stool type, belly swelling or vomiting, hard stool low down, opioid change, drinks enough
+- *AI today:* Early research
+- *Guidance to check:* NCCN: palliative care
+- <sub>`geriat-287`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Pain in serious illness</b> (17)</summary>
+<summary><b>Pain in serious illness</b> (19)</summary>
+
+**🟡 Order an ECG before or during methadone for a patient with serious illness?**
+
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *Options:* ECG before the first dose / ECG after the dose settles / Skip with a recorded reason / Choose another opioid
+- *It depends on:* past heart rhythm problem, other drugs that lengthen QT, low potassium, dose level, time left and goals, fainting
+- *AI today:* Early research
+- *Guidance to check:* American Pain Society: methadone safety
+- <sub>`geriat-286`, draft</sub>
 
 **🔺 Is worsening pain on high opioid doses disease growth or opioid toxicity?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Switch opioid and lower dose / Image for progression / Raise the dose
 - *It depends on:* twitching, pain spreading or to light touch, confusion, dose rise, kidney function, new exam findings
 - *AI today:* Early research
@@ -2191,7 +2589,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add extra opioid safeguards when a patient with serious illness is at risk of misuse or diversion?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual checks with storage teaching and naloxone / Small supplies with pill counts and urine tests / Shared care with an addiction team
 - *It depends on:* past alcohol or drug use, others in the home who use drugs, mental illness, prescription record, life expectancy, safe storage
 - *AI today:* Validated tools
@@ -2201,7 +2599,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add an anti-inflammatory drug or a steroid for bone metastasis pain while awaiting radiation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anti-inflammatory drug with stomach protection / Short dexamethasone course / Raise the opioid only / Brace or surgical review for fracture risk
 - *It depends on:* kidney function, ulcer or bleeding risk, low platelets, diabetes or infection, cord compression signs, fracture risk
 - *AI today:* Early research
@@ -2211,7 +2609,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Give naloxone to a drowsy patient on opioids who has serious illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Hold opioid and watch closely / Small stepwise naloxone doses / Comfort care when death is expected
 - *It depends on:* breathing rate, oxygen level, arousal, timing of last dose, expected dying, kidney function
 - *AI today:* Early research
@@ -2220,7 +2618,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 How to control a cancer pain crisis tonight?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat intravenous opioid doses with close checks / Patient-controlled pump / Add ketamine or a steroid with specialist help / Urgent imaging with pain relief running
 - *It depends on:* opioid tolerance, leg weakness or bladder change, new fracture or bowel perforation, breathing rate and alertness, kidney function, goals of care
 - *AI today:* Early research
@@ -2229,7 +2627,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Switch to methadone when cancer pain stays severe on another opioid?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Methadone with specialist help / Another opioid / Add a nerve pain drug
 - *It depends on:* QT interval, interacting drugs, nerve pain, life expectancy, daily monitoring, team experience
 - *AI today:* Early research
@@ -2238,7 +2636,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which drug to add for nerve pain from cancer when an opioid is not enough?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Duloxetine / Gabapentin or pregabalin / Short steroid course for tumor pressure / Tricyclic drug
 - *It depends on:* kidney and liver function, sedation or falls, depression, heart rhythm, tumor pressing on a nerve, interacting drugs such as tamoxifen
 - *AI today:* Early research
@@ -2247,7 +2645,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which first opioid for moderate to severe cancer pain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Low-dose morphine / Oxycodone or hydromorphone / Buprenorphine / Non-opioid drugs or radiation first
 - *It depends on:* kidney function, swallowing and constipation, frailty or lung disease, interacting drugs, past opioid use or addiction, pain type
 - *AI today:* Early research
@@ -2257,7 +2655,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which opioid for cancer pain when the liver is failing?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Low-dose hydromorphone at longer gaps / Fentanyl / Limited acetaminophen first / Nerve block or radiation to spare opioids
 - *It depends on:* confusion from liver disease, kidney function, bilirubin and clotting, constipation, opioid use so far, ascites or low weight
 - *AI today:* Early research
@@ -2267,7 +2665,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which opioid for strong pain when kidney function is poor?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fentanyl when already opioid tolerant / Buprenorphine / Low-dose hydromorphone with watch / Methadone with specialist help
 - *It depends on:* eGFR, dialysis, prior opioid use, swallowing, confusion or twitching, liver function
 - *AI today:* Early research
@@ -2277,7 +2675,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which opioid plan for cancer pain in someone with opioid use disorder?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Buprenorphine in split doses / Keep methadone and add a short-acting opioid / Another opioid with small supplies and frequent visits
 - *It depends on:* current methadone or buprenorphine treatment, recent use, life expectancy, home safety, naloxone in the home, addiction team access
 - *AI today:* Early research
@@ -2287,7 +2685,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Offer palliative radiation when a patient may have only weeks to live?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* One short treatment soon / Drugs or a nerve block without radiation / Urgent treatment only for bleeding or spinal cord pressure
 - *It depends on:* function score, expected weeks left, time radiation takes to help, symptom to relieve, pain control on drugs, travel burden
 - *AI today:* Early research
@@ -2296,7 +2694,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 How large should the starting dose be when switching from one opioid to another?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Reduce well below the calculated dose / Use the calculated dose / Switch in steps
 - *It depends on:* current daily dose, reason for switch, pain control, kidney and liver function, age, route
 - *AI today:* Early research
@@ -2306,7 +2704,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Patch, drops under the tongue or an under-skin pump when a patient can't swallow opioids?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Concentrated liquid under the tongue / Patch when tolerant and pain is stable / Under-skin or intravenous infusion / Injected doses as needed
 - *It depends on:* current daily opioid dose, stable or changing pain, days left, fever or very thin body, kidney function, nurse support at home
 - *AI today:* Early research
@@ -2316,7 +2714,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start an opioid as needed or on a schedule for new cancer pain?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* As-needed low dose with early review / Low scheduled dose plus as-needed doses / Scheduled non-opioid drug with as-needed opioid
 - *It depends on:* opioid use so far, constant or on-and-off pain, frailty and kidney function, sleep apnea or sedatives, able to ask for doses, early review possible
 - *AI today:* Early research
@@ -2324,9 +2722,18 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 - *Documents:* [Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](https://doi.org/10.1200/jco.22.02198) (2023)
 - <sub>`geriat-211`, reviewed by an AI specialist</sub>
 
+**🔺 How soon to give another dose when cancer pain is no better after the last one?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Repeat now / Wait for the usual peak time / Raise the next dose / Call the prescriber
+- *It depends on:* drug and route, minutes since the dose, pain score, sleepiness and breathing rate, kidney function, doses in the last day
+- *AI today:* Early research
+- *Guidance to check:* NCCN: adult cancer pain; ASCO: opioids for cancer pain
+- <sub>`geriat-285`, draft</sub>
+
 **🟡 Which change when cancer pain breaks through several times a day?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise the scheduled dose / Raise the breakthrough dose / Dose before the trigger / Image and treat the cause
 - *It depends on:* doses used in a day, pain between flares, trigger such as movement, pain before the next dose, sedation, new fracture or cord signs
 - *AI today:* Early research
@@ -2336,7 +2743,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which step when opioids go missing from a hospice patient's home?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Smaller supply in a lock box with counts / Change to a pump or patch / Move to an inpatient unit / Report and involve social work
 - *It depends on:* pain still controlled, who has access, addiction or overdose risk in the home, amount missing, patient at risk of harm, state reporting rules
 - *AI today:* Early research
@@ -2347,11 +2754,35 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
+<summary><b>Palliative care referrals</b> (2)</summary>
+
+**🔺 Which new palliative care referral should the hospital team see first today?**
+
+- *When:* Risk and prognosis · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* See within hours / See today / Advise the ward by phone and see tomorrow / Hand to clinic or home team
+- *It depends on:* death expected within days, symptom out of control, decision due today, discharge planned, family in conflict, referral age
+- *AI today:* Early research
+- *Guidance to check:* National Consensus Project: clinical practice guidelines for quality palliative care
+- <sub>`geriat-276`, draft</sub>
+
+**🔺 Who gets a palliative care visit when a computer alert lists more patients than the team can see?**
+
+- *When:* Risk and prognosis · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Specialist visit / Coach the ward team to start the talk / Clinic follow-up / No action this stay
+- *It depends on:* predicted risk of death, unplanned admissions, symptoms recorded, goals already documented, treating team agrees, new or known diagnosis
+- *AI today:* Validated tools
+- *Guidance to check:* CAPC: palliative care triggers
+- *Documents:* [Default Palliative Care Consultation for Seriously Ill Hospitalized Patients: A Pragmatic…](https://doi.org/10.1001/jama.2023.25092) (2024)
+- <sub>`geriat-277`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Paying for long-term care</b> (1)</summary>
 
 **🟡 Which public program for an older adult who needs nursing home level care: PACE, home waiver or nursing home?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* All-inclusive program (PACE) / Medicaid home care waiver / Medicaid nursing home cover
 - *It depends on:* state and local programs, level of need, income and savings, safe at home with help, willing to change doctors, waiting list
 - *AI today:* Early research
@@ -2365,7 +2796,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which pain drug for osteoarthritis in an older adult with kidney, stomach or heart risk?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Topical anti-inflammatory with exercise / Scheduled acetaminophen / Short oral anti-inflammatory course with stomach protection / Duloxetine or joint injection
 - *It depends on:* eGFR, ulcer or bleeding history, anticoagulant use, heart failure or high blood pressure, falls and sedation risk, joints affected
 - *AI today:* Early research
@@ -2380,7 +2811,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Choose a high-grade foam or an air mattress for an older adult at risk of pressure injury?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-grade foam mattress / Air mattress or overlay / Alternating-air system / Standard bed with turning plan while waiting
 - *It depends on:* movement in bed, current skin damage, weight, time in bed, moisture and heat, nursing cover and power at home
 - *AI today:* Early research
@@ -2390,7 +2821,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Test for bone infection under a deep pressure injury that will not heal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Bone biopsy with culture / MRI / Improve pressure relief and nutrition first
 - *It depends on:* exposed bone, wound duration, inflammation markers, pressure relief, plan for flap surgery, goals
 - *AI today:* Early research
@@ -2400,7 +2831,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Treat a new pressure wound near death as unavoidable, or look for neglect?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Record as unavoidable and give comfort care / Review the care plan and equipment / Report suspected neglect
 - *It depends on:* expected days to live, care records of turning and skin checks, other injuries, blood flow, caregiver account, facility pattern
 - *AI today:* Human judgment
@@ -2409,7 +2840,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add heel lifts and a preventive foam dressing for an inpatient at high risk of pressure injury?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Turning and skin care alone / Heel lifts plus foam dressing / Heel lifts, dressing and a pressure-relieving mattress
 - *It depends on:* pressure risk score, hours on a stretcher or in surgery, movement in bed, low blood pressure, leg blood flow, skin redness now
 - *AI today:* Validated tools
@@ -2419,7 +2850,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Add a high-protein supplement for a pressure wound that is slow to heal?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* High-protein supplement / Supplement with added arginine and zinc / Food-based plan with a dietitian / Eating for comfort only
 - *It depends on:* current intake and weight, malnutrition screen, wound depth, eGFR, swallowing, life expectancy
 - *AI today:* Early research
@@ -2429,7 +2860,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Debride and try to heal a pressure injury, or aim for comfort near the end of life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Healing plan with debridement / Comfort dressing and odor control / Debride only for infection
 - *It depends on:* life expectancy, infection, odor and pain, nutrition, blood flow, patient wishes
 - *AI today:* Early research
@@ -2438,7 +2869,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Leave a dry black heel scab alone or remove it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep it dry and lift the heel off the bed / Test leg blood flow before any removal / Remove it now for infection
 - *It depends on:* scab dry and stuck or soft and draining, redness or pus, foot pulses, diabetes, fever, walking and goals
 - *AI today:* Early research
@@ -2447,7 +2878,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start vacuum therapy on a deep, clean pressure wound?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Vacuum therapy / Moist absorbent dressing / Remove dead tissue first / Refer for flap surgery
 - *It depends on:* dead tissue left, bone infection, bleeding risk or blood thinner, seal near the anus, healing on dressings, plan for flap surgery
 - *AI today:* Early research
@@ -2456,7 +2887,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Turn a bedbound adult every two hours, or less often at night on a good mattress?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep the two-hour schedule / Longer gaps with skin checks / Small tilts between full turns / Turn for comfort only near death
 - *It depends on:* skin redness after lying, mattress type, ability to shift alone, pain and sleep, poor blood flow or low blood pressure, goals of care
 - *AI today:* Early research
@@ -2471,7 +2902,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 What to check first when an older adult begins to see things that are not there?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Same-day search for delirium and drug causes / Eye exam and reassurance / Refer for Lewy body dementia evaluation
 - *It depends on:* insight that images are not real, eye disease, new drugs or alcohol, attention and alertness, slowness or tremor, fever
 - *AI today:* Early research
@@ -2481,7 +2912,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Are new beliefs of theft or an unfaithful spouse illness, or true?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Check the facts and screen for abuse / Memory and mood evaluation / Refer to geriatric psychiatry now
 - *It depends on:* proof that it is happening, memory test, low mood, hearing loss, past psychiatric illness, risk to the accused person
 - *AI today:* Early research
@@ -2491,7 +2922,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Start an antipsychotic for late-life paranoia when tests show no dementia or delirium?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Low-dose antipsychotic with early review / Hearing, social and psychological support first / Refer before any drug
 - *It depends on:* distress and danger, stroke and heart risk, Parkinson signs, QT interval, hearing loss and isolation, willingness to take tablets
 - *AI today:* Early research
@@ -2506,7 +2937,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which rescue plan for a seizure at home in a hospice patient?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Midazolam by nose or inside the cheek / Rectal or nasal diazepam / Nurse visit with an injected drug / Ambulance to hospital
 - *It depends on:* seizure length, caregiver able to give a spray or rectal drug, breathing, known brain tumor, nurse travel time, wish to avoid hospital
 - *AI today:* Early research
@@ -2515,7 +2946,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which way to prevent seizures when a dying patient can no longer swallow pills?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Levetiracetam under the skin or by vein / Regular benzodiazepine under the tongue or skin / Rescue drug only / Phenobarbital by injection
 - *It depends on:* last seizure, brain tumor, which drug is taken, days left, place of care, sedation accepted
 - *AI today:* Early research
@@ -2524,7 +2955,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Stop, taper or inject dexamethasone when a dying brain tumor patient cannot swallow?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and treat symptoms as they come / Taper over days / Continue once daily under the skin or by vein
 - *It depends on:* days left, headache or vomiting when dose falls, weeks on steroid, seizures, restlessness or high sugar, patient and family goals
 - *AI today:* Early research
@@ -2538,7 +2969,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Which urgent step when an older adult's home has no heat, a gas risk or starving animals?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Call emergency services now / Same-day visit with protective services and utility company / Move to a relative or shelter tonight, animals to animal welfare
 - *It depends on:* indoor temperature, gas smell or fire risk, confusion or weakness, children or others inside, door refusal, weather tonight
 - *AI today:* Early research
@@ -2547,7 +2978,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Report, support or move a person living in squalor who refuses help?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report to adult protective services / Regular visits with cleaning and meals / Short stay elsewhere during clean-up / Seek a court order
 - *It depends on:* capacity for this choice, fire or infection danger, food and medicines, others in the home, state reporting duty, past wishes
 - *AI today:* Human judgment
@@ -2557,11 +2988,11 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 </details>
 
 <details>
-<summary><b>Serious illness planning</b> (6)</summary>
+<summary><b>Serious illness planning</b> (8)</summary>
 
 **🔺 Give a time range or best and worst cases when a patient asks how long is left?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Ask what they want to know first / Time range in days, weeks or months / Best, worst and most likely cases / Talk about function and not time
 - *It depends on:* how much the patient wants to know, certainty of the outlook, function trend, decisions or events waiting, who should be present, language and culture
 - *AI today:* Early research
@@ -2571,7 +3002,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Refer to specialist palliative care, or manage symptoms and goals in the current team?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Specialist referral now / Primary team with palliative skills / Refer at a set trigger
 - *It depends on:* symptom burden, conflict over goals, prognosis, caregiver distress, illness type, clinic access
 - *AI today:* Early research
@@ -2581,7 +3012,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Start a serious illness conversation now with this patient?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Talk this visit / Schedule a planned visit with family / Revisit after a trigger event
 - *It depends on:* life expectancy estimate, function decline, recent admissions, illness type, patient readiness, upcoming treatment
 - *AI today:* Validated tools
@@ -2590,7 +3021,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Complete a portable medical order form now, or only an advance directive?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Portable orders now with an advance directive / Advance directive and named agent only / Planned talk before any form
 - *It depends on:* chance of dying within one to two years, frailty, treatment wishes clear and stable, capacity or legal agent, care facility, state or provincial form
 - *AI today:* Early research
@@ -2599,7 +3030,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Follow an old directive when the patient now asks for something different?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Follow the present wish of a capable patient / Treat now and review soon / Follow the directive with the surrogate / Ethics consultation
 - *It depends on:* capacity for this choice, wording of the directive, steady or changing request, delirium or fear, surrogate's view, urgency
 - *AI today:* Human judgment
@@ -2608,13 +3039,31 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Recommend against CPR for someone with advanced illness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* No CPR with other treatment / Full treatment / Comfort-focused treatment only
 - *It depends on:* likely outcome of CPR, current illness, frailty, known wishes, capacity, family understanding
 - *AI today:* Validated tools
 - *Guidance to check:* AHA: resuscitation ethics; NCP: quality palliative care
 - *Documents:* [Part 3: Ethics: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation…](https://doi.org/10.1161/cir.0000000000001371) (2025)
 - <sub>`geriat-063`, reviewed by an AI specialist</sub>
+
+**🟡 Which step makes sure portable medical orders reach the ambulance crew and hospital?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Send with the patient and call ahead / Upload to registry and chart / Confirm with the patient or agent that the form is current / Replace and void the old form
+- *It depends on:* form signed and valid, where the original is kept, state registry, upcoming transfer, earlier form still in the chart, who the agent is
+- *AI today:* Early research
+- *Guidance to check:* National POLST: form use and transfer
+- <sub>`geriat-293`, draft</sub>
+
+**🔺 Is it time to review this resident's portable medical orders?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Review this week / Review at the next care meeting / Leave as written
+- *It depends on:* last review date, recent hospital stay, change in function, new agent, patient's words lately, moved to a new facility
+- *AI today:* Early research
+- *Guidance to check:* National POLST: form review
+- <sub>`geriat-294`, draft</sub>
 
 </details>
 
@@ -2623,7 +3072,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which cause to look for first when an older adult itches all over without a clear rash?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Moisturizer trial plus drug review / Blood count, kidney, liver and thyroid tests / Skin scraping for scabies / Skin biopsy for hidden blistering disease
 - *It depends on:* dry skin, new drugs such as opioids or diuretics, itching contacts, night sweats or weight loss, kidney or liver disease, months of itch
 - *AI today:* Early research
@@ -2632,7 +3081,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Treat broken buttock skin as moisture damage, a pressure injury or a yeast rash?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Barrier cream and leakage control / Pressure relief and wound staging / Pressure relief plus moisture control / Antifungal cream
 - *It depends on:* over bone or in the fold, edge shape and depth, urine or stool leakage, satellite spots, hours in one position, skin tone changes
 - *AI today:* Early research
@@ -2641,7 +3090,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Lay the skin flap back, or only cover it, for a skin tear in an older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lay the flap back under a non-stick dressing / Cover the raw area without moving the flap / Refer for surgical or wound clinic care
 - *It depends on:* flap color and size, bleeding, time since injury, leg swelling and blood flow, blood thinner or steroid use, dirt or infection
 - *AI today:* Early research
@@ -2650,7 +3099,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which treatment next for an older adult's itch that lasts despite moisturizer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroid, cooling or numbing cream for local itch / Non-sedating antihistamine for hives / Low-dose gabapentin for nerve or kidney itch / Light therapy
 - *It depends on:* local or whole body itch, hives, nerve or kidney cause, eGFR, falls and sedation, ability to apply creams
 - *AI today:* Early research
@@ -2665,7 +3114,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Give a sleeping drug tonight to a restless care home resident who cannot sleep?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Check for illness, pain and toilet needs, no drug / Quiet activity and recheck in an hour / One dose of a lower-risk sleep drug
 - *It depends on:* new confusion, pain, full bladder or bowel, breathing disease, falls, opioids or sedatives already given
 - *AI today:* Early research
@@ -2675,7 +3124,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Suggest melatonin to an older adult who asks for something to sleep?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Behavioral sleep therapy without tablets / Short trial of melatonin with a quality seal / Short trial of doxepin, ramelteon or an orexin blocker
 - *It depends on:* length of sleep trouble, antihistamine sleep aids in use, falls and memory, sleep apnea signs, alcohol, access to sleep therapy
 - *AI today:* Early research
@@ -2685,7 +3134,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which plan for a person with dementia who is awake and walking all night?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Daytime light, activity and shorter naps / Treat a cause or move drug times / Add an orexin blocker / Night caregiver or overnight program
 - *It depends on:* pain or need to urinate, time the dementia drug is taken, daytime naps and light, snoring or restless legs, falls, caregiver sleep
 - *AI today:* Early research
@@ -2700,7 +3149,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 How to stop repeated defibrillator shocks tonight in a dying patient at home?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tape a magnet over the device and call the device team / Urgent home visit to reprogram / Transfer for reprogramming
 - *It depends on:* agreement to stop shocks, device response to a magnet, pacemaker dependence, device team or company on call, distress, awake or not
 - *AI today:* Early research
@@ -2710,7 +3159,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Turn off a pacemaker when a patient near the end of life asks for it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Explain and leave it on / Turn it off with comfort drugs ready / Lower the rate or let the battery run down / Ethics consultation
 - *It depends on:* full dependence on pacing, expected effect on symptoms, capacity, reason for the request, conscience of staff, comfort drugs ready
 - *AI today:* Human judgment
@@ -2720,7 +3169,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Sedate before mask ventilation is removed in motor neuron disease, or as distress appears?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Deep sedation before removal / Small opioid and sedative doses then adjust / Step down pressure slowly with drugs
 - *It depends on:* hours a day on the mask, breathing time without it, awake and capable, current opioid and sedative use, place of care, patient's wish to be asleep
 - *AI today:* Early research
@@ -2734,7 +3183,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Advise an older adult who drinks most days to stop fully or cut down?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Cut to well below the general limit / Stop fully with a supervised plan / Treat as alcohol use disorder
 - *It depends on:* drinks per day, falls or memory trouble, sedatives or blood thinner, liver disease, past withdrawal, reasons for drinking
 - *AI today:* Early research
@@ -2744,7 +3193,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which drug for opioid use disorder in an older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Buprenorphine / Methadone through a clinic / Slow-release morphine where permitted / Naltrexone after full withdrawal
 - *It depends on:* QT interval, lung disease or sleep apnea, falls, chronic pain, kidney and liver function, clinic travel or care home rules
 - *AI today:* Early research
@@ -2754,7 +3203,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Continue, reduce or stop cannabis an older adult takes for pain or sleep?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop with a replacement plan / Lower the strength and avoid smoking / Continue with a set review date
 - *It depends on:* falls and confusion, heart disease, driving, product strength and route, sedatives or warfarin, real benefit seen
 - *AI today:* Early research
@@ -2769,7 +3218,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Move guns out of the home of a bereaved older man with illness and low mood?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Store guns outside the home / Lock guns with ammunition elsewhere / Same-day psychiatric evaluation / Ask for a court removal order
 - *It depends on:* suicide thoughts or plan, recent loss or diagnosis, drinking, living alone, trusted person to hold guns, local transfer law
 - *AI today:* Early research
@@ -2779,7 +3228,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is a care home resident who stops eating ill, depressed or choosing to die?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Medical, mouth and drug check now / Urgent mental health evaluation / Respect a capable refusal with comfort care
 - *It depends on:* mouth pain or swallowing trouble, new drugs, mood and recent loss, capacity, infection or delirium, written wishes
 - *AI today:* Early research
@@ -2788,7 +3237,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Is an ill older adult's wish for death a crisis, depression or a settled view?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Same-day suicide risk assessment / Treat depression and symptoms, then revisit / Goals talk with palliative care
 - *It depends on:* plan or access to means, low mood and hopelessness, pain or breathlessness, feeling a burden, capacity, how long the wish has held
 - *AI today:* Early research
@@ -2803,7 +3252,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Send an older adult who can't walk straight since today to the emergency department?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department now / Same-day clinic exam / Stop a new drug and recheck tomorrow
 - *It depends on:* time last well, arm or face weakness, double vision or slurred speech, new headache or recent head knock, blood thinner use, fever or new drugs
 - *AI today:* Early research
@@ -2812,7 +3261,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which first test for a slowly worsening unsteady walk of unknown cause in an older adult?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Vitamin B12 and nerve tests / Neck or back spine MRI / Brain MRI / Therapy trial with recheck before scans
 - *It depends on:* numb feet, stiff legs or brisk reflexes, small shuffling steps, bladder or memory change, neck or back pain, joint pain and vision
 - *AI today:* Early research
@@ -2827,7 +3276,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Look for heart, sleep or sugar causes before a bladder drug for night-time urination?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Move fluids and the diuretic earlier and raise the legs / Sleep apnea test / Heart, kidney and glucose tests / Bladder drug trial
 - *It depends on:* night urine volume, ankle swelling, snoring, evening diuretic, alcohol or fluid, glucose, kidney function
 - *AI today:* Early research
@@ -2837,7 +3286,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Scan the bladder for leftover urine before treating an older adult's leakage?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Bladder scan before any drug / Start toileting and pelvic floor training, scan before a drug / Refer to urology
 - *It depends on:* weak stream or straining, prostate disease or prolapse, diabetes or spinal disease, anticholinergic or opioid use, constipation, past retention
 - *AI today:* Early research
@@ -2847,7 +3296,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Fix reversible causes first, or start bladder treatment, for new leakage in an older adult?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Fix the reversible cause and recheck / Start bladder training alongside / Urgent review for new nerve signs or retention
 - *It depends on:* recent drug changes, delirium, full rectum, burning or fever, trouble reaching the toilet, high sugar or fluid intake
 - *AI today:* Early research
@@ -2856,7 +3305,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Give vaginal estrogen to an older woman with urgency or leakage and vaginal dryness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vaginal estrogen with pelvic floor training / Pelvic floor training alone / Vaginal moisturizer / Beta-3 agonist
 - *It depends on:* dryness or pain, past breast cancer and its drugs, unexplained bleeding, ability to apply it, prolapse, main type of leakage
 - *AI today:* Early research
@@ -2866,7 +3315,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Which treatment for urge incontinence in an older adult with memory problems?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Timed toileting / Beta-3 agonist / Pads and skin care without a drug / Nerve stimulation or botulinum toxin
 - *It depends on:* cognition, anticholinergic or cholinesterase inhibitor use, blood pressure, retention, ability to use toilet, caregiver help
 - *AI today:* Early research
@@ -2876,7 +3325,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Use prompted toilet trips or pads as the main plan for a nursing home resident who leaks?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Prompted toilet trips after a short trial / Pads with scheduled changes and skin care / Trips by day and pads by night
 - *It depends on:* response to a trial of prompts, ability to stand or transfer, awareness of need, skin damage, night staffing, resident preference
 - *AI today:* Early research
@@ -2890,7 +3339,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Support a patient who plans to stop eating and drinking to hasten death?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Treat suffering and revisit the plan / Hospice support with symptom drugs ready / Ethics or psychiatric review / Transfer to a willing team
 - *It depends on:* capacity and steady wish, untreated depression or pain, prognosis, caregiver support, plan for thirst and delirium, facility policy
 - *AI today:* Human judgment
@@ -2904,7 +3353,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🟡 Advise a high-calorie drink, or richer food and shared meals, for an older adult losing weight?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Richer food, lifted diet limits and mealtime help / Supplement drink between meals / Dietitian plan with both / Comfort eating without weight goals
 - *It depends on:* cause of the loss, usual intake, help at mealtimes, diet limits that could be lifted, diabetes or kidney disease, goals of care
 - *AI today:* Early research
@@ -2914,7 +3363,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 **🔺 Keep searching for a cause of weight loss, or stop, in a very frail older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Only tests that would change comfort or care / Full search / Stop tests and plan comfort care
 - *It depends on:* results so far, function trend, fitness for treatment if cancer is found, distress from tests, known wishes, family view
 - *AI today:* Human judgment
@@ -2925,10 +3374,10 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 
 ## Documents behind this page
 
-156 of 273 decisions name a document. When one of these changes, the decisions that use it need another look.
+161 of 314 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 81 documents</summary>
+<summary>See all 82 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -2936,14 +3385,15 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 | [World guidelines for falls prevention and management for older adults: a global initiative](https://doi.org/10.1093/ageing/afac205) (2022) | World Falls Guidelines group | 11 | AI opened the full text |
 | [Alternative Treatments to Selected Medications in the 2023 American Geriatrics Society Beers Criteria®](https://doi.org/10.1111/jgs.19500) (2025) | AGS | 10 | AI opened the full text |
 | [20 things: A Choosing Wisely Guide (post-acute and long-term care)](https://paltmed.org/sites/default/files/2025-09/Choosing%20Wisely.pdf) (2025) | PALTmed | 9 | AI opened the full text |
+| [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care](https://doi.org/10.1002/alz.14333) (2025) | Alzheimer's Association | 9 | AI opened the full text |
 | [The American Psychiatric Association Practice Guideline for the Prevention and Treatment of Delirium](https://doi.org/10.1176/appi.ajp.25182013) (2025) | APA | 9 | AI saw it only in search results |
 | [The Canadian Coalition for Seniors' Mental Health Canadian Clinical Practice Guidelines for Assessing and Managing Behavioural and Psychological Symptoms of Dementia (BPSD)](https://doi.org/10.5770/cgj.28.820) (2025) | Canadian Coalition for Seniors' Mental Health | 9 | AI opened the full text |
-| [Alzheimer's Association clinical practice guideline for the Diagnostic Evaluation, Testing, Counseling, and Disclosure of Suspected Alzheimer's Disease and Related Disorders (DETeCD-ADRD): Executive summary of recommendations for primary care](https://doi.org/10.1002/alz.14333) (2025) | Alzheimer's Association | 8 | AI opened the full text |
+| [Management of Dyspnea in Advanced Cancer: ASCO Guideline](https://doi.org/10.1200/jco.20.03465) (2021) | ASCO | 5 | AI read the summary |
 | [Use of Opioids for Adults With Pain From Cancer or Cancer Treatment: ASCO Guideline](https://doi.org/10.1200/jco.22.02198) (2023) | ASCO | 5 | AI read the summary |
 | [Choosing Wisely: 10 Things Physicians and Patients Should Question](https://healthinaging.org/choosing-wisely) | AGS | 4 | AI saw it only in search results |
-| [Management of Dyspnea in Advanced Cancer: ASCO Guideline](https://doi.org/10.1200/jco.20.03465) (2021) | ASCO | 4 | AI read the summary |
 | [Management of Hip Fractures in Older Adults](https://guidelinecentral.com/guideline/9553) (2021) | AAOS | 4 | AI saw it only in search results |
 | [Recommendations of the 5th Canadian Consensus Conference on the diagnosis and treatment of dementia](https://doi.org/10.1002/alz.12105) (2020) | Canadian Consensus Conference on Dementia | 4 | AI read the summary |
+| [42 CFR 483.45 Pharmacy services](https://www.law.cornell.edu/cfr/text/42/483.45) | CMS | 3 | AI saw it only in search results |
 | [Development of Minimum Criteria for the Initiation of Antibiotics in Residents of Long-Term-Care Facilities: Results of a Consensus Conference](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/87DC87D48F553C9C0C4201EF5C944267/S019594170005949Xa.pdf/development-of-minimum-criteria-for-the-initiation-of-antibiotics-in-residents-of-long-termcare-facilities-results-of-a-consensus-conference.pdf) (2001) | Consensus conference (Loeb and others) | 3 | AI saw it only in search results |
 | [Society of Critical Care Medicine Clinical Practice Guidelines on Adult End-of-Life Care in the ICU](https://doi.org/10.1097/ccm.0000000000006856) (2025) | SCCM | 3 | AI saw it only in search results |
 | [Toolkit 3. Minimum Criteria for Common Infections Toolkit](https://www.ahrq.gov/nhguide/toolkits/determine-whether-to-treat/toolkit3-minimum-criteria.html) | AHRQ | 3 | AI saw it only in search results |
@@ -2969,7 +3419,6 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 | [13. Older Adults: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) (2027) | ADA | 1 | AI saw it only in search results |
 | [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 1 | AI opened the full text |
 | [2027 American Society of Anesthesiologists Practice Advisory for Preoperative Assessment and Optimization](https://doi.org/10.1097/aln.0000000000006371) (2027) | ASA | 1 | AI read the summary |
-| [42 CFR 483.45 Pharmacy services](https://www.law.cornell.edu/cfr/text/42/483.45) | CMS | 1 | AI saw it only in search results |
 | [ACR Appropriateness Criteria® Dizziness and Ataxia: 2023 Update](https://doi.org/10.1016/j.jacr.2024.02.018) (2024) | ACR | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Head Trauma: 2021 Update](https://doi.org/10.1016/j.jacr.2021.01.006) (2021) | ACR | 1 | AI read the summary |
 | [Can We Make More Accurate Prognoses During Last Days of Life?](https://doi.org/10.1089/jpm.2023.0675) (2024) | Journal of Palliative Medicine authors | 1 | AI read the summary |
@@ -2984,6 +3433,7 @@ AI could help a physician with 235 of these. The other 38 rest on human judgment
 | [Clinical Policy: Critical Issues in the Management of Adult Patients Presenting to the Emergency Department With Mild Traumatic Brain Injury: Approved by ACEP Board of Directors, February 1, 2023 Clinical Policy Endorsed by the Emergency Nurses Association (April 5, 2023)](https://doi.org/10.1016/j.annemergmed.2023.01.014) (2023) | ACEP | 1 | AI read the summary |
 | [Clinical Practice Guideline for the Treatment of Intrinsic Circadian Rhythm Sleep-Wake Disorders: Advanced Sleep-Wake Phase Disorder (ASWPD), Delayed Sleep-Wake Phase Disorder (DSWPD), Non-24-Hour Sleep-Wake Rhythm Disorder (N24SWD), and Irregular Sleep-Wake Rhythm Disorder (ISWRD). An Update for 2015: An American Academy of Sleep Medicine Clinical Practice Guideline](https://doi.org/10.5664/jcsm.5100) (2015) | AASM | 1 | AI read the summary |
 | [Clinical Practice Guideline: Age-Related Hearing Loss](https://doi.org/10.1002/ohn.750) (2024) | AAO-HNS | 1 | AI read the summary |
+| [Default Palliative Care Consultation for Seriously Ill Hospitalized Patients: A Pragmatic Cluster Randomized Trial](https://doi.org/10.1001/jama.2023.25092) (2024) | JAMA trial | 1 | AI read the summary |
 | [Deprescribing antipsychotics for behavioural and psychological symptoms of dementia and insomnia: Evidence-based clinical practice guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC5962971/) (2018) | Deprescribing guideline team, Canadian Family Physician | 1 | AI read the summary |
 | [Deprescribing benzodiazepine receptor agonists: Evidence-based clinical practice guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC5951648/) (2018) | Deprescribing guideline team, Canadian Family Physician | 1 | AI read the summary |
 | [Ethical Aspects of Artificially Administered Nutrition and Hydration: An ASPEN Position Paper](https://doi.org/10.1002/ncp.10633) (2021) | ASPEN | 1 | AI read the summary |

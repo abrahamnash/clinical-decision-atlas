@@ -2,18 +2,18 @@
 
 <a href="https://abrahamnash.github.io/clinical-decision-atlas/"><img src="assets/hero.svg" alt="Clinical Decision Atlas. Medicine is a chain of decisions, and we're mapping all of them." width="100%"></a>
 
-**An open map of the decisions clinicians make, and where decision support can help.**
+**An open map of the decisions made in medicine, and the kind of AI each one needs.**
 
 [![Checks](https://github.com/abrahamnash/clinical-decision-atlas/actions/workflows/check.yml/badge.svg)](https://github.com/abrahamnash/clinical-decision-atlas/actions/workflows/check.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-1f6fb8)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-1f6fb8)](https://creativecommons.org/licenses/by/4.0/)
 
-[**Explore the map**](https://abrahamnash.github.io/clinical-decision-atlas/) &nbsp;·&nbsp; [Specialties](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
+[**Explore the map**](https://abrahamnash.github.io/clinical-decision-atlas/) &nbsp;·&nbsp; [Scaffolds](docs/SCAFFOLDS.md) &nbsp;·&nbsp; [Fields](#specialties) &nbsp;·&nbsp; [Data](docs/DATA.md) &nbsp;·&nbsp; [Methods](docs/METHODS.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
 
 <!-- auto:numbers -->
-| **10,720** | **37** | **2,106** | **9** |
+| **12,810** | **42** | **2,785** | **10** |
 | :---: | :---: | :---: | :---: |
-| decisions so far | specialties | clinical problems | stages of care |
+| decisions so far | fields of medicine | clinical problems | scaffolds that fit them |
 <!-- /auto:numbers -->
 
 </div>
@@ -27,16 +27,16 @@ Most medical AI starts with a model and then looks for a use. **The Atlas starts
 
 For each one it records the choices, the facts that separate them, the guidance behind them, how ready AI is, and how much say AI should have. That shows where a tool would change care, and where it wouldn't.
 
-## What it covers
+## Ten scaffolds for all of medicine
 
-Every stage of care, from prevention to follow-up, in all 37 specialties.
+Cardiovert or medicate? Who gets the last bed? Is this scan normal? Every decision is one of ten kinds, and each kind has [ready-made code](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/scaffolds).
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/kinds-dark.svg">
-  <img src="assets/kinds-light.svg" alt="Decisions in the Atlas by stage of care" width="840">
-</picture>
+<a href="docs/SCAFFOLDS.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scaffolds-dark.svg">
+  <img src="assets/scaffolds-light.svg" alt="The ten scaffolds: estimate, choose, time, dose, test, read, allocate, check, watch and agree. How many decisions each covers, and how many have an FDA-authorized product." width="840">
+</picture></a>
 
-[See the full coverage table](docs/COVERAGE.md), specialty by specialty, with the gaps marked.
+[What each one does, and whether ten is the right number](docs/SCAFFOLDS.md).
 
 ## Explore
 
@@ -56,6 +56,17 @@ Every stage of care, from prevention to follow-up, in all 37 specialties.
 </table>
 
 You can also run it yourself: choose **Code**, **Download ZIP**, unzip, and open `index.html`. Nothing to install.
+
+## What it covers
+
+From the 911 call to the last follow-up, and from the surgeon to the ward clerk.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kinds-dark.svg">
+  <img src="assets/kinds-light.svg" alt="Decisions in the Atlas by stage of care" width="840">
+</picture>
+
+[Coverage by field, with the gaps marked](docs/COVERAGE.md).
 
 ## From a decision to care
 
@@ -77,7 +88,7 @@ Many good tools are built in research and never reach a patient. The Atlas gives
 
 | | Where |
 | :--- | :--- |
-| **Technology:** reusable designs that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
+| **Technology:** ten scaffolds that explain themselves | [AI-CDSS toolkit](https://github.com/abrahamnash/ai-cdss-toolkit) |
 | **Research, hospitals and code,** by specialty | [Landscape](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/landscape) |
 | **Open data** to build and test on | [Open data](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data) |
 | **What exists** for each problem | [Tools, studies, data, code and hospitals](https://abrahamnash.github.io/ai-cdss-toolkit/matches/) |
@@ -85,15 +96,13 @@ Many good tools are built in research and never reach a patient. The Atlas gives
 | **Worked examples** | [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss) · [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss) |
 | **Who is building what** | [Community list](community/tools.csv) |
 
-Any decision can become a starting point for a tool:
+Any decision can become a working tool. Take its ID to [**the one prompt**](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/prompts/BUILD.md), or start by hand:
 
 ```bash
 git clone https://github.com/abrahamnash/ai-cdss-toolkit && pip install -e ai-cdss-toolkit
-python -m cdss find "sepsis fluids"     # search the Atlas
-python -m cdss new infect-027           # a small working kit for one decision
+python -m cdss find "last ICU bed"      # search the Atlas
+python -m cdss new hospit-017           # a working kit, built on the right scaffold
 ```
-
-The kit runs on invented numbers, clearly marked, until you replace them.
 
 ## How far should AI go?
 
@@ -110,85 +119,100 @@ Each decision carries one of three levels. In two of them, the clinician always 
   <img src="assets/readiness-light.svg" alt="How ready AI is for each decision in the Atlas" width="840">
 </picture>
 
-## Specialties
+<a name="specialties"></a>
+
+## Fields of medicine
 
 Each page lists its clinical problems, and each problem opens into its decisions.
 
 <!-- auto:specialties -->
 <details open>
-<summary><b>First contact</b> (1,866 decisions)</summary>
+<summary><b>First contact</b> (2,122 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 329 | 6 | 232 | 91 |
-| [Emergency medicine](specialties/emergency-medicine.md) | 396 | 1 | 108 | 287 |
-| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 324 | 1 | 144 | 179 |
-| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 273 |  | 119 | 154 |
-| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 273 |  | 144 | 129 |
-| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 271 |  | 49 | 222 |
+| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 371 | 7 | 266 | 98 |
+| [Emergency medicine](specialties/emergency-medicine.md) | 439 | 1 | 126 | 312 |
+| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 366 | 2 | 172 | 192 |
+| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 314 | 1 | 144 | 169 |
+| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 316 |  | 178 | 138 |
+| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 316 |  | 69 | 247 |
 
 </details>
 
 <details>
-<summary><b>Organs and systems</b> (3,249 decisions)</summary>
+<summary><b>Organs and systems</b> (3,685 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [Cardiology](specialties/cardiology.md) | 396 |  | 151 | 245 |
-| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 272 |  | 132 | 140 |
-| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 325 |  | 177 | 148 |
-| [Nephrology](specialties/nephrology.md) | 274 | 1 | 154 | 119 |
-| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 262 | 1 | 147 | 114 |
-| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 272 |  | 101 | 171 |
-| [Rheumatology](specialties/rheumatology.md) | 272 |  | 173 | 99 |
-| [Allergy and immunology](specialties/allergy-and-immunology.md) | 268 |  | 220 | 48 |
-| [Infectious disease](specialties/infectious-disease.md) | 324 |  | 186 | 138 |
-| [Oncology](specialties/oncology.md) | 314 |  | 123 | 191 |
-| [Dermatology](specialties/dermatology.md) | 270 | 1 | 193 | 76 |
+| [Cardiology](specialties/cardiology.md) | 440 | 1 | 185 | 254 |
+| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 311 | 1 | 161 | 149 |
+| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 362 |  | 209 | 153 |
+| [Nephrology](specialties/nephrology.md) | 314 | 3 | 183 | 128 |
+| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 299 | 5 | 172 | 122 |
+| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 317 |  | 134 | 183 |
+| [Rheumatology](specialties/rheumatology.md) | 311 | 1 | 204 | 106 |
+| [Allergy and immunology](specialties/allergy-and-immunology.md) | 308 | 2 | 248 | 58 |
+| [Infectious disease](specialties/infectious-disease.md) | 359 |  | 212 | 147 |
+| [Oncology](specialties/oncology.md) | 359 | 1 | 157 | 201 |
+| [Dermatology](specialties/dermatology.md) | 305 | 4 | 219 | 82 |
 
 </details>
 
 <details>
-<summary><b>Surgery and procedures</b> (2,520 decisions)</summary>
+<summary><b>Surgery and procedures</b> (2,897 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 281 |  | 42 | 239 |
-| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 270 | 2 | 97 | 171 |
-| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 273 | 1 | 28 | 244 |
-| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 279 |  | 40 | 239 |
-| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 269 |  | 119 | 150 |
-| [Urology](specialties/urology.md) | 279 |  | 112 | 167 |
-| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 334 |  | 108 | 226 |
-| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 271 |  | 95 | 176 |
-| [Critical care](specialties/critical-care.md) | 264 | 1 | 97 | 166 |
+| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 324 | 1 | 73 | 250 |
+| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 310 | 3 | 127 | 180 |
+| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 314 | 1 | 48 | 265 |
+| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 321 | 1 | 60 | 260 |
+| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 310 | 4 | 142 | 164 |
+| [Urology](specialties/urology.md) | 318 | 1 | 142 | 175 |
+| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 379 | 1 | 132 | 246 |
+| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 316 | 2 | 124 | 190 |
+| [Critical care](specialties/critical-care.md) | 305 | 3 | 123 | 179 |
 
 </details>
 
 <details>
-<summary><b>Brain, mind and senses</b> (1,682 decisions)</summary>
+<summary><b>Brain, mind and senses</b> (1,924 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [Neurology and stroke](specialties/neurology-and-stroke.md) | 323 |  | 146 | 177 |
-| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 270 |  | 137 | 133 |
-| [Ophthalmology](specialties/ophthalmology.md) | 281 |  | 116 | 165 |
-| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 273 |  | 130 | 143 |
-| [Dental and oral health](specialties/dental-and-oral-health.md) | 273 | 2 | 191 | 80 |
-| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 262 |  | 154 | 108 |
+| [Neurology and stroke](specialties/neurology-and-stroke.md) | 368 |  | 169 | 199 |
+| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 310 | 1 | 161 | 148 |
+| [Ophthalmology](specialties/ophthalmology.md) | 320 |  | 142 | 178 |
+| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 310 | 3 | 159 | 148 |
+| [Dental and oral health](specialties/dental-and-oral-health.md) | 312 | 8 | 215 | 89 |
+| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 304 | 6 | 185 | 113 |
 
 </details>
 
 <details>
-<summary><b>Behind the diagnosis</b> (1,403 decisions)</summary>
+<summary><b>Behind the diagnosis</b> (1,604 decisions)</summary>
 
 | Specialty | Decisions | AI acts | AI recommends | AI informs |
 | :--- | ---: | ---: | ---: | ---: |
-| [Radiology](specialties/radiology.md) | 259 |  | 156 | 103 |
-| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 273 | 1 | 161 | 111 |
-| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 348 | 1 | 107 | 240 |
-| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 254 |  | 157 | 97 |
-| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 269 | 2 | 158 | 109 |
+| [Radiology](specialties/radiology.md) | 296 | 1 | 181 | 114 |
+| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 318 | 1 | 199 | 118 |
+| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 392 | 3 | 134 | 255 |
+| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 292 |  | 191 | 101 |
+| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 306 | 5 | 183 | 118 |
+
+</details>
+
+<details>
+<summary><b>Running care</b> (578 decisions)</summary>
+
+| Specialty | Decisions | AI acts | AI recommends | AI informs |
+| :--- | ---: | ---: | ---: | ---: |
+| [Hospital flow and scheduling](specialties/hospital-flow-and-scheduling.md) | 117 | 10 | 60 | 47 |
+| [Nursing and bedside care](specialties/nursing-and-bedside-care.md) | 113 | 3 | 72 | 38 |
+| [Ambulance and prehospital care](specialties/ambulance-and-prehospital-care.md) | 120 | 2 | 26 | 92 |
+| [Infection prevention](specialties/infection-prevention.md) | 108 | 4 | 82 | 22 |
+| [Clinic, records and messages](specialties/clinic-records-and-messages.md) | 120 | 7 | 70 | 43 |
 
 </details>
 <!-- /auto:specialties -->

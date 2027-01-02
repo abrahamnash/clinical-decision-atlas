@@ -1,14 +1,14 @@
 # Genetics and rare disease
 
-[← Pathology and laboratory](pathology-and-laboratory.md) · [All specialties](../README.md#explore-the-37-specialties) · [Medication safety and care transitions →](medication-safety-and-care-transitions.md)
+[← Pathology and laboratory](pathology-and-laboratory.md) · [All specialties](../README.md#specialties) · [Medication safety and care transitions →](medication-safety-and-care-transitions.md)
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/genetics-and-rare-disease.md)
 
-**348 decisions across 92 clinical problems.** Open a problem to see its decisions, in order of care.
+**392 decisions across 112 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, physician decides: 107 · 🔺 AI informs, physician decides: 240
+🟦 AI acts, clinician checks: 3 · 🟡 AI recommends, clinician decides: 134 · 🔺 AI informs, clinician decides: 255
 
-AI could help a physician with 324 of these. The other 24 rest on human judgment.
+AI could help a physician with 361 of these. The other 31 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
@@ -17,7 +17,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer fetal diagnosis for increased neck fluid when the fetal DNA screen is normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Placental sampling with microarray now / Early anatomy and heart ultrasound, then decide / Amniocentesis later with microarray, then exome if normal / No further tests
 - *It depends on:* neck fluid thickness, cystic hygroma, other anomalies, weeks of pregnancy, family history, parents' wishes
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test the fetus when a screen flags 22q11.2 deletion and ultrasound looks normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Amniocentesis or placental sampling with microarray / Fetal heart ultrasound first / Test the mother as well as the fetus / Test the baby at birth with calcium checks
 - *It depends on:* chance the result is true, fetal heart and palate views, mother's own signs of the deletion, weeks of pregnancy, parents' wishes
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test the fetus, the mother or both when a screen suggests a sex chromosome change?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Amniocentesis or placental sampling / Mother's chromosome test / Fetal and maternal tests together / Test the baby after birth
 - *It depends on:* chromosome change flagged, ultrasound findings, mother's height, periods and age, past transplant or tumor, weeks of pregnancy, parents' wishes
 - *AI today:* Early research
@@ -47,7 +47,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Confirm a high-risk fetal DNA blood screen with placental sampling, amniocentesis or testing after birth?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Placental sampling / Amniocentesis / Detailed ultrasound only / Test after birth
 - *It depends on:* condition flagged, chance the result is true, maternal age, ultrasound findings, risk of placental mosaicism, weeks of pregnancy, parental wishes
 - *AI today:* Early research
@@ -57,7 +57,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Go on to amniocentesis when placental sampling shows a mix of normal and abnormal cells?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Amniocentesis with detailed ultrasound / Add a test for both copies from one parent / Ultrasound and growth checks only / Test after birth
 - *It depends on:* chromosome involved, which cell layers, share of abnormal cells, imprinted chromosome, ultrasound growth and anatomy, weeks of pregnancy
 - *AI today:* Early research
@@ -67,7 +67,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Investigate the mother for cancer when a fetal DNA screen shows several chromosome changes or no clear result?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Whole-body MRI and blood tests for the mother / Fetal diagnostic test first / Repeat the screen / Reassure
 - *It depends on:* pattern of chromosome changes, fetal ultrasound, diagnostic fetal result, maternal symptoms, blood count, weeks of pregnancy
 - *AI today:* Early research
@@ -77,7 +77,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which next step for a high-risk fetal DNA result in twins, including after early loss of one twin?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnostic sampling of each living twin / Detailed ultrasound first, then decide / Test after birth
 - *It depends on:* shared or separate placentas, weeks since the loss, chromosome flagged, ultrasound of each twin, parents' wishes, procedure risk
 - *AI today:* Early research
@@ -92,7 +92,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order a sleep study in the first year for a baby with achondroplasia who seems to breathe well?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Sleep study now / Sleep study plus neck MRI together / Examine closely and test if signs appear
 - *It depends on:* age, head and neck control, reflexes, pauses or sweating in sleep, skull base imaging, weight gain, altitude
 - *AI today:* Early research
@@ -102,7 +102,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer an infant with achondroplasia for neck decompression when MRI shows a narrow skull base opening?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent neurosurgery referral / Sleep study and repeat MRI soon / Routine surveillance
 - *It depends on:* cord compression or signal change, central sleep apnea, reflexes and tone, age, head growth, anesthetic risk
 - *AI today:* Early research
@@ -117,7 +117,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test acid sphingomyelinase when a large spleen looks like Gaucher disease but that enzyme is normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Enzyme test for acid sphingomyelinase / Combined lysosomal gene panel / Bone marrow or liver biopsy / Hematology workup first
 - *It depends on:* lung changes on CT, HDL cholesterol, foam cells, liver tests, neurologic signs, lyso-sphingomyelin level
 - *AI today:* Early research
@@ -126,7 +126,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start olipudase alfa now in a person with mild chronic disease, or watch?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start olipudase alfa / Watch lungs, liver and spleen on a schedule / Repeat lung tests soon then decide
 - *It depends on:* lung gas transfer, spleen size and platelets, growth in a child, liver scarring, brain signs, travel for slow dose build-up
 - *AI today:* Early research
@@ -135,7 +135,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Resume olipudase alfa at the same dose or step back after missed doses or raised liver enzymes?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Resume at same dose / Step back and rebuild / Hold until liver tests settle
 - *It depends on:* number of missed doses, current step in dose build-up, liver enzyme trend, earlier reactions, fever or infection
 - *AI today:* Early research
@@ -149,7 +149,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Trust one normal urine porphobilinogen taken after the pain has passed?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Repeat urine during the next attack / Gene test now / Accept as negative when taken in severe pain
 - *It depends on:* days since the attack, porphobilinogen per creatinine, sample kept from light, past attacks, family history, hemin already given
 - *AI today:* Early research
@@ -159,7 +159,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give hemin before confirmation when severe belly pain and weakness suggest an acute porphyria attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Save urine then give hemin now / Glucose and same-day urine result when strength is normal / Stop triggers and look for a surgical cause
 - *It depends on:* urine porphobilinogen sent or pending, muscle weakness and breathing, sodium, seizures, trigger drug, known porphyria or past attacks
 - *AI today:* Early research
@@ -169,7 +169,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start preventive givosiran or scheduled hemin for repeated acute porphyria attacks?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Givosiran / Scheduled hemin / Hormone suppression if attacks follow periods / Trigger control only
 - *It depends on:* attacks per year, pain between attacks, kidney and liver function, iron overload, vein access, pregnancy plans
 - *AI today:* Early research
@@ -179,7 +179,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Move a patient to ICU when sodium falls or limbs weaken during a porphyria attack?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU now with hemin running / Monitored bed with breathing tests every few hours / Ward care when sodium and strength are stable
 - *It depends on:* sodium and speed of fall, vital capacity, weakness spread, swallowing, seizures, heart rate and blood pressure
 - *AI today:* Early research
@@ -189,7 +189,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Prescribe a needed drug with unclear safety in porphyria, or find another?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Choose a safer drug / Give it with urine and symptom checks / Seek porphyria specialist advice first
 - *It depends on:* porphyria drug database rating, urgency of need, safer alternatives, recent attacks, planned length of use
 - *AI today:* Validated tools
@@ -199,7 +199,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start regular liver ultrasound for cancer in a person with acute porphyria but no cirrhosis?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Ultrasound every six months with or without AFP / No scans until risk rises / Contrast MRI when ultrasound is poor
 - *It depends on:* age over 50, urine porphobilinogen, past attacks, known liver disease, diabetes or alcohol, fitness for cancer treatment
 - *AI today:* Early research
@@ -209,7 +209,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test well relatives after acute porphyria is found, and at what age?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gene test all adult relatives / Test children before puberty / Measure urine porphobilinogen when no family variant is known / Give drug-avoidance advice and test later
 - *It depends on:* known family variant, age and puberty, planned drugs or surgery, relative's wishes, insurance worries
 - *AI today:* Early research
@@ -224,7 +224,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give emergency steroid before cortisol returns to a vomiting boy with adrenoleukodystrophy?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Draw blood then inject steroid at once / Raised oral dose with same-day review if keeping it down / Await same-day cortisol when alert with normal pressure, sugar and salts
 - *It depends on:* blood pressure, alertness, glucose, sodium and potassium, known adrenal failure, missed steroid doses, fever
 - *AI today:* Early research
@@ -234,7 +234,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer donor transplant to a man with a new brain lesion from adrenoleukodystrophy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent transplant referral / Repeat contrast MRI within weeks / Supportive care when disease is advanced
 - *It depends on:* MRI severity score, contrast enhancement, walking disability from spinal cord disease, thinking tests, donor match, age and fitness
 - *AI today:* Early research
@@ -244,7 +244,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Add an MRI to adrenal blood tests at this visit for a well boy with adrenoleukodystrophy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Adrenal tests plus MRI / Adrenal tests only until MRI is due / Contrast MRI and urgent specialist call for any change
 - *It depends on:* age, date of last MRI, last morning cortisol and ACTH, school or behavior change, sedation need, earlier unclear MRI
 - *AI today:* Early research
@@ -254,7 +254,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer a boy for transplant or gene therapy at the first brain MRI change in adrenoleukodystrophy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for donor transplant / Refer for gene therapy only if no matched donor / Repeat MRI at a short interval
 - *It depends on:* MRI severity score, contrast enhancement, age, neurologic function, donor match, blood cancer risk
 - *AI today:* Early research
@@ -269,7 +269,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose donor transplant or velmanase alfa for a young child with alpha-mannosidosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Donor transplant / Velmanase alfa infusions / Supportive care with hearing aids and infection control
 - *It depends on:* age, developmental level, hearing and infections, donor match, brain involvement, infusion access
 - *AI today:* Early research
@@ -283,7 +283,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Bring in a child with fever days after enzyme was given through a brain device?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit with device fluid sample and antibiotics / Emergency assessment before any tap / Same-day clinic when mild and another source is clear
 - *It depends on:* hours since infusion, temperature, headache, vomiting or sleepiness, scalp redness or leak, seizures, other clear source
 - *AI today:* Early research
@@ -293,7 +293,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test for CLN2 disease now in a late-talking young child with a first unprovoked seizure?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send TPP1 enzyme test now / Epilepsy gene panel including TPP1 / Treat seizures and test only if skills are lost
 - *It depends on:* age, speech delay, skill loss, unsteady walking, EEG response to slow flashes, turnaround of the epilepsy gene panel
 - *AI today:* Early research
@@ -302,7 +302,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop brain-infused enzyme when a child with CLN2 disease no longer walks or speaks?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue with a review date / Stop and focus on comfort / Lengthen visits by agreement and reassess
 - *It depends on:* motor and language score trend, seizures and comfort, device infections, infusion burden, vision, family goals
 - *AI today:* Human judgment
@@ -316,7 +316,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer expanded carrier screening, or only tests chosen by family history, before or early in pregnancy?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Expanded panel / Limited panel offered to everyone / Tests chosen by family history and ancestry / Decline screening
 - *It depends on:* country and funded program, family history, blood relation between partners, ancestry, weeks of pregnancy, partner availability, earlier screening
 - *AI today:* Early research
@@ -326,7 +326,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose placental sampling, amniocentesis or testing after birth in a fragile X premutation carrier?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Placental sampling with later confirmation if unclear / Amniocentesis / Test the child after birth / No test
 - *It depends on:* repeat length, AGG interruptions, weeks of pregnancy, family member with the full mutation, limits of methylation results in placenta, parents' wishes
 - *AI today:* Early research
@@ -336,7 +336,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Retest a partner with a wider panel when the two carrier reports used different gene lists?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Full sequencing of the matching gene in the partner / Accept the narrow test and state the remaining risk / Test both partners again on one shared panel
 - *It depends on:* genes on each panel, variant found in the first partner, detection rate in the partner's ancestry, weeks of pregnancy, condition severity
 - *AI today:* Early research
@@ -345,7 +345,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test the fetus when one partner is a carrier and the other cannot be tested?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Estimate risk and rely on newborn testing / Fetal DNA blood test for that gene / Placental sampling or amniocentesis
 - *It depends on:* condition severity, carrier rate in the partner's ancestry, weeks of pregnancy, treatment needed at birth, fetal DNA test available for that gene, parents' wishes
 - *AI today:* Early research
@@ -354,7 +354,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Accept an egg or sperm donor who carries a recessive gene variant?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Accept after a negative test in the other genetic parent / Choose another donor / Accept with embryo testing
 - *It depends on:* condition severity, recipient partner's carrier result and test coverage, other donors available, embryo testing possible, donor match wishes
 - *AI today:* Early research
@@ -365,11 +365,52 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Cascade testing</b> (4)</summary>
+
+**🟡 Order only the family's known variant, or a full gene panel, for a relative?**
+
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Single variant test / Full panel / Single variant now and panel if the history suggests
+- *It depends on:* family report in hand, cancers or illness on the other side, ancestry, relative's own symptoms, age of the first test
+- *AI today:* Early research
+- *Guidance to check:* NCCN: genetic familial high-risk assessment; NSGC: hereditary cancer testing
+- <sub>`geneti-367`, draft</sub>
+
+**🟡 Test a relative now when the family's laboratory report can't be obtained?**
+
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Wait and request the report / Test an affected relative first / Full panel now with limits explained
+- *It depends on:* exact variant known or hearsay, affected relative willing to be tested, urgency, which laboratory ran it, release form signed
+- *AI today:* Early research
+- *Guidance to check:* NSGC: hereditary cancer testing; NCCN: genetic familial high-risk assessment
+- <sub>`geneti-368`, draft</sub>
+
+**🔺 Who contacts at-risk relatives: the patient, the clinic or a public health program?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Patient with a family letter / Clinic contacts with permission / Public health program / Repeat reminder at next visit
+- *It depends on:* patient's consent, family closeness, urgency of the condition, relatives' location, language, state program available
+- *AI today:* Early research
+- *Guidance to check:* CDC: tier 1 genomic applications; NSGC: family communication
+- <sub>`geneti-369`, draft</sub>
+
+**🟡 Stop extra heart or cancer checks after a relative tests negative for the family variant?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Return to average-risk checks / Keep extra checks for another reason / Confirm the variant first
+- *It depends on:* variant certainty, sample and laboratory, other side of the family, own past findings, guideline for average risk
+- *AI today:* Early research
+- *Guidance to check:* NCCN: genetic familial high-risk assessment; AHA: genetic testing for inherited heart disease
+- <sub>`geneti-370`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Congenital adrenal hyperplasia</b> (1)</summary>
 
 **🔺 Bring in a newborn with a high 17-hydroxyprogesterone screen today, or repeat the sample?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit with electrolytes and steroid cover / Same-day clinic with confirmatory bloods / Repeat screen only
 - *It depends on:* screen level for weight and gestation, sex and genital appearance, age in days, feeding and weight loss, sodium and potassium, prematurity or illness
 - *AI today:* Early research
@@ -384,7 +425,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Confirm a consumer or raw-data DNA finding in a clinical laboratory before changing care?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Confirm in a clinical laboratory first / Order a full clinical panel instead / Reassure without testing
 - *It depends on:* gene and variant reported, test method, personal and family history, action being considered, anxiety, cost of confirmation
 - *AI today:* Early research
@@ -393,7 +434,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order full clinical BRCA testing after a negative consumer DNA test in a person with family cancer?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Order a clinical multigene panel / Test the affected relative first / Test only for the known family variant / Routine screening if family history is low risk
 - *It depends on:* variants the kit covers, relatives with breast or ovarian cancer and their ages, ancestry, living affected relative, known family variant
 - *AI today:* Early research
@@ -408,7 +449,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send rapid genome sequencing now in a critically ill newborn without a clear cause?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Rapid genome now / Targeted panel / Standard exome / Wait for first-line results
 - *It depends on:* organ systems affected, seizures or low tone, metabolic results, likely alternative cause, parent samples, treatment decisions pending
 - *AI today:* Early research
@@ -418,7 +459,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Limit intensive care when a rapid genome result predicts early death or severe disability?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full treatment with set review / Time-limited trial / Comfort-focused care
 - *It depends on:* certainty of the diagnosis, range of outcomes for that gene, treatment available, current organ failure, parents' goals, second opinion
 - *AI today:* Human judgment
@@ -433,7 +474,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Continue a CFTR modulator when liver tests rise or mood worsens?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with closer checks / Lower the dose / Pause, recheck and restart if settled / Switch to another modulator
 - *It depends on:* size of liver test rise and bilirubin, known cirrhosis, mood and suicide risk, interacting medicines, time since start, lung benefit so far
 - *AI today:* Early research
@@ -447,7 +488,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test for cystinosis when a toddler has poor growth, thirst and sugar in the urine with normal glucose?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send white cell cystine now / Eye slit-lamp examination first / Kidney tubule gene panel / Look for drug or toxin cause
 - *It depends on:* age in months, bicarbonate, phosphate, urine amino acids, rickets, eye crystals, eGFR
 - *AI today:* Early research
@@ -457,7 +498,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Raise cysteamine or fix timing and adherence when the white cell cystine level is high?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Repeat a correctly timed sample / Raise dose slowly / Switch to delayed-release form / Treat side effects and support adherence
 - *It depends on:* time from dose to sample, missed night doses, formulation, stomach side effects, weight change, body odor concerns
 - *AI today:* Early research
@@ -467,7 +508,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which next step when an adult with cystinosis has new hand weakness or trouble swallowing?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Swallow X-ray plus nerve and muscle tests / Fix doses or raise cysteamine / Stop a medicine that harms muscle and recheck
 - *It depends on:* white cell cystine, missed cysteamine doses, swallow test, choking or chest infections, lung capacity, statin or transplant medicines
 - *AI today:* Early research
@@ -482,7 +523,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer gene testing to an adult with intellectual disability who has never been tested?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Exome or genome sequencing / Microarray and fragile X test / Targeted test for a recognized syndrome / No testing
 - *It depends on:* cause known or not, seizures or new illness, features of a syndrome, relatives planning children, consent and capacity, earlier test type
 - *AI today:* Early research
@@ -492,7 +533,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order exome or genome sequencing first, or a chromosome microarray and fragile X test?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Exome or genome first / Microarray and fragile X first / Single-gene or panel test
 - *It depends on:* birth defects, seizures, autism features, family history, parent samples available, insurance coverage
 - *AI today:* Early research
@@ -508,7 +549,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Order neck X-rays before anesthesia or sport in a person with Down syndrome?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Examine and ask about symptoms only / Bending neck X-rays / Urgent neck MRI and spine surgery advice for nerve signs
 - *It depends on:* gait change or clumsiness, neck pain or head tilt, reflexes, new bladder problems, age, planned neck position
 - *AI today:* Early research
@@ -518,7 +559,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which workup when a teenager with Down syndrome suddenly loses speech or daily skills?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood tests, brain MRI, EEG and spinal tap together / Thyroid, sleep and mood causes first / Lorazepam challenge for catatonia while tests run
 - *It depends on:* speed of loss, catatonia signs, sleep apnea, thyroid and celiac tests, recent stress or infection, seizures
 - *AI today:* Early research
@@ -528,7 +569,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Call it Alzheimer disease when an adult with Down syndrome over 40 is losing skills?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
 - *Options:* Treat reversible causes and retest / Diagnose and offer a dementia drug / Brain MRI and memory clinic review with biomarkers
 - *It depends on:* own past level of skills, new seizures, sleep apnea, thyroid and B12, hearing and vision, recent loss or low mood
 - *AI today:* Validated tools
@@ -538,7 +579,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat or watch the leukemia-like blood state in a newborn with Down syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Low-dose cytarabine / Watch with frequent blood counts / Exchange transfusion then cytarabine for very high counts
 - *It depends on:* white cell and blast count, liver size and bilirubin, fluid around heart or lungs, breathing effort, clotting, GATA1 result
 - *AI today:* Early research
@@ -548,11 +589,34 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Drug-gene alerts</b> (2)</summary>
+
+**🟡 Show a pop-up, a quiet note or nothing when a prescription meets a drug-gene result?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Interrupting alert / Passive note / Send to the pharmacist to review / No alert
+- *It depends on:* strength of evidence, harm if missed, dose ordered, patient already stable on it, result source, other alerts firing
+- *AI today:* Early research
+- *Guidance to check:* CPIC: clinical decision support for pharmacogenetics; ISMP: computerized alerts
+- <sub>`geneti-380`, draft</sub>
+
+**🟡 Who carries a drug-gene result into the next hospital's or pharmacy's record?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Pharmacist enters it as a lasting alert / Send a letter to the pharmacy / Give the patient a card and ask to confirm
+- *It depends on:* result format, laboratory certified or consumer test, drugs likely to be used, shared record system, patient card or app
+- *AI today:* Early research
+- *Guidance to check:* CPIC: clinical decision support for pharmacogenetics; ASHP: pharmacogenomics
+- <sub>`geneti-381`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Drug-gene interaction</b> (6)</summary>
 
 **🟡 Order a multi-drug gene panel before any drug problem, or one gene test when a drug needs it?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Panel now with results in the record / Single gene test at the time of prescribing / No gene test and usual monitoring
 - *It depends on:* number of medicines, drugs likely soon, past severe reaction, record system that can alert prescribers, coverage, ancestry coverage of the panel
 - *AI today:* Early research
@@ -561,7 +625,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Switch from clopidogrel when a CYP2C19 loss variant is found after a coronary stent?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prasugrel if no past stroke / Ticagrelor / Keep clopidogrel because bleeding risk is high
 - *It depends on:* one or two loss variants, time since stent, past stroke or brain bleed, bleeding risk, age and weight, anticoagulant use, breathlessness or slow heart rate
 - *AI today:* Validated tools
@@ -571,7 +635,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give gentamicin to a septic newborn when deafness from antibiotics runs in the mother's family?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Another effective antibiotic combination now / Gentamicin now without delay / Gentamicin now, then stop if a rapid gene test is positive
 - *It depends on:* how ill the baby is, mother's gene result, rapid test time, likely bacteria, safer antibiotic available, kidney function
 - *AI today:* Early research
@@ -580,7 +644,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 How far to lower starting mercaptopurine in a child with leukemia and a TPMT or NUDT15 variant?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Usual start with close blood counts / Reduced start and adjust by counts / Greatly reduced dose on fewer days each week
 - *It depends on:* TPMT result, NUDT15 result, variants in both genes, starting dose in the protocol, other marrow-lowering drugs, infection risk
 - *AI today:* Validated tools
@@ -590,7 +654,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test DPYD before fluorouracil or capecitabine, and reduce the dose if a variant is found?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test before first dose / Start reduced dose while waiting / Use another drug / Start full dose
 - *It depends on:* DPYD result, ancestry and test coverage, treatment urgency, treatment aim, kidney function, past toxicity
 - *AI today:* Validated tools
@@ -600,7 +664,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Change hormone treatment when a CYP2D6 test suggests tamoxifen is poorly activated?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep tamoxifen and disregard the test / Replace the interacting medicine and keep tamoxifen / Aromatase inhibitor, with ovarian suppression before menopause / Higher tamoxifen dose with specialist advice
 - *It depends on:* metabolizer status, menopause status, cancer recurrence risk, interacting antidepressant, clot risk, bone density, purpose of tamoxifen
 - *AI today:* Validated tools
@@ -615,7 +679,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which heart check for a woman who carries a Duchenne gene change and feels well?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG and echo now, repeat every few years / Heart MRI with contrast / Wait for symptoms after a normal first scan
 - *It depends on:* age, creatine kinase, muscle weakness, ECG, pregnancy plans, last heart scan
 - *AI today:* Early research
@@ -625,7 +689,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat sudden breathlessness or confusion after a fall as fat embolism in a boy with Duchenne?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as fat embolism and move to intensive care / Scan for a clot while supporting breathing / Treat heart failure or pneumonia first when signs fit
 - *It depends on:* time since fall or fracture, oxygen level, confusion, rash or fever, chest scan, heart function, steroid use
 - *AI today:* Early research
@@ -635,7 +699,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order gene sequencing or a muscle biopsy when the deletion test is negative in suspected Duchenne?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Full dystrophin sequencing / Neuromuscular gene panel / Muscle biopsy with protein and RNA study
 - *It depends on:* creatine kinase level, age at walking, calf size, family history, duplication testing done, sex
 - *AI today:* Early research
@@ -645,7 +709,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start steroids now in a young boy with Duchenne, and which steroid?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Prednisone / Deflazacort / Vamorolone / Delay start until vaccines are complete
 - *It depends on:* age, motor plateau, vaccines complete, weight, behavior, bone health and growth, gene therapy plans
 - *AI today:* Early research
@@ -655,7 +719,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give stress-dose steroids at home, or in hospital, to a vomiting boy on daily steroids for Duchenne?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Injection at home then emergency visit / Emergency visit for intravenous steroid and fluids / Higher dose by mouth when he keeps it down
 - *It depends on:* missed doses, vomiting, alertness and blood pressure, sodium and glucose, fever or fracture, daily steroid dose and length
 - *AI today:* Early research
@@ -666,11 +730,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Emergency letter</b> (1)</summary>
+
+**🔺 Follow the family's emergency letter at once, or call the metabolic team first?**
+
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Start the letter's steps and call alongside / Start glucose and early tests, then call to confirm an old letter / Use the standard pathway with the team on the line
+- *It depends on:* date and author of the letter, condition, how ill the patient is, allergies or new drugs, team reachable, local stock
+- *AI today:* Early research
+- *Guidance to check:* GMDI: inherited metabolic nutrition; AAP: emergency information for children with special health care needs
+- <sub>`geneti-389`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Enzyme infusion reaction</b> (2)</summary>
 
 **🔺 Restart, slow or abandon an enzyme infusion after a rash, wheeze or fall in blood pressure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart at slower rate / Stop for today / Stop and arrange desensitization / Move home infusions back to hospital
 - *It depends on:* blood pressure, airway signs, time since start, earlier reactions, tryptase, antibody status
 - *AI today:* Early research
@@ -679,7 +757,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Move enzyme infusions from hospital to home for this patient?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Move to nurse-led home infusion / Stay in hospital for a set number of doses / Community infusion clinic
 - *It depends on:* months without a reaction, antibody status, airway or heart disease, vein or port access, nurse with epinephrine, distance to emergency care
 - *AI today:* Early research
@@ -690,11 +768,57 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Enzyme infusion service</b> (3)</summary>
+
+**🔺 Who gets enzyme doses first during a supply shortage?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Keep full doses for infants and the most severe / Stretch intervals in stable adults / Switch product
+- *It depends on:* disease severity, age, harm from a gap, past response, stock and resupply date, other product possible
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: drug shortages; ASHP: managing drug shortages
+- <sub>`geneti-393`, draft</sub>
+
+**🟡 Rebook a missed enzyme infusion this week, or wait for the next one?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Rebook within days / Wait for the next date / Arrange home infusion / Call the specialist
+- *It depends on:* disease and severity, days late, number missed, reaction history, fever now, chair or nurse free
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`geneti-394`, draft</sub>
+
+**🟡 Let the patient leave now after an enzyme infusion, or keep watching?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Leave now / Watch longer / Keep the vein line and recheck
+- *It depends on:* past reactions, new product or rate, vital signs, number of infusions so far, breathing or heart disease, travel time
+- *AI today:* Early research
+- *Guidance to check:* FDA: enzyme replacement labeling; INS: infusion therapy standards
+- <sub>`geneti-395`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Exome and genome testing</b> (1)</summary>
+
+**🟡 Test both parents with the child, or test the child alone first?**
+
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Test all three together / Child first and parents for follow-up / Child with one parent
+- *It depends on:* urgency, parents available, family history, clear single diagnosis or not, cost and cover, adoption or donor conception
+- *AI today:* Early research
+- *Guidance to check:* ACMG: exome and genome sequencing in children
+- <sub>`geneti-360`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Fabry disease</b> (9)</summary>
 
 **🟡 Test every patient on dialysis without a clear cause for Fabry disease, or only those with clues?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test all without a clear cause: enzyme in men, gene in women / Test only those with clues or family history / Send a wider kidney gene panel instead
 - *It depends on:* sex, age at kidney failure, kidney biopsy result, family history, burning hands or skin spots, thick heart or early stroke
 - *AI today:* Early research
@@ -704,7 +828,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Send a gene test, or enzyme activity alone, when a thick heart or kidney disease suggests Fabry disease?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Enzyme test first / Gene test first / Send both / Look for a commoner cause first
 - *It depends on:* sex, family variant known, burning hand or foot pain, skin spots, heart MRI pattern, urine protein
 - *AI today:* Early research
@@ -714,7 +838,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which next step when a gene test shows a Fabry variant of doubtful meaning?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Measure lyso-Gb3 and test relatives / Biopsy the affected organ for stored fat / Follow organs without treatment / Look for another cause
 - *It depends on:* lyso-Gb3 level, enzyme activity in a man, health of relatives with the variant, classic skin or nerve signs, kidney or heart findings, other cause of organ damage
 - *AI today:* Early research
@@ -723,7 +847,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer for a heart rhythm implant when Fabry heart scarring is found but there is no fainting?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Defibrillator referral / Pacemaker referral / Implanted rhythm monitor / Repeat monitor and MRI
 - *It depends on:* scar extent on MRI, wall thickness, short runs of ventricular tachycardia, heart rate and conduction, family sudden death
 - *AI today:* Early research
@@ -732,7 +856,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose the oral chaperone or enzyme infusions for a man with confirmed Fabry disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Migalastat / Agalsidase beta / Pegunigalsidase alfa / Monitor before treatment
 - *It depends on:* variant amenability, eGFR, urine protein, heart involvement, reliability with alternate-day dosing, antibody risk
 - *AI today:* Early research
@@ -741,7 +865,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start treatment in a boy with classic Fabry disease before any organ damage shows?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start enzyme infusions now / Start at the first symptom or albumin rise / Oral chaperone when age and variant allow / Watch on a fixed schedule
 - *It depends on:* classic or late-onset variant, age, lyso-Gb3, urine albumin, pain or stomach symptoms, vein access and family readiness
 - *AI today:* Early research
@@ -751,7 +875,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start treatment in a woman with a Fabry gene variant who has no clear organ damage?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start enzyme replacement / Start oral chaperone if variant suits / Monitor organs yearly
 - *It depends on:* variant pathogenicity, albumin in urine, eGFR trend, heart MRI, nerve pain, lyso-Gb3
 - *AI today:* Early research
@@ -760,7 +884,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop enzyme infusions when Fabry disease has reached end-stage heart or brain damage?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue for symptoms or before transplant / Trial off with agreed restart signs / Stop and move to comfort care
 - *It depends on:* symptoms still helped by infusions, transplant plans, daily function, infusion burden, life expectancy, patient wishes
 - *AI today:* Human judgment
@@ -769,7 +893,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Switch enzyme product when a man with Fabry disease worsens or keeps reacting to infusions?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Test antibodies and fix missed doses first / Switch to another enzyme product / Switch to migalastat if the variant suits / Add kidney and heart drugs and stay
 - *It depends on:* neutralizing antibody level, missed infusions, eGFR and heart trend, reaction severity, whether the variant suits migalastat, blood pressure control
 - *AI today:* Early research
@@ -784,7 +908,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order gene testing and family screening for very high LDL cholesterol?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene test and cascade screening / Cholesterol tests in relatives only / Exclude secondary cause first
 - *It depends on:* LDL level, age, early heart disease in family, tendon deposits, secondary causes, relatives available
 - *AI today:* Validated tools
@@ -799,7 +923,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Screen a baby who carries an APC variant for liver tumor in the first years?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Liver ultrasound with alpha-fetoprotein on schedule / Regular examination only / Gene test the at-risk baby first
 - *It depends on:* gene result confirmed, age, family history of liver tumor, access to repeat ultrasound, parents' anxiety about false alarms
 - *AI today:* Early research
@@ -809,7 +933,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start early colonoscopy in a person with one MUTYH variant, or screen at the usual age?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Screen as average risk / Screen earlier because a close relative had bowel cancer / Recheck for a second variant first
 - *It depends on:* one or two variants confirmed, full gene sequenced, close relative with bowel cancer, own polyps, age
 - *AI today:* Early research
@@ -819,7 +943,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start scope and small-bowel checks by age 8 in a well child with Peutz-Jeghers syndrome?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Baseline scopes with small-bowel imaging now / Start only small-bowel imaging / Wait for symptoms or the later childhood start
 - *It depends on:* belly pain or bleeding, anemia, STK11 result, family age at bowel blockage, sedation need, capsule or MRI access
 - *AI today:* Early research
@@ -829,7 +953,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order a polyposis gene panel based on the number of bowel adenomas found so far?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send gene panel / Repeat colonoscopy and recount / No gene test and routine surveillance
 - *It depends on:* lifetime adenoma count, age, family history, polyp type, cancer history, desmoid tumor or eye findings
 - *AI today:* Early research
@@ -839,7 +963,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add a preventive drug for polyps in familial polyposis after bowel surgery or while delaying it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Celecoxib or sulindac with scope checks / Scope control without a drug / Drug trial / Go to surgery instead
 - *It depends on:* polyp burden in rectum, pouch or duodenum, heart disease risk, kidney function, ulcer history, pregnancy plans, scope control achieved
 - *AI today:* Early research
@@ -849,7 +973,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Keep the rectum or remove it when operating for familial adenomatous polyposis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Colectomy keeping the rectum / Remove rectum and make a pouch / Remove rectum with permanent stoma
 - *It depends on:* rectal polyp count, rectal cancer, APC variant location, desmoid risk, fertility plans, willingness to have scope checks
 - *AI today:* Early research
@@ -859,7 +983,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove duodenal polyps through the scope or operate when familial polyposis is advanced there?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Scope removal with short-interval checks / Surgery removing the duodenum / Continue surveillance only
 - *It depends on:* polyp number, size and stage, ampulla involved, high-grade change, past scope removal, desmoid disease, fitness for surgery
 - *AI today:* Validated tools
@@ -869,7 +993,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove the colon now, or delay, in a teenager with familial adenomatous polyposis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Operate now / Delay with yearly colonoscopy / Enroll in a drug trial while delaying
 - *It depends on:* polyp number and size, high-grade changes, bleeding, APC variant location, desmoid risk, readiness
 - *AI today:* Early research
@@ -884,7 +1008,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Offer a cancer gene panel to an adopted healthy adult with no known family history?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Offer a panel after counseling / Look for birth family records first / Standard age-based screening without gene testing
 - *It depends on:* sex and age, ancestry, any birth family records, own cancer or polyps, access to counseling, coverage
 - *AI today:* Early research
@@ -893,7 +1017,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Advise a healthy person to settle life or disability insurance before predictive gene testing?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Test now because care would change soon / Arrange insurance first, then test / Defer testing / Refer for legal or benefits advice before deciding
 - *It depends on:* country and state law, military or other special cover, policies already held, condition tested, urgency of preventive care
 - *AI today:* Human judgment
@@ -902,7 +1026,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test a healthy child for an adult-onset condition because a parent asks?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Defer until child can choose / Test now if childhood care would change / Counsel and review later
 - *It depends on:* condition and usual age at onset, childhood treatment available, child's maturity, reason for request, family distress
 - *AI today:* Human judgment
@@ -912,7 +1036,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer fetal testing in the next pregnancy when a child's variant was not found in either parent?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Placental sampling or amniocentesis for the known variant / Embryo testing before pregnancy / Detailed ultrasound only / Test the baby after birth
 - *It depends on:* depth of the parents' tests, parentage confirmed, signs of mosaicism in a parent, condition severity, weeks of pregnancy, parents' wishes
 - *AI today:* Early research
@@ -922,7 +1046,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Tell a family when trio testing shows unexpected parentage or that the parents are closely related?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Disclose only if it changes the diagnosis / Disclose to the mother first / Do not disclose / Report where safeguarding law requires
 - *It depends on:* relevance to the child's diagnosis, consent wording, age of the mother at conception, safeguarding concern, state or provincial law, who asked for the test
 - *AI today:* Human judgment
@@ -931,7 +1055,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 What to do when a patient refuses to tell relatives about a serious inherited risk?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Keep encouraging with family letter / Seek ethics or legal advice / Disclose without consent where law allows
 - *It depends on:* severity, preventability, closeness of relatives, reason for refusal, state or provincial law, relatives already in care
 - *AI today:* Human judgment
@@ -940,7 +1064,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which relatives to test first once a disease-causing variant is found in a family?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Parents first to find the side it came from / Brothers, sisters and adult children first / Relatives near the age for prevention or pregnant first / Offer all close relatives testing together
 - *It depends on:* ages of living relatives, side of the family known or not, age when prevention starts, current pregnancy, travel and cost, relatives already ill
 - *AI today:* Early research
@@ -950,11 +1074,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Family history intake</b> (1)</summary>
+
+**🟡 Act on a reported family cancer or illness, or get records first?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Act on the report / Request records first / Act on part and confirm the rest
+- *It depends on:* how close the relative is, detail given, age at diagnosis, action planned, records or death certificate available, consent
+- *AI today:* Early research
+- *Guidance to check:* NSGC: family history and risk assessment
+- <sub>`geneti-373`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Fatty acid oxidation disorder</b> (4)</summary>
 
 **🔺 Admit for glucose when muscle pain and dark urine follow exercise or illness in a long-chain fat disorder?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit for glucose and fluids now / Emergency bloods and oral carbohydrate, then decide / Intensive care for high potassium or heart failure
 - *It depends on:* creatine kinase and potassium, kidney function, food intake, urine color, fever, heart rhythm and function
 - *AI today:* Early research
@@ -964,7 +1102,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Bring in a newborn with an abnormal fat metabolism screen tonight, or repeat the sample as an outpatient?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit now / Same-day clinic with safe feeding plan / Repeat sample only
 - *It depends on:* acylcarnitine pattern, feeding, age, sleepiness or vomiting, glucose, family history of infant death, which disorder the pattern suggests
 - *AI today:* Validated tools
@@ -973,7 +1111,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test the baby for a fat disorder at once when the mother had acute fatty liver or HELLP?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send acylcarnitines and gene test now with frequent feeds / Frequent feeds and wait for the routine newborn screen / Test the parents for carrier status as well
 - *It depends on:* mother's diagnosis, baby's glucose and feeding, newborn screen timing, earlier infant death, heart function, creatine kinase
 - *AI today:* Early research
@@ -982,7 +1120,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Switch from medium-chain oil to triheptanoin in a long-chain fat disorder?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay on medium-chain oil / Switch to triheptanoin / Fasting limits and diet alone in mild disease
 - *It depends on:* which enzyme defect, crises and hospital days, heart function, muscle breakdown episodes, stomach side effects, access and cost
 - *AI today:* Early research
@@ -997,7 +1135,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add fetal exome sequencing when ultrasound shows anomalies and the microarray is normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Fetal exome or genome with parents / Targeted panel / Wait and test after birth / No more testing
 - *It depends on:* number and type of anomalies, weeks of pregnancy, past affected pregnancy, parent samples, turnaround time, parental wishes
 - *AI today:* Early research
@@ -1006,7 +1144,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose a fast test or wait for a fuller one when a legal time limit on ending the pregnancy is near?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Rapid chromosome test now / Rapid fetal exome with parent samples / Decide on imaging alone / Refer to a center in another jurisdiction
 - *It depends on:* weeks of pregnancy, state or provincial law, result time of each test, certainty of the ultrasound finding, ability to travel, parents' wishes
 - *AI today:* Human judgment
@@ -1016,7 +1154,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send a fetal bone gene panel when long bones are very short, or look for placental growth failure first?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Fetal bone panel or exome / Growth and placental blood flow checks first / Both together / Test after birth
 - *It depends on:* chest size, bone bowing or fractures, weeks when first seen, placental blood flow, parents' height, neck fluid
 - *AI today:* Early research
@@ -1026,7 +1164,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Plan comfort care or full newborn assessment when a fetal condition is expected to be fatal?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort plan with memory making / Newborn assessment with a time-limited trial of treatment / Full intensive care / End the pregnancy where legal
 - *It depends on:* certainty of diagnosis, expected survival, gene result pending, parents' goals, hospital able to deliver the plan, maternal birth risk
 - *AI today:* Human judgment
@@ -1040,7 +1178,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which test first when a toddler loses hand use and words?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MECP2 test / Exome or genome with copy number / Enzyme and metabolic blood tests at the same time for treatable causes
 - *It depends on:* age at loss, head growth, hand wringing, seizures or abnormal breathing, eye signs or large liver, sex
 - *AI today:* Early research
@@ -1050,7 +1188,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start trofinetide in a child aged 2 or older with Rett syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start trofinetide with a bowel plan / Timed trial with agreed stop points / Supportive therapies alone
 - *It depends on:* age, MECP2 variant confirmed, weight and nutrition, diarrhea or constipation at baseline, seizure control, family goals
 - *AI today:* Early research
@@ -1059,7 +1197,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Freeze eggs early in a woman who carries a fragile X premutation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Freeze eggs or embryos now / Try to conceive now with embryo or fetal testing offered / Recheck ovarian reserve yearly
 - *It depends on:* age, repeat length, anti-Mullerian hormone and follicle count, irregular periods, family age at menopause, plans for children
 - *AI today:* Early research
@@ -1074,7 +1212,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop breast milk before confirmation when a newborn screen suggests galactosemia?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop milk and use soy or other lactose-free formula now / Admit, stop milk, treat for sepsis and check clotting when unwell / Continue milk and repeat test when the pattern fits the Duarte variant
 - *It depends on:* enzyme activity, galactose level, jaundice, vomiting, sepsis signs, recent blood transfusion, milder variant pattern
 - *AI today:* Early research
@@ -1084,7 +1222,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Restrict milk for an infant with the Duarte form of galactosemia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Normal breast milk or formula / Milk restriction through the first year / Normal milk with one repeat metabolite level
 - *It depends on:* enzyme activity, gene result, galactose-1-phosphate level, feeding method, growth, family anxiety
 - *AI today:* Early research
@@ -1099,7 +1237,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give antibiotics at once for fever after splenectomy, or assess for a source first?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Take antibiotic now and go to emergency / Emergency visit now with antibiotic on arrival
 - *It depends on:* temperature, blood pressure and alertness, vaccine history, preventive antibiotic use, distance from hospital, bone pain
 - *AI today:* Early research
@@ -1108,7 +1246,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Get a hip MRI now for new groin pain when the hip x-ray is normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI of both hips now / Protected weight bearing and early MRI / Repeat x-ray later / Look for another pain source
 - *It depends on:* pain on weight bearing, hip rotation, past osteonecrosis, splenectomy, steroid use, fever
 - *AI today:* Early research
@@ -1117,7 +1255,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test for Gaucher disease before a bone marrow biopsy when a large spleen and low platelets are unexplained?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send enzyme test first / Do bone marrow biopsy first / Send both together
 - *It depends on:* spleen size, platelet count, ferritin, bone pain, ancestry, blood film or flow cytometry result
 - *AI today:* Early research
@@ -1126,7 +1264,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which baseline bone imaging: femur and spine MRI with bone density, whole-body MRI, or bone density alone?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Femur and lumbar spine MRI plus bone density scan / Whole-body MRI plus bone density scan / Bone density and x-rays now with MRI deferred in a young child
 - *It depends on:* age, bone pain, past bone crisis or osteonecrosis, splenectomy, need for sedation, local MRI access
 - *AI today:* Early research
@@ -1135,7 +1273,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Accept the diagnosis when blood spot enzyme is low but gene testing finds only one clear variant?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Accept diagnosis / Repeat enzyme in fresh white cells / Add pseudogene-aware or deletion testing / Call carrier only
 - *It depends on:* white cell enzyme activity, second variant or pseudogene rearrangement, lyso-Gb1 level, symptoms, sample quality
 - *AI today:* Early research
@@ -1144,7 +1282,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Label a young child as type 1 or as a type that affects the brain?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Care for as type 1 with routine checks / Refer for neurologic care as type 2 or 3 / Leave type open and re-examine on a schedule
 - *It depends on:* genotype, eye movement speed, age at onset, swallowing or breathing problems, seizures, developmental progress
 - *AI today:* Early research
@@ -1153,7 +1291,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat sudden severe bone pain with fever as a bone crisis or as bone infection?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Manage as bone crisis / Start antibiotics after cultures / Urgent MRI / Aspirate bone
 - *It depends on:* fever height, C-reactive protein, blood cultures, MRI findings, recent procedure or line, past bone crises
 - *AI today:* Early research
@@ -1162,7 +1300,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Act on a low bone density score in a child with Gaucher disease, or attribute it to small size?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Adjust for height and recheck later / Look for other causes / Change Gaucher treatment / Refer to pediatric bone clinic
 - *It depends on:* height for age, puberty stage, fracture history, pediatric reference used, vitamin D level, treatment duration
 - *AI today:* Validated tools
@@ -1171,7 +1309,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Measure spleen and liver volume by MRI or rely on ultrasound to judge severity and response?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Volumetric MRI / Volumetric CT / Ultrasound only / Use examination and blood counts
 - *It depends on:* treatment decision pending, earlier method used, body weight, age and sedation need, focal spleen lesions, MRI access
 - *AI today:* Early research
@@ -1180,7 +1318,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Read a vertebral MRI change as bone death, marrow infiltration, ordinary fracture or tumor?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Report bone death / Report marrow infiltration / Add contrast MRI or CT / Refer for biopsy
 - *It depends on:* MRI signal pattern, vertebral shape, pain timing, earlier MRI, paraprotein result, steroid use
 - *AI today:* Early research
@@ -1189,7 +1327,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Trust a standard fracture risk score in a Gaucher patient, or treat the risk as higher than it shows?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Use the score as calculated / Treat Gaucher as a secondary cause and adjust / Image the spine for silent fractures / Refer to bone clinic
 - *It depends on:* age, bone density, earlier fragility fracture, osteonecrosis, splenectomy, vertebral fracture on imaging
 - *AI today:* Validated tools
@@ -1198,7 +1336,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add an osteoporosis drug to Gaucher treatment for low bone density, or wait for treatment effect?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Optimize Gaucher treatment and recheck / Add bisphosphonate / Refer to bone clinic for another drug
 - *It depends on:* fragility fractures, bone density trend, time on Gaucher treatment, menopause or pregnancy plans, kidney function, vitamin D level
 - *AI today:* Early research
@@ -1207,7 +1345,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose core decompression, hip replacement or no surgery for femoral head osteonecrosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Core decompression / Total hip replacement / Non-surgical care with imaging follow-up
 - *It depends on:* collapse stage, lesion size, age, pain and function, bone quality, disease control on treatment, platelet count and clotting
 - *AI today:* Early research
@@ -1216,7 +1354,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose enzyme infusions or an oral substrate reduction drug for an adult with type 1 disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Enzyme replacement / Eliglustat / Miglustat if others unsuitable
 - *It depends on:* CYP2D6 metabolizer status, heart rhythm disease, liver and kidney function, pregnancy plans, other medicines, infusion access
 - *AI today:* Early research
@@ -1225,7 +1363,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Continue, start or switch treatment when a woman with type 1 disease is pregnant or planning pregnancy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue enzyme replacement / Switch from oral drug to enzyme / Start enzyme / Stay untreated with close watch
 - *It depends on:* current drug, platelet count, bone disease, spleen size, trimester, past bleeding or miscarriage
 - *AI today:* Early research
@@ -1234,7 +1372,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Manage vertebral osteonecrosis with collapse without surgery, or refer to a spine surgeon?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pain control and activity advice / Brace and repeat imaging / Spine surgery referral / Consider vertebral cement procedure
 - *It depends on:* nerve signs, degree and number of collapses, change since last MRI, spinal curve angle, pain, growth remaining
 - *AI today:* Early research
@@ -1243,7 +1381,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start enzyme infusions in a child with type 1 disease found by family or newborn screening?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start enzyme now / Monitor with set triggers / Repeat growth and blood checks soon
 - *It depends on:* genotype, growth, spleen size, blood counts, bone pain or MRI change, age
 - *AI today:* Early research
@@ -1252,7 +1390,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start enzyme infusions or focus on comfort care in an infant with type 2 disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort-focused care / Time-limited enzyme trial with agreed stop points / Enzyme for body symptoms with palliative care
 - *It depends on:* brainstem signs, breathing and swallowing, certainty of type 2, organ enlargement causing distress, family goals
 - *AI today:* Human judgment
@@ -1261,7 +1399,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start treatment now in an adult with type 1 disease and few symptoms, or keep watching?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start treatment / Monitor on a fixed schedule / Repeat bone MRI then decide
 - *It depends on:* platelet count, hemoglobin, spleen volume, bone MRI findings, genotype, patient preference
 - *AI today:* Early research
@@ -1270,7 +1408,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start venglustat for neurologic signs in type 3 disease, or continue enzyme infusions alone?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start venglustat with specialist oversight / Enzyme alone with neurologic follow-up / Refer to a trial
 - *It depends on:* body weight, coordination and cognitive trend, psychiatric history, pregnancy potential, interacting medicines, eye examination
 - *AI today:* Early research
@@ -1279,7 +1417,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Switch to another enzyme product or an oral drug after repeated infusion reactions?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay on product with premedication / Switch enzyme product / Switch to oral drug / Refer for desensitization
 - *It depends on:* reaction severity, antibody result, premedication already tried, age, carrot allergy, CYP2D6 metabolizer status
 - *AI today:* Early research
@@ -1288,7 +1426,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Clear a patient for joint or dental surgery on platelet count alone, or do more bleeding tests?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Proceed on platelet count / Test platelet function and clotting factors / Give blood products or tranexamic acid / Delay to improve counts
 - *It depends on:* platelet count, bleeding history, platelet function, factor XI and other clotting levels, procedure bleeding risk, spinal anesthesia plan
 - *AI today:* Early research
@@ -1297,7 +1435,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Continue, reduce or pause eliglustat when an interacting medicine is newly prescribed?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue same dose / Reduce dose / Pause eliglustat / Change the new medicine
 - *It depends on:* CYP2D6 metabolizer status, CYP2D6 inhibitor use, CYP3A inhibitor use, liver function, ECG intervals, length of new course
 - *AI today:* Validated tools
@@ -1306,7 +1444,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Act on a rising lyso-Gb1 level when the patient feels well and blood counts are stable?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Repeat the test / Check adherence and dosing / Bring imaging forward / Change treatment
 - *It depends on:* size and duration of rise, same laboratory and sample type, missed doses, weight change, new interacting medicine, last bone MRI
 - *AI today:* Early research
@@ -1315,7 +1453,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Change the enzyme dose at review when treatment goals have been met or missed?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise dose / Keep dose / Lower dose or lengthen interval / Look for another cause
 - *It depends on:* platelet and hemoglobin trend, spleen volume trend, bone MRI change, lyso-Gb1 trend, missed infusions, neutralizing antibodies
 - *AI today:* Early research
@@ -1324,7 +1462,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Change treatment when marrow stays dark on MRI although blood counts and spleen have improved?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Keep treatment and rescan later / Raise the dose / Switch treatment / Look for a second marrow disease
 - *It depends on:* treatment duration, current dose, bone pain, old scar or dead bone, lyso-Gb1 trend, missed infusions
 - *AI today:* Early research
@@ -1333,7 +1471,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Pause or switch treatment in a stable adult who wants to stop enzyme infusions?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with home infusion / Switch to eliglustat / Supervised pause with restart triggers / Lengthen the infusion interval
 - *It depends on:* reason for stopping, vein access and infusion burden, past severity, osteonecrosis, splenectomy, CYP2D6 metabolizer status, supply or insurance problem
 - *AI today:* Early research
@@ -1342,7 +1480,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Refer to a movement disorder clinic for subtle signs such as smell loss, tremor or acting out dreams?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now / Re-examine at next visit / Discuss risk without referral
 - *It depends on:* age, tremor or slowness, sleep behavior, smell loss, family history of Parkinson disease, patient wish to know
 - *AI today:* Early research
@@ -1351,7 +1489,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Repeat bone MRI on a fixed schedule or only for new symptoms in a stable treated adult?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat at the scheduled interval / Lengthen the interval / Scan now / Scan only if symptoms appear
 - *It depends on:* time since last MRI, past osteonecrosis, new bone pain, recent dose or drug change, blood count and biomarker trend, sedation need
 - *AI today:* Early research
@@ -1360,7 +1498,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Screen for pulmonary hypertension with heart ultrasound in a patient without breathlessness?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Ultrasound now / Repeat at the routine interval / Add NT-proBNP / Refer to pulmonary hypertension clinic
 - *It depends on:* past splenectomy, female sex, last heart ultrasound, exercise tolerance, liver disease, treatment history
 - *AI today:* Early research
@@ -1369,7 +1507,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Send to hematology when a paraprotein or new anemia appears despite stable Gaucher treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Refer to hematology now / Repeat blood tests at an interval / Image the skeleton first
 - *It depends on:* paraprotein size and trend, free light chain ratio, hemoglobin, calcium, creatinine, new bone lesions
 - *AI today:* Validated tools
@@ -1378,7 +1516,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop miglustat when tremor, numb feet, diarrhea or weight loss appears?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with diet change / Reduce dose / Stop and reassess / Switch to enzyme or eliglustat
 - *It depends on:* symptom severity, onset after starting, nerve examination, weight trend, kidney function, suitability for other treatment
 - *AI today:* Early research
@@ -1387,7 +1525,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test for enzyme antibodies when a treated patient loses response or keeps reacting to infusions?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test binding antibodies / Add neutralizing activity test / Correct missed doses first / No antibody test
 - *It depends on:* reaction timing and severity, response trend, missed infusions, time since starting, enzyme product, laboratory availability
 - *AI today:* Early research
@@ -1396,7 +1534,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟦 Which blood biomarker to follow: lyso-Gb1, chitotriosidase or CCL18?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Follow lyso-Gb1 / Follow chitotriosidase / Follow CCL18 / Overlap two markers when changing tests
 - *It depends on:* chitotriosidase gene deficiency, earlier marker used, laboratory availability, treatment status, sample type
 - *AI today:* Early research
@@ -1405,7 +1543,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test healthy brothers, sisters and children after a new diagnosis, and with which test?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Enzyme and gene test / Gene test for family variants only / Test partner first / Wait for symptoms
 - *It depends on:* known family variants, relative's age, symptoms, partner carrier status, consent
 - *AI today:* Early research
@@ -1419,7 +1557,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 See tonight a child on steroids who has fever or vomiting weeks after viral gene therapy?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit with liver, clotting and blood counts / Same-day clinic and injected steroid / Home care only when well and doses stay down
 - *It depends on:* days since infusion, steroid doses vomited, alertness, bruising or dark urine, last liver enzymes, feeding
 - *AI today:* Early research
@@ -1428,7 +1566,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add another SMN-raising drug when a child gains little after gene therapy for spinal muscular atrophy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add nusinersen or risdiplam / Add apitegromab to a current SMN2-targeted drug from age 2 / Continue support and reassess / Look for another cause of decline
 - *It depends on:* age, motor score trend, time since gene therapy, breathing and swallowing, liver and kidney tests, payer rules
 - *AI today:* Early research
@@ -1438,7 +1576,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Admit for suspected small-vessel clotting when platelets fall soon after viral gene therapy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Admit now with kidney and blood teams / Repeat blood and urine within a day / Start complement blocking when criteria are met
 - *It depends on:* days since infusion, platelets and hemoglobin, creatinine and urine output, blood pressure, broken red cells and LDH, vomiting
 - *AI today:* Early research
@@ -1447,7 +1585,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Do a bone marrow test when blood counts fall or one cell clone grows after stem cell gene therapy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Bone marrow test now / Repeat counts and clone test at a short interval / Refer to blood cancer team
 - *It depends on:* blood count trend, months since treatment, vector insertion site results, blast cells, conditioning drug used, infection
 - *AI today:* Early research
@@ -1457,7 +1595,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Increase steroids or admit when liver enzymes rise after virus-based gene therapy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise steroids and recheck / Admit with liver specialist input / Continue taper with closer tests
 - *It depends on:* liver enzyme level and trend, bilirubin, INR, days since infusion, current steroid dose, infection
 - *AI today:* Early research
@@ -1468,11 +1606,66 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Gene therapy service</b> (3)</summary>
+
+**🔺 Does this child still meet label and payer rules for one-time gene therapy?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Submit for approval now / Repeat expired tests first / Appeal or seek a trial / Use another treatment
+- *It depends on:* gene result, age and weight today, vector antibody test, liver and heart tests, payer criteria, past treatment
+- *AI today:* Early research
+- *Guidance to check:* FDA: gene therapy labeling
+- <sub>`geneti-397`, draft</sub>
+
+**🔺 Who gets the next treatment slot at a gene therapy center?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Give to the patient nearest a cutoff / Give to the fastest decliner / Refer to another center
+- *It depends on:* speed of decline, age or weight limit close, blood tests valid, approval and product ready, travel and lodging, hospital bed
+- *AI today:* Human judgment
+- *Guidance to check:* FACT: gene therapy program standards; Local policy
+- <sub>`geneti-396`, draft</sub>
+
+**🔺 Which step recovers a missed weekly blood test after gene therapy?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call today and book local tests / Home nurse draw / Bring to the center / Send to emergency care now if unwell
+- *It depends on:* weeks since treatment, last liver tests, steroid dose, family distance, local laboratory, symptoms now, product given
+- *AI today:* Early research
+- *Guidance to check:* FDA: gene therapy labeling; FACT: gene therapy program standards
+- <sub>`geneti-398`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genetic counseling</b> (2)</summary>
+
+**🟡 Who should give counseling before a gene test: counselor, ordering doctor or a digital tool?**
+
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Genetic counselor visit / Ordering doctor with a checklist / Video or chatbot with counselor backup
+- *It depends on:* test type and likely impact, symptoms or healthy, distress, language and reading level, wait for a counselor, family conflict
+- *AI today:* Early research
+- *Guidance to check:* NSGC: genetic counseling service delivery; ACMG: informed consent for sequencing
+- <sub>`geneti-361`, draft</sub>
+
+**🟡 Give this gene result by phone, by video or in person?**
+
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Phone call now / Video visit with a counselor / In-person visit this week
+- *It depends on:* seriousness of the result, patient's stated choice, support at home, mental health, language, urgent action needed
+- *AI today:* Early research
+- *Guidance to check:* NSGC: genetic counseling service delivery
+- <sub>`geneti-362`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Genetic heart muscle disease</b> (1)</summary>
 
 **🔺 Refer for heart transplant when the heart fails as part of a genetic disease of many organs?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for transplant assessment now / Heart pump as a bridge or long term / Heart drugs with a set review date / Comfort-focused care
 - *It depends on:* brain and muscle involvement, expected course for this gene, breathing muscle strength, metabolic crisis risk, response to heart drugs, patient goals
 - *AI today:* Early research
@@ -1482,16 +1675,140 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Genetics referral</b> (1)</summary>
+<summary><b>Genetic results follow-up</b> (3)</summary>
+
+**🟡 Who follows a gene test still pending when a baby leaves intensive care?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Genetics clinic owns it / Newborn unit doctor owns it / Named nurse tracks it with a due date
+- *It depends on:* ordering doctor, expected date, family contact details, next clinic visit, chance of urgent treatment, primary doctor told
+- *AI today:* Early research
+- *Guidance to check:* AAP: hospital discharge of the high-risk newborn; Joint Commission: communication of test results
+- <sub>`geneti-376`, draft</sub>
+
+**🔺 Who should receive a gene result that arrives after the patient has died?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Tell the named contact / Tell the legal representative / Seek ethics or privacy advice first
+- *It depends on:* named contact on the consent form, legal representative, benefit to relatives, state law, patient's stated wishes
+- *AI today:* Human judgment
+- *Guidance to check:* HHS: HIPAA and deceased persons; ACMG: consent for genomic testing
+- <sub>`geneti-377`, draft</sub>
+
+**🔺 Write a relative's gene result in this patient's chart?**
+
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Record with permission / Record the variant without naming the person / Leave it out and ask the patient to share
+- *It depends on:* relative's permission, whether care depends on it, who can read the chart, portal sharing, a way to record without a name
+- *AI today:* Human judgment
+- *Guidance to check:* HHS: HIPAA and genetic information; NSGC: family communication
+- <sub>`geneti-378`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genetic test logistics</b> (2)</summary>
+
+**🟡 Wait for insurer approval, use a sponsored test or bill the patient before sending the sample?**
+
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Wait for approval / Use a sponsored program / Offer a clear self-pay price / Send now as urgent
+- *It depends on:* how soon the result changes care, insurer rules, sponsor eligibility, data sharing terms, patient's money, sample already drawn
+- *AI today:* Early research
+- *Guidance to check:* NSGC: access to genetic testing; Local policy
+- <sub>`geneti-358`, draft</sub>
+
+**🟡 Does this child meet the insurer's rules for exome or genome testing?**
+
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Submit now / Gather missing records first / Order a covered test first / Request a peer call
+- *It depends on:* main findings, past test results, age, who is ordering, effect on care, policy wording
+- *AI today:* Early research
+- *Guidance to check:* ACMG: exome and genome sequencing in children; NSGC: access to genetic testing
+- <sub>`geneti-359`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genetic test samples</b> (1)</summary>
+
+**🟡 Which sample for gene testing after a blood transfusion or stem cell transplant?**
+
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Use a stored earlier sample or newborn blood spot / Blood now or later, as the laboratory advises / Cheek or saliva with laboratory approval / Skin cells grown in culture
+- *It depends on:* date and type of transfusion, donor transplant or not, urgency, test ordered, laboratory rules, skin healing, stored earlier sample available
+- *AI today:* Early research
+- *Guidance to check:* ACMG: clinical sequencing laboratory standards
+- <sub>`geneti-357`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genetics referral</b> (3)</summary>
 
 **🟡 See a new genetics referral within days, in a routine visit, or answer with written advice?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent visit within days / Routine clinic visit / Written advice with a test the referring doctor orders / Counselor visit first
 - *It depends on:* current pregnancy and weeks, surgery or treatment waiting on the result, critical illness, speed of decline, gene result already in hand, end of life
 - *AI today:* Early research
 - *Guidance to check:* ACMG: indications for genetic referral
 - <sub>`geneti-345`, draft</sub>
+
+**🟡 Is the record suggestive enough of a genetic disease to prompt a referral?**
+
+- *When:* Triage · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *Options:* Flag for referral now / Ask the doctor to review the chart / No action and recheck yearly
+- *It depends on:* number of body systems affected, early onset, family history, specialists seen without an answer, growth and development, past tests
+- *AI today:* Early research
+- *Guidance to check:* ACMG: indications for genetics referral
+- <sub>`geneti-374`, draft</sub>
+
+**🟡 Trust a face-photo app's suggested syndrome when choosing a gene test?**
+
+- *When:* Choose tests · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Use it to add genes to the list / Ignore it and test broadly / Ask a geneticist to examine
+- *It depends on:* photo quality, ancestry represented in the app, exam findings, match score, parents' consent for images
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`geneti-375`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genome laboratory quality</b> (2)</summary>
+
+**🟡 Confirm a sequencing finding by a second method, or report it now?**
+
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Report now / Confirm first / Give a verbal preliminary result and confirm
+- *It depends on:* read depth and quality, type of change, difficult gene region, laboratory's own accuracy data, urgency, sample left
+- *AI today:* Early research
+- *Guidance to check:* ACMG: next-generation sequencing standards; CAP: molecular pathology accreditation
+- <sub>`geneti-365`, draft</sub>
+
+**🟡 Call the laboratory director when a gene result doesn't fit the patient?**
+
+- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call before acting / Repeat on a fresh sample / Accept and refer to a genetics clinic
+- *It depends on:* how clear the clinical signs are, chance of sample mix-up, transfusion or transplant, variant evidence, action planned on the result
+- *AI today:* Early research
+- *Guidance to check:* ACMG: clinical laboratory standards; CAP: molecular pathology accreditation
+- <sub>`geneti-366`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Genome laboratory workload</b> (1)</summary>
+
+**🔺 Which sample runs first when the rapid sequencing line is full?**
+
+- *When:* Choose tests · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Run on the next rapid batch / Move to the standard line / Send to a partner laboratory
+- *It depends on:* intensive care or not, treatment waiting on the result, pregnancy time limit, sample quality, parent samples arrived, time already waited
+- *AI today:* Early research
+- *Guidance to check:* ACMG: genome sequencing in critically ill infants; Local policy
+- <sub>`geneti-363`, draft</sub>
 
 </details>
 
@@ -1500,7 +1817,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send in a child with liver glycogen disease who vomits and cannot keep cornstarch down?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit now for IV glucose / Ambulance with sugar by mouth or gum on the way / Retry feeds at home only if glucose holds and recheck soon
 - *It depends on:* glucose now, time since last cornstarch, alertness, type of disease, IV access distance, emergency letter in hand
 - *AI today:* Early research
@@ -1509,7 +1826,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer gene therapy to a person aged 8 or older with type Ia disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gene therapy with cornstarch taper / Continue cornstarch and diet / Wait for more follow-up data
 - *It depends on:* vector antibody level, liver tumors on MRI, liver tests, steroid risk, cornstarch burden and low sugars, pregnancy plans
 - *AI today:* Early research
@@ -1519,7 +1836,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use empagliflozin or a white cell growth factor for low neutrophils in type Ib disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Empagliflozin with glucose and ketone checks / Growth factor injections / Switch from growth factor to empagliflozin stepwise / Antibiotics for infections only
 - *It depends on:* neutrophil count and infections, bowel disease, low sugar risk, spleen size, dehydration risk, current growth factor side effects
 - *AI today:* Early research
@@ -1528,7 +1845,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove a growing liver adenoma in type I disease, or keep scanning?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tighten control and repeat MRI / Resect or ablate the tumor / Refer for liver transplant
 - *It depends on:* size and growth on MRI, number of tumors, bleeding or pain, metabolic control, hormone use, surgical risk
 - *AI today:* Early research
@@ -1543,7 +1860,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give targeted hereditary angioedema treatment for swelling with no hives?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Targeted drug now, injected or by mouth / Secure airway and give targeted drug together / Treat as allergic swelling first when diagnosis is unknown
 - *It depends on:* swelling site, voice or swallowing change, known diagnosis or family history, ACE inhibitor use, response to epinephrine, pregnancy, drug at home
 - *AI today:* Early research
@@ -1558,7 +1875,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Add yearly breast MRI to mammograms in a carrier of a moderate-risk gene such as CHEK2 or ATM?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI with mammogram / Mammogram alone from an earlier age / Average-risk screening / Contrast mammogram when MRI is not possible
 - *It depends on:* gene and variant type, personal lifetime risk estimate, family history, age, breast density, pregnancy or breastfeeding
 - *AI today:* Validated tools
@@ -1568,7 +1885,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose preventive mastectomy or yearly breast MRI for a woman with a high-risk breast cancer gene?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Preventive mastectomy / MRI with mammogram / Risk-reducing medicine with screening
 - *It depends on:* gene and variant class, age, breast density, family history, past chest radiation, personal values
 - *AI today:* Validated tools
@@ -1578,7 +1895,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Offer BRCA gene testing to a person without cancer because of family history?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Refer for counseling and testing / Test affected relative first / No testing and routine screening
 - *It depends on:* relatives with breast or ovarian cancer, ages at diagnosis, male breast cancer, ancestry, living affected relative, risk score
 - *AI today:* Validated tools
@@ -1588,7 +1905,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove ovaries and tubes in a carrier of PALB2, BRIP1, RAD51C or RAD51D, and when?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove both near menopause / Remove earlier because of family history / Keep them and review yearly / Tubes first within a trial
 - *It depends on:* gene, age, ovarian cancer in close relatives, childbearing complete, menopause status, hormone therapy suitability
 - *AI today:* Early research
@@ -1598,7 +1915,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Keep breast screening going in a gene carrier who is pregnant or breastfeeding?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Breast exams with ultrasound until screening restarts / Mammogram during pregnancy or breastfeeding / Restart MRI while breastfeeding / Delay all imaging until weaning if low interval risk
 - *It depends on:* gene, time since last MRI and mammogram, new lump, weeks of pregnancy, planned length of breastfeeding, density
 - *AI today:* Early research
@@ -1613,7 +1930,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Biopsy the liver or use a stiffness scan when ferritin is above 1000 in HFE disease?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Stiffness scan and blood score / Liver biopsy / MRI for iron plus stiffness
 - *It depends on:* ferritin level, platelets and liver enzymes, stiffness result, alcohol or fatty liver, liver enlargement
 - *AI today:* Validated tools
@@ -1622,7 +1939,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start blood removal in a well person with two C282Y copies and a mildly raised ferritin?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start blood removal / Yearly ferritin and saturation checks / Regular blood donation where accepted
 - *It depends on:* ferritin level and trend, transferrin saturation, sex and age, liver tests, joint pain, wish to donate blood
 - *AI today:* Early research
@@ -1631,7 +1948,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Change treatment when a patient on maintenance cannot tolerate regular blood removal?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Space out sessions with a higher ferritin goal / Red cell removal by machine / Iron-binding tablets / Pause with ferritin checks
 - *It depends on:* hemoglobin, ferritin trend, vein access, heart disease or frailty, fainting, kidney and liver function
 - *AI today:* Early research
@@ -1646,7 +1963,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Order a brain MRI in a well child with hereditary hemorrhagic telangiectasia?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Brain MRI with and without contrast now / Wait until no sedation is needed / No scan after shared discussion
 - *It depends on:* gene confirmed, age and need for sedation, family brain bleeding, headaches or seizures, parents' view on finding a lesion
 - *AI today:* Early research
@@ -1656,7 +1973,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Repeat lung vessel screening, or stop, after a normal bubble echo in this inherited bleeding disorder?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat bubble echo after some years / Chest CT without contrast when the echo is unclear or symptoms appear / No repeat until pregnancy or symptoms
 - *It depends on:* years since last test, age and growth, pregnancy planned, gene involved, oxygen level, past stroke or brain abscess
 - *AI today:* Early research
@@ -1666,7 +1983,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which lung test for a pregnant woman with hereditary hemorrhagic telangiectasia never screened before?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Low-dose chest CT without contrast in mid-pregnancy / Bubble echo first / Emergency chest CT and hospital stay for coughing blood
 - *It depends on:* weeks of pregnancy, oxygen level, breathlessness or coughing blood, past stroke, nerve or skin signs over the spine, access to embolization
 - *AI today:* Early research
@@ -1676,7 +1993,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which next treatment when nosebleeds or gut bleeding outpace iron tablets?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravenous iron plus tranexamic acid / Bevacizumab infusions / Pomalidomide with clot and pregnancy checks / Nose or endoscopic procedure
 - *It depends on:* hemoglobin and ferritin, infusions or transfusions per month, clot history, blood pressure and urine protein, pregnancy, nose care tried
 - *AI today:* Early research
@@ -1686,7 +2003,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which treatment for heart failure from liver vessel malformations?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Diuretics, iron and rhythm control / Bevacizumab / Liver transplant referral
 - *It depends on:* cardiac output and lung pressures, anemia, atrial fibrillation, bile duct damage or bleeding varices, response to diuretics, transplant fitness
 - *AI today:* Early research
@@ -1696,7 +2013,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start a blood thinner for atrial fibrillation or a clot despite frequent nosebleeds?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start with close blood counts / Treat bleeding and iron lack first, then start / Left atrial closure device or vein filter
 - *It depends on:* clot type and stroke risk, hemoglobin trend, brain or lung malformations untreated, transfusion need, kidney function, earlier tolerance
 - *AI today:* Early research
@@ -1711,7 +2028,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which tests before giving vitamins when homocysteine is very high?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Amino acids and methylmalonic acid drawn then vitamins / Treat a sick infant at once after one sample / Gene panel after biochemical results
 - *It depends on:* methionine level, methylmalonic acid, vitamin B12 and folate, kidney function, lens or clot history, age and alertness
 - *AI today:* Early research
@@ -1720,7 +2037,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give a preventive blood thinner around surgery or birth in classical homocystinuria?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Preventive heparin with fluids / Fluids and early walking only / Delay planned surgery until homocysteine falls
 - *It depends on:* homocysteine level, past clot, immobility, weeks after birth, bleeding risk of the operation, fasting and fluid plan
 - *AI today:* Early research
@@ -1729,7 +2046,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 List for liver transplant when a nodule or rising AFP appears in tyrosinemia type 1 on nitisinone?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Contrast MRI and repeat AFP soon / Transplant referral now / Biopsy or resect the nodule
 - *It depends on:* nodule size and MRI features, AFP trend, age nitisinone began, succinylacetone, cirrhosis, missed doses
 - *AI today:* Early research
@@ -1743,7 +2060,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which reproductive test for an at-risk person who does not want to know their own Huntington status?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Embryo testing without disclosure / Exclusion test using grandparent markers / Predictive test first after counseling / Donor egg or sperm
 - *It depends on:* parent's repeat length, partner views, weeks of pregnancy if pregnant, view on ending a pregnancy, access to embryo testing, risk of learning by chance
 - *AI today:* Human judgment
@@ -1752,7 +2069,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Proceed with a predictive Huntington gene test at the first visit in a healthy adult at risk?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Proceed after counseling / Pause for further counseling / Assess mental health first / Decline to test
 - *It depends on:* symptoms, reason for testing now, mood and suicide risk, support person, insurance position, parent's test status
 - *AI today:* Human judgment
@@ -1767,7 +2084,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Advise against pregnancy, or for surgery first, in a woman with Marfan or Loeys-Dietz syndrome?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Go ahead with specialist team / Aortic surgery before pregnancy / Advise against and discuss surrogacy or adoption
 - *It depends on:* aortic size and growth, gene involved, past or family dissection, valve and heart function, current drugs, patient wishes
 - *AI today:* Validated tools
@@ -1778,7 +2095,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Scan parents, siblings and children of a person with aortic disease when the gene test finds nothing?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Scan all first-degree relatives / Scan only relatives with risk features / Repeat scans over time / No scans
 - *It depends on:* age at aneurysm or dissection, family history, body features, relative's age, blood pressure, valve shape
 - *AI today:* Early research
@@ -1788,7 +2105,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order an aortopathy gene panel for a wide aorta, or make a clinical diagnosis without it?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel now / Image relatives first / Clinical diagnosis only / No genetic testing
 - *It depends on:* age, aortic size for body size, family history of dissection, eye lens position, skeletal features, split uvula
 - *AI today:* Validated tools
@@ -1798,7 +2115,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer preventive aortic root surgery now, or keep imaging, in Marfan or Loeys-Dietz syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Surgery now / Repeat imaging sooner / Adjust medicine and continue surveillance
 - *It depends on:* aortic size, growth rate, gene involved, family dissection history, pregnancy plans, valve leak
 - *AI today:* Early research
@@ -1808,7 +2125,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which drug to slow aortic widening in a child or adult with Marfan or Loeys-Dietz syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta blocker / Angiotensin receptor blocker / Both together / Neither yet with repeat imaging when the aorta is normal
 - *It depends on:* gene involved, aortic size and growth, heart rate and blood pressure, asthma, pregnancy or plans, side effects so far
 - *AI today:* Early research
@@ -1818,7 +2135,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Plan vaginal birth or cesarean in a pregnant woman with an enlarged aorta?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Assisted vaginal birth with epidural / Planned cesarean / Early delivery at an aortic surgery center
 - *It depends on:* latest aortic size, growth in pregnancy, dissection, gene involved, weeks of pregnancy, spinal anatomy for epidural
 - *AI today:* Early research
@@ -1829,11 +2146,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Inherited cancer surveillance</b> (1)</summary>
+
+**🔺 Stop yearly scans and scopes in an older or frail gene carrier?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Continue / Space out or use a simpler test / Stop and review symptoms only
+- *It depends on:* age, other serious illness, cancers so far, ability to have treatment, burden of tests, patient's goals
+- *AI today:* Human judgment
+- *Guidance to check:* NCCN: genetic familial high-risk assessment; AGS: individualized care in older adults
+- <sub>`geneti-372`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Inherited muscle breakdown</b> (1)</summary>
 
 **🟡 Order a muscle gene panel after an attack of muscle breakdown?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel with acylcarnitines / Repeat creatine kinase after weeks of rest, then decide / No testing after one well-explained attack
 - *It depends on:* number of attacks, exercise, fasting or fever as trigger, creatine kinase once recovered, drugs and alcohol, family anesthetic reaction, muscle weakness between attacks
 - *AI today:* Early research
@@ -1847,7 +2178,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order gene testing or make a clinical diagnosis in a very flexible person with joint pain?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Clinical diagnosis and physical therapy without gene test / Connective tissue gene panel / Heart echo first when features suggest Marfan
 - *It depends on:* thin or see-through skin, wide scars, artery or organ rupture in family, aortic size or tall build, hearing or bone fragility, family history
 - *AI today:* Early research
@@ -1861,7 +2192,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which tests when an adult MRI shows symmetrical white matter change without a cause?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Very long chain fats, enzyme tests and cortisol / Gene panel with structural variant testing / Finish acquired causes first / Repeat MRI
 - *It depends on:* MRI pattern, family history, dizziness on standing or bladder trouble, adrenal signs, HIV and vitamin B12 results, alcohol or solvent use
 - *AI today:* Early research
@@ -1871,7 +2202,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start zilganersen for Alexander disease, or give supportive care alone?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start spinal injections / Supportive care alone / Refer to a leukodystrophy center before choosing
 - *It depends on:* confirmed GFAP variant, age at onset, walking and swallowing trend, spine shape and bleeding risk for spinal injections, travel, patient goals
 - *AI today:* Early research
@@ -1881,7 +2212,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Transplant a well newborn whose tests point to infantile Krabbe disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transplant within the first weeks / No transplant with palliative care / Follow as later-onset disease when psychosine and genes fit
 - *It depends on:* psychosine level, gene variants, nerve and MRI findings, age in days, donor or cord blood ready, family values
 - *AI today:* Early research
@@ -1896,7 +2227,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start a full yearly MRI program in an adult who carries a TP53 variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Whole-body, brain and breast MRI with colonoscopy / Breast MRI and colonoscopy only for a lower-risk variant / Confirm inherited status first
 - *It depends on:* variant class, inherited or blood-cell clone, sex and breast surgery, family cancer pattern, pregnancy, contrast safety, MRI access
 - *AI today:* Early research
@@ -1905,7 +2236,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start whole-body MRI cancer surveillance in a child who carries a TP53 variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start full surveillance program / Start blood tests and ultrasound only / Defer until MRI is possible unsedated
 - *It depends on:* variant class, age, need for sedation, family cancer pattern, MRI access, family anxiety about false alarms
 - *AI today:* Early research
@@ -1915,7 +2246,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test young children now when a parent carries a TP53 variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Test in infancy or childhood and start surveillance if positive / Delay testing with symptom advice / Confirm the parent's inherited status first
 - *It depends on:* variant class, inherited or blood-cell clone in the parent, child's age, access to surveillance, parents' views, child's own wishes
 - *AI today:* Early research
@@ -1925,7 +2256,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Avoid breast radiation by choosing mastectomy in a woman with breast cancer and a TP53 variant?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Mastectomy to avoid radiation / Breast-conserving surgery with radiation / Mastectomy with radiation if high recurrence risk / Confirm germline status before choosing surgery
 - *It depends on:* germline confirmed versus mosaic or blood-cell clone, variant class, tumor size and nodes, age, need for radiation after mastectomy, patient preference
 - *AI today:* Early research
@@ -1939,7 +2270,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Biopsy a new painful back or neck swelling in a child with short bent big toes?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Hold biopsy and send an ACVR1 gene test / Scan without any needle and call an expert / Biopsy only if toes are normal and cancer is likely
 - *It depends on:* big toe shape at birth, recent fall, muscle injection or vaccine, speed of swelling, ACVR1 gene test time, cancer warning signs
 - *AI today:* Early research
@@ -1949,7 +2280,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose burosumab or phosphate with active vitamin D for a child with X-linked low phosphate?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Burosumab / Phosphate with active vitamin D / Switch from phosphate to burosumab after poor response
 - *It depends on:* age, leg bowing and rickets score, growth, kidney calcium deposits, adherence to several daily doses, coverage
 - *AI today:* Early research
@@ -1959,7 +2290,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Hold a bisphosphonate when an adult with fractures has a low alkaline phosphatase?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Hold the drug and test for hypophosphatasia / Correct zinc or magnesium lack and repeat / Refer to a bone clinic / Treat as osteoporosis once excluded
 - *It depends on:* repeat phosphatase for age and sex, vitamin B6 level, foot or thigh fractures, early tooth loss, ALPL gene result, zinc or magnesium lack
 - *AI today:* Early research
@@ -1968,7 +2299,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start asfotase alfa before gene results in a newborn with soft bones and low phosphatase?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start asfotase alfa now / Await gene test when breathing is stable / Comfort care
 - *It depends on:* chest size and breathing support, alkaline phosphatase, vitamin B6 seizures, calcium level, X-ray pattern, family goals
 - *AI today:* Early research
@@ -1977,7 +2308,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which drug to slow new bone in fibrodysplasia ossificans, if any?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Garetosmab infusions in adults / Zilurgisertib tablets from age 12 / Palovarotene within its label age with growth plate checks / Flare care without a preventive drug
 - *It depends on:* age and growth plates open, pregnancy potential, flare rate, infection or nosebleed history, infusion or tablet preference, function left
 - *AI today:* Early research
@@ -1992,7 +2323,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Add stomach scopes or urine tests to colonoscopy in a Lynch syndrome carrier?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Colonoscopy only / Add stomach scope with Helicobacter testing / Add yearly urine test / Add both
 - *It depends on:* gene, family stomach or urinary cancer, age, Helicobacter pylori result, ancestry from high-risk region, blood in urine
 - *AI today:* Early research
@@ -2002,7 +2333,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 How often to do colonoscopy, and from what age, in a carrier of a Lynch syndrome gene variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Every year / Every two years / Later start for lower-risk genes / Discuss colectomy instead of surveillance
 - *It depends on:* gene involved, age, youngest bowel cancer in family, last colonoscopy findings, past colon surgery, other health problems
 - *AI today:* Early research
@@ -2012,7 +2343,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Go straight to inherited gene testing when a bowel tumor lacks MLH1 protein, or test the tumor further?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Tumor methylation or BRAF test first / Inherited gene test now / Both together when young or family history is strong / No further testing
 - *It depends on:* which repair proteins are lost, BRAF result, MLH1 methylation, age, family history
 - *AI today:* Early research
@@ -2021,7 +2352,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test a child with cancer and brown skin spots for two-copy mismatch repair deficiency?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood gene and functional tests now / Stain tumor and normal tissue for repair proteins first / NF1 test first / All tests together before treatment
 - *It depends on:* cancer type, number of brown spots, NF1 gene result, relatives with bowel cancer, parents related, treatment decision pending
 - *AI today:* Validated tools
@@ -2031,7 +2362,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Follow Lynch screening when a tumor lacks MSH2 or MSH6 protein but the blood test is negative?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Sequence the tumor for two acquired changes / Follow Lynch surveillance until explained / Screen by family history / Repeat blood testing with RNA or deletion methods
 - *It depends on:* protein lost, blood test coverage for deletions and inversions, tumor sequencing result, age, family history, repeat staining
 - *AI today:* Early research
@@ -2040,7 +2371,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order Lynch gene testing for a person without cancer because relatives had bowel or womb cancer?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel after counseling / Test an affected relative or their tumor first / Colonoscopy schedule by family history without a gene test
 - *It depends on:* number of relatives affected, ages at diagnosis, risk model score, tumor results in the family, living affected relative, known family variant
 - *AI today:* Validated tools
@@ -2050,7 +2381,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start long-term aspirin to prevent bowel cancer in a Lynch syndrome carrier, and at what dose level?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Low-dose aspirin / Higher-dose aspirin / No aspirin and colonoscopy only
 - *It depends on:* gene, age, bleeding or ulcer history, blood thinner use, kidney function, pregnancy plans, colonoscopy adherence
 - *AI today:* Early research
@@ -2065,7 +2396,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test acid lipase in a slim child or adult with fatty liver and high LDL cholesterol?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood enzyme test now / Cholesterol and liver gene panel / Lifestyle advice and repeat tests first
 - *It depends on:* body weight, HDL and LDL, liver enzymes, spleen size, family cholesterol pattern, fine fat droplets on biopsy, statin response
 - *AI today:* Early research
@@ -2075,7 +2406,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start sebelipase before gene confirmation in a failing infant with a big liver and spleen?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start enzyme now with low-fat feeding / Wait for repeat enzyme or gene result / Comfort care when organ failure is irreversible
 - *It depends on:* enzyme result, weight loss and vomiting, adrenal calcium on imaging, liver function, ferritin and blood counts, family goals
 - *AI today:* Early research
@@ -2089,7 +2420,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use trigger-free anesthesia when a relative had malignant hyperthermia but the patient is untested?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Trigger-free anesthesia now / Delay planned surgery and test first / Regional or local technique instead
 - *It depends on:* closeness of relative, family RYR1 variant, own past anesthetics, urgency of surgery, muscle disease
 - *AI today:* Early research
@@ -2103,7 +2434,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start blood and scan checks in early childhood in a child who carries a MEN1 variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start blood tests in early childhood and imaging later / Start blood tests and imaging together at an older age / Check only for symptoms until the teens
 - *It depends on:* age, family age at first tumor, low sugar episodes, growth and puberty, calcium, sedation need for MRI
 - *AI today:* Early research
@@ -2113,7 +2444,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which scan plan for a well carrier of an SDHB, SDHD or related gene variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
 - *Options:* Whole-body MRI with yearly metanephrines / Add one baseline PET scan in an adult / Metanephrines only / No tumor checks when the gene came through the silent parent line
 - *It depends on:* gene, variant inherited from father or mother, age, last metanephrine result, blood pressure, contrast safety, earlier tumor
 - *AI today:* Early research
@@ -2128,7 +2459,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send a vomiting child with a known metabolic disorder to hospital for glucose, or use the home sick plan?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency visit for intravenous glucose / Home sick plan with timed recheck / Direct admission
 - *It depends on:* disorder, oral intake, alertness, glucose, hours since last feed, distance from hospital
 - *AI today:* Early research
@@ -2138,7 +2469,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Plan birth at a metabolic center when an older sibling had a severe metabolic disorder?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Birth at a metabolic center with treatment from birth / Local birth with a written plan and same-day tests / Local birth with routine screening when the fetus is unaffected
 - *It depends on:* sibling's diagnosis and variants, fetal gene result, usual age at first crisis, local ammonia test time, distance to the center, weeks of pregnancy
 - *AI today:* Early research
@@ -2147,7 +2478,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add insulin or cut the glucose rate when blood sugar climbs during a metabolic crisis?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start low-rate insulin and keep the glucose going / Lower the glucose rate and add intravenous fat if the disorder allows / Lower the glucose rate when lactate is rising
 - *It depends on:* blood glucose, lactate, which disorder, ammonia or leucine level, potassium, age and weight
 - *AI today:* Early research
@@ -2156,7 +2487,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Admit for glucose before surgery, or allow a short fast, in a child with a fasting-sensitive disorder?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit early and run glucose until eating / First on the list with sugary clear fluids until the allowed hour / Postpone planned surgery until well for some weeks
 - *It depends on:* which disorder, usual safe fasting time, length and size of surgery, recent illness, last crisis, ketogenic diet use
 - *AI today:* Early research
@@ -2166,7 +2497,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send a baby home after a first metabolic crisis, or wait until the home plan is secure?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Discharge with a visit and blood tests within days / Stay until formula, drugs and training are in place / Transfer to a hospital near home first
 - *It depends on:* feeds tolerated at full protein, ammonia or glucose trend, special formula and drugs in hand, emergency letter, family able to spot illness, distance to hospital
 - *AI today:* Early research
@@ -2176,11 +2507,43 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Metabolic diet care</b> (3)</summary>
+
+**🔺 Which stopgap when a patient's medical formula has run out or is delayed?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Borrow clinic or hospital stock / Switch to a similar product / Short dietitian-led plan / Admit
+- *It depends on:* disorder, age, days of supply left, other formulas at hand, insurer or shipment problem, illness now
+- *AI today:* Early research
+- *Guidance to check:* GMDI: inherited metabolic nutrition; FDA: medical foods
+- <sub>`geneti-392`, draft</sub>
+
+**🟡 Change the medical formula or protein allowance after this week's blood level?**
+
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Keep the plan / Raise or lower natural protein / Adjust formula / Repeat the sample before changing
+- *It depends on:* blood level trend, weight and growth, recent illness, diet record, sample timing, pregnancy
+- *AI today:* Early research
+- *Guidance to check:* GMDI: inherited metabolic nutrition; ACMG: phenylalanine hydroxylase deficiency
+- <sub>`geneti-390`, draft</sub>
+
+**🟡 How often should this patient send home blood spots?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Weekly or more / Monthly / Only at clinic visits / Extra after illness
+- *It depends on:* age, recent level swings, illness, pregnancy or planning, new drug, missed samples
+- *AI today:* Early research
+- *Guidance to check:* GMDI: inherited metabolic nutrition; ACMG: phenylalanine hydroxylase deficiency
+- <sub>`geneti-391`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Metachromatic leukodystrophy</b> (3)</summary>
 
 **🔺 Offer donor stem cell transplant to a teenager or adult with late-onset disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transplant now while signs are absent or minimal / Watch closely with set triggers / Supportive care only / Refer to a gene therapy trial
 - *It depends on:* walking and thinking tests, MRI score, speed of change, donor match, heart, lung and liver fitness, patient understanding
 - *AI today:* Early research
@@ -2190,7 +2553,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer a child with metachromatic leukodystrophy for gene therapy before symptoms, and how fast?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent gene therapy referral / Donor transplant referral / Supportive care only / Repeat assessment at a short interval
 - *It depends on:* subtype predicted by genotype, age, walking and cognitive status, MRI score, sibling course, time to treatment center
 - *AI today:* Early research
@@ -2200,7 +2563,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove the gallbladder when ultrasound shows polyps or a thick wall in this disease?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove the gallbladder / Repeat ultrasound sooner / Leave alone and treat symptoms when frail
 - *It depends on:* polyp size and growth, bleeding or pain, wall change, anesthetic risk, gene therapy date, stage of brain disease
 - *AI today:* Early research
@@ -2215,7 +2578,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start diazoxide choline for constant hunger in Prader-Willi syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start with glucose and swelling checks / Strengthen food security and behavior plan first / Treat diabetes or fluid overload before starting / Refer to a trial
 - *It depends on:* age, severity of food seeking, food locks and supervision, A1c and glucose, leg swelling or heart disease, other sedating drugs
 - *AI today:* Early research
@@ -2225,7 +2588,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start growth hormone in an infant with Prader-Willi syndrome now, or settle sleep breathing first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start once the sleep study is acceptable, then repeat it / Treat airway blockage before starting / Delay until infection and weight are controlled
 - *It depends on:* sleep apnea and oxygen dips, tonsil size, weight for length, recent chest infection, cortisol result, muscle tone
 - *AI today:* Early research
@@ -2234,7 +2597,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Go ahead with sedation for a scan or dental work in a child with Williams syndrome?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Heart review first, then heart-trained anesthesia team in hospital / Do it without sedation / Postpone or cancel the procedure
 - *It depends on:* age under three, narrowing above the aortic valve, both-side outflow narrowing, chest pain or ST change, QT interval, need for the procedure
 - *AI today:* Early research
@@ -2243,7 +2606,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Order irradiated blood for a newborn's heart surgery before 22q11.2 and T-cell results return?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Irradiated, CMV-safe blood until T cells are known / Standard leukocyte-reduced blood when risk is low / Rapid T-cell count then decide if surgery can wait
 - *It depends on:* heart defect type, thymus seen at surgery or on scan, calcium, newborn immune screen, urgency, blood bank shelf time
 - *AI today:* Early research
@@ -2253,7 +2616,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat low calcium by vein or by mouth in a newborn with 22q11.2 deletion?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravenous calcium with heart monitoring / Calcium and active vitamin D by mouth / Repeat level soon without treatment when mild and well
 - *It depends on:* ionized calcium, seizures or jitteriness, QT interval, heart surgery planned, magnesium, parathyroid hormone
 - *AI today:* Early research
@@ -2268,7 +2631,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start with blood gene testing or go to muscle biopsy when mitochondrial disease is suspected?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Blood nuclear and mitochondrial genome test / Test urine or muscle DNA / Muscle biopsy with enzyme studies
 - *It depends on:* age, muscle weakness or eye signs, maternal inheritance, earlier exome result, urgency, anesthesia risk
 - *AI today:* Early research
@@ -2277,7 +2640,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat sudden vision loss or weakness as a mitochondrial stroke-like episode or an artery stroke?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Follow acute stroke pathway / Treat as stroke-like episode with seizure control / Urgent MRI and EEG to decide
 - *It depends on:* onset time, seizures, headache, MRI pattern against artery territory, vessel imaging, known m.3243A&gt;G variant
 - *AI today:* Early research
@@ -2287,7 +2650,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Place a pacemaker early for mild heart block in Kearns-Sayre syndrome?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pacemaker now / Longer heart monitor and early repeat ECG / Pacemaker with defibrillator assessment
 - *It depends on:* PR and QRS duration, change since last ECG, fainting or palpitations, heart function, planned anesthesia, family wishes
 - *AI today:* Early research
@@ -2297,7 +2660,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give intravenous arginine for a stroke-like episode in a person with the m.3243A&gt;G variant?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Arginine now plus seizure control / Seizure control and glucose without arginine / Arginine only after MRI confirms the episode
 - *It depends on:* hours since onset, seizures on EEG, MRI pattern, blood pressure and potassium, artery blockage ruled out, kidney function
 - *AI today:* Early research
@@ -2307,7 +2670,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start doxecitine and doxribtimine for thymidine kinase 2 deficiency?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start treatment / Confirm the unclear variant first with muscle study / Supportive care when symptoms began in later life / Refer to a trial
 - *It depends on:* age at first symptom, two disease-causing variants confirmed, breathing and swallowing strength, liver tests, diarrhea, walking ability
 - *AI today:* Early research
@@ -2317,7 +2680,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use valproate for uncontrolled seizures when a POLG-related disorder has not been excluded?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Avoid valproate and choose another drug / Send urgent POLG test and bridge with another drug / Use valproate only after a negative POLG test
 - *It depends on:* age under two, seizure type, developmental regression, liver enzymes, family history, POLG result pending, drugs already tried
 - *AI today:* Early research
@@ -2327,7 +2690,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start elamipretide in a person with Barth syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start elamipretide with set review points / Heart failure care without it / Expanded access when below the label weight
 - *It depends on:* weight against the label limit, muscle strength, ejection fraction, neutrophil count, kidney function, family goals
 - *AI today:* Early research
@@ -2342,7 +2705,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which follow-up when a newborn screen shows low iduronidase activity?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Urgent metabolic visit with sugar-chain and gene tests / Repeat the blood spot first / Close as pseudodeficiency once sugar chains are normal
 - *It depends on:* urine or blood sugar-chain level, both gene variants, known pseudodeficiency variant, repeat enzyme in white cells, physical signs, age in days
 - *AI today:* Validated tools
@@ -2351,7 +2714,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose stem cell transplant or enzyme treatment alone in a young child with mucopolysaccharidosis type I?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transplant with enzyme bridging / Enzyme alone / Refer to a gene therapy trial
 - *It depends on:* genotype severity, age, developmental score, heart and lung function, donor match
 - *AI today:* Early research
@@ -2360,7 +2723,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose tividenofusp alfa or standard idursulfase for a boy with type II disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tividenofusp alfa / Standard idursulfase / Refer for transplant assessment / Refer to a trial
 - *It depends on:* genotype severity, developmental trend, age and weight, current enzyme response, earlier infusion reactions, product access, existing neurologic impairment
 - *AI today:* Early research
@@ -2370,7 +2733,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Move to comfort-focused care when a child with brain disease keeps losing skills on enzyme?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Keep enzyme with palliative care added / Stop infusions and focus on comfort / Time-limited trial with a review date
 - *It depends on:* skills lost, swallowing and chest infections, seizures and sleep, infusion and hospital burden, comfort, family goals
 - *AI today:* Human judgment
@@ -2379,7 +2742,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer one-time gene therapy to a child with type IIIA (Sanfilippo) disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gene therapy now / Clear infection or recheck antibodies then decide / Supportive care without gene therapy / Refer to a trial
 - *It depends on:* age, developmental level and speed of loss, vector antibody level, liver tests, current infection, family goals
 - *AI today:* Early research
@@ -2389,7 +2752,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Operate on a narrowed or unstable upper neck in mucopolysaccharidosis before weakness appears?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Decompression or fusion now / Repeat MRI sooner / Continue yearly surveillance / Urgent surgery for new signs
 - *It depends on:* cord compression or signal change on MRI, movement on flexion imaging, walking endurance, reflexes, age, anesthetic risk
 - *AI today:* Early research
@@ -2398,7 +2761,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Place a shunt when the brain ventricles enlarge but pressure signs are unclear?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Measure spinal fluid pressure first / Place a shunt / Repeat MRI at a short interval
 - *It depends on:* change in ventricle size, spinal fluid opening pressure, behavior or walking change, swollen optic nerves, anesthetic and airway risk, transplant plans
 - *AI today:* Early research
@@ -2407,7 +2770,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Go ahead with minor surgery locally, or move it to a center with a difficult-airway team?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Proceed locally / Transfer to specialist center / Combine procedures under one anesthetic / Avoid or defer surgery
 - *It depends on:* mucopolysaccharidosis type, neck stability, sleep apnea, earlier intubation difficulty, heart function, surgical urgency
 - *AI today:* Early research
@@ -2422,7 +2785,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test for pheochromocytoma before surgery or pregnancy in a RET variant carrier?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood or urine metanephrines before going ahead / Go ahead on a recent normal test / Adrenal imaging with metanephrines when symptoms are present
 - *It depends on:* exact RET variant, age, headache, sweating or high blood pressure, last metanephrine test, urgency of surgery, weeks of pregnancy
 - *AI today:* Early research
@@ -2432,7 +2795,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 How early to remove the thyroid in a child who carries a RET gene variant?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Operate in the first year for the highest-risk variant / Operate in early childhood / Watch with calcitonin and ultrasound for a moderate-risk variant
 - *It depends on:* exact RET variant and risk class, age, calcitonin trend, neck ultrasound, pheochromocytoma screen when old enough, surgeon experience, family age at onset
 - *AI today:* Early research
@@ -2442,7 +2805,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Scan, operate again or watch when calcitonin rises after thyroid removal?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Neck ultrasound and repeat markers / Body scans for spread / Repeat neck surgery for disease found there / Targeted drug for progressive spread
 - *It depends on:* calcitonin level and doubling time, carcinoembryonic antigen, neck ultrasound, first operation extent, symptoms such as diarrhea, organ spread
 - *AI today:* Validated tools
@@ -2457,7 +2820,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Send a repeat-length test for myotonic dystrophy in a floppy newborn with weak feeding?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Myotonic repeat test now and examine the mother / Exome or genome first with repeat analysis / Prader-Willi and spinal muscular atrophy tests at the same time
 - *It depends on:* mother's grip, face and family history, extra amniotic fluid, clubfoot, breathing support, exome already sent, arm versus leg weakness
 - *AI today:* Early research
@@ -2466,7 +2829,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which pregnancy plan for a woman with myotonic dystrophy whose fetus may be affected?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Placental or fluid testing now / No test, with birth beside a newborn ICU / Ultrasound follow-up first, test if signs appear
 - *It depends on:* mother's repeat length and symptoms, weeks of pregnancy, fluid volume and fetal movement, mother's heart and lungs, wishes on testing
 - *AI today:* Early research
@@ -2476,7 +2839,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer for a pacemaker or heart rhythm study when the ECG worsens without symptoms?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pacemaker or defibrillator referral / Electrophysiology study / Longer heart monitor / Repeat ECG yearly
 - *It depends on:* PR and QRS duration, change over time, family sudden death, fainting, heart function, atrial arrhythmia
 - *AI today:* Validated tools
@@ -2487,11 +2850,11 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Negative genetic test</b> (4)</summary>
+<summary><b>Negative genetic test</b> (5)</summary>
 
 **🟡 Reanalyze a negative exome, or move to a test that finds repeats, deletions or RNA effects?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Reanalyze existing data / Genome sequencing / Repeat expansion test / RNA sequencing
 - *It depends on:* years since test, new symptoms, inheritance pattern, suspicion of repeat disorder, test coverage gaps, muscle or skin tissue available
 - *AI today:* Early research
@@ -2500,7 +2863,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Repeat hereditary cancer testing in a person whose older or narrower test was negative?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Order updated multigene panel / Keep the old result / Test an affected relative instead
 - *It depends on:* year and genes covered, deletion testing done, new cancers in family, treatment decision pending, ancestry, insurance rules
 - *AI today:* Early research
@@ -2509,7 +2872,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Search for a second variant when a recessive disease fits but only one variant is found?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Deletion testing or long-read genome / RNA test / Enzyme or other functional test / Accept carrier status and look for another cause
 - *It depends on:* fit of symptoms with the disease, enzyme or protein test available, regions the first test missed, parent samples, treatment decision pending
 - *AI today:* Early research
@@ -2518,13 +2881,22 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test affected skin or tissue when patchy signs suggest a mosaic condition but blood is negative?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Biopsy affected tissue for deep sequencing / Repeat blood test at greater depth / Manage by the clinical diagnosis without more tests
 - *It depends on:* overgrowth or skin pattern, tissue affected, sequencing depth of the blood test, biopsy risk, tumor screening decision, targeted drug possible
 - *AI today:* Early research
 - *Guidance to check:* ACMG: isolated lateralized overgrowth
 - *Documents:* [Isolated lateralized overgrowth and the need for tumor screening: A clinical practice resource…](https://doi.org/10.1016/j.gim.2025.101480) (2025)
 - <sub>`geneti-279`, reviewed by an AI specialist</sub>
+
+**🟦 Which old negative exomes should be reanalyzed first?**
+
+- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Reanalyze this month / Put in the yearly batch / Ask for updated findings first
+- *It depends on:* years since last analysis, new symptoms, strength of suspicion, young or pregnant family member, new gene discoveries, data still stored
+- *AI today:* Early research
+- *Guidance to check:* ACMG: reevaluation and reanalysis of genomic tests
+- <sub>`geneti-364`, draft</sub>
 
 </details>
 
@@ -2533,7 +2905,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start yearly breast screening early in a woman with neurofibromatosis type 1?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Yearly mammogram from about age 30 / Mammogram with breast MRI / Average-risk screening age
 - *It depends on:* age, breast nerve tumors that hide the image, family breast cancer, other gene variants, pregnancy, MRI access and contrast safety
 - *AI today:* Early research
@@ -2543,7 +2915,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Send an NF1 gene test or wait and watch in a child with only cafe-au-lait spots?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* NF1 and SPRED1 gene test now / Yearly skin and eye checks / Examine parents and slit lamp first
 - *It depends on:* number and size of spots, age, parents' skin and eyes, freckling, eye examination, development, family wish for certainty
 - *AI today:* Early research
@@ -2553,7 +2925,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which next step for a growing or painful nerve tumor in a person with neurofibromatosis?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI and PET, then targeted needle biopsy / Remove it whole at a sarcoma center / Early repeat MRI when signs are mild
 - *It depends on:* night or constant pain, growth rate, new weakness, size and depth, past radiation, MRI diffusion pattern
 - *AI today:* Early research
@@ -2563,7 +2935,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat a plexiform tumor with a MEK inhibitor, surgery or observation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* MEK inhibitor / Surgery / Observe with MRI / Biopsy for malignancy
 - *It depends on:* symptoms, growth rate, tumor location, cancer warning signs, age, heart and eye status
 - *AI today:* Early research
@@ -2579,7 +2951,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Act on a gene finding from newborn genome screening when the baby looks well?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Confirm with a matching blood or enzyme test now / Start safe prevention while confirming / Follow with set triggers / Review the variant evidence first
 - *It depends on:* variant class, usual age at onset, matching blood or enzyme test, treatment that works before symptoms, family history, parents' consent and wishes
 - *AI today:* Early research
@@ -2593,7 +2965,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which step when a family cannot be reached after an urgent abnormal newborn screen?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Call every contact again with an interpreter / Same-day home visit by public health staff / Ask police for a welfare check tonight
 - *It depends on:* condition flagged, baby's age, hours since first call, birth hospital and doctor contacts, language needs, home address known
 - *AI today:* Human judgment
@@ -2603,11 +2975,71 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Newborn screening logistics</b> (6)</summary>
+
+**🔺 What to do when parents refuse the newborn blood spot screen?**
+
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Discuss and offer destruction of leftovers / Record refusal and plan sickness advice / Return to it at the first visit
+- *It depends on:* reason for refusal, state law, family history, worry about stored samples, baby's feeding and health, home birth
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: newborn screening; ACMG: newborn screening
+- <sub>`geneti-388`, draft</sub>
+
+**🔺 Which abnormal newborn screens get phoned out first this morning?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Call now for same-day assessment / Call today with a repeat in days / Letter and repeat card
+- *It depends on:* condition flagged, size of the abnormal value, baby's age, baby at home or in hospital, feeding, weekend cover
+- *AI today:* Early research
+- *Guidance to check:* ACMG: newborn screening action sheets; APHL: newborn screening
+- <sub>`geneti-385`, draft</sub>
+
+**🟡 Take the newborn screening card before a transfusion, transfer or early discharge?**
+
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Take it now and repeat later / Wait until the usual time / Hand over in writing to the next unit
+- *It depends on:* hours since birth, time of transfusion or transfer, feeding started, unit receiving the baby, state rules for repeats
+- *AI today:* Early research
+- *Guidance to check:* CLSI: newborn screening sample collection; APHL: newborn screening
+- <sub>`geneti-382`, draft</sub>
+
+**🟡 Test a poorly filled or late newborn screening card, or ask for a new one?**
+
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Test and report / Test what is valid and request a repeat / Reject and call for a new card today
+- *It depends on:* spots filled, layering or clots, days in transit, baby's age at sampling, baby's health, conditions affected
+- *AI today:* Early research
+- *Guidance to check:* CLSI: newborn screening sample collection; APHL: newborn screening
+- <sub>`geneti-383`, draft</sub>
+
+**🔺 Run a second-tier test first, or call the family straight away?**
+
+- *When:* Diagnose · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Call now and run the second test alongside / Run the second test first / Ask for a repeat card
+- *It depends on:* condition and speed of harm, size of the abnormal value, second-tier turnaround, baby's age, birth weight, false alarm rate
+- *AI today:* Early research
+- *Guidance to check:* APHL: newborn screening; ACMG: newborn screening action sheets
+- <sub>`geneti-386`, draft</sub>
+
+**🟡 Send newborn screening cards by courier today, or hold for the next batch?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Courier today / Next morning pickup / Overnight mail / Hand-carry for a sick baby
+- *It depends on:* hours since collection, weekend or holiday, laboratory opening days, any sick baby, weather, distance
+- *AI today:* Early research
+- *Guidance to check:* APHL: newborn screening; HRSA: newborn screening timeliness
+- *Documents:* [Newborn screening timeliness quality improvement initiative: Impact of national…](https://doi.org/10.1371/journal.pone.0231050) (2020)
+- <sub>`geneti-384`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>NF2-related schwannomatosis</b> (1)</summary>
 
 **🔺 Try bevacizumab, surgery or watching when hearing fades from both-side ear nerve tumors?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bevacizumab or a drug trial / Watch with hearing tests and MRI / Hearing-sparing surgery or decompression / Radiosurgery for a growing tumor
 - *It depends on:* word recognition score, tumor growth and size, brainstem pressure, other ear's hearing, kidney function and blood pressure, pregnancy plans
 - *AI today:* Early research
@@ -2622,7 +3054,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test for Niemann-Pick type C in newborn jaundice with a large spleen, or in unexplained adult psychosis?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood biomarker first / NPC1 and NPC2 gene test / Broad gene panel or exome / Continue standard workup
 - *It depends on:* vertical eye movement, spleen size, clumsiness, sudden loss of muscle tone with laughter, liver tests, cognitive decline
 - *AI today:* Validated tools
@@ -2632,7 +3064,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose arimoclomol with miglustat, levacetylleucine or miglustat alone for neurologic Niemann-Pick type C?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Arimoclomol with miglustat / Levacetylleucine alone or added to miglustat / Miglustat alone / Supportive care without a drug
 - *It depends on:* age and weight, neurologic signs, swallowing, kidney function, pregnancy potential, current miglustat use
 - *AI today:* Early research
@@ -2642,7 +3074,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Place a feeding tube when swallowing worsens in Niemann-Pick type C?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change food texture and posture / Place a stomach feeding tube / Careful hand feeding for comfort
 - *It depends on:* swallow X-ray result, weight trend, chest infections, meal length, anesthetic risk, patient and family goals
 - *AI today:* Early research
@@ -2657,7 +3089,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which bleeding tests before surgery in a person with Noonan syndrome?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood count and clotting times only / Add clotting factor levels and platelet function / Hematology review before a booking date
 - *It depends on:* past bruising or bleeding, size of operation, platelet count, clotting times, aspirin or valproate use, earlier surgery without bleeding
 - *AI today:* Early research
@@ -2666,7 +3098,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Try trametinib for severe heart muscle thickening in an infant with Noonan syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta blocker and close follow-up / Off-label trametinib at an expert center / Surgery to relieve blockage / Transplant assessment
 - *It depends on:* gene variant, outflow blockage and heart failure, lung pressure, response to a beta blocker, age, transplant or surgery options
 - *AI today:* Early research
@@ -2681,7 +3113,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Read a high propionylcarnitine newborn screen as an organic acid disorder or as low vitamin B12?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as organic acid disorder and admit / Test mother and baby for low B12 / Repeat screen with safety advice
 - *It depends on:* acylcarnitine ratios, urine methylmalonic acid, homocysteine, mother's B12 and diet, feeding and alertness, blood gas
 - *AI today:* Validated tools
@@ -2691,7 +3123,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Read bleeding over the brain as glutaric aciduria or possible abuse in a baby?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report to child protection and send metabolic and gene tests together / Report and do the full injury workup, adding metabolic tests if the scan pattern fits / Report and hold the final opinion until metabolic results return
 - *It depends on:* newborn screen result, head size and brain MRI pattern, retinal bleeding, other fractures or bruises, injury history, movement disorder
 - *AI today:* Early research
@@ -2701,7 +3133,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose liver, kidney or combined transplant in methylmalonic acidemia with falling kidney function?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Combined liver and kidney / Liver alone / Kidney alone / Continue medical treatment
 - *It depends on:* enzyme subtype, B12 response, crisis frequency, eGFR trend, heart function, neurologic state
 - *AI today:* Early research
@@ -2711,7 +3143,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer for liver transplant when heart muscle weakens in propionic acidemia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for liver transplant now / Heart failure drugs and tighter metabolic control, then review / Joint heart and liver transplant assessment / Comfort-focused care
 - *It depends on:* ejection fraction and trend, QT interval, crisis frequency, neurologic state, response to heart drugs, fitness for anesthesia
 - *AI today:* Early research
@@ -2721,7 +3153,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Dialyze or use leucine-free feeds for a leucine crisis in maple syrup urine disease?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leucine-free feeds with extra isoleucine and valine / Leucine-free intravenous nutrition with insulin / Dialysis now then leucine-free nutrition
 - *It depends on:* leucine level and trend, alertness and vomiting, signs of brain swelling, sodium, age, whether feeds are tolerated
 - *AI today:* Early research
@@ -2731,7 +3163,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give carglumic acid at once for high ammonia in a newborn with a suspected organic acid disorder?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give now with glucose and carnitine while tests run / Glucose and carnitine first, add it if ammonia stays high / Go to dialysis without waiting for a drug response
 - *It depends on:* ammonia level and rate of rise, blood gas and ketones, alertness, drug in stock, time to dialysis center, response to glucose and carnitine
 - *AI today:* Early research
@@ -2746,7 +3178,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Seek expanded access to an unapproved drug, or steer toward a clinical trial?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Enroll in a trial / Request expanded access / Request under Right to Try law / Continue approved care
 - *It depends on:* country, trial eligibility, speed of decline, approved options, safety data so far, company willingness, travel burden
 - *AI today:* Early research
@@ -2755,7 +3187,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Appeal, switch or use a manufacturer supply when insurance denies a rare disease drug?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent appeal with specialist call / External review / Manufacturer bridge supply / Switch to a covered drug
 - *It depends on:* denial reason, harm from delay, labeled use or not, alternatives tried, plan type, appeal deadline
 - *AI today:* Early research
@@ -2764,7 +3196,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop a costly rare disease drug when benefit is unclear at review?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Stop with a review plan / Continue for a fixed period / Change dose or drug
 - *It depends on:* agreed goals and results, time on drug, expected course untreated, side effects, patient and family view
 - *AI today:* Early research
@@ -2778,7 +3210,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Investigate brittle bone disease alongside a child protection report in an infant with several fractures?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report and send gene test / Report without gene test when injuries are clearly inflicted / Report and ask a bone specialist before the final opinion
 - *It depends on:* fracture type and age, injury history, blue sclera, bone density on x-ray, family history, bruising or head injury
 - *AI today:* Early research
@@ -2788,7 +3220,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start a bisphosphonate in a child with osteogenesis imperfecta?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start intravenous infusions / Watch with therapy and yearly spine x-ray in mild disease / Correct vitamin D and calcium, then start
 - *It depends on:* long bone breaks per year, spine compression on x-ray, bone pain, severity type, vitamin D and calcium, planned bone surgery or dental work
 - *AI today:* Early research
@@ -2802,7 +3234,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start thyroid ultrasound in childhood in a child with a PTEN variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start ultrasound in childhood and repeat on schedule / Neck examination only until the teens / Ultrasound only for a lump
 - *It depends on:* age, neck lump, thyroid test results, family thyroid cancer, developmental needs, access to pediatric thyroid care
 - *AI today:* Early research
@@ -2812,7 +3244,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Order a chest CT in a well infant who carries a DICER1 variant?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* One low-dose chest CT in infancy / Chest x-rays on schedule / Test the at-risk infant's gene first / CT now for any symptom or cyst
 - *It depends on:* age in months, prenatal lung findings, chest x-ray, breathing symptoms, gene result confirmed, sedation risk
 - *AI today:* Early research
@@ -2822,7 +3254,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test relatives for the family leukemia gene before one donates stem cells?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test relatives and use only those without the variant / Choose an unrelated donor / Use another alternative donor when time is short
 - *It depends on:* gene such as DDX41 or RUNX1, urgency of transplant, unrelated donor match, donor blood counts, donor's consent to learn the result
 - *AI today:* Early research
@@ -2832,7 +3264,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Operate promptly on a small kidney tumor in a person with a fumarate hydratase variant?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove the tumor promptly with wide margins / Biopsy first / Repeat MRI in weeks when the lesion is doubtful
 - *It depends on:* solid or cystic mass, size, spread on scans, one or two kidneys, eGFR, variant class
 - *AI today:* Early research
@@ -2842,7 +3274,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Watch or remove kidney tumors in Birt-Hogg-Dube or inherited papillary kidney cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat MRI until the size threshold / Kidney-sparing surgery now / Ablation when surgery is risky
 - *It depends on:* gene involved, largest solid tumor size, growth rate, tumor number in both kidneys, eGFR, past kidney surgery
 - *AI today:* Early research
@@ -2857,7 +3289,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test a healthy adult relative for a family ALS gene change?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Counsel then test / Join a research program with or without learning the result / Wait and revisit later
 - *It depends on:* which gene and how often carriers fall ill, reason for asking, mood and support, insurance position, trial access, children planned
 - *AI today:* Human judgment
@@ -2866,7 +3298,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order a muscular dystrophy gene panel when presumed myositis fails to improve on treatment?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel now and pause escalation / Review or repeat biopsy first / Genome or repeat-size test when the panel is negative
 - *It depends on:* age at onset, family history, no rash or antibody, weakness pattern, muscle MRI, biopsy staining, time on treatment
 - *AI today:* Early research
@@ -2876,7 +3308,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give vincristine to a patient with cancer and known or suspected Charcot-Marie-Tooth disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Use a regimen without vincristine / Test for the gene before the first dose if the cancer can wait / Give it with close nerve checks once the nerve-insulation type is ruled out
 - *It depends on:* gene result and nerve test type, family history, foot shape and reflexes, cancer type and cure chance, other regimens, earlier vincristine effects
 - *AI today:* Early research
@@ -2890,7 +3322,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Advise delaying conception until phenylalanine is controlled in a woman with phenylketonuria?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Delay with contraception and diet restart / Try to conceive now with close checks / Urgent control if already pregnant
 - *It depends on:* recent phenylalanine levels, current drug, diet adherence, contraception, already pregnant or not, access to metabolic clinic
 - *AI today:* Early research
@@ -2900,7 +3332,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Admit a woman with phenylketonuria who is newly pregnant with a high phenylalanine level?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Admit to restart diet and formula / Same-day clinic with twice-weekly levels / Add sapropterin if a known responder
 - *It depends on:* phenylalanine level, weeks of pregnancy, vomiting, formula at hand, past response to sapropterin, home test access
 - *AI today:* Early research
@@ -2910,7 +3342,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Add a cofactor-type drug or enzyme injections when phenylalanine stays high on diet?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Timed trial of sapropterin or sepiapterin / Start pegvaliase from age 12 / Intensify diet support
 - *It depends on:* phenylalanine level against target, age, gene variants, past response to a drug trial, diet adherence, past anaphylaxis
 - *AI today:* Early research
@@ -2920,7 +3352,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Restart treatment in an adult who left the phenylketonuria diet years ago and feels well?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return to diet with formula / Drug or enzyme treatment with a freer diet / Yearly checks without treatment
 - *It depends on:* current phenylalanine, attention and mood, pregnancy potential, walking or vision change, vitamin B12, willingness and food costs
 - *AI today:* Human judgment
@@ -2930,7 +3362,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start diet treatment in a newborn whose blood phenylalanine is only mildly raised?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start diet now / Recheck weekly on normal feeds / Try a cofactor drug first
 - *It depends on:* phenylalanine level and trend, age at sample, protein intake, gene variants, cofactor disorder tests, family capacity
 - *AI today:* Early research
@@ -2940,7 +3372,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Restart pegvaliase after a severe reaction or lasting joint pain?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart at a lower dose under observation / Hold and rebuild slowly / Stop and use diet or a cofactor drug
 - *It depends on:* reaction severity and timing, blood pressure, epinephrine used, dose step, phenylalanine response so far, premedication use
 - *AI today:* Early research
@@ -2954,7 +3386,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start enzyme on the enzyme result alone in a baby with a thick heart and low muscle tone?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now while gene and CRIM results are pending / Wait days for gene confirmation / Look for another cause of the thick heart first
 - *It depends on:* enzyme activity, heart wall thickness and pumping, urine glucose tetrasaccharide, breathing and feeding, CRIM result time, other cause of a thick heart
 - *AI today:* Early research
@@ -2963,7 +3395,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start enzyme treatment in a well baby found by screening to have late-onset Pompe disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start treatment / Monitor with set triggers / Repeat specialist motor assessment soon / Reclassify as carrier or pseudodeficiency
 - *It depends on:* genotype and pseudodeficiency alleles, creatine kinase, urine glucose tetrasaccharide, motor assessment, heart ultrasound, family preference
 - *AI today:* Early research
@@ -2972,7 +3404,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start night breathing support in Pompe disease before daytime breathing failure appears?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start night support / Sleep study or carbon dioxide test first / Repeat lung function soon / Add cough assistance only
 - *It depends on:* lying lung capacity, morning headache, overnight carbon dioxide, sleep study, cough strength, chest infections
 - *AI today:* Early research
@@ -2982,7 +3414,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give immune tolerance treatment before the first enzyme infusion in an infant with Pompe disease?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Enzyme plus tolerance treatment now / Enzyme now and add tolerance later / Enzyme alone with antibody checks
 - *It depends on:* CRIM status, genotype, age, infection, heart function, delay it would cause
 - *AI today:* Early research
@@ -2991,7 +3423,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use general anesthesia for a line or tube in an infant with Pompe disease and a very thick heart?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Numbing medicine with light sedation / General anesthesia with a heart anesthesia team / Use a small vein and delay until the heart improves
 - *It depends on:* heart wall thickness and outflow block, ejection fraction, rhythm on ECG, breathing support, urgency, weeks of enzyme treatment
 - *AI today:* Early research
@@ -3000,7 +3432,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Raise the enzyme dose when a child with infantile Pompe disease loses strength on treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Give a higher or more frequent dose / Switch to a newer enzyme / Treat high antibodies first / Keep the dose and add breathing and therapy support
 - *It depends on:* antibody level, motor score trend, current dose and product, creatine kinase, breathing at night, missed infusions
 - *AI today:* Early research
@@ -3009,7 +3441,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Switch to a newer enzyme product when an adult with late-onset Pompe disease declines on treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Check antibodies and missed doses then stay / Switch to avalglucosidase alfa / Switch to cipaglucosidase alfa with miglustat / Stop enzyme and give breathing and mobility support
 - *It depends on:* upright and lying lung capacity, walking distance trend, time on current product, antibody level, weight, pregnancy plans
 - *AI today:* Early research
@@ -3023,7 +3455,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Confirm the embryo test result with placental sampling or amniocentesis once pregnant?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Placental sampling / Amniocentesis / Fetal DNA blood screen and ultrasound / Test the baby after birth
 - *It depends on:* single gene or chromosome number test, laboratory error rate, weeks of pregnancy, ultrasound findings, miscarriage fear, treatment needed at birth
 - *AI today:* Early research
@@ -3032,7 +3464,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Transfer an embryo reported as mosaic, or start another cycle?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Transfer after counseling / Start another cycle / Re-biopsy embryo / Keep frozen for later
 - *It depends on:* chromosome involved, mosaic level, number of other embryos, maternal age, past failed cycles, willingness for prenatal testing
 - *AI today:* Early research
@@ -3041,7 +3473,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose embryo testing or natural conception when a partner carries a balanced chromosome rearrangement?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Conceive naturally with fetal testing offered / Fertility treatment with embryo testing / Donor egg or sperm
 - *It depends on:* type of rearrangement, past losses or affected child, live births, maternal age and egg reserve, cost, views on ending a pregnancy
 - *AI today:* Early research
@@ -3051,7 +3483,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose embryo testing or natural conception with prenatal testing when both partners are carriers?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Fertility treatment with embryo testing / Conceive and test in pregnancy / Donor egg or sperm / Conceive without testing
 - *It depends on:* condition severity, maternal age, ovarian reserve, cost and coverage, views on termination, exact variants known
 - *AI today:* Human judgment
@@ -3060,7 +3492,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Pick an embryo by a polygenic disease risk score when parents ask?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Do not offer and explain the limits / Offer standard single-gene testing only / Use within a research study
 - *It depends on:* single-gene risk in the family, disease scored, ancestry match, number of embryos, size of expected benefit, parents' understanding
 - *AI today:* Early research
@@ -3075,7 +3507,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start care planning while a young person with a progressive genetic disease is still stable?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Start now with a palliative care team / Agree a milestone that starts the talk / Follow the patient's lead and ask at each visit
 - *It depends on:* expected course for this gene, heart and lung trend, recent hospital stays, ability to take part in decisions, planned surgery, family readiness
 - *AI today:* Human judgment
@@ -3085,11 +3517,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Rare disease clinic days</b> (1)</summary>
+
+**🟦 Book the yearly scans and specialist visits on one day, or spread them out?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* One combined day / Two short days / Local tests first and one specialist day
+- *It depends on:* travel distance, number of visits, sedation needed, stamina, school or work, results needed before others
+- *AI today:* Early research
+- *Guidance to check:* AAP: care coordination for children with special health care needs; Local policy
+- <sub>`geneti-399`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Recurrent pregnancy loss genetics</b> (1)</summary>
 
 **🟡 Trust a normal female chromosome result from miscarriage tissue, or check for the mother's own cells?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Microarray with comparison to the mother's sample / Accept the result / Test parents' chromosomes instead
 - *It depends on:* test method, mother's sample available for comparison, how tissue was collected, number of losses, plans for next pregnancy
 - *AI today:* Early research
@@ -3104,7 +3550,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer an exon-skipping drug to a boy with Duchenne muscular dystrophy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Offer matched exon-skipping drug with steroids / Continue steroids, with or without givinostat / Refer to a trial / Discuss gene therapy first if still walking
 - *It depends on:* exact deletion and reading frame, walking ability, age, kidney function, infusion access, gene therapy plans, strength of benefit evidence
 - *AI today:* Early research
@@ -3119,7 +3565,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Report medically actionable findings unrelated to the reason for an exome test?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report with counseling / Do not look or report / Report after renewed consent
 - *It depends on:* consent choice, age, gene and variant class, family history, effect on relatives, insurance concerns
 - *AI today:* Human judgment
@@ -3129,7 +3575,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Use a polygenic risk score to change screening or treatment in a healthy adult?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Use standard risk factors only / Combine the score with a validated risk model / Refer for genetic counseling and single-gene testing
 - *It depends on:* disease scored, match between the person's ancestry and the score's data, standard risk estimate, family history, single-gene test result, action planned
 - *AI today:* Validated tools
@@ -3139,7 +3585,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start full gene-based checks in a healthy adult found by population DNA screening, or a baseline check only?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Confirm in a clinical laboratory and refer to a specialist clinic / Baseline organ checks then decide / Full gene-based surveillance now / Reassess the variant evidence first
 - *It depends on:* gene and variant class, clinical laboratory confirmation, family history, age, past screening results, usual risk when found by chance
 - *AI today:* Early research
@@ -3153,7 +3599,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Isolate the baby and stop live vaccine and breast milk after an abnormal newborn immune screen?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent immunology admission with isolation, no live vaccine and milk held if mother has CMV / Home isolation with the same precautions and same-week tests / Repeat sample only
 - *It depends on:* T-cell marker level, prematurity, infection signs, lymphocyte count, mother's CMV status, repeat result
 - *AI today:* Early research
@@ -3167,7 +3613,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Advise for or against pregnancy, including with a donor egg, in a woman with Turner syndrome?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Go ahead with a heart and pregnancy team / Treat the aorta or blood pressure first / Advise against and discuss surrogacy or adoption
 - *It depends on:* aortic size for height, two-leaf valve or narrowing, blood pressure, past dissection or surgery, scan within two years, kidney and liver function
 - *AI today:* Validated tools
@@ -3177,7 +3623,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Order heart MRI under anesthesia now, or wait, in a young girl with Turner syndrome?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait for MRI without anesthesia after a full normal echo / MRI now / ECG-timed CT instead
 - *It depends on:* echo quality and result, two-leaf aortic valve or narrowing, blood pressure, symptoms, age and ability to lie still, planned surgery
 - *AI today:* Early research
@@ -3187,7 +3633,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start estrogen at 11 to 12, or wait, in a girl with Turner syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start low-dose estrogen patches / Repeat hormone tests while puberty may start alone / Refer for egg freezing advice before starting
 - *It depends on:* repeated follicle-stimulating hormone level, any breast growth, height and growth left, growth hormone use, liver tests, girl's own wishes
 - *AI today:* Early research
@@ -3197,7 +3643,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Try to retrieve sperm now or later in a young man with Klinefelter syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Semen test and storage first / Surgical sperm retrieval now / Wait until he wants children / Donor sperm or adoption
 - *It depends on:* age, sperm in semen, testosterone use, hormone levels, partner and family plans, maturity and wishes
 - *AI today:* Early research
@@ -3212,7 +3658,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Remove blood or give low-dose hydroxychloroquine for porphyria cutanea tarda?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Blood removal / Low-dose hydroxychloroquine / Treat hepatitis C first when present / Stop alcohol and estrogen and watch
 - *It depends on:* ferritin and iron saturation, HFE result, hepatitis C and HIV, anemia, G6PD, eye disease, advanced liver scarring
 - *AI today:* Early research
@@ -3221,7 +3667,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start afamelanotide implants or rely on sun protection in an adult with protoporphyria?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Afamelanotide implants / Sun protection and vitamin D only / Refer to a trial of an oral drug
 - *It depends on:* minutes of light tolerated, work and daily limits, liver tests, moles or melanoma history, travel for implants, pregnancy plans
 - *AI today:* Early research
@@ -3235,7 +3681,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat now or watch when newborn screening finds spinal muscular atrophy with four or more SMN2 copies?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Treat now / Monitor with set triggers / Repeat copy number in another laboratory
 - *It depends on:* SMN2 copy number and its accuracy, motor examination, nerve response size, sibling course, family preference
 - *AI today:* Early research
@@ -3245,7 +3691,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Treat or give comfort care to a baby born already weak and on a ventilator from spinal muscular atrophy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Start an SMN-raising drug as a time-limited trial / Comfort care / Continue breathing support while parents meet specialists
 - *It depends on:* SMN2 copy number, joint contractures, breathing need, heart defects, nerve response size, parents' goals
 - *AI today:* Human judgment
@@ -3255,7 +3701,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which way to keep treating spinal muscular atrophy when a fused spine makes injections hard?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch to risdiplam / Continue nusinersen with image guidance or an implanted port / Gene therapy given into the spinal fluid if eligible / Pause with set strength checks
 - *It depends on:* spine anatomy and hardware, response to nusinersen so far, age and weight, liver function, pregnancy plans, vector antibodies
 - *AI today:* Early research
@@ -3266,11 +3712,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Stored newborn samples</b> (1)</summary>
+
+**🟡 Ask the state for the stored newborn blood spot to settle a late diagnosis?**
+
+- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *Options:* Request the stored spot / Test a fresh sample / Accept no proof and treat on signs
+- *It depends on:* child's age, state storage time, question asked, parental consent, other sample options, child alive or dead
+- *AI today:* Early research
+- *Guidance to check:* APHL: newborn screening; HRSA: residual newborn blood spots
+- <sub>`geneti-387`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Sudden death in the young</b> (1)</summary>
 
 **🔺 Send a genetic sample after a sudden unexplained death in a young person?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Post-mortem gene panel / Store DNA only / Test living relatives clinically first
 - *It depends on:* autopsy findings, circumstances of death, family history, stored tissue, coroner authority, next of kin wishes
 - *AI today:* Early research
@@ -3285,7 +3745,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Refer a person with several unexplained problems to genetics, or finish the specialty workup first?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer to genetics now / Order a gene test and refer in parallel / Complete targeted workup first
 - *It depends on:* number of organ systems involved, age at onset, family history, unusual facial or body features, regression, tests already done
 - *AI today:* Early research
@@ -3295,11 +3755,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Talking to children about genetics</b> (1)</summary>
+
+**🔺 Tell a child about their genetic diagnosis now, and how much?**
+
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Share simple facts now / Plan small steps over visits / Coach the parents to tell first
+- *It depends on:* age and understanding, questions asked, visible signs or treatment, parents' views, effect on school, sibling knowledge
+- *AI today:* Human judgment
+- *Guidance to check:* AAP: disclosure of illness to children; NSGC: counseling of minors
+- <sub>`geneti-379`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Transition to adult care</b> (2)</summary>
 
 **🔺 Move a young adult with a rare disease to adult care now, or delay the handover?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer now / Delay with a set date / Run joint pediatric and adult visits
 - *It depends on:* age, readiness score, disease stability, adult specialist available, insurance change date, learning disability
 - *AI today:* Validated tools
@@ -3308,7 +3782,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Support guardianship or supported decision-making when a young person with a rare disease turns 18?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Supported decision-making / Health care proxy / Limited guardianship / Full guardianship
 - *It depends on:* capacity for each type of decision, communication aids, family views, state or provincial law, safeguarding concerns, own wishes
 - *AI today:* Human judgment
@@ -3322,7 +3796,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start yearly nerve and heart checks now in a healthy carrier of a TTR variant?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Baseline tests now then yearly / Start about ten years before family onset / Teach symptoms and test only if they appear
 - *It depends on:* variant type, age, earliest age at onset in the family, carpal tunnel or stomach symptoms, baseline heart and nerve tests
 - *AI today:* Early research
@@ -3331,7 +3805,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start a gene silencer or a stabilizer in a carrier of a TTR variant with early nerve or heart signs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Gene silencer / Stabilizer / Monitor with yearly nerve and heart checks / Refer for liver or heart transplant assessment
 - *It depends on:* variant, nerve conduction and symptoms, heart imaging and biomarkers, age against family onset, pregnancy plans, drug access
 - *AI today:* Early research
@@ -3341,7 +3815,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Switch or combine drugs when nerve disease worsens on a transthyretin stabilizer?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch to a gene silencer / Add a silencer to the stabilizer / Look for another nerve disease / Continue and recheck soon
 - *It depends on:* nerve score trend, time on drug, missed doses, heart involvement, vitamin A level, earlier liver transplant, payer rules
 - *AI today:* Early research
@@ -3356,7 +3830,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Test cholestanol in a young person with early cataracts, lasting diarrhea or tendon lumps?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood cholestanol now / CYP27A1 gene test or wider panel / Look for commoner causes of each problem first
 - *It depends on:* age at cataract, diarrhea since infancy, tendon lumps with normal cholesterol, learning or walking decline, newborn jaundice, relatives affected
 - *AI today:* Early research
@@ -3365,7 +3839,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Give biotin and thiamine at once to a child with sudden confusion and deep brain changes on MRI?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give both vitamins now and send the SLC19A3 test / Vitamins with brain infection treatment until excluded / Wait for the gene result
 - *It depends on:* MRI pattern in the deep brain on both sides, seizures or stiffness, recent fever, lactate, related parents or affected sibling, infection signs
 - *AI today:* Early research
@@ -3374,7 +3848,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start copper histidinate before gene results in a baby boy with possible Menkes disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start now while the gene test runs / Urgent catecholamine and gene tests first / Supportive care when brain damage is advanced
 - *It depends on:* age in weeks, affected male relative, blood catecholamine pattern, copper and ceruloplasmin for age, seizures, kinked hair or low tone
 - *AI today:* Early research
@@ -3384,7 +3858,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer gene therapy into the brain to a child with AADC deficiency?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gene therapy at an approved center / Dopamine-type drugs and vitamin B6 / Wait until the skull is mature enough / Supportive care
 - *It depends on:* gene and enzyme result, age and skull maturity, movement level, vector antibody level, anesthetic risk, response to dopamine-type drugs
 - *AI today:* Early research
@@ -3399,7 +3873,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Do a fasting spinal tap or gene test first when a glucose transport disorder is suspected?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Fasting spinal tap with paired blood glucose / SLC2A1 or epilepsy gene panel / Both together, with ketogenic diet started early
 - *It depends on:* seizure type and age at onset, spells of abnormal eye or limb movement, meal effect, anesthetic risk, gene test turnaround, other reasons for a spinal tap
 - *AI today:* Early research
@@ -3409,7 +3883,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Add a low-lysine diet to pyridoxine in a child with proven pyridoxine-dependent epilepsy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pyridoxine plus low-lysine diet and arginine / Pyridoxine plus arginine without the diet / Pyridoxine alone with follow-up
 - *It depends on:* age at diagnosis, development, seizure control, lysine metabolite levels, nutrition and growth, family capacity for the diet
 - *AI today:* Early research
@@ -3424,7 +3898,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Offer heart surgery and intensive care, or comfort-focused care, to a newborn with trisomy 18 or 13?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Comfort-focused care / Feeding and breathing support without heart surgery / Time-limited intensive care with agreed review / Heart surgery with full support
 - *It depends on:* full or mosaic trisomy, heart defect type, breathing and feeding, other anomalies, parents' goals, surgical team experience
 - *AI today:* Human judgment
@@ -3434,7 +3908,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Screen a longer-surviving child with trisomy 18 or 13 for liver and kidney tumors?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Ultrasound with alpha-fetoprotein on schedule / Ultrasound only / No screening because goals are comfort
 - *It depends on:* age, full or mosaic form, liver ultrasound result, overall health, family goals, whether treatment would be wanted
 - *AI today:* Early research
@@ -3448,7 +3922,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start vigabatrin for an abnormal EEG before any seizure in a baby with tuberous sclerosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start vigabatrin now / Repeat EEG often and start at the first seizure / Repeat EEG soon to confirm the change
 - *It depends on:* EEG change on serial records, age, TSC2 variant, eye check access, development, parents able to spot spasms
 - *AI today:* Early research
@@ -3458,7 +3932,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use an mTOR drug, surgery or watching for a heart tumor in a newborn with tuberous sclerosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with repeat echo / mTOR drug with level checks / Surgery / Keep the duct open while the team decides
 - *It depends on:* blood flow blocked in or out of the heart, rhythm problems, heart function, tumor number and site, infection risk, duct-dependent flow
 - *AI today:* Early research
@@ -3468,7 +3942,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Use everolimus or embolization for a growing or bleeding kidney tumor in tuberous sclerosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* mTOR drug with level checks / Embolization, then steroids for a bleeding tumor / Kidney-sparing surgery when cancer is suspected / Repeat MRI on schedule
 - *It depends on:* tumor size, growth rate, bleeding or blood pressure, small aneurysms in the tumor, kidney function, infection risk
 - *AI today:* Early research
@@ -3484,7 +3958,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Test for an inherited cause now, or store DNA, when a patient with cancer is close to death?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Collect blood or saliva and test now / Store DNA for the family / Test relatives directly later
 - *It depends on:* expected survival, tumor type and age, family history, relatives who would act, consent or proxy, treatment still possible
 - *AI today:* Human judgment
@@ -3493,7 +3967,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Send a blood test for an inherited variant when tumor sequencing finds a cancer gene change?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Refer for inherited gene test / Treat as tumor-only change / Test skin cells if blood is unreliable
 - *It depends on:* gene, variant fraction, tumor type, age, family history, chance of blood cell origin
 - *AI today:* Early research
@@ -3505,11 +3979,11 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
-<summary><b>Uncertain gene variant</b> (4)</summary>
+<summary><b>Uncertain gene variant</b> (5)</summary>
 
 **🟡 Order RNA testing, family testing or both to settle a suspected splicing variant?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* RNA test on blood or tissue / Test affected and unaffected relatives / RNA and family testing together / Wait for the laboratory's own review
 - *It depends on:* predicted splicing effect, whether the gene is active in blood, affected and unaffected relatives available, treatment decision waiting on the result, laboratory offering RNA tests
 - *AI today:* Early research
@@ -3518,7 +3992,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Act on a variant of uncertain significance, or treat the result as not explaining the illness?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Do not change care / Test parents or affected relatives / Order functional or enzyme test / Ask lab to reclassify
 - *It depends on:* population frequency, prediction scores, fit with symptoms, segregation in family, functional data, inheritance
 - *AI today:* Validated tools
@@ -3528,7 +4002,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Treat a low-fraction cancer gene variant in blood as inherited, or as a blood-cell clone?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Test cultured skin cells / Test parents or children for the variant / Refer to hematology for a blood-cell clone / Skin cell test and hematology referral together
 - *It depends on:* variant fraction, gene involved, age, past chemotherapy or radiation, blood counts, family cancer pattern, decision waiting on the result
 - *AI today:* Early research
@@ -3538,13 +4012,22 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Recontact a past patient when a laboratory changes a variant's classification?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Contact now and revise care / Raise at next visit / Ask lab to confirm first / File amended report without recontact
 - *It depends on:* old and new class, treatment based on old result, surgery planned or done, relatives tested, consent to recontact, contact details
 - *AI today:* Early research
 - *Guidance to check:* ACMG: patient recontact after genomic testing; CCMG: recontact for reinterpreted results
 - *Documents:* [Canadian College of Medical Geneticists: clinical practice advisory document - responsibility…](https://doi.org/10.1136/jmg-2024-110330) (2024)
 - <sub>`geneti-014`, reviewed by an AI specialist</sub>
+
+**🟡 Stop special screening when a laboratory downgrades the variant?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop and return to routine / Continue on family history / Ask for a second review
+- *It depends on:* new class and evidence, other laboratories' view, family history alone, surgery already done, patient's worry
+- *AI today:* Early research
+- *Guidance to check:* ACMG: variant reclassification and recontact; NCCN: genetic familial high-risk assessment
+- <sub>`geneti-371`, draft</sub>
 
 </details>
 
@@ -3553,7 +4036,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Apply to an undiagnosed disease program now, or finish local tests first?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Apply now / Reanalyze genome data and then apply / Refer to regional genetics center / Continue local follow-up
 - *It depends on:* exome or genome already done, objective findings, pace of decline, specialists already seen, ability to travel, records complete
 - *AI today:* Early research
@@ -3567,7 +4050,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Send an ammonia level now in an adult newly confused after childbirth, steroids or fasting?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Send ammonia now / Treat common causes first and send if no better / Send ammonia and call metabolic team before result
 - *It depends on:* level of alertness, breathing rate, blood gas, protein avoidance, liver disease, family history of infant death
 - *AI today:* Early research
@@ -3577,7 +4060,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Continue or stop intensive care for a newborn in long deep coma from very high ammonia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue full treatment toward transplant / Time-limited trial with a set review / Comfort care with family support
 - *It depends on:* highest ammonia, hours in coma, brain MRI and EEG, enzyme defect, chance of transplant, parents' wishes
 - *AI today:* Human judgment
@@ -3587,7 +4070,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Refer a child with a urea cycle disorder for early liver transplant, or continue diet and drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for transplant now / Continue medical treatment with set triggers / Refer to a gene therapy trial
 - *It depends on:* enzyme defect, number of ammonia crises, development, liver function, distance from specialist hospital, family preference
 - *AI today:* Early research
@@ -3597,7 +4080,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Stop protein and start ammonia-lowering drugs in a newborn before the enzyme defect is known?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start treatment now / Repeat ammonia first / Treat as sepsis and call metabolic team
 - *It depends on:* ammonia level, level of alertness, blood gas, glucose and ketones, sepsis risk, time to metabolic center
 - *AI today:* Early research
@@ -3607,7 +4090,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Which long-term ammonia-lowering drug for a person with a urea cycle disorder?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Glycerol phenylbutyrate / Sodium phenylbutyrate, plain or taste-masked / Carglumic acid when the defect responds to it / Diet and amino acid supplement alone in mild disease
 - *It depends on:* which enzyme defect, age and weight, taste and tube feeding, salt load tolerated, liver function, ammonia and glutamine trend
 - *AI today:* Early research
@@ -3617,7 +4100,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Restart protein now after a high ammonia crisis, or keep it stopped longer?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart a small amount now / Keep protein stopped and recheck soon / Give essential amino acids only
 - *It depends on:* hours without protein, ammonia trend, amino acid levels, calorie intake, scavenger drug use, alertness
 - *AI today:* Early research
@@ -3627,7 +4110,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start dialysis straight away for very high ammonia, or try scavenger drugs first?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Dialysis now / Scavenger drugs and recheck within hours / Transfer to metabolic center / Discuss comfort care
 - *It depends on:* ammonia level and rate of rise, coma depth, age, suspected enzyme defect, brain swelling signs, time to transfer
 - *AI today:* Early research
@@ -3637,7 +4120,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Which plan for birth and the weeks after in a woman who carries a urea cycle gene change?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Birth at a metabolic center with ammonia checks until weeks after / Local birth with a written emergency plan and set ammonia checks / Local birth with ammonia only if symptoms, when low risk is confirmed
 - *It depends on:* past confusion or protein avoidance, past ammonia levels, steroids planned, fetal sex and gene result, distance from metabolic center, nausea and food intake
 - *AI today:* Early research
@@ -3648,11 +4131,25 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 </details>
 
 <details>
+<summary><b>Variant sharing</b> (1)</summary>
+
+**🟡 Send this variant and the patient's findings to a public database?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Submit without personal details / Ask for consent first / Do not submit
+- *It depends on:* variant class, rare or known, consent wording, risk of identifying the person, data complete, already submitted
+- *AI today:* Early research
+- *Guidance to check:* ACMG: laboratory and clinical data sharing; NIH: ClinVar
+- <sub>`geneti-400`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Vascular Ehlers-Danlos syndrome</b> (5)</summary>
 
 **🔺 Get urgent CT angiography for new chest, belly or flank pain in vascular Ehlers-Danlos syndrome?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiography now with the surgical team told / Bedside ultrasound while CT is arranged when unstable / MR angiography when stable and pregnant or contrast is unsafe
 - *It depends on:* pain onset, blood pressure and pulse, known aneurysm, past rupture, pregnancy, kidney function, hemoglobin
 - *AI today:* Early research
@@ -3661,7 +4158,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Repair an enlarging artery aneurysm before it ruptures in vascular Ehlers-Danlos syndrome?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Blood pressure control with repeat imaging / Embolization or stent / Planned open repair at an expert center
 - *It depends on:* artery involved, size and growth, pain or leak, COL3A1 variant type, past rupture or dissection, surgical team experience
 - *AI today:* Early research
@@ -3671,7 +4168,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Advise for or against pregnancy in a woman with vascular Ehlers-Danlos syndrome?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Advise against and discuss surrogacy or adoption / Scan arteries first, then decide together / Go ahead with a specialist team and planned early birth
 - *It depends on:* COL3A1 variant type, past artery, bowel or uterine rupture, current artery scans, already pregnant or not, access to a specialist team, her wishes
 - *AI today:* Early research
@@ -3680,7 +4177,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Rejoin the bowel, form a stoma or remove the colon after a rupture in vascular Ehlers-Danlos syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove torn segment with stoma / Remove most of the colon with stoma or joined small bowel / Rejoin the bowel when small and clean
 - *It depends on:* site and number of tears, infection in belly, blood pressure, earlier bowel surgery, tissue quality, patient's view on a stoma
 - *AI today:* Early research
@@ -3689,7 +4186,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Start celiprolol through special access, use another drug, or none, in vascular Ehlers-Danlos syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Celiprolol by special import or trial / Another beta blocker or angiotensin blocker / Blood pressure control and imaging without a preventive drug
 - *It depends on:* variant type, past artery events, blood pressure and heart rate, asthma, access to unapproved drug, pregnancy
 - *AI today:* Early research
@@ -3703,7 +4200,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Repeat brain, spine, eye and adrenal checks before or during pregnancy in von Hippel-Lindau disease?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Full checks before conception / Eye check and metanephrines with MRI without contrast in pregnancy / Test only for new symptoms after a recent clear scan
 - *It depends on:* weeks of pregnancy, last scans, known brain or spine tumors, headache or balance signs, metanephrines, belzutifan use
 - *AI today:* Early research
@@ -3712,7 +4209,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Operate on a kidney tumor now, or keep watching, in von Hippel-Lindau disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Kidney-sparing surgery now / Repeat imaging on schedule / Ablation / Start belzutifan
 - *It depends on:* largest solid tumor size, growth rate, number of tumors, eGFR, past kidney surgery, other active tumors
 - *AI today:* Early research
@@ -3721,7 +4218,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Start belzutifan rather than surgery for tumors in the brain, pancreas or kidney?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Belzutifan / Surgery / Continued surveillance / Surgery first then belzutifan
 - *It depends on:* tumor sites and urgency, vision or nerve symptoms, hemoglobin, oxygen level, pregnancy plans, surgical risk
 - *AI today:* Early research
@@ -3731,7 +4228,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Hold, reduce or continue belzutifan when hemoglobin or oxygen level falls?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with closer checks / Hold until recovery, then restart lower / Transfuse and hold / Stop for good
 - *It depends on:* hemoglobin level and trend, oxygen level at rest and on effort, breathlessness, heart or lung disease, tumor response, interacting medicines
 - *AI today:* Early research
@@ -3746,7 +4243,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Move a young person with liver failure and hemolysis to a transplant center before copper tests return?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transfer now with copper tests sent / Call the transplant center and repeat labs within hours / Stay when liver function is stable and another cause is proven
 - *It depends on:* INR and bilirubin, confusion, low alkaline phosphatase for the bilirubin, direct antibody test, kidney injury, age
 - *AI today:* Validated tools
@@ -3756,7 +4253,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🟡 Do a liver biopsy when ceruloplasmin and urine copper are borderline for Wilson disease?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Gene test first / Liver biopsy with copper measurement / Repeat urine copper / Look for another liver disease
 - *It depends on:* ceruloplasmin, 24-hour urine copper, eye rings, ATP7B variants found, inflammation or estrogen use, neurologic signs
 - *AI today:* Validated tools
@@ -3766,7 +4263,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Choose penicillamine, trientine or zinc as first treatment for Wilson disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Trientine / Penicillamine / Zinc alone when liver injury is absent or mild / Chelator first then zinc, given at separate times
 - *It depends on:* liver injury severity, neurologic symptoms, symptom-free sibling or not, pregnancy, drug allergy, access and cost
 - *AI today:* Early research
@@ -3776,7 +4273,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 List for transplant now or try chelation with plasma exchange first in Wilson disease liver failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* List for transplant now / Chelation with plasma exchange while being assessed / Medical treatment with repeat scoring within hours
 - *It depends on:* bilirubin, INR, liver enzymes, white cell count and albumin, confusion, kidney function
 - *AI today:* Validated tools
@@ -3786,7 +4283,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Lower the copper-binding drug dose during pregnancy in a woman with stable Wilson disease?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Lower dose and monitor / Keep the same dose / Switch to zinc
 - *It depends on:* trimester, current drug, copper control before pregnancy, liver function, planned cesarean, breastfeeding plans
 - *AI today:* Early research
@@ -3796,7 +4293,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Change treatment when tremor or speech worsens soon after starting a copper-binding drug?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Slow or lower the dose / Switch drug / Continue and reassess / Look for another cause
 - *It depends on:* weeks since start, dose increase speed, urine copper, non-ceruloplasmin copper, missed doses, other drugs
 - *AI today:* Early research
@@ -3806,7 +4303,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 **🔺 Cut Wilson treatment when blood counts fall or numb feet appear years into therapy?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lower the dose and recheck copper / Pause briefly for clear copper lack / Keep the dose and look for another cause
 - *It depends on:* urine copper on treatment, non-ceruloplasmin copper, neutrophils and hemoglobin, zinc use, liver tests, missed doses
 - *AI today:* Early research
@@ -3818,10 +4315,10 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 
 ## Documents behind this page
 
-207 of 348 decisions name a document. When one of these changes, the decisions that use it need another look.
+208 of 392 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 133 documents</summary>
+<summary>See all 134 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
@@ -3926,6 +4423,7 @@ AI could help a physician with 324 of these. The other 24 rest on human judgment
 | [Medical guidelines for fibrodysplasia ossificans progressiva](https://doi.org/10.1093/jbmrpl/ziaf150) (2025) | International Clinical Council on FOP | 1 | AI read the summary |
 | [Minimal Criteria to Screen for Wilson Disease: A Delphi Consensus in the United States](https://doi.org/10.1155/ijh/5525442) (2025) | US Delphi panel | 1 | AI read the summary |
 | [Mucopolysaccharidosis Type II Screening, Diagnosis, and Management: A Literature Review and Practical Recommendations for Newborn Screening Programs and Health Care Providers to Support Families and Improve Outcomes](https://doi.org/10.3390/ijns12030066) (2026) | US newborn screening expert panel | 1 | AI read the summary |
+| [Newborn screening timeliness quality improvement initiative: Impact of national recommendations and data repository](https://doi.org/10.1371/journal.pone.0231050) (2020) | PLoS One (US screening programs) | 1 | AI read the summary |
 | [Noninvasive prenatal screening (NIPS) for fetal chromosome abnormalities in a general-risk population: An evidence-based clinical guideline of the American College of Medical Genetics and Genomics (ACMG)](https://doi.org/10.1016/j.gim.2022.11.004) (2023) | ACMG | 1 | AI read the summary |
 | [Novel Drug Approvals for 2025](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025) (2025) | FDA | 1 | AI saw it only in search results |
 | [Nutrition management guideline for maple syrup urine disease: an evidence- and consensus-based approach](https://doi.org/10.1016/j.ymgme.2014.05.006) (2014) | GMDI/SERC | 1 | AI saw it only in search results |

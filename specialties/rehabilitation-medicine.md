@@ -1,23 +1,23 @@
 # Rehabilitation medicine
 
-[← Dental and oral health](dental-and-oral-health.md) · [All specialties](../README.md#explore-the-37-specialties) · [Radiology →](radiology.md)
+[← Dental and oral health](dental-and-oral-health.md) · [All specialties](../README.md#specialties) · [Radiology →](radiology.md)
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/rehabilitation-medicine.md)
 
-**262 decisions across 45 clinical problems.** Open a problem to see its decisions, in order of care.
+**304 decisions across 54 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 154 · 🔺 AI informs, physician decides: 108
+🟦 AI acts, clinician checks: 6 · 🟡 AI recommends, clinician decides: 185 · 🔺 AI informs, clinician decides: 113
 
-AI could help a physician with 248 of these. The other 14 rest on human judgment.
+AI could help a physician with 289 of these. The other 15 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Amputation</b> (12)</summary>
+<summary><b>Amputation</b> (14)</summary>
 
 **🔺 Order a heart test before prosthetic walking training after amputation for artery disease?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Start training with heart rate and symptom monitoring / Drug or arm-exercise stress test first / Cardiology review before training
 - *It depends on:* chest pain or breathlessness, past heart attack, heart function, amputation level, exercise tolerance on arm work, planned training intensity
 - *AI today:* Early research
@@ -27,7 +27,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Is new pain in a residual limb coming from a nerve lump, infection or poor socket fit?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Adjust or remake socket / Ultrasound with trial nerve block / X-ray and infection tests / Blood flow tests and surgical review
 - *It depends on:* tapping tenderness, skin marks, limb volume change, time in socket, infection signs, skin blood flow
 - *AI today:* Early research
@@ -37,7 +37,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Aim for walking with a prosthesis, or for wheelchair life, in a frail person after amputation?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Trial of a preparatory prosthesis with a review date / Wheelchair and transfer training as the main aim / Light prosthesis for transfers or looks only
 - *It depends on:* walking before surgery, dialysis or heart failure, one or both legs, memory and learning, transfer ability, personal goals
 - *AI today:* Human judgment
@@ -47,7 +47,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Does this patient have the mobility potential to justify a more advanced prosthetic knee?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Basic knee / Microprocessor knee / Preparatory device then reassess / Wheelchair as main mobility
 - *It depends on:* mobility test score, prior walking, heart and lung fitness, other leg, thinking, falls
 - *AI today:* Validated tools
@@ -57,7 +57,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Offer a bone-anchored leg prosthesis when sockets keep failing?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* New socket design or suspension / Bone-anchored implant referral / Stump revision surgery / Wheelchair as main mobility
 - *It depends on:* amputation level and cause, sockets already tried, bone length and quality, smoking or diabetes, immune suppression, ability to do daily skin care
 - *AI today:* Early research
@@ -66,7 +66,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Reroute the cut nerves during a planned amputation to prevent later nerve pain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Standard nerve cut and bury / Nerve rerouting or nerve-muscle graft at the same operation / Nerve surgery later only if pain persists
 - *It depends on:* amputation level, pain before surgery, blood flow and infection, extra operating time tolerated, surgeon with nerve training, prosthesis goals
 - *AI today:* Early research
@@ -76,7 +76,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which arm prosthesis first: body-powered, motor-driven, single-task or none?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Body-powered device / Motor-driven device with trial fitting / Single-task device / One-handed training without a prosthesis
 - *It depends on:* amputation level, muscle signals in the stump, work and hobbies, one or both arms lost, skin and nerve pain, training access
 - *AI today:* Early research
@@ -86,7 +86,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment first for phantom limb pain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Mirror or graded imagery therapy / Nerve pain drug / Nerve stimulation device / Nerve surgery referral
 - *It depends on:* pain type, kidney function, mood, opioid exposure, residual limb findings, time since surgery
 - *AI today:* Early research
@@ -96,7 +96,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Cover a new below-knee stump with a rigid removable dressing, or a soft one?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Removable rigid dressing / Soft dressing then shrinker sock / Cast changed on a schedule / Temporary prosthesis fitted at surgery
 - *It depends on:* wound drainage and infection, skin blood flow, feeling in the limb, knee bending contracture, fall risk, staff trained to fit it
 - *AI today:* Early research
@@ -106,7 +106,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Fit the first leg prosthesis now, or wait for more healing?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Cast a preparatory prosthesis now / Continue shrinking and strengthening then recheck / Refer back to surgeon for a slow wound
 - *It depends on:* wound closure, stump swelling and shape, hip and knee contracture, strength of the other leg, skin blood flow, thinking and motivation
 - *AI today:* Early research
@@ -114,9 +114,18 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [Clinician's Guide to the 2024 VA/DoD Clinical Practice Guideline for the Rehabilitation of…](https://doi.org/10.1097/phm.0000000000002995) (2026)
 - <sub>`rehabi-074`, reviewed by an AI specialist</sub>
 
+**🟡 How fast to build up daily wearing time for a first artificial leg?**
+
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Add time each day / Hold the same hours / Cut back and check the fit / Stop and see the clinic
+- *It depends on:* skin redness lasting after removal, weeks since wound healing, feeling in the stump, pain, diabetes, volume change through the day
+- *AI today:* Early research
+- *Guidance to check:* VA/DoD: lower limb amputation rehabilitation
+- <sub>`rehabi-301`, draft</sub>
+
 **🔺 Revise the stump of a growing child when bone presses under the skin?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refit or pad the socket and watch / Surgical bone revision / Revision with a cap on the bone end
 - *It depends on:* age and growth left, skin over the bone tip, pain, bone or joint-level amputation, socket fit, past revisions
 - *AI today:* Early research
@@ -125,13 +134,22 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Stop wearing a prosthesis because of a blister or open sore on the stump?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop wearing until healed and refit the socket / Shorter wear with padding and socket adjustment / Urgent infection and blood flow tests / Surgical review of the stump
 - *It depends on:* sore depth and site, spreading redness or fever, blood flow, diabetes and feeling, stump volume change, need to walk for work
 - *AI today:* Early research
 - *Guidance to check:* VA/DoD: lower limb amputation rehabilitation
 - *Documents:* [Clinician's Guide to the 2024 VA/DoD Clinical Practice Guideline for the Rehabilitation of…](https://doi.org/10.1097/phm.0000000000002995) (2026)
 - <sub>`rehabi-076`, reviewed by an AI specialist</sub>
+
+**🟡 Add socks, adjust or replace the socket when an artificial leg feels loose?**
+
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Add socks and recheck / Pad or adjust the socket / Cast a new socket / Treat swelling first
+- *It depends on:* number of sock layers now, weeks since first fitting, weight or swelling change, dialysis, skin marks, age of the socket
+- *AI today:* Early research
+- *Guidance to check:* VA/DoD: lower limb amputation rehabilitation; CMS: lower limb prostheses coverage
+- <sub>`rehabi-302`, draft</sub>
 
 </details>
 
@@ -140,7 +158,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Record a person's voice now, or wait, when a disease is expected to take away speech?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Voice recording now / Recorded phrases and messages only / Start with a device when speech slows
 - *It depends on:* current speech clarity, speed of decline, breath support, hand and eye function, wish to keep own voice, device access
 - *AI today:* Early research
@@ -149,7 +167,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Add a speech-generating device to speech therapy, or use simple aids first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Speech therapy with a picture or letter board / Speech therapy plus a device trial / Device as the main means of communication
 - *It depends on:* speech understood by strangers, understanding of words and pictures, hand and eye control, vision, expected recovery or decline, partner support
 - *AI today:* Early research
@@ -158,7 +176,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Let a patient with severe aphasia make this treatment decision, or turn to a surrogate?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Supported conversation, then patient decides / Formal capacity review with speech therapist / Surrogate decides for this question / Delay if safe until language improves
 - *It depends on:* understanding with pictures and yes-no checks, consistency on repeat asking, risk of the decision, urgency, hearing and language, named proxy
 - *AI today:* Human judgment
@@ -167,7 +185,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which dose and format of speech therapy for aphasia after stroke?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Frequent one-to-one sessions / One-to-one plus group sessions / One-to-one plus tablet practice / Lighter schedule until stamina improves
 - *It depends on:* aphasia type and severity, weeks since stroke, stamina and attention, practice partner, tablet skill, travel and coverage
 - *AI today:* Early research
@@ -182,7 +200,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Give a preventive drug before cystoscopy or bowel care in a person prone to dysreflexia?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Numbing gel and blood pressure checks only / Preventive blood pressure drug plus checks / Spinal or general anesthesia with monitoring / Change the procedure or bowel method
 - *It depends on:* injury at or above T6, past attack severity, procedure type, usual blood pressure, erection drug use, monitoring on site
 - *AI today:* Early research
@@ -192,7 +210,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Give a fast blood pressure drug before the cause of a dysreflexia attack is found?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sit up and clear the bladder first / Give a short-acting drug now while searching / Call emergency transfer
 - *It depends on:* systolic pressure against baseline, level of injury, catheter flow, bowel check, recent erectile drug or nitrate use, pregnancy
 - *AI today:* Early research
@@ -202,7 +220,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 What to check next when the catheter drains freely but the blood pressure stays high?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Give a fast drug, then numb and check the rectum / Search skin, clothing and limbs for a trigger / Emergency transfer with belly, bone and stone imaging / Pregnancy and labor check
 - *It depends on:* blood pressure trend, last bowel care, skin, toenails and clothing, recent fall or swollen leg, belly pain, pregnancy
 - *AI today:* Early research
@@ -212,7 +230,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which fast-acting drug for a dysreflexia attack that persists after the first checks?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nitrate paste that can be wiped off / Short-acting nifedipine / Captopril / Intravenous drip in a monitored unit
 - *It depends on:* recent erection drug use, usual blood pressure, heart disease, pregnancy, intravenous access, drugs in stock
 - *AI today:* Early research
@@ -223,11 +241,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Baclofen pump problem</b> (5)</summary>
+<summary><b>Baclofen pump problem</b> (7)</summary>
 
 **🔺 Send a baclofen pump patient with new itching, fever and rising spasms to a pump center now?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start bridging drugs and transfer at once to a pump center / Bridging drugs and restore pump delivery on site if a pump team is there / ICU care on site with sepsis treatment while the pump is checked
 - *It depends on:* last refill date, pump alarm, temperature, mental state, blood pressure, muscle enzyme level
 - *AI today:* Early research
@@ -236,7 +254,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Stop the pump at once in a drowsy pump patient who is breathing slowly?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Support breathing, stop the pump and transfer to ICU / Support breathing and empty the pump reservoir / Same plus spinal fluid removal when severe / Support breathing with head CT and drug screen while the pump is checked
 - *It depends on:* breathing rate and carbon dioxide, last refill, dose change or pump test, other sedatives, seizure or shunt problem, time to a pump team
 - *AI today:* Early research
@@ -245,16 +263,25 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which test when the pump no longer controls spasticity?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Search for triggers and read the pump log / X-rays of pump and catheter / Test dose through the pump or by spinal tap / Catheter fluid draw then dye study
 - *It depends on:* speed of change, withdrawal signs, reservoir volume against expected, pump log and alarms, infection, stool or skin trigger
 - *AI today:* Early research
 - *Guidance to check:* FDA: intrathecal baclofen label
 - <sub>`rehabi-085`, reviewed by an AI specialist</sub>
 
+**🔺 Is a mismatch in pump volume at refill a small error, a leak or a pump fault?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Accept it and recheck at the next refill / Re-access and remeasure now / Image the pump and catheter / Keep under observation and call the implant team
+- *It depends on:* expected and drawn volumes, past mismatches, more spasms or drowsiness, recent MRI, needle position during refill, programming record
+- *AI today:* Early research
+- *Guidance to check:* FDA: implanted infusion pump safety
+- <sub>`rehabi-296`, draft</sub>
+
 **🔺 Remove an infected baclofen pump or try to save it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove pump and catheter with oral or external spinal baclofen cover / Antibiotics alone for a shallow wound with close review / Wash out and keep the pump / Remove the pump and keep or replace the catheter later
 - *It depends on:* depth of infection, spinal fluid results, exposed hardware, germ found, withdrawal risk, days since implant
 - *AI today:* Early research
@@ -264,13 +291,22 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Go ahead with an MRI today in a patient with an implanted baclofen pump?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Scan now with a pump check right after / Check or empty the pump first as its maker requires / Use CT instead / Move to a center with pump support
 - *It depends on:* pump maker and model, active alarm, scanner strength, pump team on site to check it afterward, urgency, last refill
 - *AI today:* Early research
 - *Guidance to check:* FDA: implanted infusion pumps in the MRI environment
 - *Documents:* [Medtronic SynchroMed II pump recall detail, reference 32182](https://www.medsafe.govt.nz/hot/Recalls/RecallDetail.asp?ID=32182)
 - <sub>`rehabi-087`, reviewed by an AI specialist</sub>
+
+**🔺 Bring a baclofen pump refill forward, or keep the booked date?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Refill today / Move the visit earlier this week / Keep the date and check by phone / Send to emergency care for withdrawal signs
+- *It depends on:* low-volume alarm date, days of drug left, alarm sounding now, spasms or itching, battery end date, storm or travel plans
+- *AI today:* Early research
+- *Guidance to check:* FDA: implanted infusion pump safety; Local policy
+- <sub>`rehabi-295`, draft</sub>
 
 </details>
 
@@ -279,7 +315,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer a baby with a weak arm from birth to a nerve surgery center?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent specialty referral / Therapy with repeat exam in weeks / Therapy at home with routine review
 - *It depends on:* age in months, elbow bending, hand grasp, drooping eyelid, clavicle fracture, range of motion
 - *AI today:* Validated tools
@@ -293,7 +329,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Clear a patient with thin leg bones for standing, stepping or muscle stimulation?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Supervised program with slow build-up / Bone drug and scan before starting / Arm and seated exercise instead / Standing frame only
 - *It depends on:* knee bone density, past low-energy fracture, years without weight bearing, joint contracture, blood pressure on standing, session goals
 - *AI today:* Early research
@@ -302,7 +338,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start a bone drug for thinning leg bones after spinal cord injury?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Vitamin D and calcium correction only / Bisphosphonate / Denosumab with a plan for stopping / Refer to bone specialist
 - *It depends on:* bone density at hip and knee, prior low-energy fracture, vitamin D level, kidney function, time since injury, pregnancy plans
 - *AI today:* Early research
@@ -311,7 +347,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Scan the hip alone, or the knee too, for bone loss after spinal cord injury?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Hip and knee bone density scan / Hip and spine scan only / CT-based knee measure / No scan and act on fracture history
 - *It depends on:* years since injury, complete injury, past leg fracture, hip hardware or new bone, scanner able to do knee, age and hormones
 - *AI today:* Early research
@@ -320,7 +356,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Splint or operate on a low-energy leg fracture in a paralyzed patient?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Padded removable splint with skin checks / Surgical fixation / Well-padded split cast with frequent checks / Short trial of splint then fix if it shifts
 - *It depends on:* fracture site and displacement, skin and circulation, standing or transfer needs, bone density, spasms, surgical risk
 - *AI today:* Early research
@@ -330,7 +366,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Stop, continue or switch a bone drug after several years in a paralyzed patient?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and rescan / Continue the same drug / Change to a bone-building drug / Give follow-on drug before stopping denosumab
 - *It depends on:* current drug and years taken, new fracture, bone density trend, eGFR, jaw or thigh symptoms, missed or late injections
 - *AI today:* Early research
@@ -344,7 +380,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 X-ray a burned elbow that keeps losing motion, or push therapy harder?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray now with gentle range work / Continue therapy and splinting / CT and surgical referral / Nerve studies plus X-ray
 - *It depends on:* burn size, days in bed or on a ventilator, hard end-feel, ring and little finger numbness, scar tightness, infection signs
 - *AI today:* Early research
@@ -353,7 +389,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start supervised strength training after a large burn, in a child or adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Supervised strength and aerobic program / Home exercise with video checks / Usual therapy until wounds close
 - *It depends on:* weeks since discharge, open wounds, muscle loss, heat tolerance, heart rate at rest, distance to a gym
 - *AI today:* Early research
@@ -362,7 +398,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for a raised, tight burn scar: pressure garment, silicone, injection or laser?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pressure garment plus silicone / Steroid injection into scar / Laser treatment referral / Massage, stretching and moisturizer only
 - *It depends on:* scar age, thickness and color, itch and pain, site over a joint, skin type, child or adult
 - *AI today:* Early research
@@ -371,7 +407,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Splint a burned joint day and night, at night only, or rely on movement?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Active movement with positioning / Night splint only / Continuous splint with set breaks / Serial casting for lost range
 - *It depends on:* joint and burn depth, alertness and ability to move, recent graft, nerve pressure risk, loss of range, child or adult
 - *AI today:* Early research
@@ -381,7 +417,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start moving or walking a patient soon after a skin graft, or keep the limb still?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Early walking with compression / Splint and rest then start on a set day / Bed-level exercise away from the graft
 - *It depends on:* days since graft, graft site and whether it crosses a joint, graft type, dressing and compression, swelling, patient alertness
 - *AI today:* Early research
@@ -396,7 +432,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Admit to inpatient rehab when cancer has weakened the legs and life may be short?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short rehab stay with set goals / Home with equipment and hospice or home therapy / Nursing facility with palliative care / Palliative care unit
 - *It depends on:* expected survival, therapy tolerance, pain control, radiation or drug schedule, caregiver training needs, patient goals
 - *AI today:* Human judgment
@@ -405,7 +441,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Inject botulinum toxin for neck spasm years after head and neck radiation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stretching and posture therapy / Toxin injection / Scan for recurrence first / Neck support and shoulder strengthening
 - *It depends on:* swallowing trouble, head drop or neck weakness, tumor recurrence excluded, skin and scar tightness, breathing reserve, artery disease
 - *AI today:* Early research
@@ -415,7 +451,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer for supervised exercise, or advise home exercise, during curative cancer treatment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home aerobic and strength plan / Supervised cancer exercise program / Supervised start then home plan / Medical rehab clearance first
 - *It depends on:* heart-toxic drugs, bone metastases, numb feet and falls, blood counts, fitness, distance to a program
 - *AI today:* Early research
@@ -425,7 +461,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start duloxetine for painful numb feet after chemotherapy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Duloxetine trial / Balance and strength training without a drug / Ask oncology to change the causing drug / Look for another nerve cause
 - *It depends on:* pain or only numbness, liver and kidney function, other serotonin drugs or tamoxifen, falls, treatment ongoing, mood
 - *AI today:* Early research
@@ -435,7 +471,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which first help for fatigue while cancer treatment is still going on?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercise program / Cognitive behavioral or mindfulness program / Tai chi or qigong / Treat anemia, thyroid or sleep cause first
 - *It depends on:* anemia or thyroid problem, sleep and mood, pain, treatment phase, exercise limits, life expectancy
 - *AI today:* Early research
@@ -445,7 +481,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for arm swelling after breast cancer surgery or radiation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Compression sleeve and exercise / Full decongestive therapy with bandaging / Imaging for clot or recurrence first / Surgical referral for lymph bypass or node transfer
 - *It depends on:* limb volume difference, skin thickening or pitting, past skin infections, signs of clot or cancer return, hand function, ability to wear garments
 - *AI today:* Early research
@@ -454,7 +490,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Clear a patient with spine or leg bone metastases for weight-bearing exercise?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Protected weight bearing until surgical review / Modified exercise plan / Full program with monitoring
 - *It depends on:* lesion size and site, pain with movement, spinal stability score, fracture risk score, blood counts, radiation timing
 - *AI today:* Validated tools
@@ -463,7 +499,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start full shoulder exercises right after breast cancer surgery, or wait for drains to come out?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Gentle movement now and full range later / Supervised program from the first weeks / Wait for surgeon clearance / Self-directed leaflet only
 - *It depends on:* type of breast and armpit surgery, reconstruction, drain output, wound healing, shoulder stiffness before surgery, radiation date
 - *AI today:* Early research
@@ -477,7 +513,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which drug first for burning nerve pain after spinal cord injury or stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Gabapentin or pregabalin / Antidepressant with pain effect / Lamotrigine / Non-drug pain program alone or with a drug
 - *It depends on:* cause (cord injury or stroke), kidney function, sedation and breathing disease, mood, heart rhythm, drugs tried
 - *AI today:* Early research
@@ -487,7 +523,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Taper a nerve pain drug after months of stable pain in spinal cord injury or stroke?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue the same dose with a review date / Taper slowly with a plan to restart / Lower the dose to ease side effects / Switch to another treatment
 - *It depends on:* pain level and change since starting, drowsiness, falls and swelling, kidney function, seizure history, opioid use, fear of pain return
 - *AI today:* Early research
@@ -501,7 +537,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order a hip x-ray now or at the next interval in a child with cerebral palsy?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* X-ray now / X-ray at next scheduled interval / Examine only and no film
 - *It depends on:* age, gross motor function level, last migration percentage, hip abduction range, pain, time since last film
 - *AI today:* Validated tools
@@ -511,7 +547,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order a gait laboratory study before leg surgery in a walking child with cerebral palsy?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Laboratory gait study first / Video and exam only / Repeat study after growth / Continue therapy without surgery
 - *It depends on:* walking level, number of joints involved, past surgery, age and growth left, exam and video agreement, access
 - *AI today:* Early research
@@ -521,7 +557,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Order a neck MRI when an adult with cerebral palsy loses walking or hand skill?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Neck MRI now / Pain, joint and fatigue assessment first / Whole spine MRI / Urgent spine surgery review with imaging
 - *It depends on:* speed of loss, neck movements from dystonia, new bladder change, reflexes, joint pain and fatigue, falls
 - *AI today:* Early research
@@ -531,7 +567,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which source to check first when a non-speaking child with cerebral palsy seems in pain?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Head-to-toe exam with hip x-ray / Treat constipation or reflux / Shunt or pump check now / Dental exam
 - *It depends on:* hip range, teeth, bowel pattern, reflux or feeding tube, shunt or pump, fracture or skin wound
 - *AI today:* Early research
@@ -541,7 +577,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer a child with cerebral palsy to surgery when the hip is moving out of joint?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Orthopedic referral now / Repeat x-ray at shorter interval / Tone treatment with continued surveillance
 - *It depends on:* migration percentage, rate of change, age, gross motor level, pain, spine curve
 - *AI today:* Validated tools
@@ -551,7 +587,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Constraint therapy or two-handed practice for a young child with one weak hand?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Constraint of the strong hand / Two-handed task practice / Constraint then two-handed practice / Home program with coaching
 - *It depends on:* age, grasp in weak hand, attention and tolerance, family time, seizures, child's goals
 - *AI today:* Early research
@@ -561,7 +597,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Offer nerve root surgery or a baclofen pump to a child with leg spasticity from cerebral palsy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Botulinum toxin, bracing and therapy / Selective dorsal rhizotomy / Baclofen pump / Orthopedic surgery
 - *It depends on:* gross motor level, spasticity versus dystonia, leg strength and control, age, hip and spine status, brain MRI pattern, family ability to do rehab
 - *AI today:* Early research
@@ -571,7 +607,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Offer spine fusion for severe scoliosis in a non-walking child with cerebral palsy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Spine fusion / Seating changes and brace for comfort / Improve nutrition and lungs, then decide / No surgery with comfort focus
 - *It depends on:* curve size and growth left, sitting and skin problems, lung function, nutrition, seizures, family goals
 - *AI today:* Early research
@@ -581,7 +617,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start a bone-strengthening drug in a non-walking child with cerebral palsy after a fracture?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Nutrition, vitamin D and standing program / Same plus bisphosphonate / Bone specialist referral / Check for abuse as well
 - *It depends on:* force of fracture, earlier fractures, bone density by age, vitamin D and calcium, seizure drugs, kidney function and dental health
 - *AI today:* Early research
@@ -591,7 +627,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for drooling in a child with cerebral palsy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Positioning and oral-motor therapy / Glycopyrrolate or patch / Botulinum toxin to saliva glands / Gland or duct surgery
 - *It depends on:* skin and social burden, chest infections, constipation and urine retention, seizures, swallowing safety, age
 - *AI today:* Early research
@@ -601,7 +637,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Repeat botulinum toxin or stop in a child whose calf muscles keep tightening?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat with casting and therapy / Lengthen the interval / Stop and brace / Orthopedic or nerve root surgery referral
 - *It depends on:* age, benefit from last dose, fixed tightness, walking level, swallowing and breathing problems, muscle wasting
 - *AI today:* Early research
@@ -611,7 +647,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 What to advise when parents ask about paid stem cell treatment for cerebral palsy?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Advise against unapproved paid treatment / Refer to a registered trial / Review proven therapies not yet tried
 - *It depends on:* clinic type and product, trial registration, travel and cost, child's age and infection risk, treatments delayed, hopes
 - *AI today:* Human judgment
@@ -625,7 +661,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer clumsy hands and an unsteady walk for spinal cord compression despite little neck pain?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Neck MRI soon then surgical referral / Same-day MRI and surgical call / Nerve testing for another cause / Brain imaging and blood tests for a mimic
 - *It depends on:* reflexes, hand dexterity, gait, bladder change, MRI cord signal, symptom progression
 - *AI today:* Early research
@@ -640,7 +676,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Order a head CT after a sports blow or fall when an adult is awake and talking?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Emergency head CT / Brain-wave device or blood protein test to help decide / Observe with return warnings / Home with clinic review
 - *It depends on:* age, consciousness score, loss of consciousness or amnesia, vomiting, anticoagulant use, signs of skull fracture, dangerous mechanism
 - *AI today:* Authorized product, such as BrainScope TBI
@@ -650,7 +686,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order an MRI when concussion symptoms last months and the first CT was normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* No imaging, treat symptoms / Standard brain MRI / Neck imaging for neck-related signs / Neuropsychology testing
 - *It depends on:* new or worsening signs, focal exam findings, seizure, symptom pattern, cognitive test results, legal or work pressure
 - *AI today:* Early research
@@ -660,7 +696,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for dizziness that lasts weeks after a concussion?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Head repositioning maneuver / Balance and eye movement therapy / Neck therapy / Treat migraine or low standing pressure
 - *It depends on:* spinning with head position, eye movement exam, neck pain and range, standing blood pressure, migraine features, anxiety
 - *AI today:* Early research
@@ -669,7 +705,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for headaches lasting months after a concussion?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cut back overused pain medicine / Migraine preventive drug / Neck therapy and exercise / Nerve block at the back of the head
 - *It depends on:* migraine or tension pattern, days of pain medicine use, neck findings, mood and sleep, pregnancy plans, warning signs
 - *AI today:* Early research
@@ -678,7 +714,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Advise rest or light activity in the first days after an adult concussion?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* A day or two of relative rest, then light activity / Light aerobic activity now below symptom limit / Longer time off hazardous tasks with recheck
 - *It depends on:* days since injury, symptom level with activity, balance and fall risk, job hazards, bleeding risk, past concussions
 - *AI today:* Early research
@@ -687,7 +723,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Advise an adult to leave contact sport or high-exposure duty after repeated concussions?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return after full recovery with shared review / Longer break, then retest / Change to a lower-exposure role / Retire from exposure
 - *It depends on:* number and spacing, longer recovery or lighter blows each time, lasting symptoms, imaging abnormality, livelihood, personal values
 - *AI today:* Human judgment
@@ -697,7 +733,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Clear an athlete to return to contact sport after a concussion?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Hold and continue graded steps / Clear for non-contact training / Clear for full contact
 - *It depends on:* symptoms at rest and with exertion, balance and thinking tests against baseline, prior concussions, age, days since injury, school or work tolerance
 - *AI today:* Early research
@@ -707,7 +743,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer an adult whose concussion symptoms last beyond a month?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Primary care plan with graded activity and recheck / Targeted therapy for the main symptom / Mental health referral / Multidisciplinary clinic
 - *It depends on:* main symptom group, mood, sleep, neck exam, dizziness on testing, prior migraine
 - *AI today:* Early research
@@ -716,7 +752,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send a child back to school after concussion now, with supports, or keep home longer?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return now with a lighter load and breaks / Part days, then build up / Stay home a few more days and recheck / Refer when symptoms pass a month
 - *It depends on:* days since injury, symptoms with reading or screens, headache and sleep, school demands and exams, prior concussions, mood
 - *AI today:* Early research
@@ -731,7 +767,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat as minimally conscious when bedside exams conflict after severe brain injury?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Clear sedating drugs, then repeat standardized exams / Repeat exams plus brain wave test or functional MRI / Treat as possibly aware while testing continues
 - *It depends on:* serial standardized exam scores, visual tracking, sedating drugs, seizures, language or hearing loss, paralysis
 - *AI today:* Validated tools
@@ -741,7 +777,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Check for hidden awareness through eye movement before calling a silent, still patient unconscious?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Test eye and blink commands now and set up a yes-no code / Clear sedating drugs then repeat the exam / Brain MRI plus brain wave test
 - *It depends on:* stroke or injury in the brainstem, up and down eye movement, blinking to command, sedating or paralyzing drugs, hearing and language, repeat exam results
 - *AI today:* Early research
@@ -750,7 +786,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Continue life support and rehab when recovery after severe brain injury is still uncertain?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Continue with a set review date / Specialized rehab program / Comfort-focused care
 - *It depends on:* weeks since injury, trauma or oxygen loss cause, exam trend, MRI, patient values, complications
 - *AI today:* Human judgment
@@ -760,7 +796,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start amantadine for a patient still barely conscious weeks after trauma?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start amantadine / Remove sedating drugs first / Continue therapy and observe
 - *It depends on:* weeks since injury, seizure history, kidney function, agitation, exam score, cause of injury
 - *AI today:* Early research
@@ -770,7 +806,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Try a second drug when amantadine has not helped a patient with a disorder of consciousness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No further drug, continue therapy / Supervised single-dose zolpidem test / Stimulant or dopamine-type drug trial / Refer to a specialized center or trial
 - *It depends on:* exam score trend, weeks since injury, cause, seizure risk, sedating drugs, family view of an uncertain benefit
 - *AI today:* Early research
@@ -780,7 +816,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Treat for pain when an unresponsive patient grimaces or has a fast pulse during care?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Find and treat the source first / Pain medicine before care / Trial of regular pain medicine with repeat scoring
 - *It depends on:* pain behavior scale, contracture, fracture or pressure wound, spasticity, storming spells, sedation effect on exams
 - *AI today:* Validated tools
@@ -790,7 +826,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send a nursing facility resident labelled unaware for a fresh specialist review?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat standardized exams on site / Referral to a specialized program / Video specialist review / Keep current care with a set review date
 - *It depends on:* time since injury, trauma or oxygen loss, new tracking or responses seen by family, sedating drugs, last standardized exam, medical stability
 - *AI today:* Early research
@@ -805,7 +841,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Add nerve ultrasound when a nerve study is normal or cannot find the trapped site?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Nerve ultrasound of the suspected site / Repeat the nerve study with extra comparisons / MRI of the nerve / Treat without more tests
 - *It depends on:* clear symptoms with normal study, past nerve surgery, swelling or lump, injury, severe nerve loss, trained operator
 - *AI today:* Early research
@@ -814,7 +850,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Do nerve and needle studies on a weak infant, or send gene tests first?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene tests first / Nerve and needle studies now / Both together with emergency treatment for a likely cause / Brain MRI first
 - *It depends on:* age and speed of onset, reflexes, newborn screen result, breathing or feeding trouble, constipation or honey exposure, family history
 - *AI today:* Early research
@@ -824,7 +860,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Test now or wait three weeks after a new nerve injury before nerve and needle studies?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Wait until changes can show / Early baseline study now then repeat / Nerve ultrasound now / Urgent surgical exploration without waiting for tests
 - *It depends on:* days since injury, weakness severity, open wound or fracture, surgery planned, need for a baseline, pain
 - *AI today:* Early research
@@ -833,7 +869,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which test next when the needle study shows a muscle disease pattern?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Antibody tests then muscle biopsy / Gene panel / Muscle MRI to choose a biopsy site / Stop the suspected drug and recheck
 - *It depends on:* speed of onset, muscle enzyme level, statin or steroid use, skin rash, family history, swallowing or breathing weakness
 - *AI today:* Early research
@@ -843,7 +879,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Does a normal needle study rule out a pinched nerve root?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Act on symptoms and MRI / Repeat the study in weeks / Look for a joint, muscle or vessel cause / Order the missing MRI
 - *It depends on:* weeks since onset, weakness on exam, MRI match, number of muscles tested, past spine surgery, sensory symptoms only
 - *AI today:* Early research
@@ -852,7 +888,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Go ahead with nerve stimulation in a patient with a pacemaker, defibrillator or outside heart wire?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual study away from the device / Study with heart monitoring and cardiology advice / Needle study or ultrasound only / Defer the study
 - *It depends on:* implanted or outside wire, device type, stimulation site near the chest, pacing dependence, need for the result, heart monitoring
 - *AI today:* Early research
@@ -861,7 +897,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Needle deep or paraspinal muscles in a patient on blood thinners or with low platelets?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Full study with small needle and pressure / Limit to superficial muscles / Nerve conduction only and defer needle study
 - *It depends on:* anticoagulant and INR, platelet count, muscles needed for the diagnosis, lung or vessel nearby, prior bleeding, lymphedema
 - *AI today:* Early research
@@ -871,11 +907,48 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
+<summary><b>Forms and certificates</b> (2)</summary>
+
+**🟦 Sign a disabled parking permit as temporary, permanent or not at all?**
+
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Temporary with an end date / Permanent / Decline and explain / See the patient first
+- *It depends on:* walking distance, oxygen or heart limits, expected recovery, aid used, state or provincial rule, still driving
+- *AI today:* Early research
+- *Guidance to check:* State or provincial motor vehicle agency: parking permits; Local policy
+- <sub>`rehabi-307`, draft</sub>
+
+**🟡 Who checks that a home equipment order has arrived and fits before the patient leaves?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Delay discharge for the key item / Go home and the supplier delivers the same day / Lend hospital stock / Therapist checks fit at the first home visit
+- *It depends on:* items not delivered, discharge date, supplier confirmation, training still needed, weekend discharge, item needed for safe transfers
+- *AI today:* Early research
+- *Guidance to check:* CMS: discharge planning; Joint Commission: care transitions
+- <sub>`rehabi-308`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Goals of rehab</b> (1)</summary>
+
+**🔺 Which goals to work on when the patient, the family and the team want different things?**
+
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Put the patient's goal first / Trial the disputed goal for a set time / Hold a family meeting / Bring in a mediator or ethics advice
+- *It depends on:* patient's own priorities, able to decide, likely recovery, weeks of therapy left, home and carer limits, past roles and work
+- *AI today:* Human judgment
+- *Guidance to check:* CARF: rehabilitation standards; Local policy
+- <sub>`rehabi-306`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Hemiplegic shoulder pain</b> (4)</summary>
 
 **🟡 Which support for a weak shoulder that is slipping out of joint after stroke?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sling only when upright / Arm tray and positioning in chair and bed / Electrical stimulation plus positioning / Shoulder strapping
 - *It depends on:* gap size, pain, arm swelling, walking or wheelchair use, spasticity, returning movement
 - *AI today:* Early research
@@ -885,7 +958,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which check comes first for new pain in the weak shoulder after stroke?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Exam and shoulder ultrasound / X-ray for fracture or dislocation / Treat as regional pain syndrome from exam / Nerve studies for plexus injury
 - *It depends on:* fall or pulled arm, gap at the joint, rotation range, muscle tone, hand swelling or color change, burning quality
 - *AI today:* Early research
@@ -895,7 +968,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Offer a nerve stimulator for shoulder pain lasting months after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat injection with therapy / Temporary nerve stimulator / Permanent nerve stimulator / Surgical release for fixed tightness
 - *It depends on:* months of pain, response to injections, tone and range, infection or bleeding risk, implanted devices, ability to manage a device
 - *AI today:* Early research
@@ -905,7 +978,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which injection for hemiplegic shoulder pain that blocks therapy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Botulinum toxin to shoulder muscles / Nerve block above the shoulder blade / Steroid injection / No injection and continue therapy
 - *It depends on:* spastic muscles, ultrasound findings, diabetes, anticoagulant use, prior injection response, range of motion
 - *AI today:* Early research
@@ -920,7 +993,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Accept new weakness decades after polio as late decline, or look for another cause?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Needle study and spine MRI / Sleep and breathing tests / Pacing, braces and light exercise with recheck / Blood tests and drug review
 - *It depends on:* speed and pattern of loss, numbness or reflex change, pain and overuse, sleep and breathing symptoms, thyroid and muscle enzyme tests, spine disease
 - *AI today:* Early research
@@ -929,7 +1002,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Plan a long rehab stay early for a person who can't walk in the first week of Guillain-Barre?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start the rehab hospital referral now / Ward therapy and repeat the score in days / Ventilator-capable rehab or long-term acute care / Home with outpatient therapy if walking returns
 - *It depends on:* age, diarrhea before onset, limb strength score, breathing support, blood pressure and heart rate swings, therapy tolerance
 - *AI today:* Validated tools
@@ -939,7 +1012,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Operate on a growing spine curve in a boy with Duchenne who no longer walks?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Spinal fusion before lungs weaken / Watch with regular x-rays / Seating support without surgery
 - *It depends on:* curve size and speed, lung capacity, heart pumping function, bone density and steroid use, sitting pain and balance, family goals
 - *AI today:* Early research
@@ -949,7 +1022,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which exercise plan for inherited muscle disease without causing overwork damage?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Moderate aerobic plan / Light strength work in stronger muscles plus aerobic / Stretching, water exercise and activity pacing only / Hold until heart and muscle breakdown tests are back
 - *It depends on:* diagnosis, muscle strength grade, dark urine or cramps after effort, heart test results, fatigue, falls
 - *AI today:* Early research
@@ -959,7 +1032,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which support for foot drop and ankle sprains in Charcot-Marie-Tooth disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Light off-the-shelf brace / Custom carbon brace / Shoe insert and high-top shoe with balance training / Foot surgery referral
 - *It depends on:* calf and shin strength, foot flexible or fixed, skin feeling and sores, hand strength for straps, falls, activity goals
 - *AI today:* Early research
@@ -973,7 +1046,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Give a drug to prevent new bone growth in the first weeks after spinal cord injury?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No drug and watch hip motion / Anti-inflammatory course with stomach protection / Bisphosphonate course
 - *It depends on:* complete injury, spasticity, pressure wound or clot, kidney function and bleeding risk, blood thinner use, healing spine fusion
 - *AI today:* Early research
@@ -983,7 +1056,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which test when hip motion drops but the first x-ray is normal after spinal cord injury?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Bone scan / MRI or CT / Ultrasound of the hip / Repeat x-ray and blood tests in weeks
 - *It depends on:* weeks since injury, warmth and swelling, clot test result, alkaline phosphatase and creatine kinase, fever, other fractures
 - *AI today:* Early research
@@ -992,7 +1065,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Operate on new bone that locks a hip or elbow after spinal cord injury, brain injury or burn?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Range program and seating changes without surgery / Surgical removal now with a plan to prevent regrowth / Set a later surgery date and rescan / Early removal for nerve or skin damage
 - *It depends on:* function loss, bone maturity on imaging, nerve or skin pressure, time since injury, spasticity, infection
 - *AI today:* Early research
@@ -1002,7 +1075,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which plan to stop regrowth after surgery to remove unwanted bone?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anti-inflammatory drug / Single radiation treatment / Bisphosphonate / Early motion with no added treatment
 - *It depends on:* bone activity before surgery, wound healing and infection, kidney function and ulcer risk, age and pregnancy plans, blood thinner use, past regrowth
 - *AI today:* Early research
@@ -1017,7 +1090,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order imaging or refer an infant with a tilted head, or start therapy alone?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Physical therapy and home program / Neck ultrasound or x-ray first / Refer to specialist for non-muscular cause
 - *It depends on:* age, neck mass, range of rotation, skull shape, hip exam, eye or neurologic signs
 - *AI today:* Early research
@@ -1032,7 +1105,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which injection or nerve procedure, if any, for knee arthritis pain despite exercise?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue exercise, weight loss and anti-inflammatory drug / Steroid injection / Knee nerve ablation after a test block / Joint replacement referral
 - *It depends on:* x-ray severity, joint swelling, diabetes control, body weight, planned knee replacement date, prior injection response
 - *AI today:* Early research
@@ -1047,7 +1120,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Fit a first artificial arm on a baby born without a hand, or wait?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Simple passive arm around the time of sitting / Therapy without a device and regular review / Activity-specific device later when the child asks
 - *It depends on:* age and sitting balance, level of the missing limb, one or both sides, skin feeling used for play, family wishes, access to a children's limb clinic
 - *AI today:* Early research
@@ -1061,7 +1134,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Test the heart and lungs before rehab in long COVID with breathlessness or chest pain?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG, blood tests and walking oxygen first / Echocardiogram and lung function tests / Emergency clot or heart evaluation / Begin gentle paced activity
 - *It depends on:* oxygen drop on walking, chest pain or fainting, hospital stay for COVID, leg swelling, heart rate on standing, past heart or lung disease
 - *AI today:* Early research
@@ -1070,7 +1143,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Use pacing or gradual exercise for fatigue that lasts after COVID-19?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Pacing within energy limits / Slow symptom-limited exercise / Reclined exercise with heart rate limits / Treat sleep, pain or anemia first
 - *It depends on:* crash a day after effort, heart rate on standing, sleep, mood, heart or lung injury, activity on a normal day
 - *AI today:* Early research
@@ -1080,7 +1153,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which help first for brain fog that keeps a person with long COVID off work?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat sleep, mood and drug causes / Cognitive rehab with pacing / Off-label drug or trial referral / Brain imaging or neurology referral
 - *It depends on:* sleep and mood, sedating or anticholinergic drugs, crash after mental effort, thinking test result, stroke or seizure signs, job demands
 - *AI today:* Early research
@@ -1094,7 +1167,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order an MRI for a young athlete whose back hurts on arching backward?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI now and stop sport meanwhile / X-ray first / Rest from sport and therapy without imaging / Limited CT if MRI is unclear
 - *It depends on:* weeks of pain, sport and training load, night pain or fever, leg weakness, exam on one-leg arching, X-ray result
 - *AI today:* Early research
@@ -1103,7 +1176,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Order an emergency MRI for back pain with new leg weakness or bladder trouble?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Emergency MRI and surgical call / Urgent MRI within days / Bladder scan now then decide on MRI tonight
 - *It depends on:* leg strength, saddle numbness, bladder residual volume, bowel control, cancer or infection risk, recent spine procedure on blood thinner
 - *AI today:* Early research
@@ -1113,7 +1186,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat back or pelvic pain in pregnancy as joint strain, or look for another cause first?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Exercise therapy with a pelvic belt / Same-day obstetric check for labor or bleeding / Urine test and kidney check / Emergency MRI without contrast
 - *It depends on:* weeks of pregnancy, pain that comes in waves, bleeding, fever or urine symptoms, leg weakness or numb saddle area, pain on standing on one leg
 - *AI today:* Early research
@@ -1122,7 +1195,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send a person with back pain and a high risk questionnaire score to psychology-informed therapy?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Usual exercise therapy / Psychology-informed physical therapy / Cognitive behavioral therapy referral / Self-care and rescore in weeks
 - *It depends on:* risk score, fear of movement, low mood, weeks off work, warning signs excluded, therapy access
 - *AI today:* Validated tools
@@ -1132,7 +1205,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Go to radiofrequency nerve ablation after one test block, or require two?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Second confirming block / Ablation after one positive block / Stop blocks and return to exercise care
 - *It depends on:* pain relief percent and duration after block, pain on extension, imaging, prior fusion, anticoagulant use, mood and opioid use
 - *AI today:* Early research
@@ -1141,7 +1214,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Offer an epidural steroid injection for leg pain from a pinched lumbar nerve?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercise and time / Epidural steroid injection / Surgical referral
 - *It depends on:* symptom duration, weakness, MRI match, anticoagulant use, diabetes, infection
 - *AI today:* Early research
@@ -1151,7 +1224,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer for an implanted stimulator of the deep back muscles in chronic back pain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supervised muscle retraining / Implanted muscle stimulator / Nerve ablation assessment / Team pain program
 - *It depends on:* deep muscle weakness on testing or MRI, failed therapy and drugs, no surgical cause, past spine surgery, infection risk, future MRI needs
 - *AI today:* Early research
@@ -1160,7 +1233,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Refer to an intensive team pain program instead of one more injection or drug?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue single treatments / Team program with exercise and behavioral care / Step-down program by telehealth / Surgical opinion first
 - *It depends on:* months of pain, work loss, mood and sleep, opioid use, treatments already failed, a surgical cause ruled out
 - *AI today:* Early research
@@ -1170,7 +1243,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which drug, if any, for chronic back pain when anti-inflammatory tablets fail or are unsafe?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No drug and more active therapy / Duloxetine / Short muscle relaxant course for a flare / Time-limited opioid trial with agreed review
 - *It depends on:* liver and kidney function, mood, other sedatives or opioids, falls and age, drugs tried, nerve-type leg pain
 - *AI today:* Early research
@@ -1180,7 +1253,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which first active care for new back pain without warning signs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stay active with heat and self-care / Exercise therapy / Spinal manipulation or massage / Acupuncture
 - *It depends on:* leg pain or weakness, days since onset, fear of movement, job demands, pregnancy, past response to hands-on care
 - *AI today:* Early research
@@ -1195,7 +1268,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which way to check for depression when a stroke or brain injury patient cannot answer questions?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Observer-rated scale / Picture or yes-no tool with speech therapist / Mental health assessment now
 - *It depends on:* aphasia severity, ability to point or nod, crying or refusal of therapy, sleep and appetite, past depression, family report
 - *AI today:* Validated tools
@@ -1205,7 +1278,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start methylphenidate for slow thinking or poor attention after brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Strategy training and drug review first / Strategy training plus methylphenidate trial / Amantadine trial / Sleep study first
 - *It depends on:* weeks since injury, sleep quality, sedating drugs, blood pressure and heart disease, agitation or psychosis, substance use
 - *AI today:* Early research
@@ -1214,7 +1287,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Treat sudden uncontrolled crying or laughing after stroke or brain injury with a drug?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Explain and watch / Serotonin antidepressant / Dextromethorphan with quinidine
 - *It depends on:* mismatch with real mood, frequency and distress, depression, QT interval and heart block, interacting drugs, falls
 - *AI today:* Early research
@@ -1224,7 +1297,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Try a drug for loss of drive after brain injury or stroke when mood is not low?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Activity plan and removal of dulling drugs / Stimulant trial / Dopamine-type drug trial / Treat hidden depression
 - *It depends on:* depression screen, dulling drugs, sleep, thyroid and other hormone levels, seizure and heart history, effect on therapy
 - *AI today:* Early research
@@ -1234,7 +1307,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which treatment for depression after a stroke or brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Talking therapy and activity plan / Serotonin antidepressant / Antidepressant plus therapy / Urgent psychiatric review for suicide risk
 - *It depends on:* severity and suicidal thoughts, seizure history, sodium level, bleeding risk and antithrombotics, language and thinking limits, QT interval
 - *AI today:* Early research
@@ -1244,7 +1317,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Return to work now, in stages or in a different role after stroke or brain injury?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Graded return with job changes / Vocational rehabilitation first / Different role / Disability benefits for now
 - *It depends on:* job demands and safety risk, attention and speed on testing, fatigue, vision and driving, employer flexibility, income and benefits
 - *AI today:* Early research
@@ -1259,7 +1332,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Does this needle study support motor neuron disease or a treatable mimic?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Refer to a motor neuron disease clinic / Extend needle study to more regions / Test for conduction block and immune neuropathy / Repeat study in months
 - *It depends on:* regions with active and chronic denervation, fasciculations, conduction block, sensory responses, upper motor neuron signs, neck MRI
 - *AI today:* Early research
@@ -1273,7 +1346,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Is sudden leg weakness in multiple sclerosis a new attack or a flare from heat or infection?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Cool, rest and treat infection, then recheck / MRI and neurology call for steroids / Do both when severe or unclear
 - *It depends on:* hours or days of symptoms, fever or hot room, urine test, new signs on exam, bladder change, immune-suppressing drugs
 - *AI today:* Early research
@@ -1282,7 +1355,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Add a wakefulness drug for fatigue in multiple sclerosis, or treat causes and train first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat sleep, mood and drug causes first / Exercise and energy-saving program / Fatigue-focused talking therapy / Time-limited drug trial added to these
 - *It depends on:* sleep apnea or night bladder trips, depression, sedating drugs, thyroid and iron tests, heart disease, pregnancy plans
 - *AI today:* Early research
@@ -1291,7 +1364,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start dalfampridine for slow walking in multiple sclerosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Timed trial and stop if no gain / Gait training and aids without the drug / Treat spasticity or foot drop first / Drug trial plus gait training
 - *It depends on:* timed walk, seizure history, eGFR, urine infection, bupropion or other seizure-lowering drugs, spasticity
 - *AI today:* Early research
@@ -1300,7 +1373,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Add palliative care to rehab for advanced multiple sclerosis, Parkinson or muscle disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Joint rehab and palliative care visits / Goals talk by the rehab team first / Rehab only with agreed triggers for referral / Hospice referral
 - *It depends on:* falling weight or swallowing, repeated chest infections, pain and distress, hospital stays in the past year, caregiver strain, stated wishes
 - *AI today:* Human judgment
@@ -1314,7 +1387,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Hold neck manipulation when neck pain comes with a new headache or dizziness?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Hold and send for emergency neck artery imaging / Gentle exercise with no manipulation / Proceed after a clear nerve and artery screen
 - *It depends on:* sudden or unusual pain, double vision or facial numbness, unequal pupils, recent neck injury, stroke risks, reflexes and walking
 - *AI today:* Early research
@@ -1324,7 +1397,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Order a neck MRI now for new arm pain and tingling, or treat first?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Therapy and recheck in weeks / MRI now / Nerve and needle studies / Urgent MRI with surgical call
 - *It depends on:* arm weakness, walking or hand clumsiness, fever or cancer history, weeks of pain, injury, neck surgery in the past
 - *AI today:* Early research
@@ -1333,7 +1406,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Inject a tennis elbow that still hurts after weeks of rest?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Loading exercise and time / Steroid injection after warning about relapse / Platelet injection or needle tendon treatment / Surgical referral
 - *It depends on:* months of pain, exercise program completed, job or sport load, past steroid injection, tendon tear on ultrasound, neck or nerve cause
 - *AI today:* Early research
@@ -1342,7 +1415,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which next treatment for outer hip pain that keeps waking an adult at night?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Education and hip-loading exercise / One steroid injection / Shock wave treatment / MRI for tendon tear or hidden fracture
 - *It depends on:* weakness lifting the leg sideways, limp, past steroid injections, bone density and femur fracture risk, back pain, menopause
 - *AI today:* Early research
@@ -1351,7 +1424,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Inject or needle a tender muscle knot for neck or shoulder pain that lasts?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercise and posture work / Dry needling plus exercise / Local anesthetic injection plus exercise / Look for a neck, joint or widespread pain cause
 - *It depends on:* weeks of pain, exercise already tried, arm weakness or numbness, blood thinner use, site over the lung, widespread pain
 - *AI today:* Early research
@@ -1360,7 +1433,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Advise early movement or a short time in a collar after whiplash with no fracture?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Early movement and usual activity / Supervised neck exercise program / Collar for a few days with an end date / Recheck for missed ligament injury
 - *It depends on:* pain level, nerve signs in the arm, neck rotation, days since crash, distress, past neck surgery
 - *AI today:* Early research
@@ -1375,7 +1448,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat a wrist drop found on waking as a pressed nerve, or as a stroke?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency stroke evaluation / Wrist splint and recheck in weeks / Nerve studies after three weeks / Nerve ultrasound and surgical referral
 - *It depends on:* time last known well, face or speech change, finger grip with the wrist supported, elbow straightening, numb back of hand, alcohol or deep sleep, vascular risks
 - *AI today:* Early research
@@ -1384,7 +1457,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order nerve conduction tests and needle study for hand numbness that looks typical for carpal tunnel?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Treat without testing / Nerve conduction studies / Nerve conduction plus needle study / Nerve ultrasound
 - *It depends on:* symptom pattern, thumb weakness, diabetes, neck pain, prior surgery, plan for surgery
 - *AI today:* Validated tools
@@ -1394,7 +1467,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Is a new foot drop coming from the knee, the back or higher up?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Nerve and needle studies / Spine MRI now / Knee ultrasound or MRI for a cyst / Emergency brain or cord imaging
 - *It depends on:* foot turning-in strength, back or leg pain, numb area, leg crossing or weight loss, reflexes and tone, bladder change
 - *AI today:* Early research
@@ -1403,7 +1476,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Follow symptoms or the test grade when a mild nerve study does not fit severe hand numbness?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Refer for release on symptoms / Repeat or widen the nerve study / Steroid injection as a trial / Look for a neck or general nerve cause
 - *It depends on:* nerve test grade, thumb muscle wasting, night waking, response to splint or injection, neck pain, diabetes
 - *AI today:* Early research
@@ -1414,11 +1487,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Neurogenic bladder</b> (8)</summary>
+<summary><b>Neurogenic bladder</b> (10)</summary>
 
 **🟡 What to change when a catheter user keeps getting true urine infections?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Correct technique, volumes and catheter type / Image kidneys and bladder and repeat pressure test / Bladder washouts with saline or antibiotic / Treat each infection and make no change
 - *It depends on:* proof of symptoms with each culture, bladder volumes, technique and catheter type, bladder pressure, stones, kidney swelling
 - *AI today:* Early research
@@ -1428,7 +1501,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Look inside the bladder for cancer when a long-term catheter user has blood in the urine?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Bladder scope plus kidney imaging now / Treat infection or trauma and recheck soon / Stone imaging first then scope
 - *It depends on:* years of catheter use, smoking, visible blood or clots, recent catheter trauma, infection signs, stone history
 - *AI today:* Early research
@@ -1438,7 +1511,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Does bacteria in the urine of a catheter user need antibiotics?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* No treatment / Change catheter and culture / Start antibiotics after culture
 - *It depends on:* fever, new spasms or dysreflexia, urine change alone, catheter type, pregnancy, planned urologic procedure
 - *AI today:* Early research
@@ -1448,7 +1521,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Settle on long-term catheter care, or wait for bladder recovery, in the first year after cord injury?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Intermittent catheters now with planned retesting / Supervised voiding trial with leftover urine checks / Long-term plan now because recovery is unlikely
 - *It depends on:* leg muscle scores, injury completeness, feeling around the anus, months since injury, bladder pressure and leftover urine, kidney swelling
 - *AI today:* Validated tools
@@ -1457,7 +1530,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Choose intermittent catheters or a permanent catheter after spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intermittent catheterization / Suprapubic catheter / Urethral catheter / Reflex voiding with external catheter
 - *It depends on:* hand function, caregiver help, urethral damage, bladder pressure, fluid intake, patient preference
 - *AI today:* Early research
@@ -1467,7 +1540,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Go to bladder toxin injections or surgery when pills leave bladder pressure high?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Toxin injection into the bladder / Continuous catheter drainage / Bladder enlargement with or without a belly catheter channel / Sphincter surgery with external catheter
 - *It depends on:* repeat pressure test, kidney swelling, hand function, breathing or swallowing weakness, dysreflexia, bowel disease
 - *AI today:* Early research
@@ -1477,7 +1550,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which drug first for high bladder pressure or leaks in a person who catheterizes?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta-3 bladder drug / Anticholinergic pill or patch / Both together / Anticholinergic placed in the bladder
 - *It depends on:* age and memory, constipation, blood pressure, dry mouth, other anticholinergic drugs, kidney swelling
 - *AI today:* Early research
@@ -1487,7 +1560,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Repeat bladder pressure tests on a schedule when a paralyzed patient has no new symptoms?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat pressure test at a set interval / Kidney ultrasound and blood tests, pressure test only on change / No routine tests while low risk
 - *It depends on:* last bladder pressure and stretch, risk group, kidney swelling, kidney function, emptying method, treatment change since last test
 - *AI today:* Early research
@@ -1495,14 +1568,32 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [The AUA/SUFU Guideline on Adult Neurogenic Lower Urinary Tract Dysfunction: Diagnosis and…](https://doi.org/10.1097/ju.0000000000002235) (2021)
 - <sub>`rehabi-167`, reviewed by an AI specialist</sub>
 
+**🟡 Take out the bladder catheter on the first day of a rehab stay?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Remove it today and scan the bladder / Change to intermittent catheters / Keep it with a review date
+- *It depends on:* reason it was placed, spinal cord level, awareness of fullness, open groin or tailbone wound, urine output, nurses able to do timed scans
+- *AI today:* Early research
+- *Guidance to check:* CDC: catheter-associated urinary infection prevention; AUA/SUFU: neurogenic bladder
+- <sub>`rehabi-279`, draft</sub>
+
+**🟡 How often to scan the bladder and drain it after the catheter comes out?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Scan after each void / Drain on a set clock / Scan only when no urine for hours / Stop scanning after repeated low readings
+- *It depends on:* volume passed, volume left behind, hours since last emptied, fluid intake, dysreflexia risk, leaks at night
+- *AI today:* Early research
+- *Guidance to check:* AUA/SUFU: neurogenic bladder; WOCN: bladder management
+- <sub>`rehabi-280`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Neurogenic bowel</b> (4)</summary>
+<summary><b>Neurogenic bowel</b> (5)</summary>
 
 **🔺 Is new liquid stool in a paralyzed patient overflow from blockage or true diarrhea?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Rectal exam and belly x-ray, then clear the bowel / Stool infection test and stop laxatives / Emergency CT and surgical review
 - *It depends on:* days since formed stool, rectal exam, belly swelling and vomiting, recent antibiotics, tube feeds and laxatives, fever or dysreflexia
 - *AI today:* Early research
@@ -1511,7 +1602,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Build the bowel program on rectal stimulation or on manual emptying?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Suppository or mini-enema with finger stimulation / Manual removal of firm stool / Irrigation from the start / Oral laxatives and timed sitting only
 - *It depends on:* anal tone and reflexes, injury level, stool firmness, hand function, dysreflexia with stimulation, toilet or bed care
 - *AI today:* Early research
@@ -1520,7 +1611,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Step up the bowel program when accidents or long sessions continue?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Adjust diet, laxatives and timing / Transanal irrigation / Refer for appendix or colon stoma
 - *It depends on:* reflexic or flaccid bowel, session length, stool form, hemorrhoids, hand function, dysreflexia with stimulation
 - *AI today:* Early research
@@ -1529,13 +1620,22 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Prepare the bowel for colonoscopy at home or in hospital in a person with paralysis?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Longer preparation in hospital / Longer preparation at home with a caregiver / Stool-based test when only screening is due
 - *It depends on:* past failed preparation, injury level and dysreflexia, transfers and caregiver help, skin risk, kidney function, reason for the test
 - *AI today:* Early research
 - *Guidance to check:* US Multi-Society Task Force: bowel preparation for colonoscopy
 - *Documents:* [Optimizing Bowel Preparation Quality for Colonoscopy: Consensus Recommendations by the US…](https://doi.org/10.14309/ajg.0000000000003287) (2025)
 - <sub>`rehabi-170`, reviewed by an AI specialist</sub>
+
+**🟦 Plan the bowel program for the morning or the evening?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Morning after breakfast / Evening / Every other day at a fixed time
+- *It depends on:* habit before injury, carer visit times, work or school start, length of each session, meal timing, accidents by day
+- *AI today:* Early research
+- *Guidance to check:* PVA Consortium for Spinal Cord Medicine: neurogenic bowel
+- <sub>`rehabi-281`, draft</sub>
 
 </details>
 
@@ -1544,7 +1644,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Give oxygen alone when the oxygen level drops in a patient with neuromuscular weakness?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clear mucus with cough assist first / Start or increase mask ventilation, adding oxygen only as needed / ICU transfer for possible intubation / Oxygen for comfort only
 - *It depends on:* carbon dioxide, mucus and cough strength, alertness, usual ventilator use, chest x-ray, comfort or full care plan
 - *AI today:* Early research
@@ -1554,7 +1654,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Move a patient with rising neck weakness and shallow breathing to the ICU before gases worsen?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* ICU transfer now / Step-down unit with hourly breathing tests / Noninvasive ventilation with close monitoring
 - *It depends on:* forced vital capacity trend, cough strength, breathing rate, swallowing, carbon dioxide, level of injury or diagnosis
 - *AI today:* Early research
@@ -1563,7 +1663,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which breathing tests when a weak patient cannot seal the mouthpiece or sleeps poorly?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Nose sniff or mask-based strength test / Overnight oxygen and carbon dioxide recording / Lab sleep study / Repeat standard lung tests on schedule
 - *It depends on:* sitting and lying lung capacity, lip strength, morning headache, daytime carbon dioxide, disease type and pace, access to a lab
 - *AI today:* Early research
@@ -1573,7 +1673,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Go ahead with planned surgery when lung strength is low in a neuromuscular disease?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Train on mask ventilation and cough assist, then operate / Go ahead with planned ICU mask support / Use regional anesthesia or a smaller operation / Do not operate
 - *It depends on:* lung capacity and cough flow, carbon dioxide, heart pumping function, disease type and unsafe anesthesia drugs, swallowing, benefit of surgery
 - *AI today:* Early research
@@ -1583,7 +1683,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start cough assist or night ventilation in a child with neuromuscular weakness?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Monitor with repeat lung tests / Breath stacking with manual assisted cough / Cough assist device / Night noninvasive ventilation plus cough assist
 - *It depends on:* vital capacity, peak cough flow, sleep study carbon dioxide, chest infections, swallowing, scoliosis
 - *AI today:* Early research
@@ -1593,7 +1693,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Clear a ventilator or cough assist user with weak breathing muscles for air travel?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Fly with own ventilator and spare battery / Low-oxygen test before deciding / Fly with ventilator plus oxygen / Delay or travel by land
 - *It depends on:* resting oxygen and carbon dioxide, lung capacity, hours of ventilation, flight length, battery and airline approval, recent chest infection
 - *AI today:* Early research
@@ -1603,11 +1703,75 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
+<summary><b>Outpatient and home therapy</b> (5)</summary>
+
+**🟡 Give follow-up therapy by video, in the clinic or at home?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Video / Clinic / Home visit / Mix of video and clinic
+- *It depends on:* falls risk when alone, need for hands-on treatment, helper present, internet and camera, travel distance, state license rules
+- *AI today:* Early research
+- *Guidance to check:* APTA: telehealth; AHA/ASA: stroke rehabilitation
+- <sub>`rehabi-289`, draft</sub>
+
+**🟡 Clear this patient for pool therapy this week?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Go in with a waterproof cover / Go in with one-to-one support / Wait until the problem settles / Use land-based therapy
+- *It depends on:* open wound or tube, bowel or bladder accidents, seizure control, lung capacity, tracheostomy, ability to hold head up
+- *AI today:* Early research
+- *Guidance to check:* CDC: pool health and safety; APTA: aquatic therapy
+- <sub>`rehabi-290`, draft</sub>
+
+**🟡 Use electrical stimulation or ultrasound heat on this area today?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Use it with skin checks / Use another site or method / Ask the device clinic or doctor first / Leave it out
+- *It depends on:* pacemaker or stimulator, cancer nearby, clot in the limb, skin feeling, pregnancy, metal implant or growth plate
+- *AI today:* Early research
+- *Guidance to check:* APTA: electrophysical agents; FDA: powered muscle stimulators
+- <sub>`rehabi-291`, draft</sub>
+
+**🟦 What to do when a therapy patient misses two visits in a row?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call and rebook / Offer video or a different time / Tell the referring doctor / Close the case with a way back
+- *It depends on:* reason for missing, recent surgery or stiffness risk, transport or cost trouble, past attendance, referrer aware, waiting list
+- *AI today:* Early research
+- *Guidance to check:* APTA: physical therapy documentation; Local policy
+- <sub>`rehabi-288`, draft</sub>
+
+**🟡 Move from home therapy visits to clinic therapy?**
+
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Stay with home visits / Move to clinic / Video sessions with some clinic visits / Finish with a home program
+- *It depends on:* effort needed to leave home, transport, goals needing equipment, falls outside, payer homebound rule, caregiver time
+- *AI today:* Early research
+- *Guidance to check:* CMS: home health homebound rule; APTA: home health physical therapy
+- <sub>`rehabi-287`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Pain during rehab</b> (1)</summary>
+
+**🟡 Time the pain drug before therapy, give it only on request, or try other relief first?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Give a planned dose before therapy / Give only on request / Use heat, ice or nerve stimulation first / Move the session to suit the present dose
+- *It depends on:* pain at rest and on moving, drowsiness after the last dose, falls risk, time the drug takes to work, sessions cut short by pain, heat or ice helpful
+- *AI today:* Early research
+- *Guidance to check:* CDC: pain and opioid prescribing; Local policy
+- <sub>`rehabi-273`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Peripheral nerve injury</b> (1)</summary>
 
 **🔺 Refer a nerve injury for surgery when the needle study shows no recovery at three months?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat exam and study in weeks / Refer now for nerve repair or transfer / Refer for tendon transfer
 - *It depends on:* months since injury, voluntary motor units, nerve response size, open or closed injury, distance to target muscle, exam change
 - *AI today:* Early research
@@ -1621,7 +1785,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Add bed cycling or muscle stimulation for an ICU patient too weak or drowsy to stand?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Passive movement and positioning / In-bed cycling / Electrical muscle stimulation / Lighten sedation then sit up
 - *It depends on:* alertness, blood pressure drug doses, oxygen need, leg clot or fracture, pacemaker, skin and swelling
 - *AI today:* Early research
@@ -1631,7 +1795,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which next setting for an ICU survivor who is weak and still needs breathing support?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long-term acute care hospital / Inpatient rehab hospital / Nursing facility with ventilator care / Home with equipment and nursing
 - *It depends on:* hours off the ventilator, therapy tolerated each day, thinking, dialysis or wounds, family help, insurance rules
 - *AI today:* Early research
@@ -1641,11 +1805,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Poststroke dysphagia</b> (7)</summary>
+<summary><b>Poststroke dysphagia</b> (9)</summary>
 
 **🟡 Order an instrumental swallow study after a failed or unclear bedside swallow test?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Video x-ray swallow study / Scope swallow study / Bedside therapist assessment and repeat
 - *It depends on:* voice quality, cough strength, stroke site, chest infection, alertness, tracheostomy
 - *AI today:* Early research
@@ -1655,7 +1819,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Add electrical stimulation to swallowing exercises when recovery stalls after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercises alone / Skin-surface stimulation plus exercises / Throat catheter stimulation plus exercises
 - *It depends on:* weeks since stroke, swallow study pattern, tracheostomy, pacemaker or other implant, ability to exercise, device access
 - *AI today:* Early research
@@ -1665,7 +1829,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Allow plain water between meals, or thickened liquids only, after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Thickened liquids only / Plain water between meals with strict mouth care / Thin liquids with swallow technique / Tube fluids for now
 - *It depends on:* swallow study findings, mouth hygiene, chest disease and past pneumonia, alertness and mobility, fluid intake and sodium, dislike of thickener
 - *AI today:* Early research
@@ -1675,7 +1839,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Place a stomach feeding tube, or keep the nasal tube, when swallowing has not recovered after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Keep nasal tube and retest / Stomach tube / Careful hand feeding by choice
 - *It depends on:* days since stroke, swallow study trend, tube dislodgement, expected recovery, blood thinners, patient wishes
 - *AI today:* Validated tools
@@ -1685,7 +1849,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Support eating by mouth when a patient accepts the risk of food entering the lungs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Careful eating with agreed limits / Modified diet plus therapy / Time-limited tube feeding, then review / Comfort-focused care
 - *It depends on:* decision capacity, stated values, expected swallowing recovery, past pneumonia, distress with tube feeding, life expectancy
 - *AI today:* Human judgment
@@ -1693,9 +1857,18 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [Palliative and End-of-Life Care in Stroke: A Scientific Statement From the American Heart…](https://doi.org/10.1161/str.0000000000000479) (2025)
 - <sub>`rehabi-179`, reviewed by an AI specialist</sub>
 
+**🟡 Who needs a staff member beside them for the whole meal?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* One-to-one help / Supervised dining table / Set up and check back / Eat alone
+- *It depends on:* pocketing food, impulsive eating, arm weakness, past choking, diet level, trained family present
+- *AI today:* Early research
+- *Guidance to check:* ASHA: adult dysphagia; Local policy
+- <sub>`rehabi-304`, draft</sub>
+
 **🔺 Take out a tracheostomy tube when swallowing is still unsafe after stroke or brain injury?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Cuff-down and speaking valve trials first / Capping trial, then removal / Keep the tube and retest / Smaller uncuffed tube
 - *It depends on:* saliva pooling on scope exam, cough strength, suction need, alertness, capping trial result, upper airway narrowing
 - *AI today:* Early research
@@ -1703,9 +1876,18 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [Clinical consensus statement: tracheostomy care](https://doi.org/10.1177/0194599812460376) (2013)
 - <sub>`rehabi-180`, reviewed by an AI specialist</sub>
 
+**🟡 Move a patient up to firmer food or thinner drinks today?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Move up one step with a watched meal / Keep the present level / Repeat an instrumental study first
+- *It depends on:* cough or wet voice at meals, chest signs or fever, alertness, chewing, last swallow study, intake on the present diet
+- *AI today:* Early research
+- *Guidance to check:* ASHA: adult dysphagia; AHA/ASA: stroke rehabilitation
+- <sub>`rehabi-303`, draft</sub>
+
 **🟡 Take out the stomach tube once a stroke patient is eating again?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Remove the tube / Keep it unused for some weeks as backup / Keep it for fluids and drugs only
 - *It depends on:* share of calories by mouth, weight trend, fluid intake, time since tube placed, chest infections, repeat swallow study
 - *AI today:* Early research
@@ -1720,7 +1902,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Bring in a pregnant woman who may not feel contractions when she has new spasms or leaking?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Labor unit monitoring now / Same-day cervix and urine check / Admit until birth / Teach womb checks and review in days
 - *It depends on:* injury level, weeks of pregnancy, blood pressure swings, cervix length or dilation, distance from hospital, past fast labor
 - *AI today:* Early research
@@ -1730,7 +1912,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Is high blood pressure with headache near birth dysreflexia or preeclampsia?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Remove triggers and give epidural pain relief / Magnesium and preeclampsia care / Treat for both while tests are sent
 - *It depends on:* injury level, pressure rise with contractions, usual blood pressure, urine protein and platelets, bladder or bowel trigger, weeks of pregnancy
 - *AI today:* Early research
@@ -1740,7 +1922,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Plan delivery at a high-risk center for a pregnant woman with a high spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-risk center with early anesthesia visit / Shared care with local hospital / Early admission near term
 - *It depends on:* injury level, dysreflexia history, lung function, ability to feel labor, skin condition, anesthesia access
 - *AI today:* Early research
@@ -1750,7 +1932,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Plan vaginal birth with early epidural or a planned cesarean after spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vaginal birth with early epidural / Assisted vaginal birth with short pushing / Planned cesarean
 - *It depends on:* injury level and dysreflexia, pelvis and hip range, past cesarean, spine hardware, breathing reserve, patient wishes
 - *AI today:* Early research
@@ -1760,7 +1942,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Continue baclofen and other spasm or nerve pain drugs in pregnancy and breastfeeding?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue lowest helpful dose with newborn watch / Taper slowly before or early in pregnancy / Change to a safer drug or injection / Consider spinal pump delivery
 - *It depends on:* drug and dose, harm from stopping suddenly, weeks of pregnancy, spasm effect on transfers, breathing, newborn unit plan
 - *AI today:* Early research
@@ -1775,7 +1957,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Change the cushion, the wheelchair or the sitting time when red skin appears over a sitting bone?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bed rest off the area until skin recovers / Pressure mapping and new cushion / Refit wheelchair with tilt / Shorter sitting time with checks
 - *It depends on:* blanching, hours seated, sensation, cushion age, posture and pelvic tilt, prior skin breakdown or flap
 - *AI today:* Early research
@@ -1785,7 +1967,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Turn a newly paralyzed patient more often, or lengthen the interval on a better mattress?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Frequent turns on a foam mattress / Longer interval on a pressure-relieving mattress with skin checks / Powered air mattress plus turns / Small tilts with heels floated when turns are not tolerated
 - *It depends on:* skin response after each turn, mattress type, spine stability, breathing when flat, moisture, sleep loss
 - *AI today:* Early research
@@ -1795,7 +1977,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Send a paralyzed patient with a deep pressure wound and fever to hospital tonight?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency transfer for sepsis care and imaging / Same-day tests on site for other sources / Urgent surgical drainage or debridement
 - *It depends on:* blood pressure and alertness, spreading redness, gas or foul drainage, urine and chest findings, dysreflexia or new spasms, care available on site
 - *AI today:* Early research
@@ -1805,7 +1987,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Is pressure wound risk high enough to order a special bed and cushion on day one of spinal cord rehab?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Foam mattress and standard cushion with daily skin checks / Pressure-relieving mattress and fitted cushion now / Same plus tilt schedule and limited sitting
 - *It depends on:* help needed for bed to chair transfer, friction and moisture, injury level and completeness, past skin breakdown, nutrition, hours sitting
 - *AI today:* Validated tools
@@ -1815,7 +1997,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 When to let a patient sit again after a sitting-bone wound has healed without surgery?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Short sitting periods built up on a schedule / Extend bed rest and recheck / Fit new seating first, then start sitting
 - *It depends on:* weeks since closure, scar strength and drainage, past breakdown at the site, spasms and hip range, cushion pressure map, caregiver help
 - *AI today:* Early research
@@ -1826,11 +2008,39 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Rehab after fracture or illness</b> (6)</summary>
+<summary><b>Refused therapy</b> (1)</summary>
+
+**🟡 Is a patient who refuses therapy in pain, low in mood, confused or just worn out?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Treat pain and return later / Screen for depression / Check for delirium or illness / Agree a shorter session
+- *It depends on:* pain score, sleep last night, mood screen, new confusion, time of day, recent bad news
+- *AI today:* Early research
+- *Guidance to check:* APTA: acute care physical therapy; Local policy
+- <sub>`rehabi-274`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Rehab admission and beds</b> (1)</summary>
+
+**🟡 Which referred patient gets the next free rehab hospital bed?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Offer it to the longest-waiting ready patient / Offer it to the patient most likely to lose ground by waiting / Hold it for a specialty unit match / Refer one patient to another facility
+- *It depends on:* days ready and waiting, medical stability, therapy tolerance, home to return to, special needs such as dialysis or isolation, insurer approval in hand
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation coverage; Local policy
+- <sub>`rehabi-267`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Rehab after fracture or illness</b> (7)</summary>
 
 **🟡 Which walking aid: cane, standard walker, wheeled walker or none?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cane / Two-wheel walker / Four-wheel walker with seat / Gait training without an aid
 - *It depends on:* weight-bearing limits, balance, grip and arm strength, memory, walking speed, home layout
 - *AI today:* Early research
@@ -1839,7 +2049,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send to clinic therapy or teach a home program after knee replacement?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home program with checks / Outpatient clinic therapy / Therapist home visits / Video therapy
 - *It depends on:* knee bend and straightening, quadriceps strength, pain control, travel and home help, internet access, other joint disease
 - *AI today:* Early research
@@ -1848,16 +2058,25 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Keep strict arm limits after open heart surgery, or allow pain-free movement close to the body?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Strict lifting and reaching limits for a set time / Pain-free movement with arms close to the body / Hold arm loading and call the surgeon
 - *It depends on:* breastbone stability or clicking, wound drainage, weeks since surgery, diabetes and obesity, walker or transfer needs, pain
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rehabi-262`, draft</sub>
 
+**🟡 Ring the surgeon about unclear weight-bearing orders, or start with the strictest limit?**
+
+- *When:* Dose and deliver · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Ring before any standing / Start with no weight on the limb and ring today / Follow the surgeon's standing protocol
+- *It depends on:* order missing or conflicting, type of repair, bone quality, patient able to follow limits, hours until the surgeon replies, harm from another day in bed
+- *AI today:* Early research
+- *Guidance to check:* APTA: hip fracture physical therapy; Local policy
+- <sub>`rehabi-278`, draft</sub>
+
 **🔺 Stop therapy when progress stalls, or keep going?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Look for a treatable reason and reset goals / Change to a home program with a recheck / Continue skilled therapy to hold function
 - *It depends on:* change on a repeated test, new illness, low mood or pain, risk of decline if stopped, patient goals, skilled need
 - *AI today:* Human judgment
@@ -1866,7 +2085,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Discharge a patient who insists on going home when the team thinks it is unsafe?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Discharge home with the fullest support plan / Trial home visit first / Formal capacity assessment / Short nursing facility stay by agreement
 - *It depends on:* decision capacity, falls risk, night-time help, home hazards, ability to call for help, choices already offered
 - *AI today:* Human judgment
@@ -1875,7 +2094,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Extend strength training after usual therapy ends following a hip fracture?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop with a home exercise plan / Supervised strength and balance program / Home visits by a therapist / Fall clinic referral
 - *It depends on:* walking speed, chair rise ability, heart disease, fracture healing, memory problems, home exercise follow-through
 - *AI today:* Early research
@@ -1886,11 +2105,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Rehab inpatient complications</b> (9)</summary>
+<summary><b>Rehab inpatient complications</b> (12)</summary>
 
 **🔺 Start a clot prevention drug in a rehab patient who cannot walk after a brain bleed?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Leg compression pumps only / Low-dose blood thinner injection once the bleed is stable / Screening leg ultrasound, then decide
 - *It depends on:* days since bleed, stable repeat head scan, cause of bleed, leg movement, platelet count and kidney function, planned surgery
 - *AI today:* Early research
@@ -1900,7 +2119,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Work up a new fever on the rehab unit, or send the patient back to acute care?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* On-site tests and treatment with a recheck time / Transfer now / Stop a suspect drug and test for a clot
 - *It depends on:* blood pressure and breathing rate, new confusion, catheter or surgical wound, leg swelling, new drugs, on-site tests at night
 - *AI today:* Early research
@@ -1909,7 +2128,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Image the belly before giving more laxatives or enemas to a bloated rehab patient?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Rectal exam then bowel program / Belly X-ray first / Emergency CT and surgical call / Stop slowing drugs and correct potassium
 - *It depends on:* days since stool, vomiting, belly tenderness, opioid or anticholinergic use, stool on rectal exam, spinal cord injury or past belly surgery
 - *AI today:* Early research
@@ -1918,7 +2137,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Accept this patient to the rehab hospital today, or hold when a bounce back to acute care is likely?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Accept today / Accept with a medical plan and a check within hours / Keep in acute care and review again tomorrow / Choose a setting with more medical cover
 - *It depends on:* self-care and transfer ability, vital signs and blood tests in the last day, delirium, dialysis, surgical wound problems, unfinished tests or procedures
 - *AI today:* Early research
@@ -1928,7 +2147,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Let a rehab inpatient walk alone in the room, or require staff help?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Walks alone in the room / Walks with staff only / Alone by day and staff help at night / Staff help plus timed toilet visits and alarm
 - *It depends on:* transfer and step performance, impulsivity and memory, communication problems, past falls, night toilet trips, sedating or seizure drugs
 - *AI today:* Validated tools
@@ -1938,16 +2157,35 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Let a patient carrying C. difficile or a resistant germ use the shared therapy gym?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Therapy in own room / Last gym slot with gown, gloves and cleaning / Shared gym once diarrhea or drainage is contained
 - *It depends on:* diarrhea or draining wound, ability to wash hands, germ and isolation type, equipment cleaning, therapy goals, vulnerable patients nearby
 - *AI today:* Early research
 - *Guidance to check:* CDC: isolation precautions
 - <sub>`rehabi-197`, reviewed by an AI specialist</sub>
 
+**🟡 Start, delay or cancel exercise when glucose is low or very high before therapy?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Give carbohydrate and recheck first / Go ahead with a check midway / Cancel and call the doctor
+- *It depends on:* glucose now and trend, insulin or sulfonylurea timing, last meal, ketones or feeling ill, past lows with exercise, length of session
+- *AI today:* Early research
+- *Guidance to check:* ADA: physical activity and diabetes
+- <sub>`rehabi-276`, draft</sub>
+
+**🔺 Walk a patient with a new leg clot today, or wait for the blood thinner to work?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Walk today once treatment has started / Wait for the drug's effect and then walk / Stop and check for a lung clot first
+- *It depends on:* time of first dose, clot site, breathlessness or fast pulse, filter in place, bleeding risk, leg pain and swelling
+- *AI today:* Early research
+- *Guidance to check:* APTA: venous thromboembolism
+- *Documents:* [Role of Physical Therapists in the Management of Individuals at Risk for or Diagnosed With…](https://doi.org/10.1093/ptj/pzac057) (2022)
+- <sub>`rehabi-277`, draft</sub>
+
 **🔺 Hold therapy today for abnormal vital signs or blood results?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with monitoring / Modify intensity / Hold and assess for clot, bleed or infection
 - *It depends on:* resting heart rate, blood pressure, oxygen level, hemoglobin, platelets, new symptoms
 - *AI today:* Early research
@@ -1956,16 +2194,25 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Stop an antidepressant or seizure drug when sodium drops during rehab?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Switch the suspect drug and recheck / Keep the drug and restrict fluids / Test for salt loss after brain injury / Transfer for urgent correction
 - *It depends on:* sodium level and speed of fall, confusion or seizure, seizure history, fluid status, recent brain injury, other suspect drugs
 - *AI today:* Early research
 - *Guidance to check:* FDA: sertraline label; FDA: carbamazepine label
 - <sub>`rehabi-198`, reviewed by an AI specialist</sub>
 
+**🟡 Which way to get a patient upright when blood pressure drops on sitting up?**
+
+- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Lie down and call the nurse / Use leg wraps and a belly binder and retry / Use a tilt table / Review tablets before the next session
+- *It depends on:* size of the drop, dizziness or faint, spinal cord level, fluid state, blood pressure drugs due, days in bed
+- *AI today:* Early research
+- *Guidance to check:* PVA Consortium for Spinal Cord Medicine: early acute management; Local policy
+- <sub>`rehabi-275`, draft</sub>
+
 **🟡 Challenge an insurer's refusal of inpatient rehab, or accept another setting?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Doctor-to-doctor call and expedited appeal / Nursing facility with a review date / Home with intensive therapy
 - *It depends on:* need for daily doctor review, therapies tolerated, expected gain, home support, plan rules and deadline, quality of the other setting
 - *AI today:* Human judgment
@@ -1975,11 +2222,76 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
+<summary><b>Rehab leave and discharge planning</b> (5)</summary>
+
+**🟡 Is a hospital patient likely to need a facility rather than home after this stay?**
+
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *Options:* Plan for home now / Start facility referrals early / Recheck the score after more therapy
+- *It depends on:* mobility score, daily activity score, age, home support, thinking, living alone before admission
+- *AI today:* Validated tools
+- *Guidance to check:* APTA: acute care physical therapy
+- *Documents:* [AM-PAC "6-Clicks" functional assessment scores predict acute care hospital discharge…](https://doi.org/10.2522/ptj.20130359) (2014)
+- <sub>`rehabi-284`, draft</sub>
+
+**🟡 Allow a day or overnight home pass before discharge?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Day pass only / Overnight pass / Practice stay in the unit's training flat / No pass and train family here
+- *It depends on:* safe transfers by family, tablets and injections to give, steps and bathroom at home, confusion or wandering, insurer rule on leave, distance from hospital
+- *AI today:* Early research
+- *Guidance to check:* CMS: leave of absence rules; Local policy
+- <sub>`rehabi-282`, draft</sub>
+
+**🟡 Keep, bring forward or push back the discharge date at the weekly team meeting?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Keep the date / Go home sooner with home therapy / Extend with named goals / Change the destination
+- *It depends on:* gains this week, goals left, equipment arrival, family training done, insurer end date, medical problems
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation team conference
+- <sub>`rehabi-283`, draft</sub>
+
+**🟦 Check the home by a visit, a video tour or family photos before discharge?**
+
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Therapist visit / Live video tour / Photos and door widths from family / Home check by home care in the first days
+- *It depends on:* stairs and bathroom layout, wheelchair use, distance, family able to film, falls before admission, days left
+- *AI today:* Early research
+- *Guidance to check:* AOTA: home modifications; Local policy
+- <sub>`rehabi-285`, draft</sub>
+
+**🟦 Who makes sure outpatient therapy really starts after discharge?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Ward clerk books before discharge / Case manager calls within a week / Clinic calls and refers back if no reply / Switch to home therapy
+- *It depends on:* first visit booked, days since discharge, transport, insurer approval, phone working, risk of losing function
+- *AI today:* Early research
+- *Guidance to check:* CMS: discharge planning; AHA/ASA: stroke rehabilitation
+- <sub>`rehabi-286`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Rehab on-call</b> (1)</summary>
+
+**🔺 Manage a night problem on the rehab unit by phone, or send to the emergency department?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Phone orders and recheck within the hour / Doctor comes in / Call an ambulance now
+- *It depends on:* vital signs and trend, change in alertness, tests possible on site, blood thinner use, time for a doctor to arrive, treatment limits
+- *AI today:* Early research
+- *Guidance to check:* CMS: hospital conditions for rehabilitation units; AHRQ: rapid response systems
+- <sub>`rehabi-305`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Return to driving</b> (4)</summary>
 
 **🔺 Allow driving with partial visual field loss after stroke?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Stop driving / Formal field test then on-road evaluation / Scanning training, then retest / Apply for a licensing exception
 - *It depends on:* formal field size, neglect, legal field limit, months since stroke, scanning skill, commercial license
 - *AI today:* Early research
@@ -1988,7 +2300,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Clear a patient to drive after a stroke or brain injury?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Not yet and retest / Formal on-road evaluation / Clear with limits or adapted controls
 - *It depends on:* visual fields, attention and speed tests, seizures, arm and leg control, state law, insight
 - *AI today:* Validated tools
@@ -1998,7 +2310,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 How long to wait before retesting after a failed road test following brain injury?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Retest after months of recovery / Driver training or adapted controls, then retest / End driving and plan transport
 - *It depends on:* type of errors, time since injury, still improving, seizure or drug change, training access, need to drive
 - *AI today:* Early research
@@ -2008,7 +2320,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Report a patient who keeps driving against advice after a stroke or brain injury?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Report to the licensing authority / Written advice and family plan, with early recheck / Urgent on-road evaluation
 - *It depends on:* state or provincial reporting law, seizure or crash, insight, visual field and attention tests, commercial license, family observations
 - *AI today:* Human judgment
@@ -2018,11 +2330,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Spasticity</b> (11)</summary>
+<summary><b>Spasticity</b> (13)</summary>
 
 **🔺 Send to emergency care for new swallowing or breathing trouble after botulinum toxin?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency care now / Same-day exam with breathing and swallow tests / Call public health about antitoxin from the emergency department
 - *It depends on:* days since injection, total dose and sites, voice change, neck weakness, breathing numbers, muscle or nerve disease
 - *AI today:* Early research
@@ -2031,7 +2343,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which hidden cause to look for first when spasticity suddenly gets worse?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Bladder, bowel, skin and infection check / Emergency pump evaluation / Spine or brain imaging / Review missed or new drugs
 - *It depends on:* baclofen pump and refill date, fever, bladder and bowel, skin wounds, fracture or clot signs, new weakness or level
 - *AI today:* Early research
@@ -2040,7 +2352,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Book early spasticity checks for a stroke patient likely to develop it, or wait for referral?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Spasticity clinic visit booked within weeks / Tone check added to each therapy visit with a referral trigger / Routine stroke follow-up only
 - *It depends on:* severity of arm and leg weakness, early rise in muscle tone, loss of feeling, bleed or large stroke, pain, who will see the patient after discharge
 - *AI today:* Early research
@@ -2050,7 +2362,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Inject botulinum toxin in the first weeks after stroke, or wait?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stretch, position and recheck soon / Inject early with therapy / Wait until tone limits care or function
 - *It depends on:* time since stroke, tone and early tightening, pain, voluntary movement returning, swallowing problems, therapy access
 - *AI today:* Early research
@@ -2060,7 +2372,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer an adult for tendon surgery for a clenched hand or turned-in foot?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical referral / Diagnostic nerve block first / More injections with casting / Brace and care adaptations
 - *It depends on:* fixed contracture or movable, voluntary control, skin or hygiene trouble, months since injury, response to injections, goals
 - *AI today:* Early research
@@ -2070,7 +2382,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer for a trial of intrathecal baclofen when injections and pills fail?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intrathecal test dose / Change injection plan / Nerve block with phenol or alcohol / Accept current control
 - *It depends on:* severity across limbs, function goals, infection risk, ability to attend refills, seizures, anticoagulant use
 - *AI today:* Early research
@@ -2080,7 +2392,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Treat spasticity with a pill, an injection or not at all?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove triggers and stretch / Botulinum toxin injection / Oral drug / Injection plus casting
 - *It depends on:* focal or widespread, effect on function, time since onset, sedation risk, use of tone for standing, liver function, triggers such as infection
 - *AI today:* Early research
@@ -2090,7 +2402,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Lower or stop oral baclofen in a patient with new confusion or kidney failure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Taper with monitoring / Reduce dose and recheck / Urgent hospital care with kidney team
 - *It depends on:* eGFR, alertness, breathing rate, duration of use, seizure history, other sedatives
 - *AI today:* Early research
@@ -2099,7 +2411,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which muscles to inject, and at what total dose, for a clenched hand and bent elbow?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Treat the most limiting muscles first / Treat the full arm pattern / Lower total and stage sessions
 - *It depends on:* target muscles, prior response, swallowing or breathing weakness, body weight, ultrasound findings, other toxin use
 - *AI today:* Early research
@@ -2107,9 +2419,18 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026)
 - <sub>`rehabi-036`, reviewed by an AI specialist</sub>
 
+**🟡 Which patients keep their injection visit when a botulinum toxin clinic day is cut short?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Treat today / Move to the next clinic within two weeks / Offer another injector / Bridge with splint or tablets
+- *It depends on:* weeks since last injection, pain or skin damage from tightness, therapy or cast booked to follow, travel distance, drug already released by pharmacy, past deferrals
+- *AI today:* Early research
+- *Guidance to check:* AAPM&amp;R: spasticity care; Local policy
+- <sub>`rehabi-297`, draft</sub>
+
 **🟡 Continue tizanidine or dantrolene when liver tests rise?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop now, with a taper for tizanidine / Lower dose and repeat tests soon / Change to baclofen or injections
 - *It depends on:* size of rise, jaundice or symptoms, baseline liver disease, interacting drugs, alcohol, benefit from the drug
 - *AI today:* Early research
@@ -2118,13 +2439,22 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 What to change when botulinum toxin stops helping spasticity?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Retarget with ultrasound or stimulation guidance / Raise the dose within label limits / Switch toxin type / Phenol block, pump or surgery
 - *It depends on:* first response, dose and muscles, guidance method, injection interval, fixed contracture, forehead or small muscle test
 - *AI today:* Early research
 - *Guidance to check:* FDA: botulinum toxin labels; AHA/ASA: adult stroke rehabilitation and recovery
 - *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026)
 - <sub>`rehabi-208`, reviewed by an AI specialist</sub>
+
+**🟡 Recast, pause or stop serial casting for a tight ankle or elbow?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Put on the next cast / Take a few days' break / Stop and fit a splint / Refer for injection or surgery
+- *It depends on:* motion gained by the last cast, skin redness or blister, swelling or numbness, pain, days since toxin injection, family able to check skin
+- *AI today:* Early research
+- *Guidance to check:* AACPDM: spasticity care; AOTA: adult stroke therapy
+- <sub>`rehabi-298`, draft</sub>
 
 </details>
 
@@ -2133,7 +2463,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Prescribe high-dose folic acid before pregnancy when either partner has spina bifida?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prescription high dose before conception / Standard supplement dose / High dose plus genetics referral
 - *It depends on:* which partner is affected, past affected pregnancy, seizure drugs, vitamin B12 status, weeks before conception, kidney or gut disease
 - *AI today:* Early research
@@ -2143,7 +2473,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Check the shunt or the spinal cord first when a child with spina bifida loses skills?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Emergency shunt evaluation / Spine MRI for tethered cord / Both brain and spine imaging / Bladder testing first
 - *It depends on:* headache, vomiting, new leg weakness, bladder change, scoliosis speed, breathing or swallowing change
 - *AI today:* Early research
@@ -2152,7 +2482,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Keep working on walking, or move to a wheelchair, in a child with spina bifida?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Braces and walker as main mobility / Wheelchair as main mobility / Both, by setting and distance / Check for tethered cord before changing aids
 - *It depends on:* level of muscle strength, energy cost, skin wounds, hip and knee contracture, weight, school and play goals
 - *AI today:* Early research
@@ -2162,7 +2492,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Operate on a hip out of joint in a child with spina bifida?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leave the hip and support function / Release tight muscles only / Surgical hip reduction
 - *It depends on:* muscle level, walking ability, one hip or both, pain, pelvic tilt and seating, spine curve
 - *AI today:* Early research
@@ -2172,7 +2502,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Move a young adult with spina bifida to adult care now or later?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer now with a named adult team and summary / Overlap visits in both clinics / Delay with a skills plan and date
 - *It depends on:* self-care skills, thinking and planning, shunt and kidney status, adult clinic available, insurance, guardian or decision support
 - *AI today:* Early research
@@ -2187,7 +2517,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Stop blood clot prevention drugs some weeks after a new spinal cord injury?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at the planned end date / Extend while risk factors persist / Switch to compression devices if bleeding
 - *It depends on:* weeks since injury, motor completeness, leg fracture, prior clot or cancer, bleeding risk, daily mobility
 - *AI today:* Early research
@@ -2197,7 +2527,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Use paralysis-specific heart and sugar risk tests, or the general schedule, after spinal cord injury?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Fasting lipids, glucose and A1c with paralysis weight limits / Add a glucose tolerance test / Body composition scan first / General population schedule
 - *It depends on:* years since injury, waist and body fat, A1c with anemia or transfusion, lipids, blood pressure pattern, family history
 - *AI today:* Early research
@@ -2206,7 +2536,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Transfer for belly imaging when a person with tetraplegia feels vaguely unwell?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency abdominal CT and surgical review / Same-day exam, blood tests and belly x-ray / Treat a bladder or bowel cause under close watch
 - *It depends on:* level of injury, appetite and distension, shoulder pain, new spasms, blood pressure swings, fever
 - *AI today:* Early research
@@ -2215,7 +2545,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Order a sleep study in tetraplegia even without snoring or sleepiness?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Lab sleep study with carbon dioxide / Home sleep test / Overnight oxygen and carbon dioxide recording / Symptom review and retest later
 - *It depends on:* injury level, months since injury, morning headache, daytime carbon dioxide, sedating and spasm drugs, ability to use a home test
 - *AI today:* Early research
@@ -2224,7 +2554,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Order a spine MRI when strength or feeling worsens years after a spinal cord injury?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Emergency MRI when loss is fast or fever is present / Planned MRI of whole spine / Treat reversible causes then re-examine / Nerve testing for limb entrapment
 - *It depends on:* new sensory level, pain with coughing, change in spasticity, hours or months of change, fever or spinal hardware, urinary infection
 - *AI today:* Early research
@@ -2234,7 +2564,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat fever in new tetraplegia as infection, or as clot, drug reaction or lost heat control?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Cultures and antibiotics now if unstable while searching / Infection and clot tests before any antibiotic / Cool room and patient and recheck soon / Stop a suspect drug and image belly or spine
 - *It depends on:* temperature against room heat, blood pressure and alertness, chest and urine findings, leg swelling, new drugs, wound or spine hardware
 - *AI today:* Early research
@@ -2243,7 +2573,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Tell a patient whether walking is likely after the first full exam of a spinal cord injury?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Share a likely range now / Wait and repeat the exam / Refer to peer and psychology support first
 - *It depends on:* motor and sensory grade, pinprick in sacral area, age, time since injury, sedation, patient readiness
 - *AI today:* Validated tools
@@ -2253,7 +2583,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Add skin-surface spinal stimulation to hand therapy after incomplete tetraplegia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Task practice alone / Clinic stimulation with task practice / Clinic then home stimulation
 - *It depends on:* completeness, level of injury, time since injury, implanted devices, dysreflexia history, ability to use it at home
 - *AI today:* Early research
@@ -2262,7 +2592,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 How to respond when a person with high tetraplegia asks to stop the ventilator?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Time-limited trial with peer support and review date / Ethics and palliative care review, then plan withdrawal / Treat mood, pain and communication barriers first
 - *It depends on:* decision capacity, treatable depression or pain, weeks since injury, knowledge of life at home on a ventilator, family and faith, repeated wish
 - *AI today:* Human judgment
@@ -2271,7 +2601,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Offer nerve or tendon transfer surgery to improve hand function in tetraplegia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now for nerve transfer / Refer for tendon transfer / Combine nerve and tendon transfers / Splints, task practice or stimulation without surgery
 - *It depends on:* months since injury, motor level, which muscles have live nerves, contracture, goals, time off arm use
 - *AI today:* Early research
@@ -2280,7 +2610,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer for diaphragm pacing when a ventilator is still needed after high spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for diaphragm pacing now / Continue structured weaning with ventilator-free time / Long-term tracheostomy ventilation / Mask and mouthpiece ventilation instead of tracheostomy
 - *It depends on:* phrenic nerve and diaphragm response, months since injury, lung disease and secretions, failed weaning attempts, patient goals, caregiver support
 - *AI today:* Early research
@@ -2289,7 +2619,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Start a drug for low blood pressure that stops a patient sitting up after spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Binder, stockings and slow tilt / Midodrine / Fludrocortisone / Droxidopa
 - *It depends on:* sitting pressure drop, symptoms, lying pressure, dysreflexia history, other drugs, urine retention
 - *AI today:* Early research
@@ -2298,7 +2628,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat low mood after spinal cord injury with talking therapy, a drug or both?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent safety plan and psychiatric review / Talking therapy / Antidepressant / Both together
 - *It depends on:* suicidal thoughts, severity and duration, past depression, pain and sleep, alcohol or opioid use, drug effects on spasms, bladder and blood pressure
 - *AI today:* Early research
@@ -2307,7 +2637,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Treat low sodium in new tetraplegia by limiting water or by giving salt?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Limit water / Salt tablets or saline with blood pressure support / Concentrated saline in a monitored unit / Stop the culprit drug and recheck
 - *It depends on:* sodium level and speed of fall, confusion or seizure, fluid volume and blood pressure, urine sodium and concentration, water intake, drugs that lower sodium
 - *AI today:* Early research
@@ -2316,7 +2646,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which route to pregnancy for a man with spinal cord injury who cannot ejaculate?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vibration at home with insemination once shown safe in clinic / Vibration or electrical ejaculation in clinic with blood pressure checks / Surgical sperm retrieval with in vitro fertilization / Donor sperm or adoption advice
 - *It depends on:* injury level, dysreflexia history, semen quality, partner age and fertility, hand function, cost
 - *AI today:* Early research
@@ -2325,7 +2655,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for shoulder pain in a wheelchair user who cannot rest the arm?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change transfers and chair set-up plus exercise / Add a guided injection / Rest with a power chair and transfer help / Refer for tendon surgery with a care plan
 - *It depends on:* tendon tear on ultrasound or MRI, transfer technique, chair fit and weight, neck or syrinx signs, months of pain, help at home
 - *AI today:* Early research
@@ -2334,7 +2664,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer a person with long-standing paralysis to an implanted spinal stimulator trial?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Registered trial of an implanted stimulator / Skin-surface stimulation with therapy / Continue current rehab without stimulation / Advise against paid unapproved treatment
 - *It depends on:* injury level and completeness, years since injury, infection and skin wounds, dysreflexia, bone density, hopes and travel burden
 - *AI today:* Early research
@@ -2343,7 +2673,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Take out the tracheostomy tube in a person with tetraplegia who is off daytime ventilation?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Capping trial then removal / Remove and move to mask ventilation with cough assist / Smaller or cuffless tube and retry / Keep the tube long term
 - *It depends on:* assisted cough strength, secretion load, swallowing, night carbon dioxide, airway narrowing on scope, planned surgery
 - *AI today:* Early research
@@ -2352,7 +2682,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Operate on a growing fluid cavity in the cord years after injury, or keep watching?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat exam and MRI at a set interval / Surgery to free the cord and restore fluid flow / Shunt for the cavity / Pain and function care without surgery
 - *It depends on:* new weakness or rising numb level, pain on coughing, cavity growth on MRI, tethered cord, spine alignment, arm function at stake
 - *AI today:* Early research
@@ -2361,7 +2691,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Recall a person with long-standing paralysis for a yearly full review, or see only for problems?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Yearly full review at a cord injury center / Shared yearly review with the family doctor and video support / Review for new problems only
 - *It depends on:* years since injury, kidney and bladder results, skin history, shoulder pain and function change, access to a cord injury clinic, family doctor experience
 - *AI today:* Early research
@@ -2371,11 +2701,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Stroke rehabilitation</b> (17)</summary>
+<summary><b>Stroke rehabilitation</b> (19)</summary>
 
 **🟡 Add bone density testing to fall prevention for a stroke survivor going home?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Balance program and home changes alone / Same plus bone density scan / Same plus bone treatment now for a past fragility fracture
 - *It depends on:* falls since stroke, walking ability, earlier fragility fracture, age and menopause, vitamin D level, steroid or seizure drug use
 - *AI today:* Validated tools
@@ -2385,7 +2715,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Send a rehab inpatient with a new neurologic change back to acute care?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Activate stroke team and transfer now / Urgent scan on site / Treat infection or low glucose and watch closely
 - *It depends on:* onset time, new deficit versus old, glucose, blood pressure, anticoagulant use, seizure or infection signs
 - *AI today:* Early research
@@ -2395,7 +2725,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Aim for recovery of a weak arm, or teach one-handed ways, in the first weeks after stroke?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Intensive practice aimed at recovery / Practice plus one-handed methods / Protect the arm and teach one-handed methods
 - *It depends on:* shoulder and finger movement in first days, stroke severity, age, response to magnetic brain stimulation, sensation, patient goals
 - *AI today:* Validated tools
@@ -2405,7 +2735,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Offer a rehab hospital stay to a stroke patient with earlier dementia or frailty?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Time-limited rehab hospital stay / Slower program in a nursing facility / Home with therapy and caregiver training / Comfort-focused care
 - *It depends on:* function before stroke, ability to follow and carry over steps, delirium, caregiver at home, life expectancy, patient goals
 - *AI today:* Early research
@@ -2415,7 +2745,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send a stroke patient to a rehab hospital or a skilled nursing facility?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Rehab hospital / Skilled nursing facility / Home with outpatient or telehealth therapy
 - *It depends on:* therapy tolerance, medical complexity, prior function, home support, thinking and memory, number of therapies needed
 - *AI today:* Validated tools
@@ -2425,7 +2755,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Plan for independent walking, or a wheelchair-ready home, when a patient can't walk a week after stroke?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Full walking program with a set recheck / Walking program plus wheelchair and home set-up now / Transfer and wheelchair training first with a later walking recheck
 - *It depends on:* age, knee straightening strength, sitting and standing balance, walking before stroke, neglect or confusion, home access and helpers
 - *AI today:* Validated tools
@@ -2435,7 +2765,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Offer another course of therapy to someone long after a stroke, or stop?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Time-limited course with measured goals / Home or community exercise program / Treat the new limit first, then retry / Adapt the home and stop therapy
 - *It depends on:* recent gain or decline, specific goal, reversible limits such as spasticity or pain, past therapy dose, depression, ability to practice at home
 - *AI today:* Early research
@@ -2445,7 +2775,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer for an implanted vagus nerve stimulator for a weak arm long after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Repeat course of intensive task practice / Implanted stimulator with paired therapy / Electrical muscle stimulation
 - *It depends on:* time since stroke, ischemic type, remaining hand movement, therapy already done, surgical risk, swallowing
 - *AI today:* Early research
@@ -2455,7 +2785,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Use an antidepressant after stroke to help movement when there is no depression?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No drug, continue therapy and screen mood again / Taper off one already started / Keep it because mood now needs it
 - *It depends on:* mood and anxiety screen, fracture and fall risk, seizure history, sodium level, bleeding risk, drug already started elsewhere
 - *AI today:* Early research
@@ -2465,7 +2795,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which add-on to task practice for a weak arm in the first months after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Constraint of the good arm / Electrical muscle stimulation / Mirror or imagery practice / Robot-assisted practice
 - *It depends on:* active wrist and finger extension, shoulder pain, neglect, sensation, spasticity, implanted devices
 - *AI today:* Early research
@@ -2475,7 +2805,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which device for foot drop after stroke, a brace or electrical stimulation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ankle-foot brace / Electrical stimulation device / Brace plus spasticity treatment
 - *It depends on:* ankle movement, spasticity, knee control, skin and sensation, swelling, implanted devices
 - *AI today:* Early research
@@ -2485,7 +2815,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which treatment for a patient who ignores the left side after stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Visual scanning training / Scanning plus use of the weak limb / Prism glasses sessions / Mirror therapy
 - *It depends on:* severity on bedside tests, awareness of the problem, visual field loss, arm movement, attention span, falls or collisions
 - *AI today:* Early research
@@ -2495,7 +2825,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which walking program for a stroke patient who can already walk with help?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Task practice over ground / Treadmill training with or without body support / High-intensity step training / Therapy paired with a tongue stimulation device
 - *It depends on:* walking speed, balance, endurance, heart disease, months since stroke, therapy access
 - *AI today:* Early research
@@ -2505,7 +2835,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which first help for fatigue that lasts after a stroke or brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat sleep, mood, drug or blood causes / Energy planning with graded activity / Fatigue-focused talking therapy / Time-limited wakefulness drug trial
 - *It depends on:* sleep and breathing pauses, depression, sedating drugs, thyroid and blood count, pain, daily activity pattern
 - *AI today:* Early research
@@ -2514,7 +2844,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Get a stroke patient out of bed on the first day, or wait?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Short, gentle sessions once a day has passed / Brief sitting on day one if stable / Bed-level exercise until stable
 - *It depends on:* hours since onset, stroke severity, bleed or infarct, recent clot removal or thrombolysis, blood pressure on sitting, alertness
 - *AI today:* Early research
@@ -2522,9 +2852,28 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026); [Canadian Stroke Best Practice Recommendations: Rehabilitation, Recovery and Community…](https://doi.org/10.1097/phm.0000000000002802) (2026)
 - <sub>`rehabi-230`, reviewed by an AI specialist</sub>
 
+**🟡 Order a custom ankle brace now, or walk with a loan brace first?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Use a loan or ready-made brace and recheck / Order a custom brace now / Walk without a brace with a therapist
+- *It depends on:* weeks since stroke, ankle control changing, swelling, knee buckling, skin feeling, discharge date
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: stroke rehabilitation; AOPA: ankle-foot orthoses
+- <sub>`rehabi-299`, draft</sub>
+
+**🟡 Stop a night hand splint after stroke?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop it and stretch by day / Cut down the hours / Refit it / Continue with skin checks
+- *It depends on:* finger and wrist tightness, skin marks, pain or poor sleep, active hand movement, splint worn in practice, toxin planned
+- *AI today:* Early research
+- *Guidance to check:* AHA/ASA: stroke rehabilitation
+- *Documents:* [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American…](https://doi.org/10.1161/str.0000000000000536) (2026)
+- <sub>`rehabi-300`, draft</sub>
+
 **🔺 Send a stroke patient home when the caregiver still struggles with safe transfers?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* More training with a trial visit home / Home with paid help and equipment / Short stay in a nursing facility / Long-term care
 - *It depends on:* falls in training, caregiver health and strain, home layout, equipment in place, paid help available, patient and family wishes
 - *AI today:* Human judgment
@@ -2534,7 +2883,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Send a patient with a mild or moderate stroke home early with a home rehab team?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home now with a stroke rehab team / Finish the inpatient program first / Home with outpatient therapy
 - *It depends on:* transfers with one helper, medical stability, swallowing and continence, helper at home, distance from the team, thinking and safety
 - *AI today:* Early research
@@ -2548,7 +2897,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Repeat the leg scan after a negative clot test when a paralyzed leg stays swollen?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat vein ultrasound within days / Pelvic vein CT or MRI / X-ray, bone scan or MRI for new bone or fracture / Treat as clot while waiting
 - *It depends on:* quality of first scan, days since scan, clot risk and missed prevention doses, hip motion, blood count drop, fever
 - *AI today:* Early research
@@ -2558,7 +2907,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which test comes first for a hot swollen thigh in a patient with paralysis?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Leg vein ultrasound / Plain x-ray / Ultrasound plus x-ray / Triple-phase bone scan
 - *It depends on:* time since injury, range of hip motion, fever, recent fall or transfer, clot prevention, alkaline phosphatase
 - *AI today:* Early research
@@ -2568,7 +2917,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Stop or extend the blood thinner after a leg clot in the first year of paralysis?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop at the planned end date / Extend at full dose / Extend at reduced dose / Stop and repeat ultrasound if swelling returns
 - *It depends on:* clot site and size, months treated, months since injury and activity, bleeding risk, cancer or past clot, kidney function
 - *AI today:* Early research
@@ -2579,11 +2928,61 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
+<summary><b>Therapy scheduling</b> (5)</summary>
+
+**🟡 Which hospital ward patients does the therapist see first when there are more referrals than hours?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* See today / See tomorrow / Nurse or aide walks the patient instead / Return the referral with advice
+- *It depends on:* going home today, mobility before illness, new stroke or surgery, days in bed, fall this stay, nurse able to mobilize
+- *AI today:* Early research
+- *Guidance to check:* APTA: acute care physical therapy; Local policy
+- <sub>`rehabi-269`, draft</sub>
+
+**🟡 Change to a lighter or split therapy schedule when a patient can't manage three hours a day?**
+
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Split into shorter sessions through the day / Spread the hours over seven days / Treat the cause and hold the schedule / Plan a slower-paced facility
+- *It depends on:* minutes tolerated this week, reason for fatigue, blood count and oxygen, days of the week used so far, expected recovery, insurer rule
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation coverage
+- <sub>`rehabi-268`, draft</sub>
+
+**🟡 Which rehab inpatients get the few weekend therapy slots?**
+
+- *When:* Dose and deliver · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Give a full session / Give a short or group session / Nurse-led practice only / Rest day
+- *It depends on:* going home Monday, hours short this week, new admission still to be assessed, risk of stiffness or lung trouble, family training booked
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation coverage; Local policy
+- <sub>`rehabi-270`, draft</sub>
+
+**🟡 Treat this patient alone, with a partner or in a group today?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* One-to-one / Two patients together / Small group / Mix through the week
+- *It depends on:* help needed to move, attention and behavior, infection precautions, goal shared with others, payer limits on group time, therapist numbers
+- *AI today:* Early research
+- *Guidance to check:* CMS: inpatient rehabilitation coverage; APTA: group and concurrent therapy
+- <sub>`rehabi-271`, draft</sub>
+
+**🟡 Put therapy before, after or on a different day from dialysis or radiation?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Before treatment / After a rest / Lighter work that day and more on other days / Therapy at the chairside
+- *It depends on:* dizziness or cramps after treatment, treatment time of day, transport time, blood pressure trend, hours still needed this week, patient preference
+- *AI today:* Early research
+- *Guidance to check:* Local policy
+- <sub>`rehabi-272`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Traumatic brain injury</b> (10)</summary>
 
 **🟡 Order x-rays when a confused brain injury patient guards or won't use a limb?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* X-ray of the painful part now / Repeat whole-body bone and nerve exam first / Ultrasound for clot / Nerve studies or spine MRI
 - *It depends on:* injury mechanism, earlier body scans, swelling or deformity, new spasticity, reflexes and strength, days since injury
 - *AI today:* Early research
@@ -2592,7 +2991,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Repeat the head CT when a brain injury patient stops progressing in rehab?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat head CT / Review drugs and sleep first / Brain wave test for silent seizures / CT plus brain wave test
 - *It depends on:* weeks since injury, gait change, new incontinence, skull defect, sedating drugs, prior ventricle size
 - *AI today:* Early research
@@ -2602,7 +3001,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Test pituitary hormones in a patient with fatigue months after brain injury?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Morning cortisol and thyroid tests now / Full pituitary panel / Treat sleep and mood first, then retest / Urgent steroid cover if adrenal crisis suspected
 - *It depends on:* injury severity and skull base fracture, low blood pressure or sodium, periods or libido change, weight change, steroid use, mood and sleep
 - *AI today:* Early research
@@ -2611,7 +3010,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Is fever with fast pulse and sweating after brain injury sympathetic storming or infection?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Infection workup first / Infection workup plus storming drugs / Treat as storming and start drug plan / Scan for clot or new brain lesion
 - *It depends on:* temperature pattern, posturing with episodes, triggers such as turning or suction, cultures and white count, clot signs, new drugs
 - *AI today:* Early research
@@ -2620,7 +3019,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Give a drug for agitation during recovery from brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Change environment and treat triggers only / Beta blocker / Mood-stabilizing seizure drug / Short atypical antipsychotic trial
 - *It depends on:* danger to self or others, pain, infection, withdrawal, sleep, seizure risk, heart rate and blood pressure
 - *AI today:* Early research
@@ -2630,7 +3029,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Refer for a shunt when ventricles look large months after brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Neurosurgery referral now / Spinal tap test first / Repeat scan and exam in weeks / Replace the skull bone first, then reassess
 - *It depends on:* recent decline or plateau, gait and bladder change, brain shrinkage on scan, spinal fluid leakage into tissue, missing skull bone, tap test response
 - *AI today:* Early research
@@ -2639,7 +3038,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which drug to prevent repeated sympathetic storming after brain injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nonselective beta blocker / Gabapentin / Clonidine or dexmedetomidine / Combination of two
 - *It depends on:* heart rate and blood pressure between spells, trigger, kidney function, sedation effect on recovery, feeding route, infection and clot excluded
 - *AI today:* Early research
@@ -2648,7 +3047,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which help for a broken sleep pattern during brain injury rehab?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Daylight, daytime activity and quiet nights / Melatonin added to these / Short trazodone trial / Sleep study for suspected apnea
 - *It depends on:* hours slept by day and night, noise and night care, pain, snoring or breathing pauses, daytime sedating or stimulant drugs, confusion and agitation
 - *AI today:* Early research
@@ -2657,7 +3056,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Which way to keep a confused, climbing brain injury patient safe?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Quiet room with one-to-one staff / Low bed with alarms / Enclosed bed / Short, reviewed physical restraint
 - *It depends on:* injury risk to self and others, pain or full bladder, tubes and lines, awareness of danger, staffing, effect of past restraint
 - *AI today:* Early research
@@ -2667,7 +3066,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Send a brain injury patient home with round-the-clock supervision, part-time checks or neither?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home with constant supervision / Home with scheduled checks / Residential brain injury program / Home without supervision
 - *It depends on:* judgment and impulsivity, memory for safety steps, weapons and alcohol at home, falls or seizures, caregiver hours
 - *AI today:* Early research
@@ -2677,11 +3076,11 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 </details>
 
 <details>
-<summary><b>Wheelchair and mobility equipment</b> (7)</summary>
+<summary><b>Wheelchair and mobility equipment</b> (10)</summary>
 
 **🟡 Offer powered mobility to a toddler who cannot walk?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Trial of a powered ride-on toy or loan chair / Prescribe a power wheelchair now / Manual chair or walker first / Wait and reassess in months
 - *It depends on:* cause and expected progress, cause-and-effect understanding, trunk control, vision, home and car access, family views
 - *AI today:* Early research
@@ -2690,7 +3089,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Prescribe a manual, power-assist or power wheelchair?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Manual chair / Power-assist wheels / Power chair / Power chair with tilt
 - *It depends on:* arm strength and pain, sitting balance, home access, transport, thinking and vision, disease progression
 - *AI today:* Early research
@@ -2699,7 +3098,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Prescribe a personal powered exoskeleton for walking after spinal cord injury?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wheelchair and standing program only / Clinic exoskeleton training first / Personal exoskeleton for home and community
 - *It depends on:* injury level, arm and hand strength, bone density and past leg fracture, joint contracture and spasticity, height and weight, trained companion
 - *AI today:* Early research
@@ -2708,7 +3107,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Prescribe a scooter or a power wheelchair for someone who cannot walk far at home?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Scooter / Power wheelchair / Manual chair with a helper / Walker with seat and therapy
 - *It depends on:* sitting balance, transfer ability, hand control, home doorways and turning space, disease that will progress, thinking and vision
 - *AI today:* Early research
@@ -2717,7 +3116,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🟡 Which powered seat function to add: tilt, recline or seat lift?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Tilt / Tilt plus recline / Seat lift for transfers and reach / Manual tilt with a helper
 - *It depends on:* ability to shift weight, pressure sores, low blood pressure on sitting, spasms, transfer height and reach, progressive disease
 - *AI today:* Early research
@@ -2725,9 +3124,18 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 - *Documents:* [Durable Medical Equipment (DME) Center: Power Seat Elevation Equipment on Power Wheelchairs](https://www.cms.gov/center/dme.asp) (2023)
 - <sub>`rehabi-245`, reviewed by an AI specialist</sub>
 
+**🟦 Does the record support insurer payment for this wheelchair or brace?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Send the order now / Get the missing note first / Order a simpler item that qualifies / Appeal or find charity funding
+- *It depends on:* visit note date, function inside the home, trial of simpler aids, diagnosis, therapist evaluation signed, home measured
+- *AI today:* Early research
+- *Guidance to check:* CMS: durable medical equipment coverage
+- <sub>`rehabi-292`, draft</sub>
+
 **🟡 Move a dependent person at home with a lift, a sliding board or by hand?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Floor or ceiling lift / Sliding board with one helper / Sit-to-stand lift / Two trained helpers with a belt
 - *It depends on:* body weight and help needed, caregiver back pain, sitting balance, skin sores, room layout, number of helpers
 - *AI today:* Early research
@@ -2736,25 +3144,43 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 
 **🔺 Let a person with failing vision or thinking keep driving a power wheelchair?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Retraining with speed limits / Supervised areas only / Attendant controls / Stop driving and change the chair
 - *It depends on:* recent crashes, visual fields, attention and judgment, setting and supervision, seizure history, effect of losing independence
 - *AI today:* Early research
 - *Guidance to check:* Local policy
 - <sub>`rehabi-247`, reviewed by an AI specialist</sub>
 
+**🟡 What to do when a dependent person's power wheelchair breaks down at home?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Urgent home repair / Loan chair delivered today / Use the backup chair with skin checks / Bring to hospital or respite if unsafe
+- *It depends on:* able to transfer without it, ventilator or tilt needed, helper at home, battery or frame fault, days to a repair visit, old manual chair at home
+- *AI today:* Early research
+- *Guidance to check:* RESNA: wheelchair service provision; FDA: power wheelchair safety
+- <sub>`rehabi-294`, draft</sub>
+
+**🟡 Send home with a rental chair now, or wait for the custom wheelchair?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Go home in a fitted rental / Go home with a clinic loan chair / Stay until the custom chair is fitted
+- *It depends on:* weeks until delivery, skin history, trunk control, rental cushion available, hospital days left, carer skills
+- *AI today:* Early research
+- *Guidance to check:* RESNA: wheelchair service provision; CMS: durable medical equipment coverage
+- <sub>`rehabi-293`, draft</sub>
+
 </details>
 
 ## Documents behind this page
 
-149 of 262 decisions name a document. When one of these changes, the decisions that use it need another look.
+152 of 304 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 85 documents</summary>
+<summary>See all 87 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
-| [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American Heart Association and American Stroke Association](https://doi.org/10.1161/str.0000000000000536) (2026) | AHA/ASA | 25 | AI read the summary |
+| [2026 Guideline for Adult Stroke Rehabilitation and Recovery: A Guideline From the American Heart Association and American Stroke Association](https://doi.org/10.1161/str.0000000000000536) (2026) | AHA/ASA | 26 | AI read the summary |
 | [Clinician's Guide to the 2024 VA/DoD Clinical Practice Guideline for the Rehabilitation of Individuals With Lower Limb Amputation](https://doi.org/10.1097/phm.0000000000002995) (2026) | VA/DoD | 9 | AI read the summary |
 | [Canadian Stroke Best Practice Recommendations Rehabilitation, Recovery, and Community Participation Following Stroke, Part Two: Delivery of Stroke Rehabilitation to Optimize Functional Recovery, 7th Edition Update 2025](https://doi.org/10.1097/phm.0000000000002821) (2026) | Heart and Stroke Foundation of Canada | 7 | AI read the summary |
 | [Practice guideline update recommendations summary: Disorders of consciousness: Report of the Guideline Development, Dissemination, and Implementation Subcommittee of the American Academy of Neurology; the American Congress of Rehabilitation Medicine; and the National Institute on Disability, Independent Living, and Rehabilitation Research](https://doi.org/10.1212/wnl.0000000000005926) (2018) | AAN/ACRM/NIDILRR | 6 | AI read the summary |
@@ -2787,6 +3213,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 | [AAOS Clinical Practice Guideline Summary: Management of Osteoarthritis of the Knee (Nonarthroplasty), Third Edition](https://doi.org/10.5435/jaaos-d-21-01233) (2022) | AAOS | 1 | AI read the summary |
 | [AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](https://doi.org/10.1007/s11606-026-10968-5) (2026) | AAOS (synopsis) | 1 | AI read the summary |
 | [ACR Appropriateness Criteria® Low Back Pain: 2021 Update](https://doi.org/10.1016/j.jacr.2021.08.002) (2021) | ACR | 1 | AI read the summary |
+| [AM-PAC "6-Clicks" functional assessment scores predict acute care hospital discharge destination](https://doi.org/10.2522/ptj.20130359) (2014) | Cleveland Clinic cohort | 1 | AI read the summary |
 | [Acute Lower Extremity Fracture Management in Chronic Spinal Cord Injury: 2022 Delphi Consensus Recommendations](https://doi.org/10.2106/jbjs.oa.21.00152) (2022) | Delphi panel, JB JS Open Access | 1 | AI read the summary |
 | [American Academy of Orthopaedic Surgeons/ASSH Clinical Practice Guideline Summary Management of Carpal Tunnel Syndrome](https://doi.org/10.5435/jaaos-d-24-01179) (2025) | AAOS/ASSH | 1 | AI opened the full text |
 | [American Cancer Society Head and Neck Cancer Survivorship Care Guideline](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21343) (2016) | American Cancer Society | 1 | AI saw it only in search results |
@@ -2830,6 +3257,7 @@ AI could help a physician with 248 of these. The other 14 rest on human judgment
 | [Recommendations for Mobilization and Manipulation Treatment and Screening for Vascular Complications in Clinical Practice Guidelines for Neck Pain: A Systematic Review](https://doi.org/10.1093/ptj/pzae179) (2025) | Systematic review, not a guideline | 1 | AI read the summary |
 | [Response to letter to the editor regarding "Multi-Disciplinary collaborative consensus guidance statement on the assessment and treatment of fatigue in patients with Post-Acute sequelae of SARS-CoV-2 infection (PASC)"](https://doi.org/10.1002/pmrj.12719) (2021) | AAPM&amp;R | 1 | AI saw it only in search results |
 | [Risk factors and clinical correlations of heterotopic ossification following spinal cord injury: a systematic review and meta-analysis](https://doi.org/10.1186/s13018-026-06947-5) (2026) | J Orthop Surg Res authors | 1 | AI read the summary |
+| [Role of Physical Therapists in the Management of Individuals at Risk for or Diagnosed With Venous Thromboembolism: Evidence-Based Clinical Practice Guideline 2022](https://doi.org/10.1093/ptj/pzac057) (2022) | APTA | 1 | AI read the summary |
 | [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://doi.org/10.1097/ccm.0000000000007075) (2026) | SCCM/ESICM | 1 | AI saw it only in search results |
 | [Temporal External Validation of the TWIST Prediction Tool for Time to Independent Walking after Stroke.](https://doi.org/10.1177/15459683261417638) (2026) | TWIST tool authors (single hospital) | 1 | AI read the summary |
 | [The American Society of Pain and Neuroscience (ASPN) Evidence-Based Clinical Guideline of Interventional Treatments for Low Back Pain](https://doi.org/10.2147/jpr.s386879) (2022) | ASPN | 1 | AI read the summary |

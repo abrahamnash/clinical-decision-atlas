@@ -1,23 +1,23 @@
 # Cardiology
 
-[← Toxicology and poisoning](toxicology-and-poisoning.md) · [All specialties](../README.md#explore-the-37-specialties) · [Pulmonology and sleep →](pulmonology-and-sleep.md)
+[← Toxicology and poisoning](toxicology-and-poisoning.md) · [All specialties](../README.md#specialties) · [Pulmonology and sleep →](pulmonology-and-sleep.md)
 
 [Who is working on this: hospitals, code and data](https://github.com/abrahamnash/ai-cdss-toolkit/blob/main/landscape/specialties/cardiology.md)
 
-**396 decisions across 53 clinical problems.** Open a problem to see its decisions, in order of care.
+**440 decisions across 63 clinical problems.** Open a problem to see its decisions, in order of care.
 
-🟦 AI acts, clinician checks: 0 · 🟡 AI recommends, physician decides: 151 · 🔺 AI informs, physician decides: 245
+🟦 AI acts, clinician checks: 1 · 🟡 AI recommends, clinician decides: 185 · 🔺 AI informs, clinician decides: 254
 
-AI could help a physician with 386 of these. The other 10 rest on human judgment.
+AI could help a physician with 427 of these. The other 13 rest on human judgment.
 
 > Drafted and checked by AI agents. No clinician has reviewed this page. Don't use it for patient care.
 
 <details>
-<summary><b>Acute coronary syndrome</b> (24)</summary>
+<summary><b>Acute coronary syndrome</b> (28)</summary>
 
 **🔺 Is sudden lung fluid or shock after a heart attack a torn mitral valve or septum needing emergency surgery?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency echo and surgical call / Mechanical support as bridge to repair / Treat as pump failure
 - *It depends on:* days since heart attack, new murmur, bedside echo, blood pressure, oxygen step-up on catheterization, late or no reperfusion
 - *AI today:* Early research
@@ -25,9 +25,27 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
 - <sub>`cardio-001`, reviewed by an AI specialist</sub>
 
+**🔺 Which patient goes first when two ST elevation heart attacks arrive and one lab is open?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Treat the sicker patient first while a second team comes in / Send one patient to a nearby open lab / Give a clot-dissolving drug to the suitable patient who would wait too long
+- *It depends on:* shock or arrest, time since pain began, size of heart at risk, bleeding risk with clot-dissolving drugs, minutes to a second team or nearby center
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: Mission Lifeline systems of care
+- <sub>`cardio-400`, draft</sub>
+
+**🔺 Stand the catheter lab team down when a second ECG looks less alarming?**
+
+- *When:* Triage · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Keep the team coming and go ahead / Cardiologist sees the patient and tracings before any stand-down / Stand down and repeat ECGs on a close schedule
+- *It depends on:* ST segments on both tracings, pain now, blood pressure, old ECG for comparison, bedside echo wall motion, other cause such as pericarditis
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes; AHA: Mission Lifeline systems of care
+- <sub>`cardio-401`, draft</sub>
+
 **🟡 Look again for a clot in the left ventricle after a large front-wall heart attack?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Contrast echocardiogram before discharge / Cardiac MRI / Repeat echocardiogram within weeks / No further imaging
 - *It depends on:* apex movement, ejection fraction, echo image quality, days since heart attack, anticoagulant already taken, kidney function
 - *AI today:* Early research
@@ -37,7 +55,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Order cardiac MRI or artery-wall imaging after a heart attack with no blocked artery?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Cardiac MRI / Imaging inside the artery / Both / Treat without further tests
 - *It depends on:* troponin peak, wall motion pattern, angiogram quality, recent viral illness, emotional trigger, time since event
 - *AI today:* Early research
@@ -47,7 +65,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is a raised troponin a plaque-rupture heart attack, supply-demand mismatch or other heart injury?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Treat as plaque rupture / Correct underlying stressor / Image for myocarditis or other injury
 - *It depends on:* troponin trend, symptoms, ECG changes, sepsis or anemia, heart rate and blood pressure, kidney disease
 - *AI today:* Early research
@@ -57,7 +75,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is new chest pain days after a heart attack pericarditis, a closing stent or a wall tear?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Repeat angiography now / Urgent echocardiogram first / Treat as pericarditis with high-dose aspirin and watch
 - *It depends on:* pain with breathing or posture, rub, new ECG change from discharge tracing, troponin rise, fluid on echo, missed antiplatelet doses
 - *AI today:* Early research
@@ -67,7 +85,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Place a stable patient in ICU, step-down or a monitored ward after a heart attack?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Monitored ward / Step-down unit / ICU for the first day
 - *It depends on:* heart failure signs, heart rate and blood pressure, troponin and creatinine, ST change, artery opened or still at risk, arrhythmia since arrival, age and lung disease
 - *AI today:* Validated tools
@@ -77,7 +95,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Also stent the other narrowed arteries after opening the one causing the heart attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Same procedure if stable / Staged stenting, with pressure testing if unclear / Bypass surgery referral / Medical therapy
 - *It depends on:* cardiogenic shock, narrowing severity, left main or three-vessel disease, kidney function, lesion complexity, frailty
 - *AI today:* Early research
@@ -87,7 +105,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose angiography or drugs alone for a heart attack without ST elevation in a frail adult over 80?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early angiography / Drugs first, angiography if pain returns / Drugs alone
 - *It depends on:* ongoing pain or shock, frailty score, memory and daily function, bleeding risk, kidney function, patient goals
 - *AI today:* Early research
@@ -97,7 +115,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Choose heparin, bivalirudin or enoxaparin for stenting during a heart attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Unfractionated heparin / Bivalirudin with an infusion after stenting / Enoxaparin
 - *It depends on:* ST elevation or not, bleeding risk, wrist or groin access, kidney function, past heparin-induced low platelets, anticoagulant already given
 - *AI today:* Early research
@@ -107,7 +125,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Choose prasugrel, ticagrelor or clopidogrel alongside aspirin after a heart attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Prasugrel / Ticagrelor / Clopidogrel
 - *It depends on:* prior stroke, age and weight, bleeding risk, anticoagulant use, stent or drugs-only plan, breathlessness
 - *AI today:* Validated tools
@@ -117,7 +135,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give a second antiplatelet drug before angiography in a heart attack without ST elevation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wait until the angiogram shows the anatomy / Load clopidogrel or ticagrelor early / Intravenous cangrelor in the lab
 - *It depends on:* hours until angiography, bleeding risk, chance of early bypass surgery, certainty of diagnosis, anticoagulant use, ability to swallow
 - *AI today:* Early research
@@ -127,7 +145,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give clot-dissolving drugs or transfer for stenting when the nearest catheter lab is far away?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clot-dissolving drug now, then transfer / Direct transfer for primary stenting / Clot-dissolving drug and stay, transfer only if it fails
 - *It depends on:* time since symptom onset, expected transfer time, stroke or bleeding history, shock, anticoagulant use, age
 - *AI today:* Early research
@@ -137,7 +155,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Go for rescue stenting when a clot-dissolving drug may not have opened the artery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Immediate angiography and rescue stenting / Transfer now and angiography within a day / Transfer now and repeat the ECG on the way
 - *It depends on:* fall in ST elevation, ongoing pain, shock or dangerous rhythm, time since the drug, bleeding, transfer distance
 - *AI today:* Early research
@@ -147,7 +165,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 How soon should angiography happen in a heart attack without ST elevation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Immediate / Within 24 hours / Before discharge / Selective invasive
 - *It depends on:* ongoing pain, risk score, heart failure or shock, arrhythmia, kidney function, frailty
 - *AI today:* Validated tools
@@ -157,7 +175,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Open the blocked artery when a stable patient arrives more than 12 hours after a heart attack began?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent angiography and stenting / Angiography this admission, stent if ischemia or a partly open artery / Drugs without opening the artery
 - *It depends on:* hours since onset, ongoing pain, heart failure or shock, dangerous rhythm, artery fully or partly blocked, live muscle on imaging
 - *AI today:* Early research
@@ -167,7 +185,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Prescribe a wearable defibrillator in the weeks after a heart attack with low ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Wearable defibrillator until the recheck / Heart failure drugs and recheck after 40 days / Rhythm study or early implant for sustained late arrhythmia
 - *It depends on:* ejection fraction, late ventricular tachycardia, artery opened or not, likely hours of wear, days since heart attack, patient wishes
 - *AI today:* Early research
@@ -177,7 +195,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stent now, balloon only or drugs alone for a heart attack in someone bleeding or with cancer?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stent with a short antiplatelet course / Balloon now and stent later / Drugs alone / Control bleeding first, then angiography
 - *It depends on:* ST elevation or shock, bleeding site and control, platelet count, cancer outlook, surgery planned soon, artery at risk
 - *AI today:* Early research
@@ -187,7 +205,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which anticoagulant and how many antiplatelet drugs for a ventricular clot after a heart attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Warfarin plus one antiplatelet drug / Direct oral anticoagulant plus one antiplatelet drug / Brief triple therapy then step down
 - *It depends on:* stent date, bleeding risk, kidney function, clot size and movement, drug interactions, access to INR checks
 - *AI today:* Early research
@@ -197,7 +215,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which support first for low blood pressure in a heart attack that involves the right ventricle?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small fluid trial during urgent artery opening / Vasoactive drug during urgent artery opening / Pace or restore rhythm during urgent artery opening / Right-sided mechanical support
 - *It depends on:* right-sided ECG leads, neck veins, clear or wet lungs, heart rate and block, right ventricle on echo, recent nitrate or diuretic
 - *AI today:* Early research
@@ -207,7 +225,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Shorten or extend dual antiplatelet therapy after a coronary stent?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop aspirin early / Stop P2Y12 inhibitor early / Complete standard course / Extend
 - *It depends on:* bleeding risk, stent complexity, heart attack or stable indication, diabetes, anemia, upcoming surgery
 - *AI today:* Validated tools
@@ -215,9 +233,19 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025); [Multidisciplinary Approach to Antiplatelet Management in Coronary Syndromes: A Scientific…](https://doi.org/10.1161/cir.0000000000001478) (2026); [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026)
 - <sub>`cardio-023`, reviewed by an AI specialist</sub>
 
+**🟡 Stop the heparin infusion after the angiogram, or keep it running in a heart attack?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop at the end of the procedure / Continue until surgery or for a set time / Change to a long-term anticoagulant
+- *It depends on:* stented or not, clot seen in an artery or ventricle, atrial fibrillation or valve, bypass planned, balloon pump in place, bleeding
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes
+- *Documents:* [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
+- <sub>`cardio-421`, draft</sub>
+
 **🟡 Stop the anticoagulant when a repeat scan shows the ventricular clot has gone or turned flat?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop / Continue and scan again / Change the anticoagulant and scan again
 - *It depends on:* clot on repeat imaging, apex movement, ejection fraction, bleeding, months treated, other reason for an anticoagulant
 - *AI today:* Early research
@@ -227,7 +255,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop the beta blocker long after a heart attack when ejection fraction is normal?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop with a planned check / Continue / Lower the dose / Switch to another angina or blood pressure drug
 - *It depends on:* ejection fraction, time since heart attack, angina, past arrhythmia, blood pressure, tiredness or slow pulse
 - *AI today:* Early research
@@ -235,9 +263,19 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary…](https://doi.org/10.1161/cir.0000000000001168) (2023); [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary…](https://doi.org/10.1161/cir.0000000000001309) (2025)
 - <sub>`cardio-155`, reviewed by an AI specialist</sub>
 
+**🟡 Agree to end the second antiplatelet early when bruising or cost troubles the patient?**
+
+- *When:* Monitor · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
+- *Options:* Keep both and fix the cost or side effect / Change to another antiplatelet drug / Stop aspirin and keep the second drug alone / Shorten the course after cardiologist review
+- *It depends on:* months since the stent, stent for heart attack or stable disease, true bleeding or only bruises, price and help programs, missed doses already
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA: acute coronary syndromes 2025
+- *Documents:* [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC…](https://doi.org/10.1016/j.jacc.2026.05.037) (2026)
+- <sub>`cardio-441`, draft</sub>
+
 **🟡 Send a stable patient home within about two days of stenting for an ST elevation heart attack?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Home by day two or three with early visit / Stay for monitoring / Stay for staged stenting
 - *It depends on:* artery flow after stenting, ejection fraction, arrhythmia, blocked arteries still untreated, access site, antiplatelet drugs in hand
 - *AI today:* Validated tools
@@ -247,7 +285,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Clear a person for heavy or safety-critical work after a heart attack?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return in stages / Exercise test or rehabilitation first / Change duties for now
 - *It depends on:* ejection fraction, arteries left untreated, exercise test capacity, arrhythmia, job demands and licensing rules, symptoms, weeks since event
 - *AI today:* Early research
@@ -261,7 +299,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Test small-vessel function and artery spasm when angina persists without a blocked artery?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Invasive function testing / PET or MRI blood flow measurement / Trial of treatment without testing
 - *It depends on:* symptom pattern, stress test result, rest or night pain, prior treatment response, sex, procedural risk
 - *AI today:* Early research
@@ -271,7 +309,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a defibrillator after a cardiac arrest caused by coronary artery spasm?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Defibrillator plus spasm drugs / Spasm drugs and trigger removal alone / Monitoring with repeat spasm test
 - *It depends on:* rhythm at arrest, spasm on full drug doses, smoking or stimulant use, other cause excluded, number of arteries involved, drug adherence
 - *AI today:* Early research
@@ -281,7 +319,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Treat as artery spasm or as small-vessel disease when choosing the first angina drug?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Calcium channel blocker with or without nitrate / Beta blocker / Calcium channel blocker plus beta blocker / Reconsider noncardiac cause
 - *It depends on:* function test result, pain at rest or on effort, heart rate, blood pressure, triggers such as stimulants, asthma
 - *AI today:* Early research
@@ -291,7 +329,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which second drug when small-vessel angina persists on the first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Combine beta blocker and calcium channel blocker / Ranolazine / ACE inhibitor / Low-dose drug for pain sensitivity
 - *It depends on:* first drug tried, resting pulse, blood pressure, function test result, constipation or migraine, sensitivity to catheter touch
 - *AI today:* Early research
@@ -301,7 +339,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Keep the statin when chest pain tests show plaque but no blocked artery?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue or strengthen the statin / Stop and reassess risk / Continue with a repeat plaque scan later
 - *It depends on:* plaque amount and features on CT, calcium score, LDL cholesterol, 10-year risk, side effects, patient view
 - *AI today:* Early research
@@ -316,7 +354,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer a transcatheter valve for severe symptomatic aortic regurgitation when surgery is high risk?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transcatheter valve made for regurgitation / High-risk surgery at an expert center / Drugs and palliative care
 - *It depends on:* surgical risk, leaflet number and calcium, ring and root size on CT, ejection fraction, cause such as infection or dissection, frailty and goals
 - *AI today:* Early research
@@ -327,7 +365,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Operate on severe aortic regurgitation when the patient has no symptoms?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Valve surgery / Surveillance / Cardiac MRI to confirm severity
 - *It depends on:* ejection fraction, end-systolic size, size trend, exercise test, aortic root size, surgical risk
 - *AI today:* Early research
@@ -337,7 +375,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Send sudden severe aortic regurgitation straight to surgery, or stabilize first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* emergency surgery / vasodilator and inotrope while moving to surgery / urgent transfer to a valve center
 - *It depends on:* dissection or infection as cause, shock or lung fluid, heart rate, early mitral valve closure on echo, recent stroke, distance to surgeon
 - *AI today:* Early research
@@ -347,7 +385,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 When to repeat the echocardiogram in aortic regurgitation without symptoms?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat within months / repeat yearly / repeat every few years / add cardiac MRI now
 - *It depends on:* leak severity, ventricular size and change since last scan, ejection fraction, aortic width, bicuspid valve, new symptoms
 - *AI today:* Early research
@@ -362,7 +400,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Does the planning CT show anatomy too risky for a standard transcatheter aortic valve?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* go ahead through the leg artery / go ahead with coronary protection or another access route / choose surgical valve / treat clot and rescan
 - *It depends on:* coronary height, aortic root width, ring size and calcium, bicuspid valve type, leg artery size, clot in the left atrium
 - *AI today:* Early research
@@ -372,7 +410,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is aortic stenosis truly severe when valve area is small but the gradient is low?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* CT valve calcium score / Dobutamine stress echocardiogram / Repeat echocardiogram / Accept as moderate
 - *It depends on:* stroke volume, ejection fraction, CT calcium score, blood pressure at study, measurement error, symptoms
 - *AI today:* Validated tools
@@ -382,7 +420,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose transcatheter or surgical valve replacement for severe aortic stenosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transcatheter valve / Surgical tissue valve / Surgical mechanical valve / Medical and palliative care
 - *It depends on:* age and life expectancy, surgical risk, bicuspid valve, access vessels and coronary height, chance of needing a second valve, other heart surgery needed, frailty
 - *AI today:* Validated tools
@@ -393,7 +431,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Intervene early in severe aortic stenosis with no symptoms?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replace valve now / Exercise test first / Clinical surveillance
 - *It depends on:* exercise test result, ejection fraction, peak velocity and progression, natriuretic peptide, age, procedural risk
 - *AI today:* Early research
@@ -404,7 +442,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer valve replacement or palliative care to a very frail person with severe aortic stenosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* replace the valve / balloon opening as a test of benefit / treat reversible illness and frailty, then decide / palliative care with symptom drugs
 - *It depends on:* frailty and dependence, dementia, other life-limiting illness, how much the valve causes symptoms, predicted gain in function, patient goals
 - *AI today:* Human judgment
@@ -414,7 +452,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Open a tight aortic valve with a balloon first, or replace it now, in a patient in shock?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent transcatheter valve / balloon valvuloplasty then reassess / urgent surgical valve / comfort-focused care
 - *It depends on:* shock severity and lactate, ejection fraction, aortic leak grade, access vessels on CT, reversible illness, goals of care
 - *AI today:* Early research
@@ -424,7 +462,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stent a narrowed coronary artery before a transcatheter aortic valve, afterward, or not at all?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* stent before the valve / stent after the valve / drugs only / surgical valve plus bypass
 - *It depends on:* site and severity of narrowing, angina or recent heart attack, bleeding risk, life expectancy, kidney function, ease of coronary access later
 - *AI today:* Early research
@@ -434,7 +472,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which drug first for lung fluid in severe aortic stenosis with low or falling blood pressure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* low-dose vasopressor plus careful diuretic / inotrope while arranging valve treatment / closely monitored vasodilator if pressure recovers / shock heart rhythm first
 - *It depends on:* blood pressure, heart rhythm and rate, ejection fraction, bedside echo, urine output, coronary disease
 - *AI today:* Early research
@@ -444,7 +482,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 When should the next echocardiogram be done for mild or moderate aortic stenosis?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Earlier than usual / Usual interval / Stop surveillance
 - *It depends on:* current severity, rate of progression, new symptoms, ejection fraction, bicuspid valve, aortic size
 - *AI today:* Early research
@@ -459,7 +497,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is a large right ventricle in an athlete normal adaptation or arrhythmogenic cardiomyopathy?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Accept as athletic heart / Exercise test, monitor and gene test / Stop training and re-image
 - *It depends on:* training load, ECG T-wave inversion, ventricular ectopy, wall motion on MRI, family history, fainting
 - *AI today:* Early research
@@ -469,7 +507,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is repeated chest pain with raised troponin myocarditis or a desmoplakin gene cardiomyopathy?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Gene panel and family review now / Treat as myocarditis and repeat MRI / PET or heart biopsy for another cause
 - *It depends on:* earlier similar attacks, family heart disease or sudden death, ring-like left ventricular scar, extra beats, curly hair or thick palms, recent infection
 - *AI today:* Early research
@@ -479,7 +517,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a defibrillator in arrhythmogenic cardiomyopathy before any sustained arrhythmia?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Implant / Exercise restriction and drugs with surveillance / Electrophysiology study
 - *It depends on:* cardiac fainting, extra beat burden, right and left ventricular function, sex and age, T-wave inversion extent, exercise habits
 - *AI today:* Validated tools
@@ -489,7 +527,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Ablate or change drugs for repeated ventricular tachycardia in arrhythmogenic cardiomyopathy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta blocker with sotalol or flecainide / Amiodarone / Ablation from inside and outside the heart / Transplant or nerve surgery referral
 - *It depends on:* shocks and tolerance of the rhythm, drugs tried, right and left ventricular function, exercise level, access to outer-surface ablation, gene
 - *AI today:* Early research
@@ -499,7 +537,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 How far to limit exercise in a gene carrier with a normal heart?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* No competitive endurance sport / Moderate exercise only / Continue with imaging every six to twelve months
 - *It depends on:* gene involved, age, endurance training load, latest MRI and monitor, family course, patient goals
 - *AI today:* Early research
@@ -510,11 +548,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Atrial fibrillation</b> (25)</summary>
+<summary><b>Atrial fibrillation</b> (27)</summary>
 
 **🟡 Screen an older adult with no symptoms for atrial fibrillation?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Pulse check at usual visits / Single ECG / Patch monitor for two weeks / No screening
 - *It depends on:* age, past stroke, high blood pressure or heart failure, pulse on exam, bleeding risk if treated, willingness to take an anticoagulant
 - *AI today:* Validated tools
@@ -524,7 +562,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Order an urgent chest CT for fever, chest pain or stroke signs in the weeks after ablation?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Contrast chest CT now and call the surgeon / Chest CT plus brain imaging / Admit, nothing by mouth, repeat CT if the first is normal
 - *It depends on:* days since ablation, energy type used, pain on swallowing, fever and blood cultures, new neurologic signs, vomiting blood
 - *AI today:* Early research
@@ -534,7 +572,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which confirming test when a wearable flags possible atrial fibrillation?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Clinician reads the wearable's ECG tracing / 12-lead ECG now / Patch monitor for weeks / Reassure and watch
 - *It depends on:* tracing or pulse signal only, tracing quality, number of alerts, symptoms, stroke risk score, age
 - *AI today:* Validated tools
@@ -544,7 +582,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which hidden causes to test for when atrial fibrillation is newly found?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Echocardiogram plus basic and thyroid blood tests / Add a sleep study / Add coronary testing / Add cardiac MRI and gene test in a young person
 - *It depends on:* snoring or daytime sleepiness, thyroid symptoms, alcohol intake and weight, murmur or heart failure signs, exertional chest pain, age and family history
 - *AI today:* Early research
@@ -554,7 +592,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is stroke risk high enough to anticoagulate atrial fibrillation with only one risk factor?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Start a direct oral anticoagulant / Measure rhythm burden or a blood marker, then decide / No anticoagulant and recheck risk yearly
 - *It depends on:* which risk factor, age and sex, time spent in atrial fibrillation, left atrial size, kidney function, bleeding risk, patient preference
 - *AI today:* Validated tools
@@ -564,7 +602,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Ablate early or use drugs first for atrial fibrillation with a low ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation early / Amiodarone and cardioversion / Rate control and heart failure drugs / Pacing plus atrioventricular node ablation
 - *It depends on:* ejection fraction and suspected cause, heart failure class, core heart failure drugs, scar on MRI, left atrial size, age and frailty
 - *AI today:* Early research
@@ -574,7 +612,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Anticoagulate brief atrial fibrillation found only by a pacemaker or loop recorder?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start anticoagulant / Keep monitoring burden / No treatment
 - *It depends on:* longest episode duration, stroke risk score, prior stroke, bleeding risk, age, true rhythm on tracing
 - *AI today:* Validated tools
@@ -584,7 +622,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Cardiovert now or wait when atrial fibrillation onset is uncertain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Cardiovert now / Image left atrium then cardiovert / Anticoagulate three weeks first / Rate control only
 - *It depends on:* hemodynamic stability, time since onset, anticoagulation history, stroke risk, transesophageal echo result, pre-excitation
 - *AI today:* Validated tools
@@ -594,7 +632,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer appendage closure to a patient who can safely take an anticoagulant for life?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Stay on direct anticoagulant / Appendage closure / Closure at the same time as ablation
 - *It depends on:* stroke risk score, bleeding history, adherence, procedural risk, planned ablation, patient preference
 - *AI today:* Early research
@@ -604,7 +642,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer catheter ablation first instead of antiarrhythmic drugs for symptomatic atrial fibrillation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ablation first / Antiarrhythmic drug first / Rate control only
 - *It depends on:* age, episode pattern, left atrial size, ejection fraction, sleep apnea and weight, patient preference
 - *AI today:* Validated tools
@@ -614,7 +652,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pace and ablate the atrioventricular node when the rate stays fast despite drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Node ablation with conduction system or biventricular pacing / Another rhythm ablation / More rate control drugs
 - *It depends on:* failed drugs and ablations, ejection fraction, age and frailty, existing device, pacing site possible, symptoms
 - *AI today:* Early research
@@ -624,7 +662,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Restore rhythm early or only slow the rate when recent atrial fibrillation causes few symptoms?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early rhythm control with drug or ablation / Rate control and risk factor treatment / Trial cardioversion to see if the patient feels better
 - *It depends on:* time since diagnosis, stroke risk factors, heart failure, age and frailty, left atrial size, patient preference
 - *AI today:* Early research
@@ -634,7 +672,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Shock or give a drug for fast atrial fibrillation with pre-excitation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Synchronized shock now / Procainamide or ibutilide with pads on / Cardiovert then ablate the pathway this admission
 - *It depends on:* blood pressure and consciousness, shortest interval between beats, drugs already given, known accessory pathway, QT interval, sedation risk
 - *AI today:* Early research
@@ -644,7 +682,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start an anticoagulant for atrial fibrillation when bleeding risk is also high?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Direct oral anticoagulant / Warfarin / Refer for left atrial appendage closure / No anticoagulant
 - *It depends on:* stroke risk score, prior major bleed, kidney function, falls, platelet count, patient preference
 - *AI today:* Validated tools
@@ -654,7 +692,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which antiarrhythmic drug to use for rhythm control, and must it be started in hospital?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Flecainide or propafenone / Sotalol or dofetilide in hospital / Amiodarone / Dronedarone
 - *It depends on:* coronary or structural heart disease, ejection fraction, QT interval, kidney function, interacting drugs, lung or thyroid disease
 - *AI today:* Early research
@@ -664,7 +702,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which long-term drug to slow atrial fibrillation: beta blocker, calcium channel blocker or digoxin?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta blocker / Diltiazem or verapamil / Digoxin with level checks / Two-drug combination
 - *It depends on:* ejection fraction, blood pressure, eGFR and potassium, asthma, pre-excitation, resting and exercise heart rate
 - *AI today:* Early research
@@ -674,7 +712,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Reduce the direct oral anticoagulant dose for age, weight or kidney function?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Full labeled dose / Reduced labeled dose / Switch drug
 - *It depends on:* specific drug, age, body weight, creatinine clearance, interacting drugs, reason for treatment
 - *AI today:* Validated tools
@@ -684,7 +722,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which blood thinners after left atrial appendage closure, and when to step down?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Short anticoagulant course with or without aspirin / Dual antiplatelet therapy / Single antiplatelet drug / Reduced-dose direct anticoagulant
 - *It depends on:* past bleeding site, stroke risk score, kidney function, recent stent, device type and seal, imaging result at follow-up
 - *AI today:* Early research
@@ -694,7 +732,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which blood thinners to combine, and when to stop aspirin, after a stent in atrial fibrillation?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anticoagulant plus P2Y12 inhibitor / Short triple therapy / Anticoagulant alone
 - *It depends on:* time since stent, bleeding risk, stroke risk score, heart attack or stable indication, stent complexity, kidney function
 - *AI today:* Early research
@@ -702,9 +740,29 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
 - <sub>`cardio-135`, reviewed by an AI specialist</sub>
 
+**🟡 Go ahead with planned cardioversion when anticoagulant doses were missed?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Look for a clot by echo through the esophagus first / Postpone and complete a fresh run of treatment / Go ahead once a pharmacist confirms cover was adequate
+- *It depends on:* number and timing of missed doses, which anticoagulant, stroke risk, symptoms and stability, access to echo through the esophagus
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-413`, draft</sub>
+
+**🟡 Which change comes first when the first planned shock fails to restore rhythm?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Move the pads or press on them and repeat / Raise the energy and repeat / Load a rhythm drug and try again / Stop and control the rate
+- *It depends on:* energy used, pad position and contact, body size, brief return of normal rhythm, days in atrial fibrillation, rhythm drug on board
+- *AI today:* Early research
+- *Guidance to check:* ACC/AHA/ACCP/HRS: atrial fibrillation
+- *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
+- <sub>`cardio-414`, draft</sub>
+
 **🟡 Keep an anticoagulant long term after atrial fibrillation first seen during surgery or acute illness?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop after a short course and monitor rhythm / Continue long term / No anticoagulant, monitor rhythm
 - *It depends on:* trigger such as sepsis or surgery, episode length, stroke risk score, bleeding risk, left atrial size, rhythm on later monitoring
 - *AI today:* Early research
@@ -714,7 +772,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Repeat the ablation when atrial fibrillation returns after a first procedure?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Repeat ablation with pulsed field / Repeat ablation with heat or freezing / Antiarrhythmic drug / Wait out the healing period and treat risk factors
 - *It depends on:* months since ablation, symptoms and rhythm burden, energy used the first time, weight and sleep apnea, left atrial size, ejection fraction
 - *AI today:* Early research
@@ -724,7 +782,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Restart an anticoagulant when imaging shows a clot on, or leak around, an appendage device?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart anticoagulant and repeat imaging / Seal the leak by catheter / Antiplatelet drug and repeat imaging / Watch a small leak
 - *It depends on:* clot size and mobility, leak size, reason for closure, bleeding risk now, stroke since implant, kidney function
 - *AI today:* Early research
@@ -734,7 +792,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Restart the anticoagulant after a major bleed, and when?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Restart same drug at set date / Restart different drug or dose / Refer for left atrial appendage closure / Do not restart
 - *It depends on:* bleed site and cause, whether source was fixed, stroke risk score, mechanical valve, kidney function, patient preference
 - *AI today:* Early research
@@ -744,7 +802,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stop the anticoagulant once a successful ablation has healed?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue long term / Stop and keep monitoring the rhythm / Close the appendage and stop
 - *It depends on:* stroke risk score, prior stroke, rhythm monitoring result, bleeding history, months since ablation, patient preference
 - *AI today:* Early research
@@ -754,7 +812,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop the rhythm drug once the healing period after ablation is over?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and keep monitoring / Continue the same drug / Change to as-needed tablets
 - *It depends on:* recurrence on monitoring, type of atrial fibrillation, ejection fraction, QT interval and side effects, left atrial size, symptoms before ablation
 - *AI today:* Early research
@@ -769,7 +827,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Ablate first or try other treatment for typical atrial flutter?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation / Cardioversion and watch / Rate control and treat the trigger / Long-term antiarrhythmic drug
 - *It depends on:* blood pressure and rate, first or repeat episode, ejection fraction, reversible trigger such as surgery or lung illness, known atrial fibrillation, anticoagulant status
 - *AI today:* Early research
@@ -779,7 +837,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Shock, slow or give bicarbonate when flutter on flecainide or propafenone conducts every beat?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Shock now / Stop the drug and slow the node with pads on / Sodium bicarbonate for drug toxicity
 - *It depends on:* blood pressure, beat width on ECG, dose and kidney function, time since last tablet, atrioventricular node blocker taken, known heart disease
 - *AI today:* Early research
@@ -789,7 +847,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Keep the anticoagulant after flutter ablation when atrial fibrillation has never been seen?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue long term / Stop after the first weeks and monitor rhythm / Implant a loop recorder and decide on its result
 - *It depends on:* stroke risk score, left atrial size, lung disease or heart failure, atrial fibrillation induced at the procedure, rhythm monitor result, bleeding risk
 - *AI today:* Early research
@@ -800,11 +858,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Bradycardia</b> (10)</summary>
+<summary><b>Bradycardia</b> (11)</summary>
 
 **🟡 Does a long pause found on a heart monitor in a person without symptoms need treatment?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Reassure / Test for sleep apnea / Reduce rate-slowing drug / Electrophysiology referral
 - *It depends on:* time of day, awake or asleep, pause length and mechanism, sleep apnea signs, rate-slowing drugs, athletic training
 - *AI today:* Early research
@@ -814,7 +872,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose a leadless or a conventional pacemaker?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Leadless single-chamber pacemaker / Leadless dual-chamber pacemaker / Transvenous pacemaker / Pacemaker on the outer heart surface
 - *It depends on:* vein access, dialysis, prior device infection, need for atrial pacing, ejection fraction and expected pacing share, age and future replacements
 - *AI today:* Early research
@@ -824,7 +882,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a pacemaker in a person with advanced dementia and a slow heart rate?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop slowing drugs and reassess / Simple single-lead or leadless pacemaker / Comfort care without a device
 - *It depends on:* fainting or falls caused by it, dementia drug or eye drop that slows the heart, earlier wishes and surrogate, life expectancy, agitation and wound risk, block level
 - *AI today:* Human judgment
@@ -834,7 +892,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a permanent pacemaker or look for a reversible cause of heart block?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Permanent pacemaker / Temporary pacing and treat cause / Observe with telemetry
 - *It depends on:* block level on ECG, symptoms, rate-slowing drugs, potassium, Lyme exposure, recent valve procedure
 - *AI today:* Early research
@@ -844,7 +902,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pace a child with complete heart block present from birth now, or keep monitoring?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Permanent pacemaker now / Monitor with regular Holter and echocardiogram / Urgent temporary pacing or drug support for a sick newborn
 - *It depends on:* age, average heart rate and pauses, heart size and function, escape beat width, symptoms or poor growth, structural heart disease
 - *AI today:* Early research
@@ -854,7 +912,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pace or stop the drug when sinus node disease is worsened by a needed rate-slowing drug?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lower or swap the drug / Permanent pacemaker and continue the drug / Ablate the atrial arrhythmia and stop the drug / Monitor without change
 - *It depends on:* symptoms matched to slow rate, why the drug is needed, atrial fibrillation or flutter, other drugs that can replace it, kidney function, patient preference
 - *AI today:* Early research
@@ -864,7 +922,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Place a permanent pacemaker when Lyme heart block has not cleared on antibiotics?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Longer antibiotic with temporary pacing or telemetry / Temporary lead with an external pacemaker / Permanent pacemaker
 - *It depends on:* days of antibiotic so far, PR interval trend, need for pacing now, Lyme blood test result, escape rhythm, age
 - *AI today:* Early research
@@ -874,7 +932,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Place a temporary wire, wait or implant for heart block after a heart attack?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Watch with pads and drugs ready / Temporary pacing wire / Permanent pacemaker after a waiting period
 - *It depends on:* infarct location, block level and beat width on ECG, blood pressure, artery reopened or not, days since onset, new bundle branch block
 - *AI today:* Early research
@@ -884,7 +942,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which pacing site for heart block when most beats will be paced?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Conduction system pacing / Biventricular pacing / Right ventricular pacing with minimal-pacing settings
 - *It depends on:* expected pacing share, ejection fraction, tricuspid or aortic valve disease, beat width on ECG, frailty and life expectancy, operator experience
 - *AI today:* Early research
@@ -894,13 +952,22 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a pacemaker for new conduction delay after transcatheter aortic valve replacement?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Permanent pacemaker / Extended telemetry with temporary wire / Discharge with ambulatory monitor
 - *It depends on:* baseline right bundle branch block, PR and QRS change, transient complete block, days since procedure, valve type, telemetry findings
 - *AI today:* Validated tools
 - *Guidance to check:* ACC: conduction disturbances after transcatheter aortic valve replacement; ACC/AHA/HRS: bradycardia and conduction delay
 - *Documents:* [2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and…](https://doi.org/10.1016/j.jacc.2018.10.044) (2019)
 - <sub>`cardio-039`, reviewed by an AI specialist</sub>
+
+**🟡 Take out the temporary pacing wire soon after a catheter aortic valve?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Remove before leaving the lab / Keep overnight with daily ECG / Change to a more secure temporary or permanent lead
+- *It depends on:* earlier right bundle branch block, new conduction change, pacing used since the valve, valve type and depth, neck or groin wire, monitored bed
+- *AI today:* Early research
+- *Guidance to check:* ACC: conduction disturbances after transcatheter aortic valves
+- <sub>`cardio-436`, draft</sub>
 
 </details>
 
@@ -909,7 +976,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add heart protection or ask for a different regimen before anthracycline chemotherapy?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Proceed with imaging surveillance / Start heart-protective drug / Add dexrazoxane / Ask oncology about alternative regimen
 - *It depends on:* planned cumulative dose, baseline ejection fraction, prior chest radiation, hypertension, age, cancer curability
 - *AI today:* Validated tools
@@ -919,7 +986,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give high-dose steroids now for suspected immune checkpoint inhibitor myocarditis before tests are complete?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroids now and admit to monitored bed / MRI or biopsy first / Rule out blocked artery first
 - *It depends on:* troponin level, new heart block or arrhythmia, muscle weakness, time since infusion, ejection fraction, coronary disease likelihood
 - *AI today:* Early research
@@ -929,7 +996,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Continue, pause or change anthracycline when troponin rises or ejection fraction falls?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start heart drugs and continue / Pause and recheck / Switch to another cancer regimen / Continue with dexrazoxane
 - *It depends on:* size of fall and repeat scan, absolute ejection fraction, symptoms, dose given and still due, chance of cure, other cancer options
 - *AI today:* Early research
@@ -939,7 +1006,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pause trastuzumab when ejection fraction falls during breast cancer treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and start heart drugs / Continue with heart drugs / Repeat imaging before deciding
 - *It depends on:* size of fall, absolute ejection fraction, symptoms, strain change, cancer stage, repeat measurement
 - *AI today:* Early research
@@ -949,7 +1016,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which heart test, if any, for an adult years after chest radiation with no symptoms?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Echocardiogram / Coronary CT or stress imaging / Echocardiogram plus coronary test / Risk factor control only
 - *It depends on:* years since treatment, heart dose and left-sided field, age at treatment, anthracycline exposure, murmur, vascular risk factors
 - *AI today:* Early research
@@ -964,7 +1031,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Send suspected light-chain heart amyloid to hematology this week, before heart biopsy?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Same-week hematology referral and tissue biopsy / Admit to a joint heart and blood center / Bone scan and routine referral
 - *It depends on:* light chain ratio, urine and blood protein study, natriuretic peptide and troponin, blood pressure, kidney protein loss, myeloma signs
 - *AI today:* Early research
@@ -974,7 +1041,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Test for amyloidosis in an older adult with thick heart walls and heart failure?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Light chain tests plus bone scan / Cardiac MRI / Watch and treat as hypertensive
 - *It depends on:* wall thickness, ECG voltage, carpal tunnel history, neuropathy, strain pattern, age and ancestry
 - *AI today:* Authorized product, such as Ultromics EchoGo Amyloidosis
@@ -984,7 +1051,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Biopsy the heart when the bone scan is positive but a monoclonal protein is present?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Heart biopsy / Fat or marrow biopsy first / Diagnose transthyretin type without biopsy
 - *It depends on:* light chain ratio, kidney function, bone scan grade, monoclonal protein type, bleeding risk, hematology view
 - *AI today:* Early research
@@ -994,7 +1061,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is benefit likely enough to start a costly amyloid drug in very advanced transthyretin heart disease?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Start with an agreed review date / Treat congestion first and reassess / Do not start, add palliative care
 - *It depends on:* natriuretic peptide and eGFR stage, symptom class, walking distance, frailty and other illness, expected survival, coverage, patient goals
 - *AI today:* Validated tools
@@ -1004,7 +1071,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Anticoagulate cardiac amyloidosis in normal rhythm?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start anticoagulant / Longer rhythm monitoring / Transesophageal echo, then decide / No anticoagulant
 - *It depends on:* left atrial contraction and appendage flow, amyloid type, monitor findings, prior stroke, bleeding tendency, kidney function
 - *AI today:* Early research
@@ -1014,7 +1081,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which disease-modifying drug to start for transthyretin cardiac amyloidosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transthyretin stabilizer / Gene-silencing drug / Supportive care only
 - *It depends on:* functional class and stage, hereditary or wild type, neuropathy, kidney function, life expectancy and frailty, cost and coverage
 - *AI today:* Early research
@@ -1024,7 +1091,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Switch or add a second drug when transthyretin heart amyloid worsens on treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue and treat other causes / Switch to a gene-silencing drug / Combine stabilizer and silencer / Move to comfort-focused care
 - *It depends on:* admissions, natriuretic peptide and diuretic dose trend, walk distance, transthyretin level, nerve disease, other cause such as valve or rhythm
 - *AI today:* Early research
@@ -1039,7 +1106,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Take a resuscitated cardiac arrest patient without ST elevation straight to angiography?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Immediate angiography / Delayed angiography after neurologic recovery / No angiography
 - *It depends on:* first rhythm, ECG after return of pulse, shock or electrical instability, chest pain before arrest, coma and outlook, other cause found
 - *AI today:* Early research
@@ -1050,7 +1117,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which tests next after a cardiac arrest with open arteries and a normal echocardiogram?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Cardiac MRI and exercise test / Add sodium channel drug challenge and spasm testing / Add gene panel with counseling / Implant defibrillator without more tests
 - *It depends on:* activity at arrest, first rhythm, repeat ECGs including high leads, drugs and potassium, family sudden death, early scan findings, brain recovery
 - *AI today:* Early research
@@ -1065,7 +1132,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Go straight to coronary angiography for a suspected heart attack in pregnancy or after birth?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* immediate angiography / monitor and treat with drugs first / CT angiography when stable
 - *It depends on:* ST elevation, continuing pain or shock, chance of artery tear, weeks of pregnancy, troponin trend, ventricle movement on echo
 - *AI today:* Early research
@@ -1075,7 +1142,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is this heart condition too risky for pregnancy or for delivery at a local hospital?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Advise against pregnancy / Pregnancy heart team at tertiary center / Local care with cardiology input
 - *It depends on:* lesion type, ejection fraction, pulmonary pressure, aortic size, mechanical valve, functional class
 - *AI today:* Validated tools
@@ -1085,7 +1152,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Change heart failure drugs before conception, or once pregnancy is confirmed?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* change to pregnancy-safe drugs before conception and recheck echo / stop harmful drugs at first positive test / advise delay while the heart recovers
 - *It depends on:* ejection fraction and recent change, current drug list, weeks of pregnancy, blood pressure, kidney function, planned or unplanned pregnancy
 - *AI today:* Early research
@@ -1095,7 +1162,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Shock or use drugs for new atrial fibrillation or flutter in pregnancy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* immediate shock with fetal monitoring / slow the rate and anticoagulate / drug to restore rhythm
 - *It depends on:* blood pressure and lung fluid, hours since onset, pre-excitation on ECG, valve disease, clot risk, thyroid tests
 - *AI today:* Early research
@@ -1105,7 +1172,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which contraception is safest for a woman with serious heart disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* implant or hormonal coil / copper coil / progestin-only method / permanent method for patient or partner
 - *It depends on:* clot risk or mechanical valve, lung pressure, Fontan circulation, anticoagulant or lung vessel drug, heavy periods, wish for later pregnancy
 - *AI today:* Early research
@@ -1120,7 +1187,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Look for cardiac sarcoidosis in a younger adult with unexplained heart block?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Cardiac MRI and PET before pacemaker / Pacemaker first, imaging later / Chest CT for biopsy site / No further search
 - *It depends on:* age, lung or skin sarcoidosis, ventricular arrhythmia, ejection fraction, MRI scar pattern, Lyme exposure
 - *AI today:* Early research
@@ -1130,7 +1197,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a defibrillator instead of a pacemaker for heart block from cardiac sarcoidosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Defibrillator with pacing / Defibrillator with resynchronization pacing / Pacemaker alone / Temporary pacing while treating inflammation
 - *It depends on:* ejection fraction, MRI scar, PET inflammation, ventricular tachycardia, fainting, planned immunosuppression
 - *AI today:* Early research
@@ -1140,7 +1207,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer a defibrillator in cardiac sarcoidosis when ejection fraction is only mildly low?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Implant defibrillator / Electrophysiology study / Treat inflammation and recheck
 - *It depends on:* MRI scar extent, fainting, nonsustained ventricular tachycardia, pacing need, right ventricle involvement, ejection fraction after treatment
 - *AI today:* Early research
@@ -1150,7 +1217,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start steroids for suspected cardiac sarcoidosis without tissue proof?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Steroids now / Biopsy first / Steroids plus steroid-sparing drug / Watch with repeat PET
 - *It depends on:* likelihood of diagnosis, PET inflammation, heart block or ventricular arrhythmia, ejection fraction, tuberculosis and infection tests, biopsy site elsewhere
 - *AI today:* Early research
@@ -1160,7 +1227,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Taper, hold or step up immune treatment after a repeat PET in cardiac sarcoidosis?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Taper steroid / Add methotrexate or similar / Add TNF blocker / Repeat PET after better preparation
 - *It depends on:* PET change and diet preparation, arrhythmia burden, ejection fraction trend, steroid harms, infection, current second drug
 - *AI today:* Early research
@@ -1175,7 +1242,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is this child's vomiting and fast breathing cardiogenic shock rather than dehydration or sepsis?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Bedside echo before more fluid / Small fluid doses with recheck / Treat as sepsis and call cardiology
 - *It depends on:* liver size, heart rate out of proportion to fever, gallop or murmur, worse after fluid, chest X-ray heart size, lactate
 - *AI today:* Early research
@@ -1185,7 +1252,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Transfer a patient in cardiogenic shock to a shock center now, or place a pump first?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer now on drugs / Place pump locally, then transfer / Shock center team travels to the patient / Stay with local care
 - *It depends on:* shock stage and speed of decline, travel time, local pump skill, arrest and brain state, coronary artery to open, patient goals
 - *AI today:* Early research
@@ -1195,7 +1262,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Place a lung artery catheter in cardiogenic shock, or steer by echo and lactate?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter now / Bedside echo, lactate and central line first / Catheter if no response in hours
 - *It depends on:* shock stage and trend, right heart function, doubt about the shock type, pump planned, lactate response, bleeding risk
 - *AI today:* Early research
@@ -1205,7 +1272,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is this heart failure patient entering cardiogenic shock and needing a shock team call?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Call shock team and transfer / Place pulmonary artery catheter / Continue ward care with close review
 - *It depends on:* lactate, blood pressure trend, urine output, cool limbs, mental state, vasopressor need
 - *AI today:* Validated tools
@@ -1215,7 +1282,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is survival likely enough to start a temporary heart pump in shock after cardiac arrest?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Start the pump as a time-limited trial / Drugs and reassess within hours / Joint decision with a shock center now / No pump and comfort-focused care
 - *It depends on:* time without a pulse, brain signs, lactate and pH, age, cause that can be fixed, kidney function, known wishes
 - *AI today:* Validated tools
@@ -1225,7 +1292,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which drug first for cardiogenic shock: vasopressor, inotrope or both?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Norepinephrine / Dobutamine or milrinone / Both together / Vasodilator if pressure allows
 - *It depends on:* mean blood pressure, cool or warm limbs, heart rate and arrhythmia, kidney function, right heart function, outflow obstruction on echo
 - *AI today:* Early research
@@ -1236,7 +1303,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which temporary pump, if any, should support cardiogenic shock not responding to drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Microaxial flow pump / Balloon pump / Venoarterial ECMO / No device
 - *It depends on:* cause of shock, right ventricle function, oxygenation, leg artery disease, neurologic state after arrest, exit plan
 - *AI today:* Early research
@@ -1247,7 +1314,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is dark urine on a catheter heart pump from a bad position, a clot or too high a speed?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reposition under echo / Lower speed and restore filling / Adjust blood thinner for suspected clot / Exchange or remove pump
 - *It depends on:* pump position on echo, suction alarms and motor current, plasma free hemoglobin, filling pressures, right heart function, blood thinner level
 - *AI today:* Early research
@@ -1256,7 +1323,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Move, bypass or remove a temporary heart pump when the leg turns cold?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add a line feeding the lower leg / Move pump to another site / Remove pump and repair artery
 - *It depends on:* Doppler signals, feeling and movement in the foot, dependence on the pump, catheter size, vasopressor dose, other access sites
 - *AI today:* Early research
@@ -1266,7 +1333,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stop temporary heart support when recovery, transplant and long-term pump all look impossible?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Withdraw with comfort care / Time-limited trial with agreed end point / Second opinion from transplant center first
 - *It depends on:* brain recovery, organ failure trend, transplant center opinion, days on support, patient's known wishes, family view
 - *AI today:* Human judgment
@@ -1277,11 +1344,25 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
+<summary><b>Cardiology referral</b> (1)</summary>
+
+**🟡 Which slot suits a new cardiology referral: this week, routine, or advice only?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* See within days / Order a test first then see / Routine visit / Written advice to the referrer
+- *It depends on:* main symptom, red flags such as fainting on exertion, ECG and blood results attached, test already done, months waiting, known heart disease
+- *AI today:* Early research
+- *Guidance to check:* ACC: access to cardiovascular care; Local policy
+- <sub>`cardio-442`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Cardiovascular prevention</b> (6)</summary>
 
 **🟡 Start a statin early in HIV or chronic inflammatory disease despite a low risk score?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start a statin that fits current drugs / Scan for coronary calcium first / Follow the standard risk threshold
 - *It depends on:* age, 10-year risk estimate, HIV drug interactions, disease activity, LDL cholesterol, muscle or liver disease
 - *AI today:* Early research
@@ -1291,7 +1372,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start a statin under age 40 when 10-year risk is low but 30-year risk is high?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Lifestyle and recheck / Start a statin / Test lipoprotein(a) or scan the arteries first
 - *It depends on:* 30-year risk estimate, LDL cholesterol, early heart disease in family, lipoprotein(a), smoking and blood pressure, pregnancy plans
 - *AI today:* Validated tools
@@ -1301,7 +1382,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start heart risk checks early after preeclampsia or menopause before 45?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Yearly blood pressure, cholesterol and glucose checks / One check, then the usual schedule / Early risk clinic referral
 - *It depends on:* type and severity of pregnancy complication, blood pressure now, cholesterol and A1c, smoking, family history, breastfeeding or pregnancy plans
 - *AI today:* Early research
@@ -1310,7 +1391,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start or stop low-dose aspirin in an adult with no known cardiovascular disease?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Do not start / Start after shared decision / Stop existing aspirin
 - *It depends on:* age, bleeding history, 10-year cardiovascular risk, coronary calcium score, anticoagulant or NSAID use
 - *AI today:* Validated tools
@@ -1320,7 +1401,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Test the heart before a middle-aged adult without symptoms starts hard endurance training?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Symptom and risk review only / Exercise ECG / Coronary calcium scan / Gradual training without tests
 - *It depends on:* symptoms on effort, known heart disease or diabetes, family sudden death, current activity level, risk factors, planned intensity
 - *AI today:* Early research
@@ -1330,7 +1411,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add an obesity drug to prevent heart events in vascular disease without diabetes?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Semaglutide / Another obesity drug / Lifestyle program first / Bariatric surgery referral
 - *It depends on:* body mass index, past pancreatitis or gallstones, family medullary thyroid cancer, eye disease, muscle loss or frailty, coverage
 - *AI today:* Early research
@@ -1341,11 +1422,25 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Chest pain</b> (5)</summary>
+<summary><b>Catheter lab flow</b> (1)</summary>
+
+**🔺 Which inpatient goes first on today's catheter lab list when cases outnumber slots?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Do the unstable patient first and now / Order today's list by risk / Move a stable case to a firm slot tomorrow
+- *It depends on:* ongoing pain or unstable rhythm, troponin trend, hours since admission, kidney function, fasting and blood thinner timing, who can go home after the test
+- *AI today:* Early research
+- *Guidance to check:* SCAI: catheterization laboratory best practices; ACC/AHA: acute coronary syndromes
+- <sub>`cardio-399`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Chest pain</b> (6)</summary>
 
 **🟡 Refer a child or teenager with chest pain for heart tests?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* reassure without tests / ECG then decide / same-day troponin and echocardiogram / exercise test with cardiology
 - *It depends on:* pain on exertion, fainting or palpitations, recent viral illness, past Kawasaki disease, family sudden death, exam and ECG
 - *AI today:* Early research
@@ -1354,7 +1449,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Send home a chest pain patient after early high-sensitivity troponin tests?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Discharge with follow-up / Third troponin and observe / Test before discharge / Admit
 - *It depends on:* troponin values and change, time since pain onset, ECG, risk score, known coronary disease, kidney function
 - *AI today:* Validated tools
@@ -1362,9 +1457,19 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
 - <sub>`cardio-139`, reviewed by an AI specialist</sub>
 
+**🟡 Repeat the ECG within minutes, on a set schedule or only if pain returns after an unclear first tracing?**
+
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Repeat within minutes until pain or tracing settles / Repeat alongside each troponin / Add back and right-sided leads now / Repeat only if symptoms return
+- *It depends on:* pain still present, subtle ST or T wave change, hours since onset, risk factors, first troponin, old ECG
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC: chest pain evaluation
+- *Documents:* [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest…](https://doi.org/10.1161/cir.0000000000001029) (2021)
+- <sub>`cardio-404`, draft</sub>
+
 **🟡 Use CT coronary angiography or stress imaging first for stable chest pain without known disease?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* CT coronary angiography / Stress imaging / Exercise ECG / No testing
 - *It depends on:* age, pretest probability, kidney function, heart rate and rhythm, ability to exercise, prior calcium score
 - *AI today:* Validated tools
@@ -1374,7 +1479,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is sharp chest pain with widespread ST elevation pericarditis or a blocked artery?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency angiography / Bedside echocardiogram and repeat ECG / Treat as pericarditis
 - *It depends on:* pain with breathing or posture, rub, ST changes in opposite leads, troponin, wall motion on echo, risk factors and age
 - *AI today:* Early research
@@ -1384,7 +1489,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer for surgery when CT finds a coronary artery arising from the wrong side?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical referral / Stress imaging, then decide / Limit hard exercise and follow / No limits
 - *It depends on:* left or right artery, course between the great vessels, slit opening or path inside the wall, fainting or pain on effort, stress test, age and sport
 - *AI today:* Early research
@@ -1399,7 +1504,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Choose PET, SPECT, stress echocardiogram or stress MRI in known coronary disease?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* PET / SPECT / Stress echocardiogram / Stress MRI
 - *It depends on:* body size, left bundle branch block, ability to exercise, kidney function, implanted device, prior bypass
 - *AI today:* Early research
@@ -1409,7 +1514,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is a moderate narrowing on CT coronary angiography limiting blood flow enough for catheterization?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Medical therapy / CT-derived flow or stress test / Invasive angiography
 - *It depends on:* stenosis location, plaque features, CT-derived flow value, symptoms, calcium burden, image quality
 - *AI today:* Authorized product, such as HeartFlow FFRct Analysis
@@ -1420,7 +1525,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Go to angiography or try drugs first when a stress test shows ischemia in stable disease?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drugs first with planned review / CT coronary angiography to exclude left main disease / Invasive angiography
 - *It depends on:* amount of ischemia, angina on current drugs, ejection fraction, left main disease excluded on CT, exercise capacity, kidney function, patient preference
 - *AI today:* Early research
@@ -1430,7 +1535,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add low-dose colchicine to lower the chance of another heart event?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Do not add / Add colchicine / Reach LDL and blood pressure goals first
 - *It depends on:* kidney function, liver disease, interacting drugs such as clarithromycin, blood count, LDL cholesterol at goal, bowel symptoms
 - *AI today:* Early research
@@ -1440,7 +1545,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Bypass, stent or drugs alone when severe coronary disease comes with a weak left ventricle?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bypass surgery / Stenting / Heart failure drugs first, then reassess
 - *It depends on:* ejection fraction, angina, left main or three-vessel disease, live muscle on imaging, surgical risk, response to heart failure drugs
 - *AI today:* Early research
@@ -1450,7 +1555,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stent, bypass or drugs alone for stable multivessel coronary disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Medical therapy / Stenting / Bypass surgery referral / Heart team review
 - *It depends on:* left main disease, diabetes, ejection fraction, anatomical complexity, angina on drugs, surgical risk
 - *AI today:* Validated tools
@@ -1460,7 +1565,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat a stent that has narrowed again with a drug-coated balloon, another stent or bypass?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Drug-coated balloon / New drug-eluting stent / Bypass surgery / Drugs and watch
 - *It depends on:* cause on artery-wall imaging, number of stent layers, left main site, diabetes, vessel size, angina or heart attack
 - *AI today:* Early research
@@ -1470,7 +1575,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug comes next when angina continues on the first angina drug?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add or swap in a calcium channel blocker or beta blocker / Add a long-acting nitrate / Add ranolazine / Refer for angiography
 - *It depends on:* resting pulse, blood pressure, ejection fraction, ankle swelling or constipation, QT interval and interacting drugs, erectile drug use
 - *AI today:* Early research
@@ -1480,7 +1585,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which option next for disabling angina when drugs fail and no artery can be opened?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* External counterpulsation / Spinal cord stimulation / Coronary sinus device in a trial / Rehabilitation with pain and drug review
 - *It depends on:* second opinion on anatomy, spasm or small vessel testing done, ejection fraction, spine or leg artery disease, mood and pain coping, travel to a center
 - *AI today:* Early research
@@ -1490,7 +1595,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which single antiplatelet drug for the long term once the two-drug course after a stent ends?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Aspirin / Clopidogrel / Ticagrelor
 - *It depends on:* ulcer or bleeding history, prior stroke, stent complexity, diabetes, interacting drugs, cost
 - *AI today:* Early research
@@ -1500,7 +1605,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Open a coronary artery that has been fully blocked for months, or stay on drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue or strengthen drugs / Catheter opening at an expert center / Bypass surgery referral
 - *It depends on:* angina or breathlessness on full drugs, live muscle and ischemia, disease in other arteries, difficulty of the blockage, kidney function, operator experience
 - *AI today:* Validated tools
@@ -1510,7 +1615,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Use a heart pump during planned high-risk stenting when the patient is not in shock?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stent without a pump, access ready / Microaxial flow pump / Balloon pump / Bypass surgery instead
 - *It depends on:* ejection fraction, left main or last open artery, muscle at risk, filling pressures, leg artery disease, bleeding risk, fitness for bypass
 - *AI today:* Early research
@@ -1520,7 +1625,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Use imaging inside the artery to guide this stent, or rely on the angiogram alone?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravascular ultrasound / Optical coherence tomography / Angiogram alone
 - *It depends on:* left main site, lesion length, calcium, branch point, kidney function, previous stent failure
 - *AI today:* Early research
@@ -1530,7 +1635,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which way to prepare a heavily calcified coronary artery before stenting?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-pressure or cutting balloon / Shock wave balloon / Drilling with atherectomy / Stop and discuss bypass
 - *It depends on:* calcium arc and thickness on artery-wall imaging, whether a balloon crosses and opens, vessel size and bends, ejection fraction, side branch risk, operator experience
 - *AI today:* Early research
@@ -1540,7 +1645,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Repeat stress testing after a stent or bypass when the patient has no symptoms?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* No routine test / Stress imaging / Coronary CT angiography
 - *It depends on:* time since procedure, incomplete treatment, left main stent, ejection fraction change, occupation, activity level
 - *AI today:* Early research
@@ -1550,7 +1655,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop antiplatelet drugs in stable coronary disease when an anticoagulant is needed for life?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Anticoagulant alone / Anticoagulant plus one antiplatelet drug / Review at a set date
 - *It depends on:* time since stent or heart attack, stent complexity, bleeding history, stroke risk, vascular disease elsewhere
 - *AI today:* Early research
@@ -1560,7 +1665,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Refer to center-based or home-based cardiac rehabilitation after a heart attack or stent?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Center-based program / Home-based program / Hybrid program
 - *It depends on:* travel and work limits, exercise risk, insurance coverage, frailty, home support, technology access
 - *AI today:* Early research
@@ -1575,7 +1680,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Send a child with a heart murmur for cardiac testing, or reassure the family?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Reassure / ECG and pediatric cardiology referral / Same-day echocardiogram
 - *It depends on:* age, murmur features, symptoms with exertion, growth and feeding, family history, blood pressure in arms and legs
 - *AI today:* Validated tools
@@ -1584,7 +1689,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Move noncardiac surgery in congenital heart disease to a specialist center?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* transfer to congenital heart center / operate locally with congenital team advice / operate locally as usual
 - *It depends on:* lesion complexity, single ventricle or lung pressure, ventricle function, low oxygen, urgency, type of surgery, child or adult
 - *AI today:* Early research
@@ -1594,7 +1699,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is sudden death risk high enough to offer a defibrillator after tetralogy of Fallot repair?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Implant defibrillator / Rhythm study first / Ablate the circuit, with valve replacement if due / Monitor and repeat MRI
 - *It depends on:* QRS width, left and right ventricular function, scar on MRI, nonsustained ventricular tachycardia, unexplained fainting, type of past surgery, rhythm study result
 - *AI today:* Validated tools
@@ -1604,7 +1709,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Close a ventricular septal defect in an infant now or wait for it to shrink?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Surgical closure / Diuretics and higher-calorie feeds with review / Observe / Catheterization first
 - *It depends on:* weight gain, breathing and feeding effort, defect size and site, lung pressure, aortic valve leak, response to diuretics
 - *AI today:* Early research
@@ -1613,7 +1718,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Close an atrial septal defect found in adulthood?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter closure / Surgical closure / Catheterization and lung vessel drugs first then retest / Do not close
 - *It depends on:* shunt size, right heart enlargement, pulmonary vascular resistance, defect type, oxygen level with exercise, left heart stiffness, symptoms
 - *AI today:* Early research
@@ -1623,7 +1728,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer for transplant or keep treating when a right ventricle pumping to the body, or a Fontan heart, fails?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* heart transplant assessment, with liver if scarred / long-term heart pump assessment / fix leak, rhythm or narrowing first / drugs and palliative care
 - *It depends on:* symptoms and exercise capacity, valve leak, arrhythmia, protein loss from the gut, liver scarring, antibodies and past operations
 - *AI today:* Early research
@@ -1633,7 +1738,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Reopen an aortic coarctation that has narrowed again in an adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* stent or balloon / surgery / blood pressure drugs and repeat imaging
 - *It depends on:* arm to leg pressure difference, blood pressure at rest and exercise, narrowing and side vessels on CT or MRI, aneurysm at repair site, ventricle thickness, pregnancy plans
 - *AI today:* Early research
@@ -1643,7 +1748,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Shock, slow or ablate a new fast atrial rhythm in an adult with Fontan circulation?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* urgent shock if unstable / exclude clot then restore rhythm / slow the rate while calling the congenital center / plan ablation
 - *It depends on:* blood pressure and symptoms, hours since onset, clot on transesophageal echo, anticoagulant use, ventricle function, past ablation
 - *AI today:* Early research
@@ -1653,7 +1758,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start lung vessel drugs in an adult with Eisenmenger syndrome?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* start one lung vessel drug / start two drugs / supportive care and iron only / refer for transplant assessment
 - *It depends on:* walking distance and symptoms, oxygen level at rest and exercise, right heart function, iron level, liver function, pregnancy potential
 - *AI today:* Early research
@@ -1663,7 +1768,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 When to replace a leaking pulmonary valve after childhood repair of tetralogy of Fallot?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Transcatheter valve / Surgical valve / Continue MRI surveillance / Ablate arrhythmia with valve replacement
 - *It depends on:* symptoms, right ventricular end-systolic volume on MRI, exercise capacity, arrhythmia, QRS width, pregnancy plans, valve anatomy
 - *AI today:* Early research
@@ -1674,7 +1779,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove blood for a very high red cell count in Eisenmenger syndrome?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* fluids and treat iron lack / one careful blood removal with fluid replacement / no treatment
 - *It depends on:* headache or blurred vision, dehydration, iron level, hematocrit, bleeding or clot history, planned surgery
 - *AI today:* Early research
@@ -1684,7 +1789,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which liver checks, and how often, after Fontan surgery?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ultrasound with tumor marker on a schedule / add liver MRI / liver biopsy or specialist review
 - *It depends on:* years since surgery, platelet count, venous pressure, past liver nodule, alcohol or hepatitis, liver stiffness
 - *AI today:* Early research
@@ -1694,7 +1799,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Move a teenager with congenital heart disease to adult heart care now, or wait?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Transfer now with a joint visit / Prepare further and set a date / Shared pediatric and adult care for complex disease
 - *It depends on:* age, lesion complexity, understanding of the condition, next procedure due, pregnancy plans, insurance, distance to an adult congenital center
 - *AI today:* Early research
@@ -1704,11 +1809,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Coronary procedure complications</b> (6)</summary>
+<summary><b>Coronary procedure complications</b> (8)</summary>
 
 **🔺 Call a surgeon tonight for a tight, swollen forearm after a wrist-access heart procedure?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Surgical review now / Pressure cuff and marked hourly checks / Stop or reverse blood thinners and scan
 - *It depends on:* pain on finger stretch, numbness or weakness, swelling spreading above the elbow, hand color, blood thinners still running, ultrasound result
 - *AI today:* Early research
@@ -1718,7 +1823,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Go back to the catheter lab for new chest pain in the hours after a stent?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Immediate repeat angiogram / Serial ECG and troponin / Bedside echocardiogram first
 - *It depends on:* ECG change from after the procedure, blood pressure, missed antiplatelet doses, stent result, side branch loss, pain character
 - *AI today:* Early research
@@ -1728,7 +1833,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is low blood pressure after a coronary procedure from hidden bleeding, tamponade or a closed artery?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Bedside echocardiogram / CT for internal bleeding / Return to catheter lab / Treat as vagal reaction
 - *It depends on:* access site, back or groin pain, hemoglobin trend, neck veins, bedside echo, ECG change
 - *AI today:* Early research
@@ -1736,9 +1841,18 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common…](https://doi.org/10.1161/cir.0000000000001479) (2026)
 - <sub>`cardio-063`, reviewed by an AI specialist</sub>
 
+**🟡 Is bleeding after this stent procedure likely enough to change the access site or drugs?**
+
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
+- *Options:* Plan wrist access and a lower-bleeding drug plan / Delay a planned case to correct anemia or wash out a drug / Use the usual plan
+- *It depends on:* age and sex, body weight, hemoglobin, kidney function, shock or heart attack, blood thinner already taken
+- *AI today:* Validated tools
+- *Guidance to check:* ACC: NCDR CathPCI bleeding risk model; SCAI: bleeding avoidance
+- <sub>`cardio-419`, draft</sub>
+
 **🔺 Inject, press, repair or watch a false aneurysm in the groin after a catheter procedure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ultrasound-guided thrombin injection / Ultrasound-guided compression / Surgical repair / Watch with repeat scan
 - *It depends on:* size, neck width and length, growth or skin threat, infection, leg nerve or blood flow problem, anticoagulant need
 - *AI today:* Early research
@@ -1748,7 +1862,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Seal a torn coronary artery in the lab with a balloon, covered stent, coil or surgery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Long balloon inflation / Covered stent / Coil or fat plug for a small branch / Emergency surgery
 - *It depends on:* size of leak, tamponade, site and branch loss, wire or stent cause, heparin on board, surgeon on site
 - *AI today:* Early research
@@ -1757,13 +1871,63 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Delay coronary angiography because of poor kidney function, or go ahead with precautions?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Proceed with minimal contrast and fluids / Delay and optimize / Choose noninvasive test
 - *It depends on:* urgency, eGFR, recent contrast, volume status, diabetes, chance the result changes treatment
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/SCAI: coronary artery revascularization; ACR: contrast media
 - *Documents:* [2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American…](https://doi.org/10.1161/cir.0000000000001038) (2022)
 - <sub>`cardio-064`, reviewed by an AI specialist</sub>
+
+**🔺 Stop a long stent procedure now and finish another day?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Finish the key artery then stop and stage the rest / Stop now and plan another session / Continue to completion
+- *It depends on:* radiation dose so far, contrast volume, kidney function, blood pressure and pain, territory still at risk, patient's tolerance of lying still
+- *AI today:* Early research
+- *Guidance to check:* SCAI: radiation safety; ACC/AHA/SCAI: coronary revascularization
+- <sub>`cardio-420`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Coronary procedure recovery</b> (4)</summary>
+
+**🟡 Send home the same day after a planned stent, or keep overnight?**
+
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Home today with a next-day call / Extend watching by a few hours and decide / Keep overnight
+- *It depends on:* artery access site, procedure complications, kidney function, other illness, home support and distance, antiplatelet drugs in hand
+- *AI today:* Early research
+- *Guidance to check:* SCAI: length of stay after stenting
+- <sub>`cardio-415`, draft</sub>
+
+**🟡 Pull the groin sheath now, or wait for the clotting time to fall?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Pull now with hand pressure / Wait and recheck the clotting time / Close with a device in the lab
+- *It depends on:* last blood thinner dose and time, clotting time result, blood pressure, sheath size, back pain or need to move, closure device used
+- *AI today:* Early research
+- *Guidance to check:* SCAI: vascular access and closure; AACN: sheath removal
+- <sub>`cardio-416`, draft</sub>
+
+**🟡 Start loosening the wrist band now, or keep it tight longer?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Start releasing air in steps / Refill to the lowest pressure that stops oozing and retry later / Call the procedure doctor for swelling or a pale hand
+- *It depends on:* time since the sheath came out, blood thinners given, oozing when loosened, hand color and finger oxygen trace, swelling or pain
+- *AI today:* Early research
+- *Guidance to check:* SCAI: radial access best practices
+- <sub>`cardio-417`, draft</sub>
+
+**🟡 Let the patient sit up and walk yet after a groin-access heart procedure?**
+
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Walk now with a nurse / Raise the head only and recheck / Keep flat and examine the groin
+- *It depends on:* time since pressure or device, sheath size, artery or vein puncture, ooze or lump, blood thinner still running, back pain or urge to pass urine
+- *AI today:* Early research
+- *Guidance to check:* SCAI: vascular access and closure; Local policy
+- <sub>`cardio-418`, draft</sub>
 
 </details>
 
@@ -1772,7 +1936,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start heart drugs in a boy with Duchenne before ejection fraction falls?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* ACE inhibitor now / ACE inhibitor plus mineralocorticoid blocker / Wait for scar or falling function
 - *It depends on:* age, MRI scar or strain change, blood pressure, resting heart rate, kidney test that ignores muscle mass, potassium
 - *AI today:* Early research
@@ -1783,7 +1947,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Send a gene panel in dilated cardiomyopathy when an acquired cause is also present?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Gene panel with counseling / Family echo screening only / No genetic testing
 - *It depends on:* family history, age at onset, conduction disease, alcohol or chemotherapy exposure, MRI scar pattern, children or siblings at risk
 - *AI today:* Validated tools
@@ -1792,7 +1956,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Test for Chagas disease in unexplained heart muscle disease or heart block?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Two different antibody tests / Test and refer for antiparasitic treatment review / No test
 - *It depends on:* birth or long stay in Latin America, mother's origin, bundle branch block, apical aneurysm, stroke, planned immune suppression
 - *AI today:* Early research
@@ -1802,7 +1966,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Treat heavy trabeculation of the left ventricle as disease or as a normal variant?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Reassure with one repeat echo / MRI and family work-up / Treat as cardiomyopathy and consider anticoagulant
 - *It depends on:* ejection fraction, MRI scar, athlete or pregnancy, family cardiomyopathy, arrhythmia or stroke, muscle disease signs
 - *AI today:* Early research
@@ -1811,7 +1975,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer a defibrillator above the usual ejection fraction cutoff when a high-risk gene variant is found?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Offer defibrillator / Rhythm monitoring and MRI at intervals / Electrophysiology study / No device now
 - *It depends on:* gene and variant type, ejection fraction, MRI scar, nonsustained ventricular tachycardia, conduction disease, family sudden death
 - *AI today:* Validated tools
@@ -1821,7 +1985,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Restore normal rhythm first when fast atrial fibrillation comes with a new low ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Cardiovert and plan ablation / Slow the rate and re-image / Restore rhythm plus full cardiomyopathy work-up
 - *It depends on:* average heart rate and duration, congestion or shock, prior ejection fraction, left atrial clot risk, MRI scar, family history
 - *AI today:* Early research
@@ -1831,7 +1995,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer a person with inherited heart muscle disease for a gene therapy trial?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer for trial screening / Usual care and recheck trials yearly / Transplant or pump assessment first
 - *It depends on:* gene result, heart function and arrhythmia, antibodies to the viral carrier, liver function and infection, pregnancy plans, travel and long follow-up, patient goals
 - *AI today:* Early research
@@ -1840,7 +2004,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Keep screening a relative of someone with dilated cardiomyopathy after a normal first echo?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Repeat ECG and echo at intervals / Targeted gene test, then decide / Stop screening
 - *It depends on:* gene result in affected relative, relative's own gene result, age, number of affected relatives, conduction disease or arrhythmia, pregnancy plans
 - *AI today:* Early research
@@ -1854,7 +2018,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is a low-flow pump alarm dehydration, bleeding, high blood pressure, right heart failure or clot?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Cautious fluids, and blood if bleeding / Lower the blood pressure / Treat right heart failure or arrhythmia / Urgent echo, CT and pump team call for clot, tamponade or cannula problem
 - *It depends on:* mean blood pressure, pump power and pulsatility trend, hemoglobin, INR, hemolysis markers, heart rhythm, echocardiogram
 - *AI today:* Early research
@@ -1864,7 +2028,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which emergency treatment for a sudden stroke in a patient on a heart pump?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Clot removal by catheter / Reverse anticoagulant for a bleed / Continue anticoagulant and observe / Hold anticoagulant, then restart
 - *It depends on:* bleed or blocked large artery on CT, time last well, INR, pump clot signs, infection, function before stroke
 - *AI today:* Early research
@@ -1874,7 +2038,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a long-term heart pump or wait for a transplant in end-stage heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Implant pump / List and wait for transplant / Temporary support as bridge / Palliative care
 - *It depends on:* expected waiting time, blood group and antibodies, right heart function, kidney and liver function, caregiver support, patient goals
 - *AI today:* Validated tools
@@ -1885,7 +2049,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Adjust speed, close or replace a leaking aortic valve on a heart pump?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Lower blood pressure and adjust speed / Catheter valve treatment / Surgical valve closure or replacement / Prioritize transplant
 - *It depends on:* leak severity on echo, valve opening, right heart function, blood pressure, transplant timing, surgical risk
 - *AI today:* Early research
@@ -1895,7 +2059,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give antibiotics alone or operate for an infected heart pump driveline?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Oral or intravenous antibiotics / Surgical cleaning and driveline move / Pump exchange or upgrade transplant priority / Long-term suppression
 - *It depends on:* depth on CT or PET, blood cultures, organism, pus or abscess, transplant eligibility, earlier relapse
 - *AI today:* Early research
@@ -1906,11 +2070,20 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>ECG reading</b> (1)</summary>
+<summary><b>ECG reading</b> (3)</summary>
+
+**🔺 Which unread ECG in the queue should the cardiologist open first?**
+
+- *When:* Triage · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Open now and phone the care team / Open within the hour / Leave in time order
+- *It depends on:* computer alert, patient's symptoms, care area it came from, change from the last tracing, hours waiting, whether a bedside doctor has signed it
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC/HRS: ECG standardization and interpretation
+- <sub>`cardio-402`, draft</sub>
 
 **🟡 Confirm or override the computer reading when an ECG suggests an arrhythmia?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Accept reading / Override reading / Repeat ECG / Longer monitoring
 - *It depends on:* ECG tracing, computer reading, pulse, symptoms, past ECG
 - *AI today:* Validated tools
@@ -1918,14 +2091,55 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A…](https://doi.org/10.1161/cir.0000000000001193) (2024)
 - <sub>`cardio-005`, reviewed by an AI specialist</sub>
 
+**🟡 Is this odd ECG caused by swapped leads and worth repeating before anyone acts?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* Repeat at once with lead positions checked / Accept the tracing and read it / Treat the patient as high risk while the repeat is done
+- *It depends on:* lead I and aVR pattern, match with earlier ECGs, R wave progression, symptoms, chest shape or dextrocardia
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC/HRS: ECG standardization and interpretation
+- <sub>`cardio-403`, draft</sub>
+
 </details>
 
 <details>
-<summary><b>Echocardiogram reading</b> (1)</summary>
+<summary><b>Echocardiogram access</b> (1)</summary>
+
+**🔺 Which waiting inpatient should the sonographer scan first today?**
+
+- *When:* Choose tests · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Scan now at the bedside / Scan today in risk order / Move to an outpatient slot after discharge / Ask the team whether it is still needed
+- *It depends on:* low blood pressure or shock, suspected tamponade or valve failure, result needed for surgery or discharge, recent echo on file, isolation or travel limits
+- *AI today:* Early research
+- *Guidance to check:* ASE: echocardiography laboratory standards; ACC/ASE: appropriate use of echocardiography
+- <sub>`cardio-430`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Echocardiogram reading</b> (3)</summary>
+
+**🟡 Inject ultrasound contrast, repeat the views or accept a poor-quality echo?**
+
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *Options:* Give contrast now / Change position or sonographer and repeat / Report with limits stated / Move to another heart scan
+- *It depends on:* wall segments not seen, question being asked, suspected clot, past reaction to the agent, body shape or ventilator, other imaging on file
+- *AI today:* Early research
+- *Guidance to check:* ASE: ultrasound enhancing agents
+- <sub>`cardio-431`, draft</sub>
+
+**🟡 Sedate a toddler for an echo, or try play and timing first?**
+
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Try feeding, video and a quiet slot first / Sedate with trained monitoring / Combine with a planned anesthetic / Do a short focused study
+- *It depends on:* age and temperament, question to answer, airway or lung pressure risk, other anesthetic already planned, failed attempts
+- *AI today:* Early research
+- *Guidance to check:* ASE: pediatric echocardiography; AAP: sedation of children
+- <sub>`cardio-432`, draft</sub>
 
 **🟡 Accept the automated ejection fraction on this echocardiogram, or measure it again?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Accept measurement / Repeat with contrast / Send for MRI
 - *It depends on:* echo video loops, image quality, rhythm, earlier ejection fraction, whether a device or drug choice depends on the number
 - *AI today:* Authorized product, such as Ultromics EchoGo Core
@@ -1939,7 +2153,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give antibiotics before this dental procedure to prevent endocarditis?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Give antibiotic / No antibiotic / Clarify cardiac history first
 - *It depends on:* prosthetic valve, previous endocarditis, congenital heart defect type, type of dental work, penicillin allergy
 - *AI today:* Validated tools
@@ -1949,7 +2163,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Go on to transesophageal echocardiogram when the transthoracic study is negative?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Transesophageal now / Repeat transthoracic in days / Cardiac CT or PET / No further imaging
 - *It depends on:* organism, number of positive cultures, prosthetic valve or device, new murmur, embolic signs, image quality
 - *AI today:* Validated tools
@@ -1959,7 +2173,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Scan the brain before valve surgery in endocarditis when there are no stroke signs?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* brain MRI with vessel images / CT with CT angiography / go to surgery without a scan
 - *It depends on:* vegetation size, organism, headache, urgency of surgery, planned anticoagulation, platelet count, kidney function
 - *AI today:* Early research
@@ -1969,7 +2183,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer for early valve surgery during antibiotic treatment of endocarditis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Urgent surgical referral / Continue antibiotics with repeat imaging / Transfer to endocarditis team / Catheter suction of right-sided vegetation
 - *It depends on:* heart failure, abscess or heart block, left or right side, vegetation size, emboli or stroke, organism, persistent positive cultures
 - *AI today:* Validated tools
@@ -1980,7 +2194,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Repeat transesophageal echo now when endocarditis patients keep fever or develop heart block?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* urgent transesophageal echo and surgical call / add cardiac CT for abscess / daily ECG and look for another source
 - *It depends on:* new long PR interval, days of fever on treatment, repeat cultures, valve or root site, new murmur or heart failure, drug fever clues
 - *AI today:* Early research
@@ -1990,7 +2204,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stop or keep anticoagulation when endocarditis causes a stroke in a mechanical valve patient?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* stop all anticoagulation for a set period and rescan / change to intravenous heparin / continue with daily checks
 - *It depends on:* bleeding on brain scan, stroke size, vegetation size, valve position, organism, planned surgery date
 - *AI today:* Early research
@@ -2006,7 +2220,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stop sport and test the heart after a child or athlete faints during exertion?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop sport and do ECG, echocardiogram and exercise test / Admit for urgent cardiology review / Allow sport after a clear reflex faint once effort ended
 - *It depends on:* faint during or just after effort, warning symptoms, injury, family sudden death, resting ECG, murmur
 - *AI today:* Early research
@@ -2016,7 +2230,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Order a tilt test when repeated faints or possible seizures remain unexplained?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Tilt test / Tilt test with video brain wave recording / Implanted loop recorder / Treat as reflex fainting without the test
 - *It depends on:* eyewitness or video account, duration and movements, standing blood pressures, injury, anxiety or trauma history, past brain wave test
 - *AI today:* Early research
@@ -2026,7 +2240,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Test, record or pace after a faint in a person with bundle branch block?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Electrophysiology study / Implanted loop recorder / Pacemaker without more tests / Defibrillator assessment if ejection fraction is low
 - *It depends on:* type of block and PR interval, ejection fraction, warning before the faint, injury, neuromuscular or infiltrative disease, frailty
 - *AI today:* Early research
@@ -2036,7 +2250,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which heart monitor, and for how long, after an unexplained faint?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Holter for a day or two / Patch or external recorder for weeks / Implanted loop recorder / Hospital telemetry
 - *It depends on:* time between faints, injury, heart disease, resting ECG, warning symptoms, age
 - *AI today:* Early research
@@ -2046,7 +2260,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is a racing pulse on standing postural tachycardia syndrome or another cause?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Start postural tachycardia treatment / Treat the other cause and retest / Order a tilt test / Refer to an autonomic clinic
 - *It depends on:* pulse and pressure over ten minutes standing, symptom duration, bed rest or recent infection, anemia and thyroid tests, stimulants or blood pressure drugs, adolescent or adult
 - *AI today:* Early research
@@ -2056,7 +2270,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add a drug when reflex faints continue despite fluids, salt and muscle tensing?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Midodrine / Fludrocortisone / Lower or stop blood pressure drugs / No drug, repeat the training
 - *It depends on:* blood pressure lying and standing, faints per year, pregnancy potential, heart failure, urinary retention, blood pressure drugs taken
 - *AI today:* Early research
@@ -2066,7 +2280,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a pacemaker for repeated reflex faints with long recorded pauses?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Dual-chamber pacemaker / More training, fluids and drugs / Nerve ablation in an expert center
 - *It depends on:* age, pause recorded during a spontaneous faint, blood pressure fall on tilt test, warning time and injury, failed simple measures, patient preference
 - *AI today:* Early research
@@ -2076,7 +2290,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug to add when postural tachycardia persists despite fluids, salt and reclined exercise?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Low-dose beta blocker or ivabradine / Midodrine / Fludrocortisone or pyridostigmine / No drug, supervised exercise longer
 - *It depends on:* main symptom, blood pressure, asthma, pregnancy potential, sleep and mood, drugs that raise the pulse
 - *AI today:* Early research
@@ -2088,11 +2302,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Heart failure</b> (31)</summary>
+<summary><b>Heart failure</b> (36)</summary>
 
 **🟡 Look for blocked coronary arteries in newly found reduced ejection fraction?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Invasive angiography / CT coronary angiography / Cardiac MRI first / No ischemic testing
 - *It depends on:* chest pain, age, wall motion pattern, kidney function, revascularization candidacy, alternative cause
 - *AI today:* Early research
@@ -2101,7 +2315,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Order an echocardiogram after an AI-read ECG suggests low ejection fraction in an at-risk adult?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Order echocardiogram / Check natriuretic peptide first / No action
 - *It depends on:* algorithm output, prior echocardiogram, cardiotoxic drug exposure, blood pressure, natriuretic peptide, age
 - *AI today:* Authorized product, such as Anumana ECG-AI LEF
@@ -2110,7 +2324,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which cause to look for first when heart failure comes with warm limbs and high heart output?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Blood count, thyroid and thiamine tests / Fistula flow study / Liver imaging for abnormal vessels / Right heart catheterization to confirm high output
 - *It depends on:* dialysis fistula and its flow, hemoglobin, thyroid signs, alcohol use or poor nutrition, liver disease or nosebleeds, obesity
 - *AI today:* Early research
@@ -2119,7 +2333,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is breathlessness with normal ejection fraction due to heart failure when the natriuretic peptide is low?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Diagnose heart failure / Exercise right heart catheterization / Pursue lung or other cause
 - *It depends on:* obesity, atrial fibrillation, filling pressure signs, age, lung disease, exercise test findings
 - *AI today:* Authorized product, such as Ultromics EchoGo Heart Failure
@@ -2129,7 +2343,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer now for advanced therapy such as heart pump or transplant evaluation?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Refer now / Optimize and recheck in weeks / Palliative care referral
 - *It depends on:* repeated admissions, inotrope need, falling blood pressure, worsening kidney function, drug intolerance, frailty
 - *AI today:* Validated tools
@@ -2139,7 +2353,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add palliative care now because death within a year looks likely in heart failure?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add palliative care alongside heart treatment / Check for a fixable cause or advanced therapy first / Usual care with review at a set date / Refer to hospice
 - *It depends on:* admissions in the past year, symptom class, kidney function and sodium, drugs no longer tolerated, frailty, pump or transplant eligibility, patient goals
 - *AI today:* Validated tools
@@ -2149,7 +2363,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add an SGLT2 inhibitor in heart failure with preserved ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add now / Defer until stable / Do not add
 - *It depends on:* eGFR, type 1 diabetes, ketoacidosis history, genital infection history, volume status, frailty
 - *AI today:* Early research
@@ -2159,7 +2373,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add finerenone, spironolactone or neither when ejection fraction is mildly reduced or preserved?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Finerenone / Spironolactone / Neither for now
 - *It depends on:* potassium, eGFR, blood pressure, diabetes with kidney disease, interacting antifungal or antibiotic, breast symptoms, cost and coverage
 - *AI today:* Early research
@@ -2169,7 +2383,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add hydralazine with a nitrate in reduced ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add combination / Raise existing drug doses first / Do not add
 - *It depends on:* self-identified African American patient, symptoms on core drugs, kidney intolerance of other drugs, blood pressure, erectile or lung pressure drug use, headache or lupus history, pill burden
 - *AI today:* Early research
@@ -2178,7 +2392,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add sacubitril-valsartan or a beta blocker when ejection fraction is only slightly low?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sacubitril-valsartan / Beta blocker / Both, added in steps / SGLT2 inhibitor and mineralocorticoid blocker only
 - *It depends on:* exact ejection fraction, earlier lower value, sex, blood pressure, prior heart attack or atrial fibrillation, drugs already taken
 - *AI today:* Early research
@@ -2188,7 +2402,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add vericiguat, ivabradine or digoxin when heart failure worsens despite the core drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Vericiguat / Ivabradine / Digoxin / Refer to advanced heart failure clinic instead
 - *It depends on:* heart rate and rhythm, recent admission, blood pressure, eGFR, natriuretic peptide, pregnancy potential
 - *AI today:* Early research
@@ -2197,7 +2411,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give intravenous iron in reduced ejection fraction with iron deficiency but no anemia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravenous iron / Look for bleeding source first / Recheck iron tests later
 - *It depends on:* ferritin, transferrin saturation, ejection fraction, recent admission, symptoms, phosphate or infusion reaction history
 - *AI today:* Early research
@@ -2206,7 +2420,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give stronger diuretics in clinic or at home instead of admitting for fluid overload?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Intravenous diuretic in clinic or at home / Under-the-skin furosemide at home / Raise oral dose with early review / Admit
 - *It depends on:* oxygen level and breathing effort, blood pressure, kidney function and potassium, response to oral diuretic, new trigger such as rhythm change, home support
 - *AI today:* Early research
@@ -2215,7 +2429,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a lung artery pressure sensor to guide heart failure care at home?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Implant sensor / Structured phone or weight monitoring / Usual visits
 - *It depends on:* admission or natriuretic peptide in past year, symptom class, body size, kidney function, ability to take antiplatelet drug, clinic staff to act on readings
 - *AI today:* Early research
@@ -2224,7 +2438,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a primary prevention defibrillator when ejection fraction stays low after drug therapy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Implant defibrillator / Implant with resynchronization pacing / Extend drug therapy and re-image / Do not implant
 - *It depends on:* repeat ejection fraction, months of optimal drugs, cause and time since heart attack, QRS width and pattern, life expectancy, patient goals
 - *AI today:* Validated tools
@@ -2234,7 +2448,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer resynchronization pacing when the QRS is only moderately wide or not left bundle branch block?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Resynchronization device / Conduction system pacing / Defibrillator without resynchronization / Continue drugs and re-image
 - *It depends on:* QRS duration, bundle branch pattern, ejection fraction on drugs, symptoms, expected pacing need, atrial fibrillation
 - *AI today:* Early research
@@ -2244,7 +2458,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start a home inotrope infusion for comfort when no pump or transplant is planned?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Home infusion with palliative care / Wean and treat symptoms with hospice / Recheck pump or transplant eligibility first
 - *It depends on:* failed attempts to wean, patient goals, defibrillator shocks or arrhythmia, caregiver and line care, hospice rules on infusions, life expectancy
 - *AI today:* Human judgment
@@ -2254,7 +2468,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start an incretin weight-loss drug for obesity with preserved ejection fraction heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start drug with diuretic review / Exercise and diet program first / Bariatric surgery referral / Do not start
 - *It depends on:* body mass index, diabetes, frailty and muscle loss, diuretic dose, eye disease, coverage
 - *AI today:* Early research
@@ -2264,7 +2478,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Switch from an ACE inhibitor to sacubitril-valsartan in reduced ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch after washout / Stay on ACE inhibitor / Optimize other drugs first
 - *It depends on:* blood pressure, eGFR, potassium, angioedema history, symptoms, cost and coverage
 - *AI today:* Early research
@@ -2273,7 +2487,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which core drug class should start first in new reduced ejection fraction with low-normal blood pressure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* SGLT2 inhibitor and mineralocorticoid blocker first / Beta blocker first / Low doses of all four together / Sacubitril-valsartan first
 - *It depends on:* systolic pressure, heart rate, eGFR, potassium, congestion, diabetes
 - *AI today:* Early research
@@ -2282,7 +2496,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which drug to start first in a child with chronic heart failure and low ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* ACE inhibitor / Sacubitril-valsartan / Diuretic first, then add a blocker / Beta blocker added in small steps
 - *It depends on:* age and weight, one or two working ventricles, blood pressure, kidney function and potassium, congestion, cause such as prior anthracycline
 - *AI today:* Early research
@@ -2292,7 +2506,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which drug to start for reduced ejection fraction when eGFR is below 20 or on dialysis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Beta blocker / Hydralazine with nitrate / Low-dose renin-angiotensin drug with potassium checks / No new drug, adjust fluid removal
 - *It depends on:* dialysis and remaining urine output, potassium, blood pressure drops on dialysis, heart rate, drugs already taken, nephrology view
 - *AI today:* Early research
@@ -2301,7 +2515,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which step to take for low sodium in a patient admitted with congested heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Loop diuretic with fluid limit / Stop thiazide and correct potassium / Concentrated saline with loop diuretic / Short course of vasopressin blocker
 - *It depends on:* sodium level and speed of fall, confusion or seizure, volume status, thiazide use, urine sodium, liver disease
 - *AI today:* Early research
@@ -2310,7 +2524,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Continue, halve or stop the beta blocker on admission with worsening heart failure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue / Halve dose / Stop until stable
 - *It depends on:* cool limbs, systolic pressure, heart rate, recent dose increase, inotrope need, heart block
 - *AI today:* Early research
@@ -2320,7 +2534,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Escalate diuretics or change strategy when congestion persists after the first intravenous dose?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Raise loop diuretic dose / Add thiazide-type drug or acetazolamide / Assess for low output / Ultrafiltration
 - *It depends on:* urine output, urine sodium, creatinine trend, blood pressure, home diuretic dose, lung and neck vein signs
 - *AI today:* Validated tools
@@ -2330,7 +2544,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug to cut first when a heart failure patient is dizzy with low blood pressure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop non-heart failure blood pressure drugs / Lower diuretic / Lower or space core drugs / Assess for advanced disease
 - *It depends on:* standing blood pressure, congestion, diuretic dose, non-heart blood pressure drugs, eGFR, low output signs
 - *AI today:* Early research
@@ -2339,7 +2553,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Change diuretics when an implanted sensor or device alert shows rising congestion?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise diuretic dose / Call patient and recheck / Clinic visit / No change
 - *It depends on:* pressure or impedance trend, weight, symptoms, kidney function, current diuretic dose
 - *AI today:* Validated tools
@@ -2348,7 +2562,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Hold the ACE inhibitor or spironolactone when creatinine or potassium rises after starting it?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue and recheck / Reduce dose / Stop and treat / Add potassium binder
 - *It depends on:* size of rise, baseline eGFR, volume status, potassium value, interacting drugs, blood pressure
 - *AI today:* Early research
@@ -2357,7 +2571,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Stop any heart failure drugs once ejection fraction has recovered to normal?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue all / Supervised stepwise withdrawal / Stop only the poorly tolerated drug
 - *It depends on:* cause, time since recovery, gene result, natriuretic peptide, drug side effects, pregnancy plans
 - *AI today:* Early research
@@ -2366,7 +2580,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which fix when heart failure does not improve after resynchronization pacing?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reprogram timing and raise the paced share / Treat atrial fibrillation or extra beats / Move the lead or add conduction system pacing / Refer for advanced therapy
 - *It depends on:* share of beats paced, lead position on X-ray, paced QRS width, atrial fibrillation or extra beats, drug doses, valve leak or ischemia, scar on MRI
 - *AI today:* Early research
@@ -2374,15 +2588,123 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation…](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023)
 - <sub>`cardio-392`, draft</sub>
 
+**🟡 Check potassium and kidney function daily, twice daily or less often during intravenous diuresis?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Once a day / Twice a day while doses are rising / Every other day once stable
+- *It depends on:* urine output, diuretic dose and combination, starting potassium and kidney function, rhythm problems, other drugs that raise potassium
+- *AI today:* Early research
+- *Guidance to check:* ACC: patients hospitalized with heart failure; HFSA: heart failure care
+- <sub>`cardio-422`, draft</sub>
+
+**🟡 Change from intravenous to oral diuretic today?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Switch now and watch before discharge / Give one more day by vein / Switch and go home today with an early check
+- *It depends on:* weight against dry weight, swelling and neck veins, urine output, kidney function trend, oxygen need, home diuretic dose
+- *AI today:* Early research
+- *Guidance to check:* ACC: patients hospitalized with heart failure
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
+- <sub>`cardio-423`, draft</sub>
+
+**🟡 Raise the next heart failure drug dose this week, or wait longer?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Raise one drug now with early blood tests / Wait and recheck at the next visit / Change a different drug first
+- *It depends on:* blood pressure and dizziness, heart rate, potassium and kidney function, congestion, time since last change, access to blood tests
+- *AI today:* Early research
+- *Guidance to check:* ACC: heart failure with reduced ejection fraction treatment; HFSA: drug titration
+- <sub>`cardio-426`, draft</sub>
+
 **🟡 Is this heart failure patient ready to go home, and how soon should they be seen?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Discharge with visit within a week / Stay longer / Home health or remote monitoring
 - *It depends on:* residual congestion, weight trend, kidney function, drugs started, home support, prior admissions
 - *AI today:* Validated tools
 - *Guidance to check:* ACC/AHA/HFSA: heart failure; ACC: hospitalized heart failure pathway
 - *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
 - <sub>`cardio-089`, reviewed by an AI specialist</sub>
+
+**🟡 Restart heart failure drugs stopped on admission before the patient goes home?**
+
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Restart together at lower doses / Restart one at a time before discharge / Leave off with a named person and date to restart
+- *It depends on:* reason each was stopped, blood pressure now, potassium and kidney trend, congestion cleared, visit booked within days
+- *AI today:* Early research
+- *Guidance to check:* ACC: patients hospitalized with heart failure
+- *Documents:* [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory…](https://doi.org/10.1016/j.jacc.2024.06.002) (2024)
+- <sub>`cardio-427`, draft</sub>
+
+**🟡 Who books the repeat echo that decides on a defibrillator after months of drug treatment?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Heart failure clinic books it before discharge / Device clinic tracks it on a registry / Primary care books it with a written due date
+- *It depends on:* date drugs reached best dose, last ejection fraction, cause of weak heart, clinic that holds the patient, missed visits, interest in a device
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC/HRS: ventricular arrhythmias; AHA/ACC/HFSA: heart failure
+- <sub>`cardio-438`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Heart failure after discharge</b> (2)</summary>
+
+**🟡 Which response when a heart failure patient phones about sudden weight gain?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Use the agreed extra diuretic plan and call back next day / See in clinic today or tomorrow / Send to emergency care
+- *It depends on:* amount and speed of gain, breathlessness lying flat, missed tablets or salty meals, blood pressure and dizziness, last kidney tests, living alone
+- *AI today:* Early research
+- *Guidance to check:* HFSA: heart failure self-care; AHA: heart failure
+- <sub>`cardio-424`, draft</sub>
+
+**🟡 Who gets the limited heart failure nurse visits after discharge?**
+
+- *When:* Hand over and follow up · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Visit at home within days / Phone call and early clinic slot / Routine clinic follow-up
+- *It depends on:* earlier admissions, kidney function, drug changes still pending, living alone or poor phone access, readmission score, travel distance
+- *AI today:* Validated tools
+- *Guidance to check:* HFSA: heart failure disease management; CMS: Hospital Readmissions Reduction Program
+- <sub>`cardio-425`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Heart rhythm monitoring in hospital</b> (2)</summary>
+
+**🔺 Is this burst of wide beats on the ward monitor a real arrhythmia or movement artifact?**
+
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
+- *Options:* See the patient at once and treat as real until shown otherwise / Get a 12-lead ECG and electrolytes and keep watching / Record as artifact and replace the electrodes after checking the patient
+- *It depends on:* patient awake and well, pulse trace during the burst, normal beats marching through, more than one lead, tremor or toothbrushing
+- *AI today:* Early research
+- *Guidance to check:* AHA: hospital ECG monitoring practice standards; AACN: alarm management
+- <sub>`cardio-406`, draft</sub>
+
+**🟡 Take this ward patient off heart monitoring today?**
+
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop monitoring now / Continue for a set number of hours then review / Continue until the trigger is treated
+- *It depends on:* reason it was started, hours without an event, electrolytes, new rhythm drug or dose change, device status, planned procedures
+- *AI today:* Early research
+- *Guidance to check:* AHA: hospital ECG monitoring practice standards
+- *Documents:* [Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: A…](https://doi.org/10.1161/cir.0000000000000527) (2017)
+- <sub>`cardio-405`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Heart scan findings outside the heart</b> (1)</summary>
+
+**🟡 Who follows up a lung nodule seen on a heart CT?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Heart clinic orders the follow-up scan and tells the patient / Named lung nodule clinic takes over / Primary care takes over after confirmed acceptance
+- *It depends on:* nodule size and type, smoking history, who ordered the scan, whether the patient was told, lung nodule clinic available, old chest scans
+- *AI today:* Early research
+- *Guidance to check:* ACR: incidental findings on thoracic CT; SCCT: coronary CT reporting
+- <sub>`cardio-437`, draft</sub>
 
 </details>
 
@@ -2391,7 +2713,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Admit a heart transplant recipient who calls with fever tonight?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Emergency department and admit / Same-day transplant clinic with cultures / Home with call back tomorrow for minor illness
 - *It depends on:* temperature and vital signs, months since transplant, recent rejection treatment, new breathlessness or palpitations, drug levels and missed doses, exposure history
 - *AI today:* Early research
@@ -2401,7 +2723,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat for antibody rejection when ejection fraction falls but the biopsy shows no cell rejection?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Steroids now, add antibody treatment / Repeat biopsy with antibody stains first / Coronary imaging first / Pump support while treating
 - *It depends on:* shock, donor-specific antibodies, antibody stains on biopsy, missed doses and drug levels, donor artery disease, time since transplant
 - *AI today:* Early research
@@ -2411,7 +2733,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Biopsy the heart or rely on blood tests to look for rejection after transplant?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Heart biopsy / Gene expression and donor DNA blood tests / Echocardiogram and repeat testing
 - *It depends on:* time since transplant, prior rejection, new symptoms or ejection fraction fall, donor-specific antibodies, immunosuppressant levels, blood test result
 - *AI today:* Validated tools
@@ -2421,7 +2743,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Switch to sirolimus or everolimus when donor artery disease appears after heart transplant?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Switch or add the drug / Keep drugs and control risk factors / Stent a tight narrowing / Assess for retransplant
 - *It depends on:* severity on angiogram or artery-wall imaging, time since transplant, kidney function and urine protein, wound or planned surgery, rejection history, triglycerides
 - *AI today:* Early research
@@ -2436,7 +2758,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which test next to tell a heart mass from a clot, tumor or infection?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* cardiac MRI / transesophageal echo / anticoagulate and re-image / PET or biopsy
 - *It depends on:* site and movement, atrial fibrillation or weak wall beneath, fever and cultures, known cancer, central line, kidney function
 - *AI today:* Early research
@@ -2446,7 +2768,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 How to treat a moving clot in the right heart with lung clots?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* surgical removal / clot-dissolving drug / catheter suction / heparin with intensive monitoring
 - *It depends on:* blood pressure and oxygen, right heart strain, clot stuck across a heart hole, bleeding risk, recent surgery, pregnancy, local expertise
 - *AI today:* Early research
@@ -2457,7 +2779,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove a left atrial myxoma at once, or delay after a stroke?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* surgery this admission / delay after a large or bleeding stroke / no surgery and comfort care
 - *It depends on:* size and movement, blocked mitral flow, fainting, stroke size and bleeding, coronary disease, surgical risk
 - *AI today:* Early research
@@ -2466,7 +2788,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove a small papillary fibroelastoma or follow it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* surgical removal sparing the valve / antiplatelet drug and repeat echo / follow with echo only
 - *It depends on:* stroke or embolus, left or right side, size and movement, surgical risk, other planned heart surgery, clot or infection excluded
 - *AI today:* Early research
@@ -2480,7 +2802,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Look for a narrowed aorta in a child or young adult with high blood pressure?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Echocardiogram first / CT or MR angiography / Usual work-up only
 - *It depends on:* arm to leg pressure difference, delayed leg pulse, murmur, bicuspid valve, Turner syndrome, headaches or leg cramps
 - *AI today:* Early research
@@ -2490,7 +2812,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Scan the kidney arteries in high blood pressure that is hard to control?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Duplex ultrasound / CT angiography / MR angiography / No scan, keep treating with drugs
 - *It depends on:* sudden lung fluid, creatinine rise on an ACE inhibitor, unequal kidney size, age at onset, eGFR and contrast risk, whether a result would change treatment
 - *AI today:* Early research
@@ -2500,7 +2822,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is blood pressure truly resistant to three drugs, or is another reason keeping it high?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Home or 24-hour monitoring first / Check missed doses by fills or drug levels / Stop interfering drugs / Test for secondary causes
 - *It depends on:* home or 24-hour readings, cuff size, pharmacy fill record, NSAID or decongestant use, alcohol and salt, sleep apnea signs
 - *AI today:* Early research
@@ -2510,7 +2832,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Balloon open a kidney artery with fibromuscular dysplasia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Balloon angioplasty without a stent / Drugs with regular scans / Surgery for an aneurysm or complex disease
 - *It depends on:* age, years of high blood pressure, pressure drop across the narrowing, aneurysm, kidney function, pregnancy plans
 - *AI today:* Early research
@@ -2519,7 +2841,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug next when spironolactone fails, causes side effects or raises potassium?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Eplerenone or amiloride / Aldosterone synthase inhibitor / Aprocitentan / Beta blocker or another older drug
 - *It depends on:* potassium, eGFR, sodium, breast symptoms, heart failure or swelling, pregnancy potential
 - *AI today:* Early research
@@ -2529,7 +2851,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which treatment next when blood pressure stays high on three drugs?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Confirm readings, adherence and secondary causes first / Add spironolactone / Add an aldosterone synthase inhibitor or aprocitentan / Renal denervation referral
 - *It depends on:* home or 24-hour readings, missed doses, aldosterone testing, potassium and eGFR, pregnancy potential, kidney artery anatomy
 - *AI today:* Early research
@@ -2539,7 +2861,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Lower systolic pressure further in coronary disease when diastolic pressure is already low?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Intensify treatment / Hold at current pressure / Reduce drugs / Change drug class
 - *It depends on:* diastolic pressure, angina, age, dizziness on standing, kidney function, prior stroke
 - *AI today:* Early research
@@ -2550,11 +2872,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>High cholesterol</b> (13)</summary>
+<summary><b>High cholesterol</b> (14)</summary>
 
 **🟡 Start a statin after a chest CT done for another reason happens to show coronary calcium?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start statin / Order dedicated calcium scan / Recalculate risk and discuss / No change
 - *It depends on:* extent of calcium, age, 10-year risk estimate, LDL cholesterol, statin history, life expectancy
 - *AI today:* Authorized product, such as Bunkerhill iCAC
@@ -2564,7 +2886,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start a statin in a child with suspected familial hypercholesterolemia or try diet first?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start statin / Diet trial and repeat test / Genetic test first / Lipid clinic referral
 - *It depends on:* age, repeated LDL cholesterol, family history of early disease, gene result, secondary causes, other risk factors
 - *AI today:* Validated tools
@@ -2574,7 +2896,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Test close relatives when a patient has high lipoprotein(a)?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Test all first-degree relatives once / Test adult relatives only / Check relatives' cholesterol and risk without this test
 - *It depends on:* patient level, early heart disease in the family, relatives' ages, relatives' LDL cholesterol, willingness to act on results
 - *AI today:* Early research
@@ -2584,7 +2906,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Set the LDL cholesterol goal under 55 or under 70 after a heart attack or stroke?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Aim under 55 / Aim under 70 / Keep the current statin without a tighter goal
 - *It depends on:* number and date of vascular events, diabetes, kidney disease, disease in several arteries, frailty and life expectancy, drug burden
 - *AI today:* Early research
@@ -2594,7 +2916,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add icosapent ethyl when triglycerides stay raised on a statin?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add icosapent ethyl / Lower LDL cholesterol further first / Work on diet, alcohol and glucose first
 - *It depends on:* established artery disease or diabetes, LDL cholesterol at goal, atrial fibrillation history, bleeding risk, fish allergy, alcohol and glucose control
 - *AI today:* Early research
@@ -2604,7 +2926,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Intensify LDL cholesterol lowering because lipoprotein(a) is high?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Start or intensify statin / Add nonstatin drug / Order coronary calcium scan first / Lifestyle and usual follow-up
 - *It depends on:* lipoprotein(a) level, LDL cholesterol, 10-year and 30-year risk estimates, prior heart attack or stroke, family history of early heart disease, coronary calcium
 - *AI today:* Early research
@@ -2614,7 +2936,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start a statin in a patient already on dialysis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Do not start / Continue one already taken / Start after a recent heart event or for a transplant candidate
 - *It depends on:* recent heart attack or stent, statin use before dialysis, transplant candidacy, life expectancy, pill burden, liver disease
 - *AI today:* Early research
@@ -2624,7 +2946,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop or continue the statin when a patient plans pregnancy, is pregnant or breastfeeds?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stop and restart later / Continue after specialist review / Switch to a bile acid binder / Apheresis for severe inherited disease
 - *It depends on:* past heart attack or stroke, familial hypercholesterolemia, LDL cholesterol, weeks pregnant, breastfeeding plans, patient wishes
 - *AI today:* Early research
@@ -2634,7 +2956,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug next when a patient could not tolerate two statins, one at the lowest dose?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
 - *Options:* Another statin at low or alternate-day dose / Ezetimibe, bempedoic acid or both / PCSK9-targeting injection or tablet
 - *It depends on:* symptoms after rechallenge, creatine kinase, thyroid function, interacting drugs, gout or tendon problems, gap from LDL goal
 - *AI today:* Early research
@@ -2644,7 +2966,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug to add when LDL cholesterol stays above goal on the highest tolerated statin?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Ezetimibe / PCSK9-targeting injection or tablet / Bempedoic acid / Fix adherence first
 - *It depends on:* gap from LDL goal, recent heart event, familial hypercholesterolemia, adherence, pregnancy plans, coverage
 - *AI today:* Early research
@@ -2654,7 +2976,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which step first for fasting triglycerides over 500 without pancreatitis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat the cause and cut dietary fat and alcohol / Add a fibrate or high-dose omega-3 / Add olezarsen / Refer for inherited chylomicron disease
 - *It depends on:* triglyceride level, past pancreatitis, alcohol, A1c, estrogen or other causative drug, pregnancy
 - *AI today:* Early research
@@ -2665,7 +2987,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which treatment to add in homozygous familial hypercholesterolemia, child or adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* PCSK9 antibody trial / Evinacumab / Regular apheresis / Lomitapide, or liver transplant evaluation if all fail
 - *It depends on:* age, LDL cholesterol on current drugs, response to PCSK9 drug, liver disease, pregnancy plans, distance to an apheresis center
 - *AI today:* Early research
@@ -2673,9 +2995,18 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of…](https://doi.org/10.1161/cir.0000000000001423) (2026); [Update on familial hypercholesterolemia: An expert clinical consensus from the National Lipid…](https://doi.org/10.1016/j.jacl.2026.01.011) (2026)
 - <sub>`cardio-283`, reviewed by an AI specialist</sub>
 
+**🟦 Is the chart complete enough to win insurer approval for a PCSK9 drug?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Submit now / Add missing drug history or blood test first / Appeal with a letter / Ask for the plan's preferred drug
+- *It depends on:* statins tried and doses, side effects recorded, recent LDL cholesterol, vascular disease or inherited diagnosis, plan rules, earlier denial
+- *AI today:* Human judgment
+- *Guidance to check:* Local policy
+- <sub>`cardio-440`, draft</sub>
+
 **🟡 Stop the statin when liver enzymes rise on treatment?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue and recheck / Lower the dose or change statin / Stop and investigate the liver
 - *It depends on:* size of the rise, bilirubin, symptoms, alcohol, fatty or viral liver disease, other new drugs
 - *AI today:* Early research
@@ -2686,11 +3017,48 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Hypertrophic cardiomyopathy</b> (13)</summary>
+<summary><b>Holding heart drugs at the bedside</b> (1)</summary>
+
+**🟡 Give, hold or query this morning's beta blocker when the pulse or pressure is low?**
+
+- *When:* Dose and deliver · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Give as ordered / Hold this dose and call the prescriber / Recheck by hand in a short while, then decide
+- *It depends on:* pulse and rhythm, usual readings, dizziness or cold limbs, reason for the drug, next procedure, written hold limits
+- *AI today:* Early research
+- *Guidance to check:* ISMP: medication administration safety; Local policy
+- <sub>`cardio-428`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Home heart monitor results</b> (2)</summary>
+
+**🟡 Fit a new patch when a heart monitor falls off early, or use the days recorded?**
+
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
+- *Options:* Report on what was recorded / Mail or fit a replacement patch / Change to a different or longer-lasting monitor
+- *It depends on:* days of usable recording, whether symptoms were captured, how often symptoms occur, reason for the test, skin reaction
+- *AI today:* Early research
+- *Guidance to check:* HRS: ambulatory ECG monitoring
+- <sub>`cardio-409`, draft</sub>
+
+**🔺 Call the patient tonight about an urgent report from the home monitor company?**
+
+- *When:* Diagnose · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call now and send to emergency care / Call now and arrange a visit next day / Leave for the clinic on the next working day
+- *It depends on:* rhythm found and its length, symptoms at that moment, fainting history, blood thinner status, awake or asleep, known heart disease
+- *AI today:* Early research
+- *Guidance to check:* HRS: ambulatory ECG monitoring; Local policy
+- <sub>`cardio-408`, draft</sub>
+
+</details>
+
+<details>
+<summary><b>Hypertrophic cardiomyopathy</b> (14)</summary>
 
 **🟡 Offer genetic testing and heart screening to relatives of someone with hypertrophic cardiomyopathy?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Targeted gene test / Repeated ECG and echocardiogram / Release from follow-up
 - *It depends on:* gene result in affected relative, relative's age, symptoms, athletic participation, pregnancy plans
 - *AI today:* Early research
@@ -2700,7 +3068,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which treatment first when blood pressure collapses in outflow obstruction?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluids and leg raise / Pure vasoconstrictor / Vasoconstrictor plus beta blocker / Cardiovert atrial fibrillation
 - *It depends on:* murmur and echo gradient, volume loss or bleeding, new atrial fibrillation, recent vasodilator or inotrope, lung fluid, sepsis or anesthesia
 - *AI today:* Early research
@@ -2710,7 +3078,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Test for a look-alike disease before calling thick heart walls hypertrophic cardiomyopathy?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Gene panel with storage disease tests / Amyloid tests / Treat pressure or stop training and re-image / Accept the diagnosis
 - *It depends on:* age at onset, ECG voltage and PR interval, kidney, skin or nerve signs, family pattern, long-standing hypertension or athletic training, MRI scar pattern
 - *AI today:* Early research
@@ -2720,7 +3088,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is sudden death risk high enough to offer a defibrillator in hypertrophic cardiomyopathy?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Offer defibrillator / Extended rhythm monitoring and MRI / Reassess at set interval
 - *It depends on:* wall thickness, unexplained fainting, family sudden death, nonsustained ventricular tachycardia on monitor, ejection fraction and apical aneurysm, MRI scar extent
 - *AI today:* Validated tools
@@ -2730,7 +3098,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer a defibrillator to a child with hypertrophic cardiomyopathy and no prior arrest?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Implant defibrillator / Repeat risk review in 1 to 2 years / Loop recorder for unexplained fainting
 - *It depends on:* child risk score, wall thickness for body size, fainting, nonsustained ventricular tachycardia, family sudden death, gene result
 - *AI today:* Validated tools
@@ -2740,7 +3108,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Anticoagulate brief device-detected atrial fibrillation in hypertrophic cardiomyopathy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Direct oral anticoagulant / Extend monitoring / No anticoagulant
 - *It depends on:* longest episode, true rhythm on tracing, left atrial size, bleeding risk, age, prior stroke
 - *AI today:* Early research
@@ -2750,7 +3118,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose surgical myectomy or alcohol septal ablation for drug-resistant obstruction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical myectomy / Alcohol septal ablation / Stay on drugs or try a myosin inhibitor
 - *It depends on:* age, septal thickness and shape, mitral valve or papillary muscle abnormality, coronary artery to the septum, conduction disease, surgical risk
 - *AI today:* Early research
@@ -2760,7 +3128,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start a cardiac myosin inhibitor or refer for septal reduction when outflow obstruction symptoms persist?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Myosin inhibitor / Septal reduction referral / Add disopyramide
 - *It depends on:* outflow gradient, ejection fraction, age and weight if under 18, pregnancy potential or interacting drugs, response to beta blocker, septal anatomy
 - *AI today:* Early research
@@ -2770,7 +3138,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug to change or start first for symptoms from outflow obstruction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Stop the vasodilator or cut the diuretic first / Beta blocker / Verapamil or diltiazem / Add a myosin inhibitor or disopyramide
 - *It depends on:* resting and provoked gradient, ejection fraction, blood pressure, heart rate and conduction, asthma, vasodilator or high-dose diuretic use
 - *AI today:* Early research
@@ -2780,7 +3148,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which next step for symptoms in hypertrophic cardiomyopathy without obstruction at rest?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Exercise echo to unmask obstruction / Beta blocker or calcium channel blocker / Add a diuretic / Transplant or trial center referral
 - *It depends on:* exercise echo gradient, ejection fraction, congestion, coronary disease, rhythm, exercise test oxygen use
 - *AI today:* Early research
@@ -2790,7 +3158,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Change heart drugs when a patient with hypertrophic cardiomyopathy plans pregnancy?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue beta blocker with growth scans / Stop myosin inhibitor before conception / Switch anticoagulant / Septal reduction before conception
 - *It depends on:* drugs taken now, outflow gradient, symptoms, atrial fibrillation, arrhythmia history, weeks pregnant
 - *AI today:* Early research
@@ -2800,7 +3168,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pause, lower or continue a myosin inhibitor when ejection fraction falls?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Pause and repeat echo / Lower dose / Continue with early echo / Stop for good and refer
 - *It depends on:* ejection fraction value, new heart failure symptoms, outflow gradient, new atrial fibrillation or infection, interacting drugs, pregnancy
 - *AI today:* Early research
@@ -2808,9 +3176,18 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy:…](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024)
 - <sub>`cardio-293`, reviewed by an AI specialist</sub>
 
+**🟡 Release this month's mavacamten when the safety echocardiogram is overdue?**
+
+- *When:* Monitor · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Hold the supply until the echo is read / Get an echo this week and decide the same day / Ask the program prescriber to review and authorize
+- *It depends on:* days overdue, last ejection fraction, new breathlessness, new interacting drugs, soonest echo slot
+- *AI today:* Human judgment
+- *Guidance to check:* FDA: mavacamten REMS program
+- <sub>`cardio-429`, draft</sub>
+
 **🔺 Support competitive or vigorous sport for someone with hypertrophic cardiomyopathy?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Support after yearly expert review / Moderate exercise only / Hold until risk review is complete
 - *It depends on:* sudden death risk markers, outflow gradient, exercise test response, symptoms, sport type and intensity, patient's values
 - *AI today:* Early research
@@ -2821,11 +3198,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Implanted cardiac devices</b> (13)</summary>
+<summary><b>Implanted cardiac devices</b> (17)</summary>
 
 **🔺 What first when a pacemaker stops capturing in a patient who depends on it?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Raise output with the programmer / Pace through the skin or a temporary wire / Correct potassium or drug toxicity / Urgent lead revision
 - *It depends on:* escape rhythm, potassium and acidosis, antiarrhythmic drug toxicity, days since implant, lead position on X-ray, battery status
 - *AI today:* Early research
@@ -2835,7 +3212,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is a swollen or red new device pocket a blood collection or an infection?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Pressure, blood thinner review and early recheck / Surgical washout of a tense blood collection / Remove the whole system for pocket infection / Short antibiotic course for skin-only redness
 - *It depends on:* days since surgery, tense skin or wound opening, fever and blood cultures, blood thinners taken, skin erosion, superficial stitch redness only
 - *AI today:* Early research
@@ -2845,7 +3222,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose a defibrillator without leads in the veins or a transvenous one?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Subcutaneous defibrillator / Extravascular defibrillator / Transvenous defibrillator
 - *It depends on:* need for pacing, ventricular tachycardia suited to painless pacing, age, infection risk, vein access, ECG screening result
 - *AI today:* Early research
@@ -2855,7 +3232,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove the whole device system when a patient with a pacemaker has a bloodstream infection?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Extract the whole system / Transesophageal echo or PET and repeat cultures first / Treat the other source and recheck cultures / Long-term suppressive antibiotic when removal is too risky
 - *It depends on:* organism, pocket signs, lead vegetation, pacing dependence, lead age and frailty, other infection source
 - *AI today:* Early research
@@ -2864,9 +3241,18 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Also faced in:* [Infectious disease](infectious-disease.md)
 - <sub>`cardio-013`, reviewed by an AI specialist</sub>
 
+**🟡 Is this patient eligible yet for a preventive defibrillator under Medicare rules?**
+
+- *When:* Choose treatment · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Book the implant / Wait out the required period and remeasure / Complete the missing visit or record / Document a listed exception
+- *It depends on:* ejection fraction and how measured, weeks since heart attack or stent, months on drug treatment, symptom class, shared decision visit recorded
+- *AI today:* Human judgment
+- *Guidance to check:* CMS: National Coverage Determination for implantable defibrillators
+- <sub>`cardio-439`, draft</sub>
+
 **🟡 Move the device, monitor closely or go ahead before radiotherapy near it?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Go ahead with weekly checks / Replan the beam / Move the device first / Monitor every session with a magnet or reprogramming
 - *It depends on:* beam distance and planned dose to device, beam energy, pacing dependence, defibrillator or pacemaker, cancer urgency, tumor behind the device
 - *AI today:* Early research
@@ -2876,7 +3262,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove or leave an unused lead during a device change?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Extract the lead / Cap and leave the lead / Refer to an extraction center first
 - *It depends on:* lead age, patient age, number of leads and open veins, future MRI need, infection, extraction expertise on site
 - *AI today:* Early research
@@ -2886,7 +3272,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Act on a loop recorder alert for atrial fibrillation or a pause, or dismiss it as false?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Same-day contact / Routine clinic review / Dismiss as false alert
 - *It depends on:* alert type, tracing quality, symptoms, known atrial fibrillation, anticoagulant status, reason for implant
 - *AI today:* Authorized product, such as Medtronic AccuRhythm AI
@@ -2895,7 +3281,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Replace early or only monitor a pacemaker, defibrillator or lead under a safety recall?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Software update and closer remote checks / Replace the generator or lead early / Add a new lead and leave the old one / Extract and replace the lead
 - *It depends on:* pacing dependence, past shocks, FDA and maker instructions, software fix available, early failure signs, infection risk and frailty
 - *AI today:* Early research
@@ -2905,7 +3291,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Replace, downgrade or not replace a defibrillator when its battery runs out?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Replace with a defibrillator / Downgrade to a pacemaker / Do not replace / Upgrade to resynchronization
 - *It depends on:* shocks since implant, ejection fraction now, pacing need, life expectancy and frailty, patient goals, infection risk
 - *AI today:* Early research
@@ -2915,7 +3301,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Reprogram, treat the rhythm or repair the lead after shocks given in error?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reprogram detection / Treat the atrial arrhythmia / Turn off shocks under monitoring and repair the lead / Avoid the interference source
 - *It depends on:* stored tracing, lead impedance and noise, atrial fibrillation rate, T-wave sensing, electrical interference, pacing dependence
 - *AI today:* Early research
@@ -2925,7 +3311,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Upgrade the pacemaker when ejection fraction falls with heavy right ventricular pacing?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Upgrade to biventricular pacing / Upgrade to conduction system pacing / Reprogram to pace less / Heart failure drugs and re-image
 - *It depends on:* pacing percentage, drop in ejection fraction, other causes, symptoms, vein patency, battery life
 - *AI today:* Early research
@@ -2933,9 +3319,27 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation…](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023); [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement…](https://doi.org/10.1093/europace/euaf252) (2025)
 - <sub>`cardio-098`, reviewed by an AI specialist</sub>
 
+**🟡 Which remote pacemaker or defibrillator alert should the device nurse work first?**
+
+- *When:* Monitor · *Scaffold:* [allocate](../docs/SCAFFOLDS.md#allocate)
+- *Options:* Phone the patient now / Review today with the device doctor / Handle in the routine queue / Close as already known
+- *It depends on:* type of alert, shock delivered, lead or battery fault, pacing dependence, new or already known finding, days waiting
+- *AI today:* Early research
+- *Guidance to check:* HRS: remote monitoring of cardiac devices
+- <sub>`cardio-410`, draft</sub>
+
+**🟡 Lower the pacemaker output to save battery, or keep a wider safety margin?**
+
+- *When:* Monitor · *Scaffold:* [dose](../docs/SCAFFOLDS.md#dose)
+- *Options:* Lower the output now / Keep the current margin and recheck / Turn on automatic adjustment with remote checks
+- *It depends on:* capture threshold trend, pacing dependence, time since implant, battery years left, automatic threshold feature reliable
+- *AI today:* Early research
+- *Guidance to check:* HRS: device programming
+- <sub>`cardio-412`, draft</sub>
+
 **🔺 Turn off defibrillator shocks near the end of life?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Deactivate shocks only / Keep active / Revisit after goals conversation
 - *It depends on:* patient wishes, capacity, prognosis, recent shocks, pacing dependence, surrogate decision maker
 - *AI today:* Human judgment
@@ -2945,13 +3349,22 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Turn off a pacemaker at the request of a patient who depends on it?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Turn off with a symptom plan / Treat distress and revisit soon / Palliative care or ethics consult first / Keep pacing without replacing the battery
 - *It depends on:* decision capacity, rhythm without pacing, reason for the request, treatable depression or symptoms, surrogate and family view, symptom plan ready
 - *AI today:* Human judgment
 - *Guidance to check:* HRS: management of implantable devices near end of life; AHA: palliative care in critical cardiovascular illness
 - *Documents:* [Palliative and End-of-Life Care During Critical Cardiovascular Illness: A Scientific Statement…](https://doi.org/10.1161/cir.0000000000001334) (2025)
 - <sub>`cardio-398`, draft</sub>
+
+**🟡 Which step for a patient whose home device monitor has stopped sending data?**
+
+- *When:* Hand over and follow up · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Send a reminder message / Phone and troubleshoot the monitor / Book an in-person device check / Ask family or the primary clinic to help find the patient
+- *It depends on:* days since last signal, pacing dependence, recent alerts, lead or battery under advisory, phone contact working, moved or died
+- *AI today:* Early research
+- *Guidance to check:* HRS: remote monitoring of cardiac devices
+- <sub>`cardio-411`, draft</sub>
 
 </details>
 
@@ -2960,7 +3373,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which treatment for a fast sinus rhythm with no cause found?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Remove triggers and train exercise / Ivabradine / Beta blocker / Ivabradine plus beta blocker
 - *It depends on:* average heart rate over 24 hours, anemia and thyroid tests, stimulants and drugs, standing test, ejection fraction, pregnancy potential, effect on daily life
 - *AI today:* Early research
@@ -2975,7 +3388,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Screen close relatives with heart tests after an unexplained sudden death in a young person?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG, exercise test and echocardiogram for relatives now / Same tests plus gene test of the deceased / Wait for the full autopsy when a cause is likely
 - *It depends on:* autopsy findings, stored tissue for gene testing, activity at death, relatives' symptoms, relatives' ECGs, relatives' ages
 - *AI today:* Early research
@@ -2985,7 +3398,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Bring in a person with Brugada syndrome who has a fever?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fever medicine at home with clear return advice / Emergency ECG / Monitored bed until the fever settles
 - *It depends on:* temperature and response to medicine, fainting or palpitations, past ECG and arrests, defibrillator in place, drugs taken, distance from hospital
 - *AI today:* Early research
@@ -2995,7 +3408,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Do a sodium channel blocker challenge when Brugada syndrome is suspected but the ECG is not diagnostic?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Drug challenge in monitored setting / Repeat high-lead ECGs / Avoid triggers and observe without challenge
 - *It depends on:* resting ECG pattern, high-lead ECG, fainting type, family sudden death, conduction disease, fever or drug trigger
 - *AI today:* Early research
@@ -3005,7 +3418,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Diagnose long QT syndrome from a borderline QT interval on a young person's ECG?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Label and treat / Exercise ECG and genetic test / Remove triggers and repeat ECG
 - *It depends on:* repeat QT measurements, fainting history, family sudden death, drugs taken, potassium level, sex
 - *AI today:* Validated tools
@@ -3015,7 +3428,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is risk high enough to offer a defibrillator in Brugada syndrome without cardiac arrest?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Defibrillator / Trigger avoidance and follow-up / Implanted loop recorder / Electrophysiology study
 - *It depends on:* spontaneous or induced ECG pattern, type of fainting, family history, inducible arrhythmia, age and sex, fever history
 - *AI today:* Validated tools
@@ -3025,7 +3438,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start a beta blocker in a long QT gene carrier whose resting QT interval is normal?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Start beta blocker / Avoid QT-lengthening drugs and repeat ECG yearly / Exercise ECG and monitor first, then decide
 - *It depends on:* gene and variant, longest QT ever recorded, exercise ECG, age and sex, past fainting, asthma or slow pulse, pregnancy plans
 - *AI today:* Validated tools
@@ -3035,7 +3448,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add nerve surgery or a defibrillator when long QT syndrome breaks through a beta blocker?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Restore or change drug treatment / Sympathetic nerve surgery / Defibrillator / Nerve surgery plus defibrillator
 - *It depends on:* cardiac arrest or faint, doses missed, QT length, genetic type, age and size, patient and family preference
 - *AI today:* Early research
@@ -3045,7 +3458,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add quinidine or ablation when Brugada syndrome keeps causing shocks?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Quinidine / Ablation on the outer right ventricle / Both / Remove triggers and reprogram
 - *It depends on:* number of shocks, fever or drug triggers, quinidine tolerance and supply, QT interval, defibrillator accepted or refused, expert center access
 - *AI today:* Early research
@@ -3055,7 +3468,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 What to add when exercise arrhythmias persist on a beta blocker in catecholaminergic ventricular tachycardia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Add flecainide / Change beta blocker / Sympathetic nerve surgery / Defibrillator
 - *It depends on:* exercise test result, drug adherence, prior arrest or fainting, current beta blocker, age, defibrillator shock history
 - *AI today:* Early research
@@ -3065,7 +3478,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which beta blocker for long QT syndrome, and add mexiletine or not?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Nadolol / Propranolol / Add mexiletine to a beta blocker
 - *It depends on:* genetic type, QT length, age including newborn, past fainting, asthma, missed doses
 - *AI today:* Early research
@@ -3075,7 +3488,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Keep, change or start a beta blocker through pregnancy and after birth in long QT syndrome?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue the same drug through and after birth / Change to nadolol or propranolol / Start one before delivery
 - *It depends on:* genetic type, past fainting or arrest, drug now taken, breastfeeding plan, fetal growth, sleep loss after birth
 - *AI today:* Early research
@@ -3085,7 +3498,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Return to competitive sport with long QT or exercise-triggered ventricular tachycardia?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Return with treatment and emergency plan / Lower-intensity sport / Stop competition until controlled
 - *It depends on:* past arrest or faint, control on exercise test, drug adherence, emergency plan and defibrillator on site, swimming, athlete and family values
 - *AI today:* Human judgment
@@ -3100,7 +3513,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is the leak truly severe when echocardiogram measures disagree?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Transesophageal echocardiogram / Cardiac MRI / Exercise echocardiogram / Repeat after blood pressure control
 - *It depends on:* jet direction, blood pressure at study, ventricular size, image quality, leak duration in the beat, symptoms
 - *AI today:* Validated tools
@@ -3110,7 +3523,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Look further for dangerous arrhythmia in a person with mitral valve prolapse?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* routine valve follow-up only / extended rhythm monitor plus cardiac MRI / refer to rhythm specialist about a defibrillator
 - *It depends on:* fainting, complex extra beats, inverted T waves in lower leads, ring detachment on echo, family sudden death, scar on MRI
 - *AI today:* Early research
@@ -3119,7 +3532,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer transcatheter edge-to-edge repair for mitral regurgitation caused by a weak ventricle?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Transcatheter repair / Optimize drugs and resynchronization first / Surgical referral / No intervention
 - *It depends on:* response to optimized drugs, ejection fraction, ventricular size, leak severity, valve anatomy, pulmonary pressure
 - *AI today:* Validated tools
@@ -3129,7 +3542,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Operate at once for sudden severe mitral regurgitation, or support the circulation first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* emergency surgery / vasodilator or balloon pump while moving to surgery / transcatheter repair if surgery is prohibitive
 - *It depends on:* torn chord, torn muscle or infection, blood pressure, lung fluid and oxygen need, aortic leak, recent heart attack, surgical risk
 - *AI today:* Early research
@@ -3139,7 +3552,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Repair severe degenerative mitral regurgitation before symptoms appear?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Early surgical repair / Surveillance at set intervals / Transcatheter repair if high surgical risk
 - *It depends on:* ejection fraction, ventricular size trend, chance of durable repair, atrial fibrillation, lung pressure, surgical risk
 - *AI today:* Validated tools
@@ -3149,7 +3562,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat mitral regurgitation from long-standing atrial fibrillation by rhythm control, clip or surgery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* restore rhythm and diuretics then re-image / surgical ring repair with rhythm surgery / transcatheter clip
 - *It depends on:* time in atrial fibrillation, left atrial size, ring size, ejection fraction, symptoms after diuretics, tricuspid leak, surgical risk
 - *AI today:* Early research
@@ -3159,7 +3572,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat a mitral leak that remains or returns after a transcatheter clip?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* heart failure drugs and repeat echo / another clip or plug / surgical or catheter valve replacement at an expert center / palliative care
 - *It depends on:* symptoms, leak grade and site, gradient across the valve, clip detachment or infection, ventricular function, surgical risk, frailty and goals
 - *AI today:* Early research
@@ -3174,7 +3587,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Offer a screening echocardiogram for rheumatic disease to a child from a high-risk community?**
 
-- *When:* Prevent and screen
+- *When:* Prevent and screen · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* screen with handheld echo and confirm / echo only for murmur or past rheumatic fever / no screening
 - *It depends on:* community rate of rheumatic fever, age, past rheumatic fever, murmur, family history, access to confirmatory echo and penicillin
 - *AI today:* Validated tools
@@ -3184,7 +3597,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Choose balloon valvotomy or surgery for severe rheumatic mitral stenosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* balloon valvotomy / surgical repair or replacement / anticoagulate until clot clears then balloon / drugs and surveillance
 - *It depends on:* valve thickness and calcium, mitral leak grade, clot in the left atrium, other valve disease, symptoms, surgical risk
 - *AI today:* Validated tools
@@ -3194,7 +3607,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Intervene for severe mitral stenosis caused by calcium in an older adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* drugs only / transcatheter mitral valve / surgery at expert center / palliative care
 - *It depends on:* symptoms despite rate control and diuretics, calcium extent, outflow blockage risk on CT, frailty, lung pressure, leak grade
 - *AI today:* Early research
@@ -3204,7 +3617,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Relieve severe mitral stenosis during pregnancy with a balloon, or control it with drugs until birth?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* beta blocker, diuretic and rest / balloon valvotomy at expert center / early planned birth once the baby is mature
 - *It depends on:* symptoms on beta blocker and diuretic, weeks of pregnancy, lung pressure, valve shape, clot in the left atrium, heart rhythm
 - *AI today:* Early research
@@ -3214,7 +3627,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Use warfarin or a direct oral anticoagulant for atrial fibrillation with mitral stenosis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* warfarin / direct oral anticoagulant when stenosis is mild or not rheumatic / improve INR support before any change
 - *It depends on:* rheumatic or calcium-related cause, stenosis severity, INR control, bleeding risk, kidney function, access to INR checks
 - *AI today:* Early research
@@ -3224,7 +3637,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give preventive penicillin by injection or by mouth when rheumatic valve disease is severe?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* injection with fainting precautions / daily oral penicillin / other oral antibiotic if allergic
 - *It depends on:* stenosis or leak severity, ejection fraction, symptoms, past faint after injection, penicillin allergy, ability to take daily tablets
 - *AI today:* Early research
@@ -3234,7 +3647,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop long-term penicillin prevention after rheumatic fever?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* stop / continue until the next review / continue for life
 - *It depends on:* age, years since last attack, lasting valve damage, contact with children or crowded housing, past valve surgery, missed doses
 - *AI today:* Early research
@@ -3249,7 +3662,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Admit to a monitored bed or send home a stable adult with likely myocarditis?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Monitored bed / Transfer to advanced heart center / Home with early MRI and cardiology visit
 - *It depends on:* troponin trend, ejection fraction, ECG conduction change, arrhythmia or fainting, blood pressure, access to MRI and follow-up
 - *AI today:* Early research
@@ -3259,7 +3672,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Biopsy the heart in suspected myocarditis, or rely on MRI?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* MRI only / Urgent biopsy / MRI, then biopsy if no recovery
 - *It depends on:* shock or rapid decline, heart block or ventricular arrhythmia, checkpoint inhibitor use, eosinophil count, response to usual care, time since onset
 - *AI today:* Early research
@@ -3269,7 +3682,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give high-dose steroids for fulminant myocarditis before the biopsy result is back?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Steroids now with biopsy planned / Biopsy first / Support without steroids
 - *It depends on:* shock stage, fast decline, heart block or ventricular tachycardia, autoimmune disease or checkpoint inhibitor, active infection, biopsy access
 - *AI today:* Early research
@@ -3279,7 +3692,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give immunoglobulin, steroids or neither to a child with acute myocarditis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supportive care alone / Immunoglobulin / Steroids / Both
 - *It depends on:* ejection fraction, shock or arrhythmia, features of multisystem inflammatory syndrome or Kawasaki disease, viral test, fluid tolerance, biopsy result
 - *AI today:* Early research
@@ -3288,7 +3701,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give another mRNA COVID-19 vaccine dose after vaccine-related myocarditis?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* No further mRNA dose / Different vaccine type after recovery / Delay and review each season
 - *It depends on:* proof and severity of the first episode, time since recovery, age and sex, current COVID-19 risk, other vaccine type, patient preference
 - *AI today:* Human judgment
@@ -3297,7 +3710,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 When can an athlete return to sport after myocarditis?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Return in stages / Extend restriction and retest / Restrict from competition
 - *It depends on:* time since illness, troponin, ejection fraction, MRI scar, exercise test arrhythmia, symptoms
 - *AI today:* Early research
@@ -3312,7 +3725,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Admit a first episode of pericarditis or treat at home?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* treat at home with early recheck / admit for monitoring and cause search / observe overnight with repeat echo
 - *It depends on:* fever, large effusion or tamponade signs, anticoagulant use, troponin rise, weak immunity or injury, response to first week of treatment
 - *AI today:* Early research
@@ -3322,7 +3735,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is it constriction or restrictive heart muscle disease in unexplained right heart failure?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Cardiac MRI or CT / Simultaneous left and right heart catheterization / Heart biopsy
 - *It depends on:* prior surgery or radiation, septal bounce, respiratory flow variation, pericardial thickness, natriuretic peptide
 - *AI today:* Early research
@@ -3331,7 +3744,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add an interleukin-1 blocker or steroids when pericarditis keeps returning despite colchicine?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Interleukin-1 blocker / Low-dose steroid / Optimize NSAID and colchicine first / Pericardium removal at expert center
 - *It depends on:* number of recurrences, C-reactive protein, MRI inflammation, steroid dependence, infection risk, underlying cause
 - *AI today:* Early research
@@ -3341,7 +3754,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Drain a large pericardial effusion now or observe?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Emergency drainage / Planned diagnostic drainage / Treat cause and repeat echo
 - *It depends on:* blood pressure and pulse, chamber collapse on echo, growth rate, suspected infection or cancer, anticoagulation, aortic dissection signs
 - *AI today:* Validated tools
@@ -3350,7 +3763,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Drain cardiac tamponade by needle or in the operating room?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* echo-guided needle drain / surgical window / emergency chest opening / small needle removal while moving to surgery
 - *It depends on:* aortic dissection or heart rupture, clotted or walled-off fluid, pus, fluid position on echo, blood pressure, INR and platelets
 - *AI today:* Early research
@@ -3359,7 +3772,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Operate for constrictive pericarditis, or try anti-inflammatory drugs first?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* trial of anti-inflammatory drugs then re-image / complete pericardium removal at expert center / diuretics and palliative care
 - *It depends on:* C-reactive protein and MRI inflammation, months of symptoms, calcium, past radiation, liver and kidney function, heart muscle function
 - *AI today:* Early research
@@ -3369,7 +3782,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Prevent return of a cancer-related effusion with a longer drain, a window or drug treatment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* leave drain for several days / surgical window / drug placed in the sac / cancer treatment and comfort care
 - *It depends on:* expected survival, tumor type and treatment options, how fast fluid returns, fitness for surgery, anticoagulant use, patient goals
 - *AI today:* Early research
@@ -3378,7 +3791,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which drug to pair with colchicine for a first episode of pericarditis?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* NSAID with stomach protection / aspirin / low-dose steroid / colchicine alone
 - *It depends on:* kidney function, recent heart attack, stomach bleeding, pregnancy weeks, anticoagulant use, autoimmune cause, interacting drugs
 - *AI today:* Early research
@@ -3388,7 +3801,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Pause or keep an anticoagulant when pericarditis or a new effusion is found?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* continue with repeat echo / change to intravenous heparin in hospital / pause until the effusion is stable
 - *It depends on:* reason for the anticoagulant, effusion size and growth, tamponade signs, recent heart surgery or procedure, mechanical valve, INR
 - *AI today:* Early research
@@ -3397,7 +3810,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Allow return to sport or heavy work after pericarditis?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* return in steps now / wait and retest / longer rest with exercise test and monitor if heart muscle was involved
 - *It depends on:* weeks since onset, chest pain, C-reactive protein, effusion on echo, troponin rise or MRI heart muscle damage, sport intensity
 - *AI today:* Early research
@@ -3412,7 +3825,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is recovery likely enough to hold off a long-term pump or transplant in severe peripartum disease?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Drugs or temporary support and recheck at a set date / Long-term pump as a bridge to recovery / List for transplant now
 - *It depends on:* ejection fraction at diagnosis, left ventricular size, right heart function, weeks since birth, inotrope or pump dependence, response to drugs, antibodies to donor tissue
 - *AI today:* Early research
@@ -3421,7 +3834,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add bromocriptine to heart failure drugs in new peripartum cardiomyopathy?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Do not add / Add with anticoagulant after shared decision / Enroll in a trial
 - *It depends on:* ejection fraction, days since birth, wish to breastfeed, clot risk and anticoagulant, blood pressure, trial availability
 - *AI today:* Early research
@@ -3431,7 +3844,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Deliver now or stabilize first when peripartum cardiomyopathy causes shock before birth?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Stabilize on drugs, then deliver / Emergency cesarean / Temporary pump or ECMO first, then deliver
 - *It depends on:* weeks of pregnancy, fetal heart tracing, lactate and drug needs, ejection fraction and right heart function, labor, pump team access
 - *AI today:* Early research
@@ -3441,7 +3854,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start an anticoagulant for low ejection fraction around birth when no clot is seen?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Low-molecular-weight heparin / Warfarin after birth / No anticoagulant, repeat echo
 - *It depends on:* ejection fraction, time before or after birth, bleeding or recent cesarean, atrial fibrillation, bromocriptine use, contrast echo quality
 - *AI today:* Early research
@@ -3451,7 +3864,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Advise for or against another pregnancy after peripartum cardiomyopathy?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Advise against with contraception plan / Specialist pregnancy with close echo follow-up / Retest heart function before deciding
 - *It depends on:* current ejection fraction, lowest ejection fraction, time since recovery, current heart drugs, patient wishes, access to specialist care
 - *AI today:* Early research
@@ -3466,7 +3879,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is this cold painful leg viable enough for clot removal, and how fast?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Heparin and emergency surgery or catheter clot removal / Heparin and urgent CT angiography first / Heparin and close watch / Primary amputation
 - *It depends on:* sensory loss, muscle weakness, Doppler signals, symptom duration, atrial fibrillation, previous bypass graft
 - *AI today:* Validated tools
@@ -3476,7 +3889,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which test next when ankle pressures are too stiff to read, or normal despite walking pain?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Toe pressure / Ankle test after exercise / Artery ultrasound / Look for spine or vein cause
 - *It depends on:* ankle-brachial value, foot wound or rest pain, diabetes or kidney disease, pulses, spine symptoms
 - *AI today:* Early research
@@ -3486,7 +3899,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Add low-dose rivaroxaban to aspirin in peripheral artery disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Aspirin plus low-dose rivaroxaban / Single antiplatelet drug / Short dual antiplatelet course
 - *It depends on:* recent leg revascularization, bleeding history, kidney function, prior stroke, other antiplatelet drugs, amputation risk
 - *AI today:* Early research
@@ -3496,7 +3909,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give cilostazol, exercise or a procedure referral for leg pain on walking?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Supervised or structured home exercise / Exercise plus cilostazol / Vascular referral for a procedure
 - *It depends on:* walking distance and work limits, heart failure history, access to supervised exercise, antiplatelet drugs, rest pain or wound, drug interactions
 - *AI today:* Early research
@@ -3506,7 +3919,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which blood thinners after a leg artery stent or bypass, and for how long?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Aspirin plus low-dose rivaroxaban / Two antiplatelet drugs for a set period / One antiplatelet drug / Full-dose anticoagulant with a separate reason
 - *It depends on:* stent, vein graft or synthetic graft, bleeding risk, prior stroke, kidney function, another reason for an anticoagulant
 - *AI today:* Early research
@@ -3521,7 +3934,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Order a stress test before major noncardiac surgery?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Proceed without testing / Natriuretic peptide first / Stress imaging / Coronary CT angiography
 - *It depends on:* functional capacity, surgical risk, known coronary disease, new symptoms, urgency, whether the result would change the plan
 - *AI today:* Validated tools
@@ -3532,7 +3945,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start a beta blocker before major noncardiac surgery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Do not start / Start well ahead and adjust before surgery / Continue one already taken
 - *It depends on:* days until surgery, angina or arrhythmia that needs one anyway, stress test ischemia, resting pulse and blood pressure, prior stroke
 - *AI today:* Early research
@@ -3542,7 +3955,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start full-dose heparin for a heart attack in the days after surgery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Correct bleeding, rate and pressure first / Aspirin alone / Heparin plus aspirin / Urgent angiography
 - *It depends on:* ST elevation or shock, bleeding or anemia, wound site such as brain or spine, fast heart rate or low pressure as cause, surgeon view
 - *AI today:* Early research
@@ -3552,7 +3965,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat severe aortic stenosis before urgent noncardiac surgery, or go ahead with close monitoring?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Go ahead with invasive monitoring / Transcatheter valve first / Balloon opening as a bridge / Smaller or no operation
 - *It depends on:* symptoms, ejection fraction, how many days surgery can wait, bleeding risk of surgery, valve anatomy, frailty
 - *AI today:* Early research
@@ -3562,7 +3975,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Delay noncardiac surgery because of a recent coronary stent?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Delay surgery / Proceed on aspirin / Proceed on dual therapy / Bridge with intravenous antiplatelet drug
 - *It depends on:* months since stent, reason for stent, harm from waiting, surgical bleeding risk, stent complexity, antiplatelet drugs
 - *AI today:* Early research
@@ -3573,7 +3986,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Check troponin daily after major surgery in a patient without symptoms?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Daily troponin for two or three days / Test only if symptoms or unstable / No testing
 - *It depends on:* age, known vascular disease, natriuretic peptide before surgery, type of surgery, baseline troponin, plan for a raised result
 - *AI today:* Early research
@@ -3588,7 +4001,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is a rising gradient across a tissue valve from clot, wear, infection or a valve that is too small?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Cardiac CT / Transesophageal echocardiogram / Trial of anticoagulant / Repeat echocardiogram
 - *It depends on:* gradient at baseline, time since implant, CT leaflet motion, fever and cultures, anticoagulant use, body size
 - *AI today:* Early research
@@ -3598,7 +4011,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Close a leak beside a replacement valve that is causing red cell breakdown or heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* catheter plug / repeat surgery / iron, folate and transfusion with follow-up
 - *It depends on:* blood need and hemolysis tests, heart failure symptoms, active infection, leak size and site, valve rocking, surgical risk
 - *AI today:* Early research
@@ -3608,7 +4021,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give clot-dissolving drugs or operate for a blocked mechanical valve?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Slow clot-dissolving infusion / Emergency surgery / Heparin with close imaging
 - *It depends on:* shock or heart failure severity, clot size, valve side, stroke or bleeding history, INR history, surgical access
 - *AI today:* Early research
@@ -3618,7 +4031,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give warfarin, a direct oral anticoagulant or aspirin in the first months after a tissue valve?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* aspirin alone / warfarin for the first months / direct oral anticoagulant for atrial fibrillation
 - *It depends on:* surgical or transcatheter valve, valve position, atrial fibrillation, bleeding risk, recent stent, past clot
 - *AI today:* Early research
@@ -3628,7 +4041,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Start an anticoagulant for thickened leaflets seen on CT after a transcatheter valve?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* start warfarin or a direct oral anticoagulant and rescan / keep aspirin and repeat echo / repeat CT before deciding
 - *It depends on:* gradient rise, leaflet movement on CT, stroke or mini-stroke, atrial fibrillation, bleeding risk, present blood thinner
 - *AI today:* Early research
@@ -3638,7 +4051,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat a worn-out tissue valve with a new valve inside it, or by repeat surgery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* transcatheter valve inside the old one / repeat surgery / drugs and palliative care
 - *It depends on:* valve size and position, coronary blockage risk on CT, infection or leak beside the valve, surgical risk, life expectancy
 - *AI today:* Validated tools
@@ -3648,7 +4061,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Bridge with heparin when warfarin is stopped for surgery in a mechanical valve patient?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Bridge before and after / Stop without bridging / Operate without stopping warfarin / Heparin after surgery only
 - *It depends on:* valve position and type, atrial fibrillation, prior clot, ejection fraction, procedure bleeding risk, kidney function
 - *AI today:* Early research
@@ -3658,7 +4071,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Continue warfarin or change to heparin in early pregnancy with a mechanical valve?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue low-dose warfarin / Monitored low-molecular-weight heparin early then warfarin / Monitored low-molecular-weight heparin throughout / Intravenous heparin in hospital
 - *It depends on:* gestational age, warfarin dose needed, valve position, access to anti-Xa testing, prior valve clot, patient preference
 - *AI today:* Early research
@@ -3668,7 +4081,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which INR range, with or without aspirin, for this mechanical valve?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* standard range alone / higher range / standard range plus low-dose aspirin / lower range for an approved aortic model
 - *It depends on:* valve position and model, atrial fibrillation, past clot, ejection fraction, bleeding history, separate reason for aspirin
 - *AI today:* Early research
@@ -3678,7 +4091,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Reverse warfarin fully in a mechanical valve patient with life-threatening bleeding?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* clotting factor concentrate plus low-dose vitamin K / clotting factor concentrate alone / hold warfarin and control the bleeding site
 - *It depends on:* bleeding site and speed, INR, valve position, past valve clot, planned surgery or endoscopy, time since last dose
 - *AI today:* Early research
@@ -3688,7 +4101,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 When to restart anticoagulation after a brain or gut bleed with a mechanical valve?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* restart intravenous heparin within days / wait one to two weeks and rescan / wait longer with team review
 - *It depends on:* bleed site and cause treated or not, repeat brain scan, valve position, atrial fibrillation, past clot, blood pressure control
 - *AI today:* Early research
@@ -3703,7 +4116,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add catheter or clot-dissolving treatment to anticoagulation for a lung clot with right heart strain?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Anticoagulant alone with monitoring / Catheter-directed treatment / Full-dose clot-dissolving drug / Surgical or heart-lung support team call
 - *It depends on:* blood pressure and lactate, right ventricle size, troponin, oxygen need, bleeding risk, clot location on CT
 - *AI today:* Early research
@@ -3719,7 +4132,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Go on to right heart catheterization when an echocardiogram suggests raised lung artery pressure?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Right heart catheterization / Treat left heart or lung disease and re-image / Lung perfusion scan first / Observe
 - *It depends on:* estimated pressure, right ventricle size and function, left heart disease, lung disease, scleroderma, unexplained breathlessness
 - *AI today:* Validated tools
@@ -3729,7 +4142,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is pulmonary hypertension due to left heart or lung vessel disease when wedge pressure is borderline?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Fluid or exercise challenge / Measure left ventricular pressure directly / Treat as left heart disease / Refer to specialist center
 - *It depends on:* wedge pressure tracing, recent diuretics, left atrial size, obesity and diabetes, atrial fibrillation, pulmonary vascular resistance
 - *AI today:* Early research
@@ -3738,7 +4151,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Use pulmonary arterial hypertension drugs when left heart disease is also present?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Do not use / Trial of drug at pulmonary hypertension center / Optimize left heart treatment and repeat catheterization
 - *It depends on:* wedge pressure, pulmonary vascular resistance, right heart function, response to diuretics, lung clot scan, risk factors for left heart disease
 - *AI today:* Early research
@@ -3752,7 +4165,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Get an ECG before adding a QT-lengthening antibiotic, antifungal or cancer drug?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* ECG before the first dose / Start now and ECG soon after / Choose another drug / No ECG
 - *It depends on:* other QT drugs, age and sex, potassium and magnesium, heart failure or slow pulse, kidney or liver disease, past QT value
 - *AI today:* Validated tools
@@ -3762,7 +4175,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 What next when torsades keeps returning after intravenous magnesium?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Faster temporary pacing / Isoproterenol for drug-caused cases / Raise potassium and repeat magnesium / Beta blocker for inherited cases
 - *It depends on:* heart rate and pauses, potassium, drug-caused or inherited long QT, drug still in the body, pacemaker in place, blood pressure
 - *AI today:* Early research
@@ -3772,7 +4185,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Continue, change or stop a QT-prolonging drug when the corrected QT interval lengthens?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Continue with repeat ECG / Correct electrolytes and reduce dose / Stop and switch drug / Move to telemetry
 - *It depends on:* QT value and change, potassium and magnesium, heart rate and pauses, other QT drugs, need for the drug, bundle branch block
 - *AI today:* Validated tools
@@ -3788,7 +4201,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Intubate or avoid intubation in a tiring patient with acute right heart failure?**
 
-- *When:* Triage
+- *When:* Triage · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* High-flow oxygen and vasopressor first / Intubate with vasopressor running / Awake ECMO
 - *It depends on:* oxygen and carbon dioxide level, blood pressure on vasopressor, cause such as lung clot, alertness, right ventricle size, ECMO team access
 - *AI today:* Early research
@@ -3798,7 +4211,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Add a right-sided pump when drugs fail in acute right heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter right-sided pump / Venoarterial ECMO / Pumps for both sides / Continue drugs and inhaled vasodilator
 - *It depends on:* cause and chance of recovery, left heart function, oxygenation, lung artery pressure, leg and neck vein access, exit plan
 - *AI today:* Early research
@@ -3808,7 +4221,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Which step next for leg swelling and ascites that persist in chronic right heart failure?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Combine loop and other diuretics / Drain ascites / Right heart catheterization to find the cause / Refer for tricuspid treatment or palliative care
 - *It depends on:* severe tricuspid leak, kidney function, potassium, liver scarring, constriction or left heart disease, diuretic absorption
 - *AI today:* Early research
@@ -3818,7 +4231,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give fluid, diuretic or vasopressor first in acute right heart failure with low blood pressure?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Small fluid trial / Diuretic / Vasopressor / Inhaled lung vessel dilator or mechanical support
 - *It depends on:* neck vein pressure, right ventricle size on echo, lactate, cause, oxygen level, urine output
 - *AI today:* Early research
@@ -3833,7 +4246,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Repeat the angiogram when chest pain returns after a spontaneous coronary artery tear?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Urgent repeat angiogram / CT coronary angiography / Stress imaging / Treat spasm or small-vessel pain with drugs
 - *It depends on:* days since the tear, ECG and troponin change, artery involved, pain at rest or on effort, wall motion, pain with periods
 - *AI today:* Early research
@@ -3843,7 +4256,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Scan other arteries from head to pelvis after a spontaneous coronary artery tear?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* CT angiography head to pelvis / MR angiography / Scan only areas with symptoms / No scan
 - *It depends on:* headache or pulsing ear noise, high blood pressure, neck or belly bruit, family aneurysm or tears, kidney function, pregnancy
 - *AI today:* Early research
@@ -3853,7 +4266,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat a spontaneous coronary artery tear with drugs alone or try to reopen the artery?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Medical therapy with inpatient monitoring / Stenting / Bypass surgery
 - *It depends on:* ongoing pain, blood flow in the artery, left main involvement, shock, arrhythmia, recent childbirth
 - *AI today:* Early research
@@ -3863,7 +4276,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Give one or two antiplatelet drugs after a spontaneous coronary artery tear treated without a stent?**
 
-- *When:* Dose and deliver
+- *When:* Dose and deliver · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Aspirin alone / Two drugs briefly then aspirin / Two drugs for a year / No long-term antiplatelet drug
 - *It depends on:* stent or no stent, heavy periods, blood in the artery wall, bleeding risk, recurrence, pregnancy or breastfeeding
 - *AI today:* Early research
@@ -3873,7 +4286,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Stop or keep hormonal contraception or menopause hormones after a spontaneous coronary artery tear?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Change to a non-hormonal option / Hormone-releasing device in the uterus / Keep hormones after shared review
 - *It depends on:* type and dose of hormone, pregnancy risk, severity of menopause symptoms, heavy periods on antiplatelet drugs, past recurrence, patient wishes
 - *AI today:* Early research
@@ -3883,7 +4296,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Advise against future pregnancy after a spontaneous coronary artery tear?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [agree](../docs/SCAFFOLDS.md#agree)
 - *Options:* Advise avoiding pregnancy / Joint cardiology and obstetric counseling / Review contraception choice
 - *It depends on:* ejection fraction, recurrence history, link to earlier pregnancy, time since event, current drugs, patient wishes
 - *AI today:* Human judgment
@@ -3894,11 +4307,43 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
+<summary><b>Stress testing</b> (3)</summary>
+
+**🟡 Exercise on a treadmill or use a drug for this stress test?**
+
+- *When:* Choose tests · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
+- *Options:* Exercise test / Vessel-widening drug / Dobutamine
+- *It depends on:* able to walk briskly, bundle branch block or pacing, asthma, recent caffeine, blood pressure, question about exercise symptoms
+- *AI today:* Early research
+- *Guidance to check:* ASNC: stress protocols and tracers; ASE: stress echocardiography
+- <sub>`cardio-433`, draft</sub>
+
+**🟡 Go ahead with today's stress test after caffeine or a beta blocker that morning?**
+
+- *When:* Choose tests · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
+- *Options:* Go ahead as planned / Switch to a different stressor / Rebook with clearer instructions
+- *It depends on:* type of stress planned, hours since caffeine, diagnosing or checking treatment, heart rate at rest, wait for a new slot
+- *AI today:* Early research
+- *Guidance to check:* ASNC: stress protocols and tracers
+- <sub>`cardio-434`, draft</sub>
+
+**🔺 Stop this treadmill test before the target heart rate is reached?**
+
+- *When:* Choose tests · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
+- *Options:* Stop now and recover lying down / Continue this stage with the doctor at the side / Stop and finish with a drug stress test
+- *It depends on:* chest pain or dizziness, blood pressure fall or surge, ST change, new arrhythmia, patient asks to stop, information already gained
+- *AI today:* Early research
+- *Guidance to check:* AHA: exercise standards for testing
+- <sub>`cardio-435`, draft</sub>
+
+</details>
+
+<details>
 <summary><b>Supraventricular tachycardia</b> (6)</summary>
 
 **🔺 Test pathway risk in a young person with ventricular pre-excitation on ECG but no symptoms?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Exercise test first / Invasive electrophysiology study with possible ablation / Observe with symptom advice
 - *It depends on:* intermittent pre-excitation, loss of pre-excitation on exercise, age, sport or job, structural heart disease, pathway location
 - *AI today:* Early research
@@ -3908,7 +4353,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Ablate or use drugs for atrial tachycardia that keeps returning or weakens the heart?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation / Beta blocker or calcium channel blocker / Antiarrhythmic drug / Observe brief episodes
 - *It depends on:* ejection fraction, constant or brief episodes, structural or congenital heart disease, drugs tried, likely site of origin, child or adult
 - *AI today:* Early research
@@ -3918,7 +4363,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Offer ablation, daily drugs or self-treatment for recurrent supraventricular tachycardia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation / Daily preventive drug / Pill or etripamil nasal spray when needed / Vagal maneuvers only
 - *It depends on:* episode frequency, mechanism, pre-excitation, heart failure or faintness, pregnancy plans, occupation
 - *AI today:* Early research
@@ -3928,7 +4373,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Prevent repeated supraventricular tachycardia in pregnancy with a drug, ablation or treat attacks only?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat attacks only / Daily beta blocker / Flecainide or another specialist drug / Ablation with little or no X-ray
 - *It depends on:* trimester, attack frequency and faintness, pre-excitation, heart disease, fetal growth, response to earlier treatment
 - *AI today:* Early research
@@ -3938,7 +4383,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Slow the rate or only treat the lung illness in multifocal atrial tachycardia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Treat the lung illness and electrolytes only / Add verapamil or diltiazem / Add cautious beta blocker
 - *It depends on:* oxygen level, theophylline or bronchodilator use, potassium and magnesium, blood pressure, wheeze, ejection fraction
 - *AI today:* Early research
@@ -3948,7 +4393,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start a preventive drug after an infant's first supraventricular tachycardia, or teach and watch?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Propranolol / Another drug such as flecainide or sotalol, started in hospital / No drug, teach pulse checks and watch
 - *It depends on:* age and prematurity, heart failure at presentation, pre-excitation, heart function and structure, blood sugar and feeding, family able to check the pulse
 - *AI today:* Early research
@@ -3963,7 +4408,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Go to angiography when chest pain after a severe stress looks like takotsubo?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Emergency angiography / CT coronary angiography / Bedside echo and defer angiography
 - *It depends on:* ST elevation, troponin compared with wall motion loss, wall motion beyond one artery, bleeding or brain injury, age and sex, ongoing pain
 - *AI today:* Validated tools
@@ -3973,7 +4418,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Start a short anticoagulant course for takotsubo with a still apex and no visible clot?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* Anticoagulate until motion recovers / Repeat contrast echo in days / No anticoagulant
 - *It depends on:* ejection fraction, apical motion, troponin level, contrast echo or MRI, bleeding or recent brain bleed, prior clot
 - *AI today:* Early research
@@ -3983,7 +4428,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Which support for low blood pressure in takotsubo when the outflow tract may be blocked?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Fluids with vasoconstrictor or short beta blocker / Inotrope only once echo excludes obstruction / Temporary pump
 - *It depends on:* outflow gradient on echo, mitral leak, congestion, right ventricle involvement, lactate, inotrope already running
 - *AI today:* Early research
@@ -3998,7 +4443,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer a thoracic aortic aneurysm for planned repair, or keep watching it?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Surgical referral now / Imaging at shorter intervals / Blood pressure control and usual imaging
 - *It depends on:* aortic width for body size, growth rate, gene or connective tissue disorder, bicuspid valve, family dissection, surgical risk
 - *AI today:* Early research
@@ -4008,7 +4453,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 How often to image the aorta in an adult with a bicuspid aortic valve?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* repeat yearly / repeat every few years / one CT or MRI then echo follow-up / no routine imaging if width is normal
 - *It depends on:* aortic width and place, growth since last scan, family dissection, coarctation, valve disease severity, pregnancy plans
 - *AI today:* Early research
@@ -4018,7 +4463,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Is apparent aneurysm growth between two scans real or a measurement difference?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Remeasure side by side / Repeat gated CT or MRI early / Accept growth and refer
 - *It depends on:* scan type, ECG gating, measurement level and plane, interval, size of change, reader
 - *AI today:* Authorized product, such as RapidAI Rapid Aortic
@@ -4033,7 +4478,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Refer for transcatheter tricuspid treatment when severe leak causes symptoms despite diuretics?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Edge-to-edge repair / Transcatheter replacement / Surgery / Continue diuretics with palliative care
 - *It depends on:* right ventricular function, lung pressure, pacing lead across valve, valve anatomy, kidney and liver function, frailty
 - *AI today:* Validated tools
@@ -4043,7 +4488,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Remove or move a pacing lead that is making the tricuspid valve leak badly?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* extract and place a lead that avoids the valve / keep the lead and treat with diuretics / valve surgery / transcatheter valve after lead planning
 - *It depends on:* proof on 3D echo that the lead pins the leaflet, age of the lead, pacing dependence, right heart function, extraction risk, infection
 - *AI today:* Early research
@@ -4053,7 +4498,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Replace damaged valves in carcinoid heart disease, and before or after tumor treatment?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [time](../docs/SCAFFOLDS.md#time)
 - *Options:* valve surgery first with hormone cover / control tumor and hormones first / transcatheter valve at expert center / diuretics and palliative care
 - *It depends on:* right heart failure symptoms, right ventricular size, tumor control and expected survival, hormone level, liver function, planned liver surgery
 - *AI today:* Early research
@@ -4065,11 +4510,11 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 </details>
 
 <details>
-<summary><b>Ventricular arrhythmia</b> (10)</summary>
+<summary><b>Ventricular arrhythmia</b> (11)</summary>
 
 **🔺 Which tests after a first sustained ventricular tachycardia when the echocardiogram looks normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Cardiac MRI plus coronary imaging / Add PET for sarcoidosis / Add gene test and electrophysiology study / Treat as benign outflow type without more tests
 - *It depends on:* ECG shape of the tachycardia, age, family history, heart block or lung disease, coronary risk factors, exercise trigger
 - *AI today:* Early research
@@ -4079,7 +4524,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat a regular wide-complex tachycardia as ventricular or as a supraventricular rhythm?**
 
-- *When:* Diagnose
+- *When:* Diagnose · *Scaffold:* [read](../docs/SCAFFOLDS.md#read)
 - *Options:* Immediate cardioversion / Antiarrhythmic infusion / Adenosine trial with pads on
 - *It depends on:* blood pressure, prior heart attack, baseline bundle branch block, ECG morphology, accessory pathway history
 - *AI today:* Validated tools
@@ -4089,7 +4534,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Is the risk of collapse high enough to plan a heart pump during ventricular tachycardia ablation?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [estimate](../docs/SCAFFOLDS.md#estimate)
 - *Options:* Ablate in normal rhythm without a pump / Pump on standby / Pump from the start / Treat heart failure first and delay
 - *It depends on:* ejection fraction, recent storm or shock, heart failure class, lung disease, rhythm tolerated or not, type of sedation, leg artery disease
 - *AI today:* Early research
@@ -4099,7 +4544,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Ablate or start a drug after the first defibrillator shock for scar-related ventricular tachycardia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation / Amiodarone / Sotalol / Reprogram the device and raise the beta blocker
 - *It depends on:* scar cause, ejection fraction, current antiarrhythmic, thyroid and lung disease, kidney function and QT interval, frailty
 - *AI today:* Early research
@@ -4109,7 +4554,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Ablate, change drugs or block nerves for repeated defibrillator shocks from ventricular tachycardia?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Sedation, beta blocker and antiarrhythmic with reprogramming / Urgent ablation / Nerve block in the neck / Circulatory support as a bridge
 - *It depends on:* blood pressure and shock, ischemia, potassium and magnesium, current antiarrhythmic and thyroid state, scar cause, QT interval
 - *AI today:* Early research
@@ -4119,7 +4564,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Give verapamil or shock for ventricular tachycardia from the left bundle fibers in a young adult?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Verapamil in a monitored bed / Synchronized shock / Another antiarrhythmic drug / Ablation referral after conversion
 - *It depends on:* blood pressure, ECG pattern confirmed by an expert, known heart disease, past verapamil response, pre-excitation, pregnancy
 - *AI today:* Early research
@@ -4129,7 +4574,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Implant a defibrillator after cardiac arrest when a reversible cause was found?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Defibrillator before discharge / Fix the cause and recheck ejection fraction / Wearable defibrillator while waiting / No device
 - *It depends on:* cause and how certain it is, hours since heart attack onset, completeness of artery repair, ejection fraction, scar on MRI, brain recovery
 - *AI today:* Early research
@@ -4139,7 +4584,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Treat polymorphic ventricular tachycardia as ischemia, long QT or a primary electrical disease?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Shock, beta blocker or amiodarone, urgent angiogram / Magnesium and faster pacing / Isoproterenol then quinidine
 - *It depends on:* QT interval between episodes, pause or early beat before onset, chest pain or ST change, potassium and magnesium, drugs taken, fever or family history
 - *AI today:* Early research
@@ -4149,7 +4594,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Keep or stop amiodarone when the thyroid becomes overactive or underactive?**
 
-- *When:* Monitor
+- *When:* Monitor · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Continue and replace thyroid hormone / Continue and treat overactivity with antithyroid drug or steroid / Stop and switch / Stop and refer for ablation or thyroid surgery
 - *It depends on:* thyroid hormone and antibody results, arrhythmia being treated, heart rate and heart failure, months on the drug, goiter or nodules, other rhythm options
 - *AI today:* Early research
@@ -4157,9 +4602,18 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 - *Documents:* [2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism…](https://doi.org/10.1089/thy.2016.0229) (2016)
 - <sub>`cardio-374`, reviewed by an AI specialist</sub>
 
+**🟡 Wake the on-call cardiologist tonight for a short run of ventricular beats?**
+
+- *When:* Monitor · *Scaffold:* [watch](../docs/SCAFFOLDS.md#watch)
+- *Options:* Call the cardiologist now / Check ECG and electrolytes first, and call if it recurs or they are abnormal / Report at the morning round
+- *It depends on:* length and rate of the run, symptoms and blood pressure, ejection fraction, recent heart attack, potassium and magnesium, earlier runs
+- *AI today:* Early research
+- *Guidance to check:* AHA/ACC/HRS: ventricular arrhythmias
+- <sub>`cardio-407`, draft</sub>
+
 **🔺 When may a patient drive again after a defibrillator shock or arrhythmic faint?**
 
-- *When:* Hand over and follow up
+- *When:* Hand over and follow up · *Scaffold:* [check](../docs/SCAFFOLDS.md#check)
 - *Options:* Private driving restriction / Permanent commercial restriction / No restriction
 - *It depends on:* shock appropriateness, loss of consciousness, time since event, commercial license, state rules, treatment change
 - *AI today:* Human judgment
@@ -4174,7 +4628,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Order cardiac MRI for frequent ventricular extra beats when the echocardiogram is normal?**
 
-- *When:* Choose tests
+- *When:* Choose tests · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Cardiac MRI / Exercise test and longer monitor / Reassure and repeat echo later
 - *It depends on:* daily beat burden, number of beat shapes, effect of exercise, fainting, family sudden death, ECG repolarization changes
 - *AI today:* Early research
@@ -4184,7 +4638,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Let a child or athlete with frequent extra beats keep competing?**
 
-- *When:* Risk and prognosis
+- *When:* Risk and prognosis · *Scaffold:* [test](../docs/SCAFFOLDS.md#test)
 - *Options:* Continue sport with follow-up / Exercise test, monitor and imaging before clearing / Pause sport and refer
 - *It depends on:* beats lessen or increase on exercise, beat shape and origin, fainting, family sudden death, echocardiogram or MRI, daily burden
 - *AI today:* Early research
@@ -4194,7 +4648,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🔺 Ablate or use drugs for frequent ventricular extra beats with a falling ejection fraction?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Catheter ablation / Antiarrhythmic drug / Beta blocker and heart failure drugs with re-imaging
 - *It depends on:* daily beat burden, likely site of origin, scar on MRI, ejection fraction, symptoms, beta blocker response
 - *AI today:* Early research
@@ -4204,7 +4658,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 **🟡 Reassure, give a drug or ablate for bothersome extra beats in a normal heart?**
 
-- *When:* Choose treatment
+- *When:* Choose treatment · *Scaffold:* [choose](../docs/SCAFFOLDS.md#choose)
 - *Options:* Reassure and remove triggers / Beta blocker or calcium channel blocker / Flecainide or another class I drug / Catheter ablation
 - *It depends on:* symptoms, daily beat burden, likely site of origin, MRI and exercise test results, caffeine, stimulants and thyroid, pregnancy plans
 - *AI today:* Early research
@@ -4216,17 +4670,17 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 
 ## Documents behind this page
 
-349 of 396 decisions name a document. When one of these changes, the decisions that use it need another look.
+357 of 440 decisions name a document. When one of these changes, the decisions that use it need another look.
 
 <details>
-<summary>See all 129 documents</summary>
+<summary>See all 130 documents</summary>
 
 | Document | From | Decisions | How far AI read it |
 | :--- | :--- | ---: | :--- |
 | [2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923) (2021) | ACC/AHA | 37 | AI opened the full text |
-| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 30 | AI opened the full text |
+| [2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001193) (2024) | ACC/AHA/ACCP/HRS | 32 | AI opened the full text |
 | [2017 AHA/ACC/HRS Guideline for Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2017.10.054) (2018) | AHA/ACC/HRS | 22 | AI saw it only in search results |
-| [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001309) (2025) | ACC/AHA | 20 | AI read the summary |
+| [2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001309) (2025) | ACC/AHA | 21 | AI read the summary |
 | [2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001402) (2026) | ACC/AHA/HRS/ISACHD/SCAI | 14 | AI read the summary |
 | [2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001168) (2023) | AHA/ACC | 13 | AI read the summary |
 | [2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: slide set](https://heart.org/-/media/PHD-Files-2/Science-News/2/2024/2024-Guideline-for-HCM-Slide-Set.pdf) (2024) | AHA/ACC | 13 | AI opened the full text |
@@ -4244,21 +4698,22 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 | [Management of patients with an electrical storm or clustered ventricular arrhythmias: a clinical consensus statement of the European Heart Rhythm Association of the ESC-endorsed by the Asia-Pacific Heart Rhythm Society, Heart Rhythm Society, and Latin-American Heart Rhythm Society](https://doi.org/10.1093/europace/euae049) (2024) | EHRA/HRS | 7 | AI opened the full text |
 | [2024 ACC Expert Consensus Decision Pathway on Strategies and Criteria for the Diagnosis and Management of Myocarditis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.10.080) (2025) | ACC | 6 | AI saw it only in search results |
 | [ACOG Practice Bulletin No. 212: Pregnancy and Heart Disease](https://doi.org/10.1097/aog.0000000000003243) (2019) | ACOG | 6 | AI read the summary |
+| [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement: A Report of the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.05.037) (2026) | ACC | 6 | AI read the summary |
 | [Peripheral Artery Disease in Acute Care Settings: Diagnosis and Management of Common Presentations and Emergencies: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001479) (2026) | AHA | 6 | AI opened the full text |
 | [Spontaneous Coronary Artery Dissection: Current State of the Science: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000564) (2018) | AHA | 6 | AI opened the full text |
 | [2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1016/j.jacc.2015.08.856) (2016) | ACC/AHA/HRS | 5 | AI saw it only in search results |
 | [2017 ACC/AHA/HRS Guideline for the Evaluation and Management of Patients With Syncope: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society](https://doi.org/10.1161/cir.0000000000000498) (2017) | ACC/AHA/HRS | 5 | AI saw it only in search results |
+| [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 5 | AI read the summary |
+| [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory of Patients Hospitalized With Heart Failure Focused Update: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.06.002) (2024) | ACC | 5 | AI saw it only in search results |
 | [2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001251) (2024) | ACC/AHA | 5 | AI opened the full text |
 | [2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001356) (2025) | AHA/ACC | 5 | AI read the summary |
 | [2025 Concise Clinical Guidance: An ACC Expert Consensus Statement on the Diagnosis and Management of Pericarditis: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2025.05.023) (2025) | ACC | 5 | AI saw it only in search results |
-| [Antiplatelet Therapy in the Management of Atherosclerotic Cardiovascular Disease: 2026 ACC Scientific Statement: A Report of the American College of Cardiology](https://doi.org/10.1016/j.jacc.2026.05.037) (2026) | ACC | 5 | AI read the summary |
 | [Diagnosis and Management of Cardiac Sarcoidosis: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001240) (2024) | AHA | 5 | AI read the summary |
 | [Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001466) (2026) | AHA | 5 | AI read the summary |
 | [Management of Heart Failure With Preserved Ejection Fraction: 2026 ACC Expert Consensus Decision Pathway: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2026.06.018) (2026) | ACC | 5 | AI saw it only in search results |
 | [Management of Patients at Risk for and With Left Ventricular Thrombus: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000001092) (2022) | AHA | 5 | AI read the summary |
 | [The 2023 International Society for Heart and Lung Transplantation Guidelines for Mechanical Circulatory Support: A 10- Year Update](https://doi.org/10.1016/j.healun.2022.12.004) (2023) | ISHLT | 5 | AI saw it only in search results |
 | [The 2026 American College of Cardiology Expert Consensus Decision Pathway for Heart Failure with Preserved Ejection Fraction: Implications for Cardiothoracic and Vascular Anesthesia](https://doi.org/10.1053/j.jvca.2026.08.160) (2027) | JCVA | 5 | AI read the summary |
-| [2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001029) (2021) | AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR | 4 | AI read the summary |
 | [2023 HRS/APHRS/LAHRS guideline on cardiac physiologic pacing for the avoidance and mitigation of heart failure](https://doi.org/10.1016/j.hrthm.2023.03.1538) (2023) | HRS/APHRS/LAHRS | 4 | AI opened the full text |
 | [2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation](https://doi.org/10.1016/j.hrthm.2024.03.017) (2024) | EHRA/HRS | 4 | AI read the summary |
 | [Contemporary Diagnosis and Management of Rheumatic Heart Disease: Implications for Closing the Gap: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000921) (2020) | AHA | 4 | AI read the summary |
@@ -4269,7 +4724,6 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 | [2021 PACES Expert Consensus Statement on the Indications and Management of Cardiovascular Implantable Electronic Devices in Pediatric Patients](https://doi.org/10.1016/j.hrthm.2021.07.038) (2021) | PACES | 3 | AI opened the full text |
 | [2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines](https://doi.org/10.1161/cir.0000000000001106) (2022) | ACC/AHA | 3 | AI opened the full text |
 | [2023 HRS expert consensus statement on the management of arrhythmias during pregnancy](https://doi.org/10.1016/j.hrthm.2023.05.017) (2023) | HRS | 3 | AI read the summary |
-| [2024 ACC Expert Consensus Decision Pathway on Clinical Assessment, Management, and Trajectory of Patients Hospitalized With Heart Failure Focused Update: A Report of the American College of Cardiology Solution Set Oversight Committee](https://doi.org/10.1016/j.jacc.2024.06.002) (2024) | ACC | 3 | AI saw it only in search results |
 | [Canadian Cardiovascular Society Guidelines on Perioperative Cardiac Risk Assessment and Management for Patients Who Undergo Noncardiac Surgery](https://doi.org/10.1016/j.cjca.2016.09.008) (2017) | CCS | 3 | AI read the summary |
 | [Cardiac Computed Tomography for Prosthetic Heart Valve Assessment: An Expert Consensus Document of the Society of Cardiovascular Computed Tomography (SCCT), the American College of Cardiology (ACC), the European Society of Cardiovascular Radiology (ESCR), the North American Society of Cardiovascular Imaging (NASCI), the Radiological Society of North America (RSNA), the Society for Cardiovascular Angiography &amp; Interventions (SCAI) and Society of Thoracic Surgeons (STS)](https://doi.org/10.1016/j.jacc.2025.05.035) (2025) | SCCT/ACC and partners | 3 | AI read the summary |
 | [Cardiac implantable electronic device upgrades and downgrades: a Clinical Consensus Statement of the European Heart Rhythm Association (EHRA) of the ESC, the Asia Pacific Heart Rhythm Association (APHRS), Canadian Heart Rhythm Society (CHRS), Heart Rhythm Society (HRS), and the Latin American Heart Rhythm Society (LAHRS)](https://doi.org/10.1093/europace/euaf252) (2025) | EHRA/HRS/CHRS | 3 | AI opened the full text |
@@ -4352,6 +4806,7 @@ AI could help a physician with 386 of these. The other 10 rest on human judgment
 | [Top Things to Know: 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism/top-things-to-know) (2026) | AHA | 1 | AI saw it only in search results |
 | [Trilogy Transcatheter Heart Valve System premarket approval P250024](https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm?id=P250024) (2026) | FDA | 1 | AI saw it only in search results |
 | [Trilogy Transcatheter Heart Valve System, P250024, summary of safety and effectiveness](https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250024B.pdf) (2026) | FDA | 1 | AI saw it only in search results |
+| [Update to Practice Standards for Electrocardiographic Monitoring in Hospital Settings: A Scientific Statement From the American Heart Association](https://doi.org/10.1161/cir.0000000000000527) (2017) | AHA | 1 | AI read the summary |
 
 </details>
 

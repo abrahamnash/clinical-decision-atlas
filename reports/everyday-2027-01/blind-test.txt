@@ -1,0 +1,300 @@
+b1-01|Right|Real ICU decision; epinephrine, albuterol and liver disease correctly flagged as false lactate signals; bedside perfusion is a sound alternative.|
+b1-02|Right|Leg strength, standing blood pressure, tracing and a helper are the true gatekeepers; options realistic.|
+b1-03|Right|Ventilation-first logic, pulse check and equipment limits are captured; options cover the lone rescuer.|
+b1-04|Needs a fix|Recent stent is missing, as is short-acting bridging; platelets poorly reverse ticagrelor, so operating now differs by drug.|Add input "recent stent and date"; add option "Stop the drug and bridge with cangrelor"; note platelets work poorly soon after ticagrelor.
+b1-05|Right|Daily nursing decision; rhythm, symptoms, indication and hold limits decide it; calling the prescriber is included.|
+b1-06|Right|Real scene trade-off; life before limb, and sending the part later is a sound option.|
+b1-07|Right|Failed test type, backup ventilation and urgency decide; an emergency fallback is present.|
+b1-08|Needs a fix|Hard veins and an urgent drug are inputs, yet no listed option serves that patient.|Add option "Use a bone needle or the nasal or muscle route instead".
+b1-09|Right|Classic tamponade trap; pressures, drug support and echo are right; surgeon escalation is included.|
+b1-10|Right|Traffic, blocking vehicle, spine risk and fire are the real determinants; options realistic.|
+b1-11|Right|Common emergency department question; surgery, sedation, swallowing and diabetes drugs truly change the answer.|
+b1-12|Right|Real program enrollment decision with appropriate social and clinical inputs, and consent.|
+b1-13|Right|Real nightly risk judgment; options favor extubation, comfort and supervision, appropriately avoiding restraints as default.|
+b1-14|Right|Opening the cylinder and disconnecting the wall supply is the correct core step; clinician stays in control.|
+b1-15|Right|Genuine allocation of scarce nurse visits; risk, pending drug changes and access are relevant.|
+b1-16|Right|Counterfeit and imprint limits are recognized; treating as unknown is the safe default.|
+b1-17|Right|Crew size, transport and body size decide; options reflect selective rather than routine device use.|
+b1-18|Right|Real dispatch ranking problem; time limit, stability and sending hospital capability are the right facts.|
+b1-19|Right|Opioid duration, kidney function and carbon dioxide trace are key; stop, wean or continue are the real choices.|
+b1-20|Right|Real timing decision; early meeting with planned follow-up matches family-centered ICU practice.|
+b1-21|Right|Real resource decision; scans pending, age and blood thinners guard against early stand-down.|
+b1-22|Right|Real elopement decision; suicide risk, confusion and a retained line correctly drive escalation.|
+b1-23|Right|Stopping criteria are correct and target heart rate is properly not treated as the endpoint.|
+b1-24|Right|Real post-arrest trade-off; re-arrest risk, pressure and blocked-artery ECG are the right determinants.|
+b1-25|Right|Early removal with bladder scanning despite an epidural is current practice; retention risks are listed.|
+b1-26|Right|Real staffing forecast; weather, events and call history are appropriate predictors.|
+b1-27|Right|Airway difficulty, aspiration risk and recovery skill decide; supraglottic exchange is a genuine third option.|
+b1-28|Right|Real charge-nurse or manager decision; crowding scores, boarders and arrivals are the right inputs.|
+b1-29|Needs a fix|False choice: standard practice re-triages at all three points and whenever a patient changes.|Ask "Who should be re-triaged first, and now?"; options "Re-triage now / At the next set interval / Just before loading"; always recheck on any change.
+b1-30|Right|Knee, pelvis and open injury plus crew skill decide; matches the 2025 NAEMSP statement's stated uncertainty.|
+b1-31|Right|Weak legs, bloody fluid and headache correctly point to different actions; surgeon-level oversight is fitting.|
+b1-32|Needs a fix|Implied consent covers emergencies only; missing calls to the medical control doctor and police or child protection.|Add option "Call the medical control doctor, and police or child protection if unsafe"; limit implied consent to emergencies; add input "emancipated or able to consent by law".
+b1-33|Right|Common, real handover gap with clear owners and realistic routes.|
+b1-34|Right|Shared supply, unusual response and deaths justify same-night reporting; options realistic.|
+b1-35|Needs a fix|Omits stopping aspirin and keeping the P2Y12 drug, a main current bleeding-reduction strategy; source is not the 2025 ACS guideline.|Add option "Stop aspirin and keep the second antiplatelet alone"; change source to "ACC/AHA: acute coronary syndromes (2025)".
+b1-36|Right|Urgency against high-risk drug and estimated weight is the real trade-off; dosing aid alone covers the immediate path.|
+b1-37|Right|Travel, outbreak, rash and airway procedures drive the gear level; options are properly tiered.|
+b1-38|Right|Real nurse and respiratory therapist decision; rotating masks, padding and breaks are the standard choices.|
+b1-39|Right|Vomiting, liver failure and past reaction decide the route; options complete and current.|
+b1-40|Right|Real triage nurse decision; allergy, kidney disease, bleeding and possible surgery are key; pregnancy would strengthen it.|
+b1-41|Right|Atypical presentations of heart attack captured; short delay weighed fairly.|
+b1-42|Needs a fix|Time since ingestion and long-acting products missing; poison center call should come first, and a one-hour recheck may be falsely reassuring.|Add inputs "time since taken, long-acting form"; change options to "Call poison center, then watch for the time it advises / Send to hospital now".
+b1-43|Right|Shock plus one-sided breath sounds drive decompression; releasing a chest wound dressing is a valuable option.|
+b1-44|Right|Real scope-of-practice problem; options are the ones crews and sending doctors actually use.|
+b1-45|Right|Known follow-up gap; optimized drug duration, ejection fraction and named owner are the right focus.|
+b1-46|Right|Anatomy, clotting, ventilator settings and transport risk decide; delay is included.|
+b1-47|Right|Real discharge-from-program decision with sensible criteria and a stepped option.|
+b1-48|Right|Everyday crew decision; cardiac symptoms, injuries and stairs correctly determine the method.|
+b1-49|Right|Help is sent while interpreting; wait time and breathing suspicion are the right facts.|
+b1-50|Needs a fix|Vagal maneuvers, first step for stable regular narrow fast rhythm, are missing.|Add option "Try vagal maneuvers first if stable with a regular narrow rhythm".
+b1-51|Right|Long-acting diabetes drugs, food, company and repeat glucose are the correct release criteria.|
+b1-52|Needs a fix|This is diagnosis, not monitoring; leak from the esophagus needs fluid amylase, which is absent.|Change stage to 4; add input "fluid amylase"; change first option to "Send triglycerides, amylase and culture together".
+b1-53|Right|Aspiration risk, position, duration and keyhole surgery are correct determinants; regional alternative included.|
+b2-01|Needs a fix|Real ward decision with sound options, but CHEST's neuromuscular guideline addresses mainly chronic disease, and autonomic instability is not listed.|Replace CHEST with Guillain-Barre (EAN/PNS) and myasthenia crisis guidance; add autonomic instability (heart rate and blood pressure swings) to inputs.
+b2-02|Needs a fix|Transfer is listed as an input but not offered, although possible nonconvulsive status with no EEG on site often requires it.|Add option: Transfer now to a hospital with continuous EEG.
+b2-03|Right|Common stroke dilemma; capacity, known wishes, time window and contact attempts decide it, and values properly stay with the physician.|
+b2-04|Right|Everyday rehab scheduling problem; post-dialysis fatigue, blood pressure and weekly hours genuinely change the slot.|
+b2-05|Right|Scarce anesthesia MRI slots are truly rationed by urgency, airway risk, failed awake attempts and shared anesthetics.|
+b2-06|Right|Daily bed manager decision; nursing skill, wait and deterioration risk decide outlying, with a named team as the right safeguard.|
+b2-07|Needs a fix|Inputs ask whether the item is optional or substitutable, but no option lets the case proceed or be postponed.|Add options: Proceed because the item is not essential or a substitute is confirmed; Postpone the case if an essential item has no confirmed time.
+b2-08|Right|Lip border, eyelid edge, nerve or duct injury and tissue loss are the real triggers for calling plastic surgery.|
+b2-09|Right|Well-known safety gap; finding risk, due date, insurance and contactability determine a workable owner.|
+b2-10|Right|Core charge nurse task; acuity, skill, continuity, geography and infection or pregnancy limits are the right facts.|
+b2-11|Right|Disease type, days overdue, last fluid, only eye and new symptoms correctly rank overdue injection patients.|
+b2-12|Right|Real imaging-room dilemma; role, certainty and seriousness decide, and clinician control is appropriate.|
+b2-13|Right|Chair scheduling turns on infusion length, lab wait, reaction cover and drug stability; low-risk enough for AI action with checking.|
+b2-14|Needs a fix|Sourcing choices are realistic, but supervisors also redistribute patients or limit beds when no safe cover exists.|Add option: Redistribute patients or close beds to admissions until safely staffed.
+b2-15|Needs a fix|Factors are right, but patients not chosen need a safe plan, and transfer or ICU care outside the unit is missing.|Add options: ICU team treats in the present location; Transfer a stable-enough patient to another hospital.
+b2-16|Right|Neoadjuvant eligibility, emergency presentation and meeting date are the facts that decide waiting versus operating.|
+b2-17|Right|Standard acute fracture choice; swelling, time, stability and ability to report pain govern compartment risk.|
+b2-18|Right|Weeks since repair, tendon zone, repair strength, stiffness and adherence truly drive splint weaning in hand therapy.|
+b2-19|Right|Logical troubleshooting sequence; infection, battery, lead integrity and trauma separate reprogramming from revision.|
+b2-20|Right|Validated mobility and activity scores predict discharge destination, and early referral is a genuine action.|
+b2-21|Right|Front desk decision; pain, slot length, travel time and medical preparation determine who can use the slot.|
+b2-22|Right|Routine theater coordinator decision; delay length, readiness of the next patient and diabetes or child priority matter.|
+b2-23|Right|Night transfer of a fragile airway depends on swelling, alertness, ward skill and surgeon cover; safe framing.|
+b2-24|Right|Culture, storage record, resorption, infection and defect size decide autologous versus custom repair; evidence remains mixed.|
+b2-25|Needs a fix|Real dental decision, but blood pressure and pulse taken today, a standard trigger for deferral or referral, are missing.|Add today's blood pressure and pulse to inputs; add option: Send for emergency care for current chest pain or breathlessness.
+b2-26|Right|Frequent admission dispute; active problem, likely procedure, comorbidity and standing agreement settle it.|
+b2-27|Needs a fix|Options are right, but a repeat exposure cannot be undone, so the technologist should decide before it happens.|Change oversight from A to B.
+b2-28|Right|Standard rehab admission task; indication, sensation, wound, urine output and scanning capacity determine removal.|
+b2-29|Right|Consultants triage this way daily; threat to organ, question, discharge dependency and treatment begun are the right facts.|
+b2-30|Right|ICU charge nurse decision; devices, titration, agitation, travel and the second patient's needs set the ratio.|
+b2-31|Right|Genuine equipoise in spine surgery; implants, obesity, diabetes, carriage and dural leak reasonably shift use.|
+b2-32|Right|Debridement timing varies in practice; crusting, polyps, pain and rinse adherence are appropriate determinants.|
+b2-33|Right|Record conflicts are a classic MR safety hazard; resolving them before entry is the safe framing.|
+b2-34|Right|Arrival findings override the field report; the listed physiology, injury pattern and age correctly trigger upgrade.|
+b2-35|Needs a fix|Practical stoma decision, but a bulge or parastomal hernia, which changes pouch choice and prompts surgical review, is missing.|Add bulge or parastomal hernia to inputs.
+b2-36|Right|Cancellation risk is predictable from attendance, preparation gaps, transport and illness, and a call is low risk.|
+b2-37|Right|Daily flow huddle question; single remaining barrier, transport and ward demand sensibly order the work.|
+b2-38|Right|True night-work judgment; harm of waiting, operator skill and backup decide, and a stopgap is offered.|
+b2-39|Right|Cohorting decision with the right facts: infection, immunity, privacy, behavior and equipment space.|
+b2-40|Needs a fix|Real daily surgical decision, but elective colon recovery guidance does not govern tube removal after bowel obstruction.|Add small bowel obstruction guidance (EAST or Bologna/WSES) to source; add oral contrast study result to inputs.
+b2-41|Needs a fix|Facts and options are right, but glasses need a licensed prescriber's decision, not AI action checked afterward.|Change oversight from A to B.
+b2-42|Right|Ordinary bed control problem; confirmed arrival, unit need, queue and next free bed decide how long to hold.|
+b2-43|Needs a fix|Label says femur and tibia shaft but question covers hip; AAOS advises against routine preoperative traction for hip fracture.|Rename to Femoral shaft fracture, remove hip from the question and AAOS hip source; add option: External fixator if surgery is delayed or patient unstable.
+b2-44|Needs a fix|Phone triage is real, but flashes, floaters or curtain and chemical or other injury, key urgent triggers, are missing.|Add flashes, floaters or curtain, and chemical splash or eye injury to inputs; add option: Rinse now, then emergency department for chemical splash.
+b2-45|Right|Genuine bedside dilemma; severe headache, vomiting, pressure rise or worsening mandates stopping, and the facts and options capture this.|
+b2-46|Right|Cleft team coordinators own this; age-linked care steps, transport, language and address determine outreach.|
+b2-47|Right|Baseline bone assessment at hormone therapy start is guideline-supported; fracture history, duration and steroids alter the path.|
+b2-48|Right|Operation type, gas bubble, wound seal and work exposure truly set activity clearance after eye surgery.|
+b2-49|Right|Real cancer program question; size of change, refusal, new results and deadlines determine the re-discussion route.|
+b2-50|Right|Volume mismatch is a true pump alarm; prior errors, symptoms, MRI and needle position guide the next step.|
+b2-51|Right|Common clinic decision; stability, diagnostic certainty, first-hour needs and bed readiness decide safe direct admission.|
+b2-52|Right|Titration follows response, nausea, anxiety, procedure stage and oxygenation; all realistic choices are included.|
+b2-53|Right|Authorization clerks and dentists face this; state rules, age, failed attempts and medical need drive approval.|
+b2-54|Right|Secretions, humidity, past blockage and tube size set inner tube cleaning; a practical nursing decision.|
+b2-55|Right|Everyday fracture clinic choice; displacement risk, healing stage and planned cast change determine the order.|
+b2-56|Right|House supervisor decision; ratios, acuity, float competence and expected admissions are correct determinants.|
+b2-57|Right|Day-of-surgery findings weighed against neurologic decline; postpone, correct or proceed are the real choices.|
+b2-58|Right|Volumes, timing, fluids, hand function and hydronephrosis guide schedule change; the options are standard first steps.|
+b2-59|Right|Real transport emergency; physiology, distance, equipment and nearest critical care area determine action.|
+b2-60|Right|Honest communication dilemma for the surgical team; probability, fasting time and next date matter.|
+b2-61|Right|Abandonment risk, incomplete treatment, notice and barriers are the right facts, and clinician control is appropriate.|
+b2-62|Right|Virtual follow-up after simple surgery is accepted; course, pathology, wound and access needs select patients.|
+b2-63|Right|Genuine injection room emergency; light perception, optic nerve perfusion, pressure and elapsed minutes decide paracentesis.|
+b2-64|Right|Revision surgeons face this often; unknown implants require records, image matching or full backup sets.|
+b2-65|Right|Common early mobilization problem; compression, tilt table and medication review are the standard steps.|
+b2-66|Right|AO Spine-Praxis 2024 recommends monitoring for high-risk surgery; cord compression, deformity and level define risk.|
+b2-67|Right|Temperature, acidosis, blood loss, pressor need and duration are the real stopping triggers in burn excision.|
+b2-68|Right|Real supply problem; prior switch failure, narrow-range drug, seizure freedom and driving affect the choice.|
+b2-69|Right|Specialist beds are rationed by airway dependence, tube age, suction need and staff skill elsewhere.|
+b2-70|Right|Recognized safety decision; hours awake, case risk, replacement and observed impairment are the correct facts.|
+b2-71|Right|Practice varies widely; injury grade, trend, hemodynamics and anticoagulants reasonably set hemoglobin frequency.|
+b2-72|Right|Light pink urine without clots usually permits a trial; operation type, bladder strength and anticoagulants modify it.|
+b2-73|Right|Real neurosurgical priority conflict; deterioration speed, temporary drain and tumor swelling determine the order.|
+b2-74|Right|Core handoff question; trends, pending tests, recent ICU stay, goals and nurse concern identify who needs review.|
+b2-75|Right|Lot match, implant still in place, symptoms and recall advice determine recall tier; suitable extraction task.|
+b2-76|Right|Consent wording, identifiability, age, sedation and withdrawal are the decisive legal and ethical facts.|
+b2-77|Right|Order queue priority is a real pharmacist task; urgency, drug risk, kidney function and discharge matter.|
+b2-78|Needs a fix|Decision and factors are sound, but I know of no AAO-HNS guidance on readmission after head and neck surgery.|Replace source with ERAS Society head and neck cancer surgery guidance or Local policy.
+b3-01|Needs a fix|Most transfusions are leukocyte-reduced; many laboratories accept blood promptly; urgent newborn sequencing cannot wait. Cheek or saliva also carries donor cells after allogeneic transplant.|Add options "Blood now with laboratory approval" and "Use a stored pre-transfusion sample or newborn blood spot"; add facts "leukocyte-reduced product" and "stored sample available"; prefer cultured skin cells after allogeneic transplant.
+b3-02|Right|Real clinic request; device, medicines, household frailty, state rules and consent decide it, and the clinician signs.|
+b3-03|Right|Common inbox triage task; listed facts change the order, and the clinician keeps control.|
+b3-04|Right|Days of supply, withdrawal risk and harm from missed doses truly set urgency; the emergency supply option is included.|
+b3-05|Right|No-show models are well studied; low-risk outreach suits AI acting with checks, and the options add support rather than overbooking.|
+b3-06|Right|Everyday primary care choice; truth of the gap, benefit and time decide it, and dismissal with a reason is allowed.|
+b3-07|Right|Timing, tablet seen, drug and harm of double or missed dose are the correct facts; options are realistic.|
+b3-08|Right|Real pre-submission check; criteria, prior treatments and proof decide it, with exception and alternative routes included.|
+b3-09|Right|Matches compliant query practice: code what is documented, or send a neutral query when documentation conflicts.|
+b3-10|Right|Realistic consult triage; imminent death, uncontrolled symptoms and same-day decisions properly drive priority, with physician control.|
+b3-11|Right|Real charge nurse decision; labor stage, oxytocin, magnesium and tracing drive one-to-one care, and backup options are realistic.|
+b3-12|Right|Blood loss from testing matters in preterm infants; urgency and effect on care decide, and cancelling is offered.|
+b3-13|Needs a fix|Letting a comfortable child sleep is sound, but young infants and immunocompromised or central-line patients with fever need urgent assessment, which is missing.|Add option "Seek urgent medical assessment now" for infants under about three months, immune weakness, central line or ill appearance; add fact "looks unwell or hard to rouse".
+b3-14|Needs a fix|Missed monitoring is a real danger, but the question asks who is responsible while the options list actions; no emergency route for symptoms.|Reword to "How to recover a missed weekly blood test after gene therapy?"; add option "Send to emergency care now if symptomatic"; add facts "product given" and "named responsible coordinator".
+b3-15|Right|Real rounding decision; overnight change, falls, fever and abnormal results properly come before overdue visits.|
+b3-16|Right|Patient's wish, capacity, legal papers and abuse risk decide it; temporary suspension is offered and a human decides.|
+b3-17|Right|Genuine health department decision; ability to list contacts, time window and privacy truly change the answer.|
+b3-18|Right|Six to eight weeks is standard, about four weeks in pregnancy; listed facts alter timing.|
+b3-19|Right|Standard walk-in triage; complaint, vital signs and appearance drive order, with re-checks and ambulance included.|
+b3-20|Right|Real registry decision; proof, organ still present and earlier abnormal results matter, and keeping the patient listed is the safe default.|
+b3-21|Right|Intake, diapers, sodium and intravenous drugs decide it; capping, halving or continuing are the realistic choices.|
+b3-22|Right|Real tension between open notes, safety and privacy; listed facts and options fit, and the clinician decides.|
+b3-23|Needs a fix|Intervals and facts are sound, but this is surveillance of a known aneurysm, not choosing an initial test.|Change stage from 3 (choose tests) to 8 (monitor); add option "Stop surveillance" when the patient is unfit for or declines repair.
+b3-24|Right|Well-supported deprescribing of routine tests; exceptions for heart failure, kidney failure and drug monitoring are covered.|
+b3-25|Needs a fix|Real planning decision, but the question asks which neighborhoods while the options list delivery methods.|Change options to "Send van to lowest-cover area / Send to area with current cases / Split the week between areas / Use a fixed clinic or home visits instead", or reword the question to delivery method.
+b3-26|Right|Seriousness, medical cause, active treatment and notice rules decide it; graded options include bridging care and security.|
+b3-27|Right|Staff can listen without confirming; consent, capacity and serious safety risk correctly control disclosure.|
+b3-28|Right|State grace periods and homeless or foster protections truly change the answer; registry lookup and same-day vaccination are realistic.|
+b3-29|Needs a fix|Some denials properly leave a patient balance; the only write-off option forbids charging, and routinely waiving cost-sharing carries legal risk.|Add option "Bill the patient where the plan and signed notice allow"; add facts "contract or plan rules" and "signed advance notice on file".
+b3-30|Needs a fix|Transfer of portable orders is a real failure point, but the question asks who while the options list actions, without confirming current wishes.|Reword to "How to make sure portable medical orders reach the ambulance crew and hospital?"; add option "Confirm with the patient or agent that the form is still current"; add fact "named staff member responsible".
+b3-31|Needs a fix|Data quality check is real, but very high or low readings with symptoms must not wait for repeat measurements.|Add fact "how extreme the readings are" and option "Contact the patient now for dangerous readings or symptoms"; name the reading as blood pressure, since both sources cover only that.
+b3-32|Right|Bisphosphonate holiday after about five years depends on fracture history and hip score; options are complete and current.|
+b3-33|Right|Matches current deprescribing advice: confirm indication, keep for Barrett's or bleeding risk, stop or taper otherwise.|
+b3-34|Needs a fix|Real refusal scenario, but this is prevention, not dosing; a baby exposed to untreated maternal gonorrhea needs treatment, which ointment does not replace.|Change stage from 7 to 1; add option "Treat the newborn with an injected antibiotic if the mother has untreated gonorrhea"; add USPSTF as a source.
+b3-35|Right|Hours since birth, scan volume, epidural and bleeding with a soft uterus guide nursing action; options are complete.|
+b3-36|Right|Real insurer step; findings, past tests, ordering clinician and policy wording decide it, with peer call available.|
+b3-37|Right|Common ethical request; stating only what was reported is honest, and the clinician decides.|
+b3-38|Right|Reason, pending abnormal result, medicines and waiting time properly set rebooking order; options are realistic.|
+b3-39|Right|Symptom-triggered, fixed and front-loaded regimens are the recognized choices; seizure history, communication and monitoring decide between them.|
+b3-40|Right|Consult, share, transfer or move now matches collaborative practice; finding, stage and distance decide it.|
+b3-41|Right|Earlier abnormal results, never screened and limited benefit are the right priorities; outreach options are realistic.|
+b3-42|Needs a fix|Real opioid treatment program decision, but short bottles may mean an inadequate dose, or sedation needing urgent care; neither response is offered.|Add options "Reassess and adjust or split the dose" and "Urgent assessment if sedated or overdose suspected, with naloxone supplied"; add fact "current dose and cravings".
+b3-43|Right|Exclusion codes, refusal and dates decide eligibility; proof is required, and keeping the patient in the measure is an option.|
+b3-44|Right|State law, maturity, disability and confidential care truly change access; individual review is offered.|
+b3-45|Right|A true negative returns relatives to average-risk care only if the variant is certain and other family risk absent.|
+b3-46|Right|Report finding, test quality and family risk decide the date; asking the specialist resolves conflict.|
+b3-47|Right|Known tolerance must come before a long-acting injection; listed facts and options reflect practice.|
+b3-48|Right|Real escalation problem; potential harm and days waiting decide, and medical director escalation is standard.|
+b3-49|Right|Copied errors are common; first-hand source, patient account and original report are the right facts.|
+b3-50|Right|Score plateau, cognitive effects and wishes decide course length; relapse prevention and technique change are included.|
+b3-51|Needs a fix|Federal rules for a cited driver turn on injury treated away from the scene or a towed vehicle; towing and regulated status are missing.|Add facts "vehicle towed from scene", "injury treated away from scene" and "federally regulated driver or employer policy only"; state limits of 8 hours for alcohol and 32 hours for drugs.
+b3-52|Right|Drug or warning content needs qualified human review; options cover translation, interpreter and ready-made sheets.|
+b3-53|Right|Layering, clots, transit time and age at sampling decide validity; prompt recollection is the safe route.|
+b3-54|Right|Early contact for blood pressure or mood risk and contact by three weeks matches current obstetric guidance.|
+b3-55|Right|Ripening agent, timing, contractions and tracing govern a safe oxytocin start; options are realistic.|
+b3-56|Right|Repeated samples, flow, method change and clinical indicators separate signal from artifact; options are realistic.|
+b3-57|Right|Drug class, monitoring and controlled status are standard protocol checks; pharmacist and prescriber routes are included.|
+b3-58|Right|Known safety gap; urgency and named cover decide responsibility, and an on-call fallback is included.|
+b4-01|Right|Identity, medical examiner status and next-of-kin consent truly decide release; calling the examiner first is offered.|
+b4-02|Right|Real staffing trade-off; transmission route, immunity and time since last case change the answer. A manager decides.|
+b4-03|Right|New PR prolongation signals root abscess; ECG frequency is a real unsettled choice and telemetry is offered.|
+b4-04|Right|Home nurses face this daily; timed drugs and wound drainage can override last-visit ordering.|
+b4-05|Right|Transmission route, masking and toy cleaning decide it; private session is the realistic middle option.|
+b4-06|Right|Everyday aerosol-procedure choice; symptoms, community levels and time to test drive it. Options match practice.|
+b4-07|Right|Matching organism and resistance type, diarrhea and devices are the correct cohorting criteria.|
+b4-08|Right|Pre-emptive isolation pending C. difficile testing is standard; laxative use is the key confounder and is listed.|
+b4-09|Right|Site rules for drips, fistulas and node surgery are right; drawing below a paused drip is accepted.|
+b4-10|Right|Current practice individualizes rather than excludes; oral, long-acting and supervised alternatives are all present.|
+b4-11|Right|Infusion interruption and right heart failure are the true risks; stabilize-then-transfer and phone support are realistic.|
+b4-12|Right|Washing, topical steroid and film or dressing are the main supported choices; skin site and grade matter.|
+b4-13|Right|Smear, trend and symptoms properly separate electronic advice from a visit; return trigger included.|
+b4-14|Right|Medical or other accommodation, state law and patient group decide; allergy review and appeal are offered.|
+b4-15|Right|Home contacts, housing, treatment and health department plan are the accepted discharge criteria; source is current.|
+b4-16|Right|Two linked vomiting cases is a real norovirus trigger; unit-only pause and resident wellbeing are considered.|
+b4-17|Right|Scale, speed and severity drive escalation; small-team option is realistic.|
+b4-18|Needs a fix|Emergency options omit immediate epinephrine, the one step that cannot wait in anaphylaxis.|Add "give intramuscular epinephrine at once for anaphylaxis" to both emergency options; state that stopping the drug and treatment never wait for the AI.
+b4-19|Right|Patient immunity, extent of positives and any cases decide; point-of-use filters and remediation are offered.|
+b4-20|Right|Specimen quality, organism number and key pathogens determine workup; options match laboratory practice.|
+b4-21|Right|Air changes per hour set the clearance time; filter and unknown-airflow cases are handled.|
+b4-22|Right|Late loaner trays are a real problem; full processing, own set or postponing are the safe options.|
+b4-23|Right|Mirrors the construction risk matrix of dust level by patient risk group.|
+b4-24|Needs a fix|INR is missing, yet it is the go or no-go fact for a patient on warfarin.|Add "INR if on warfarin" and "other antiplatelet drugs" to the inputs.
+b4-25|Right|Emergency or sterile hands justify a spoken order with read-back; otherwise entry is preferred.|
+b4-26|Right|Viral load, pregnancy, CD4 and time out of care are sound priorities; transfer check avoids wasted calls.|
+b4-27|Right|Failure type and internal damage separate recleaning, quarantine with culture, and repair.|
+b4-28|Right|Bleeding, known antibody and surgery time set priority; emergency release and calling help are included.|
+b4-29|Right|Percent weight change, fluid and policy limit are the real triggers; seeking the cause is offered.|
+b4-30|Right|Stage, relapse pattern and salvage chance decide; stopping, spacing or finishing the schedule are realistic.|
+b4-31|Right|Spacer equals nebulizer for most; severity, technique and infection risk identify exceptions.|
+b4-32|Right|Overdue safety labs are a common home antibiotic failure; drug, delay and last results set urgency.|
+b4-33|Needs a fix|Real decision, but it picks the next test, so the stage is wrong; failed and negative tests also differ.|Change stage from 4 to 3; add input "failed recording or negative result" and make the lab study the default after a negative test.
+b4-34|Right|Measured weight is the safety standard; estimate limited to emergencies is correct.|
+b4-35|Right|Urgent action, pending tests and new high-risk drugs justify a call; alternatives are realistic.|
+b4-36|Needs a fix|Facts and options are good, but reporting a known result is not a diagnosis step.|Change stage from 4 to 9.
+b4-37|Right|Tumor growth rate, curative aim and missed sessions are the accepted priority factors; compensation options are complete.|
+b4-38|Right|Shared devices, water, staff and lab contamination are the right leads; the options cover first steps.|
+b4-39|Right|Quarantine until the biological result is the rule; documented emergency exception and tracking are correct.|
+b4-40|Needs a fix|Phone triage lacks key red flags, and distance is asked without an option that uses it.|Add inputs "breathlessness, confusion, bleeding, type of transplant"; add option "ambulance or nearest emergency department, with the transplant team calling ahead".
+b4-41|Right|Time-critical drugs first from downtime records is correct; allergies and cabinet access matter.|
+b4-42|Right|Readiness, recent illness and a booked adult clinic decide; joint visits are a recognized bridge.|
+b4-43|Needs a fix|Omits the usual fallback for the patient who does not get the room.|Add option "closed private room with portable HEPA filter and a mask on the patient".
+b4-44|Needs a fix|Letting AI allocate a scarce place on research-only evidence is too loose; it affects access and fairness.|Change oversight from A to B, with the program lead deciding each place.
+b4-45|Right|Disease pace, bridging, benefit and time waited are the real allocation factors; physician-led oversight is right.|
+b4-46|Needs a fix|Exposure management is real, but this is prevention, not test choice; testing the exposed patient is missing.|Change stage from 3 to 1; add option "test the exposed patient and consider preventive flu antiviral".
+b4-47|Right|Symptom-led imaging versus routine film is a live question; ultrasound and emphysema risk are included.|
+b4-48|Right|Service dog versus pet visit is the key legal split and is listed first; options are workable.|
+b4-49|Needs a fix|Right facts and options, but this is a dispensing gate, not a treatment choice.|Change stage from 6 to 7.
+b4-50|Right|Expected ventilation beyond two or three days is the main driver; not swapping tubes is correct.|
+b4-51|Right|Symptoms, pulse, volume and faint history decide; stopping and lying flat is offered first.|
+b4-52|Right|Tissue contact sets the level, and the sterile-use option keeps high-level disinfection under the cover.|
+b4-53|Right|Urgency, masking and bedside alternative decide; warning the receiving area is included.|
+b5-01|Right|Covering, treatment start, scalp site and sport rules do decide attendance and contact sport.|
+b5-02|Right|Steroid dose, B-cell drug timing and live vaccine need drive timing; access decides who gives them.|
+b5-03|Right|Shown skill, caregiver and nurse availability decide this; options are the real ones.|
+b5-04|Right|Common chain-of-command problem; severity and minutes waited decide; clinician keeps control.|
+b5-05|Right|Clinicopathologic mismatch is a classic trap; re-review or deeper sample are the correct alternatives.|
+b5-06|Right|Antihistamines, active asthma and recent reaction genuinely change whether testing is safe and valid.|
+b5-07|Right|Exchange removes antibody drugs; timing options match practice.|
+b5-08|Right|Real cutoff problem; line type, glucose and age decide; options realistic.|
+b5-09|Right|Strike-through, lifting, wear time and surgeon orders decide; options complete.|
+b5-10|Right|Image quality and urgency decide; the in-person escape route is present.|
+b5-11|Right|Overdue micronutrient tests are common; high-risk patients get phoned first; low-risk outreach suits A.|
+b5-12|Right|Enzyme rise, bilirubin and INR set the interval; choices match usual practice.|
+b5-13|Right|Gap harm and time left decide; bridging plan is included.|
+b5-14|Right|Prioritized teaching with next-day call is realistic; inputs fit.|
+b5-15|Needs a fix|Symptoms now is listed, but no option examines and treats an early reaction; a symptomatic patient must not leave.|Add option: examine now and give epinephrine if a reaction is starting, and restart the observation period
+b5-16|Right|Goal status and recent change set interval; anemia correctly points to sensor data.|
+b5-17|Right|Current guidance avoids routine correction; exceptions are listed.|
+b5-18|Needs a fix|Time high and pregnancy are inputs, but no option phones people with very high glucose or ketone risk first.|Add option: phone those with sustained very high glucose, ketone risk or pregnancy first; add type 1 diabetes or pump use as an input
+b5-19|Right|Balance, strength, weight and cooperation drive equipment choice; validated mobility tools exist.|
+b5-20|Needs a fix|Glucose can peak after an outpatient pulse, yet no home checks offered; heart monitoring option has no heart or potassium input.|Add option: home glucose checks or a sensor through the evening with call limits; add heart disease and potassium as inputs
+b5-21|Right|Recovery potential decides this physician attestation; weekly recovery testing is the right alternative.|
+b5-22|Needs a fix|Moving a confused or infectious patient at night carries fall, delirium and infection risk; the nurse should decide before any move.|Change oversight from A to B
+b5-23|Right|Site first, then line, then circuit clot; infiltration signs are correctly included.|
+b5-24|Right|Metals, steroids and some antibiotics react late; about a week is standard.|
+b5-25|Right|Weight, sodium, potassium and creatinine drive diuretic changes; options complete.|
+b5-26|Right|Maturation, depth, thrill and working catheter decide; options match access practice.|
+b5-27|Right|Score level sets recertification deadlines; outside results are a realistic option.|
+b5-28|Right|Time, thawing, partial use and prematurity decide; options complete.|
+b5-29|Right|Symptoms, toileting and fall risk decide who goes; options realistic.|
+b5-30|Right|Contaminated draw and pump errors are key traps; bleeding escalation present.|
+b5-31|Needs a fix|Cause of agitation is an input, but the first step, treating it or removing the unneeded line, is not an option.|Add option: treat the cause (pain, low oxygen, urinary retention, withdrawal, delirium) and remove any line no longer needed
+b5-32|Right|Counts must not delay action when intake is already poor; options cover this.|
+b5-33|Right|X-ray confirmation before feeding is the safe default; removal for distress is included.|
+b5-34|Right|Lost specimen versus special stains is the real question; tracing comes first.|
+b5-35|Right|Capacity, reason and drug importance decide; refusal is respected.|
+b5-36|Right|Symptoms, ketones and the fear's cause decide; needle trial and alternatives are realistic.|
+b5-37|Right|Confusion, self-harm risk and legal hold decide immediate alert; options realistic.|
+b5-38|Right|Organ threat, infection and lymphoma decide; treating at once is preserved.|
+b5-39|Right|Listed triggers are recognized; stopping requires the prescriber's agreement.|
+b5-40|Right|Urea, urine output and overload signs decide; current moderate-fluid approach fits.|
+b5-41|Right|Swallowing, access and feeding tube decide route; all main routes present.|
+b5-42|Right|Kinks first, then scan; surgical patients are protected from blind flushing.|
+b5-43|Right|Need, confusion, fit and skin decide; device change and target review are included.|
+b5-44|Right|Score, trend and nurse worry set the interval; validated scores exist.|
+b5-45|Right|Hold, rescan or documented manual check are the real choices.|
+b5-46|Right|Fresh blood, bile and vital signs decide; urgent call is first.|
+b5-47|Needs a fix|Real vascular access decision, but choosing a line for a drug is delivery of treatment, not choosing tests.|Change stage from 3 to 7
+b5-48|Right|eGFR fall, albuminuria and visit date decide outreach; low-risk task suits A.|
+b5-49|Right|Gap length, dose and asthma decide; supervised dosing is included.|
+b5-50|Needs a fix|Still a danger is an input, but no option removes and keeps the faulty device, which is the first safety step.|Add option: take the device out of use, tag and keep it with its settings, then file the report
+b5-51|Right|Timing, visible air and ECG separate the causes; immediate actions are correct.|
+b5-52|Needs a fix|Real workflow decision, but chasing a missing result is follow-up of a test already sent, not choosing tests.|Change stage from 3 to 9
+b5-53|Right|Ownership gap is real; density, pressure and potassium matter; options realistic.|
+b5-54|Right|Position by shock, breathing, vomiting or pregnancy is standard; inputs fit.|
+b5-55|Right|Selective double checks for high-alert drugs match current safety advice.|
+b5-56|Right|Shock, hematocrit and interfering drugs are true error sources; low values treated first.|
+b5-57|Right|Swollen joints, fever and single hot joint decide; urgent care is present.|
+b5-58|Right|Tube movement needs rechecking before feeding; X-ray, aspirate and replacement are present.|

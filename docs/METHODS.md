@@ -10,8 +10,8 @@
 | Checking so far | Decisions |
 | :--- | ---: |
 | Reviewed by an AI acting as a senior specialist | 9,905 |
-| Tied to a named document, mostly guidelines (3,247 documents) | 7,176 |
-| Draft or challenged only | 815 |
+| Tied to a named document, mostly guidelines (3,305 documents) | 7,421 |
+| Draft or challenged only | 2,905 |
 | **Reviewed by a clinician** | 0 |
 <!-- /auto:status -->
 
@@ -22,9 +22,10 @@ We test it blind: fresh AI specialists judge random decisions without knowing wh
 | First version | 68 | 41 (60%) | 27 | 0 |
 | Deep pass, first look | 153 | 130 (85%) | 23 | 0 |
 | Deep pass, after a second examiner | 148 | 122 (82%) | 26 | 0 |
-| **New decisions from the coverage round** | **150** | **111 (74%)** | **39** | **0** |
+| Coverage round | 150 | 111 (74%) | 39 | 0 |
+| **Everyday and workflow round** | **300** | **251 (84%)** | **49** | **0** |
 
-**Our bar is 90%, so we aren't there.** We fixed the faults found, but about one decision in six probably still has one, and about one in four of the newest 800. Those stay marked as drafts. The usual fault is a missing option, then the wrong source or the wrong stage of care. The second examiner didn't raise the score, so more AI checking of this kind won't be enough. It needs clinicians.
+**Our bar is 90%, so we aren't there.** We fixed the faults found, but about one decision in six probably still has one. The 2,905 newest stay marked as drafts. The usual fault is a missing option, then the wrong source or the wrong stage of care. The second examiner didn't raise the score, so more AI checking of this kind won't be enough. It needs clinicians.
 
 Two more limits:
 
@@ -45,6 +46,8 @@ Two more limits:
 6. [A fresh panel](../prompts/blind_test.md) judged a random sample blind.
 
 **Coverage round** (January 2027): one [specialist critic](../prompts/deep/5_critic.md) for each of the 37 specialties rated 14 kinds of decision as covered, thin or missing. They added 807 decisions, corrected 193 and retired 40. Risk and prognosis was the clear gap, thin or missing in every specialty. They also judged 925 older decisions: 773 (84%) were right as they stood. Ratings are in [Coverage](COVERAGE.md).
+
+**Everyday and workflow round** (January 2027): [16 agents](../prompts/everyday.md), acting as doctors, nurses, pharmacists, dispatchers and clerks, walked through the protocols, lists and queues of 42 fields, five of them new. They wrote 2,106 decisions. We dropped 16 repeats. Before this, only 33 of 10,720 decisions were tagged as who goes next; now it is 322 of 12,810. Most of these name only a body or "Local policy", because few guidelines cover daily work. The same round tagged every decision with its [scaffold](SCAFFOLDS.md).
 
 All of these were AI agents. What each one changed, and couldn't check, is in [`reports/`](../reports/).
 
